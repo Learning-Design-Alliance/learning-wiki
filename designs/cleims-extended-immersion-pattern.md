@@ -44,6 +44,14 @@ CLEIMS (Clinical Learning through Extended Immersion in Medical Simulation) plac
 - [Cleims Resuscitation Compressions Year3](../claims/cleims-resuscitation-compressions-year3.md) [+M]
 - [Cleims Year4 Knowledge Reasoning Gains](../claims/cleims-year4-knowledge-reasoning-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersion** (immerse): [Simulation](../elements/simulation.md). Places learners in an accurate, continuing simulation of a realistic clinical story.
+2. **Live case management** (perform): [Whole-task performance](../elements/whole-task-performance.md). Teams manage live trained simulated patients, complete real documentation, and handle overnight on-call.
+3. **Just-in-time seminars** (teach): no wiki element named. Runs seminars and workshops on the topics the simulation raises.
+4. **Return to simulation** (apply): [Practice](../elements/practice.md). Students return to the simulation and continue management with newly acquired skills.
+5. **Debrief & wrap-up** (reflect): [Debrief](../elements/debrief.md). Teams receive SP feedback, video debriefing and a wrap-up session.
+
 ## Related Designs
 - 
 

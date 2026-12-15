@@ -39,6 +39,17 @@ The tutorial is a guided-inquiry sequence built directly from research-identifie
 ### Claims
 - [Superposition Gauss Law Tutorial Improves Post Test](../claims/superposition-gauss-law-tutorial-improves-post-test.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided-inquiry sequence** (structure inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Work through a guided-inquiry sequence built directly from research-identified student difficulties.
+2. **Scenario work** (pose problems): [Problem Scenario](../elements/problem-scenario.md). Work through presented charge scenarios such as two charged spheres, a cylinder plus point charge, and parallel sheets.
+3. **Separate then superpose** (apply results): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Apply Gauss's law results separately and add fields vectorially in scaffolded superposition scenarios.
+4. **Hypothetical-student dialogues** (confront difficulties): [Misconception Probes](../elements/misconception-probes.md). Evaluate embedded conversations in which one hypothetical student voices a common difficulty and the other provides a correct explanation.
+5. **Multiple-context application** (solidify concepts): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Apply the ideas across multiple contexts to solidify the concepts.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

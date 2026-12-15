@@ -39,6 +39,11 @@ The article argues that introductory-level electricity courses can be taught in 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Circuit basics** (build foundation): no wiki element named. Studies simple equivalent electrical circuits and their basic functioning.
+2. **Membrane modeling** (apply knowledge): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Uses circuit knowledge as a foundation to model resting and excitable cell membrane behavior.
+
 ## Related Designs
 - 
 

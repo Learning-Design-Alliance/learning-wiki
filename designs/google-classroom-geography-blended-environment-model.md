@@ -42,6 +42,12 @@ The article develops a model (Fig. 1) of an information and education environmen
 ### Claims
 - [Google Classroom Blended Geography Achievement Levels](../claims/google-classroom-blended-geography-achievement-levels.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content delivery & visualization** (present): [Digital Tools](../elements/digital-tools.md). Reveals discipline content through Docs, Presentations, YouTube, Maps, and Earth.
+2. **Blended interaction** (collaborate): [Digital Tools](../elements/digital-tools.md). Interacts student-student, student-group, and teacher-student both in-class and at a distance.
+3. **Achievement monitoring** (assess): [Assess performance](../elements/assess-performance.md). Monitors and controls academic achievement through control tools such as Forms and Sheets.
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 

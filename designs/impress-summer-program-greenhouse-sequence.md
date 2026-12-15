@@ -42,6 +42,18 @@ IMPRESS (Integrating Metacognitive Practices and Research to Ensure Student Succ
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): running its Days 2-5 greenhouse-effect sequence as iterative model construction, thermal-absorption and CO2 experiments with thermometer probes, and model revision toward a final model
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial model construction** (construct): no wiki element named. Build an initial model of the greenhouse effect at the start of the Days 2-5 sequence.
+2. **Thermal experiments** (test): [Experimentation](../elements/experimentation.md). Run thermal absorption and reflection experiments with heating lamps, surface materials, and thermometer probes.
+3. **Model revision** (revise): [Model Revision](../elements/model-revision.md). Revise their greenhouse-effect models based on the thermal experiment evidence.
+4. **CO2 testing** (test): [Experimentation](../elements/experimentation.md). Test CO2 absorption and collect temperature data via thermometer probes.
+5. **Final model construction** (consolidate): no wiki element named. Construct a final greenhouse-effect model that concludes the Days 2-5 sequence.
+6. **Reflective group discussion** (discuss): no wiki element named. Develop metacognitive skills through reflective practices and small-group discussion.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

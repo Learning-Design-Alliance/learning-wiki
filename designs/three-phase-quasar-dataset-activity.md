@@ -42,6 +42,14 @@ A three-phase, 1.5-hour classroom activity in which participants work with a 200
 - [Astronomy Dataset Activity Overall Learning Gains](../claims/astronomy-dataset-activity-overall-learning-gains.md) [+M]
 - [Dataset Skills Content Simultaneous Gains](../claims/dataset-skills-content-simultaneous-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline check): [Assess performance](../elements/assess-performance.md). Measure participants' starting dataset skills and astronomy content knowledge before the activity.
+2. **Classification** (analyze): [Data Analysis](../elements/data-analysis.md). Work in groups with the 200-entry quasar spreadsheet to classify records.
+3. **Outlier identification** (inspect): [Data Analysis](../elements/data-analysis.md). Scan the five-descriptor quasar records to spot unusual cases.
+4. **Data visualization** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Create visual representations of the quasar dataset during the group activity.
+5. **Post-test** (measure gains): [Assess performance](../elements/assess-performance.md). Measure short-term learning and retention after the three phases.
+
 ## Related Designs
 - 
 

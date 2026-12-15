@@ -41,6 +41,15 @@ The article presents a practice-based curriculum intervention built on an ethica
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Human-only reporting** (practice): [Practice](../elements/practice.md). Students complete reporting tasks without AI to build foundational journalism skills.
+2. **AI-integrated work** (scaffold): no wiki element named. Students take on AI-integrated tasks, including prompt engineering and verification of AI outputs, as scaffolds shift support.
+3. **Critical reflection** (reflect): [Integration](../elements/integration.md). Students critically reflect on and connect their AI-integrated work to professional values and ethical decision-making.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 
 - [A model linking Australian and institutional quality expectations to GenAI realities in Malaysian-campus journalism education](genai-quality-expectations-linkage-model.md)

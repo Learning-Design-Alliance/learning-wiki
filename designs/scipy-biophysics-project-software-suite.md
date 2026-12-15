@@ -43,6 +43,12 @@ The article introduces a set of biophysics educational materials built on SciPy 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run simulations** (generate data): [Simulation](../elements/simulation.md). Perform simulations that act as artificial experimental input.
+2. **Analyze data** (interpret data): [Data Analysis](../elements/data-analysis.md). Use the software to analyze the resulting data.
+3. **Build understanding** (build understanding): no wiki element named. Gain theoretical and intuitive understanding of biophysical processes through active learning.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,16 @@ TATI offers six object types — NOROBJECT, GEOOBJECT, VELOBJECT, ACCOBJECT, NEW
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Geometry microworld** (explore position): [Simulation](../elements/simulation.md). Command GEOOBJECTs in a microworld whose restricted command set makes geometric movement the only law, grounding the position concept first.
+2. **Velocity microworld** (differentiate velocity): [Simulation](../elements/simulation.md). Move up to VELOBJECTs so velocity can be commanded and observed as a state variable distinct from position.
+3. **Acceleration microworld** (isolate acceleration): [Simulation](../elements/simulation.md). Drive ACCOBJECTs that accept only SETACCEL, making acceleration the sole lever in their microworld's laws.
+4. **Newtonian microworld** (integrate laws): [Simulation](../elements/simulation.md). Graduate to NEWOBJECTs obeying Newton's laws, combining position, velocity and acceleration in one microworld.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - Tati Second Life Physics Microworld Interface
 

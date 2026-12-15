@@ -48,6 +48,13 @@ A voluntary faculty development program launched in 2018 at a regional non-unive
 - [Participants reported markedly improved feedback skills as the most tangible improvement from the program.](../claims/pedagogical-internship-track-feedback-skills.md) [+W]
 - [Participants described developing a clinical teacher identity, growing confidence, and taking on new educational roles after the program.](../claims/pedagogical-internship-track-clinical-teacher-identity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pedagogical coursework** (builds foundation): no wiki element named. Completes formal coursework in pedagogical skills and feedback.
+2. **Clinical teacher training** (develops teaching): no wiki element named. Undertakes clinical teacher training at the University of Gothenburg.
+3. **Simulation training** (practices facilitation): [Simulation](../elements/simulation.md). Trains in simulation design, facilitation, and debriefing at the hospital's simulation center.
+4. **Near-peer supervision** (applies skills): [Peer Teaching](../elements/peer-teaching.md). Supervises peers and medical students in clinical settings and simulations.
+
 ## Related Designs
 
 - [Three-theme framework: pedagogical toolbox, professional legitimacy, and clinical teacher identity.](three-theme-framework-junior-doctor-educator-development.md)

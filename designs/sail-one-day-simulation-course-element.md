@@ -44,6 +44,12 @@ The SaIL Centre intervention is a one-day, intermediate-fidelity simulation cour
 - [Simulation Training Improves Self Efficacy](../claims/simulation-training-improves-self-efficacy.md) [+M]
 - [Ip Nurses Larger Self Efficacy Gains](../claims/ip-nurses-larger-self-efficacy-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario participation** (practice): [Simulation](../elements/simulation.md). Take a turn acting in one of the acute illness or communication scenarios while non-acting peers watch via live audiovisual feed.
+2. **Facilitated debrief** (reflect): [Debrief](../elements/debrief.md). Examine the scenario just completed with a facilitator, focusing on non-technical skills using the debrief diamond.
+3. **Rotation through scenarios** (iterate): no wiki element named. Move to the next scenario and repeat the participate-then-debrief cycle across the one-day course.
+
 ## Related Designs
 - 
 

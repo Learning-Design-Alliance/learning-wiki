@@ -44,6 +44,12 @@ The IMB theoretical model organises intervention content into three determinants
 - [Imb Module Reduces Adolescent Anxiety Boarding Schools](../claims/imb-module-reduces-adolescent-anxiety-boarding-schools.md) [+M]
 - [Imb Module Reduces Adolescent Stress Boarding Schools](../claims/imb-module-reduces-adolescent-stress-boarding-schools.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Information** (build knowledge): [Supportive information](../elements/supportive-information.md). Two health-talk sessions build knowledge of depression, anxiety, and stress.
+2. **Motivation** (foster motivation): no wiki element named. Group discussion with shared coping experiences targets motivation and self-efficacy.
+3. **Behavioural skills** (build skills): [Demonstration](../elements/demonstration.md). The 10 Bs session demonstrates and practises coping techniques such as breathing, prayer recitation, and massage.
+
 ## Related Designs
 - 
 

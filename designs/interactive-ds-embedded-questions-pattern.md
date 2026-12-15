@@ -42,6 +42,13 @@ A lesson-level design in which digital stories are presented as interactive vide
 ### Claims
 - [Robot Ds Reduces Hospitalization Anxiety](../claims/robot-ds-reduces-hospitalization-anxiety.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the interactive story** (present): [Demonstration](../elements/demonstration.md). Presents digital stories as interactive videos whose cartoon animation simulates the treatment process.
+2. **Choose story sessions** (select): [Hypertext Navigation](../elements/hypertext-navigation.md). Lets children pick the story sessions they want to know in more detail.
+3. **Answer embedded questions** (check): [In-process comprehension checks embedded within the text](../elements/in-process-comprehension-checks.md). Raises questions at specified story periods to check comprehension of the treatment procedures.
+4. **Keep interacting during care** (distract): no wiki element named. Children repeatedly interact with the story throughout nursing care to divert attention and reduce anxiety during invasive treatment.
+
 ## Related Designs
 - 
 

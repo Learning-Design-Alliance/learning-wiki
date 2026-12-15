@@ -40,6 +40,13 @@ The project reproduces the traditional 'High Striker' fair game as a design-and-
 ### Claims
 - [Pbl Active Role Electromagnetism Course](../claims/pbl-active-role-electromagnetism-course.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fair-game challenge** (frame): no wiki element named. Take on reproducing the High Striker as a design-and-build challenge with a clear main goal.
+2. **Modular design** (design): no wiki element named. Design each component of the propulsion system separately as its own module.
+3. **Build and implement** (produce): [Act](../elements/act.md). Build and implement each module separately, yielding the modules and the track.
+4. **Follow-up and feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Follow up on each separately implemented module with feedback.
+
 ## Related Designs
 - 
 

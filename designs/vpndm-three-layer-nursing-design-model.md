@@ -41,6 +41,12 @@ The vpNDM is a design blueprint grounded in the 3rd-generation nursing process (
 ### Claims
 - [Nursing Students Perceive Global Linear Vps Relevant Theory Practice](../claims/nursing-students-perceive-global-linear-vps-relevant-theory-practice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient data collection** (collect): no wiki element named. The learner gathers patient-centric data from the virtual patient — story, interviews, physical examination, observation, measurement scales, and records.
+2. **Iterative clinical reasoning** (reason): no wiki element named. The learner iteratively frames the case, works through cue logic, juxtaposes findings, tests, and reaches a judgment.
+3. **Measurable outcomes** (apply): [Data Analysis](../elements/data-analysis.md). The learner produces measurable outcomes by analyzing data, documenting, prioritizing interventions, and reflecting.
+
 ## Related Designs
 - 
 

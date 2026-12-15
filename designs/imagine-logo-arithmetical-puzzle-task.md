@@ -41,6 +41,13 @@ The outcome of the bootstrapping process was a diagnostic computer-based task fo
 
 - [Switching from strategy building to puzzle solving overcame the implementation impasse](../claims/puzzle-solving-overcame-implementation-impasse.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Puzzle presentation** (Set the task): no wiki element named. Presents the pupil with a puzzle to solve together with the equalities needed to solve it.
+2. **Expression transformation** (Explore and solve): no wiki element named. Uses the two on-screen keypads to enter notation and transform the arithmetical sum step by step into its answer.
+3. **Researcher intervention** (Probe thinking): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The researcher intervenes during the task to elicit and investigate the pupil's mathematical thinking.
+4. **Diagnostic read-out** (Assess understanding): [Assess performance](../elements/assess-performance.md). The pupil's puzzle-solving performance serves as a diagnostic of their grasp of different notation types.
+
 ## Related Designs
 
 - [Expression-transformation puzzle: match a starting expression to an equivalent target form via valid operations](expression-transformation-target-matching-pattern.md)

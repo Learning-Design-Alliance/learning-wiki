@@ -42,6 +42,13 @@ Ein 120-minütiges Experiment für die Klassen 9–11, in dem eine Styroporkugel
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vorbereitung** (Bereitstellen): no wiki element named. Stellt Materialien, Wasser, Arbeitsblätter und Taschenrechner für das Experiment bereit.
+2. **Messen** (Datenerhebung): no wiki element named. Messen Gewicht und Volumen der beschwerten Styroporkugel.
+3. **Berechnen** (Anwenden): [Application](../elements/application.md). Berechnen Gewichts- und Auftriebskraft aus den Messwerten.
+4. **Schweben im Experiment** (Erproben): [Experimentation](../elements/experimentation.md). Beschweren die Kugel so lange, bis sie im Wasser schwebt.
+
 ## Related Designs
 - 
 

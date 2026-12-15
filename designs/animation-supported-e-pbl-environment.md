@@ -43,6 +43,19 @@ An online problem-based learning environment in which thirty written scenarios f
 - [E Pbl F2F Effectiveness No Difference](../claims/e-pbl-f2f-effectiveness-no-difference.md) [+M]
 - [Core Scores Platform Equivalent Gpa Correlation](../claims/core-scores-platform-equivalent-gpa-correlation.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): Running its sessions as problem-first small-group PBL, with the thirty animated body-system scenarios serving as the cases that second- and third-year medical students reason through collaboratively in the Perculus virtual classroom
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **ALMS access** (orient): no wiki element named. Learners reach session links and learning objectives hosted on the ALMS.
+2. **Animated scenario** (present): [Problem Presentation](../elements/problem-presentation.md). Learners take in the PBL case as a Vyond multimedia animation.
+3. **Live e-PBL session** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Learners work the scenario together in the Perculus virtual classroom by chatbox, whiteboard, and talking.
+4. **Asynchronous replay** (review): no wiki element named. Learners revisit recorded sessions shared for later viewing.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

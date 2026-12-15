@@ -39,6 +39,13 @@ The study's core instrument is a booklet of four case vignettes describing a stu
 ### Claims
 - [Motivational Problems Shift Strategy Mix Toward Motivational](../claims/motivational-problems-shift-strategy-mix-toward-motivational.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarization** (orient): [Provide guidance](../elements/provide-guidance.md). Works through a soccer-team example vignette to learn to distinguish the three social levels of regulation.
+2. **Case vignette** (situate): [Case Study](../elements/case-study.md). Reads a case vignette of a study group preparing for an exam, varying motivational and comprehension-related problems.
+3. **Regulation ratings** (commit): no wiki element named. Indicates at three social levels whether they would do something to ensure a high quality of learning.
+4. **Strategy answers** (report): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Writes down open-ended strategy answers reporting conditional strategy knowledge for regulating motivational and comprehension-related problems.
+
 ## Related Designs
 - 
 

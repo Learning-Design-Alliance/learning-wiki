@@ -42,6 +42,14 @@ The article uses the ADDIE model as the organizing framework for designing its c
 - [Addie Computer Program Improves Listening Comprehension Ninth Graders](../claims/addie-computer-program-improves-listening-comprehension-ninth-graders.md) [+M]
 - [Addie Computer Program Improves Reading Comprehension Ninth Graders](../claims/addie-computer-program-improves-reading-comprehension-ninth-graders.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analysis** (Diagnose): no wiki element named. Analyzes learners, content, target outcomes, and limiting factors to set goals and objectives before design.
+2. **Design** (Plan): no wiki element named. Plans the assessment, course form, and instructional strategy for the program.
+3. **Development** (Build): no wiki element named. Integrates technology and produces the materials for the listening and reading program.
+4. **Implementation** (Deliver): no wiki element named. Trains instructors, prepares learners, and organizes the environment for ninth-grade EFL students.
+5. **Evaluation** (Evaluate): [Formative Assessment](../elements/formative-assessment.md). Evaluates each step formatively during the study and summatively at the end to ensure goals are achieved.
+
 ## Related Designs
 
 - [ADDIE instructional design model guiding the phased development of an AI-based learning tool](addie-model-guided-vega-development.md)

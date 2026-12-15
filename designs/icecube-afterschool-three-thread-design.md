@@ -43,6 +43,14 @@ IceCube AfterSchool, a ten-week virtual after-school program for high school int
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **IceCube science talks** (ground): no wiki element named. Hear guest speakers present IceCube and neutrino science topics.
+2. **Concept introductions** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend short introductions covering data types, loops, operators, and conditionals.
+3. **Asynchronous practice** (practice): [Drill & Practice](../elements/drill-practice.md). Complete assigned code.org activities independently between sessions.
+4. **Engineering design build** (create): [Multimedia production project](../elements/multimedia-production-project.md). Work through engineering design stages to build a coded communication tool for a chosen stakeholder.
+5. **Final project presentation** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Weave the three threads into a final coded project and present it to an audience.
+
 ## Related Designs
 - 
 

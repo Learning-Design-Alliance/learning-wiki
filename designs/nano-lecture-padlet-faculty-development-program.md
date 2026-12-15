@@ -42,6 +42,15 @@ A multi-stage faculty development program prepares stakeholders to implement fli
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Nano-lecture circulation** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Stakeholders receive pre-recorded 2–5 minute nano-lectures through the WhatsApp group.
+2. **Video submission to Padlet** (produce): [Submission](../elements/submission.md). Stakeholders record their own videos and submit them for posting on Padlet.
+3. **Video evaluation** (evaluate): no wiki element named. Workshop participants evaluate the videos posted on Padlet.
+4. **Case discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). Workshop participants discuss cases together.
+5. **Reflection** (reflect): no wiki element named. Workshop participants reflect on the session and their own practice.
+6. **Group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Workshop participants take part in group discussion.
+
 ## Related Designs
 - 
 

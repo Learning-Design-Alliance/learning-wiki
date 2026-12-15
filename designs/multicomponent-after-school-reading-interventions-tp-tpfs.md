@@ -40,6 +40,12 @@ Two theoretically distinct after-school reading interventions for struggling rea
 - [Intervention Alters Dime Structure Posttest](../claims/intervention-alters-dime-structure-posttest.md) [+M]
 - [Null Mean Effect Reading Comprehension G01](../claims/null-mean-effect-reading-comprehension-g01.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Computer-based reading instruction** (deliver): no wiki element named. Spends 30 minutes of each session in computer-based reading instruction.
+2. **Small-group explicit instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). In TX1, receives tutor-led explicit instruction in phonological awareness, decoding, fluency, vocabulary, grammar, and text-reading.
+3. **Book-club reading** (read): no wiki element named. In TX2, spends the small-group block in a book-club format that maximizes reading time.
+
 ## Related Designs
 - 
 

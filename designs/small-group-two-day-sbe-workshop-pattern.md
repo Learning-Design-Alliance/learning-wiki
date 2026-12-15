@@ -43,6 +43,13 @@ A reusable workshop design for teaching a clinical specialty to preclinical medi
 - [Sbe Ophthalmology Workshop Immediate Gains](../claims/sbe-ophthalmology-workshop-immediate-gains.md) [+M]
 - [Sbe Ophthalmology Workshop Feedback Ratings](../claims/sbe-ophthalmology-workshop-feedback-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-questionnaire** (baseline measure): no wiki element named. Complete a pre-questionnaire before attending the workshop.
+2. **Simulated teaching** (instruct): [Simulation](../elements/simulation.md). Learn anatomy, pathology, examination skills, and procedures through standardized patients, web simulators, and eye models.
+3. **Collaborative practice** (practice): [Practice](../elements/practice.md). Practice examination skills in groups of 2–3, aiding each other.
+4. **Post-questionnaire** (assess gains): no wiki element named. Complete a post-questionnaire after both workshop days.
+
 ## Related Designs
 - 
 

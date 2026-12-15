@@ -40,6 +40,13 @@ The Conceptual physics courses at the University of the Western Cape and Uppsala
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Puzzling situations** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). Address beliefs about the nature of physics knowledge through puzzling situations with philosophical undertones.
+2. **In-class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Integrate reflection on learning tightly with the physics content through in-class discussion.
+3. **Reflective assignments** (reflect): [Individual Reflection](../elements/individual-reflection.md). Support students in becoming aware of their own learning of physics.
+4. **Everyday contexts** (connect): [Integration](../elements/integration.md). Relate physics concepts to everyday, social, historical and environmental contexts to empower critical thinking.
+
 ## Related Designs
 - 
 

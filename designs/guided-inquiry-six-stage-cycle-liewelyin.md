@@ -43,6 +43,18 @@ The article implements guided inquiry as a six-stage inquiry cycle from Liewelyi
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the 12-meeting fifth-grade science course as Llewelyin's six-stage inquiry cycle, moving students from a statement to be investigated through brainstorming, hypothesis identification, planning and carrying out investigations, to drawing conclusions and exhibiting results, with the teacher facilitating as control fades
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inquisition** (launch): no wiki element named. Start from the statement to be investigated.
+2. **Acquisition** (brainstorm): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Brainstorm ideas around the statement to be investigated.
+3. **Supposition** (hypothesize): no wiki element named. Identify the statement to be tested.
+4. **Implementation** (investigate): [Experimentation](../elements/experimentation.md). Design and carry out a plan to test the statement.
+5. **Summation** (conclude): [Data Analysis](../elements/data-analysis.md). Collect evidence and draw conclusions from it.
+6. **Exhibition** (share): no wiki element named. Share and communicate results as a report product.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [Inquiry as teaching science as science is done, with facilitator-guided student investigation](inquiry-as-science-is-done-with-facilitation.md)

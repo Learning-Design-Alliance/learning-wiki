@@ -39,6 +39,12 @@ The intervention was a series of 14 classroom lessons integrating mathematics co
 ### Claims
 - [Music Math Lessons Posttest Achievement Advantage](../claims/music-math-lessons-posttest-achievement-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated lesson** (integrate): [Concrete Modeling](../elements/concrete-modeling.md). Attend weekly music-mathematics lessons in which graphic notation and instruments serve as physical manipulatives for math content.
+2. **Compose and design** (create): [Invention](../elements/invention.md). Compose their own music and design their own instruments as the basis for the mathematics they study.
+3. **Individualized problems** (practice): [Problem Scenario](../elements/problem-scenario.md). Solve mathematics problems that are individualized based on the compositions and instrument designs they produced.
+
 ## Related Designs
 
 - [Interdisciplinary Greek traditional dance intervention program (music and sociology topics)](interdisciplinary-greek-dance-program-element.md)

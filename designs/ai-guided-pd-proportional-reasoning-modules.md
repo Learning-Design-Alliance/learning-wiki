@@ -42,6 +42,17 @@ The AI-guided PD comprised ten asynchronous modules completed across one academi
 - [Ai Scaffold Fading Independent Justification](../claims/ai-scaffold-fading-independent-justification.md) [+M]
 - [Simulated Student Reasoning Pck Rehearsal](../claims/simulated-student-reasoning-pck-rehearsal.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): structuring the AI's role across the ten modules as a software tutor that gives adaptive prompting and real-time feedback while teachers do the mathematical reasoning themselves, with progressive scaffold fading as competence grows
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Solve proportional reasoning tasks** (practice): [Guided Practice](../elements/guided-practice.md). Solves rate and proportional reasoning tasks while the software tutor gives adaptive prompting and real-time feedback that progressively fades as competence grows.
+2. **Generate multiple strategies** (create): [Invention](../elements/invention.md). Generates multiple strategies for tasks within cycles of creative challenge.
+3. **Pose problems** (generate): [Question Formulation](../elements/question-formulation.md). Poses own problems centered on rate and proportional reasoning.
+4. **Interpret simulated student thinking** (interpret): [Simulation](../elements/simulation.md). Interprets the AI's simulated student reasoning to build pedagogical content knowledge.
+5. **Reflect on instruction** (reflect): no wiki element named. Reflects on instruction, closing each cycle of creative challenge and reflection with the AI's supportive nonjudgmental tone.
+
 ## Related Designs
 
 - [Social capital elements as design levers for online teacher professional development](social-capital-elements-online-pd-framework.md)

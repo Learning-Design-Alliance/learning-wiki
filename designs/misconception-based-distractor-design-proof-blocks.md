@@ -39,6 +39,11 @@ The article enumerates the misconception categories its distractors embody: conf
 ### Claims
 - Proof Blocks Distractor Learning Activity [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assemble the proof** (practice): no wiki element named. Build a proof by induction from blocks whose distractor lines embody documented misconceptions.
+2. **Misconception feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Selecting a distractor triggers targeted feedback explaining the misconception it embodies.
+
 ## Related Designs
 - 
 

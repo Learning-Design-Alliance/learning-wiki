@@ -42,6 +42,13 @@ A 28-hour, seven-session doctor-patient communication course in the second year 
 ### Claims
 - [Communication Course Self Assessed Gains All Objectives](../claims/communication-course-self-assessed-gains-all-objectives.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group sessions** (instruct): no wiki element named. Learn basic skills in taking patient histories, disclosing diagnoses, and shared decision-making across seven sessions of ten students.
+2. **Role play with simulated patients** (practice): [Role-Playing](../elements/role-playing.md). Practise consultations through repeated role play within the group and with trained simulated patients.
+3. **Observed consultations** (assess): [Assess performance](../elements/assess-performance.md). Perform consultations that are observed and rated on OSCE-aligned observation sheets.
+4. **OSCE stations** (certify): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate the communication skills at two of the six OSCE stations.
+
 ## Related Designs
 - 
 

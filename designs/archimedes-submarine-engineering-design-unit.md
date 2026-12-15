@@ -51,6 +51,16 @@ A project-based unit in which grade 8 students act as mechanical engineers answe
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The unit launches students with an authentic public contract to build a stable submarine, then runs iterative design-build-test cycles against explicit criteria (stability under load, propulsion, load carrying) with blueprint approval and final scored trials, revising prototypes until they satisfy the challenge
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite instruction** (build foundations): no wiki element named. Pneumatics, hydraulics, and density are taught before students begin the project.
+2. **Contract launch** (frame challenge): [Mission-Based Learning](../elements/mission-based-learning.md). Students act as mechanical engineers answering a public contract to build a stable submarine that moves up, down, and forward while carrying a load.
+3. **Prototype design** (propose solutions): [Solution Development](../elements/solution-development.md). Students design their own submarine prototypes using fluid transfers and predominantly recycled or reclaimed materials.
+4. **Blueprint approval** (approve plans): no wiki element named. Students submit blueprints that must be approved before building begins.
+5. **Build-test cycles** (iterate testing): [Experimentation](../elements/experimentation.md). Students run iterative build-test cycles against explicit criteria for stability under load, propulsion, and load carrying, revising prototypes until they satisfy the challenge.
+6. **Final scored trials** (score performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Finished prototypes are judged in final scored trials.
+7. **Theory-linking report** (link theory): no wiki element named. Students write a report connecting the physics behind Archimedes principle and density to their device, worth half the project points.
+
 ## Related Designs
 - 
 

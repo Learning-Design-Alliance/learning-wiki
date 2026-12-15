@@ -42,6 +42,13 @@ The activity's core instruments: a non-contact infrared thermometer (Celsius sca
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tool training** (prepare): [Guided Practice](../elements/guided-practice.md). Train, under monitoring, on proper use of the infrared thermometer and the SciDAVis software.
+2. **Field measurement** (investigate): no wiki element named. Measure surface temperatures in the field with the non-contact infrared thermometer following a standard protocol.
+3. **Recording readings** (record): no wiki element named. Log the temperature measurements on printed spreadsheets.
+4. **Thermal mapping** (visualize): [Data Analysis](../elements/data-analysis.md). Organize the measurements into a matrix in SciDAVis and generate two-dimensional color-scale temperature maps.
+
 ## Related Designs
 - 
 

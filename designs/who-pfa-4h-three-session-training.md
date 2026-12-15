@@ -43,6 +43,14 @@ The article describes a Psychological First Aid training program developed from 
 - [Pfa Training Increases Community Nurse Knowledge](../claims/pfa-training-increases-community-nurse-knowledge.md) [+M]
 - [Pfa Training Improves Skills Not Retained](../claims/pfa-training-improves-skills-not-retained.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PFA foundations** (present): [Direct instruction](../elements/direct-instruction.md). Introduces PFA and the BEST model through lecture and video.
+2. **Action principles** (instruct): [Procedural Information](../elements/procedural-information.md). Teaches the Look, Listen, Link action principles.
+3. **Crisis simulation** (practice): [Simulation](../elements/simulation.md). Learners work through crisis event simulations.
+4. **Group discussion** (reflect): [Class Discussion](../elements/class-discussion.md). Learners discuss and reflect on the content in groups.
+5. **Earthquake role-play** (apply): [Role-Playing](../elements/role-playing.md). Learners enact a 30-minute earthquake helping scenario.
+
 ## Related Designs
 
 - [Four-area web-based simulation lesson structure: pre-learning, pre-briefing, simulation, debriefing](four-area-web-sim-pfa-lesson-structure.md)

@@ -43,6 +43,13 @@ The NRMN-SETH intervention arm adds developmental network mentoring to structure
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Networking webinars** (instructs): no wiki element named. Scholars participate in five one-hour webinars on developing and fostering mentoring-committee relationships.
+2. **Developer meetings** (coaches): [Provide guidance](../elements/provide-guidance.md). Scholars meet one-on-one with developers at least three times about their specific goals to strengthen their professional developmental network.
+3. **Shared repository** (tracks): no wiki element named. Scholars' activities, developmental goals, and aspirations are tracked in a shared repository over time.
+4. **Network surveys** (assesses): [Assess performance](../elements/assess-performance.md). Network growth is assessed with surveys given before and after the intervention.
+
 ## Related Designs
 - Cvcrand Nested Cluster Randomization Element
 

@@ -40,6 +40,13 @@ The subject information environment (SIE) is the digital infrastructure the auth
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial test** (Diagnose entry): [Assess performance](../elements/assess-performance.md). Learners take an initial test that establishes requirements for discipline acquisition results.
+2. **Interactive digital course** (Deliver instruction): no wiki element named. Learners move through the interactive digital course with methodological support of academic classes and a communication component.
+3. **Independent work** (Practice independently): [Independent Study](../elements/independent-study.md). Learners work on reproductive, productive and creative assignments offered at various levels.
+4. **MOOC study guides** (Extend study): no wiki element named. Learners use MOOCs as interactive study guides on individual sections, with no compulsory result checking.
+
 ## Related Designs
 - 
 

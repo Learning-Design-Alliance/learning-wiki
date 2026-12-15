@@ -39,6 +39,12 @@ PUSD implemented universal mental health screeners starting in 2019/20, includin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Universal screening** (assess): no wiki element named. Students complete universal mental health screeners (SAEBRS and SDQ, plus staff ProQOL) to identify social, academic, and emotional behavior risk.
+2. **Monthly Kelvin pulse** (monitor): [Check In](../elements/check-in.md). Students and staff answer brief monthly real-time pulse questions that site administrators customize to their specific goals.
+3. **Data-informed support** (support): no wiki element named. Integrated screening and pulse data guide site administrators' data-informed support for student and staff well-being.
+
 ## Related Designs
 
 - [Universal mental health screening systems in Cal-Well districts](cal-well-universal-mental-health-screening.md)

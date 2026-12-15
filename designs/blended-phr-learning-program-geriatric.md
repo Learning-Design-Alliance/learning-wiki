@@ -47,6 +47,20 @@ The PHR program is the intervention evaluated in this study: "a blended teaching
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): The design's core structure is a course-level blend that assigns lectures, group work, case studies, simulation seminars and clinical practice to face-to-face time while moving reflective writing, discussion groups and the professional portfolio online under Picciano's blending-with-purpose model
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (instruct): no wiki element named. Receive face-to-face lectures on geriatric nursing as part of the blended program.
+2. **Group work** (collaborate): no wiki element named. Work through geriatric nursing content together in face-to-face groups.
+3. **Geriatric case studies** (analyze): [Case Study](../elements/case-study.md). Analyze geriatric cases to apply concepts to clinical situations.
+4. **Clinical practice** (perform): [Whole-task performance](../elements/whole-task-performance.md). Carry out authentic geriatric care over four months in medical-surgical wards.
+5. **Simulation seminars with debriefing** (rehearse): [Debrief](../elements/debrief.md). Lead simulation seminars and examine the experience in structured debriefing.
+6. **Reflective writing reports** (reflect): [Reflection](../elements/reflection.md). Write reflective reports analyzing experiences from geriatric clinical practice.
+7. **Online discussion groups** (discuss): [Class Discussion](../elements/class-discussion.md). Analyze and reflect on content with peers in online discussion groups.
+8. **Professional portfolio** (document): no wiki element named. Compile a professional portfolio online across the program.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Nurse educators should implement holistic reflective learning with a blended face-to-face and online modality during geriatric clinical education](implement-holistic-reflective-learning-geriatric-clinical-education.md)

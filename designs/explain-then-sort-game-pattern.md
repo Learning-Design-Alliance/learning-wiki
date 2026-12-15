@@ -40,6 +40,13 @@ The module's first activity explains the procedure through a succession of scene
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scene-based explanation** (explain): [Procedural Information](../elements/procedural-information.md). Walks the child through the inhalation procedure via a succession of scenes, each describing one step.
+2. **Step-sorting game** (practice): [Learning Mechanic](../elements/learning-mechanic.md). Has the child assign the correct figure to each number for the four steps shown in the wrong order.
+3. **Robot feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Gives the child per-step feedback from the robot, inviting a retry after a mistake.
+4. **Score** (assess): [Assess performance](../elements/assess-performance.md). Ends the game with a score shown to the child.
+
 ## Related Designs
 - 
 

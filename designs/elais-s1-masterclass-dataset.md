@@ -40,6 +40,11 @@ The masterclass uses data from a real research project, partly carried out withi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First source discovery** (calibrate): no wiki element named. Participants start on the first source, whose flux was previously measured by the researchers, and discover it by clicking on the image of the source.
+2. **Measure the sources** (analyze): [Data Analysis](../elements/data-analysis.md). Students work directly on the real research sources through simplified procedures, measuring flux, distance, redshift, luminosity and number of stars.
+
 ## Related Designs
 - 
 

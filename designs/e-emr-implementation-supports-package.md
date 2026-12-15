@@ -41,6 +41,13 @@ Beyond the core relationship practices, E-EMR includes a set of implementation s
 ### Claims
 - E Emr Equity Explicit Relationship Framework [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial training** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a six-hour training covering STR rationale, implicit-bias science, and equitable implementation.
+2. **Playbook** (guide): [Procedural Information](../elements/procedural-information.md). Draw on the playbook's implementation scripts when enacting the relationship practices.
+3. **Monthly PLC** (reflect): [Team-Based Inquiry](../elements/team-based-inquiry.md). Meet monthly in small groups to review progress, identify students in Establish or Restore phases, reflect on equity, and set student-specific goals.
+4. **Weekly equity-tip emails** (sustain): [Provide guidance](../elements/provide-guidance.md). Receive weekly email prompts with an equity tip tied to the experiences of students of color.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,19 @@ The article describes a four-step Physics PBL sequence used in both the inverted
 ### Claims
 - 
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): the design's whole sequence runs the PBL cycle in its setting: a real-life problem is presented first, students work it in small groups with facilitator guidance, present their solutions, and reflect on what they learned, as the end-of-module assessment
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real-life problem** (launch): [Problem Presentation](../elements/problem-presentation.md). A facilitator introduces and explains a real-life problem scenario to the students.
+2. **Group problem-solving** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students understand and solve the problem in groups using an adaptation of the seven Maastricht steps.
+3. **Findings presentation** (present): no wiki element named. Groups present and discuss their findings with the class in a 10 to 15 minute presentation.
+4. **Facilitated reflection** (reflect): no wiki element named. Students reflect with facilitators on what they gained from the problem cycle.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - Problem Based Learning

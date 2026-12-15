@@ -39,6 +39,18 @@ The adaptive learning system observes learner engagement quality through keyword
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Session-start note** (guide): [Provide guidance](../elements/provide-guidance.md). Receives a teaching note injected into Claude's context at session start, based on the learner's productive/unproductive ratio.
+2. **Module work** (practice): no wiki element named. Works through cc-self-train curriculum modules for the agentic AI coding tool, exchanging messages with Claude under active support.
+3. **Engagement scoring** (assess): [Assess performance](../elements/assess-performance.md). Has every message silently classified into six engagement categories with quality scores from 1 to 5, accumulated in a local learner profile.
+4. **Mid-module scaffolding shift** (scaffold): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Triggers a scaffolding change mid-module when sequential patterns in the engagement data warrant it, on the fast clock.
+5. **Module-boundary level change** (adjust): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Moves to the next module with the Effective Level silently adjusted and the persona schedule reset from aggregate statistics, on the slow clock.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 
 - [Closed-loop three-layer interpretable ITS architecture linking multimodal scoring, expressive diagnostics, and conversational coaching](closed-loop-three-layer-interpretable-its-architecture.md)

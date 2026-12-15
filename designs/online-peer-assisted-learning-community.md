@@ -46,6 +46,16 @@ A reusable lesson- and course-level design in which an online learning community
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutor matching** (match): no wiki element named. Learners' learning problems and needs are identified and they are matched with peer tutors or assistants of appropriate ability.
+2. **Enter community** (connect): [Communication Channels](../elements/communication-channels.md). Learners join the online community and interact through BBS, blog, messaging, and email, supported by personal knowledge management tools.
+3. **Rotating roles** (teach & learn): [Peer Teaching](../elements/peer-teaching.md). Learners alternate between acting as instructor/assistant and being the learner needing help under a peer tutor of intermediate ability.
+4. **Interest groups** (collaborate informally): no wiki element named. Learners form spontaneous interest-based groups that receive guidance and management to advance healthily.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Examples
 -
 

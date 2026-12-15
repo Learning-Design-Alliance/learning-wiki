@@ -41,6 +41,13 @@ The article presents a content-based recommender built on a vector-space knowled
 - [Bonus Exercise Tailoring No Perception Difference](../claims/bonus-exercise-tailoring-no-perception-difference.md) [~M]
 - [Unsupervised hierarchical clustering of knowledge vectors recovers expert bundle structure without bundle labels](../claims/clustering-recovers-expert-bundles.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Automated grading and testing** (assesses): [Assess performance](../elements/assess-performance.md). Captures how well the learner understood each topic from automated grading and testing data instead of self evaluation.
+2. **Vector-space knowledge profile** (models knowledge): no wiki element named. Scores each taught topic between 0 (not understood) and 1 (fully understood) in the learner's profile.
+3. **Bonus-exercise recommendation** (recommends): [Adaptive Learning](../elements/adaptive-learning.md). Filters out too-difficult or not-yet-encountered exercises and ranks candidates by potential benefit to topic scores.
+4. **Tailored bonus practice** (practices): [Practice](../elements/practice.md). Works the recommended bonus exercises to address individual topic weaknesses.
+
 ## Related Designs
 
 - [Interactive research-oriented teaching package for \"Atomistic Materials Modeling\": group worksheets, computer exercises and a voluntary research-proposal sketch with bonus points](element-interactive-research-oriented-package-atomistic-modeling.md)

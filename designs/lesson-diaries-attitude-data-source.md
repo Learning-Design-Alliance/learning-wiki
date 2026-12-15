@@ -40,6 +40,16 @@ Lesson diaries are the instrument this study uses to capture fourth-grade studen
 ### Claims
 - [Positive Attitudes Cooperative Learning Increased Progressively](../claims/positive-attitudes-cooperative-learning-increased-progressively.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cooperative learning intervention** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Fourth-graders take part in the cooperative learning intervention whose strategies the lesson diaries are meant to reflect on.
+2. **Keep lesson diaries** (record): [Journaling](../elements/journaling.md). Students keep diaries throughout the intervention, writing down what they think about the cooperative learning strategies as their attitudes evolve.
+3. **Verify diary findings** (verify): no wiki element named. The diary findings are checked for accuracy against a teacher interview before being treated as evidence of attitude change.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+- [Journaling](../principles/journaling.md)
+
 ## Related Designs
 - 
 

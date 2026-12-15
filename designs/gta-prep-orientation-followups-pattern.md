@@ -48,6 +48,16 @@ A one-semester course for first-year PhD GTAs, taught every Fall since 2013, who
 - [First-time GTAs who completed the preparation course receive higher student evaluation ratings than unprepared GTAs, significant in nine of twelve categories](../claims/prep-course-higher-student-evaluations.md) [+M]
 - [GTAs consistently rate the Orientation as useful and valuable and prefer its interactive activities over lecturing](../claims/gtas-rate-orientation-useful-interactive.md) [+M]
 
+## Patterns Used
+- [Professional Development](../patterns/professional-development.md): the Orientation models and rehearses teaching practices through microteaching and lab simulation before GTAs enact them with their own students, and the spaced Follow-Up meetings using classroom observations as discussion examples provide feedback coaching cycles across the teaching term
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation workshops** (prepare): [In-Class Activities](../elements/in-class-activities.md). Attend interactive workshops on learner-centered teaching before their teaching duties begin.
+2. **Microteaching and lab simulation** (practice): [Practice](../elements/practice.md). Rehearse teaching through Microteaching and Lab Simulation practice.
+3. **Semester teaching** (apply): no wiki element named. Take on their teaching duties during the semester.
+4. **Follow-Up meetings** (reflect): [Class Discussion](../elements/class-discussion.md). Meet every two to three weeks to discuss their teaching, using classroom observations as examples.
+
 ## Related Designs
 - 
 

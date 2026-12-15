@@ -47,6 +47,14 @@ A novel interaction protocol for studying human-LLM foraging: six editable promp
 - [Exploration prompt frequency is positively correlated with keyword topic diversity in structured human-LLM content generation](../claims/exploration-prompts-correlate-keyword-diversity.md) [+W]
 - [Cooperativity positively correlates with GPT keyword use in younger, less-experienced participants (Group 1)](../claims/cooperativity-gpt-keywords-group1.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interest gathering** (ground): no wiki element named. Participants report their interests before the course, which become the prompt templates and keyword cards.
+2. **Setup** (prepare): no wiki element named. Set up the editable Exploration/Exploitation templates and the shared pool of categorized keyword cards.
+3. **Introduction** (orient): [Provide guidance](../elements/provide-guidance.md). Introduce the templates that standardize the interaction and guide participants without prior prompting experience.
+4. **Execution** (create): no wiki element named. Craft prompts by combining Exploration or Exploitation templates with guide- or GPT-sourced keywords in facilitated ChatGPT sessions.
+5. **Conclusion** (analyze): no wiki element named. Close the mediated session so the foraging behavior it structured can be systematically analyzed.
+
 ## Related Designs
 
 - [Reusable structured prompt template built up across lesson sections](reusable-prompt-template-for-llm-code-generation.md)

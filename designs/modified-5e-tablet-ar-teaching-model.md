@@ -44,6 +44,13 @@ The study's teaching method was "based on a slightly modified version (so as tab
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): running the session sequence as the 5E cycle adapted to tablets — engagement/exploration after a short teacher introduction, app-based exploration and study of the material, application to everyday situations via worksheets (Elaborate), and evaluation through app exercises — with paired students and a facilitating teacher
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage and explore** (engage): no wiki element named. Students get a short teacher introduction and take part in engagement and exploration activities with the teacher facilitating.
+2. **App exploration and study** (explore): no wiki element named. Pairs use the AR application to explore and study the material at their own pace.
+3. **Apply to everyday situations** (apply): [Application](../elements/application.md). Students apply the new knowledge to everyday situations using worksheets.
+4. **Evaluate via app exercises** (evaluate): no wiki element named. Students complete exercises in the application as the evaluation of their learning.
+
 ## Related Designs
 - 
 

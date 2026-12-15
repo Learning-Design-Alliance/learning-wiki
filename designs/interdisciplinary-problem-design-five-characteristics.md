@@ -40,6 +40,13 @@ The lesson-level design pattern the authors used for the AI and Blockchain activ
 ### Claims
 - [Chatgpt Study Topic Main Effect Engagement](../claims/chatgpt-study-topic-main-effect-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Take up an authentic real-world AI or Blockchain scenario that should not be easily solved by ChatGPT or other AI tools.
+2. **Multidisciplinary teamwork** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in mixed-discipline groups of five to six, with each member contributing from their own discipline.
+3. **Scaffolded steps** (guide): [Guided Inquiry](../elements/guided-inquiry.md). Work through the group task in smaller steps, answering scaffolding questions along the way.
+4. **Explain or design** (construct): [Argument Construction](../elements/argument-construction.md). Produce authentic cognitive advancements such as explaining or designing, building arguments and analyzing cases.
+
 ## Related Designs
 - 
 

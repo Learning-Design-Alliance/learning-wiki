@@ -44,6 +44,15 @@ The oscillator project is the course element the article analyzes, 'included in 
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students commit to their own computational model of an oscillator, then repeatedly juxtapose it with experimental measurements of the physical oscillator's motion and refine both model and experiment in light of the comparison
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Make physical oscillator** (build): [Concrete Modeling](../elements/concrete-modeling.md). Students make physical oscillators from the provided materials.
+2. **Share prototypes** (share): no wiki element named. Groups share their oscillator prototypes with peers.
+3. **Characterize motion experimentally** (measure): [Data Analysis](../elements/data-analysis.md). Teams characterize the oscillator's motion experimentally, e.g. with Tracker.
+4. **Build computational model** (model): [Generative Processing](../elements/generative-processing.md). Each group builds a computational model of one oscillator.
+5. **Compare and refine** (iterate): [Model Revision](../elements/model-revision.md). Students repeatedly juxtapose the computational model with experimental measurements and refine both model and experiment.
+6. **Submit project artifacts** (submit): [Submission](../elements/submission.md). All groups submit executable Jupyter notebooks, documentation, reports and self-assessments.
+
 ## Related Designs
 - Computational Making Oscillator Project Structure
 

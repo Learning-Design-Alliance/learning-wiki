@@ -40,6 +40,14 @@ The intervention organized instruction as a non-linear, cyclical sequence of fiv
 ### Claims
 - [Metaconceptual Teaching Republic Conceptual Change](../claims/metaconceptual-teaching-republic-conceptual-change.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept analysis** (surface): no wiki element named. Learners analyze concepts and their features, with paired group and class discussion and journal writing.
+2. **Saying posters** (externalise): [Creating Visual Representations](../elements/creating-visual-representations.md). Groups extract hidden concepts from Atatürk's sayings into posters.
+3. **Concept mapping** (organise): [Concept Map](../elements/concept-map.md). Learners build concept maps around a law-making simulation.
+4. **Concept cartoons** (evaluate): [Cognitive Conflict](../elements/cognitive-conflict.md). Concept cartoons and cards provoke cognitive conflict and role-based discussion to evaluate conceptions.
+5. **Family interviews** (elicit): no wiki element named. Learners interview family members about the civic concepts.
+
 ## Related Designs
 - 
 

@@ -37,6 +37,11 @@ The investigators developed and standardized a Computer Assisted Instruction pac
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial-mode CAI lesson** (instruct): no wiki element named. Learn Active and Passive Voice by working through the individualized self-instructional Flash tutorial at their own pace.
+2. **Achievement test** (assess): [Assess performance](../elements/assess-performance.md). Take the 50-item test converting sentences between active and passive voice.
+
 ## Related Designs
 
 - [Flash-based instructional software program for teaching English grammar items](flash-instructional-software-english-grammar.md)

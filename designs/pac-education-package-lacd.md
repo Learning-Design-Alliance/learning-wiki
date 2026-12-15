@@ -40,6 +40,13 @@ An accessible online education package hosted on the Moorfields learning portal,
 - [Education Package Improves Lacd Agreement](../claims/education-package-improves-lacd-agreement.md) [+M]
 - [Education Package Specificity Up Sensitivity Down](../claims/education-package-specificity-up-sensitivity-down.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch recorded lecture** (instruct): no wiki element named. Watches the 1.5-h recorded lecture covering glaucoma classification, PACG mechanisms and risk factors, case-finding tests, LACD interpretation and application, management, and referral guidelines.
+2. **Answer embedded MCQs** (assess): [Assess performance](../elements/assess-performance.md). Answers the multiple-choice questions embedded in the recorded lecture.
+3. **Follow publication links** (extend): no wiki element named. Follows links to relevant publications accompanying the lecture topics.
+4. **Tracked completion** (track): no wiki element named. Completes the package on the learning portal, with completion recorded electronically.
+
 ## Related Designs
 - 
 

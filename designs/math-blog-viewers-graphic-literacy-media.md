@@ -40,6 +40,11 @@ The article illustrates its literacy media with a website display of a mathemati
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View the literacy media** (present media): no wiki element named. Learners are shown a website display of a mathematics blog's viewership per days, weeks, and months.
+2. **Interpret the graphic** (interpret data): [Data Analysis](../elements/data-analysis.md). Learners interpret the histogram and summary figures to extract quantitative information, such as the biggest viewership leap on January 18th 2012.
+
 ## Related Designs
 
 - [CPS-ALM: Collaborative Problem Solving assisted by literacy media, structured in five collaborative learning stages](cps-alm-collaborative-problem-solving-literacy-media-model.md)

@@ -41,6 +41,17 @@ SAPERE's P4C session follows ten named stages: getting set, presentation of stim
 ### Claims
 - Sapere P4C Programme Element [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Getting set** (prepare): no wiki element named. Pupils and teacher take their places in the circle under the classroom protocol.
+2. **Presentation of stimulus** (present): [Discussion Prompt](../elements/discussion-prompt.md). The teacher presents the stimulus that the enquiry will think about.
+3. **Thinking time** (reflect): no wiki element named. Pupils think privately about the stimulus before any talk begins.
+4. **Question making, airing, choosing** (generate questions): [Question Formulation](../elements/question-formulation.md). Pupils make questions, air them, and vote to choose the dialogue question.
+5. **First thoughts** (elicit ideas): no wiki element named. Pupils voice their first responses to the chosen question.
+6. **Building** (dialogue): [Justification & Argumentation](../elements/justification-argumentation.md). Pupils build the enquiry together by giving opinions backed by reasons while the teacher models fallibilism.
+7. **Last thoughts** (revisit): no wiki element named. Pupils give their final thoughts on the question after the dialogue.
+8. **Review** (review): no wiki element named. The group reviews the session and how the enquiry went.
+
 ## Related Designs
 - 
 

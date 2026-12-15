@@ -41,6 +41,13 @@ The article describes a modular training algorithm in which trainees attached to
 - [Thirty Percent Trainee Involvement Emergency Biliary](../claims/thirty-percent-trainee-involvement-emergency-biliary.md) [+M]
 - [Trainee Complication Rates Comparable](../claims/trainee-complication-rates-comparable.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stepwise components** (component practice): [Part-task practice](../elements/part-task-practice.md). The trainee works through the five components in stepwise order, from access and pneumoperitoneum through cholangiography.
+2. **Competence gate** (verify mastery): [Mastery Progression](../elements/mastery-progression.md). The trainee must demonstrate competence in each individual component before complete cases.
+3. **Supervised complete cases** (integrate skills): [Whole-task performance](../elements/whole-task-performance.md). The trainee performs complete cases with the consultant scrubbed alongside for assessment, feedback, and direct observership.
+4. **Senior CBDE progression** (extend complexity): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). The senior trainee progresses to transcystic or choledochotomy common bile duct exploration.
+
 ## Related Designs
 - 
 

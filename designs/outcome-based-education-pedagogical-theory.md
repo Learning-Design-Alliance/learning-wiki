@@ -41,6 +41,12 @@ Outcome-based education (OBE) is, as the article defines it, a "pedagogical theo
 - Obe Higher Cins Competency [+M]
 - [Obe Higher Course Experience](../claims/obe-higher-course-experience.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Outcomes communicated** (orient): [State objectives](../elements/state-objectives.md). Students begin the course with its goals or outcomes clearly communicated to them.
+2. **Outcome-guided training** (instruct): no wiki element named. Training objectives and delivery strategies follow from the outcomes rather than faculty disseminating information to passive learners.
+3. **Outcome assessment** (assess): [Assess performance](../elements/assess-performance.md). Assessment methods measure whether students attained the outcomes that guided the course.
+
 ## Related Designs
 - 
 

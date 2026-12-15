@@ -40,6 +40,12 @@ The article frames contrasting examples—comparing fictitious students' correct
 ### Claims
 - [No Condition Differences Ct Practice Formats](../claims/no-condition-differences-ct-practice-formats.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit CT instruction** (instruct): [Provide guidance](../elements/provide-guidance.md). Receive elaborate critical-thinking instruction before practice.
+2. **Contrasting examples** (contrast): [Comparing Cases](../elements/comparing-cases.md). Compare correct and erroneous solutions presented side by side to focus on key information.
+3. **Indicate the error** (identify): [Erroneous Examples](../elements/erroneous-examples.md). Indicate the erroneous solution and step.
+
 ## Related Designs
 - 
 

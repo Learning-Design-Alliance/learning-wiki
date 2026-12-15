@@ -38,6 +38,16 @@ An internet-based instructional arrangement in which theoretical subjects were t
 
 ### Claims
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing each nursing skill as theory pre-learning via digital libraries and virtual animations, video/animation demonstration of the procedure, then hands-on lab practice with instructor feedback on skill difficulties
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory via digital media** (teach theory): [Multimedia Instruction](../elements/multimedia-instruction.md). Theoretical subjects are taught using digital systems (digital libraries) and virtual animations.
+2. **Procedures via video** (demonstrate procedures): [Demonstration](../elements/demonstration.md). Practical procedures are taught with video systems and virtual animations.
+3. **Lab practice** (practice skills): [Guided Practice](../elements/guided-practice.md). Learners practice in the lab while the instructor analyzes skill difficulties.
+4. **Final exam and OSCE** (assess learning): [Summative Assessment](../elements/summative-assessment.md). Learners complete the final theoretical exam and OSCE.
+
 ## Related Designs
 - 
 

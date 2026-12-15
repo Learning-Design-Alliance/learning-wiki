@@ -44,6 +44,15 @@ The study's learning material is an expository illustrated text on mitosis distr
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): presenting the mitosis explanation as complementary text and picture on each of 11 pages, with placement (text left, picture right), segmentation and enforced pacing (≥50 s per page) so learners process both channels to build one mental model
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided study of Part 1** (Guided input): [Modeling](../elements/modeling.md). Studies four illustrated pages on cell structures, chromosomes and DNA while EMME videos model how to process the complementary text and pictures.
+2. **Independent study of Part 2** (Independent input): [Multimedia Learning](../elements/multimedia-learning.md). Works through seven pages on the phases of mitosis, each page held for at least 50 seconds with no going back.
+3. **Posttest** (Assessment): [Assess performance](../elements/assess-performance.md). Takes a posttest measuring understanding of the mitosis phases learned from Part 2.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - [Emme Eye Movement Modeling Examples](emme-eye-movement-modeling-examples.md)
 

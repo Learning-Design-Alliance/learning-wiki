@@ -43,6 +43,14 @@ The experiment uses an inexpensive β-type Stirling Engine (purchased for £30 e
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the apparatus** (prepare): no wiki element named. Mount the engine on boiling water and attach thermocouples, light gate, and oscilloscope.
+2. **Start the engine** (activate): no wiki element named. Get the wheel turning, giving it a push when static inertia holds it still.
+3. **Watch the cycle** (observe): no wiki element named. Track the displacer and work pistons through the transparent chamber as the engine cycles.
+4. **Measure with instruments** (measure): no wiki element named. Capture the temperature difference across the chamber, wheel rotation, and rotational frequency.
+5. **Analyze for efficiency** (analyze): [Data Analysis](../elements/data-analysis.md). Work from the measured parameters to determine the engine's mechanical efficiency.
+
 ## Related Designs
 - 
 

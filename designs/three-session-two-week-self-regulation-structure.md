@@ -42,6 +42,15 @@ Each dietary behavior module follows a reusable session structure: "Each module 
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): its three sessions run the pattern's plan–monitor–act arc adapted to dietary change: session 1 sets goals and implementation intentions (plan), session 2 evaluates goal achievement and forms coping plans (monitor/act), and session 3 supports monitoring and long-term maintenance (act)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-action session** (plan): no wiki element named. Builds knowledge, tailored feedback, attitude and self-efficacy, then sets goals and implementation intentions.
+2. **Goal-review session** (monitor and adapt): [Self-Assessment](../elements/self-assessment.md). Evaluates goal achievement, formulates coping plans and allows goal adaptation.
+3. **Maintenance session** (sustain): [Self-Monitoring](../elements/self-monitoring.md). Supports long-term maintenance of dietary change through monitoring, coping plans and maintenance instructions.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

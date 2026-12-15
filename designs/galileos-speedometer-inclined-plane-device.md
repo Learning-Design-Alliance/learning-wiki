@@ -42,6 +42,13 @@ An inclined plane with a horizontal extension, copied from Galileo's folio 163v 
 ### Claims
 - Speedometer Instantaneous Speed Linear In Time [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Roll down the incline** (accelerate): no wiki element named. Release the sphere so it accelerates down the incline ab.
+2. **Coast on the horizontal** (uniform motion): no wiki element named. Let it pass the curved junction and move uniformly along the horizontal sector bc.
+3. **Time the crossing** (measure): no wiki element named. Measure the time T it takes to cross distance D, using Tracker, photogates, or bells.
+4. **Compute the speed** (compute): [Data Analysis](../elements/data-analysis.md). Divide D by T to get the instantaneous speed at the ramp's end.
+
 ## Related Designs
 - 
 

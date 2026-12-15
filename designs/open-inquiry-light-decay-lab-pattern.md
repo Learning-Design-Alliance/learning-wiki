@@ -44,6 +44,17 @@ This lesson-level pattern asks students to study light decay curves for sources 
 - Ring Source Illuminance Model Fit Two R [+M]
 - [Simultaneous use of a smartphone's ambient-light and orientation sensors verifies Malus's law in a way that is very accessible for students](../claims/cl-001-malus-law-smartphone-dual-sensors.md) [+W]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): students propose a theoretical model of illuminance decay, measure light-decay curves with accessible smartphone setups, and compare measured curves against the model to locate its validity range
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model proposal** (propose): [Invention](../elements/invention.md). Students propose a theoretical model of illuminance decay to explain the experimental results for sources with different geometries.
+2. **Setup design** (design): no wiki element named. Students design a simple experimental setup built from homemade materials at home or in the laboratory.
+3. **Curve measurement** (measure): [Experimentation](../elements/experimentation.md). Students measure light-decay curves for the different source geometries using accessible smartphone light sensors.
+4. **Model–data comparison** (compare): [Data Analysis](../elements/data-analysis.md). Students compare the measured curves against the proposed model to identify where it matches and where it breaks down.
+5. **Validity-range discussion** (discuss): no wiki element named. Students discuss the limits of validity, refining the model's scope based on the measured evidence.
+
 ## Related Designs
 
 - [Transparency-first design pattern: exploratory device-familiarization exercise with visualization before data collection](transparency-first-device-familiarization.md)

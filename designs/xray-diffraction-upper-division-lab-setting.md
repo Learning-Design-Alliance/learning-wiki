@@ -39,6 +39,12 @@ The setting is an upper division laboratory course at a US university where stud
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Apparatus orientation** (Orient): [Experimentation](../elements/experimentation.md). Work out how to operate the X-ray apparatus with different crystals.
+2. **Data collection** (Investigate): no wiki element named. Collect diffraction data across lab meetings to determine crystal structures.
+3. **Lab report** (Assess): no wiki element named. Produce an individual lab report on the experiment.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ The graduation coaching logic model is a case-management-based intervention adap
 ### Claims
 - Longitudinal Classification Validity [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **At-risk identification** (identify): no wiki element named. Data-driven classification dashboards proactively flag at-risk 9th-graders for the coaching caseload.
+2. **Individualized development plan** (plan): no wiki element named. The coach and student set up an educational development plan tailored to that student.
+3. **Weekly coaching meetings** (support): [Coaching](../elements/coaching.md). The coach meets weekly with the student to co-construct viewpoints linking their personal and educational worlds.
+4. **Wraparound supports** (connect): no wiki element named. The coach arranges tutoring and liaises between school and home for the student.
+5. **Data-driven progress monitoring** (monitor): [Formative Assessment](../elements/formative-assessment.md). The coach tracks academic progress at least weekly via real-time gradebook data and adjusts the plan accordingly.
+6. **Caseload review** (exit): no wiki element named. Students not responding to coaching within a reasonable period may be removed from the caseload.
+
 ## Related Designs
 - 
 

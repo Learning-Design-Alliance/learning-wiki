@@ -39,6 +39,15 @@ The article describes the emporium method as combining several instructional com
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online module work** (practice): no wiki element named. Work through online modules at computer workstations during three weekly hours, with immediate feedback from instructors.
+2. **GTA workbook hour** (guided practice): [Guided Practice](../elements/guided-practice.md). Lead problem-solving on workbook practice problems while the GTA facilitates.
+3. **Peer tutoring** (collaborate): [Peer Teaching](../elements/peer-teaching.md). Work together in peer tutoring, building a community of learners.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

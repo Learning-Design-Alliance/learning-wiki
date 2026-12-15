@@ -41,6 +41,13 @@ A metaverse teaching environment for emergency medicine built from consumer and 
 ### Claims
 - [Metaverse Osce Outperforms Traditional Simulation](../claims/metaverse-osce-outperforms-traditional-simulation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Suit up in VR** (Immerse): no wiki element named. Put on the PICO4 all-in-one headset and adjust position, perspective and distance with a controller.
+2. **Follow the mirrored instructor** (Guide): [Provide guidance](../elements/provide-guidance.md). Follow the instructor's guidance on operational steps while the session is mirrored.
+3. **Watch panoramic procedures** (Observe): [Demonstration](../elements/demonstration.md). View 360° panoramic recordings of emergency procedures such as intubation and resuscitation.
+4. **Operate the virtual bronchoscope** (Practice): [Simulation](../elements/simulation.md). Perform the Unity-built virtual bronchoscopy operation to rehearse airway and lung-segment skills.
+
 ## Related Designs
 - 
 

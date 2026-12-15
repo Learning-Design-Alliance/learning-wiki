@@ -40,6 +40,14 @@ The study evaluated two manualized small-group Tier 2 reading interventions for 
 - [Large Reading Gains Both Phonic Interventions Cluster Rct](../claims/large-reading-gains-both-phonic-interventions-cluster-rct.md) [+M]
 - [No Condition Differences Sfv Versus Morphology](../claims/no-condition-differences-sfv-versus-morphology.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phonological awareness** (builds sound foundations): no wiki element named. Practices the sound-level subskill that underpins word reading before letter-level work.
+2. **Explicit GPC teaching** (teaches letter-sound links): [Direct instruction](../elements/direct-instruction.md). Explicitly teaches the 45 grapheme-phoneme correspondences covered in each condition.
+3. **Irregular-word strategy** (tackles irregular words): no wiki element named. Teaches the condition-specific strategy (set-for-variability or morphology) for reading the 49 irregular words.
+4. **Shared book reading** (applies skills in texts): no wiki element named. Reads children's books together so newly taught GPCs and irregular words are met in real text.
+5. **Game-like review lessons** (reviews and consolidates): no wiki element named. Revisits previously taught GPCs and irregular words through game-like review lessons.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,20 @@ This pattern structures a PBL unit around ChatGPT 4.0 as a learning aid. Student
 - [Pbl Chatgpt Higher Post Course Theory Exam Than Traditional](../claims/pbl-chatgpt-higher-post-course-theory-exam-than-traditional.md) [+M]
 - [Pbl Chatgpt Higher Mini Cex Overall Clinical Competence](../claims/pbl-chatgpt-higher-mini-cex-overall-clinical-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **ChatGPT training** (prepare): [Provide guidance](../elements/provide-guidance.md). Students are familiarized with ChatGPT use before class.
+2. **ChatGPT mastery check** (assess): [Assess performance](../elements/assess-performance.md). Students are tested on their mastery of ChatGPT before class.
+3. **Pre-class case exploration** (explore): [Case-Based Learning](../elements/case-based-learning.md). Students use ChatGPT pre-class to explore AI-generated renal tumor cases and open-ended questions.
+4. **Simulated patient interviews** (interview): [Role-Playing](../elements/role-playing.md). Students use the pre-class time to interview simulated patients.
+5. **In-class group reports** (discuss): [Class Discussion](../elements/class-discussion.md). In class, groups report on the AI-generated problems.
+6. **Bedside skills practice** (practice): no wiki element named. Students practice history taking and physical examination at the bedside.
+7. **Instructor AI review** (review): [Provide Feedback](../elements/provide-feedback.md). Throughout, the instructor critically reviews ChatGPT content and gives instant, personalized feedback to ensure accuracy.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 - 
 

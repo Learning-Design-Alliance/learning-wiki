@@ -39,6 +39,13 @@ This instructional pattern sequences four modes of engagement around one scienti
 ### Claims
 - [Guided Inquiry Computational Model Overcomes Amplitude Misconception](../claims/guided-inquiry-computational-model-overcomes-amplitude-misconception.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physical demonstration** (shows phenomenon): [Demonstration](../elements/demonstration.md). Opens the sequence with a physical demonstration of the target phenomenon.
+2. **Guided-inquiry worksheet** (guides inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Works learners through a guided-inquiry worksheet on the concept.
+3. **Computational-model manipulation** (manipulates model): [Simulation](../elements/simulation.md). Has learners compare and manipulate a computational model of the phenomenon.
+4. **Group discussion** (resolves misconceptions): [Peer Discussion](../elements/peer-discussion.md). Holds full-class discussion so peers resolve residual misconceptions the model alone did not.
+
 ## Related Designs
 
 - [Custom-built online waves module with simulations integrated with a chatbot](waves-module-simulations-integrated-chatbot.md)

@@ -41,6 +41,17 @@ PT SOC is an elective enrolling approximately 35 third- and fourth-year students
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Partner placement** (apply): no wiki element named. Complete a minimum of 20 hours of work placement with a harm-reduction or mental health community organization outside class time.
+2. **Partner-led team activities** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Work mainly in teams on partner organization-led activities such as community outreach, knowledge translation resources, and community-led research.
+3. **Drug policy content and debates** (engage): no wiki element named. Engage with course content on drug policy and debates that complements the placement.
+4. **Community partner panel** (connect): no wiki element named. Hear from a panel of community partner organizations.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Community-Based Learning](../principles/community-based-learning.md)
+
 ## Related Designs
 - 
 

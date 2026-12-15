@@ -40,6 +40,13 @@ A ~17.5-minute (1052-second) Coursera-hosted video that was students' first intr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch lecture video** (Instruct): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the ~17.5-minute video that teaches building a Python computational model of constant-velocity motion from Newton's 2nd law.
+2. **Download starter scripts** (Provision): no wiki element named. Click the link at the second interaction point to get the starter Python script files.
+3. **Practice building the model** (Practice): [Guided Practice](../elements/guided-practice.md). Create the constant-velocity model themselves in Python as they watch, working from the same observational data.
+4. **Answer embedded questions** (Check): [Formative Assessment](../elements/formative-assessment.md). Answer the conceptual questions about the Python code posed at the last three auto-pause interaction points.
+
 ## Related Designs
 - Video Timeline Six Categories
 

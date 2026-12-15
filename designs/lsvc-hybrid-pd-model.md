@@ -43,6 +43,13 @@ LSVC is a year-long hybrid teacher PD model that integrates Lesson Study and Vid
 - [Lsvc Pd Significant Growth Bilingual Practices](../claims/lsvc-pd-significant-growth-bilingual-practices.md) [+M]
 - [Lsvc Differential Growth By Career Stage](../claims/lsvc-differential-growth-by-career-stage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Whole-group workshop** (discuss): [Class Discussion](../elements/class-discussion.md). Teachers come together live across sites for full-group workshop sessions.
+2. **Individual self-study** (study): no wiki element named. Teachers work through self-study on their own between shared sessions.
+3. **Partner conversations** (converse): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Teachers hold semi-structured conversations with a partner about their practice.
+4. **Small-group reflective seminar** (reflect): no wiki element named. Teachers reflect together in small group seminars on their bilingual instruction.
+
 ## Related Designs
 - 
 

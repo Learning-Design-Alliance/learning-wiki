@@ -40,6 +40,14 @@ A step-by-step process for generating lecture content, shown in Figure 1. The mo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fine-tune** (customize model): no wiki element named. Fine-tune the model on custom reference material.
+2. **Topic outline prompt** (suggest topics): no wiki element named. Prompt the model with the course title, description and Unit Learning Outcomes to suggest subject outline topics.
+3. **Expert ULO mapping** (align topics): no wiki element named. An expert maps the suggested topics to the Unit Learning Outcomes.
+4. **Generate slides** (produce content): [Lectures](../elements/lectures.md). Generate sub-topics and slides for the mapped topics.
+5. **Refine until accepted** (refine output): [Review](../elements/review.md). Refine the slides and prompts iteratively until the expert accepts them.
+
 ## Related Designs
 - 
 

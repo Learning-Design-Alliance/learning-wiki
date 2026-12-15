@@ -39,6 +39,16 @@ The article's CBT curriculum for primary teachers on brain-based learning manage
 ### Claims
 - [Expert Evaluation Cbt Curriculum Highest Efficiency](../claims/expert-evaluation-cbt-curriculum-highest-efficiency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set objectives** (define goals): [Objective](../elements/objective.md). Sets the curriculum's objectives and learning objectives.
+2. **Specify contents** (specify content): no wiki element named. Specifies the curriculum's contents.
+3. **Order contents** (sequence content): no wiki element named. Orders the contents and specifies duration.
+4. **Select experiences** (select experiences): no wiki element named. Selects the learning experiences for the course.
+5. **Order experiences** (order experiences): no wiki element named. Orders the selected experiences.
+6. **Hold training** (deliver training): no wiki element named. Holds the training for the primary school teachers.
+7. **Specify evaluation** (evaluate outcomes): [Assess performance](../elements/assess-performance.md). Specifies evaluation and evaluation methods for the course and test.
+
 ## Related Designs
 - 
 

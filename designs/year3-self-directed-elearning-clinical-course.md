@@ -42,6 +42,17 @@ A one-credit-hour e-learning course run for six months during the third-year cur
 - [E Learning Course Improved Osce Scores All Domains](../claims/e-learning-course-improved-osce-scores-all-domains.md) [+M]
 - [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](../claims/video-remediation-improves-osce-scores-self-efficacy.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepares): no wiki element named. A one-hour face-to-face session from the course director explains the course purpose and website.
+2. **Self-rating** (assesses): [Self-Assessment](../elements/self-assessment.md). Students rate their own OSCE performance across 14 areas on a 5-point scale.
+3. **Reflective paper** (reflects): [Individual Reflection](../elements/individual-reflection.md). Students write a reflective paper on their OSCE performance.
+4. **Clinical video analysis** (analyzes): no wiki element named. Students analyze patient encounters from the consortium's online clinical videos.
+5. **Topic reports** (reports): no wiki element named. Students write reports on at least six of over 40 clinical presentation topics.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 
 - [Blended 'Sports Multimedia Courseware Design' course (4 months, 36 credits, online self-learning plus offline group-learning)](sports-multimedia-courseware-design-blended-course.md)

@@ -47,6 +47,13 @@ The article's ECMO VR Nursing simulation program is a four-stage virtual reality
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each VR session as an orientation to the scenario before immersion, a real-time enactment of managing a virtual ARDS patient on veno-venous ECMO, and a scenario-based debriefing to consolidate learning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Watches a 22-minute pre-recorded lecture on ECMO content before the VR session.
+2. **Orientation** (orient): [Provide guidance](../elements/provide-guidance.md). Is oriented to the head-mounted display, controller, and scenario by a trained research assistant before immersion.
+3. **Simulation running** (enact): [Simulation](../elements/simulation.md). Manages a virtual ARDS patient on veno-venous ECMO in an ICU scenario, checking monitors, recording EMR values, and handling alarms.
+4. **Debriefing** (consolidate): [Debrief](../elements/debrief.md). Takes part in a scenario-based debriefing of the simulation to consolidate learning.
+
 ## Related Designs
 - 
 

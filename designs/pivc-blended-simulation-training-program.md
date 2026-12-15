@@ -43,6 +43,13 @@ A comprehensive blended curriculum for staff nurses adapted from an established 
 - [Blended Simulation Pivc Training Improves Knowledge Confidence Skills](../claims/blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) [+M]
 - [Within Group Pivc Gains After Training](../claims/within-group-pivc-gains-after-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced online course** (prepare): no wiki element named. Nurses complete the self-paced interactive online course within a 4-week window before the live simulation course.
+2. **Sequential simulation workshops** (practice): [Simulation](../elements/simulation.md). Participants practice PIVC placements across three sequential procedural workshops using three simulation tools.
+3. **Competency gate** (assess): [Assess performance](../elements/assess-performance.md). Learners must complete two successful PIVC insertions at 90% competency before progressing to the next workshop.
+4. **Formative debrief** (feedback): [Provide Feedback](../elements/provide-feedback.md). Formative debriefs follow each workshop to reinforce and correct performance.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ The pattern consists of reusing discarded electronic components so that students
 - [Estudantes Aprendizagem Fisica Metareciclagem Reconhecimento](../claims/estudantes-aprendizagem-fisica-metareciclagem-reconhecimento.md) [+M]
 - [Metareciclagem Powerbank 9 Baterias 11V 6 6Ah](../claims/metareciclagem-powerbank-9-baterias-11v-6-6ah.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Investigate** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students investigate discarded electronic components and how they might be reused as an open physics problem.
+2. **Hypothesize** (predict): [Prediction](../elements/prediction.md). Students formulate hypotheses about how salvaged components can be turned into a working device.
+3. **Build** (make): [Makerspace](../elements/makerspace.md). Students reuse the donated components in the school maker space to build a working device while applying electricity and energy-conversion concepts.
+4. **Collect and analyze data** (analyze): [Data Analysis](../elements/data-analysis.md). Students collect and analyze data from the device they built.
+5. **Communicate** (share): no wiki element named. Students communicate their findings scientifically.
+
 ## Related Designs
 - Cognitive Apprenticeship
 

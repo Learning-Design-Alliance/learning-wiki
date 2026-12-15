@@ -42,6 +42,13 @@ The derring effect is a counterintuitive phenomenon in which "deliberate erring 
 - [Deliberate Erring Improves Near Transfer Experimental Design](../claims/deliberate-erring-improves-near-transfer-experimental-design.md) [+M]
 - [Derring Far Transfer Facorial Design Advantage](../claims/derring-far-transfer-facorial-design-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Correct instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Teaches the correct principles before learners commit any errors.
+2. **Low-stakes practice** (situate): [Practice](../elements/practice.md). Moves the erring into open-book practice supported by a principles handout.
+3. **Deliberate erring** (induce error): no wiki element named. Has each learner intentionally generate a plausible conceptual error of their own.
+4. **Strike out and correct** (correct): no wiki element named. Has the learner strike out the generated error and correct it.
+
 ## Related Designs
 - 
 

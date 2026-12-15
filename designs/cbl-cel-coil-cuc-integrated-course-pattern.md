@@ -50,6 +50,9 @@ The article presents a course-level design pattern in which societal engagement 
 
 - [Interdisciplinary Societal Dilemma Units](interdisciplinary-societal-dilemma-units.md)
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): its community-engaged strand: the course runs students from engaging a real societal (planetary health) need through investigating it to acting on it, co-designed and carried out with a societal partner in the long-term reciprocal partnership its CEL component requires
+
 ## Examples
 -
 - [Combining challenge-based learning, community-engaged learning, COIL, and cross-university collaboration in one course design](../designs/cbl-cel-coil-cuc-integrated-course-pattern.md)

@@ -39,6 +39,18 @@ The article's PBL intervention followed a six-activity project sequence grounded
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running its six-phase sequence — discussing a theme, reporting plans, developing the project, producing videos, presenting them, and co-evaluating — as multi-week inquiry-based group projects that launch from a theme, build knowledge, and culminate in a product presented for evaluation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discuss the project theme** (launch): [Class Discussion](../elements/class-discussion.md). The teacher introduces a theme and groups discuss it to open each three-week project.
+2. **Report project plans** (plan): no wiki element named. Groups report their project plans before beginning the work.
+3. **Develop the project** (inquire): [Team-Based Inquiry](../elements/team-based-inquiry.md). Groups of six to seven members develop their inquiry-based project over multiple weeks.
+4. **Produce videos** (produce): [Act](../elements/act.md). Groups move from planning into producing a video as the project's product.
+5. **Present videos** (share): [Performance-Based Assessment](../elements/performance-based-assessment.md). Groups present their finished videos as the culminating product.
+6. **Evaluate projects** (assess): no wiki element named. Teacher and students co-evaluate the finished project work.
+
 ## Related Designs
 - 
 

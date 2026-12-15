@@ -44,6 +44,12 @@ The article identifies "three functions of (inter)actions between digitized and 
 ## Patterns Used
 - [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): presenting the physics explanation through the digitized video, having pre-service teachers bodily enact its elements in the physical classroom space, and blending the two spaces to consolidate the scientific concepts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Incoming information** (receive input): [Demonstration](../elements/demonstration.md). The classroom receives the digitized performance video presenting the physics explanation.
+2. **Transferability** (bodily enact): [Act It Out](../elements/act-it-out.md). Pre-service teachers bodily enact elements from the video in the physical classroom space.
+3. **Blended integration** (blend spaces): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Meaning is constructed at the intersection of the digitized and physical narrative spaces to consolidate the scientific concepts.
+
 ## Related Designs
 - 
 

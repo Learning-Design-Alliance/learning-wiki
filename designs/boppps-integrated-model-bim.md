@@ -45,6 +45,16 @@ BIM is a student-centered instructional model that maps PBL, TBL, and CBL onto t
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures each session as the full six-phase BOPPPS loop (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary), with PBL, TBL, and CBL mapped onto those phases for undergraduate public health lessons
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (contextualize): [Case-Based Learning](../elements/case-based-learning.md). Opens the session with a problem or case that situates the topic in a real context.
+2. **Objectives** (frame goals): no wiki element named. States what the session aims for before work begins.
+3. **Pre-assessment** (diagnose): [Problem-Based Learning](../elements/problem-based-learning.md). Probes learners' starting knowledge through a problem-based task.
+4. **Participatory learning** (collaborate): no wiki element named. Works through problems and cases in teams to build collaboration, knowledge integration, and practical skills.
+5. **Peer evaluation** (assess peers): [Peer Review](../elements/peer-review.md). Evaluates classmates' group presentations after they are delivered.
+6. **Post-assessment** (check learning): [Problem-Based Learning](../elements/problem-based-learning.md). Checks learning after the session via a problem-based task on the online platform.
+7. **Summary** (consolidate): [Case-Based Learning](../elements/case-based-learning.md). Closes the session by reinforcing the core concepts the case and problem work surfaced.
+
 ## Related Designs
 - 
 

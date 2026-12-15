@@ -39,6 +39,11 @@ The model integrates aims, content, methods, tools and results of instruction in
 ### Claims
 - [Model Forms Organizer Skills Quasi Experiment](../claims/model-forms-organizer-skills-quasi-experiment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory–diagnostic** (prepare, diagnose): [Assess performance](../elements/assess-performance.md). Prepares students and diagnoses their starting level of organizer use with the model's diagnostic tools.
+2. **Generalization–refinement** (generalize, refine): no wiki element named. Generalizes and refines the formed organizer-use skills across native language topics and lessons.
+
 ## Related Designs
 - 
 

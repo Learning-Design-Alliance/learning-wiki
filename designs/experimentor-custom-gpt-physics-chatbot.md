@@ -43,6 +43,16 @@ ExperiMentor is a custom GPT-based chatbot built on the GPT-4o model that "suppo
 - [Across 28 project contexts, human-in-the-loop and independent peer review identified no conceptual or mathematical hallucinations, and Python visualization scripts executed without compilation errors on the zero-shot attempt.](../claims/no-conceptual-hallucinations-28-contexts.md) [+W]
 - [External plugins such as Wolfram and the Advanced Data Analysis mode significantly improve ChatGPT-4's ability to perform calculations that LLMs cannot reliably do alone](../claims/plugins-improve-chatgpt4-calculation-ability.md) [+W]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): the chatbot acts as a software tutor with an explicit mentor-not-solver role and step-by-step flow that manages how much it gives away while students do the data-analysis reasoning
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authenticate** (verify access): no wiki element named. Enters an identification code to access the chatbot.
+2. **Guided step-by-step analysis** (scaffold): [Provide guidance](../elements/provide-guidance.md). Works through the pendulum data evaluation step by step with a mentor chatbot that manages cognitive load.
+3. **Automated code execution** (compute): no wiki element named. Has the chatbot generate and execute Python code for the analysis.
+4. **Interpret outputs** (interpret): [Data Analysis](../elements/data-analysis.md). Reads results and visualizations to evaluate the thread and spring pendulum experiment data.
+
 ## Related Designs
 
 - [Custom-built web application integrating an AI chatbot into a three-part diagnostic reasoning case](ai-integrated-diagnostic-reasoning-web-application.md)

@@ -43,6 +43,14 @@ The project's technical artifact is a two-stage predictive system: regression mo
 - [Sentiment Features Did Not Improve Etf Forecasting](../claims/sentiment-features-did-not-improve-etf-forecasting.md) [+M]
 - [Svm Regressors Outperformed Other Regressors](../claims/svm-regressors-outperformed-other-regressors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Harvest price data** (collect): no wiki element named. Pull a historical ETF price dataset through the Yahoo Finance API.
+2. **Scrape news with support** (collect): [Provide guidance](../elements/provide-guidance.md). Scrape NASDAQ news articles while a mentor helps with rate limiting, error recovery, and anti-bot measures.
+3. **Score sentiment** (annotate): [Data Analysis](../elements/data-analysis.md). Have gpt-5-mini score scraped articles with justifications and aggregate them daily by sector.
+4. **Build predictive models** (model): [Experimentation](../elements/experimentation.md). Train regression models for price-delta magnitude and classification models for direction.
+5. **Merge and evaluate predictions** (validate): no wiki element named. Combine the two stages' outputs into final ETF forecasts and test whether sentiment features helped.
+
 ## Related Designs
 - 
 

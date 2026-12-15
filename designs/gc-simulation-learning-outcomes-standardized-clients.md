@@ -47,6 +47,11 @@ A set of six simulation learning outcomes and eight standardized clients built w
 - [First Week Gc Simulation High Satisfaction](../claims/first-week-gc-simulation-high-satisfaction.md) [+M]
 - [Standardized Clients Valuable Realistic Learning](../claims/standardized-clients-valuable-realistic-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardized client simulation** (practice): [Simulation](../elements/simulation.md). Practice genetic counseling with standardized clients in simulated interactions.
+2. **Complexity progression** (sequencing): no wiki element named. Tackle increasingly complex standardized-client cases as the two-year program advances.
+
 ## Related Designs
 - 
 

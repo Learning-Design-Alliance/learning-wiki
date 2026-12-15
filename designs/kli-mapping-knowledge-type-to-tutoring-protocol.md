@@ -39,6 +39,16 @@ The article uses the Knowledge-Learning-Instruction framework to select tutoring
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classify knowledge type** (diagnose): no wiki element named. Classify the target knowledge component type before choosing how to tutor it.
+2. **Match tutoring protocol** (align): no wiki element named. Select the tutoring strategy that aligns with the knowledge type being acquired.
+3. **Worked examples for code writing** (model): [Worked Examples](../elements/worked-examples.md). Tutor code writing, a variable-variable KC, through the worked example method.
+4. **Self-explanation for debugging** (elicit): no wiki element named. Tutor debugging, a principle-type KC, through prompted self-explanation.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+
 ## Related Designs
 - Pedagogical Prompt Framework
 

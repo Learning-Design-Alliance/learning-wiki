@@ -42,6 +42,13 @@ The article concludes that anesthesia training programs should maintain structur
 - [Initial Ultrasound Training Associated With Ultrasound Preference](../claims/initial-ultrasound-training-associated-with-ultrasound-preference.md) [+M]
 - [Faculty Perceive Declining Landmark Competence](../claims/faculty-perceive-declining-landmark-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structured simulation of both techniques** (teach): [Simulation](../elements/simulation.md). Teach both ultrasound-guided and landmark-based vascular access through structured simulation.
+2. **Landmark procedure minimum** (practice): [Practice](../elements/practice.md). Complete a minimum number of landmark-based procedures before or alongside ultrasound training.
+3. **Separate competency assessment** (assess): [Assess performance](../elements/assess-performance.md). Assess competency separately for each technique rather than as one combined skill.
+4. **Ultrasound-scarce scenarios** (prepare): [Simulation](../elements/simulation.md). Include ultrasound-scarce scenarios in simulation to build preparedness for settings without ultrasound.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,12 @@ The intervention ran for three weeks and "included lectures, small group project
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running its three-week sequence as small teams launched into a collaborative project that produces tangible ethnomathematical tasks, refined through peer review and shared in class discussions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to ethno-didactics** (orient): no wiki element named. Students receive lectures introducing ethno-didactics of mathematics.
+2. **Team-based project implementation** (develop): [Collaborative Learning](../elements/collaborative-learning.md). Small teams collaboratively develop and evaluate ethnomathematical tasks.
+3. **Task refinement and peer review** (refine): [Peer Review](../elements/peer-review.md). Teams share and refine their tasks through virtual and in-class discussions.
+
 ## Related Designs
 - [Ethno Didactics Of Mathematics Approach](ethno-didactics-of-mathematics-approach.md)
 

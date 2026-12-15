@@ -41,6 +41,13 @@ The D6 training programme prepared primary care nurses in the intervention arm t
 - [Nurse Post Training Basic Competency Miti](../claims/nurse-post-training-basic-competency-miti.md) [+M]
 - [Nurse Psychological Skills Training Not High Competency](../claims/nurse-psychological-skills-training-not-high-competency.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic workshops** (instruct): [Direct instruction](../elements/direct-instruction.md). Teach the six MI/CBT skills through psychologist-led didactic sessions.
+2. **Interactive practicum** (practice): [Practice](../elements/practice.md). Apply the MI/CBT skills in interactive workshop activities across 12 three-hour sessions.
+3. **Handbook reference** (support): [Procedural Information](../elements/procedural-information.md). Give nurses a handbook for ongoing reference while delivering the skills.
+4. **Monthly supervision** (coach): [Provide guidance](../elements/provide-guidance.md). Sustain skill use through monthly supervision with the trial psychologist and e-mail support for individual cases.
+
 ## Related Designs
 - 
 

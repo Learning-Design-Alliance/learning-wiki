@@ -39,6 +39,17 @@ The article frames issues uncovered by RPBL in terms of a Problem-based learning
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnose placement** (assess): [Formative Assessment](../elements/formative-assessment.md). The instructor assesses students' solutions to place each pupil on a developmental trajectory.
+2. **Match scaffolds** (match): no wiki element named. Components and cognitive scaffolds are matched to each learner's needs for the problem type at hand.
+3. **Troubleshoot** (verify): [Problem Solving](../elements/problem-solving.md). Students work troubleshooting problems in Engineering Dynamics, checking a proposed solution for correctness or plausibility.
+4. **Decide among routes** (choose): [Decision-Making](../elements/decision-making.md). Students work decision-making problems where a solution is known to be possible and they choose among alternate routes.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ The RG-UClass model organizes teaching into three stages: pre-class online previ
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning the medical course's pre-class preview/testing and post-class assignments/feedback to the online mode and reserving in-person class time for interactive discussion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preview and testing** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Learners preview course material and take tests online before class.
+2. **In-class lecturing and discussion** (engage): [In-Class Activities](../elements/in-class-activities.md). Learners attend class sessions that combine online lecturing with offline interactive discussion.
+3. **Post-class assignments and feedback** (consolidate): [Formative Assessment](../elements/formative-assessment.md). Learners complete online assignments and receive feedback and discussion after class.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

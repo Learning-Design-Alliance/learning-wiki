@@ -47,6 +47,16 @@ The article frames classroom competition through Social Interdependence Theory, 
 - [Social Interdependence](../principles/social-interdependence.md): competition framed as negative goal interdependence, made constructive by low stakes, a fair chance for all to win and clear rules
 - [Gamification](../principles/gamification.md): Kahoot quizzes with a leaderboard, immediate feedback and no grade impact
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Low-stakes Kahoot quiz** (review): [Quizzes](../elements/quizzes.md). Answer Kahoot questions that review course content with no grade impact.
+2. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate feedback on each answer.
+3. **Leaderboard comparison** (compare): no wiki element named. See own performance in normative comparison with classmates on the leaderboard.
+
+## Principles Applied
+- [Social Interdependence](../principles/social-interdependence.md)
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

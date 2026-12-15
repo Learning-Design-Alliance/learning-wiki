@@ -47,6 +47,14 @@ An undergraduate-level course at the Maryland Institute College of Art, started 
 ## Patterns Used
 - [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): The course selects introductory astrophysics content for its authentic use in the animation students' discipline—science communication and animation practice—and runs the whole sequence inside that context: NASA scientists present research phenomena, students pick a topic and work in groups with a scientist mentor, and the hands-on work and final products (science-accurate animations screened publicly) are the partner discipline's real tasks
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scientist research presentations** (Introduce content): no wiki element named. NASA-affiliated scientists present research on astrophysics topics to the class.
+2. **Topic selection** (Choose focus): no wiki element named. Students pick an astrophysics topic to animate.
+3. **Mentored group production** (Guided creation): [Guided Practice](../elements/guided-practice.md). Students work in small groups with a scientist mentor to develop science-accurate animations.
+4. **Animation creation** (Produce artifact): [Multimedia production project](../elements/multimedia-production-project.md). Students create animations that are accurate to the science while remaining whimsical, abstract, or poetic.
+5. **Public screening** (Share publicly): [Public Display](../elements/public-display.md). Finished animations are screened at the NASA Goddard Visitor Center and made freely available online.
+
 ## Related Designs
 - 
 

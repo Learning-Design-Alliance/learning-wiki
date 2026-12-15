@@ -42,6 +42,15 @@ The intervention pattern evaluated in both trials is daily supplemental reading 
 - [Enhanced Proactive Reading Significant Word Attack Passage Comprehension](../claims/enhanced-proactive-reading-significant-word-attack-passage-comprehension.md) [+M]
 - [Enhanced Proactive Reading Cirino Substantively Important Nonsignificant](../claims/enhanced-proactive-reading-cirino-substantively-important-nonsignificant.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group pull-out lesson** (grouping): [Small-Group Instruction](../elements/small-group-instruction.md). Join a daily supplemental pull-out lesson in a small group matched by reading achievement, added to the core reading program.
+2. **Teacher modeling** (modeling): [Modeling](../elements/modeling.md). Watch the teacher model new content, such as new letter sounds, before responding.
+3. **Choral skills practice** (practice): [Drill & Practice](../elements/drill-practice.md). Respond chorally in fast-paced word games, letter-sound correspondence practice, letter writing, and learning new letter sounds.
+4. **Oracy practice** (oral language): [Practice](../elements/practice.md). Spend ten minutes of each lesson on structured oral language practice.
+5. **Feedback on responses** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive feedback on responses as the instructor draws participation from all students.
+6. **Progress monitoring** (assessment): [Assess performance](../elements/assess-performance.md). Keep pace through fast-paced lessons while the instructor monitors reading progress.
+
 ## Related Designs
 - 
 

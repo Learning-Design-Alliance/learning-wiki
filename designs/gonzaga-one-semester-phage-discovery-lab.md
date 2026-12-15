@@ -45,6 +45,14 @@ A streamlined version of the SEA-PHAGES Phage Discovery semester compressed from
 - [Phage Discovery Content Test Gains](../claims/phage-discovery-content-test-gains.md) [+M]
 - [One Semester Gains Lower Than Two Semester](../claims/one-semester-gains-lower-than-two-semester.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Isolate** (investigate): no wiki element named. Students work in pairs to isolate bacteriophages from soil samples.
+2. **Purify & quantify** (refine): [Experimentation](../elements/experimentation.md). Students purify and quantify their phages through plaque assays, titration, and aseptic technique.
+3. **Characterize** (analyze): [Data Analysis](../elements/data-analysis.md). Students characterize their phages by electron microscopy and restriction fragment analysis.
+4. **Submit data** (contribute): [Submission](../elements/submission.md). Students submit their phage data to the Actinobacteriophage Database.
+5. **Assess learning** (assess): [Summative Assessment](../elements/summative-assessment.md). Aligned formative and summative assessments check the nature-of-science, laboratory, and virus objectives.
+
 ## Related Designs
 - 
 

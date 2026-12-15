@@ -40,6 +40,12 @@ The Laboratorio Pedagogico Didattico TIC is a 15-hour (1 CFU) component of the T
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **School-management ICT** (Familiarize): [Digital Tools](../elements/digital-tools.md). Document administrative ICT in the first part on novelties in school management.
+2. **Edmodo experimentation** (Experiment): [Digital Tools](../elements/digital-tools.md). Experiment with the Edmodo sharing platform in the ICT-in-didactics part.
+3. **Teaching ICT tools** (Practice): no wiki element named. Work on interactive whiteboards, real-time sensors, smartphones as lab tools, and modeling and simulation software.
+
 ## Related Designs
 - 
 

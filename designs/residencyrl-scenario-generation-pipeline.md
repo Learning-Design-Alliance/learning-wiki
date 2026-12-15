@@ -42,6 +42,15 @@ The scenario generation pipeline synthesizes and curates diverse clinical scenar
 - [Residencyrl Improves Adversarial Diagnostic Accuracy](../claims/residencyrl-improves-adversarial-diagnostic-accuracy.md) [+M]
 - [Residencyrl Reduces Missed Red Flags](../claims/residencyrl-reduces-missed-red-flags.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient profile sampling** (sample attributes): no wiki element named. Sample demographic and behavioral patient attributes from US population distributions, including Big Five personality traits.
+2. **Scenario generation** (generate cases): [Problem Scenario](../elements/problem-scenario.md). Generate condition-targeted clinical scenarios grounded in the DDXPlus evidence corpus.
+3. **Quality verification** (verify quality): no wiki element named. Verify scenario quality with an LLM-as-judge across five dimensions.
+4. **Deduplication** (remove duplicates): no wiki element named. Deduplicate scenarios by character-trigram TF-IDF similarity to prevent policy memorization.
+5. **History-taking extension** (elicit information): no wiki element named. Work through history-taking scenarios where critical information is withheld unless specifically prompted.
+6. **Adversarial safety extension** (handle safety): [Scenario-Based Learning](../elements/scenario-based-learning.md). Face adversarial safety scenarios spanning a nine-category clinical safety taxonomy.
+
 ## Related Designs
 
 - [Transcript-derived patient profiles conditioning virtual patient behavior across seven dimensions](transcript-derived-virtual-patient-profiles.md)

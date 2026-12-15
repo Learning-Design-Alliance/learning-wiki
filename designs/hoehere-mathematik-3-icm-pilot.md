@@ -41,6 +41,15 @@ The pilot inverted the topic of differential equation systems (about three lectu
 ### Claims
 - [Icm Pilot Most Students Watched Videos](../claims/icm-pilot-most-students-watched-videos.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch video units** (Deliver instruction): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the lecturer's eight graphics-tablet recordings of the differential-equation-systems material via unlisted YouTube links on ILIAS.
+2. **Ask questions** (Seek support): no wiki element named. Use the ILIAS question forum to raise questions about the video material before the in-person session.
+3. **Apply and practice in person** (Practice application): no wiki element named. Work on mastering differential equation systems through application and practice during the in-person phase freed by the inverted design.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

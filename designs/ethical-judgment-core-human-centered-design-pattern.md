@@ -42,6 +42,13 @@ This course-level design pattern treats ethics as integrated rather than supplem
 ### Claims
 - [Re Ai Course Judgment Oriented Engagement](../claims/re-ai-course-judgment-oriented-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (builds grounding): no wiki element named. Learn foundational AI concepts to evaluate real-world consequences.
+2. **Framework reasoning** (builds judgment): [Decision-Making](../elements/decision-making.md). Practice reasoning about tradeoffs and competing values with ethical frameworks as decision-making tools.
+3. **Realistic scenarios** (applies judgment): [Case-Based Learning](../elements/case-based-learning.md). Work through realistic scenarios in hiring, healthcare, and surveillance where responsible AI decisions rarely have a single correct solution.
+4. **Dialogic mentorship** (supports reasoning): [Open-Ended Discussion](../elements/open-ended-discussion.md). Reason under uncertainty with near-peer mentorship and synchronous dialogic sessions.
+
 ## Related Designs
 - 
 

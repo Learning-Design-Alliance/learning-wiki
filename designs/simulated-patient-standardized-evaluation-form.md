@@ -41,6 +41,12 @@ A paper-pencil form developed for this study was completed by simulated patients
 
 - [Simulated-patient evaluations during formative interviews predict later OSCE performance in medical students](../claims/simulated-patient-evaluations-predict-osce-performance.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formative interview** (practice): [Role-Playing](../elements/role-playing.md). Conducts a communication-skills interview with a simulated patient.
+2. **Simulated-patient rating** (assessment): [Assess performance](../elements/assess-performance.md). Is rated by the simulated patient on the standardized form covering empathy, satisfaction, and communication skills.
+3. **OSCE exam** (certify): [Performance-Based Assessment](../elements/performance-based-assessment.md). Later demonstrates communication skills in the OSCE, rated with the same grid used in the form.
+
 ## Related Designs
 - 
 

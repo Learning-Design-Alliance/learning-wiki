@@ -42,6 +42,13 @@ A classroom training adapted from Stöger and Ziegler and "enhanced with coopera
 - [Teacher Led Srl Reading Intervention No Reported Srl Gain](../claims/teacher-led-srl-reading-intervention-no-reported-srl-gain.md) [-M]
 - [Teacher Led Srl Reading Intervention No Reading Comprehension Gain](../claims/teacher-led-srl-reading-intervention-no-reading-comprehension-gain.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory weeks** (introduce): [Direct instruction](../elements/direct-instruction.md). Teachers introduce three text reduction strategies and the eight SRL steps through the narrator character Sail the Mouse.
+2. **SRL cycle application** (practice): no wiki element named. Students apply the SRL cycle to natural-science reading texts while keeping a learning diary.
+3. **Cooperative flashcard tasks** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Students work through flashcard-structured cooperative tasks on the reading texts.
+4. **Booster sessions** (consolidate): no wiki element named. Students receive three further weeks of training as booster sessions to reinforce the strategies.
+
 ## Related Designs
 - 
 

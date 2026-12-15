@@ -40,6 +40,11 @@ A one-semester EFL reading textbook of 'fifteen chapters containing fifteen loca
 ### Claims
 - [Local Sensitizing Textbook Good Validation Ratings](../claims/local-sensitizing-textbook-good-validation-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read local passage** (read): [Assigned Readings](../elements/assigned-readings.md). Reads a 400–600-word chapter passage on local tourism objects, public figures, cultures, cuisines, or music.
+2. **Do chapter exercises** (practice): no wiki element named. Completes the eight exercises generated from the passage to build literal, interpretive, and critical reading comprehension.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ An elective preclinical course at Stanford School of Medicine (2015–2018) in w
 ### Claims
 - [Cl Full Disclosure Cbl Hindsight Bias](../claims/cl-full-disclosure-cbl-hindsight-bias.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case encounter** (present): [Problem Presentation](../elements/problem-presentation.md). Meet a real outpatient case unfolding in the same chronologic order its treating physician faced.
+2. **Blinded reasoning** (reason): [Case-Based Learning](../elements/case-based-learning.md). Work through the outcome-blinded case, covering interpretation, management, and patient education.
+3. **Discussant dialogue** (discuss): [Class Discussion](../elements/class-discussion.md). Test their reasoning against a physician discussant who is blinded just as the students are.
+
 ## Related Designs
 - 
 

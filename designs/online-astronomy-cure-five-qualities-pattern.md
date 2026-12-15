@@ -45,6 +45,14 @@ The course was designed as a CURE following the qualities defined in Auchincloss
 - [Online Cure Perceived Real Research](../claims/online-cure-perceived-real-research.md) [+M]
 - [Online Cure High Skill Confidence](../claims/online-cure-high-skill-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask & hypothesize** (frame inquiry): [Question Formulation](../elements/question-formulation.md). Students ask their own questions and form hypotheses about an ongoing research project with no clear answers.
+2. **Real research data work** (investigate): [Research](../elements/research.md). Gather and analyze real research data on brown dwarf companions from Keck/NIRC2 AO imaging.
+3. **Small-group online work** (collaborate): no wiki element named. Work in small groups online through synchronous workshops and breakout-room activities.
+4. **Present & peer challenge** (peer critique): [Peer Review](../elements/peer-review.md). Present interpretations of the data and have them challenged by peers.
+5. **Revise interpretations** (iterate): no wiki element named. Revise their interpretations in response to the peer challenge.
+
 ## Related Designs
 - 
 

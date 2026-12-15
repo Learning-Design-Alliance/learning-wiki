@@ -40,6 +40,12 @@ The study employed a "Weblog", described as "a multimedia-integrated virtual lea
 ### Claims
 - [Vli Greater Creative Thinking Gains Than Tci](../claims/vli-greater-creative-thinking-gains-than-tci.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarize with the system** (Orient): no wiki element named. Spend 20 minutes getting familiar with the weblog system before instruction begins.
+2. **Receive session slides** (Instruct): [Provide guidance](../elements/provide-guidance.md). Receive PowerPoint slides each session as the instructional content in the virtual classroom.
+3. **End-of-session exam** (Assess): [Assess performance](../elements/assess-performance.md). Complete a written exam with objective questions at the end of each session.
+
 ## Related Designs
 - 
 

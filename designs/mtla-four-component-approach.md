@@ -42,6 +42,13 @@ MTLA is a teaching approach that emphasizes promoting students' awareness of the
 - [Mtl Improves Srl Overall](../claims/mtl-improves-srl-overall.md) [+M]
 - [Mtl Better Mlta Medium Mpk Only](../claims/mtl-better-mlta-medium-mpk-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Think-aloud modeling** (Modeling): [Modeling](../elements/modeling.md). The teacher models thinking aloud so students can observe expert reasoning.
+2. **Metacognitive scaffolding** (Questioning): [Structured Questioning](../elements/structured-questioning.md). The teacher poses scaffolding questions that bridge what students can do alone and with assistance.
+3. **Discussions** (Discussing): [Peer Discussion](../elements/peer-discussion.md). Students discuss in pairs, groups, and as a class grounded in social constructivism.
+4. **Journal writing** (Reflecting): [Individual Reflection](../elements/individual-reflection.md). Students write metacognitive journals clarifying and reflecting on their thought.
+
 ## Related Designs
 - 
 

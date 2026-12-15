@@ -43,6 +43,13 @@ The BMedSc(Hons) is a year-long intercalated honours research degree embedded in
 - [Bmedschons Higher Degree Completion](../claims/bmedschons-higher-degree-completion.md) [+M]
 - [Bmedschons No Faculty Position Association](../claims/bmedschons-no-faculty-position-association.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Eligibility** (prerequisite): no wiki element named. Complete three or more years of the MBChB before enrolling in the intercalated year.
+2. **Training suspension** (immersion): no wiki element named. Briefly step out of normal medical training to take up the dedicated research year.
+3. **Focused research** (investigation): [Research](../elements/research.md). Pursue a focused research topic to gain research experience and training in a field of medical science.
+4. **Thesis submission** (capstone): [Submission](../elements/submission.md). Submit a thesis on the research topic to complete the award.
+
 ## Related Designs
 - 
 

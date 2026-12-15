@@ -45,6 +45,18 @@ The article's FC implementation transfers first exposure of content to pre-class
 - [Fc Improves Physiology Exam Scores](../claims/fc-improves-physiology-exam-scores.md) [+M]
 - [Fc Long Term Basic Courses](../claims/fc-long-term-basic-courses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task delivery** (Orient): [Pre-Class Preparation](../elements/pre-class-preparation.md). Receive tasks and video links three days before class through the QQ Group.
+2. **Autonomous study** (First exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Study the iCourse materials and videos on their own before class.
+3. **Exercises and questions** (Practice and prepare): [Question Formulation](../elements/question-formulation.md). Complete pre-class exercises and write down their own questions to bring to class.
+4. **Small-group case discussion** (Apply): [Case-Based Learning](../elements/case-based-learning.md). Discuss questions expanded around 1–2 clinical cases in small groups and present answers.
+5. **Teacher elaboration** (Feedback): [Provide Feedback](../elements/provide-feedback.md). Hear the teacher comment on and elaborate the groups' answers.
+6. **Integrated case studies** (Consolidate): [Case Study](../elements/case-study.md). Work through special clinical case studies that integrate physiology knowledge across systems.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Self-created physiology online course resource on Xueyin Online with Chaoxing Group task lists](physiology-online-course-resources-hmu.md)

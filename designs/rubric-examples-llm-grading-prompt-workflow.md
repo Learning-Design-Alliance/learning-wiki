@@ -41,6 +41,12 @@ A grading workflow in which each student text answer is evaluated with a single 
 ### Claims
 - [Rubric Examples Prompt Variant Balances Grading Bias](../claims/rubric-examples-prompt-variant-balances-grading-bias.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Submit answer** (submit work): [Submission](../elements/submission.md). University students submit text-based answers to essay-style bioinformatics exercises for grading.
+2. **LLM evaluation** (assess performance): [Assess performance](../elements/assess-performance.md). Each submitted answer is evaluated in a single LLM query combining a generic system prompt with an exercise-specific user prompt built from the grading rubric and TA-corrected graded examples.
+3. **Score and feedback** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). The grading query returns structured JSON giving the student a numeric score, the satisfied criteria, and written feedback.
+
 ## Related Designs
 - 
 

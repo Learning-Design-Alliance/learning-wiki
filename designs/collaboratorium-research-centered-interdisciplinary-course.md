@@ -39,6 +39,15 @@ The collaboratorium is the instructional model the authors propose for adaptive 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form heterogeneous teams** (team formation): no wiki element named. Join heterogeneous small groups formed early around student interests, on site and online.
+2. **Select projects** (framing): no wiki element named. Choose research projects while instructors process their disciplinary background information.
+3. **Conduct capstone research** (inquiry): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Carry out a research project as an interdisciplinary collaborative team through problem-based learning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Organization Simulation for Interdisciplinary Learning](organization-simulation-for-interdisciplinary-learning.md)

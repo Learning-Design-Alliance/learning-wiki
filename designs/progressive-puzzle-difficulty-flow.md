@@ -39,6 +39,16 @@ The escape room was designed to start with simpler puzzles and gradually increas
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simple puzzles** (onboard): [Learning Mechanic](../elements/learning-mechanic.md). Begin the room with simpler puzzles so participants start motivated rather than bored.
+2. **Rising complexity** (sustain flow): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Gradually increase puzzle complexity to hold participants in the flow channel between disengagement and frustration.
+3. **Puzzle-gated data access** (unlock data): [Learning Mechanic](../elements/learning-mechanic.md). Solve puzzles as interactive mechanisms for accessing research data rather than as standalone educational tools.
+
+## Principles Applied
+- [Intermediate Difficulty (Goldilocks)](../principles/intermediate-difficulty.md)
+- [Engagement](../principles/engagement.md)
+
 ## Related Designs
 - 
 

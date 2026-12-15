@@ -42,6 +42,12 @@ The course evolves through a yearly cycle: fall delivery with ongoing assessment
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fall delivery** (Deliver): [Formative Assessment](../elements/formative-assessment.md). Runs the course with ongoing assessments and instructor observations during the fall semester.
+2. **Spring compilation and planning** (Compile & plan): [Feedback](../elements/feedback.md). Compiles the fall assessments and plans revisions using GTA feedback and supervisor input.
+3. **Summer revision** (Revise): [Revision](../elements/revision.md). Crafts the revised curriculum for the next yearly cycle.
+
 ## Related Designs
 - 
 

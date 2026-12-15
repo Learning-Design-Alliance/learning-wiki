@@ -46,6 +46,18 @@ A three-phase instructional sequence (Hypothesis Activation → Evidence Structu
 - [Within Session Misconception To Convergence Polling](../claims/within-session-misconception-to-convergence-polling.md) [+M]
 - [Transferability Non Specialist Root Cause](../claims/transferability-non-specialist-root-cause.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring the lecture as a single Predict–Observe–Explain arc: the opening poll deliberately elicits a misconception (prediction), the staged evidence polls reveal the actual data pattern (observation), and the final poll drives causal synthesis reconciling initial hypotheses with the evidence (explain)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hypothesis Activation** (elicits initial hypotheses): no wiki element named. Commits students to an initial hypothesis about the industrial defect scenario, deliberately inviting a misconception as a productive failure.
+2. **Evidence Structuring** (structures evidence): [Data Analysis](../elements/data-analysis.md). Students investigate the defect scenario through staged in-class polls that probe temporal and structural data patterns.
+3. **Causal Integration** (synthesises causes): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Students converge on root-cause identification by integrating poll evidence into causal synthesis.
+
+## Principles Applied
+- [Productive Failure](../principles/productive-failure.md)
+
 ## Related Designs
 - 
 

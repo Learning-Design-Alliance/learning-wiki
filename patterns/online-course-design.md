@@ -193,6 +193,7 @@ This pattern is scoped to the shape of a mostly online course across a term. How
 - A weekly-rhythm asynchronous course with structured discussion prompts, peer response requirements, and a 48-hour instructor feedback commitment on assignments
 - A blended synchronous course using video conferencing for real-time discussion alongside an asynchronous discussion board for reflection
 - [Run the distance wet lab as a five-week course with weekly interactive lectures and two recorded, graded assignments per week sequenced across phacoemulsification steps](../strategies/five-week-sequential-distance-phaco-wet-lab-course.md)
+- [Asynchronous online PBL variant of the Maastricht MSc Public Health statistics module](../designs/online-asynchronous-pbl-statistics-module-variant.md)
 
 ## Key Sources
 - Martin, F., & Oyarzun, B. (2018). Distance learning. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/distance_learning](https://edtechbooks.org/lidtfoundations/distance_learning)

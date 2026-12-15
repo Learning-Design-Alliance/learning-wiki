@@ -38,6 +38,12 @@ The article's institutional setting is a set of coordinated science content cour
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared energy foundations** (ground): no wiki element named. Builds foundational energy concepts through vocabulary, representations, and modeling tools shared across the course series.
+2. **Develop energy diagrams** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Develops and uses energy diagrams as the common representation across the courses.
+3. **Cross-disciplinary application** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Applies foundational energy concepts in each new disciplinary context.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ A computer-based geometry learning medium for grade 9 covering surface area and 
 - [Ispring Sketchup Geometry Media Expert Validated](../claims/ispring-sketchup-geometry-media-expert-validated.md) [+M]
 - [Media Experiment Beat Control Geometry Achievement](../claims/media-experiment-beat-control-geometry-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Homepage** (orient): no wiki element named. Learners enter the medium through its homepage and move between its linked pages.
+2. **Sub-materials** (teach): [Visual Imagery](../elements/visual-imagery.md). Learners study the cylinder, cone, and sphere material with 3D visualization from Google SketchUp.
+3. **Quiz** (assess): [Assess performance](../elements/assess-performance.md). Learners complete the quiz page to check their mastery of the material.
+
 ## Related Designs
 - 
 

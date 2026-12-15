@@ -45,6 +45,13 @@ This pattern combines a horizontally integrated curriculum (merging disciplines 
 - [Hfs Curriculum Integration Higher Total Knowledge](../claims/hfs-curriculum-integration-higher-total-knowledge.md) [+M]
 - [Hfs Integration High Satisfaction](../claims/hfs-integration-high-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Separate course exposure** (prerequisite): no wiki element named. Meet the topics separately in the women's health and child health nursing courses before the integrated session.
+2. **Delivery-management simulation** (simulate): [Simulation](../elements/simulation.md). Practice vaginal delivery management in small groups through scenario-based HFS with computerized birthing manikins.
+3. **Newborn care practice** (practice): [Practice](../elements/practice.md). Carry out immediate newborn care hands-on with newborn manikins.
+4. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Debrief the paired maternal/newborn scenarios in small groups for 30 minutes.
+
 ## Related Designs
 - 
 

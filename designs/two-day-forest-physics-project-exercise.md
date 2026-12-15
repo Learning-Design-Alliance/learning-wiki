@@ -48,6 +48,14 @@ A project-based undergraduate physics class held over two consecutive days in a 
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students define their own open-ended physics experiments within teacher-set feasibility constraints, iterate on them with advising over the two-day block, and culminate in a jointly built public exhibit
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project ideation** (generate ideas): no wiki element named. Working in pairs with low-tech equipment, students generate their own project ideas for open-ended physics experiments.
+2. **Feasibility check** (refine ideas): no wiki element named. Teachers help students synthesize their project ideas and check that they are feasible.
+3. **Forest experimentation** (experiment): [Experimentation](../elements/experimentation.md). Pairs design and carry out their physics experiments from scratch in the forest, iterating with teacher advising.
+4. **Data analysis** (analyze data): [Data Analysis](../elements/data-analysis.md). Students analyze the data from their self-designed experiments, even when projects do not provide clear results.
+5. **Joint exhibit** (present results): no wiki element named. Students present their results in an exhibit they build together as a public culmination.
+
 ## Related Designs
 - 
 

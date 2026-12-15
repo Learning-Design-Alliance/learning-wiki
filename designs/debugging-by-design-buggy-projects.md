@@ -40,6 +40,13 @@ Debugging by Design (DbD) is a constructionist activity in which student groups 
 ### Claims
 - [Dbd Completion Growth Mindset Fascination](../claims/dbd-completion-growth-mindset-fascination.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design bugs** (authoring): no wiki element named. Student groups decide which bugs to embed in their own e-textiles project.
+2. **Document the design** (documenting): [Creating Visual Representations](../elements/creating-visual-representations.md). Groups write project statements and prepare circuit and aesthetic diagrams for peers.
+3. **Exchange projects** (exchanging): no wiki element named. Groups swap project plans once the teacher approves the designs.
+4. **Build and solve** (debugging): [Erroneous Examples](../elements/erroneous-examples.md). Peers build another group's project and find and fix its embedded bugs.
+
 ## Related Designs
 - 
 

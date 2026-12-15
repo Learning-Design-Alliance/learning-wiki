@@ -42,6 +42,13 @@ A seminar at FAU Erlangen-Nürnberg, called 'Problems of the International Physi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **IPT problem work** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students work on open IPT physics problems, developing approaches of their choice.
+2. **Supervisor support** (guide): [Provide guidance](../elements/provide-guidance.md). An assigned supervisor helps with theoretical background, literature, modelling approaches, and code development.
+3. **Seminar talk** (present): no wiki element named. Each student gives a 45-minute talk presenting their chosen approach to the group.
+4. **Training fights** (defend): [Justification & Argumentation](../elements/justification-argumentation.md). Students take part in training fights under IPT rules, practising presenting and defending solutions.
+
 ## Related Designs
 - 
 

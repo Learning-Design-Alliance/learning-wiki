@@ -43,6 +43,16 @@ A cyclical framework in which data collection and analysis pinpoint challenging 
 - [Llm Misconceptions Rated Excellent By Experts](../claims/llm-misconceptions-rated-excellent-by-experts.md) [+M]
 - [Faculty Corroborate Data Driven Challenging Topics](../claims/faculty-corroborate-data-driven-challenging-topics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collect quiz data** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Gather topic-focused quiz responses across cohorts to pinpoint challenging topics.
+2. **Characterize misconceptions** (analyze): no wiki element named. Have LLMs analyze quiz content, response patterns, and lecture transcripts to identify the underlying misconceptions.
+3. **Intervene** (remediate): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Apply cohort-level interventions and individualized learning paths targeting the identified misconceptions.
+4. **Evaluate and refine** (assess): [Assess performance](../elements/assess-performance.md). Collect follow-up data to measure intervention effectiveness and refine the pedagogical process.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

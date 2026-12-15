@@ -42,6 +42,12 @@ The article describes a pipeline for translating spoken or text language to sign
 ### Claims
 - [Ai4Ksl 4000 Words Hamnosys Transcription](../claims/ai4ksl-4000-words-hamnosys-transcription.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Speech recognition** (capture): [Speech-to-text](../elements/speech-to-text.md). Recognizes spoken classroom language as text input for the pipeline.
+2. **Rule-based translation** (translate): no wiki element named. Converts the text to Kenyan Sign Language with the rule-based core and HamNoSys notation.
+3. **Avatar rendering** (render): no wiki element named. Animates the translated signs on a graphical avatar for deaf learners.
+
 ## Related Designs
 
 - [Four-module architecture for language-driven robot control in educational simulation](edusim-llm-four-module-architecture.md)

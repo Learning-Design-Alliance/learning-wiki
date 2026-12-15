@@ -46,6 +46,13 @@ The intervention was an interactive 4-hour EBM workshop co-conducted by a facult
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): the workshop's sequence runs the Ask–Acquire–Appraise–Apply cycle: residents formulate PICO questions from clinical cases, search evidence databases, appraise validity, and apply findings to patient care decisions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask** (formulate question): [Question Formulation](../elements/question-formulation.md). Residents formulate PICO questions from clinical cases.
+2. **Acquire** (search evidence): [Investigate](../elements/investigate.md). Residents search multiple evidence databases in individual searching exercises.
+3. **Appraise** (appraise evidence): [Resource Evaluation](../elements/resource-evaluation.md). Residents appraise validity and calculate ARR, NNT, RRR, and likelihood ratios.
+4. **Apply** (apply evidence): [Application of Knowledge](../elements/application-of-knowledge.md). Residents apply evidence findings to patient care decisions.
+
 ## Related Designs
 - 
 

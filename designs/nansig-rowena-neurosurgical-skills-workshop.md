@@ -44,6 +44,11 @@ An annual national UK workshop teaching neurosurgical skills solely to medical s
 - [Mosats Significant Pre Post Improvement Burr Hole](../claims/mosats-significant-pre-post-improvement-burr-hole.md) [+M]
 - [Workshop Ratings Improved Across Iterations Plateau](../claims/workshop-ratings-improved-across-iterations-plateau.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Selection** (select): no wiki element named. Delegates are chosen by triple-blind marking of applications on commitment to neurosurgery.
+2. **Tutored simulator practice** (practice): [Simulation](../elements/simulation.md). Practice neurosurgical skills on ROWENA simulators at workstations, tutored by registrars at a 2:1 ratio through structured modules.
+
 ## Related Designs
 - 
 

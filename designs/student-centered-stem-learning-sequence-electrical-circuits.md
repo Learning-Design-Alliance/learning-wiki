@@ -42,6 +42,15 @@ The experimental learning sequence comprised 'four sequential activities that, t
 - [Stem Approach More Complex Posttest Cognitive Maps](../claims/stem-approach-more-complex-posttest-cognitive-maps.md) [+M]
 - [Stem Approach Reduced Alternative Conceptions Posttest](../claims/stem-approach-reduced-alternative-conceptions-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore circuits** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate electrical circuit phenomena hands-on.
+2. **Formulate hypotheses** (hypothesize): no wiki element named. Generate hypotheses about circuit behavior to guide their experiments.
+3. **Plan experiments** (experiment): [Experimentation](../elements/experimentation.md). Plan experiments and build graphs from their measurements.
+4. **Graph and interpret results** (analyze): [Data Analysis](../elements/data-analysis.md). Interpret graphed results to draw conclusions.
+5. **Build a prototype** (create): [Solution Development](../elements/solution-development.md). Build a prototype using the design process.
+6. **Integrate STEM** (integrate): no wiki element named. Connect science, mathematics, technology, and engineering across the four activities.
+
 ## Related Designs
 
 - [Integrated STEM education programme with engineering design activities for 6th-grade science units](integrated-stem-engineering-design-6th-grade-science-program.md)

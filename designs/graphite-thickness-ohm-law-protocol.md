@@ -42,6 +42,14 @@ The article describes a five-stage experimental activity: "determinação da res
 - Ohm Law Graphite Thickness Agrees With Spm [+S]
 - 6B Pencil Graphite Resistivity Higher Than Pure [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Determine graphite resistivity** (characterize material): [Experimentation](../elements/experimentation.md). Learners determine the resistivity of 6B graphite using multimeters, a power supply and least-squares linear fits.
+2. **Deposit graphite layer** (prepare sample): no wiki element named. Learners deposit a graphite layer on tracing paper with 50 strokes made in a single direction.
+3. **Measure layer width** (collect measurements): no wiki element named. Learners measure the average width of the graphite layer in ImageJ from cellphone photos referenced to a caliper scale.
+4. **Derive layer thickness** (compute thickness): [Data Analysis](../elements/data-analysis.md). Learners determine the thickness of the deposited graphite layer by applying resistivity and geometric relations to their measurements.
+5. **Validate with SPM** (validate result): no wiki element named. Learners measure the average thickness of the graphite layer using an SPM to check the calculated value.
+
 ## Related Designs
 - 
 

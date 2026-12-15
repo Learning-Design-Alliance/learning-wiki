@@ -44,6 +44,11 @@ The article recommends that schools serving refugee children routinely assess co
 - [Cat Improves Handwriting Mht](../claims/cat-improves-handwriting-mht.md) [+M]
 - [Cat Improves Pedsql Quality Of Life](../claims/cat-improves-pedsql-quality-of-life.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive skills assessment** (screen): [Assess performance](../elements/assess-performance.md). Routinely assesses cognitive skills to identify children with cognitive vulnerability.
+2. **Cognitive activity training** (train): [Practice](../elements/practice.md). Participates in school-based cognitive activity training within occupational therapy programs under therapist supervision.
+
 ## Related Designs
 - 
 

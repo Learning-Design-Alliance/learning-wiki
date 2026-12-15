@@ -41,6 +41,16 @@ The training sessions were designed as experiential rather than didactic: "Inter
 - [Udl Training Increases Principle Adoption Medical Faculty](../claims/udl-training-increases-principle-adoption-medical-faculty.md) [+M]
 - [Curricula predominantly featured interactive and experiential teaching methods such as simulation and project-based learning](../claims/mlm-curricula-interactive-experiential-methods.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive video** (present content): [Digital Tools](../elements/digital-tools.md). Watch the interactive videos included in each training session.
+2. **Collaborative group activities** (practice together): [Peer Interaction](../elements/peer-interaction.md). Work through collaborative group activities to gain practical experience with the tools.
+3. **Real-time Q&A** (clarify): [Class Discussion](../elements/class-discussion.md). Raise and resolve questions in real-time Q&A sessions.
+4. **Exit Ticket** (assess): [Formative Assessment](../elements/formative-assessment.md). Report the most memorable and likely-to-be-implemented tools on a Wooclap Exit Ticket.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

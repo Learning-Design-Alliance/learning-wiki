@@ -42,6 +42,14 @@ The role-play activity was "structured into multiple elements, mirroring the typ
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient history taking** (takes history): [Role-Playing](../elements/role-playing.md). The student takes a history from the AI-simulated patient.
+2. **Information synthesis** (synthesizes findings): [Data Analysis](../elements/data-analysis.md). The student synthesizes the history information into a preliminary assessment.
+3. **Diagnostic planning** (plans diagnostics): [Decision-Making](../elements/decision-making.md). The student plans diagnostics and gives a rationale for each test chosen.
+4. **Supervisor interaction** (consults supervisor): [Provide guidance](../elements/provide-guidance.md). The student consults the AI-simulated clinical supervisor.
+5. **Test retrieval and interpretation** (interprets tests): [Data Analysis](../elements/data-analysis.md). The student retrieves and interprets diagnostic tests with embedded multimedia.
+
 ## Related Designs
 - 
 

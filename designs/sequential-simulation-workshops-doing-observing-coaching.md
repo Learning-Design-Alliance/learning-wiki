@@ -43,6 +43,17 @@ A lesson-level design in which psychomotor procedural skills are practiced acros
 ### Claims
 - [Within Group Pivc Gains After Training](../claims/within-group-pivc-gains-after-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pairing** (Pair learners): [Peer Teaching](../elements/peer-teaching.md). Randomly pair learners so each can do, observe, and coach the other across the workshops.
+2. **Simulation workshop** (Deliberate practice): [Practice](../elements/practice.md). Work through hands-on deliberate practice on varied clinical scenarios using simulation tools of increasing fidelity.
+3. **Competency gate** (Assess mastery): [Assess performance](../elements/assess-performance.md). Meet a competency threshold, evaluated by trained skills evaluators, before progressing to the next workshop.
+4. **Formative debrief** (Reflect and adjust): [Debrief](../elements/debrief.md). Take part in a formative debrief after each workshop, unstructured and running until conversation ceases.
+5. **Summative group debrief** (Consolidate): [Debrief](../elements/debrief.md). Close the intervention with an informal whole-group debrief summing up the learning.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

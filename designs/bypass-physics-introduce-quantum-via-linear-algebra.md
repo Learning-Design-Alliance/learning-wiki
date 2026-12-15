@@ -45,6 +45,11 @@ The article recommends that introductory quantum computing content be taught "th
 - [Cs Oriented Quantum Workshop Significant Knowledge Gain](../claims/cs-oriented-quantum-workshop-significant-knowledge-gain.md) [+M]
 - [No Background Difference Quantum Gain Scores](../claims/no-background-difference-quantum-gain-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concepts through linear algebra** (instruct): [Direct instruction](../elements/direct-instruction.md). Learners are taught introductory quantum computing content through linear algebra rather than the physics route.
+2. **Quantum programming tasks** (practice): [Practice](../elements/practice.md). Learners work quantum programming tasks prepared in line with the content to learn through experience.
+
 ## Related Designs
 - 
 

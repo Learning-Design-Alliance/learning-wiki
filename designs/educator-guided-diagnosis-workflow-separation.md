@@ -39,6 +39,14 @@ The architecture places a hidden, artifact-grounded diagnosis inside an explicit
 ### Claims
 - [Staged Disclosure Diagnostic Error Patterns](../claims/staged-disclosure-diagnostic-error-patterns.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Defined stage** (structure): no wiki element named. The learner acts inside an educator-defined stage that fixes the student actions and disclosure limits for that step.
+2. **ERD authoring** (produce): [Representational Drawing](../elements/representational-drawing.md). The learner performs the stage's action by translating the requirements into entities, attributes, relationships, and semantic constraints in an ER diagram.
+3. **Hidden diagnosis** (diagnose): [Assess performance](../elements/assess-performance.md). The learner's artifact is silently diagnosed for error patterns before any assistance is disclosed.
+4. **Staged assistance** (assist): [Provide guidance](../elements/provide-guidance.md). The learner receives LLM-selected or LLM-generated content whose timing, specificity, and extent the controller constrains to the stage's disclosure limits.
+5. **Logged episode** (record): no wiki element named. The learner's stage, context, responses, and disclosed information are logged for later educator review as they move on.
+
 ## Related Designs
 - 
 

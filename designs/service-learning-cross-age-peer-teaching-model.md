@@ -43,6 +43,11 @@ The article's service-learning program (SLP) integrates community service with r
 - [Slp Peer Teaching Prepost Gains](../claims/slp-peer-teaching-prepost-gains.md) [+M]
 - [Hs Teachers Outperform On Hs Specific Questions](../claims/hs-teachers-outperform-on-hs-specific-questions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training lab sessions** (prepare): no wiki element named. Are trained by faculty in three modified lab sessions, experiencing the plant genetics curriculum as learners before teaching it themselves.
+2. **Cross-age teaching** (teach): [Peer Teaching](../elements/peer-teaching.md). Teach the multilevel plant genetics case-study curriculum to middle or high school students during class time as a required course activity.
+
 ## Related Designs
 - Peer Teaching
 

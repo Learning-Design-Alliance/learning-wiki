@@ -41,6 +41,15 @@ The bridging model is a relatively simple alternative to fully integrated curric
 - [Bridge Students Ee2014 Bridged Exam Gains](../claims/bridge-students-ee2014-bridged-exam-gains.md) [+M]
 - [Bridging Attitude Effects Mixed](../claims/bridging-attitude-effects-mixed.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruit majors** (enroll): no wiki element named. Majors are recruited into the bridge section via flyers, announcements, and email.
+2. **Bridge section** (isolate): no wiki element named. Majors from one course are isolated into a dedicated recitation section.
+3. **Connected discussion** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Discussion in the section emphasizes connections to the other discipline.
+4. **Connected projects and homework** (practice): [Practice](../elements/practice.md). Projects and homework emphasize connections to the other discipline.
+5. **Connected examples** (exemplify): no wiki element named. Examples emphasize connections to the other discipline.
+6. **Reconcile approaches** (compare): no wiki element named. The section explains differences in approach and notation for overlapping material.
+
 ## Related Designs
 - Four Components Successful Bridge
 

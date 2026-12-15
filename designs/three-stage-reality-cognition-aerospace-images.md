@@ -39,6 +39,12 @@ The article proposes that students' cognition of reality through aerospace image
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understanding aerospace images** (foundations): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners build knowledge about image characteristics and how objects appear on them.
+2. **Decoding images** (analyze): [Data Analysis](../elements/data-analysis.md). Learners recognize geographic objects and identify qualitative and quantitative indicators, the stage named the main focus.
+3. **Reading images** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Learners compile descriptions of objects and phenomena from decoding results, using inductive and deductive generalizations to expand knowledge.
+
 ## Related Designs
 - 
 

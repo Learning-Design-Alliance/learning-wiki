@@ -43,6 +43,18 @@ In the OSP how-to pattern, students typically work in pairs to investigate a phy
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tool training** (prepare): [Provide guidance](../elements/provide-guidance.md). Students are first taught how to use the EJS models and Tracker tool.
+2. **Pair investigation** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Pairs investigate a physical phenomenon using the technology.
+3. **What-if scenarios** (generate): [Question Formulation](../elements/question-formulation.md). Pairs come up with their own 'what-if' scenarios.
+4. **Simulation** (test): [Experimentation](../elements/experimentation.md). Pairs simulate their scenarios to discover and better understand the physics behind it.
+5. **Peer instruction** (discuss): [Peer Instruction](../elements/peer-instruction.md). Students make sense of the data with one another.
+6. **Class presentation** (defend): [Justification & Argumentation](../elements/justification-argumentation.md). Students present their analysis and defend their interpretation before the entire class.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Examples
 
 - [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md)

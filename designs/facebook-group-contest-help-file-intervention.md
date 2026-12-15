@@ -42,6 +42,15 @@ A closed Facebook group created for the experimental section at semester start. 
 ### Claims
 - [Facebook Gains Concentrated Medium Skilled](../claims/facebook-gains-concentrated-medium-skilled.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contest task** (prompt): [Practice](../elements/practice.md). Tackle a weekly Contest task on grammar, picture description or topic writing within a two-day limit.
+2. **Help Files** (clarify): [Provide guidance](../elements/provide-guidance.md). Read Help Files posted on the same topics to clarify understanding.
+3. **English posting** (interact): [Peer Interaction](../elements/peer-interaction.md). Post statuses and comments freely in English under the group's only rule.
+4. **Instructor correction** (correct): [Provide Feedback](../elements/provide-feedback.md). Have every spelling or grammar mistake corrected by the instructor.
+5. **Peer correction** (peer feedback): [Peer Review](../elements/peer-review.md). Correct other students' spelling or grammar mistakes in turn.
+6. **Winners announced** (reward): [Assess performance](../elements/assess-performance.md). See the week's winners announced and rewarded with material gifts.
+
 ## Related Designs
 - 
 

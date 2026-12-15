@@ -40,6 +40,12 @@ A 12-week group intervention in which participants viewed "13-minute video clips
 - [Video Guided Intervention Improves Academic Self Concept Hearing Impairment](../claims/video-guided-intervention-improves-academic-self-concept-hearing-impairment.md) [+M]
 - [Video Guided Intervention Gains Sustained Follow Up](../claims/video-guided-intervention-gains-sustained-follow-up.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Captioned video viewing** (Presents content): no wiki element named. Views a weekly 13-minute captioned video clip covering academic self-concept themes.
+2. **Sign-language discussion** (Anchors reflection): [Class Discussion](../elements/class-discussion.md). Reflects on the clip and shares experiences in group discussion conducted through sign language.
+3. **Questions & feedback** (Gives feedback): [Provide Feedback](../elements/provide-feedback.md). Asks questions and receives feedback from the anchoring sign language specialist.
+
 ## Related Designs
 - 
 

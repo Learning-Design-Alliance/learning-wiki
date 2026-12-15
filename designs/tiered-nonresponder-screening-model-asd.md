@@ -46,6 +46,13 @@ The authors propose, based on their findings, a possible new "tiered" model for 
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): delivering a broad-based tier-two intervention to all at-risk preschoolers and escalating non-responders through additional screening and augmented intervention, replacing diagnosis-first targeting with response-based tier movement
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Broad-based tier-two intervention** (intervene broadly): no wiki element named. Provides all at-risk preschoolers with a generic, validated tier-two intervention before formal diagnosis.
+2. **Progress monitoring** (monitor response): [Formative Assessment](../elements/formative-assessment.md). Monitors each child's response to the tier-two intervention to identify non-responders and move tiers based on response.
+3. **Additional screening** (screen non-responders): [Assess performance](../elements/assess-performance.md). Administers additional screening to non-responders to select children who might benefit from augmented interventions.
+4. **Augmented intervention** (augment intervention): no wiki element named. Delivers the tier-two intervention augmented with components of specific evidence-based disorder interventions to selected non-responders.
+
 ## Related Designs
 - 
 

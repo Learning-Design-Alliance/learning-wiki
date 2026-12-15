@@ -41,6 +41,21 @@ The article proposes a process-oriented view of scaffolding for AI-supported PBL
 ### Claims
 - [Maple Cr Formative Dimension Dissociation](../claims/maple-cr-formative-dimension-dissociation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (baseline check): no wiki element named. Takes a case-linked pretest aligned with the learning objectives before entering the case.
+2. **Case engagement** (situate problem): no wiki element named. Works through a clinical case in the AI-supported PBL environment.
+3. **Hypothesis generation** (generate diagnoses): no wiki element named. Proposes diagnostic hypotheses prompted by the cognitive scaffolding.
+4. **Guided dialogue** (externalize reasoning): no wiki element named. Sustains discussion with simulated tutor and peer roles that prompt externalization.
+5. **Evidence justification** (defend hypotheses): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Justifies and weighs diagnostic hypotheses against case evidence.
+6. **Revision** (refine models): [Model Revision](../elements/model-revision.md). Revises hypotheses in response to feedback loops and objective-coverage monitoring.
+7. **Synthesis** (consolidate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Integrates reasoning and discussion into a cohesive understanding of the case.
+8. **Posttest** (assess outcome): no wiki element named. Completes the case-linked posttest aligned with the learning objectives.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

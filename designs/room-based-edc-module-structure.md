@@ -42,6 +42,16 @@ The module was structured into 7 thematic subsections (introduction, kitchen, ba
 - [Edc Elearning Knowledge Gains](../claims/edc-elearning-knowledge-gains.md) [+M]
 - [Edc Elearning Satisfaction](../claims/edc-elearning-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): no wiki element named. Opens the module and frames the topic of EDCs in the household before the thematic rooms.
+2. **Explore the virtual room** (Explore): no wiki element named. Learners move through a virtual household room and inspect the objects it contains.
+3. **Read texts and interactive visuals** (Instruct): no wiki element named. Learners work through the subsection's texts and interactive visuals on household EDCs.
+4. **Watch the video** (Present): no wiki element named. Learners view a short video explaining the health effects of the EDCs in that room.
+5. **Matching quiz** (Practice): [Practice Testing](../elements/practice-testing.md). Learners complete matching-exercise quizzes on the subsection's content.
+6. **Flash cards** (Recall): no wiki element named. Learners review flash cards presenting preventive measures for that room.
+7. **Conclusion** (Consolidate): no wiki element named. Closes the module after the thematic rooms, wrapping up EDC identification and prevention.
+
 ## Related Designs
 - 
 

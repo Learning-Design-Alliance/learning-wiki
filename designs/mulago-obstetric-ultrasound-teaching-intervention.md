@@ -43,6 +43,13 @@ A short instructional course combining didactic education with hands-on demonstr
 ### Claims
 - [Didactic Hands On Ultrasound Training Improves Knowledge Medical Students Jhos](../claims/didactic-hands-on-ultrasound-training-improves-knowledge-medical-students-jhos.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (measure baseline): [Assess performance](../elements/assess-performance.md). Complete a pre-test survey assessing ultrasound knowledge before training begins.
+2. **Didactic teaching** (present content): [Direct instruction](../elements/direct-instruction.md). Receive didactic education covering ultrasound fundamentals, fetal presentation, placental position, amniotic fluid index, and fetal biometry.
+3. **Hands-on demonstration** (teach skills): [Demonstration](../elements/demonstration.md). Learn hands-on scanning skills in small groups of two to three using patient volunteers with a single trainer.
+4. **Post-test** (measure learning): [Assess performance](../elements/assess-performance.md). Take a post-test survey immediately after the hands-on session.
+
 ## Related Designs
 - 
 

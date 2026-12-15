@@ -44,6 +44,13 @@ The article organises Beacon's educational design around four objectives: provid
 - [Students hold cautious trust in the course-specific RAG system, expressing some level of trust but not treating it as an authoritative source and indicating they would verify important information](../claims/cautious-trust-in-course-specific-rag.md) [+W]
 - [In an exploratory pilot, students perceived the course-specific RAG system's responses as highly aligned with course materials (89%) and helpful for assessment understanding](../claims/pilot-students-perceive-rag-responses-course-aligned.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask the course assistant** (request help): no wiki element named. The student brings module questions to the course-specific AI support aligned with module outcomes.
+2. **Receive guidance, not solutions** (scaffold): [Provide guidance](../elements/provide-guidance.md). The system answers with explanations and guidance rather than complete solutions so the student keeps working independently.
+3. **Verify where information originates** (verify): [Resource Evaluation](../elements/resource-evaluation.md). The student checks the origins of AI-generated explanations before treating them as trustworthy.
+4. **Stay anchored to human teaching** (complement): no wiki element named. The student's use of the support enhances rather than replaces lecturer and tutor interaction.
+
 ## Related Designs
 
 - [Course-specific RAG as an intermediary layer between independent study and formal academic support](course-specific-rag-intermediary-support-layer.md)

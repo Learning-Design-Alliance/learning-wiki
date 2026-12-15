@@ -42,6 +42,15 @@ The article recommends introducing an emerging field like nanoengineering "at an
 ### Claims
 - [Favorable Student Ratings Nano Seminar](../claims/favorable-student-ratings-nano-seminar.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early seminar entry** (expose): [Seminar Format](../elements/seminar-format.md). First-year students meet an emerging field like nanoengineering at the start of the program through an elective seminar with no prerequisite.
+2. **Informal discussion** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students explore the field through discussion-style lectures kept informal by the fifteen-student cap.
+3. **Interactive sessions** (engage): [In-Class Activities](../elements/in-class-activities.md). Students take laboratory tours, watch documentaries, and give presentations.
+4. **Peer review** (critique): [Peer Review](../elements/peer-review.md). Students examine and respond to one another's work as part of the interactive course format.
+5. **Inquiry and design** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students engage in scientific inquiry and the engineering design process.
+6. **Belonging and retention** (connect): [Belonging](../elements/belonging.md). Students become a tight-knit community of engineers that keeps them in the discipline.
+
 ## Related Designs
 - 
 

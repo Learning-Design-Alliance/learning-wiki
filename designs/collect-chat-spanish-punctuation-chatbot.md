@@ -39,6 +39,13 @@ The chatbot was built with "collect-chat" in its free plan, chosen because it re
 ### Claims
 - [Chatbot Practice Improves Punctuation Posttest Scores](../claims/chatbot-practice-improves-punctuation-posttest-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View content** (Present material): no wiki element named. Students view punctuation content presented by the chatbot in its narrative sequence.
+2. **Scored exercises** (Practice and score): [Drill & Practice](../elements/drill-practice.md). Students progressively advance through tasks and scored exercises on Spanish punctuation marks.
+3. **Routed difficulty** (Adapt challenge): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). The chatbot offers different routes of difficulty depending on student performance.
+4. **Upload assignments** (Submit work): [Submission](../elements/submission.md). Students upload written assignments to the chatbot.
+
 ## Related Designs
 - 
 

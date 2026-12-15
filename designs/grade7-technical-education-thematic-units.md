@@ -39,6 +39,13 @@ The article enumerates the thematic units making up the 7th-grade Technical Educ
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Materials processing basics** (builds foundation): no wiki element named. Pupils take the thematic units on procedures and tools for processing technical materials and on means of mechanization.
+2. **Residential installation and wiring** (develops skills): no wiki element named. Pupils work through the units on components of residential installation and wiring works.
+3. **Automation and regulation electronics** (extends knowledge): no wiki element named. Pupils study the unit on electronic components of automation and regulation.
+4. **Individual work** (applies independently): [Learning Tasks](../elements/learning-tasks.md). Pupils independently draw a construction, select material, follow a technological procedure and choose a surfacing, developing self-reliance and creativity.
+
 ## Related Designs
 - 
 

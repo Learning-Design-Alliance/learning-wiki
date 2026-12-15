@@ -43,6 +43,14 @@ The lessons follow a sequence in which tutors see a scenario, predict the best a
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each scenario-based tutor lesson as a predict–observe–explain sequence, where tutors commit to a prediction about the best approach for a scenario, observe the research-recommended approach during the instruction phase, and explain/reconcile their rationale against it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario** (anchor): [Problem Scenario](../elements/problem-scenario.md). Tutors see a scenario prompting prediction of the best approach.
+2. **Predict** (commit): [Prediction](../elements/prediction.md). Tutors predict the best approach, with the MCQ-only, open-response-only, or both conditions embedded in this phase.
+3. **Explain rationale** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Tutors explain their rationale for the approach they predicted.
+4. **Instruction phase** (demonstrate): [Demonstration](../elements/demonstration.md). Tutors observe the research-recommended approach during the instruction phase.
+5. **Posttest** (assess): [Summative Assessment](../elements/summative-assessment.md). Tutors complete a common posttest using both MCQs and open responses.
+
 ## Related Designs
 
 - [Modified predict-observe-explain cycle for scenario-based tutor lessons with pretest/posttest transfer scenarios](modified-poe-scenario-tutor-lesson.md)

@@ -40,6 +40,15 @@ This pattern describes the article's own five-version evolution of fully online 
 - [Pbl Develops Critical Thinking Communication Iuhpe Competencies](../claims/pbl-develops-critical-thinking-communication-iuhpe-competencies.md) [+M]
 - [Online Pbl Mark Lower 2015 Mixed Afterwards](../claims/online-pbl-mark-lower-2015-mixed-afterwards.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem trigger** (launch inquiry): [Problem Scenario](../elements/problem-scenario.md). Learners start from a problem trigger, originally delivered as static text-only material.
+2. **Online peer-tutor discussion** (collaborate): [Peer Discussion](../elements/peer-discussion.md). Learners discuss the problem online with peers and a tutor under clear discussion protocols.
+3. **Group assessment** (assess): no wiki element named. Learners are assessed as a group.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

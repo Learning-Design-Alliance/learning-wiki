@@ -41,6 +41,13 @@ The proposed system casts GPT-4o as a conversational partner role-playing a begi
 ### Claims
 - [Cl Llm Lbt Vocabulary Retention 3 7 Days](../claims/cl-llm-lbt-vocabulary-retention-3-7-days.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Erroneous sentence** (present material): [Erroneous Examples](../elements/erroneous-examples.md). GPT-4o generates an erroneous English sentence from a keyword prompt as the teaching material.
+2. **Correct the sentence** (apply knowledge): [Practice](../elements/practice.md). The learner replaces the incorrect words or idioms in the sentence with correct ones.
+3. **Explain the corrections** (teach): [Peer Teaching](../elements/peer-teaching.md). The learner explains the reasons for the corrections to the GPT-4o-simulated beginner.
+4. **Answer follow-up questions** (elaborate): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The learner answers the simulated beginner's follow-up questions in a repeating question-answer loop.
+
 ## Related Designs
 - 
 

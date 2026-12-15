@@ -41,6 +41,14 @@ The treatment consisted of "A series of 20 Video podcasting tasks" spanning gram
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly genre session** (pacing): no wiki element named. Join the vodcast genre fixed to that weekday across the twenty tasks.
+2. **Open Telegram** (access): no wiki element named. Retrieve the vodcast materials from the app's permanent storage and cloud.
+3. **Watch the vodcast** (delivery): no wiki element named. View a video podcast from the week's genre.
+4. **Negotiate answers** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Work out the answers to the accompanying questions together with peers.
+5. **Get instructor help** (support): [Provide guidance](../elements/provide-guidance.md). Turn to available instructors to resolve technical and educational problems.
+
 ## Related Designs
 - 
 

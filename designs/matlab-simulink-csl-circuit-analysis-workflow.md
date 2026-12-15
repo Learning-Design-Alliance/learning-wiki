@@ -42,6 +42,14 @@ A computer simulation-based learning implementation for an electric circuit anal
 ### Claims
 - [Csl Weekly Scores Exceed Longterm Average Week6](../claims/csl-weekly-scores-exceed-longterm-average-week6.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pick difficulty tier** (choose level): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). After week 1, choose among Normal, Difficult, or Very Difficult circuit assignments once scoring at least the least score.
+2. **Simulate the circuit** (practice): [Simulation](../elements/simulation.md). Tackle the week's performance-based assignment by studying the D.C. circuit in MATLAB Simulink.
+3. **Upload video presentation** (submit): [Submission](../elements/submission.md). Record a PowerPoint presentation of the week's work and upload it to Google Classroom.
+4. **Score the week** (assess): [Assess performance](../elements/assess-performance.md). Earn a weekly score at the chosen tier's score level that gates the next tier choice.
+5. **Discuss mistakes** (discuss): [Class Discussion](../elements/class-discussion.md). Join the lecturer's weekly class discussion of that week's circuit analytical mistakes.
+
 ## Related Designs
 - 
 

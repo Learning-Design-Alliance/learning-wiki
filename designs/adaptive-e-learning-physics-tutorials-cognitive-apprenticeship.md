@@ -50,6 +50,17 @@ Three adaptive tutorials (Newton's second law, conservation of energy/work-energ
 ## Patterns Used
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): structuring the adaptive physics tutorials as a model–coach–wean sequence that builds self-reliant problem solving
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Overarching problem** (anchor): [Problem Scenario](../elements/problem-scenario.md). First attempt the quantitative overarching problem on their own.
+2. **Guided sub-problems** (practice): [Misconception Probes](../elements/misconception-probes.md). Work research-guided multiple-choice sub-problems in order whose incorrect options elicit common difficulties.
+3. **Predict before answering** (commit): [Prediction](../elements/prediction.md). Make and articulate a prediction before selecting each answer.
+4. **Coaching feedback** (coach): [Provide Feedback](../elements/provide-feedback.md). Wrong choices trigger feedback and help sessions targeted to the elicited difficulty.
+5. **Weaning** (fade): [Fading](../elements/fading.md). Lose support as the tutorial builds self-reliant problem solving.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 
 - [Three-method treatment of the Atwood's machine: Newton's second law for particles, centre-of-mass dynamics, and energy conservation](atwood-three-method-solution-framework.md)

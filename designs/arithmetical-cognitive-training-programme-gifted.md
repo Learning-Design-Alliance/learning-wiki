@@ -43,6 +43,17 @@ An adapted group training programme based on Cornoldi et al., delivered in eight
 - [Cognitive Training Metacognition Gains Gifted Children](../claims/cognitive-training-metacognition-gains-gifted-children.md) [+M]
 - [Cognitive Training No Working Memory Gains Gifted](../claims/cognitive-training-no-working-memory-gains-gifted.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): no wiki element named. Open each session with a short five-minute introduction to the day's work.
+2. **Metacognitive activities** (Reflect): no wiki element named. Work through arithmetic-related metacognitive activities to build knowledge of their own thinking.
+3. **Working memory training** (Train): [Drill & Practice](../elements/drill-practice.md). Practice auditory working memory with repeated versions of the listening span task.
+4. **Heuristic problem solving** (Solve): [Problem Scenario](../elements/problem-scenario.md). Solve open-ended arithmetic word problems using the problem-solving heuristic.
+5. **Session summary** (Consolidate): no wiki element named. Close with a brief summary of what the session covered.
+
+## Principles Applied
+- [Supporting Gifted and Talented Students](../principles/supporting-gifted-and-talented-students.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ A simulated Cessna 172p instrument landing task built on a modified version of F
 ### Claims
 - [Expertise Landing Decision Accuracy](../claims/expertise-landing-decision-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Laptop practice** (Familiarize): [Simulation](../elements/simulation.md). Fly the simulated ILS approach task on a laptop before scanning.
+2. **In-scanner practice** (Rehearse): [Simulation](../elements/simulation.md). Practice flying the approach with the fMRI-compatible joystick inside the scanner.
+3. **Decision trials** (Perform): [Decision-Making](../elements/decision-making.md). Fly ILS approaches across fog variations and make the land/do-not-land call at decision height.
+
 ## Related Designs
 - 
 

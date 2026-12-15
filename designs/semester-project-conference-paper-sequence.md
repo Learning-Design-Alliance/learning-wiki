@@ -49,6 +49,16 @@ The course design launches the project early in the term and develops it through
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): the design launches students early with an application-centered open-ended problem, sustains inquiry through topic selection, literature review and implementation with milestone feedback, and culminates in a tangible product (conference-style paper) presented orally for evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early project launch** (Launch): no wiki element named. Launches the project early in the term around an application-centered open-ended engineering problem.
+2. **Topic selection** (Focus): no wiki element named. Gives students time to choose their own topics and revisit ideas as course concepts are introduced.
+3. **Literature review** (Ground): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Has students review literature to anchor abstract quantum ideas in a recognizable engineering problem.
+4. **Midpoint feedback** (Checkpoint): no wiki element named. Students submit work in progress and receive milestone feedback partway through the term.
+5. **Implementation or simulation** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students carry out an analytical or computational implementation of their chosen problem.
+6. **Oral presentation** (Demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students present their project orally as a checkpoint before writing the final manuscript.
+7. **Conference-style paper** (Synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students write a conference-style paper as an integrated final synthesis of the whole project.
+
 ## Related Designs
 - 
 

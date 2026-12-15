@@ -40,6 +40,11 @@ A challenge-based learning activity design in which students use ChatGPT as a st
 ### Claims
 - [Critical Evaluation Items Lowest Scores](../claims/critical-evaluation-items-lowest-scores.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **ChatGPT starting point** (initial research): no wiki element named. Students use ChatGPT as a starting point to gain quick insight and research the topic.
+2. **Cross-validation** (verify): [Resource Evaluation](../elements/resource-evaluation.md). Students validate the information ChatGPT provided by cross-checking it against academic sources.
+
 ## Related Designs
 - 
 

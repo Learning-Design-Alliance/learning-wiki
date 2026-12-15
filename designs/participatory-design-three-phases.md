@@ -41,6 +41,12 @@ Participatory design, imported from fields such as cognitive ergonomics and heal
 - [Pd Teachers Reported More Changes](../claims/pd-teachers-reported-more-changes.md) [+M]
 - [Pd Codesigner Perceptions Mixed](../claims/pd-codesigner-perceptions-mixed.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analysis** (diagnose): [Audience Analysis](../elements/audience-analysis.md). Participants analyze the current situation and assess its shortcomings in light of their own needs and desires before designing changes.
+2. **Design** (generate): no wiki element named. Participants generate ideas for re/designing their courses together with their teacher.
+3. **Implementation** (plan): no wiki element named. Participants devise an implementation plan for carrying out the agreed re/design.
+
 ## Related Designs
 - 
 

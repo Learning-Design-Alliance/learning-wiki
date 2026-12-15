@@ -44,6 +44,14 @@ Argument visualizations are tree diagrams that illustrate the logical relations 
 - [Argument Visualization Seminar Lsat Gains](../claims/argument-visualization-seminar-lsat-gains.md) [+M]
 - [Argument Visualization Essay Quality Gains](../claims/argument-visualization-essay-quality-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read real texts** (input): [Assigned Readings](../elements/assigned-readings.md). Students train on real academic texts rather than highly simplified arguments.
+2. **Generate visualizations** (generation): [Creating Visual Representations](../elements/creating-visual-representations.md). Students produce tree diagrams exposing the logical structure of the texts.
+3. **Analyze and discuss** (analysis): [Class Discussion](../elements/class-discussion.md). Students use their visualizations as the medium for analyzing and discussing the texts.
+4. **Receive instructor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The instructor gives timely, detailed, individualized feedback on students' visualizations.
+5. **Revise visualizations** (revision): no wiki element named. Students refine their visualizations in light of the feedback.
+
 ## Related Designs
 
 - [Task Trees: hierarchical knowledge representation for task recognition and event selection](task-trees-knowledge-representation.md)

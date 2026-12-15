@@ -43,6 +43,11 @@ The authors recommend exploring reversed screen techniques—flipping the ultras
 - [Reversed Screen Higher Needle Visibility](../claims/reversed-screen-higher-needle-visibility.md) [+M]
 - [Second Attempt Complications Higher Reversed Group](../claims/second-attempt-complications-higher-reversed-group.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical instruction** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Teaches both screen orientations in 30-minute WFUMB-based sessions before any hands-on work.
+2. **Reversed-screen practice** (practice): [Practice](../elements/practice.md). Novices practice USGVA with the image flipped in the transverse plane via the device's 'reverse' function.
+
 ## Related Designs
 - 
 

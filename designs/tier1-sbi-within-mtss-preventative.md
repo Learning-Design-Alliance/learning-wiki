@@ -42,6 +42,11 @@ The article argues that within multi-tiered systems of support, effective core (
 - [Sbi Improves Pps Post And Delayed Full Sample](../claims/sbi-improves-pps-post-and-delayed-full-sample.md) [+M]
 - [Sbi Md No Gmade Effect](../claims/sbi-md-no-gmade-effect.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tier 1 core instruction** (teach all students): [Provide guidance](../elements/provide-guidance.md). Provides well-designed, empirically validated Tier 1 SBI instruction in proportional problem solving to all students, with teachers scaffolding appropriate strategies.
+2. **Tier 2 intensive intervention** (intensify support): no wiki element named. Assigns students to more intensive Tier 2 services only after they have had the opportunity to learn from well-designed Tier 1 instruction.
+
 ## Related Designs
 - 
 

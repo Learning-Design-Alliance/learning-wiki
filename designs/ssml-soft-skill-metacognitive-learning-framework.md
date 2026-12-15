@@ -42,6 +42,13 @@ SSML is the article's named framework: "Learning is instill awareness to the stu
 - [Ssml Higher Mpsa Enhancement Than Conventional](../claims/ssml-higher-mpsa-enhancement-than-conventional.md) [+M]
 - [No Interaction Approach School Level Mpsa](../claims/no-interaction-approach-school-level-mpsa.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual problem** (engage): [Problem Scenario](../elements/problem-scenario.md). Begin learning with contextual problems that involve soft skills to develop mathematical problem-solving skills.
+2. **Problem solving** (solve): [Problem Solving](../elements/problem-solving.md). Connect past and present knowledge and use appropriate problem-solving strategies to solve the problem.
+3. **Metacognitive reflection** (reflect): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Design, monitor, and evaluate their own thought processes while solving, reflecting on the process and solution.
+4. **Soft-skill empowerment** (empower): no wiki element named. Have soft-skill values such as curiosity, honesty, and cooperation empowered throughout learning.
+
 ## Related Designs
 - 
 

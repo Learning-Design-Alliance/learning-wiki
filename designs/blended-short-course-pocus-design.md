@@ -42,6 +42,14 @@ The course's design pattern combines flipped e-learning prework with an intensiv
 ### Claims
 - [Pocus Course Improves Ems Knowledge](../claims/pocus-course-improves-ems-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **E-learning prework** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Complete flipped e-learning prework before the in-person session.
+2. **In-person didactics** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive in-person didactics during the intensive one-day session.
+3. **Hands-on device practice** (practice): [Guided Practice](../elements/guided-practice.md). Practice knobology, anatomical relationships, and artifacts on the portable devices their agencies plan to adopt.
+4. **Standardized-patient scanning** (apply): [Practice](../elements/practice.md). Scan normal anatomy on standardized patients.
+5. **Simulated pathology cases** (simulate): [Simulation](../elements/simulation.md). Encounter pathology cases presented via the SonoSim LiveScan platform.
+
 ## Related Designs
 - [Simulation Based Ems Pocus Course](simulation-based-ems-pocus-course.md)
 

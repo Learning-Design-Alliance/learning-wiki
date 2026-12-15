@@ -42,6 +42,15 @@ The article applies Ericsson et al.'s deliberate practice framework to course de
 - [Deliberate Practice Phylogenetics Exam Odds](../claims/deliberate-practice-phylogenetics-exam-odds.md) [+M]
 - [Pre Post Concept Assessment Gains](../claims/pre-post-concept-assessment-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relevant instruction** (teach): no wiki element named. Learners acquire content across multiple sessions, placed within a framework of skill development.
+2. **Increasingly complex practice** (practice): [Practice](../elements/practice.md). Learners complete five assignments of incrementally increasing complexity, progressing through the steps of phylogenetic tree construction.
+3. **Revision and feedback** (refine): no wiki element named. Learners revise their work in response to frequent feedback as a means to improve performance.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,16 @@ The intervention integrates four modules described in Table 1: experiential clas
 ### Claims
 - [Cluster Rct Experiential Learning Nutrition Literacy Protocol](../claims/cluster-rct-experiential-learning-nutrition-literacy-protocol.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom experiential activities** (experience): [In-Class Activities](../elements/in-class-activities.md). Children take part in food label games, simulated shopping, dietary pagoda models, and hands-on cooking during class.
+2. **Home practice with parents** (practice): [Practice](../elements/practice.md). Children carry out nutritional practice activities at home together with their parents.
+3. **Family eating recording** (record): no wiki element named. Families keep records of their healthy eating.
+4. **Daily health education** (reinforce): no wiki element named. Children receive nutrition health education every day.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)
 

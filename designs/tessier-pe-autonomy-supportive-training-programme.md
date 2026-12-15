@@ -43,6 +43,16 @@ An experimental programme to train PE teachers in autonomy support. It begins wi
 - [Pe Autonomy Training Increased Praise](../claims/pe-autonomy-training-increased-praise.md) [+M]
 - [Pe Autonomy Training No Reduction In Controlling Behaviours](../claims/pe-autonomy-training-no-reduction-in-controlling-behaviours.md) [~M]
 
+## Patterns Used
+- [Professional Development](../patterns/professional-development.md): training PE teachers in one observable classroom practice (autonomy support) via an informational seminar plus individualised video-based coaching cycles on their own lessons
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Informational seminar** (present): [Direct instruction](../elements/direct-instruction.md). Presents self-determination theory tenets and evidence that students benefit from autonomy support.
+2. **Collaborative application exercises** (apply): [Practice](../elements/practice.md). Teachers work together to apply the autonomy-supportive strategies to their lessons.
+3. **Teaching cycle** (perform): no wiki element named. Teachers teach their lessons across the cycle, with each lesson videotaped for guidance.
+4. **Video-based debriefing** (coach): [Coaching](../elements/coaching.md). Experimenter and teacher analyse the videotaped interactions to reduce directive commands and use non-controlling language.
+
 ## Related Designs
 - 
 

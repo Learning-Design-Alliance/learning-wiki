@@ -39,6 +39,17 @@ A tutorial on the method of images (MoI), developed and validated together with 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unscaffolded pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Students attempt MoI questions on their own before any tutorial instruction.
+2. **Scaffolded pretest** (assess with support): [Provide guidance](../elements/provide-guidance.md). Students retake the pretest with questions broken into multiple parts to support proceeding.
+3. **Tutorial session** (teach the method): no wiki element named. Students work through the tutorial on learning and appropriately applying the method of images.
+4. **Unscaffolded posttest** (assess learning): [Assess performance](../elements/assess-performance.md). Students attempt MoI questions on their own after the tutorial to measure learning.
+5. **Scaffolded posttest** (assess with support): [Assess performance](../elements/assess-performance.md). Students complete the posttest with questions broken into multiple supporting parts.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

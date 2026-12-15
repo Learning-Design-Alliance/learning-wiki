@@ -45,6 +45,14 @@ The ViST course combines two specially produced videos (15 min AU, 18 min TTE) w
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): producing the two ultrasound teaching videos to multimedia principles—pairing the ultrasound image with the examiner's hand-position picture and giving learners pacing control via rewinding and speed adjustment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video instruction** (present): [Multimedia Instruction](../elements/multimedia-instruction.md). Watch the specially produced AU and TTE ultrasound videos, using rewind and speed control to pace their own viewing.
+2. **Tutored pair practice** (practice): [Guided Practice](../elements/guided-practice.md). Practice abdominal ultrasound and transthoracic echocardiography skills in small groups supervised by trained student tutors, sharing devices in alternating examiner/patient pairs.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - 
 

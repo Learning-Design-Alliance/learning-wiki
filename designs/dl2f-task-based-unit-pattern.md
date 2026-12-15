@@ -42,6 +42,12 @@ DL2F organizes instruction into task-based learning units embedded in the existi
 
 - [Dl2F Dynamic Language Learning Framework](../theories/dl2f-dynamic-language-learning-framework.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task-based unit** (organize learning): [Learning Tasks](../elements/learning-tasks.md). Learners work through a task-based learning unit embedded in the existing curriculum structure.
+2. **Group collaboration** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Learners carry out the unit's work in group activities that serve as the design's focal point.
+3. **Real-world communication** (communicate): [Whole-task performance](../elements/whole-task-performance.md). Learners produce integrated performances such as a collaborative podcast, collaborative writing projects, or virtual debates.
+
 ## Related Designs
 
 - [Language-embedded, project-based college-preparatory curriculum integrating content and language objectives](content-language-integration-bricks-and-mortar.md)

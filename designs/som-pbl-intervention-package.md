@@ -46,6 +46,18 @@ The element is the concrete instructional package used in the trial's interventi
 - [Som Pbl Clinical Reasoning Gains](../claims/som-pbl-clinical-reasoning-gains.md) [+M]
 - [Som Pbl No Procedural Skills Gain](../claims/som-pbl-no-procedural-skills-gain.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Symptom template** (orient): [Advance Organizers](../elements/advance-organizers.md). Start from a pre-designed structured mind-map template organized around a central symptom.
+2. **PBL session** (inquire): [Problem-Based Learning](../elements/problem-based-learning.md). Expand the mind map collaboratively in twice-weekly 90-minute PBL sessions.
+3. **Scaffolded cases** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through authentic critical care cases sequenced from symptom recognition to evidence-based decision-making.
+4. **Finalize and submit map** (consolidate): no wiki element named. Finalize the mind map after the session and submit it for assessment.
+5. **Written feedback** (feedback): [Formative Assessment](../elements/formative-assessment.md). Receive written feedback on the submitted map within 72 hours.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ In this inquiry pattern, learners first explore phenomena during Starters and wr
 ## Patterns Used
 - [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): the design elicits students' own questions during starters, has the facilitator curate/sort them into aligned engineering challenge categories, and has teams run investigations that resolve the chosen learner-posed question
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Starters** (Elicit questions): [Question Formulation](../elements/question-formulation.md). Explore the circuit phenomenon and write observations and questions on sentence strips.
+2. **Question sorting** (Set design goals): [Challenge Identification](../elements/challenge-identification.md). Have the facilitator sort student questions into engineering challenge categories serving as design goals.
+3. **Challenge choice** (Commit to goal): no wiki element named. Have student teams choose one challenge to pursue.
+4. **Focused investigation** (Resolve question): [Team-Based Inquiry](../elements/team-based-inquiry.md). Run team investigations that resolve the chosen learner-posed question.
+
 ## Related Designs
 
 - [CCD modeling activity sequence: airplane-model starter, blueprinting, model building, presentations, synthesis](ccd-modeling-activity-sequence.md)

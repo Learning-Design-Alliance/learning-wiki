@@ -40,6 +40,13 @@ The article structures the one-day masterclass into four sequential phases. As p
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Education phase** (theoretical grounding): [Conceptual Overviews](../elements/conceptual-overviews.md). Features two morning lectures on theoretical foundations.
+2. **Training phase** (guided practice): [Guided Practice](../elements/guided-practice.md). Has couples of students characterizing sources under researcher guidance.
+3. **Test phase** (assess learning): [Assess performance](../elements/assess-performance.md). Tests the students following the training phase.
+4. **Discussion of results** (discuss results): [Class Discussion](../elements/class-discussion.md). Debates communicating the results and distributes a mock scientific paper listing all participants as authors.
+
 ## Related Designs
 - 
 

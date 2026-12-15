@@ -44,6 +44,14 @@ Human Structure is the University of Oklahoma College of Medicine's condensed an
 - [Compressed Anatomy Course Maintained Outcomes](../claims/compressed-anatomy-course-maintained-outcomes.md) [+M]
 - [Quiz Feedback Improved Exam Item Performance](../claims/quiz-feedback-improved-exam-item-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core lectures** (Present content): [Lectures](../elements/lectures.md). Deliver foundational anatomy content through traditional lectures alongside clinical correlation lectures.
+2. **Cadaveric dissection** (Apply and teach): [Peer Teaching](../elements/peer-teaching.md). Work through cadaveric dissection in rotating pairs, teaching peers what they dissect.
+3. **Case presentations** (Apply clinically): [Case-Based Learning](../elements/case-based-learning.md). Present case-based work to apply anatomical knowledge to clinical scenarios.
+4. **Ongoing quizzes** (Reinforce and check): [Quizzes](../elements/quizzes.md). Take daily ARS quizzes, weekly laboratory practical quizzes, and online weekend quizzes.
+5. **Summative examinations** (Assess mastery): [Summative Assessment](../elements/summative-assessment.md). Sit three summative examinations judging mastery of the integrated course content.
+
 ## Related Designs
 - 
 

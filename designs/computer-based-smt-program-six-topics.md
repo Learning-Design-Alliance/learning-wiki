@@ -44,6 +44,12 @@ The article developed a self-paced computer-based stress management training (SM
 - [Computer Smt Improves Stress Knowledge Full Sample](../claims/computer-smt-improves-stress-knowledge-full-sample.md) [+M]
 - [Computer Smt Coping Gains With Sufficient Time](../claims/computer-smt-coping-gains-with-sufficient-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill acquisition** (teach): [Self-Paced Learning](../elements/self-paced-learning.md). Work through the six self-paced topics of behavioral, communication, and cognitive techniques at one lesson per week during working hours.
+2. **Practice** (apply): [Practice](../elements/practice.md). Move from skill acquisition into practice, applying the coping skills with sufficient time between lessons to use them.
+3. **Weekly e-mail support** (sustain): no wiki element named. Receive weekly e-mails of encouragement, congratulations, and application enhancement relayed by the workplace coordinator.
+
 ## Related Designs
 - 
 

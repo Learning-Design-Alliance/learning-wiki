@@ -43,6 +43,14 @@ A socially-inclusive, university-offered adapted aquatic exercise (AE) class des
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assistant preparation** (training): [Provide guidance](../elements/provide-guidance.md). Undergraduates receive intensive education and training before supporting participants.
+2. **Pairing** (support): no wiki element named. Each participant is paired with two to three trained exercise personal assistants.
+3. **Initial assessment** (assessment): [Assess performance](../elements/assess-performance.md). Participants undergo physical assessments that shape their individualized exercise programs.
+4. **Regular classes** (practice): [Practice](../elements/practice.md). Participants exercise in twice-weekly 50-minute classes during the semester.
+5. **Supervised adjustment** (feedback): no wiki element named. The instructor supervises so assistants can adjust programs to participant needs.
+
 ## Related Designs
 - 
 

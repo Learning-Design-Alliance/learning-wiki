@@ -40,6 +40,14 @@ A lesson-level instructional pattern for clinical skills teaching that embeds pe
 - [Peer Roleplay Improves Nontechnical Clinical Competencies](../claims/peer-roleplay-improves-nontechnical-clinical-competencies.md) [+M]
 - [Peer Roleplay Increases Gynecology Course Engagement](../claims/peer-roleplay-increases-gynecology-course-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case-based introduction** (introduce): [Case-Based Learning](../elements/case-based-learning.md). Opens the session with a clinical case after theoretical instruction.
+2. **Group formation with rubrics** (organize): no wiki element named. Forms small groups and distributes assessment rubrics and procedural guidelines.
+3. **Instructor role-play demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). The instructor models the examination by role-playing the patient behind the anatomical model.
+4. **Peer practice with assessment** (practice): [Role-Playing](../elements/role-playing.md). Students practice the examination on peers in their groups, assessing each other with the rubrics.
+5. **Facilitated observation** (observe): no wiki element named. Closes the session with facilitated observation as the instructor monitors group progress.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,14 @@ The pattern organizes a mathematics unit as repeated small-group argumentation a
 - [Argumentation Improves Maths Attitude Functions](../claims/argumentation-improves-maths-attitude-functions.md) [+M]
 - [Argumentation Increases Willingness For Argumentation](../claims/argumentation-increases-willingness-for-argumentation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small groups** (form groups): no wiki element named. The class is divided into small groups of about four to six students.
+2. **Argumentation activities** (construct claims): no wiki element named. Groups work through researcher-prepared argumentation activities, nine in total across the function subject.
+3. **Claim defense** (defend claims): [Justification & Argumentation](../elements/justification-argumentation.md). Each group defends its claims in group discussion.
+4. **Rebuttal** (confute): [Rebuttals](../elements/rebuttals.md). Students who doubt a claim confute it by raising a new claim, with constant teacher interaction.
+5. **Whole-class sharing** (share): [Class Discussion](../elements/class-discussion.md). Groups share their defended claims with the whole class.
+
 ## Related Designs
 - 
 

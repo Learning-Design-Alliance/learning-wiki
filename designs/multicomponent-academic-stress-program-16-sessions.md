@@ -40,6 +40,17 @@ A structured intervention for university students consisting of "16 individual s
 - Multicomponent Program Increased Rsi Pre Post [+M]
 - [Sixty Six Percent Improved Stress Management](../claims/sixty-six-percent-improved-stress-management.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test evaluation** (measure baseline): [Assess performance](../elements/assess-performance.md). Assesses each participant's psychophysiological stress profile before the intervention begins.
+2. **Psychoeducation** (teach concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Delivers one asynchronous online session on academic stress conceptualization, sources, symptoms, risk and protective factors, and coping.
+3. **Daily online mindfulness** (train self-regulation): [Emotion Regulation](../elements/emotion-regulation.md). Leads ten daily online sessions of body scan and breathing awareness meditations to build stress self-regulation.
+4. **Biofeedback-assisted mindfulness** (guide biofeedback): [Immediate Feedback](../elements/immediate-feedback.md). Runs three in-person sessions in which participants meditate while watching an HRV-driven video mirroring their physiology.
+5. **Post-test evaluation** (measure outcomes): [Assess performance](../elements/assess-performance.md). Repeats the psychophysiological stress-profile evaluation to gauge change after the program.
+
+## Principles Applied
+- [Mindfulness Activities](../principles/mindfulness-activities.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,17 @@ The course content is organized as a bottom-up progression: lectures begin "deve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Atoms & materials** (foundations): [Lectures](../elements/lectures.md). Lectures develop an atomistic approach towards the materials and structures.
+2. **Devices** (builds up): [Lectures](../elements/lectures.md). Lectures move to understanding devices built on the material characteristics.
+3. **Systems** (integrates): [Lectures](../elements/lectures.md). Lectures culminate in complex systems comprising of various devices.
+4. **Nanofabrication** (observes practice): [Demonstration](../elements/demonstration.md). Silicon Run documentaries and lab tours show how nanoscale structures are fabricated.
+5. **Characterization** (observes practice): [Demonstration](../elements/demonstration.md). Lab tours and documentaries support the nanoscale characterization unit.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

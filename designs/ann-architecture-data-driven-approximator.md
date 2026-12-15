@@ -44,6 +44,14 @@ The article presents the ANN as a layered computational model inspired by the hu
 - Ann Predicts G Matching Experimental Compound Pendulum [+M]
 - [Hidden Node Count Ann Overfitting Underfitting](../claims/hidden-node-count-ann-overfitting-underfitting.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Measure the pendulum** (collect data): [Experimentation](../elements/experimentation.md). Experimentally measure the pendulum parameters that will feed the network.
+2. **Prepare the data** (preprocess & split): [Data Analysis](../elements/data-analysis.md). Min-max normalize the measurements and divide them into training, validation, and test sets.
+3. **Build and train the network** (construct & train): no wiki element named. Construct the model in Python/TensorFlow and train it on the normalized data.
+4. **Tune the hidden layer** (adjust model): no wiki element named. Vary the hidden node count and observe the effects on overfitting and underfitting.
+5. **Test against experiment** (evaluate): [Data Analysis](../elements/data-analysis.md). Check whether the trained network's predictions match the experimental pendulum results.
+
 ## Related Designs
 - 
 

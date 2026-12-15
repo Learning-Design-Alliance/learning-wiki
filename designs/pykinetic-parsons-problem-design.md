@@ -45,6 +45,13 @@ The article's Parsons problems differ from common implementations in four ways t
 - [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](../claims/se-prompts-harder-to-guess-questions.md) [+W]
 - [High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts](../claims/hp-students-score-higher-se-prompts.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See the problem** (present): no wiki element named. Views all the single-line LOCs, pre-indented, in the same combined area where the problem is solved.
+2. **Order the lines** (practice): [Practice](../elements/practice.md). Arranges the single-LOC blocks into a correct program to build code sequencing skill.
+3. **Answer SE prompts** (explain): [Conceptual Questioning](../elements/conceptual-questioning.md). Answers menu-based prompts attached to incomplete LOCs upon solving them, targeting procedural and conceptual knowledge.
+4. **Get feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives guidance on incorrect menu choices so misconceptions are corrected.
+
 ## Related Designs
 - Pykinetic Mobile Python Tutor
 

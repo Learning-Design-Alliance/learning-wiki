@@ -41,6 +41,12 @@ The erratum corrects the attribution of the computer-based instruction (CBI) mod
 
 - [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](../claims/practice-presence-raises-cbi-posttest-achievement.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Excel instruction** (teach): no wiki element named. Teaches basic Excel functions and classroom spreadsheet application.
+2. **Problem scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Provides students a problem scenario adapted from the Pollard et al. (2003) curricular computing materials.
+3. **Practice** (apply): no wiki element named. Has learners work practice activities within the computer-based lesson.
+
 ## Related Designs
 - 
 

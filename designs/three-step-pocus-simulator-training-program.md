@@ -41,6 +41,12 @@ A standardized three-step pathway for teaching the abdominal POCUS procedure to 
 ### Claims
 - [Simulator Training Efficiency Gains Both Groups](../claims/simulator-training-efficiency-gains-both-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **E-learning module** (build knowledge): [Procedural Information](../elements/procedural-information.md). Complete an expert-reviewed online module on the abdominal POCUS procedure, ending in a theoretical assessment with individualized feedback.
+2. **Simulator sessions** (practice skill): [Simulation](../elements/simulation.md). Train the abdominal POCUS procedure across two simulator-based sessions using standardized exercises.
+3. **Blinded practical evaluation** (evaluate performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform the abdominal POCUS procedure for blinded expert evaluators scored with an OSATS grid and checklist.
+
 ## Related Designs
 - 
 

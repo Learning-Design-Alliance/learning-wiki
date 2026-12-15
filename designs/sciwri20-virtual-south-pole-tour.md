@@ -41,6 +41,12 @@ For the virtually organized ScienceWriters 2020 conference, IceCube produced an 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to IceCube** (introduce): no wiki element named. Opens the hour by introducing IceCube and its science to the audience through an educator-produced video.
+2. **Virtual South Pole tour** (situate): no wiki element named. Shows the audience the South Pole facilities through prerecorded winterover footage.
+3. **Live AR app demo** (demonstrate): [Demonstration](../elements/demonstration.md). Demonstrates the augmented reality app ICEcuBEAR live for the audience.
+
 ## Related Designs
 - 
 

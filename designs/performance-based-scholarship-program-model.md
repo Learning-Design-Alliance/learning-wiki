@@ -44,6 +44,14 @@ A financial aid intervention in which students are paid at multiple points durin
 - [Pbs Increase Benchmark Meeting Except New York](../claims/pbs-increase-benchmark-meeting-except-new-york.md) [+S]
 - [Pbs Increase First Year Credits Most Sites](../claims/pbs-increase-first-year-credits-most-sites.md) [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the term** (entry): no wiki element named. Students begin a term with the scholarship layered on top of aid they already receive, with no gate on prior performance.
+2. **Pursue credits** (perform): no wiki element named. Students take their courses and work toward earning the required number of credits during the semester.
+3. **Benchmark check** (assess): [Assess performance](../elements/assess-performance.md). At each payment point the program checks whether students earned the specified credits with a C or better.
+4. **Payment released** (reward): no wiki element named. Students who meet the benchmark are paid the term's scholarship amount directly, free to spend it as they choose.
+5. **Repeat across terms** (sustain): no wiki element named. The earn-check-pay cycle runs for two to four semesters, tracking students toward persistence and degree completion.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ A two-session (two three-hour sessions over two days) remote short course introd
 - [Fipy Short Course Improved Pde Self Efficacy](../claims/fipy-short-course-improved-pde-self-efficacy.md) [+M]
 - [Pde Visualisation Most Valued By Students](../claims/pde-visualisation-most-valued-by-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course setup** (prepare environment): [Procedural Information](../elements/procedural-information.md). Follow a step-by-step pre-course document to install Anaconda and the Spyder IDE before the course.
+2. **Study commented code** (observe worked solutions): no wiki element named. Study the course's fully commented code, with each line explained, before writing their own.
+3. **Work through exercises** (practice solving PDEs): no wiki element named. Attempt the course's exercises in FiPy to practice numerically solving PDEs in Python.
+4. **Visualise results** (post-process simulations): [Creating Visual Representations](../elements/creating-visual-representations.md). Use ParaView to visualise and post-process the outputs of their PDE simulations in the final exercise.
+
 ## Related Designs
 - 
 

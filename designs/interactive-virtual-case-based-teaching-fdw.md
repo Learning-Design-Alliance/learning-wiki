@@ -46,6 +46,12 @@ A 90-minute virtual workshop, delivered twice, that demonstrates interactive tea
 ### Claims
 - [Faculty Development Virtual Teaching Workshop High Ratings](../claims/faculty-development-virtual-teaching-workshop-high-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tool demonstration** (demonstrates): [Demonstration](../elements/demonstration.md). Shows interactive teaching tools in use within videoconferencing platforms for case-based teaching.
+2. **Experience as learners** (immerses): [Digital Tools](../elements/digital-tools.md). Participants try each interactive tool firsthand from the learner perspective.
+3. **Breakout integration planning** (transfers): no wiki element named. Small groups plan how to integrate tools into case-based sessions of different sizes, considering anonymity and learner level.
+
 ## Related Designs
 - 
 

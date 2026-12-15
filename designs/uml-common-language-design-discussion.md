@@ -39,6 +39,13 @@ The APC uses the Unified Modelling Language in a lecture combined with paper-and
 ### Claims
 - [Carpentry Style Design Principles Exercises](carpentry-style-design-principles-exercises.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **UML lecture** (establish language): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents only the UML subset needed to discuss design issues on paper or blackboard.
+2. **Physics analogy** (connect): [Analogies](../elements/analogies.md). Discusses UML concepts as analogous to developing formulae or Feynman diagrams to simplify understanding a physics problem.
+3. **Paper-and-pencil exercises** (practice): no wiki element named. Learners sketch UML diagrams by hand to discuss software design issues.
+4. **UML across the school** (sustain): no wiki element named. Uses UML diagrams consistently to present more advanced topics throughout the school.
+
 ## Related Designs
 - 
 

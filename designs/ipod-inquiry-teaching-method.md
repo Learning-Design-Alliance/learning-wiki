@@ -43,6 +43,13 @@ The iPod inquiry teaching method is a constructivist science inquiry sequence in
 - [Ipod Inquiry Improves Air Concept Comprehension](../claims/ipod-inquiry-improves-air-concept-comprehension.md) [+M]
 - [Ipod Inquiry Improves Scientific Attitudes](../claims/ipod-inquiry-improves-scientific-attitudes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Invitation** (invites): no wiki element named. Opens the sequence by inviting students into the inquiry without over-guiding them.
+2. **Prediction** (elicits ideas): [Prediction](../elements/prediction.md). Students commit to predictions that expose their prior misconceptions.
+3. **Operation** (experiments): [Experimentation](../elements/experimentation.md). Students carry out hands-on operations and record their findings.
+4. **Discussion** (shares ideas): [Peer Discussion](../elements/peer-discussion.md). Every student shares ideas as explanation is converted into peer discussion.
+
 ## Related Designs
 
 - [Argumentation Based Science Learning (ABSL) approach](absl-argumentation-based-science-learning.md)

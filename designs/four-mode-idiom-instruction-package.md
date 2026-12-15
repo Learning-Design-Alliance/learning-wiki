@@ -38,6 +38,14 @@ The study’s treatment consisted of four ways of presenting the same 100 idioms
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Movie-clip viewing and guessing** (present): [Demonstration](../elements/demonstration.md). Watch short YouTube clips and guess the idioms' meanings.
+2. **Sentence writing with feedback** (practice): [Provide Feedback](../elements/provide-feedback.md). Write sentences using the idioms and receive corrective feedback.
+3. **PowerPoint definitions** (explain): [Direct instruction](../elements/direct-instruction.md). Work through slides showing each idiom and its definition.
+4. **Role-play performance** (perform): [Role-Playing](../elements/role-playing.md). Practice and perform short conversational stories containing the idioms.
+5. **L1 equivalent support** (support): no wiki element named. Receive the Persian equivalent of each idiom.
+
 ## Related Designs
 - 
 

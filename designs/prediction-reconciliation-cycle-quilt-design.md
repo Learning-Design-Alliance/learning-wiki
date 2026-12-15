@@ -44,6 +44,18 @@ Both QuILT versions embed recurring cycles in which students predict outcomes, r
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring recurring tutorial tasks in which students commit to predictions about quantum optics outcomes, observe results via scaffolding and simulations, and reconcile discrepancies between prediction and observation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (commit): [Prediction](../elements/prediction.md). Students commit to predictions about quantum optics outcomes before observing results.
+2. **Scaffold & observe** (guide observation): [Simulation](../elements/simulation.md). Scaffolding is provided, including engagement with a computer simulation, so students observe results.
+3. **Reconcile** (resolve discrepancies): no wiki element named. Students reconcile discrepancies between their predictions and their observations.
+4. **Connect math to meaning** (link representations): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). In the hybrid version, explicit prompts connect mathematical results to physical meaning.
+5. **Self-check** (monitor understanding): [Self-Assessment](../elements/self-assessment.md). At self-monitoring checkpoints, students assess their understanding before proceeding.
+6. **Ramp complexity** (increase difficulty): no wiki element named. Students move through recurring cycles with problem difficulty gradually increased.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

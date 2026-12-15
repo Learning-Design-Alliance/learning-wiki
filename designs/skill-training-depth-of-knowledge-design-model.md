@@ -41,6 +41,15 @@ The article organizes its training design and analyses around models of learning
 ### Claims
 - [Declarative Conceptual Skill Mastery Predicts Exams Application Does Not](../claims/declarative-conceptual-skill-mastery-predicts-exams-application-does-not.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduce declarative knowledge** (introduce): no wiki element named. Introduce surface-level declarative knowledge about the skill.
+2. **Consolidate to conceptual understanding** (consolidate): no wiki element named. Consolidate that declarative knowledge into conceptual understanding of the skill.
+3. **Prepare transfer** (transfer): [Transfer Tasks](../elements/transfer-tasks.md). Include activities that promote transfer so learners can apply skills in authentic settings.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - 
 

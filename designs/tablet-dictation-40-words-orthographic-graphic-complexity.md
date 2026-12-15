@@ -41,6 +41,11 @@ A digital-tablet single-word dictation task used to dissociate spelling from gra
 - [Dyslexia Graphic Complexity Handwriting Impact](../claims/dyslexia-graphic-complexity-handwriting-impact.md) [+M]
 - [Dyslexia No Global Handwriting Quality Deficit](../claims/dyslexia-no-global-handwriting-quality-deficit.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tablet dictation of 40 words** (Perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Children write 40 single-word dictation items on a digital tablet, with the word set varying in both orthographic and graphic complexity.
+2. **Scoring on three measures** (Assess): [Assess performance](../elements/assess-performance.md). Score the written words on spelling accuracy, handwriting quality, and handwriting speed to dissociate spelling from graphomotor performance and allow group comparisons.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,18 @@ The inter-academic paediatric laparoscopic surgery degree (IAD_PLSC) is a French
 - [5Mm Ilk Mastery Stable Knot Time Improved](../claims/5mm-ilk-mastery-stable-knot-time-improved.md) [+M]
 - [3Mm Osats Improved Between Sessions](../claims/3mm-osats-improved-between-sessions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical training** (build foundations): no wiki element named. Receive theoretical training from experts before practical work.
+2. **Mentored pelvitrainer practice** (guided simulation): [Simulation](../elements/simulation.md). Train on pelvitrainers under consultant supervision.
+3. **Paired alternating observation** (peer observation): no wiki element named. Work in pairs, alternating 15-minute stretches of training and observation.
+4. **Knot practice** (skill repetition): no wiki element named. Repeat intracorporeal laparoscopic knot tying with 5-mm and 3-mm instruments.
+5. **Second session** (spaced re-practice): [Spaced Repetition](../elements/spaced-repetition.md). Return five months later for a second one-week practical session.
+6. **Final practical evaluation** (assess mastery): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete the final practical evaluation scored with an adapted OSATS and knot completion time.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

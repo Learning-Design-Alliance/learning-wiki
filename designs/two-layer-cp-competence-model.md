@@ -40,6 +40,11 @@ The article proposes that competitive programming skill comprises two analytical
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Layer 1: algorithmic problem-solving** (builds foundations): [Problem Solving](../elements/problem-solving.md). Introductory courses target algorithmic problem-solving competence — representing problems, recognizing paradigms, decomposing, implementing, debugging, and explaining — separately from contest performance.
+2. **Layer 2: contest performance** (trains performance): no wiki element named. An advanced capstone targets contest-performance competence — triage, time allocation, risk management, and team communication under contest constraints.
+
 ## Related Designs
 
 - [Three-layer competency map linking graduate attributes to measurable behaviors](three-layer-competency-map-ai-curriculum.md)

@@ -49,6 +49,14 @@ JiTT is a teaching and learning approach that combines traditional in-class inst
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running its whole course sequence as the JiTT feedback loop: weekly web-based Warm Up assignments whose responses faculty review before class and use to tailor the active-learning class session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm Up** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete weekly web-based Warm Up assignments before class.
+2. **Tailored class session** (apply): [In-Class Activities](../elements/in-class-activities.md). Attend an active-learning class session shaped by their Warm Up responses.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [Ten-phase JiTT lesson sequence for English reading and writing with vocational students](jitt-ten-phase-english-lesson-pattern.md)

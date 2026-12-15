@@ -42,6 +42,13 @@ A digitally enhanced lab experiment for determining the electron charge-to-mass 
 - Ar Fine Beam Tube Measurement Accuracy [+M]
 - [Ar Measurement Series Quick Single Student](../claims/ar-measurement-series-quick-single-student.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AR-assisted parameter reading** (measure): [Experimentation](../elements/experimentation.md). Gather acceleration voltage and coil current, displayed as real-time numerical values on the HoloLens.
+2. **Virtual-ruler beam measurement** (measure): [Experimentation](../elements/experimentation.md). Move a gesture-controlled virtual ruler into the beam plane to measure the circular path diameter.
+3. **Data recording** (capture): no wiki element named. Save the measured values to a CSV file using a record button.
+4. **Later analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze the saved measurement data to determine the electron charge-to-mass ratio.
+
 ## Related Designs
 - 
 

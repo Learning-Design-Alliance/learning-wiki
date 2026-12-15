@@ -44,6 +44,13 @@ The article advocates a localized, family-oriented approach to cancer early dete
 - [Self-directed learning ability did not differ after baseline adjustment between medical interns in a 3D printing-assisted family-school-hospital programme and a non-randomised traditional-teaching group](../claims/fsph-3d-model-improves-self-directed-learning.md) [~W]
 - [Medical interns in a 3D printing-assisted family-school-hospital programme had higher social medical curiosity scores after baseline adjustment than a non-randomised traditional-teaching group](../claims/fsph-3d-model-improves-social-medical-curiosity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative platform** (Connect resources): no wiki element named. Interns learn within a platform that pools hospital, university and family resources.
+2. **3D-printed tumor models** (Make tangible): [Concrete Modeling](../elements/concrete-modeling.md). Interns study urinary system tumor early screening assisted by 3D-printed models.
+3. **Tutor-guided family cases** (Guide practice): [Case-Based Learning](../elements/case-based-learning.md). Interns work through real health cases of relatives under tutor guidance.
+4. **Family health guidance** (Apply): [Application](../elements/application.md). Interns turn clinical knowledge into the ability to give health guidance to families.
+
 ## Related Designs
 
 - [3D printing-assisted family-school-hospital collaborative education model for urinary system tumor early screening](fsph-3d-printing-collaborative-education-model.md)

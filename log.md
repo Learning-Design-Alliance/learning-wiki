@@ -12,6 +12,7 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-15
 
+* **Edit**: 4,848 designs, 1,197 with principles, 375 more with patterns — Element sequences (`## Sequence`, sequence_designs.py: phases quoted from the page, elements agreed by two models), `## Principles Applied` where the page says it applies one, and re-judged design-pattern links (link_design_patterns.py --rejudge)
 * **Ingest**: [patterns/5e-instructional-model](patterns/5e-instructional-model.md) — Pattern mined from the wiki's designs and strategies (mine_patterns.py --mine, --join; two models agreed it is new and general), written by write_mined_patterns.py and checked against its claims by a second model
 * **Ingest**: [patterns/analog-enactment-game](patterns/analog-enactment-game.md) — Pattern mined from the wiki's designs and strategies (mine_patterns.py --mine, --join; two models agreed it is new and general), written by write_mined_patterns.py and checked against its claims by a second model
 * **Ingest**: [patterns/assumption-surfacing-and-revision](patterns/assumption-surfacing-and-revision.md) — Pattern mined from the wiki's designs and strategies (mine_patterns.py --mine, --join; two models agreed it is new and general), written by write_mined_patterns.py and checked against its claims by a second model

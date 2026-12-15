@@ -41,6 +41,17 @@ The article implements DeepSeek-assisted PBL inside a teacher-led structure: ins
 ### Claims
 - [Deepseek Pbl Satisfaction And Accuracy Concerns](../claims/deepseek-pbl-satisfaction-and-accuracy-concerns.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Faculty pre-class review** (vet): no wiki element named. Instructors review AI-generated materials prior to classroom use.
+2. **Critical-evaluation training** (prepare): [Provide guidance](../elements/provide-guidance.md). Students receive training in critically evaluating AI-generated information.
+3. **AI-assisted PBL discussion** (inquire): [Problem Scenario](../elements/problem-scenario.md). Fourth-year medical students work through DeepSeek-assisted PBL on glaucoma while instructors join the discussions.
+4. **Cross-referencing against textbooks** (verify): [Resource Evaluation](../elements/resource-evaluation.md). Students critically cross-reference AI-generated information against standard ophthalmology textbooks.
+5. **Real-time correction** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Instructors correct misleading AI outputs in real time during class.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

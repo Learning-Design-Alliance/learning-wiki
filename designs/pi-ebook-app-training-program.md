@@ -44,6 +44,13 @@ A smartphone E-book app built with SimMAGIC software on the 2014 pressure-ulcer 
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the pressure-injury guideline content as learner-paced multimedia e-book sections that pause for preset question prompts, give interactive feedback, and end in self-learning practice per session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study e-book section** (present content): no wiki element named. Reads the pressure-injury guideline content as learner-paced multimedia e-book sections.
+2. **Preset question prompts** (pose questions): [Structured Questioning](../elements/structured-questioning.md). Pauses each section at preset question prompts that the learner answers.
+3. **Interactive feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receives interactive learning feedback on their answers in every session.
+4. **Self-learning practice** (practice): [Practice](../elements/practice.md). Ends each session with self-learning practice on the guideline content.
+
 ## Related Designs
 - 
 

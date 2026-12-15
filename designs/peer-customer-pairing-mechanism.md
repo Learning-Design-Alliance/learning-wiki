@@ -43,6 +43,15 @@ Peer-customers is a customer-pairing mechanism for hands-on final projects in wh
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pitch a problem** (surface needs): [Problem Presentation](../elements/problem-presentation.md). Each student pitches one personal problem they want a classmate-built solution for.
+2. **Select pitches** (choose projects): no wiki element named. Student voting plus instructor curation decide which pitched problems become team projects.
+3. **Pair with peer-customer** (assign customers): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Each team is paired with a peer-customer from the class who sits outside the team.
+4. **Assess needs** (elicit requirements): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams work with their dissociated peer-customer to practice customer needs assessment and surveying.
+5. **Build the solution** (construct solution): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Teams design and build a hands-on final-project solution for their real client.
+6. **Test against metrics** (verify system): [Experimentation](../elements/experimentation.md). Teams run system testing against the metrics their peer-customer has defined.
+
 ## Related Designs
 - 
 

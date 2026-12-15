@@ -45,6 +45,12 @@ The study's core instrument is a geometry test built on the cube object: "There 
 - [Elementary students' internal thinking in geometry involves two types of distortion: process and product](../claims/distortion-process-product-types.md) [+W]
 - [Analogy functions as a problem-solving process in students' cube-net representation](../claims/analogy-problem-solving-cube-nets.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Style and ability classification** (classify): no wiki element named. Students take a learning-style test and a mathematics ability test so they can be classified before the main task.
+2. **Cube-net exploration test** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students work statements that have them explore cube nets from a given cube object and justify their answers.
+3. **Unstructured deep interview** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). An interviewer follows the student's narration and spontaneously generates questions to surface their internal cube-to-net process.
+
 ## Related Designs
 - 
 

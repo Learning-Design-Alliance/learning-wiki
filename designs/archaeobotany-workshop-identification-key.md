@@ -40,6 +40,13 @@ The workshop had students reconstruct changing landscapes during the transition 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Char a reference collection** (prepare): no wiki element named. Char plant remains at 220-240°C for four hours to create a reference collection.
+2. **Identify the seeds** (identify): [Data Analysis](../elements/data-analysis.md). Analyse charred seed assemblages using the simplified visual identification key.
+3. **Categorise environments** (categorise): [Graphic Organizers](../elements/graphic-organizers.md). Sort species such as hazelnut and wheat into forests, meadow and farmland with the categorisation table.
+4. **Reconstruct landscape change** (reconstruct): no wiki element named. Reconstruct changing landscapes across the Neolithic transition from the seed evidence.
+
 ## Related Designs
 
 - [E-learning environment with virtual tours of Gardom's Edge for FE/HE teaching and school virtual field trips](gardoms-edge-elearning-virtual-tour.md)

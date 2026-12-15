@@ -40,6 +40,17 @@ Within the interiorization stage, master classes in creation and presentation of
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students define and develop their own open-ended socially significant projects (culture, healthy lifestyle, inclusive environment, civic space), equipped through master classes and collaboration with teachers and curators, culminating in public submission to a city youth self-government competition
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Master class** (demonstrate): [Demonstration](../elements/demonstration.md). Students attend master classes on how to create and present projects.
+2. **Problem discussion** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). The master classes close by discussing current problems and ways of solving them.
+3. **Project development** (create): [Application](../elements/application.md). Students develop socially significant projects on culture, healthy lifestyle, inclusion, and civic space.
+4. **Competition submission** (share): [Public Product](../elements/public-product.md). The finished projects are entered into a city youth self-government competition.
+5. **Civic participation** (act): [Act](../elements/act.md). Students take on real roles as forum participants, self-government members, project moderators, and volunteers.
+
 ## Related Designs
 
 - [Three-stage model of formation of creative civil activity of student youth](three-stage-civil-activity-formation-model.md)

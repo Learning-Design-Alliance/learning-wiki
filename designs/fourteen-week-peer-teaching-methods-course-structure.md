@@ -39,6 +39,15 @@ The teaching methods course was organized as fourteen weeks of three contact hou
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content session** (present content): no wiki element named. Attends a first weekly session of content such as lesson planning, behavioral objectives, and questioning strategies.
+2. **In-class activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Participates in in-class activities that earn marks alongside attendance.
+3. **Weekly assignments** (practice): no wiki element named. Completes weekly assignments such as formulating sample objectives and preparing practice activities.
+4. **Peer teaching session** (teach peers): [Peer Teaching](../elements/peer-teaching.md). Practices teaching in the second weekly session of peer teaching.
+5. **Midterm exam** (assess): [Assess performance](../elements/assess-performance.md). Sits the midterm exam worth 20 marks.
+6. **Final written exam** (assess): [Summative Assessment](../elements/summative-assessment.md). Sits the final written exam worth 50 marks.
+
 ## Related Designs
 
 - [Two-presentation weekly structure pairing typically developing learners' perspective with exceptional learning needs perspective](dual-perspective-weekly-literacy-presentations.md)

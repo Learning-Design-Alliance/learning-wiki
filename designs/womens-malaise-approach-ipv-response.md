@@ -44,6 +44,14 @@ The women's malaise approach treats non-specific somatic and emotional symptoms 
 - [La Virgen Four Ipv Outcomes](../claims/la-virgen-four-ipv-outcomes.md) [+M]
 - [Committed Subgroup Inspires Colleagues](../claims/committed-subgroup-inspires-colleagues.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Biopsychosocial training** (prepare): no wiki element named. Health professionals are trained in the biopsychosocial approach before working with the malaise lens.
+2. **Malaise-framed consultation** (reframe): no wiki element named. The consultation treats non-specific somatic and emotional symptoms as contextual, subjective and gender-related through a person-centred lens.
+3. **Ease detection** (detect): no wiki element named. Professionals detect women's malaise rather than IPV when women do not recognise their situation as IPV.
+4. **Refer to therapeutic group** (support): no wiki element named. Providers refer women to the therapeutic group as part of a woman-centred response.
+5. **Monthly case discussions** (team learning): [Case-Based Learning](../elements/case-based-learning.md). Professionals meet monthly to discuss cases, smoothing team learning on how to respond to IPV.
+
 ## Related Designs
 - Cognitive Load Management
 

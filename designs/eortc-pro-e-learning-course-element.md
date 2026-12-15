@@ -41,6 +41,17 @@ A web-based e-learning course under development to support health care professio
 - [Preference Practical Examples Pro E Learning](../claims/preference-practical-examples-pro-e-learning.md) [+M]
 - [Interactive Components Knowledge Practice Transfer](../claims/interactive-components-knowledge-practice-transfer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study module content** (present information): no wiki element named. Works through the module's written information and graphics on PROs in clinical routine.
+2. **Practical examples** (exemplify): [Worked Examples](../elements/worked-examples.md). Studies topic-specific practical examples of using EORTC PRO measures.
+3. **Case vignettes** (practise communication): [Case-Based Learning](../elements/case-based-learning.md). Engages with interactive case vignettes to integrate PROs into patient communication.
+4. **Knowledge-practice transfer** (apply): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Uses interactive components to transfer PRO knowledge into oncology practice.
+5. **Learning progress tests** (assess): no wiki element named. Takes tests of learning progress toward certification.
+
+## Principles Applied
+- [User-Centered Design for Learning](../principles/user-centered-design-for-learning.md)
+
 ## Related Designs
 - 
 

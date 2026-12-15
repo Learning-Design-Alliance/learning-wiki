@@ -41,6 +41,16 @@ The FSMPA program comprised four modules — Functional Music Gymnastics, Fun Sn
 ### Claims
 - [Fsmpa Within Group All Domains](../claims/fsmpa-within-group-all-domains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rhythmic warm-up** (Warm up): no wiki element named. Opens the session with Functional Music Gymnastics, a rhythmic warm-up synchronized to its music track.
+2. **Aerobic games** (Energize): no wiki element named. Continues into the Fun Snake Run module of aerobic games at matched tempo and intensity.
+3. **Skill conditioning** (Condition): [Cooperative Learning](../elements/cooperative-learning.md). Builds fitness and teamwork through Figure Skipping Rope, with synchronized rope-skipping in teams of 4–5 students.
+4. **Cool-down** (Recover): no wiki element named. Closes the session with Yoga-Based Relaxation as a cool-down.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - [Progressive rope-skipping sequencing: one new exercise per session with review-and-connect phases](progressive-rope-skipping-sequencing-pattern.md)

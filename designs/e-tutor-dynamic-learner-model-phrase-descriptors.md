@@ -40,6 +40,13 @@ E-Tutor's learner model provides a dynamic assessment of each learner by conside
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grammar exercises** (practice): [Drill & Practice](../elements/drill-practice.md). Uses each grammar skill in exercises, generating evidence of successful or unsuccessful use.
+2. **Dynamic assessment** (assess): [Assess performance](../elements/assess-performance.md). Has past and current performance and behavior turned into per-skill scores and phrase descriptors.
+3. **Rank-tuned feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives error-contingent feedback whose wording and amount depend on the learner's rank per skill.
+4. **Targeted remediation** (remediate): no wiki element named. Works remedial exercises that target the individual weaknesses tracked for each grammar skill.
+
 ## Related Designs
 
 - [Retrieval-augmented Conversational AI Tutor with modular GROW-aligned coaching routines](rag-conversational-ai-tutor-modular-coaching-routines.md)

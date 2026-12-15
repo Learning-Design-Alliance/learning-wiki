@@ -41,6 +41,12 @@ The pattern is a three-stage sequence: (1) subgroup programming of a free-fall f
 ### Claims
 - [K9 Students Apply Ct Skills Accelerated Motion](../claims/k9-students-apply-ct-skills-accelerated-motion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Program and simulate free fall** (model): [Simulation](../elements/simulation.md). Subgroups program a free-fall function, test it, simulate a 3.8 m drop with a 0.05-second time step, and graph position and velocity.
+2. **Derive and compare fall-time formula** (compare): [Data Analysis](../elements/data-analysis.md). Students derive and implement a fall-time formula, then compare it against the mean of 30 experimental trials.
+3. **Interpret provided code** (assess): [Assess performance](../elements/assess-performance.md). Each student individually writes an interpretation of a provided program simulating free fall from 100 m to demonstrate CT skills.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The article constructed structured tasks in which students read a short vignette
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem vignette** (Present scenario): [Problem Scenario](../elements/problem-scenario.md). Students read a short vignette describing an everyday problem in science, social, or entrepreneurial domains.
+2. **Mind-map exploration** (Activate knowledge): no wiki element named. Learners explore relevant knowledge in a mind map.
+3. **Question framing** (Frame problem): [Question Formulation](../elements/question-formulation.md). Learners frame the problem as a question.
+4. **Idea generation** (Generate ideas): no wiki element named. Learners generate as many different and original ideas as possible in ten minutes.
+5. **Idea selection** (Select ideas): [Decision-Making](../elements/decision-making.md). Learners select their three most creative ideas.
+
 ## Related Designs
 - 
 

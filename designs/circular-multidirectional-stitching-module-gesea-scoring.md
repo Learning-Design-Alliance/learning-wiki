@@ -39,6 +39,12 @@ The study used a specially designed circular suturing training module with "four
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multi-directional stitching task** (practice): [Whole-task performance](../elements/whole-task-performance.md). Perform circular multi-directional stitching through four incisions on the sponge module with marked needle entry/exit points.
+2. **Blinded video scoring** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have the recorded operation video scored by two blinded surgeons with the GESEA-based rubric.
+3. **Workload self-report** (measure): no wiki element named. Report perceived workload on the six-domain NASA-TLX 20-point scale.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The intervention is a coach education program whose "duration of the training pr
 - [Coach Authentic Leadership Self Rating Increase](../claims/coach-authentic-leadership-self-rating-increase.md) [+M]
 - [Players Decision Making Competence Increase Control Decline](../claims/players-decision-making-competence-increase-control-decline.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relational transparency session** (build communication): [Role-Playing](../elements/role-playing.md). Trains the coaches' communication and listening skills through inquiry tasks, role play and group dynamics.
+2. **Internalized morality session** (explore values): no wiki element named. Has the coaches work on personal and group values.
+3. **Balanced processing session** (practice decisions): [Decision-Making](../elements/decision-making.md). Addresses the ethics of decision-making in sports leadership.
+4. **Self-awareness session** (analyze effectiveness): [Individual Reflection](../elements/individual-reflection.md). Has the coaches analyze their personal effectiveness to build self-awareness.
+
 ## Related Designs
 - 
 

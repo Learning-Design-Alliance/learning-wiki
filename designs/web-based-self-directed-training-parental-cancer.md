@@ -40,6 +40,16 @@ Intervention 2 of the trial is a self-directed online training developed concord
 ### Claims
 - [Three Arm Rct Pilot Hcp Training Parental Cancer](../claims/three-arm-rct-pilot-hcp-training-parental-cancer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Psychoeducational modules** (present content): [Independent Study](../elements/independent-study.md). Work through the psychoeducational modules on parental cancer in a self-directed online training.
+2. **Expert videos** (model expertise): [Modeling](../elements/modeling.md). Watch video sequences of experts in parental cancer giving commentaries or case examples.
+3. **Exercises** (practice): [Practice](../elements/practice.md). Complete exercises in the web-based training.
+4. **Knowledge questions** (self-assess): [Self-Assessment](../elements/self-assessment.md). Answer questions to examine their individual level of knowledge.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

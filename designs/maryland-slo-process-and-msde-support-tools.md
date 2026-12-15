@@ -39,6 +39,16 @@ The Maryland SLO component is an instructional process embedded in the TPE evalu
 ### Claims
 - [Slo Implementation Challenges Training And Quality Rubrics](../claims/slo-implementation-challenges-training-and-quality-rubrics.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Professional development** (Train): [Procedural Information](../elements/procedural-information.md). Districts train local school personnel in the SLO process under state guidelines.
+2. **Data review** (Analyze): [Data Analysis](../elements/data-analysis.md). Teachers review student data as the basis for setting objectives.
+3. **SLO development** (Set goals): [Goal Setting](../elements/goal-setting.md). Teachers develop data-informed student learning objectives using state templates and guiding questions.
+4. **Review and approval** (Evaluate): [Review](../elements/review.md). SLOs are checked against review criteria in four domains before approval.
+5. **Mid-interval review** (Monitor): no wiki element named. Progress toward SLO targets is checked partway through the interval.
+6. **Final review** (Judge): no wiki element named. Results are integrated at the end of the interval to determine growth.
+7. **Attribution roster** (Score): [Assess performance](../elements/assess-performance.md). SLO results feed into the educator's total evaluation rating.
+
 ## Related Designs
 
 - [Strong TPE districts: teacher input on SLOs and a three-stage observation cycle with one evaluator](strong-tpe-implementation-district-pattern.md)

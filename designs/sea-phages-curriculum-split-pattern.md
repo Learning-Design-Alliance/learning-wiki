@@ -47,6 +47,12 @@ The pattern takes a selective two-semester research course and redistributes its
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): The three-course sequence moves students from taught lab foundations (Phage Discovery) through guided research-like work (genome annotation in the Genetics lab) to independent research production (the Advanced Phage Research lab), adapted to an introductory curriculum serving mostly non-majors
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phage Discovery** (Taught lab foundations): [Research](../elements/research.md). Gives all introductory biology students an authentic research experience discovering phages in the required first-semester lab.
+2. **Genome annotation in Genetics** (Guided research-like work): [Guided Inquiry](../elements/guided-inquiry.md). Embeds the second semester's genome annotation work into the required Genetics lab for students continuing in the major.
+3. **Advanced Phage Research** (Independent research production): [Research](../elements/research.md). Offers a third lab where students seeking independent work conduct their own phage research.
+
 ## Related Designs
 - 
 

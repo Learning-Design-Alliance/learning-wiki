@@ -43,6 +43,15 @@ A 90-minute activity sequence in which students first build a kamal from plywood
 - Pole Height Equals Observer Latitude [+M]
 - Kamal Latitude Error Course Deviation [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the kamal** (construct): [Concrete Modeling](../elements/concrete-modeling.md). Students build a kamal from plywood or stiff cardboard with a knotted cord.
+2. **Find Polaris** (locate): [Guided Practice](../elements/guided-practice.md). Students learn to find Polaris using the Big Dipper as a guide.
+3. **Measure elevation** (measure): [Practice](../elements/practice.md). Students use the kamal's cord to measure Polaris's elevation.
+4. **Read latitude** (derive): [Application](../elements/application.md). Students convert their measured elevation into a latitude using the knot–angle table.
+5. **Check against map** (verify): no wiki element named. Students compare their computed latitude against a local map or online services.
+6. **Discuss discrepancies** (explain): [Data Analysis](../elements/data-analysis.md). Students discuss why their measured latitude differs from the map value.
+
 ## Related Designs
 - Kamal Navigational Instrument
 

@@ -41,6 +41,13 @@ A longitudinal scholarly work focused on expanding knowledge and understanding o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Develop capstone** (investigate): [Research](../elements/research.md). Each GMED student develops a longitudinal scholarly capstone project on a global health issue.
+2. **Implement project** (carry out): no wiki element named. Students implement the project, which must focus on LMIC issues or populations.
+3. **Oral presentation** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). The capstone culminates in an oral presentation at the end of the final year.
+4. **Reflection paper** (reflect): [Self-Assessment](../elements/self-assessment.md). Students write a reflection paper on their capstone experience at the end of the final year.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ This lesson-level pattern combines 'problem-solving' and 'guided design' modes: 
 ### Claims
 - [Guided Problem Solving Better Results Than Traditional](../claims/guided-problem-solving-better-results-than-traditional.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance reading** (prepare): no wiki element named. Read advance material on measurement, data analysis, significant figures and error analysis.
+2. **Introductory demonstration** (model): [Demonstration](../elements/demonstration.md). Watch a 20-minute demonstration of the experiment as a prelude to the problem.
+3. **Problem posed** (present): [Problem Presentation](../elements/problem-presentation.md). Receive the experiment framed as an experimental problem with guiding procedural instructions.
+4. **Staged solving** (solve): [Problem Solving](../elements/problem-solving.md). Independently work through the problem's interdependent smaller stages as it unfolds stepwise toward the solution.
+
 ## Related Designs
 
 - [Transparency-first design pattern: exploratory device-familiarization exercise with visualization before data collection](transparency-first-device-familiarization.md)

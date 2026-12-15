@@ -49,6 +49,14 @@ A group-based project embedded in a third-year analytical chemistry laboratory c
 - [Ai Lab Manual Design Increased Confidence Experimental Design](../claims/ai-lab-manual-design-increased-confidence-experimental-design.md) [+M]
 - [Staff Observed Increased Engagement Independence](../claims/staff-observed-increased-engagement-independence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic selection** (Orient): no wiki element named. Groups choose one everyday-life analysis topic from six broad options.
+2. **AI-assisted manual design** (Design): [Invention](../elements/invention.md). Groups use AI tools to devise a complete lab manual with objectives, background, procedures, and data analysis.
+3. **Drafting and consultation** (Refine): [Provide guidance](../elements/provide-guidance.md). Groups submit two drafts and consult with instructors to improve their manuals.
+4. **Lab implementation** (Execute): [Experimentation](../elements/experimentation.md). Groups carry out their own manuals across two 3-hour laboratory sessions.
+5. **Results presentation** (Communicate): no wiki element named. Groups implement their manuals and present their analytical results.
+
 ## Related Designs
 - 
 

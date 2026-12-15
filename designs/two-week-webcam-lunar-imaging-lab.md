@@ -42,6 +42,13 @@ A two-part laboratory for an 'Astro 101' survey course for non-majors in which s
 - [Note Taking And Planning Required For Mosaic](../claims/note-taking-and-planning-required-for-mosaic.md) [+M]
 - [Students Report Enjoyment And Measurement Learning](../claims/students-report-enjoyment-and-measurement-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan the observing run** (prepare): no wiki element named. Groups of four sign up for 50-minute observing shifts around clear nights, planning the session and note-taking they will need for the mosaic.
+2. **Observe and image the Moon** (capture): [Observation](../elements/observation.md). Make real sky observations of the Moon during Week 1, capturing telescope images with an adapted webcam.
+3. **Build the mosaic** (construct): no wiki element named. Stitch their captured frames into a mosaic of the Moon's face using digital tools.
+4. **Measure craters** (analyze): [Data Analysis](../elements/data-analysis.md). Perform the Week 2 data analysis by measuring crater sizes on the images they took themselves.
+
 ## Related Designs
 - 
 

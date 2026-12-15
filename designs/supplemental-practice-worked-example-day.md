@@ -46,6 +46,13 @@ A weekly extra class day added to a two-lecture-plus-lab large course structure,
 - [Sp Worked Examples Outperform Test3 Final](../claims/sp-worked-examples-outperform-test3-final.md) [+M]
 - [Middle Prior Knowledge Group Benefits Most](../claims/middle-prior-knowledge-group-benefits-most.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form ad hoc groups** (grouping): no wiki element named. Students form ad hoc groups to complete the worksheet together.
+2. **Study the worked example** (study): [Worked Examples](../elements/worked-examples.md). Groups study the expert's solution presenting the previous week's lecture content.
+3. **Work the paired problems** (practice): [Example Problem Pairs](../elements/example-problem-pairs.md). Groups work out a similar problem paired with each example, about 8 to 10 per worksheet.
+4. **Ask circulating assistants** (support): [Provide guidance](../elements/provide-guidance.md). Groups get questions answered as undergraduate and graduate assistants circulate.
+
 ## Related Designs
 - 
 

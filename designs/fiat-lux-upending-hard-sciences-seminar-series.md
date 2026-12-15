@@ -41,6 +41,11 @@ The QSTC's first instructional activity is a Fiat Lux seminar series, Upending t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Panel discussion** (explore frameworks): [Seminar Format](../elements/seminar-format.md). Attend six consecutive panel discussions exploring intersecting frameworks of knowledge and technology production and their linkage to social and community (in)equities.
+2. **Q&A** (question and discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Engage panelists in question-and-answer dialogue after each panel in the small-group seminar setting.
+
 ## Related Designs
 - 
 

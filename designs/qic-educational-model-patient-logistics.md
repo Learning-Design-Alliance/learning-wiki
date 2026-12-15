@@ -41,6 +41,14 @@ The article describes the QIC as an improvement-and-education method in which, p
 ### Claims
 - [Modest Skill Increase Lower In Pr](../claims/modest-skill-increase-lower-in-pr.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning sessions** (instruct): no wiki element named. Attend a series of structured meetings taught by change experts and subject experts to learn best practices, quality methods and change topics.
+2. **Change packages** (guide): no wiki element named. Use change packages — booklets describing ten distinctive phases with PowerPoint files and communication tools — to support the work.
+3. **Local improvement work** (apply): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in a structured way with fellow practitioners to improve a specific aspect of service quality, such as patient logistics.
+4. **Extranet sharing** (share): [Peer Discussion](../elements/peer-discussion.md). Share experiences of local changes with practitioners from other healthcare organizations via the collaborative extranet.
+5. **Site visits** (support): [Provide guidance](../elements/provide-guidance.md). Receive on-site support from QIC staff while implementing changes in their own hospital.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,15 @@ This unit teaches students to build an end-to-end testbench generation workflow 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Provide inputs** (input): no wiki element named. Start from the NL description and the Verilog design-under-test.
+2. **Generate with LLM** (generate): no wiki element named. Have the LLM produce test patterns and a testbench skeleton.
+3. **Compute golden outputs** (reference): no wiki element named. Compute expected outputs with the independent Python golden reference model.
+4. **Insert self-checking** (check): no wiki element named. Add logic so the simulation automatically reports pass/fail.
+5. **Submit deliverables** (submit): [Submission](../elements/submission.md). Hand in the testbench, golden reference implementation, pattern file, and simulation log.
+6. **End-to-end grading** (assess): [Assess performance](../elements/assess-performance.md). The submission is graded on whether the workflow runs end-to-end.
+
 ## Related Designs
 - 
 

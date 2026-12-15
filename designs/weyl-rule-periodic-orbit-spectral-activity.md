@@ -40,6 +40,11 @@ In L13 students compared the Weyl area rule N(k) = (A/4π)k² − (P/4π)k again
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Compare rule to staircase** (analyze): [Data Analysis](../elements/data-analysis.md). Students compare the Weyl area rule against a numerically generated staircase of eigenvalues for 2D infinite-well geometries, including the perimeter-correction term.
+2. **Visualize periodic orbits** (explore): no wiki element named. The activity extends to periodic orbit theory, with students generating a minimal Mathematica program to evaluate Fourier transforms and visualize orbit contributions, linking coursework spectra to research methods and experiments.
+
 ## Related Designs
 - 
 

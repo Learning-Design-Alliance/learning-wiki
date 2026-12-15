@@ -39,6 +39,16 @@ The course implemented a progressive fading of argumentation scaffolds across th
 ### Claims
 - Cer Framework Physics Argumentation Adaptation [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Label CER components** (recognize): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Students label provided statements as claim, evidence, or reasoning.
+2. **Write own CER statements** (practice): no wiki element named. Students write their own claim-evidence-reasoning statements.
+3. **Full argument construction** (construct): [Argument Construction](../elements/argument-construction.md). Students construct full and complete CER-based arguments with minimal scaffolding.
+4. **LLM-feedback assessment** (assess): [Provide Feedback](../elements/provide-feedback.md). The study assesses students' fully constructed CER-based arguments with LLM feedback.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

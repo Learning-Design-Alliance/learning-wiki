@@ -40,6 +40,13 @@ The system records meeting video/audio for reuse as lectures and converts record
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recorded lectures** (content base): [Lectures](../elements/lectures.md). Accesses recorded meeting video/audio that is reused as lectures and stored in the learning management system.
+2. **Ask a question** (ask): [Question Formulation](../elements/question-formulation.md). Poses their own question when they need an answer the material has not yet given.
+3. **Matched recommendation** (match): no wiki element named. Receives the related material or answer the system finds as the best match in the course content.
+4. **Book an appointment** (fallback): no wiki element named. When no answer is available, is guided to book instructor time instead.
+
 ## Related Designs
 - 
 

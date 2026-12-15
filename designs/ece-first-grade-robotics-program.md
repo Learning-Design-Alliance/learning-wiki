@@ -42,6 +42,14 @@ A compulsory two-hour weekly robotics lesson for first graders, delivered by tra
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Brief direct instruction** (orient): [Provide guidance](../elements/provide-guidance.md). The teacher delivers brief direct instruction before hands-on work begins.
+2. **Team role assignment** (organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Each student is assigned a specific role for the construction and programming work.
+3. **Hands-on inquiry** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Teams take on open-ended inquiry tasks using the LEGO Education kits.
+4. **Collaborative build and program** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Small teams of 3–4 students construct and program their robot together.
+5. **Culminating artifact** (produce): no wiki element named. Each lesson ends with teams producing a tangible artifact.
+
 ## Related Designs
 - 
 

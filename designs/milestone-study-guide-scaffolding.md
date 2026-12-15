@@ -40,6 +40,18 @@ Student pages scaffold novice researchers through an investigation. A study guid
 ### Claims
 - [Quarknet Elab Authentic Research](../claims/quarknet-elab-authentic-research.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See the end product** (Orient): [Worked Examples](../elements/worked-examples.md). Views an example of the finished investigation on welcome pages before starting.
+2. **Follow the milestones** (Structure): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Works through the study guide's milestone list that leads step by step to a complete investigation.
+3. **Get support** (Guide): [Provide guidance](../elements/provide-guidance.md). Draws on tutorials and expert access provided for each study.
+4. **Build vocabulary** (Reference): no wiki element named. Uses the pop-up glossary to pick up research vocabulary while reading.
+5. **Carry out the investigation** (Research): [Research](../elements/research.md). Designs and conducts a complete scientific investigation, analyzing and interpreting data.
+6. **Log the work** (Document): no wiki element named. Records team progress in the e-Logbook linked from each milestone.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

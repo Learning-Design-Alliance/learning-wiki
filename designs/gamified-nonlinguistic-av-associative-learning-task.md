@@ -42,6 +42,16 @@ A gamified task, adapted from an adult paradigm, in which children learn associa
 - [Dd Lower Asymptotic Accuracy Nonlinguistic Av Learning](../claims/dd-lower-asymptotic-accuracy-nonlinguistic-av-learning.md) [+M]
 - [Phonological Awareness Not Correlated Av Learning](../claims/phonological-awareness-not-correlated-av-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Game storyline** (engage): no wiki element named. Enters the task as a game story of three bears building a balloon for their journey around the world.
+2. **Passive auditory familiarization** (familiarize): no wiki element named. Hears the unfamiliar environmental sounds passively before the learning task begins.
+3. **1-back visual familiarization** (prime): no wiki element named. Actively judges the novel visual symbols in a 1-back task.
+4. **Associative learning blocks** (learn): [Learning Mechanic](../elements/learning-mechanic.md). Learns sound–symbol pairings scaffolded across 6 blocks of 12 trials, with feedback after each response.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

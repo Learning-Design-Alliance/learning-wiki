@@ -44,6 +44,12 @@ A modern, simple and cost-effective cosmic ray detector designed specifically fo
 - [After the courses, host sites sustained the project by running their own outreach, forming a data-sharing collaboration, and replicating the detector design](../claims/post-course-sites-sustain-escaramujo-network.md) [+W]
 - [Building the threadbare DAQ card taught students the fundamentals of interfacing and enabled slow-event physics experiments](../claims/daq-card-taught-interfacing-fundamentals.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the detector** (construct): no wiki element named. Students assemble the scintillator plates, SiPMs, DAQ card and Raspberry Pi into a working detector.
+2. **Characterize and optimize** (optimize): [Experimentation](../elements/experimentation.md). Learners characterize the detector and tune its operating parameters.
+3. **Cosmic ray measurements** (measure): [Data Analysis](../elements/data-analysis.md). Learners take cosmic ray physics measurements and analyze the raw data recorded as plain text.
+
 ## Related Designs
 
 - [Anthracene fluorescence module for Route.Net](anthracene-fluorescence-module-routenet.md)

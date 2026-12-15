@@ -39,6 +39,12 @@ Within the experimental programming courses, each project subgroup organized wor
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assignment issued** (launch): [Learning Tasks](../elements/learning-tasks.md). The teacher issues the project assignment that the subgroups will undertake.
+2. **Subgroups formed** (team up): [Group Work](../elements/group-work.md). The teacher forms project subgroups early in the semester.
+3. **Professional-team organization** (organize): [Task Management](../elements/task-management.md). Each subgroup organizes its work as professional teams do, with roles, modular task division, and staged deadlines.
+
 ## Related Designs
 - 
 

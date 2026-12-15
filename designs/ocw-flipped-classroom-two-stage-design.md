@@ -44,6 +44,16 @@ A two-stage instructional pattern in which learners use OCW materials (instructi
 - Flipped Classroom Higher Achievement Ocw Physics [+M]
 - [Interview data indicated flipped classroom learners obtained immediate help and clarified misconceptions, while conventional-group learners crammed for tests](../claims/interviews-immediate-help-versus-cramming.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the ~30-minute OCW instructional videos and course materials independently before class.
+2. **Collaborative group session** (apply): [Collaborative Learning](../elements/collaborative-learning.md). Work in heterogeneous five-person groups on collaborative activities during weekly 90-minute flipped sessions.
+3. **TA-guided help** (support): [Provide guidance](../elements/provide-guidance.md). Receive immediate help and clarification of misconceptions from TAs, one assigned per three groups.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Flipped-course pattern: pre-class videos with monitored quiz forms, in-class group activities, and after-class group work](flipped-course-video-quiz-inclass-activity-pattern.md)

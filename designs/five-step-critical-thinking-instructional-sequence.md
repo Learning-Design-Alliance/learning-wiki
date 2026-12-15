@@ -41,6 +41,14 @@ The developed model's implementation component has five aspects: "motivation, cr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivation** (Motivate): [Problem Scenario](../elements/problem-scenario.md). Stimulates curiosity through problem situations.
+2. **Comprehension** (Build understanding): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Creates understanding in various incidents or situations and associates the basic experience with previous understanding.
+3. **Hypothesis** (Hypothesize): [Hypothesis Testing](../elements/hypothesis-testing.md). Makes decisions to accept or reject a hypothesis.
+4. **Pondering** (Negotiate consensus): no wiki element named. Considers and accepts the consensus through reference and negotiation.
+5. **Evaluation** (Assess performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Evaluates and assesses learners' performance practice.
+
 ## Related Designs
 - 
 

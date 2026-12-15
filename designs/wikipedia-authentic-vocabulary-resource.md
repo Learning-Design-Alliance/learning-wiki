@@ -43,6 +43,12 @@ The article positions Wikipedia as a free, web-based, collaborative, multilingua
 ### Claims
 - [Wikipedia Online Texts Improve Efl Vocabulary](../claims/wikipedia-online-texts-improve-efl-vocabulary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic reading** (vocabulary encounter): [Assigned Readings](../elements/assigned-readings.md). Read Wikipedia texts as authentic receptive practice for gaining vocabulary.
+2. **Contextual encounters** (consolidation): no wiki element named. Meet words on several occasions within linguistic or situational contexts.
+3. **Collaborative editing** (co-construction): [Shared Documents](../elements/shared-documents.md). Collaboratively correct, edit, and update Wikipedia entries.
+
 ## Related Designs
 - 
 

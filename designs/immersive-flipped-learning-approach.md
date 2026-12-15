@@ -49,6 +49,16 @@ Immersive flipped learning is the article's organizing framework: students study
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning content delivery to self-paced pre-class online materials and reserving synchronous Metaverse sessions for hands-on collaborative practice and interaction, with the live-session role played virtually
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Study the pre-class materials shared ahead of the synchronous session.
+2. **Immersive live session** (immerse): no wiki element named. Attend the synchronous lesson hosted in the 2D Metaverse.
+3. **Hands-on collaborative practice** (practice): [Peer Interaction](../elements/peer-interaction.md). Engage in hands-on collaborative practice and group work with peers during the live session.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

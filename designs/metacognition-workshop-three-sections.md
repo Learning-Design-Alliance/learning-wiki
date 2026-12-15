@@ -40,6 +40,16 @@ The hourlong Metacognition workshop titled "Strategies to Get the Grade You Want
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task-tool matching** (match): [Decision-Making](../elements/decision-making.md). Learners match the task with the tool.
+2. **Metacognitive process** (regulate): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Learners apply planning, monitoring, and evaluating as a way of purposefully learning.
+3. **Strategy selection by depth** (select): [Decision-Making](../elements/decision-making.md). Learners select learning strategies based on the depth of learning desired, following Bloom's taxonomy.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

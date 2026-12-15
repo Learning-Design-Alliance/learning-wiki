@@ -44,6 +44,20 @@ The study's training procedure (Fig. 1) is an eight-step sequence conducted in p
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each in situ team-training session as a briefing/orientation phase, enactment of a scripted scenario with a standardized patient, and a facilitator-led debriefing after each scenario
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing and demographics** (intake): no wiki element named. Brief participants and collect demographics in their own emergency department.
+2. **Safety and teamwork lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a facilitator lecture on patient safety and teamwork grounded in Crew Resource Management and Advanced Trauma Life Support.
+3. **Orientation** (familiarize): no wiki element named. Get oriented to the in situ setup before the scenarios begin.
+4. **Scenario order randomization** (assign): no wiki element named. Are assigned a randomized order for the two scenarios.
+5. **Urosepsis scenario (co-located)** (enact): [Simulation](../elements/simulation.md). Enact an approximately 20-minute scripted urosepsis scenario with a standardized patient in the co-located condition.
+6. **Debriefing after first scenario** (reflect): [Debrief](../elements/debrief.md). Take part in a facilitator-led debriefing focused on medical treatment and teamwork skills.
+7. **Myocardial infarction scenario (telemedicine)** (enact): [Simulation](../elements/simulation.md). Enact an approximately 20-minute scripted myocardial infarction scenario distributed with telemedicine.
+8. **Debriefing after second scenario** (reflect): [Debrief](../elements/debrief.md). Take part in a second facilitator-led debriefing on medical treatment and teamwork after the telemedicine scenario.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

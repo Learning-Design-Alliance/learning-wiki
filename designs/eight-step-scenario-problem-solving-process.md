@@ -42,6 +42,17 @@ A reusable lesson-level instructional sequence in which scenarios launch an acti
 ### Claims
 - [Scenario Based Reading Writing Improves Vet Text Quality](../claims/scenario-based-reading-writing-improves-vet-text-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario launch** (Launch): [Problem Presentation](../elements/problem-presentation.md). Presents an authentic communicative problem that students can help solve.
+2. **Problem discussion** (Discuss): no wiki element named. Discusses the problems involved in the scenario.
+3. **Action planning** (Plan): no wiki element named. Plans action in response to the scenario's problem.
+4. **Functional reading** (Read): no wiki element named. Reads texts as sources of content and linguistic knowledge for writing.
+5. **Idea generation** (Generate): no wiki element named. Generates and structures ideas using support materials like worksheets, templates, and checklists.
+6. **Drafting** (Draft): no wiki element named. Drafts writing while consulting text resources.
+7. **Peer feedback and revision** (Revise): [Peer Review](../elements/peer-review.md). Gives peer feedback and revises the draft.
+8. **Final drafting and editing** (Polish): no wiki element named. Finalizes the text through final drafting and editing.
+
 ## Related Designs
 - 
 

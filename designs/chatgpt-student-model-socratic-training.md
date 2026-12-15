@@ -44,6 +44,16 @@ The article proposes using ChatGPT in the role of a tutee, or model of a student
 - [Chatgpt4 Recognises Inconsistencies Leading Questions](../claims/chatgpt4-recognises-inconsistencies-leading-questions.md) [+M]
 - [Pilot Teachers Guide Chatgpt35 Successfully](../claims/pilot-teachers-guide-chatgpt35-successfully.md) [+M]
 
+## Patterns Used
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): pre-service teachers rehearse the pattern's phases—posing a problem, eliciting the tutee's reasoning, and probing its errors with guiding questions instead of corrections—with ChatGPT role-playing the student
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take the tutee role** (set up role-play): [Role-Playing](../elements/role-playing.md). ChatGPT is cast as a model of a student so the pre-service teacher has a tutee to dialogue with.
+2. **Pose a problem** (start the dialogue): [Problem Scenario](../elements/problem-scenario.md). The teacher poses a task the chatbot will get wrong, so there is something to dialogue about.
+3. **Elicit the tutee's reasoning** (draw out thinking): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The teacher gets the simulated student to voice its reasoning before challenging it.
+4. **Probe errors with guiding questions** (guide correction): [Structured Questioning](../elements/structured-questioning.md). The teacher probes the tutee's mistakes with guiding questions rather than giving corrections.
+
 ## Related Designs
 - 
 

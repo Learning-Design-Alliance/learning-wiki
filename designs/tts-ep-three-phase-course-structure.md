@@ -40,6 +40,14 @@ The TTS-EP course follows a three-phase structure within a five-hour intensive s
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs-evaluation focus group** (diagnose needs): [Open-Ended Discussion](../elements/open-ended-discussion.md). Teachers discuss their needs in a one-hour opening focus group.
+2. **Oral presentation of techniques** (present techniques): [Direct instruction](../elements/direct-instruction.md). Trainers orally present the psychodramatic techniques to the teachers.
+3. **Technique-content association** (connect): no wiki element named. Teachers associate the presented techniques with their specific curricular content.
+4. **Experiential technique training** (enact): no wiki element named. Teachers apply the techniques in experiential processes supervised by the trainers.
+5. **Effectiveness focus group** (evaluate effectiveness): [Open-Ended Discussion](../elements/open-ended-discussion.md). Teachers evaluate the training's perceived effectiveness in a one-hour closing focus group.
+
 ## Related Designs
 - 
 

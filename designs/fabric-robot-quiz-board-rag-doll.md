@@ -39,6 +39,12 @@ The fabric robot was the students' central artifact: "a human sized rag doll wit
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the fabric robot** (construct): no wiki element named. Students build a human-sized rag doll with an electrical circuit quiz board on its belly, drawing on prior pattern-making and sewing skills.
+2. **Quiz visitors at the fair** (engage): [Practice Testing](../elements/practice-testing.md). Visitors at the science fair answer the mathematics quiz on the robot's circuit board.
+3. **Explain the hidden circuit** (articulate): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Visitors are invited to explain why the hidden circuit works the way it does.
+
 ## Related Designs
 - 
 

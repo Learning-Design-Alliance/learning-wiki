@@ -43,6 +43,13 @@ The article introduces a four-step intervention for interns requesting subspecia
 - [Resident Directed Intervention In Person Interactions Interns Fellows](../claims/resident-directed-intervention-in-person-interactions-interns-fellows.md) [+M]
 - [Resident Directed Intervention Teaching Frequency Consultations](../claims/resident-directed-intervention-teaching-frequency-consultations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formulate consult question** (prepare): [Question Formulation](../elements/question-formulation.md). With the supervising resident's help, the intern formulates a specific question to pursue in the subspecialty consultation.
+2. **Request in-person discussion** (arrange): no wiki element named. After seeing the patient, the intern asks the fellow to discuss the case face to face.
+3. **Ask the fellow** (inquire): no wiki element named. During the consultation, the intern asks the fellow at least one question about the case.
+4. **Share teaching point** (share): [Peer Teaching](../elements/peer-teaching.md). The intern reports a teaching point learned from the fellow to the team on rounds.
+
 ## Related Designs
 - 
 

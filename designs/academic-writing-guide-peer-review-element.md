@@ -40,6 +40,17 @@ The professor-investigators created a "100+ page guide for academic writing and 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guide study** (orient): [Assigned Readings](../elements/assigned-readings.md). Work through the 100+ page guide that introduces academic writing and the peer review tool.
+2. **Language exercises** (practice): [Drill & Practice](../elements/drill-practice.md). Complete the guide's structure and vocabulary exercises.
+3. **Prewriting listing** (generate): no wiki element named. List ideas on the first staged worksheet before drafting.
+4. **Thesis statement** (claim): [Argument Construction](../elements/argument-construction.md). State the central claim of the argumentative essay on a staged worksheet.
+5. **Outline** (structure): no wiki element named. Organize the essay's argument into an outline.
+6. **Introduction and conclusion** (draft): no wiki element named. Draft the essay's opening and closing sections on worksheets.
+7. **Drafting and peer review** (draft and review): [Peer Review](../elements/peer-review.md). Produce first and second drafts, using the peer review tool trained in the guide.
+8. **Final version** (finalize): [Revision](../elements/revision.md). Revise the second draft into the final version of the essay.
+
 ## Related Designs
 
 - [Sequenced online instructional design moving from orientation to collaborative drafting and peer feedback](sequenced-online-essay-writing-design.md)

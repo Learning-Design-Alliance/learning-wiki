@@ -42,6 +42,23 @@ The experimental course design pattern organizes each weekly unit around a well-
 - [Ps Instruction Higher Cp Achievement](../claims/ps-instruction-higher-cp-achievement.md) [+M]
 - [Ps Instruction Improved Psi Perceptions](../claims/ps-instruction-improved-psi-perceptions.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): structuring each weekly unit problem-first: lectures open with a well-defined programming problem, review what novices already know, then follow with explicit instruction (conceptual models, worked examples) and guided practice labs, judging units on individual achievement
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem opener** (anchor): [Problem Presentation](../elements/problem-presentation.md). Opens each weekly unit's lecture with a well-defined programming problem.
+2. **Prior-knowledge review** (activate): no wiki element named. Reviews the prerequisite knowledge novices already bring to the unit.
+3. **Conceptual models** (explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents conceptual models of the solution process as flowcharts plus pseudo codes.
+4. **Worked examples** (model): [Worked Examples](../elements/worked-examples.md). Has novices study worked examples within explicit instruction before attempting problems.
+5. **Guided practice lab** (practice): [Guided Practice](../elements/guided-practice.md). Works varied practice problems in labs with instructor support.
+6. **Solution search** (scaffold): [Problem Solving](../elements/problem-solving.md). Searches different solutions via analogical problems, recalling prior programs, and breaking problems into sub-problems.
+7. **Solution reflection** (reflect): no wiki element named. Reflects on what makes solutions effective.
+8. **Unit judgment** (assess): [Summative Assessment](../elements/summative-assessment.md). Judges each weekly unit on individual achievement.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [CIS 102Q Problem Solving Using LEGO Robotics service-learning course with four cooperative labs](cis102q-lego-robotics-service-learning-course.md)

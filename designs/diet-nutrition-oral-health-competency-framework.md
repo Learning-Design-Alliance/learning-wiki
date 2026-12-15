@@ -41,6 +41,14 @@ The framework defines diet and nutrition competencies for the graduating oral he
 
 - [Four oral diseases are associated with food choices, dietary behaviors, and/or nutrient intakes](../claims/four-oral-diseases-diet-nutrient-associated.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify oral health domains** (Ground): no wiki element named. Identifies the diet- and nutrient-related oral health domains that competencies must cover.
+2. **Identify nutrition principles** (Support): no wiki element named. Identifies the diet and nutrition principles that support those domains and systemic health.
+3. **Identify behavioral concepts** (Operationalize): no wiki element named. Identifies the behavioral concepts needed to support dietary counseling for oral health.
+4. **Organize objectives** (Structure): [Learning Objectives](../elements/learning-objectives.md). Organizes the educational objectives according to Bloom's knowledge and cognitive process dimensions.
+5. **Set expectations and criteria** (Assess): [Criteria Development](../elements/criteria-development.md). Establishes behavioral expectations and evaluation criteria to define the competencies.
+
 ## Related Designs
 
 - [Educational objectives for a dietary oral health curriculum organized according to Bloom's knowledge and cognitive process dimensions](bloom-organized-dietary-oral-health-objectives.md)

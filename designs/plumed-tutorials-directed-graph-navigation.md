@@ -39,6 +39,12 @@ Each tutorial renders a Mermaid directed graph guiding learners through its reso
 ### Claims
 - Plumed Tutorials Website [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient with the tutorial graph** (orients): [Advance Organizers](../elements/advance-organizers.md). Views each tutorial's Mermaid directed graph to see how its resources connect before working through them.
+2. **Follow links through resources** (navigates): [Hypertext Navigation](../elements/hypertext-navigation.md). Moves through essential (solid) and supplementary (dashed) links, hovering nodes for descriptions.
+3. **Progress across tutorials in advised order** (sequences): no wiki element named. Works through the tutorial collection in the order advised by the site-wide reduced graph, from basic usage toward advanced methods.
+
 ## Related Designs
 
 - [Sequenced tutorial progression in which each alignment skill builds on previously mastered skills](sequenced-prerequisite-tutorial-progression.md)

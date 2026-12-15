@@ -42,6 +42,15 @@ A 14-month paid clinical employment program at a private dermatology practice, l
 - [Scgy Significant Competency Confidence Gains](../claims/scgy-significant-competency-confidence-gains.md) [+M]
 - [Scgy Ranked Above Shadowing Volunteering](../claims/scgy-ranked-above-shadowing-volunteering.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interview** (select): no wiki element named. Applicants are interviewed before being placed on a clinical team as paid team members.
+2. **Paid clinical employment** (apply): [Application](../elements/application.md). Works as a paid team member carrying out patient care, surgical assisting, and EMR tasks.
+3. **Weekly didactics** (instruct): no wiki element named. Attends weekly lectures on high-yield topics alongside the clinical work.
+4. **Structured mentorship** (guide): [Provide guidance](../elements/provide-guidance.md). Receives structured mentorship as a required part of the program.
+5. **Research opportunities** (investigate): [Research](../elements/research.md). Takes up research opportunities offered at the practice.
+6. **Recommendation letters** (endorse): no wiki element named. Earns personalized recommendation letters supporting professional school applications.
+
 ## Related Designs
 - 
 

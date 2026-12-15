@@ -43,6 +43,19 @@ An e-learning system with three main functions: "a simulated exploratory problem
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction and demonstration** (orients): [Demonstration](../elements/demonstration.md). Learners are introduced to the system face-to-face and watch demonstration videos before using it independently.
+2. **Pre-study practice** (practices): [Guided Practice](../elements/guided-practice.md). Learners try a sample case to practice with the system before studying the real cases.
+3. **Explore the simulated case** (investigates): [Simulation](../elements/simulation.md). Learners interact with an interactive virtual patient, obtaining case information such as history, exams, lab tests, and imaging.
+4. **Represent thinking** (externalizes): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners use the cognitive representation tool to articulate and represent their problem-solving and knowledge-construction processes.
+5. **Iterative reasoning tasks** (reasons): no wiki element named. Following the learning flowchart, learners perform clinical actions, identify critical information, recall and update knowledge, and generate and justify hypotheses.
+6. **Diagnostic conclusion** (concludes): [Decision-Making](../elements/decision-making.md). Learners make a diagnostic conclusion for the case.
+7. **Scaffolding and coaching** (supports): [Provide guidance](../elements/provide-guidance.md). The system and the limited instructor support provide scaffolding and coaching during the 4-week self-study period.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

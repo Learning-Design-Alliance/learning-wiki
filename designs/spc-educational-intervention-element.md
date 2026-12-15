@@ -44,6 +44,12 @@ A two-session educational intervention in which operating room nursing students 
 - [Spc Training Reduces Trait Anxiety](../claims/spc-training-reduces-trait-anxiety.md) [+M]
 - [Spc Training Adjusted Competence Gain](../claims/spc-training-adjusted-competence-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-operative phase** (Teach preparations): [Procedural Information](../elements/procedural-information.md). Learn the necessary preparations for participating in general surgeries, taught step by step using surgeon-specific preference cards.
+2. **Intra-operative phase** (Teach procedure steps): [Procedural Information](../elements/procedural-information.md). Learn intra-operative care and procedure steps for common general surgeries through the preference cards.
+3. **Post-operative phase** (Teach follow-up care): [Procedural Information](../elements/procedural-information.md). Learn post-operative care for the covered general surgeries in the second training session.
+
 ## Related Designs
 - 
 

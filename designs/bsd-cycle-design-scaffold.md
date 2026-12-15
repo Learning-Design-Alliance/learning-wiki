@@ -42,6 +42,12 @@ The editorial describes the briefing–scenario–debriefing cycle as a widely u
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): the design's whole sequence is the BSD cycle itself: a briefing phase that prepares learners and translates curriculum goals into attentional priorities, an in-action scenario phase supporting performance, and a debriefing phase that converts concrete experience into generalisable principles, applied to simulation-based professional education
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (prepare): no wiki element named. Translates curriculum goals into attentional priorities and familiarises learners with the simulation environment.
+2. **Scenario** (perform): [Simulation](../elements/simulation.md). Learners enact the in-action simulation scenario while the phase supports their performance.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Converts concrete simulation experience into generalisable principles and actionable insights.
+
 ## Related Designs
 
 - [The three-phase debriefing model (description, analysis, application) structuring the post-simulation discussions](three-phase-debriefing-model-description-analysis-application.md)

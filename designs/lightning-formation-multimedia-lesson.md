@@ -43,6 +43,14 @@ This is the multimedia lesson on lightning formation that Moreno developed for h
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): presenting the lightning-formation explanation as narration paired with a synchronized animation, applying contiguity in placement and timing for novice learners
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening narration** (introduces): no wiki element named. Opens the lesson with the first sentence of the lightning explanation.
+2. **Synchronized words and pictures** (explains): [Multimedia Learning](../elements/multimedia-learning.md). Delivers the lightning-formation explanation as narration paired with a synchronized animation.
+
+## Principles Applied
+- [Contiguity Principle (Spatial and Temporal)](../principles/contiguity.md)
+
 ## Related Designs
 - 
 

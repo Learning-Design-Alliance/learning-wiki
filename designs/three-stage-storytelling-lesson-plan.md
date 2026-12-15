@@ -44,6 +44,12 @@ The article's storytelling treatment was organized as a lesson plan "had three s
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing the EFL lesson around one story: pre-teaching key vocabulary with pictures and gestures, telling the story interactively with PowerPoint support, then consolidating through vocabulary games and role-play of the story
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-storytelling** (prepare): [Visual Imagery](../elements/visual-imagery.md). Learners receive comprehensible input through talk, games, reading and listening and learn key vocabulary via pictures and gestures.
+2. **While-storytelling** (present): no wiki element named. The teacher tells the story with PowerPoint visual support and interaction.
+3. **Post-storytelling** (consolidate): [Role-Playing](../elements/role-playing.md). Learners play vocabulary games and role-play the story by memorizing dialogues.
+
 ## Related Designs
 - 
 

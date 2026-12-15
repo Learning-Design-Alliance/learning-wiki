@@ -42,6 +42,12 @@ A program-level design in which teacher learning and student learning are sequen
 - [Teacher Self Training Modules Posttest Gains](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
 - [Student Teamwork Posttest Gains 300](../claims/student-teamwork-posttest-gains-300.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher self-training** (capacity building): no wiki element named. Teachers first learn, through continuously operated self-training modules, how to develop teamwork skills.
+2. **Cascade application** (apply learning): [Application](../elements/application.md). Teachers apply their learning outcomes to a student development project, using a self-training module as a guideline.
+3. **Student teamwork development** (skill building): no wiki element named. Students in the target schools strengthen their teamwork skills through the student development project.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The authors developed both training programs for this study: a VR game on Meta Q
 ### Claims
 - [Pc Beats Vr Word Recall Children](../claims/pc-beats-vr-word-recall-children.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Object assembly** (Interactive encoding): [Learning Mechanic](../elements/learning-mechanic.md). Children assemble 3D segmented ancient farming tools with hand controllers in the VR game, while the matched PC condition shows 15-second assembly videos without hands.
+2. **Word exposure** (Label presentation): no wiki element named. The word for the assembled tool appears on a blackboard while a spoken recording of it plays three times.
+3. **Training week** (Repeat cycle): no wiki element named. The assemble-then-label cycle repeats across 18-word sets, with each word exposed only once, over one week of training per condition.
+4. **Recall test** (Assess recall): [Assess performance](../elements/assess-performance.md). Recognition and recall of the trained spoken and written word forms is tested via laptop delivery.
+
 ## Related Designs
 - 
 

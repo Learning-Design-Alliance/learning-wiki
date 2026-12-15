@@ -46,6 +46,20 @@ The article's combined PBL–CBL program sequences individual pre-class preparat
 - [Pbl Cbl Larger Quiz Improvement Than Lecture](../claims/pbl-cbl-larger-quiz-improvement-than-lecture.md) [+M]
 - [Pbl Cbl Higher Survey Ratings Than Lecture](../claims/pbl-cbl-higher-survey-ratings-than-lecture.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Individually study lecture videos, diagnosis and treatment guidelines, and five reference papers before class.
+2. **Pre-class quiz** (assess baseline): [Quizzes](../elements/quizzes.md). Answer 32 multiple-choice questions before the session.
+3. **Case presentation** (present scenario): [Case-Based Learning](../elements/case-based-learning.md). Work from a patient case presented with slides.
+4. **Guided small-group discussion** (explore together): [Guided Inquiry](../elements/guided-inquiry.md). Discuss the case in small groups with instructor guidance.
+5. **Group presentation** (explain to peers): no wiki element named. Have a student representative present each group's work.
+6. **Instructor summary** (consolidate): no wiki element named. Hear the instructor wrap up and summarize the session.
+7. **Post-class quiz** (measure gains): [Quizzes](../elements/quizzes.md). Retake the identical quiz after class to measure improvement.
+8. **Perception survey** (gather reactions): no wiki element named. Complete a 10-item survey on perceptions of the teaching.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

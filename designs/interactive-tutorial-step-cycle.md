@@ -40,6 +40,14 @@ Each of the tutorials is divided into steps connected by a series of mathematica
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-text** (orient): [Advance Organizers](../elements/advance-organizers.md). Reads a pre-text that explains what they can expect to get out of the step.
+2. **Interactive action** (act): no wiki element named. Performs an action such as interacting with a visual plot or pressing a button.
+3. **Live visualization** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Sees new data interactively visualized so the impact of their actions is visible.
+4. **Post-text** (explain): [Direct instruction](../elements/direct-instruction.md). Reads a post-text that explains the results of the action.
+5. **Free exploration** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Explores uncommon cases on their own alongside the main narrative.
+
 ## Related Designs
 - 
 

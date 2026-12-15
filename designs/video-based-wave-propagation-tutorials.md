@@ -43,6 +43,12 @@ Based on preliminary research into student difficulties with wave propagation, t
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structures its tutorials around pre-recorded videos of propagating waves as shared input, first eliciting students' predictions and difficulties, then confronting them with the actual wave motion on video, and finally helping them resolve the revealed difficulties
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Elicit predictions** (elicit): [Prediction](../elements/prediction.md). Elicits students' predictions and difficulties about propagating waves as the shared input.
+2. **Confront with video** (confront): [Cognitive Conflict](../elements/cognitive-conflict.md). Confronts students with the actual wave motion on video against their incorrect predictions.
+3. **Resolve difficulties** (resolve): no wiki element named. Helps students resolve the difficulties the videos revealed.
+
 ## Related Designs
 - 
 

@@ -49,6 +49,14 @@ The CLE approach, developed by Gray at Traeger Park and defined as "a sequence o
 ## Patterns Used
 - [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): producing target texts through staged routines in which the teacher pre-analyzes the needed language resources, negotiates construction with learners, and gradually hands over control to independent text production
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-analysis** (prepare): no wiki element named. The teacher analyzes and defines the language resources learners will need before teaching begins.
+2. **Text encounter** (engage): no wiki element named. Learners meet the target text through shared experiences or through texts read to, with, or by them.
+3. **Joint construction** (negotiate): [Guided Practice](../elements/guided-practice.md). Teacher and children jointly build the target text, negotiating the learning as the teacher supports construction.
+4. **Handover** (fade support): [Fading](../elements/fading.md). The teacher lets children do as much as they can and progressively transfers control to them.
+5. **Independent production** (produce): [Student-Written Texts](../elements/student-written-texts.md). Learners independently produce the target written text from the shared experience.
+
 ## Related Designs
 - 
 

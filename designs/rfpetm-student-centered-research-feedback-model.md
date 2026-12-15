@@ -44,6 +44,16 @@ RFPETM is a student-centered pharmacology experimental teaching model that feeds
 - [Rfpetm Higher Qelp Scores Than Tpetm](../claims/rfpetm-higher-qelp-scores-than-tpetm.md) [+M]
 - [Classroom Performance Final Score Correlation Rfpetm Only](../claims/classroom-performance-final-score-correlation-rfpetm-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form groups** (collaborate): no wiki element named. Students self-select into groups of four to carry out the experimental project together.
+2. **Pre-class learning** (prepare): [Simulation](../elements/simulation.md). Study the self-built online resources and virtual simulation projects before class.
+3. **Design experiment** (design): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Search the literature independently and design an experimental route for the project.
+4. **Plan review** (refine): [Provide Feedback](../elements/provide-feedback.md). Submit the experimental plan for the supervising teacher to review before running it.
+5. **Collect data** (experiment): [Experimentation](../elements/experimentation.md). Carry out the designed experiment and gather its data.
+6. **Analyze statistics** (analyze): [Data Analysis](../elements/data-analysis.md). Run statistical analysis on the collected experimental data.
+7. **Write report** (communicate): no wiki element named. Write up the project's findings as a research report.
+
 ## Related Designs
 - 
 

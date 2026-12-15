@@ -44,6 +44,17 @@ At the studied polytechnic, students work on a single problem for a whole day in
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running the one-day cycle as problem-first team learning: define the problem and learning goals, do self-directed study, share and re-study findings, then synthesize and evaluate the learning goals under a tutor
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem definition** (Frame): no wiki element named. Teams define the day's single problem and set the learning goals that will drive their inquiry.
+2. **Initial self-study** (Search): [Independent Study](../elements/independent-study.md). Students individually search the available learning resources for information on their chosen goals.
+3. **Initial findings sharing** (Share): no wiki element named. Team members share what they found in self-study with their teammates under the tutor.
+4. **Self-study** (Re-study): [Independent Study](../elements/independent-study.md). Students return to individual study to close gaps surfaced by the sharing discussion.
+5. **Presentation and elaboration** (Synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Teams present and elaborate their solutions, then synthesize and evaluate the learning goals.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

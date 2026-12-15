@@ -45,6 +45,16 @@ An undergraduate elective at the Maryland Institute College of Art, jointly taug
 ## Patterns Used
 - [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): astrophysics content is selected with scientist partners for authentic use in animation, the course opens from scientists' real research topics, mixed student groups bridge the disciplines with mentor scientists through storyboard and studio work, and the assessment is an authentic screening of the films for the scientist audience at NASA GSFC
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Astronomy opening** (introduce science): [Conceptual Overviews](../elements/conceptual-overviews.md). Learn astrophysics as scientists open the course from their real research topics.
+2. **Topic & mentor assignment** (assign): no wiki element named. Join a group of two or three randomly assigned a research topic and a mentor scientist.
+3. **Storyboarding** (translate): [Creating Visual Representations](../elements/creating-visual-representations.md). Translate the assigned science into storyboards with the mentor scientist.
+4. **GSFC storyboard review** (review progress): no wiki element named. Present work-in-progress storyboards to the scientists at NASA GSFC.
+5. **Animation studio** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Produce the finished animation in the studio half of the course.
+6. **Final screening** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Screen the finished film for the scientist audience at NASA GSFC.
+7. **Publication** (share): no wiki element named. Post the finished film publicly on AstroAnimation.org.
+
 ## Related Designs
 - 
 

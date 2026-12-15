@@ -43,6 +43,13 @@ The article enumerates four design commitments for the PoSE course: it will "(i)
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Equity-oriented curriculum** (frames): no wiki element named. Learners move through a philosophy of space exploration curriculum built on equity, accessibility, and inclusivity.
+2. **Scientific and ethical questions** (educates): no wiki element named. Students take on the complex scientific and ethical questions pertaining to space exploration.
+3. **Critical perspectives** (develops): [Experimentation](../elements/experimentation.md). Students develop distinctive and critical perspectives via student-centered and experimental learning methods.
+4. **Authentic assessment** (assesses): no wiki element named. Students complete authentic assessments that spark creative thinking, with self- and peer-evaluation.
+
 ## Related Designs
 - [Authentic Assessment](../patterns/authentic-assessment.md)
 

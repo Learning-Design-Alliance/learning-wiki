@@ -49,6 +49,14 @@ A student-centred project-based learning approach in which students prepare nigh
 ## Patterns Used
 - [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): The design runs a small stable group of three students through open-ended observational astronomy work with supervisor support progressively fading until they independently operate the telescope and deliver a public outreach session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare and plan** (prepare): [Research](../elements/research.md). Students use afternoon time to prepare nightly observation lists, plan observational strategies, and do background research.
+2. **Nightly observing** (practice): [Guided Practice](../elements/guided-practice.md). Students carry out observing sessions each night over about two weeks with supervisor support.
+3. **Fade support** (release): [Fading](../elements/fading.md). Supervisor intervention is progressively reduced as students take over the telescope.
+4. **Independent operation** (autonomy): no wiki element named. Students take over and operate the Evscope telescope on their own.
+5. **Public outreach** (share): [Application](../elements/application.md). Students deliver a public outreach session applying what they learned in the camp.
+
 ## Related Designs
 - 
 

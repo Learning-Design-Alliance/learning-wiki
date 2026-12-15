@@ -39,6 +39,13 @@ The persona progression model ties the AI instructor's tone and scaffolding dept
 ### Claims
 - [Cc Self Train Pilot Self Efficacy Gains](../claims/cc-self-train-pilot-self-efficacy-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guide** (explain): [Direct instruction](../elements/direct-instruction.md). The AI instructor acts as a patient teacher, explaining every concept while the learner stays hands-on.
+2. **Collaborator** (guide practice): [Guided Practice](../elements/guided-practice.md). The AI becomes a working partner who asks before telling, sharing the task with the learner.
+3. **Peer** (fade support): [Fading](../elements/fading.md). Scaffolding depth drops to terse, direct senior-colleague input as the learner carries more of the work.
+4. **Launcher** (release): no wiki element named. The AI states the goal and steps back, leaving the learner to perform independently.
+
 ## Related Designs
 
 - [Five-level pyramid hierarchy for AI-integrated engineering curricula based on scaffolded instruction](mlme-pyramid-scaffolded-hierarchy.md)

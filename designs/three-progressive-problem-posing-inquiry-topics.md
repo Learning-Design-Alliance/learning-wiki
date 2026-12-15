@@ -40,6 +40,17 @@ The instructional pattern is a sequence of three problem-based inquiry lessons l
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite regular lessons** (Build foundations): no wiki element named. Complete the regular 'Air' unit lessons that construct the prerequisite knowledge each inquiry lesson draws on.
+2. **Lesson 1: Understanding good questions** (Recognize quality): [Question Formulation](../elements/question-formulation.md). Learn what makes a question good as the first problem posing objective.
+3. **Lesson 2: Building question chains** (Sequence questions): [Structured Questioning](../elements/structured-questioning.md). Construct logically progressive chains of questions as the second problem posing objective.
+4. **Lesson 3: Interdisciplinary questioning** (Pose across roles): no wiki element named. Question a wind-turbine context from scientist, engineer, mathematician, and artist roles.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - [Kwl Integrated Inquiry Question Generation](../strategies/kwl-integrated-inquiry-question-generation.md)
 

@@ -42,6 +42,13 @@ The article presents a reusable assignment design pattern in which a single mark
 ### Claims
 - [Gai Tutor Teammate Tool Coi Framework](gai-tutor-teammate-tool-coi-framework.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Configure the GAI role** (set up): no wiki element named. The instructor gives the GAI chatbot explicit system prompts that establish it as tutor, teammate, or tool.
+2. **Brief the assignment** (frame): no wiki element named. Assignment instructions tell students which uses of GAI are appropriate for the viral-campaign task.
+3. **Work with GAI in its role** (engage): [Structured Questioning](../elements/structured-questioning.md). Students carry out the social media marketing assignment through Socratic dialogue with GAI, collaboration with GAI, or GAI-restricted data gathering.
+4. **Formulate recommendations independently** (consolidate): [Data Analysis](../elements/data-analysis.md). Students produce the final analysis and recommendations themselves rather than relying on GAI output.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ The course graded its team project through four weighted components: project rep
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rubric briefing** (Set expectations): [Rubric Design](../elements/rubric-design.md). Students receive the grading rubrics before the project so they know how technical, communicative, and collaborative work will be judged.
+2. **Project report** (Produce and submit): no wiki element named. Teams submit their project report, the first weighted component of the project grade.
+3. **Registration benchmark** (Measure technically): [Assess performance](../elements/assess-performance.md). The best registration result earns a quantitative R-score that contributes to the grade.
+4. **Oral presentation** (Demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams present their project orally, the heaviest-weighted component of the evaluation.
+5. **Peer evaluation** (Judge peers): [Peer Assessment](../elements/peer-assessment.md). Students evaluate their peers' contributions against the shared rubric, with attention to grading consistency.
+6. **Triangulated grading** (Certify mastery): [Summative Assessment](../elements/summative-assessment.md). Instructors grade in parallel with peers on the same rubric, and the weighted components combine into the final project grade.
+
 ## Related Designs
 - 
 

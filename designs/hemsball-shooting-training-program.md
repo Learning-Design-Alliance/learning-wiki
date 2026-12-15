@@ -41,6 +41,14 @@ A 10-week hemsball training program for hearing-impaired children built around e
 ### Claims
 - [Hemsball Training Improves Fine Motor Hearing Impaired](../claims/hemsball-training-improves-fine-motor-hearing-impaired.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up drills** (prepare): [Drill & Practice](../elements/drill-practice.md). Performs warm-up throwing-and-catching drills to ready throwing and catching before shooting work.
+2. **Shooting techniques** (automate): no wiki element named. Practices the eight named shooting techniques, using fingers and wrists more actively.
+3. **Target shooting** (apply): [Practice](../elements/practice.md). Shoots the hemsball at a target board set 3 meters from the wall.
+4. **Paired exercises** (collaborate): [Practice](../elements/practice.md). Does paired shooting exercises with a partner on the game field.
+5. **Stretching** (cool down): no wiki element named. Stretches to close the session after the shooting work.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ A lesson-level design in which the outcomes of a science unit are mapped onto a 
 - [Gpa Interdisciplinary Science Posttest Advantage](../claims/gpa-interdisciplinary-science-posttest-advantage.md) [+M]
 - [Gpa Science Retention Six Months Advantage](../claims/gpa-science-retention-six-months-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Game play** (play): [Learning Mechanic](../elements/learning-mechanic.md). Plays a physical game that carries one or more of the unit's science outcomes.
+2. **Outdoor concept talk** (discuss): no wiki element named. Discusses the science concept within the outdoor lesson instead of returning indoors.
+3. **Simple to complex** (deepen): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves across the five weeks from basic force-and-motion games to more complex ones.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [Teaching guide of eight educational games for the five-senses unit](five-senses-educational-games-teaching-guide.md)

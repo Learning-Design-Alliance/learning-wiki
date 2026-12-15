@@ -41,6 +41,13 @@ HeadCoach organises its content into three broad topics completed sequentially: 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recognise common mental illnesses** (build foundations): no wiki element named. Starts the sequential topics with 10-min modules of text, activities, videos, and exercises on common mental illnesses.
+2. **Help a concerned employee** (support individuals): no wiki element named. Moves to the second topic to learn reactive strategies for supporting an employee they are concerned about.
+3. **Minimise workplace mental health risks** (prevent risks): no wiki element named. Completes the final topic, building preventative skills to reduce mental health risk factors for the whole team.
+4. **Consolidate and equip** (consolidate learning): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). At the end of each topic, completes consolidation exercises and takes away a toolbox of resources.
+
 ## Related Designs
 - Headcoach Online Manager Training Program
 

@@ -38,6 +38,16 @@ The article integrates prior work into "four main categories, including advance 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance organizer** (orient): [Advance Organizers](../elements/advance-organizers.md). Helps students integrate new knowledge with existing superordinate concepts.
+2. **Concept map** (visualize): [Concept Map](../elements/concept-map.md). Visualizes relationships among concepts.
+3. **Scaffolding** (support): [Provide guidance](../elements/provide-guidance.md). Supports learners with prompts, checklists, and procedural questions.
+4. **Problem-solving strategies** (regulate): no wiki element named. Trains students to raise metacognitive questions using the IMPROVE method.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

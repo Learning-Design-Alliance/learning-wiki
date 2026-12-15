@@ -40,6 +40,11 @@ Actor-Network Theory is the sociological theory the authors used as the "theoret
 ### Claims
 - [Ph Module Interconnection And Practice Perception Gains](../claims/ph-module-interconnection-and-practice-perception-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical grounding** (frame): no wiki element named. Ground the module's teaching of IWN and systems thinking in Actor-Network Theory before the task.
+2. **Actor mapping** (map): [Concept Map](../elements/concept-map.md). Map the human and non-human actors connected to a real patient case in a network diagram.
+
 ## Related Designs
 - 
 

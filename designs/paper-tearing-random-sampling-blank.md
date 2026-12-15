@@ -42,6 +42,14 @@ A paper blank with two areas painted in radically different colors is torn into 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Paint the blank** (prepare): [Concrete Modeling](../elements/concrete-modeling.md). Paint two areas of a paper blank in radically different colors so each future piece will represent one random point.
+2. **Tear into pieces** (randomize): [Concrete Modeling](../elements/concrete-modeling.md). Randomly break (tear) the painted blank into small pieces, each acting as one random point.
+3. **Assign ambiguous pieces** (classify): no wiki element named. Assign ambiguous pieces to either color group or break them in half, since exact assignment is unimportant.
+4. **Count the pieces** (analyze): [Data Analysis](../elements/data-analysis.md). Count the resulting pieces in each color group rather than assembling them, to estimate quantities like Pi.
+5. **Optional puzzle assembly** (illustrate): no wiki element named. Optionally reassemble the pieces as an illustration, though this is time-consuming and not required.
+
 ## Related Designs
 - 
 

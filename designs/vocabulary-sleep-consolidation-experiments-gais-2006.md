@@ -39,6 +39,12 @@ Two experiments in which high school students learned vocabulary and their recal
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vocabulary learning** (encode): no wiki element named. High school students learn the vocabulary material.
+2. **Retention interval** (consolidate): no wiki element named. Retain over an interval in which sleep or wake follows learning, including a sleep-deprivation condition with recovery sleep.
+3. **Recall test** (assess): [Assess performance](../elements/assess-performance.md). Recall of the vocabulary is tested after the retention interval.
+
 ## Related Designs
 - 
 

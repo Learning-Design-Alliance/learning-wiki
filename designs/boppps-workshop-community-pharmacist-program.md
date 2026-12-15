@@ -44,6 +44,13 @@ The program organized continuing education for community pharmacists as small wo
 - [BOPPPS-based workshop training produced higher pharmacy practice ability scores, driven by clinical case discussion and therapeutic suggestions](../claims/boppps-workshop-higher-practice-ability-scores.md) [+M]
 - [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](../claims/boppps-workshop-application-question-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical teaching** (present content): [Lectures](../elements/lectures.md). The trainer delivers theoretical teaching on the section's topic, using images and videos as materials.
+2. **Intra-group discussion** (discuss together): [Peer Discussion](../elements/peer-discussion.md). The three to five trainees in each small group discuss the topic, working with cases as materials.
+3. **Group presentations** (present learning): no wiki element named. Each small group presents to the rest of the workshop.
+4. **Summary** (consolidate learning): no wiki element named. The session closes with a summary of the section's content.
+
 ## Related Designs
 - 
 

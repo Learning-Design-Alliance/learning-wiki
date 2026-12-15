@@ -44,6 +44,13 @@ Two pedagogical guides were developed to support scenario implementation: one fo
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): The paired guides structure the simulation session's three-phase arc for this setting: the student guide's objectives, case summary, checklist and pre-activity tasks prepare learners for the prebrief, the facilitator guide's scenario progression and 'lifesavers' support the enactment, and the post-activity tasks and structured reflection consolidate it in a debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session guide work** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Review the student guide shared one to two weeks ahead, working through its reading materials and pre-activity tasks.
+2. **Prebrief** (orient): no wiki element named. Enter the session's prebrief, for which the guide's objectives, case summary, checklist and pre-activity tasks have prepared them.
+3. **Enactment** (enact): [Simulation](../elements/simulation.md). Play through the simulation scenario, with the facilitator guide's scenario progression and 'lifesavers' managing unforeseen events.
+4. **Debrief** (consolidate): [Debrief](../elements/debrief.md). Consolidate the experience through post-activity tasks and structured reflection on clinical reasoning.
+
 ## Related Designs
 
 - [A longitudinal, curriculum-integrated simulation-based education program framework for clinical reasoning](longitudinal-curriculum-integrated-sbep-framework.md)

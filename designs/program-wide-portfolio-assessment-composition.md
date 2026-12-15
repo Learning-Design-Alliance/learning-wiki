@@ -43,6 +43,12 @@ An assessment practice in which writing-program faculty review sampled student p
 - [Portfolio](../elements/portfolio.md): sampled student portfolios from many sections are read together by the program's faculty
 - [Portfolio Assessment](../strategies/portfolio-assessment.md): applied at program level, to gauge consistency across sections and improve instruction
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read portfolios together** (norm): [Portfolio](../elements/portfolio.md). Program faculty read sampled student portfolios from many sections together.
+2. **Gauge consistency** (assess): no wiki element named. Faculty compare sections to gauge consistency of instruction and assignment expectations.
+3. **Discuss assignments** (improve): no wiki element named. Shared discussion of assignments improves faculty classroom activities.
+
 ## Related Designs
 - [Early engagement and tailored support for a coordinated rollout](../strategies/early-engagement-tailored-support-coordinated-rollout.md) — from the same study of CSU writing and quantitative reasoning redesign
 

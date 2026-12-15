@@ -46,6 +46,17 @@ PBL 2.0 is a revised PBL format implemented in the 11-week Brain and Mind course
 - [Pbl2 0 Majority Preferred New Format](../claims/pbl2-0-majority-preferred-new-format.md) [+M]
 - [Pbl2 0 Increased Interaction](../claims/pbl2-0-increased-interaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Format orientation** (prepare): no wiki element named. Students are oriented to the new format and the amended evaluation expectations before the course begins.
+2. **Problem-solving launch** (anchor): [Problem-Based Learning](../elements/problem-based-learning.md). Learners work the problems themselves, with lectures, PowerPoint, handouts, and even computers kept out of the way.
+3. **Pair/trio-led discussion** (elaborate): [Peer Discussion](../elements/peer-discussion.md). Pairs and trios lead interactive discussions built on talking points posed to the group.
+4. **Facilitator correction** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Facilitators correct errors and manage time in the moment without dominating the session.
+5. **Contribution-based grading** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners are graded on what they contribute to group problem solving and discussion.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The experimental curriculum taught a set of analysis tools "used regularly by sc
 ### Claims
 - [Comparison Cycle Framework Critical Thinking](comparison-cycle-framework-critical-thinking.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantitative comparison** (quantify disagreement): [Data Analysis](../elements/data-analysis.md). Compute t′-score, weighted χ2, and residual plots to compare measured values against models in units of uncertainty.
+2. **Decision-tree interpretation** (interpret and decide): [Decision-Making](../elements/decision-making.md). Read each comparison outcome through the tool's paired decision tree and autonomously choose how to act on it.
+3. **Follow-up action** (act autonomously): no wiki element named. Pursue the chosen follow-up, such as improving precision or identifying systematic errors, without being told the answer.
+
 ## Related Designs
 
 - [Model-comparison lab activities require linearly related variables, competing models, simple data collection, and messy data](activity-design-for-model-comparison-labs.md)

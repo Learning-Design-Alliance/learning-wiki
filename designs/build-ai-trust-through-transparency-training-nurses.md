@@ -42,6 +42,13 @@ The article recommends that hospitals enhance nurses' AI competence by building 
 - [Ai Trust Partially Medaiates Aiu Aic Nurses](../claims/ai-trust-partially-medaiates-aiu-aic-nurses.md) [+M]
 - [Ait Positively Associated With Aic Nurses](../claims/ait-positively-associated-with-aic-nurses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Transparent AI decision-making** (builds trust): no wiki element named. Ensure transparency in how AI makes decisions so nurses can trust AI despite uncertain situations.
+2. **Clinical examples** (illustrates applications): no wiki element named. Offer clinical examples of AI applications.
+3. **Training** (develops competence): no wiki element named. Provide training to enhance nurses' AI competence.
+4. **Involve nurses in decisions** (fosters ownership): [Decision-Making](../elements/decision-making.md). Involve nurses in AI implementation decisions to foster ownership and trust.
+
 ## Related Designs
 - 
 

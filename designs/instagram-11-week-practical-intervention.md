@@ -39,6 +39,11 @@ A two-phase intervention embedded in the weekly practical sessions of a primary-
 ### Claims
 - [Intragroup Digital Competence Gains Both Groups](../claims/intragroup-digital-competence-gains-both-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workgroup and account setup** (prepare): no wiki element named. Forms workgroups and sets up course and student Instagram accounts.
+2. **Collaborative Instagram tasks** (practice): [Digital Tools](../elements/digital-tools.md). Students work collaboratively on course tasks through Instagram with debates, content creation, feedback and reflection.
+
 ## Related Designs
 - 
 

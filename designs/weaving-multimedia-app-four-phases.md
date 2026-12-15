@@ -40,6 +40,13 @@ An interactive multimedia app designed in Adobe Captivate delivered the flipped 
 - [Fc Enhances Weaving Achievement Shs](../claims/fc-enhances-weaving-achievement-shs.md) [+M]
 - [Fc Enhances Weaving Self Efficacy](../claims/fc-enhances-weaving-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Navigation menu** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Learners use the app's navigation menu to access the multimedia content.
+2. **Demonstration** (teach): [Demonstration](../elements/demonstration.md). Learners watch the video lesson teaching the weaving process.
+3. **Training** (practice): [Guided Practice](../elements/guided-practice.md). Learners practise weaving steps through an interactive walk-through.
+4. **Assessment and automated feedback** (assess): [Assess performance](../elements/assess-performance.md). Learners complete the assessment and receive automated text and audio feedback.
+
 ## Related Designs
 - 
 

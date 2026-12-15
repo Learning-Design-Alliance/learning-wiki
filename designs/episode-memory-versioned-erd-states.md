@@ -42,6 +42,14 @@ Each feedback request creates a session history containing stages shown, student
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): running repeated feedback-then-revise cycles on the student's ERD: each staged-feedback episode informs a revision, and the next request re-diagnoses the updated artifact as a fresh episode rather than reusing the prior diagnosis
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Request feedback** (Submit): [Submission](../elements/submission.md). The student requests feedback on their current ERD in the editor, opening a new episode.
+2. **Staged feedback** (Diagnose): [Provide Feedback](../elements/provide-feedback.md). The system links the episode to the saved ERD version and generates feedback tied to the selected relationship.
+3. **Answer follow-ups** (Respond): no wiki element named. The student answers follow-up questions and takes next actions within the episode, using credit.
+4. **Revise the ERD** (Revise): [Revision](../elements/revision.md). The student revises their conceptual database design based on the staged feedback.
+5. **Fresh re-diagnosis** (Reassess): [Reassessment](../elements/reassessment.md). Returning to the editor ends the episode, and a later request reprocesses the updated ERD as a new episode.
+
 ## Related Designs
 - 
 

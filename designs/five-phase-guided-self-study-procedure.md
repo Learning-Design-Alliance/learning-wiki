@@ -43,6 +43,14 @@ The article operationalizes guided self-study (G-SS) as a structured procedure i
 - [Gss Better Osce Mc Exam Scores](../claims/gss-better-osce-mc-exam-scores.md) [+M]
 - [Gss Responsiveness Below Target Not Feasible](../claims/gss-responsiveness-below-target-not-feasible.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (orient): no wiki element named. Students receive a learning assignment with clear-cut learning objectives for the clinical case.
+2. **Realization** (coach): [Guided Practice](../elements/guided-practice.md). Students work through the case in guided self-study while tutors coach and check their work.
+3. **Presentation** (present): no wiki element named. Students present their learning outcomes from the case in a plenum session.
+4. **Reflection** (reflect): no wiki element named. Students and the tutor reflect on the learning process.
+5. **Peer feedback** (feedback): [Feedback](../elements/feedback.md). Peers give feedback on the presentations and on the learning processes.
+
 ## Related Designs
 
 - [Modular IMR-SS training framework integrating teaching, hands-on practice, and assessment phases](imr-ss-modular-framework.md)

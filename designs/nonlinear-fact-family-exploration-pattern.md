@@ -43,6 +43,18 @@ The intervention organized facts practice as exploratory activities rather than 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing multiplication-facts practice as 30-minute sessions at one-week intervals across twelve weeks rather than massed drill
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Card matching** (match): [Practice](../elements/practice.md). Match product cards with factor-pair cards in tabular arrangements.
+2. **Flip-book testing** (test): [Practice Testing](../elements/practice-testing.md). Test one another on facts with homemade fact flip books.
+3. **Products-grid exploration** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Inspect interesting nines products relationships on a 10x10 products grid.
+4. **Non-linear family order** (sequence): no wiki element named. Explore sevens and eights fact families before fours and sixes.
+5. **Two facts at a time** (practice): [Part-task practice](../elements/part-task-practice.md). Work on only two sequential sevens facts at a time to build confidence.
+6. **Family assembly** (integrate): no wiki element named. Fit the fact family together as a complete set 1-12.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

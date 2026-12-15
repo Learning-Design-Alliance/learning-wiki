@@ -39,6 +39,13 @@ MATOSH is a metaverse programme built on the free web-based platform Spatial.io,
 ### Claims
 - [Matosh Improved Oh Eom Within Intervention](../claims/matosh-improved-oh-eom-within-intervention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the metaverse** (Onboard): no wiki element named. Students access the free Spatial.io platform and customise an avatar before entering the virtual hospital.
+2. **Tour the virtual hospital** (Navigate): no wiki element named. Learners move through the hospital's seven different locations in sequence, interacting via the chat box as they go.
+3. **Take up the clinical scenario** (Engage): [Problem Scenario](../elements/problem-scenario.md). At each location learners engage a clinical scenario and tackle its open-ended question.
+4. **Self-learn from resources** (Study): no wiki element named. Learners consult the relevant learning resources provided at the location for self-learning.
+
 ## Related Designs
 - 
 

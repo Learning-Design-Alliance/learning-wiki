@@ -43,6 +43,14 @@ The article proposes thinking of the many programs using astronomy data in class
 ### Claims
 - [Programs Requiring More Reach Fewer Participants](../claims/programs-requiring-more-reach-fewer-participants.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Citizen science entry** (Onboard): no wiki element named. Participate at the top of the funnel in a program requiring little technical skill, open to the public and K-12 learners.
+2. **Working with real data** (Analyze): [Data Analysis](../elements/data-analysis.md). Move down the funnel into programs that use authentic astronomy data and demand deeper understanding.
+3. **Contributing real data** (Contribute): no wiki element named. Progress to programs where participants add their own data to real scientific efforts, building technical skills.
+4. **Original research** (Investigate): [Research](../elements/research.md). Conduct original scientific inquiry near the bottom of the funnel, where fewer, more engaged participants do independent research.
+5. **Grad school** (Specialize): no wiki element named. Reach the bottom of the funnel as one of the most engaged participants, continuing into graduate study.
+
 ## Related Designs
 - 
 

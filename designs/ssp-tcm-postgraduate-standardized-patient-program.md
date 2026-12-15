@@ -42,6 +42,14 @@ The SSP-TCM program recruits voluntary first-year TCM postgraduate students and 
 - [Ssp Behavioral Strengths And Hints Jargon Versus Osp](../claims/ssp-behavioral-strengths-and-hints-jargon-versus-osp.md) [+M]
 - [Sp Simulation Improves Tcm Clinical Skills](../claims/sp-simulation-improves-tcm-clinical-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruit and select** (screen volunteers): no wiki element named. Recruits voluntary first-year TCM postgraduate students with physical and mental fitness to train as standardized patients.
+2. **Systematic training** (build SP skills): [Practice](../elements/practice.md). Puts trainees through a systematic training course of didactic sessions, skill practice, and self-study delivered by senior SP trainers.
+3. **Qualification test** (certify readiness): [Assess performance](../elements/assess-performance.md). Requires trainees to pass a blinded qualification test assessed by SP instructors and internal medicine specialists before participating.
+4. **Portray patients** (embody cases): [Role-Playing](../elements/role-playing.md). Has qualified postgraduates act as standardized patients of TCM, though graduate student age limits make portraying elderly, infant, or pregnant patients difficult.
+5. **Clinical practice with SPs** (develop competency): no wiki element named. Places fourth-year TCM undergraduates in clinical competency training with the student standardized patients to build history-taking, syndrome differentiation, and communication.
+
 ## Related Designs
 - 
 

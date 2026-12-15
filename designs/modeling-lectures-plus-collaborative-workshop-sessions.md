@@ -44,6 +44,13 @@ This pattern describes the structure of the experimental technical mathematics c
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](../claims/cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) [~W]
 - [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expert modeling lecture** (demonstrates): [Expert Modeling](../elements/expert-modeling.md). Watch the teacher model solutions with feasible heuristics and describe expert thought processes.
+2. **Whole-class problem solving** (guided practice): [Guided Practice](../elements/guided-practice.md). Solve problems as a whole class under the teacher's direction during formal instruction.
+3. **Small-group workshop** (collaborative work): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in teacher-assigned groups on more difficult, application-oriented problems.
+4. **Fading coaching** (fading support): [Fading](../elements/fading.md). Receive questioning and scaffolding from the roaming teacher that fades as proficiency grows.
+
 ## Related Designs
 
 - [CIS 102Q Problem Solving Using LEGO Robotics service-learning course with four cooperative labs](cis102q-lego-robotics-service-learning-course.md)

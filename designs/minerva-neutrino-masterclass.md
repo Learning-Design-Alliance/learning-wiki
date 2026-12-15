@@ -40,6 +40,13 @@ The MINERvA masterclass is the first IMC offering in neutrino physics and the fi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Examine detector events** (observe data): [Data Analysis](../elements/data-analysis.md). Examine real events recorded in the MINERvA detector.
+2. **Separate signal from background** (classify events): [Data Analysis](../elements/data-analysis.md). Sort the examined detector events into signal and background.
+3. **Test interaction models** (test models): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Apply conservation of momentum and the uncertainty principle to test models of the neutrino-carbon interaction.
+4. **Videoconference** (discuss): no wiki element named. Take part in the videoconference moderated by Fermilab scientists.
+
 ## Related Designs
 - 
 

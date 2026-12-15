@@ -40,6 +40,12 @@ The article's institutional workshop prompt was designed around three key strate
 - Educator Hybrid Expertise Genai Item Writing [+M]
 - [Institutional Responsibilities Genai Item Writing](../strategies/institutional-responsibilities-genai-item-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structure the prompt** (prepare): no wiki element named. Specify parameters such as learner stage, clinical context, cognitive domain, and item structure for the LLM.
+2. **Generate MCQs** (generate): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Produce SBA items with the LLM using structural formatting, few-shot prompting, and chain-of-thought reasoning.
+3. **Review the output** (verify): no wiki element named. Check generated items for factual accuracy, calibration, and alignment with assessment intent.
+
 ## Related Designs
 - 
 

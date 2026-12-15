@@ -41,6 +41,12 @@ An intervention in which couples in the experimental group received orientation 
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Home-visit orientation interview** (inform): [Interviews](../elements/interviews.md). Receive orientation interviews at home across four sessions on pregnancy, birth, and baby care.
+2. **Presented content** (explain): [Direct instruction](../elements/direct-instruction.md). Hear each session's content presented so it is more understandable.
+3. **Information leaflet** (reinforce): no wiki element named. Take home an information leaflet after each session.
+
 ## Related Designs
 
 - [CBC structured problem-solving interview sequence across consultation stages](cbc-structured-problem-solving-interviews.md)

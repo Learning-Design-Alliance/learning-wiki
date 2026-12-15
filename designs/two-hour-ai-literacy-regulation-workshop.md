@@ -42,6 +42,14 @@ A two-hour, classroom-feasible workshop with a conceptual component on "how LLMs
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): the core small-group activity, in which students first commit to their own predictions of whether prompts will elicit satisfactory responses, then query the LLM, evaluate its answers against those predictions, and revise prompts as needed
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **LLM concepts** (ground concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents how LLMs generate text and why they can produce incomplete or incorrect answers.
+2. **Discuss output problems** (surface problems): [Class Discussion](../elements/class-discussion.md). Students discuss common LLM output problems.
+3. **Predict responses** (commit predictions): [Prediction](../elements/prediction.md). In small groups, students commit to predictions of whether prompts will elicit satisfactory responses.
+4. **Query and evaluate** (test predictions): [Experimentation](../elements/experimentation.md). Students query the LLM and evaluate its answers against their predictions.
+5. **Revise prompts** (iterate prompts): no wiki element named. Students revise prompts as needed based on how the answers compared to their predictions.
+
 ## Related Designs
 - 
 

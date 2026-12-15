@@ -44,6 +44,14 @@ An advanced instructional laboratory in which students "learn the fundamentals o
 - Mixed Multiplicity Counting Distinguishes Alpha N From Fission [+M]
 - Amli Distinguished From Cf252 Light Output Spectra [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instrument setup** (prepare): no wiki element named. Set up and calibrate the eight-detector trans-stilbene well counter with CAEN electronics and CoMPASS software.
+2. **Source calibration** (calibrate): no wiki element named. Perform pulse-shape discrimination and light-output calibration using the 137Cs source.
+3. **Gated acquisition** (measure): no wiki element named. Apply signal-triggered timing gates to acquire combined neutron and photon multiplicity data from the three sealed sources.
+4. **Multiplicity analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Build and inspect combined neutron and photon multiplicity distributions for the measured sources.
+5. **Source discrimination** (conclude): no wiki element named. Use the measured multiplicity and light-output signatures to distinguish the sealed source types.
+
 ## Related Designs
 - 
 

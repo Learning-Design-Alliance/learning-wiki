@@ -42,6 +42,13 @@ The intervention platform combines an "online instruction video and an essay for
 ### Claims
 - [Pif Intervention No Srl Improvement Preclinical](../claims/pif-intervention-no-srl-improvement-preclinical.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instruction video** (Orient): [Provide guidance](../elements/provide-guidance.md). Watch an online instruction video introducing the professional identity essay task before the PBL case.
+2. **Essay writing** (Articulate): [Individual Reflection](../elements/individual-reflection.md). Write a professional identity essay articulating a future professional image and a self-study plan for the upcoming PBL case.
+3. **Submission** (Submit): no wiki element named. Submit the professional identity essay (PIE-J) through the Moodle platform.
+4. **Role model feedback** (Respond): [Feedback](../elements/feedback.md). Receive feedback on the essay from trained role model doctors, without hints for the PBL scenario.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ The article developed the study guide using the cascade model, whose stages are 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial analysis** (Analyze needs): no wiki element named. Analyzes the need for the study guide before any system work begins.
+2. **System analysis** (Analyze system): no wiki element named. Analyzes the system requirements for the educational application.
+3. **Design** (Design solution): no wiki element named. Designs the educational application before it is programmed.
+4. **Programming** (Build the app): no wiki element named. Programs the educational application before testing.
+5. **Alpha testing** (Expert evaluation): [Review](../elements/review.md). Gathers ratings from healthcare and IT experts on content, ease of use, and practicality.
+6. **Beta testing** (User evaluation): [Review](../elements/review.md). Gathers usability, convenience, and simplicity ratings from end-user nursing students.
+7. **Implementation** (Deploy the app): no wiki element named. Implements the tested application for the end users.
+8. **Modification** (Refine the app): [Model Revision](../elements/model-revision.md). Modifies the program based on tester feedback until it is deemed suitable.
+
 ## Related Designs
 - 
 

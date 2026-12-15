@@ -43,6 +43,15 @@ The HMSS course followed "the recommended three-phase approach of framing, simul
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the four-week online course as a framing phase (pre-recorded lectures and live practice), an unsupervised group simulation phase over six chronic-disease cases, and a debriefing phase with peers and teachers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Framing** (Prepare): no wiki element named. Familiarize students with the chronic-disease cases through pre-recorded lectures and a live practice class before the simulation begins.
+2. **Simulation** (Enact): [Simulation](../elements/simulation.md). Work through six chronic-disease cases in three-student groups without trainer support.
+3. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Reflect on the simulation experience with peers and teachers in 10 groups with assigned teachers.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

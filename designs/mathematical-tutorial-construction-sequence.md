@@ -43,6 +43,19 @@ The Mathematical Description of Pulses tutorial sequences student activity so th
 - [Non Function Pulse Equation Error](../claims/non-function-pulse-equation-error.md) [+M]
 - [Exponential Negative Power Variable Misinterpretation](../claims/exponential-negative-power-variable-misinterpretation.md) [+M]
 
+## Patterns Used
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): Sequences the tutorial as a pretest on known pulse-equation difficulties, small-group guided worksheets (groups of three or four) that confront those difficulties, and a later unguided revisit of the pretest equation where students reconcile conflicts with their earlier answers, extended by homework-style follow-up work
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest on pulse difficulties** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Students complete a pretest targeting known pulse-equation difficulties before the tutorial begins.
+2. **Guided group worksheets** (guide): [Guided Inquiry](../elements/guided-inquiry.md). In small groups, students work through guided worksheets that confront the difficulties surfaced by the pretest.
+3. **Graph the shape from the equation** (translate): [Representational Drawing](../elements/representational-drawing.md). Learners explicitly graph the string's shape from its equation, starting from a simplified form before the exponential.
+4. **Construct the equation from the shape** (construct): [Generative Processing](../elements/generative-processing.md). Students are guided into constructing the mathematical form, building an equation from the string's shape.
+5. **Unguided revisit of the pretest equation** (reconcile): [Model Revision](../elements/model-revision.md). Students revisit the pretest equation without guidance, generalizing and resolving conflicts with their earlier answers.
+6. **Video-software pulse modeling** (explore): [Simulation](../elements/simulation.md). Students use video software to model an actual pulse and explore the physical significance of parameters A and b.
+7. **Homework-style follow-up** (extend): no wiki element named. The tutorial cycle is extended by homework-style follow-up work.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,17 @@ The article frames student video production as "a means to acquiring meaningful 
 ### Claims
 - [Videos Reveal Difficulties Hidden From Tests](../claims/videos-reveal-difficulties-hidden-from-tests.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnose prior knowledge** (activates): no wiki element named. The teacher finds out what students already know so activities can allow assimilation and reorganisation of cognitive structure.
+2. **Form self-chosen groups** (collaborates): [Peer Collaboration](../elements/peer-collaboration.md). Students organise themselves into groups to work collaboratively on the production.
+3. **Produce a physics video** (generates): [Multimedia production project](../elements/multimedia-production-project.md). Students collaboratively plan, replan, and produce a video on a physics theme, ressignifying concepts as they go.
+4. **Teacher analysis** (assesses): no wiki element named. The teacher examines the produced videos to detect mechanical learning.
+5. **Class discussion** (confronts): [Class Discussion](../elements/class-discussion.md). The class discusses the videos, exposing difficulties hidden from tests and consolidating meaningful learning.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

@@ -47,6 +47,17 @@ The article concludes that a blended reflective approach is "a practical, cost-e
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): delivering the holistic reflective learning program across online teaching, activity assessment, and written feedback combined with in-person geriatric clinical practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online teaching** (Deliver instruction): no wiki element named. Receive the online teaching component of the blended holistic reflective learning program during clinical practice.
+2. **Geriatric clinical practice** (Apply in practice): no wiki element named. Carry out in-person clinical practice in geriatric settings as the in-person half of the blended program.
+3. **Reflective activities** (Reflect and analyze): [Reflection](../elements/reflection.md). Engage in reflective writing, case studies, and simulation seminars built into the internship curriculum.
+4. **Activity assessment** (Measure progress): [Assess performance](../elements/assess-performance.md). Have learning activities assessed by the researcher throughout the clinical practice.
+5. **Written feedback** (Guide improvement): [Provide Feedback](../elements/provide-feedback.md). Receive written feedback from the researcher throughout the clinical practice.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - [Blended Phr Learning Program Geriatric](blended-phr-learning-program-geriatric.md)
 

@@ -42,6 +42,12 @@ The intervention began with five 2-hour story drama training sessions delivered 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to story dramas** (introduce): no wiki element named. Opens the five-session training by introducing the instructional staff to story dramas.
+2. **Modeled lesson plans** (model): [Modeling](../elements/modeling.md). Walks staff through modeled lesson plans with staff taking the role of students.
+3. **Theater techniques** (demonstrate): no wiki element named. Builds staff's theater techniques working with a professional actor.
+
 ## Related Designs
 
 - [Three-part theoretical framework linking deaf ontologies, axiologies, and epistemologies to ocularcentrism, multimodality, and interactivity in story drama pedagogy](deaf-aesthetics-three-part-framework-story-dramas.md)

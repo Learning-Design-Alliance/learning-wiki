@@ -45,6 +45,12 @@ The article recommends that undergraduate CPT education be restructured around a
 - [European Final Year Students Lack Prescribing Knowledge](../claims/european-final-year-students-lack-prescribing-knowledge.md) [+M]
 - [Pbl Curricula Better Prescribing Competencies](../claims/pbl-curricula-better-prescribing-competencies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clear outcomes** (orient): [Learning Outcomes](../elements/learning-outcomes.md). The curriculum is built around clearly defined learning outcomes for CPT education.
+2. **Early prescribing experience** (practice): [Practice](../elements/practice.md). Students gain early experience prescribing for real patients in a clinical setting and completing prescriptions.
+3. **Prescribing License** (certify): [Summative Assessment](../elements/summative-assessment.md). A robust European assessment structure, the European Prescribing License, ensures outcomes are met.
+
 ## Related Designs
 - 
 

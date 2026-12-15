@@ -42,6 +42,12 @@ A bench-top optical setup on an optical rail consisting of a vertically oriented
 
 - [A polymer-film Stokes-analysis lab can be introduced to non-physics science majors in general physics, and in the authors' experience students responded positively and completed it in the allocated time.](../claims/stokes-analysis-lab-for-non-physics-majors.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Align the optics** (set up): no wiki element named. Students align the laser, polarizer, sample, and analyzer on the rail using reflections at 90 degrees to the optical path.
+2. **Write matrix programs** (compute): no wiki element named. Students write their own computer programs to carry out the matrix calculations for the polarizing optical system.
+3. **Record intensity scans** (measure): [Experimentation](../elements/experimentation.md). Students record detector intensity as they vary the analyzer and sample angles on the polymer film.
+
 ## Related Designs
 
 - [Three-part Stokes-analysis lab sequence: derive Malus's law, then measure unoriented and oriented polymer samples](stokes-polymer-lab-three-part-sequence.md)

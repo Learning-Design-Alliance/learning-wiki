@@ -42,6 +42,13 @@ Special-R1 is a framework extending pedagogical multi-turn RL to special educati
 - [Thinking Reward Effective Only With Adaptive Prompting](../claims/thinking-reward-effective-only-with-adaptive-prompting.md) [+M]
 - [Sped Adaptive Shifts Tutor Behavior Codebooks](../claims/sped-adaptive-shifts-tutor-behavior-codebooks.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline measurement** (assess starting point): [Assess performance](../elements/assess-performance.md). Measures the student's baseline accuracy on the problem type to select the support level.
+2. **Profile-informed style** (set support manner): [Accommodations](../elements/accommodations.md). Draws the manner of support from the learner's disability profile so the how comes from the profile.
+3. **Graduated support** (fade support): no wiki element named. Moves the learner through Maximum, Moderate, and Minimum support following the I-Do / We-Do / You-Do progression.
+4. **Thinking trace judged** (evaluate reasoning): no wiki element named. Scores whether the learner's thinking trace reflects disability-appropriate reasoning.
+
 ## Related Designs
 - 
 

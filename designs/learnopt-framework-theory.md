@@ -39,6 +39,13 @@ LearnOpt reframes exam preparation as a constrained optimization problem: it ing
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-reported mastery baseline** (calibrate): [Self-Assessment](../elements/self-assessment.md). The learner self-reports mastery to initialize their mastery vector.
+2. **Ranked study plan** (plan): no wiki element named. The learner receives a ranked, time-bounded study plan of concept subgroups with expected score gains.
+3. **Study session** (study): no wiki element named. The learner studies the ranked concept subgroups in the planned sequence.
+4. **Mastery update and re-plan** (adapt): no wiki element named. BKT updates the learner's mastery from the session and the optimization re-runs to produce the next plan.
+
 ## Related Designs
 
 - [Chain-of-Concept: topic-graph organisation of past assessments replacing similarity-based retrieval](chain-of-concept-topic-graph-memory.md)

@@ -41,6 +41,16 @@ A training and assessment package delivered by Code Red, an AHA-certified provid
 - [Ghana Heart Initiative Bls Adequate 74 6 Percent](../claims/ghana-heart-initiative-bls-adequate-74-6-percent.md) [+M]
 - [Ghana Heart Initiative Acls Adequate 73 4 Percent](../claims/ghana-heart-initiative-acls-adequate-73-4-percent.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its BLS/ACS courses as pre-course study of distributed materials, video and live demonstrations, hands-on practice, and standardized skills assessment against a fixed ≥90% adequacy standard
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Study the course guide and materials distributed at least four weeks before the training.
+2. **Lectures and demonstrations** (present): [Demonstration](../elements/demonstration.md). Attend lectures with PowerPoint presentations and video materials showing practical demonstrations of BLS and ACLS.
+3. **Hands-on practice** (practice): [Practice](../elements/practice.md). Carry out hands-on exercises applying resuscitation skills.
+4. **Post-training assessment** (assess): [Assess performance](../elements/assess-performance.md). Complete a standardized 20-item questionnaire and CPR skills drills scored against a 90% adequacy threshold.
+
 ## Related Designs
 - 
 

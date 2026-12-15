@@ -42,6 +42,12 @@ A web-based software system built on the DeepSeek-chat large language model (R1 
 - [Ai Vsp More Training Cycles](../claims/ai-vsp-more-training-cycles.md) [+M]
 - [Ai Vsp Higher Total Content Segue Scores](../claims/ai-vsp-higher-total-content-segue-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated patient encounter** (practice conversation): [Role-Playing](../elements/role-playing.md). Conducts a spoken physician–patient dialogue with the AI-VSP, which acts solely as the patient without instructional prompts.
+2. **SEGUE scoring** (assess performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has the spoken encounter transcribed and scored against the five SEGUE dimensions.
+3. **Post-encounter feedback report** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). Receives a structured report with SEGUE dimension scores and example response formulations.
+
 ## Related Designs
 - 
 

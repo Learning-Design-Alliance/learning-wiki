@@ -41,6 +41,15 @@ The article proposes a multi-step workflow for AI-assisted grading of handwritte
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Submit solutions** (submit): [Submission](../elements/submission.md). Introductory physics students hand in handwritten problem solutions for grading.
+2. **Scan papers** (digitize): no wiki element named. The handwritten papers are scanned into PDF.
+3. **OCR transcription** (transcribe): no wiki element named. AI-based optical character recognition converts the scans into machine-readable LaTeX.
+4. **AI grading rounds** (assess): [Assess performance](../elements/assess-performance.md). GPT-4 grades the transcribed solutions in several independent rounds.
+5. **Summarize rounds** (aggregate): no wiki element named. The independent grading rounds are summarized into an overall result.
+6. **Human arbitration** (arbitrate): no wiki element named. Solutions whose grading results diverge are flagged for a human to arbitrate.
+
 ## Related Designs
 - 
 

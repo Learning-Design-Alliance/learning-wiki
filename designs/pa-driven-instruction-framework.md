@@ -41,6 +41,17 @@ PA-driven instruction is teaching that ensures learners apply relevant previous 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Apply prior knowledge** (activates): [Application](../elements/application.md). Learners bring relevant previous knowledge and abilities to bear on open-ended mathematics problems.
+2. **Facilitated problem solving** (guides): no wiki element named. Students work through open-ended problems while the teacher facilitates rather than transmits facts.
+3. **Performance task** (engages): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners complete a hands-on performance assessment task evaluated against clearly defined criteria.
+4. **Demonstrate proficiency** (assesses): [Assess performance](../elements/assess-performance.md). Students show their achievement in solving mathematical problems through the performance assessment test items.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

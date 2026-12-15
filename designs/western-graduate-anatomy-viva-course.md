@@ -41,6 +41,17 @@ A graduate-level anatomy course at Western University for Master of Clinical Ana
 - [Students Prefer Feedback Based Assessments Deeper Learning](../claims/students-prefer-feedback-based-assessments-deeper-learning.md) [+M]
 - [Instructor Student Misalignment Exacerbates Stress](../claims/instructor-student-misalignment-exacerbates-stress.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dissection** (practice): no wiki element named. Carry out full-body dissection across the eight-month course.
+2. **Conversational feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive weekly or daily conversational assessment with individualized written or dictated feedback in feedback-based blocks.
+3. **Quiz-based checks** (assess): [Quizzes](../elements/quizzes.md). Answer set questions and receive numerical grades in quiz-based blocks.
+4. **Block viva** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Sit one of four formative oral vivas worth 20% each.
+5. **Final viva** (certify): [Final Exam](../elements/final-exam.md). Sit the cumulative final viva covering the whole course.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

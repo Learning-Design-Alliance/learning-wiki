@@ -40,6 +40,21 @@ The Speller's curriculum assigned a new word list each Monday with a pretest, se
 ### Claims
 - 
 
+## Patterns Used
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): running the weekly spelling curriculum as a cycle where each new word list is pretested and self-tested, then diagnostic tests on Wednesday and Friday retrieve both the current list and the list from one month prior, with corrective feedback and year-start review of difficult words
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Monday pretest** (preassess): [Practice Testing](../elements/practice-testing.md). Receives a new word list and takes a pretest on it before studying.
+2. **Self-testing study routine** (self-study): [Retrieval](../elements/retrieval.md). Studies the list by looking, visualizing, covering, writing from memory, and checking, three times over.
+3. **Diagnostic tests with spaced review** (assess): [Spaced Learning](../elements/spaced-learning.md). Takes diagnostic tests on the current list that also retest the list from one month prior.
+4. **Spelling notebook** (monitor): no wiki element named. Tracks spelling errors and progress in a personal spelling notebook.
+5. **Year-start review** (review): no wiki element named. Reviews difficult words carried over from before at the start of each school year.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+- [Retrieval Practice](../principles/retrieval-practice.md)
+
 ## Related Designs
 - 
 

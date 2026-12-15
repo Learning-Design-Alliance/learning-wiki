@@ -39,6 +39,13 @@ The trial design this protocol reports: 'A three-arm cluster-randomized controll
 ### Claims
 - [Pa Breaks Academic Performance Evidence Gap](../claims/pa-breaks-academic-performance-evidence-gap.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cluster allocation** (assign): no wiki element named. Randomly allocates whole schools to MOVI-da10-Enriched!, MOVI-da10-Standard! or control.
+2. **Baseline assessment** (measure): [Assess performance](../elements/assess-performance.md). Assesses children's body fat, executive function and motor competence before the programs begin.
+3. **Program participation** (intervene): no wiki element named. Children take part in their school's allocated MOVI-da10 program or control condition across the school year.
+4. **End assessment** (measure): [Summative Assessment](../elements/summative-assessment.md). Re-measures body fat, executive function and motor competence at the close of the program year.
+
 ## Related Designs
 - Movi Da10 Enriched Program
 - Movi Da10 Standard Program

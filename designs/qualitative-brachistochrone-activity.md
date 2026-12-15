@@ -45,6 +45,11 @@ A downloadable question set on the classic brachistochrone problem, introduced w
 ### Claims
 - [Brachistochrone Activity Group Performance Ordering](../claims/brachistochrone-activity-group-performance-ordering.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening model demonstration** (introduce): [Demonstration](../elements/demonstration.md). Introduce the brachistochrone problem as the handmade model demonstrates the faster cycloid path and the tautochrone property.
+2. **Facilitated group question set** (analyze): [Guided Inquiry](../elements/guided-inquiry.md). Work through the question set in groups with graduate-student facilitation, qualitatively analyzing the famous brachistochrone problem.
+
 ## Related Designs
 - 
 

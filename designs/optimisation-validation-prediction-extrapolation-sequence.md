@@ -41,6 +41,13 @@ The Binding Blocks spreadsheet activities organise student engagement with theor
 ### Claims
 - Model Predicts Own Breakdown [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Optimisation** (Fit model): no wiki element named. Students determine the model's coefficients so it matches a given subset of data.
+2. **Validation** (Test model): [Data Analysis](../elements/data-analysis.md). Students check the fitted model against further data to see whether it holds.
+3. **Prediction** (Predict): no wiki element named. Students use the model to predict outcomes, experiencing how predictions can validate or invalidate it.
+4. **Extrapolation** (Transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Students apply the model beyond its initial domain, from nuclei to neutron stars, 19 orders of magnitude apart.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ A blended mobile-learning instructional mode in which the teacher delivers Busin
 - [The experimental group's Business English Writing performance improved significantly from pre-test to post-test under WPP-based instruction](../claims/wpp-experimental-group-significant-writing-gain.md) [+W]
 - [Most students held a positive impression of and adapted well to the WeChat public account based mobile learning mode](../claims/wechat-mobile-learning-positive-impression.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform onboarding** (orient): no wiki element named. Students are taught to use the official WeChat account that carries the course.
+2. **Pre-unit BEWZ modules** (deliver): [Provide guidance](../elements/provide-guidance.md). The teacher sends two BEWZ modules on the official account before each new unit.
+3. **Preview** (prepare): no wiki element named. Students preview the coming unit through classroom review and after-school assignments.
+4. **After-class exercises** (consolidate): [Practice Testing](../elements/practice-testing.md). An exercise database pushes resources and online basic knowledge tests after class.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The module is organized around six recurrent learner barriers drawn from physics
 ### Claims
 - [Quantum Instruction Bottleneck Is Design Packaging Not Simulators](../claims/quantum-instruction-bottleneck-is-design-packaging-not-simulators.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Documented barriers** (anchor design): no wiki element named. Organizes the module around six recurrent learner barriers drawn from physics education research.
+2. **Learning goals** (set targets): [Learning Goals](../elements/learning-goals.md). Derives goals from the documented barriers, such as distinguishing coherent superposition from classical mixture.
+3. **Activity prompts** (confront barriers): no wiki element named. States the design response to each barrier as an activity prompt.
+4. **Assessment evidence** (evidence goals): [Assess performance](../elements/assess-performance.md). Specifies which assessment item and rubric evidence shows each goal is met.
+
 ## Related Designs
 
 - [Reversible barrier-to-assessment mapping as an instructional design framework](reversible-barrier-to-assessment-mapping.md)

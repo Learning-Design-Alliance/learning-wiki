@@ -41,6 +41,14 @@ The author designed educational games using iPad applications specialized for de
 - [Ipad Games Post Achievement Significant](../claims/ipad-games-post-achievement-significant.md) [+M]
 - [Ipad Games Learning Retention Delayed Test](../claims/ipad-games-learning-retention-delayed-test.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guidebook-led unit teaching** (guide): [Provide guidance](../elements/provide-guidance.md). The class teacher teaches the (Resources of my Country) unit following the teaching method laid out in the teacher guidebook.
+2. **Group game play** (play): [Learning Mechanic](../elements/learning-mechanic.md). Four student groups play the author-designed iPad games on four shared devices.
+3. **Data-show quiz** (assess): [Quizzes](../elements/quizzes.md). Quiz Maker questions created on one device are presented to the class through a data show.
+4. **Post achievement test** (measure): [Summative Assessment](../elements/summative-assessment.md). Learners take a post test measuring achievement in the unit.
+5. **Delayed retention test** (measure): [Summative Assessment](../elements/summative-assessment.md). Learners later take a delayed test measuring retention of the unit.
+
 ## Related Designs
 - 
 

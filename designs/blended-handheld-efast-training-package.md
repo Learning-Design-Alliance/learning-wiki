@@ -42,6 +42,17 @@ A blended learning package for undergraduate eFAST training consisting of standa
 - [Handheld Practice Shortens Efast Examination Time](../claims/handheld-practice-shortens-efast-examination-time.md) [+M]
 - [Handheld Practice Increases Complete Efast Rate](../claims/handheld-practice-increases-complete-efast-rate.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences eFAST training as pre-course digital didactics (slides) and an instructional video before any hands-on work, then voluntary hands-on probe practice, then a standardised simulator-based performance assessment scored against a fixed OSAUS rubric
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Digital self-study** (prepare): [Independent Study](../elements/independent-study.md). Work through a 31-slide presentation and a 13-min instructional video on Moodle before the course.
+2. **Device handout** (equip): no wiki element named. Receive a handheld ultrasound device with a brief written device guide and email technical support about eight days before the course.
+3. **Voluntary handheld practice** (practice): [Practice](../elements/practice.md). Self-practise ultrasound skills voluntarily with the handheld device before the course day.
+4. **Course day** (teach): no wiki element named. Attend the standardised course day of the anaesthesiology clerkship.
+5. **Simulator assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform a standardised eFAST on a high-fidelity simulator, scored with a modified OSAUS rubric by a blinded rater.
+
 ## Related Designs
 - 
 

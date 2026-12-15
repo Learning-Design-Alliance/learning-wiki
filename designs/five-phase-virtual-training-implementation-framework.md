@@ -41,6 +41,14 @@ The review proposes a structured five-phase implementation framework (Fig. 2) to
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assess readiness** (diagnose): no wiki element named. Identify local training gaps, infrastructure capacity, and faculty engagement before adopting virtual surgical training.
+2. **Plan resources** (provision): no wiki element named. Select cost-effective, context-appropriate tools and platforms for the setting.
+3. **Design and integrate** (align): [Performance-Based Assessment](../elements/performance-based-assessment.md). Align virtual training with existing curricula and validated assessments such as OSATS and the Global Rating Scale.
+4. **Implement pilots** (iterate): [Formative Assessment](../elements/formative-assessment.md). Run pilot programs with routine monitoring and iterative feedback.
+5. **Credential and scale** (certify): no wiki element named. Credential trainees and scale up in alignment with national certification bodies.
+
 ## Related Designs
 - 
 

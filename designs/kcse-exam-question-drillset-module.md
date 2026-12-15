@@ -42,6 +42,13 @@ The tutor-web module targeting the KCSE national exam was built by taking questi
 ### Claims
 - Tutor Web Library Model Smileycoin [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Drill exam items** (practice): [Drill & Practice](../elements/drill-practice.md). Answers randomly generated drill items built from each example-exam question.
+2. **Read detailed answers** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Sees detailed explanations immediately after choosing a response.
+3. **Move up difficulty** (progression): no wiki element named. Advances from deliberately easy drills into harder batches as difficulty is graded.
+4. **Extend beyond the exam** (transfer): no wiki element named. Works curriculum-extending items that are self-explanatory but require new thinking.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The article develops its M-PBL teaching method from a framework comprising 'the 
 - [Mpbl Higher Motivation Year6 Mathematics](../claims/mpbl-higher-motivation-year6-mathematics.md) [+M]
 - [Mpbl Higher Problem Solving Performance Year6](../claims/mpbl-higher-problem-solving-performance-year6.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem presentation** (presents problem): [Problem Presentation](../elements/problem-presentation.md). The teacher, acting as facilitator, presents a significant problem for the Year 6 learners to tackle.
+2. **Guided group problem-solving** (guides solving): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Learners work in groups on the problem while the facilitator guides them, with the lesson implemented through mobile platforms such as Telegram, Google Meet, and Quizizz.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -45,6 +45,16 @@ In its discussion, the article frames why PBL works via a process account: the p
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running its undergraduate sequence as classic PBL: a facilitator-set trigger problem, group discussion to explore solutions and activate prior knowledge, information gathering across sources, and presentation of solutions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trigger problem** (launch): [Problem Presentation](../elements/problem-presentation.md). A facilitator gives students a trigger problem that anchors their inquiry.
+2. **Group discussion** (explore): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students discuss the problem in groups to explore solutions and activate prior knowledge.
+3. **Information gathering** (research): [Inquiry and Research](../elements/inquiry-and-research.md). Students gather information from varied sources, including informal peer discussion, across disciplines.
+4. **Solution presentation** (present): no wiki element named. Students synthesize their findings into solutions and prepare to present them.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - Problem Based Learning

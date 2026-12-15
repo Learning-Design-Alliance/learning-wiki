@@ -46,6 +46,19 @@ The MBCL platform is a mobile technology-based cooperative learning setup whose 
 - [Repeated MBCL table-building activities across a semester corresponded to an overall increase in rubric-graded table quality in the Immunology class](../claims/mbcl-table-grades-increase-over-semester.md) [+W]
 - [Rubric-graded diagram quality increased with the number of MBCL studies in the Immunology class, culminating in complex synthesis diagrams](../claims/mbcl-diagram-grades-increase-over-semester.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group setup** (organize): [Cooperative Learning](../elements/cooperative-learning.md). Students are placed into small cooperative study groups managed through Blackboard.
+2. **Platform onboarding** (familiarize): [Digital Tools](../elements/digital-tools.md). In the first MBCL class students learn and practice the iPad, Pencil, and LiveBoard setup.
+3. **Table building** (integrate): [Virtual Whiteboards](../elements/virtual-whiteboards.md). Groups repeatedly co-construct knowledge tables on the shared LiveBoard whiteboard across the semester.
+4. **Diagram synthesis** (synthesize): [Creating Visual Representations](../elements/creating-visual-representations.md). Groups draw increasingly complex synthesis diagrams of the biology content with Apple Pencil.
+5. **Live projection** (expose): no wiki element named. Each group's whiteboard work is projected so study progress is exchanged with the instructor in real time.
+6. **Peer evaluation** (evaluate): [Peer Review](../elements/peer-review.md). Students evaluate one another's contributions through Google Forms, with results saved automatically to the instructor's Drive.
+7. **Archive results** (store): no wiki element named. The groups' whiteboard products are saved in Google Drive as the record of their study.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - [MBCL deep learning triangle: visible thinking enables timely instructor advice that promotes additional cooperative study toward deep learning](mbcl-deep-learning-triangle.md)

@@ -42,6 +42,18 @@ DSI is a development of Differentiated Learning applied to inquiry-based science
 - [Dsi Beats Conventional Critical Thinking](../claims/dsi-beats-conventional-critical-thinking.md) [+M]
 - [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](../claims/dsi-mind-map-highest-critical-thinking.md) [+W]
 
+## Patterns Used
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): diagnosing student readiness via pretest and running the same inquiry goals through tiered inquiry levels (structured, guided, self-directed worksheets) matched to each group
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Readiness pretest** (assess readiness): [Formative Assessment](../elements/formative-assessment.md). Give a pretest to gauge each student's readiness for inquiry.
+2. **Leveled assignment** (differentiate): no wiki element named. Group students by pretest score and assign structured, guided, or free inquiry worksheets.
+3. **Differentiated inquiry** (investigate): [Inquiry](../elements/inquiry.md). Carry out the assigned inquiry, with question-posing, procedure-planning, and analysis shifting by level.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [Six-phase inquiry cycle within DSI](six-phase-inquiry-cycle-dsi.md)

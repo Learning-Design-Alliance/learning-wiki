@@ -43,6 +43,14 @@ The article's educational design adopts "a mixed method that is based on applyin
 ## Patterns Used
 - [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): teaching basic physics of environmental radioactivity entirely inside an authentic nuclear-engineering task — in-situ gamma spectroscopy and outdoor surveying with real detectors and CS data-analysis tools — so the physics concepts are learned through their genuine use in the partner disciplines
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical background** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Builds the basic physics concepts of environmental radioactivity before hands-on work begins.
+2. **Indoor propaedeutic experiment** (Experiment): [Experimentation](../elements/experimentation.md). Runs a first hands-on 4-hour experiment on gamma photons and spectra with a NaI(Tl) detector.
+3. **Outdoor survey** (Apply): no wiki element named. Conducts a second 4-hour multi-measurement survey of in-situ environmental radioactivity in teams.
+4. **Data analysis** (Analyze): [Data Analysis](../elements/data-analysis.md). Uses computer science tools collaboratively in teams to extract quantitative information from measurements.
+5. **Critical synthesis** (Synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Integrates results into critical thinking, communication, and teamwork around radioactivity concepts.
+
 ## Related Designs
 - 
 

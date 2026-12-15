@@ -39,6 +39,12 @@ The article uses two response formats as diagnostic markers of reading stance: t
 ### Claims
 - [Critical Readers Note Critical Points](../claims/critical-readers-note-critical-points.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the text** (engage): [Assigned Readings](../elements/assigned-readings.md). Learners read a text whose argument they will later respond to.
+2. **Write a review or summary** (diagnose): [Review And Summarizing](../elements/review-and-summarizing.md). Learners produce an essay in one of two response formats that reveals their reading stance.
+3. **Classify the essay** (assess): no wiki element named. The extended-response essay is coded as a critique or a summary by an independent coder.
+
 ## Related Designs
 - 
 

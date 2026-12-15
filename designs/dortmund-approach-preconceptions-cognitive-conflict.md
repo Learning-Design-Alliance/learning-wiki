@@ -42,6 +42,18 @@ The article describes an approach developed at the Institute of Physics at the U
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Surface preconceptions** (elicit): no wiki element named. Bring pupils' individual preconceptions to light so their misconceptions can be avoided and overcome.
+2. **Cognitive conflict** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). Deliberately set up contradiction that triggers changes of thought structures.
+3. **Assimilation and accommodation** (restructure): no wiki element named. Rework existing thought structures through deliberate assimilation and accommodation.
+4. **Qualitative experiments** (explore): [Experimentation](../elements/experimentation.md). Let learners carry out simple qualitative experiments themselves.
+5. **Comprehension exercises** (consolidate): no wiki element named. Work through comprehension exercises that consolidate the revised ideas.
+6. **Formalism meets the real world** (connect): [Integration](../elements/integration.md). Make the connection between physics formalism and the real world explicit.
+
+## Principles Applied
+- [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
+
 ## Related Designs
 
 - [Concept cartoons© as a visual, cognitive-conflict-based method for inducing conceptual change](concept-cartoons-method-framework.md)

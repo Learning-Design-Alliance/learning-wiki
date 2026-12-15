@@ -44,6 +44,18 @@ A lesson-level teaching sequence for surgical education combining PBL with a hig
 - [3D Printed Pbl Higher Theoretical Scores Cleft Lip](../claims/3d-printed-pbl-higher-theoretical-scores-cleft-lip.md) [+M]
 - [3D Printed Pbl Outperformed Operative Skills](../claims/3d-printed-pbl-outperformed-operative-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case exploration** (explore): no wiki element named. Students receive an authentic clinical case and the simulator and collaboratively identify anatomical landmarks, analyze deformity characteristics, and formulate a surgical approach.
+2. **Presentation and discussion** (present): no wiki element named. Students present their case exploration as a PowerPoint and discuss it.
+3. **Instructor demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). The instructor demonstrates the surgical process on the simulator.
+4. **Simulator practice** (practice): [Practice](../elements/practice.md). Students practice the procedure hands-on on the simulator.
+5. **Tutor wrap-up** (consolidate): no wiki element named. The tutor summarizes the questions that remain after practice.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

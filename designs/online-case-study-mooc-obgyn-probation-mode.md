@@ -48,6 +48,14 @@ A clinical basic integration teaching mode combining case studies with the MOOC 
 - [Online Case Mooc Mode Case Analysis Higher](../claims/online-case-mooc-mode-case-analysis-higher.md) [+M]
 - [Online Case Mooc Mode Theoretical Exam Lower](../claims/online-case-mooc-mode-theoretical-exam-lower.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **MOOC theory study** (theory foundation): no wiki element named. Learn the disease theory for the topic on the MOOC platform before the live session.
+2. **Pre-class case preparation** (prepare): no wiki element named. Prepare the assigned case role and the disease content independently before class.
+3. **Case-study module** (apply): [Case Study](../elements/case-study.md). Enter the teaching module of case studies of the corresponding diseases.
+4. **Squad role-play discussion** (discuss): [Role-Playing](../elements/role-playing.md). In a squad of eleven over videoconference, discuss the teacher-selected typical case with each member taking a case role such as standardized patient or resident.
+5. **Theoretical summary** (consolidate): no wiki element named. Return to a theoretical summary of the disease after the case work.
+
 ## Related Designs
 - 
 

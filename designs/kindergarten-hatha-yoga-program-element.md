@@ -43,6 +43,14 @@ A 24-session adapted Hatha yoga program delivered twice weekly for 30 minutes du
 - [Yoga Improves Visuomotor Precision Vs Pe](../claims/yoga-improves-visuomotor-precision-vs-pe.md) [+M]
 - [Yoga Reduces Inattention Hyperactivity](../claims/yoga-reduces-inattention-hyperactivity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (energize): [Exercise Breaks](../elements/exercise-breaks.md). Open each 30-minute session with five minutes of jogging, jumping, stretching, loosening, and breathing exercises.
+2. **Asana postures** (practice): [Practice](../elements/practice.md). Fifteen minutes of postures in standing, sitting, prone, and supine positions.
+3. **Pranayama breathing** (regulate): no wiki element named. Five minutes of breathing techniques follow the postures.
+4. **Yogic games** (play): [In-Class Activities](../elements/in-class-activities.md). Play yogic games targeting memory, awareness and creativity.
+5. **Story** (motivate): no wiki element named. A story told throughout the session keeps children engaged in participation.
+
 ## Related Designs
 - 
 

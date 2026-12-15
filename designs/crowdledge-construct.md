@@ -45,6 +45,11 @@ The article deploys dos Santos's construct of crowdledge to give meaning to Big 
 ## Patterns Used
 - [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): Learners pursue personally chosen questions (terms of personal interest) as the driver of the activity, investigating them through Google Trends search-interest curves as a prototype experience of scientific research, with question curation dropped because the environment deliberately stands outside curriculum-aligned content coverage
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a personal term** (pose question): [Question Formulation](../elements/question-formulation.md). Learners pick a search term of personal interest to pursue as their driving question.
+2. **Interrogate the curves** (investigate): [Data Analysis](../elements/data-analysis.md). Learners interrogate Google Trends search-interest curves for their chosen term as a prototype of scientific research.
+
 ## Related Designs
 - 
 

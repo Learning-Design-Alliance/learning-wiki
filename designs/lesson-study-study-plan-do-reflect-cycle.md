@@ -41,6 +41,13 @@ The article models lesson study as collaborative inquiry cycles in which "teache
 ### Claims
 - [Resource Kit Lesson Study Improves Teacher Fraction Knowledge Facets](../claims/resource-kit-lesson-study-improves-teacher-fraction-knowledge-facets.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study** (investigate): [Investigate](../elements/investigate.md). The team studies curriculum content and long-term goals for the research lesson.
+2. **Plan** (design): no wiki element named. The team plans a research lesson that one member will teach.
+3. **Do** (enact): [Act](../elements/act.md). One member teaches the research lesson while the others collect data on student learning.
+4. **Reflect** (discuss): [Class Discussion](../elements/class-discussion.md). The team discusses the collected data in a post-lesson reflection.
+
 ## Related Designs
 - 
 

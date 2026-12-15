@@ -43,6 +43,13 @@ A laboratory structure in which a large non-major class is divided into sections
 ### Claims
 - [Clear Weather Correlated With Section Achievement](../claims/clear-weather-correlated-with-section-achievement.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Biweekly night section** (scheduling): no wiki element named. Meets one night every other week in a section of about 18 students.
+2. **Group of six** (grouping): no wiki element named. Joins one of three six-student groups within the section.
+3. **Three-station rotation** (hands-on rotation): [In-Class Activities](../elements/in-class-activities.md). Rotates through the 16-inch telescope, small telescopes on the adjacent rooftop, and a self-guided naked-eye activity.
+4. **Cloudy-night lab** (weather fallback): no wiki element named. On cloudy nights, completes a cloudy-weather lab instead of the clear-night stations.
+
 ## Related Designs
 
 - [Remote observing sessions giving students the experience of working astronomers](remote-observing-students-as-scientists.md)

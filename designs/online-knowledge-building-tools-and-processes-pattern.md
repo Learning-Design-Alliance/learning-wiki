@@ -41,6 +41,19 @@ The online TPACK learning trajectory organizes professional learning around two 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the community** (connect): no wiki element named. Establish a community of learners to support communication and interaction in the asynchronous online environment.
+2. **Investigate worthy questions** (inquire): [Guided Inquiry](../elements/guided-inquiry.md). Pursue inquiry learning by investigating worthy questions.
+3. **Build knowledge together** (co-construct): [Knowledge-Building](../elements/knowledge-building.md). Develop knowledge shared with the community of learners.
+4. **Build knowledge individually** (construct): no wiki element named. Develop knowledge on one's own, moving between group and individual knowledge-building.
+5. **Write reflective essays** (reflect): [Individual Reflection](../elements/individual-reflection.md). Critically reflect on one's own learning in a reflective essay.
+6. **Peer review** (exchange feedback): [Peer Review](../elements/peer-review.md). Respond to classmates' reflective work.
+7. **Compile an online portfolio** (integrate): no wiki element named. Assemble an online portfolio that gathers and connects the learning experience.
+
+## Principles Applied
+- [Social Presence](../principles/social-presence.md)
+
 ## Related Designs
 - 
 

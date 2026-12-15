@@ -42,6 +42,17 @@ DICE is an engaging learning method that enables students to use simple simulati
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan the investigation** (frame problem): [Problem Scenario](../elements/problem-scenario.md). Work in small groups to plan their own scientific investigation of a realistic epidemiological question.
+2. **Design the study** (structure inquiry): no wiki element named. Design a realistic epidemiological study combining medical and statistical knowledge.
+3. **Generate simulated data** (simulate): [Simulation](../elements/simulation.md). Generate their own simulated data using Monte Carlo simulations in statistical software.
+4. **Analyze the data** (compute): [Data Analysis](../elements/data-analysis.md). Analyze the simulated data with statistical software such as Stata or R.
+5. **Interpret and communicate** (interpret findings): no wiki element named. Interpret the results and communicate their investigation, building statistical reasoning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

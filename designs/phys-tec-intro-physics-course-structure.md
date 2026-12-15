@@ -39,6 +39,15 @@ The reformed introductory calculus-based physics course structure embodying the 
 ### Claims
 - [Coteaching Immediate Reformed Practices](../claims/coteaching-immediate-reformed-practices.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class reading** (Prepare): [Assigned Readings](../elements/assigned-readings.md). Builds foundational knowledge before class through assigned pre-class reading.
+2. **Group class activities** (Apply): [Cooperative Learning](../elements/cooperative-learning.md). Spends most class time with students working in assigned groups on instructor-assigned activities.
+3. **Online exercises and homework** (Practice): [Drill & Practice](../elements/drill-practice.md). Has students work through online exercises and homework outside class.
+4. **Group written homework** (Scaffold): [Provide guidance](../elements/provide-guidance.md). Structures group written problem solving with the General Approach–Procedure–Implementation framework.
+5. **Weekly quizzes** (Assess): [Practice Testing](../elements/practice-testing.md). Gives weekly quizzes with conceptual questions to check understanding.
+6. **Quiz corrections** (Correct): no wiki element named. Has students correct their quizzes to respond to feedback on their understanding.
+
 ## Related Designs
 - Wmu Coteaching Model Five Activities
 

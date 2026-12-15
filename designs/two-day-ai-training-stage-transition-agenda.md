@@ -42,6 +42,13 @@ Table 5 maps each activity of the 2-day hands-on AI/LLM training to the stage tr
 ### Claims
 - [Ncstate Brief Training Stage Movement](../claims/ncstate-brief-training-stage-movement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demystify platforms** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Demystifies AI platforms to move learners from Stage 0 to Stage 1.
+2. **Hands-on use** (apply): [Application](../elements/application.md). Has learners use APIs, deploy local models, and verify outputs with RAG to move from Stage 1 to 2.
+3. **Evaluate and detect bias** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Has learners evaluate tools, learn fine-tuning concepts, and detect bias to move from Stage 2 to 3.
+4. **Build and fine-tune** (create): [Act](../elements/act.md). Has learners do advanced fine-tuning, use auto-coding agents, and build a small language model from scratch to move from Stage 3 to 4.
+
 ## Related Designs
 - 
 

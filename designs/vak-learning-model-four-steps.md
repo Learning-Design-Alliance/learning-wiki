@@ -41,6 +41,13 @@ The VAK model "combines three learning styles namely learning by seeing (visual)
 ### Claims
 - [Vak Model Improves Narrative Writing Gains Grade 5](../claims/vak-model-improves-narrative-writing-gains-grade-5.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (Prepare): no wiki element named. Teachers prepare learning devices, condition the class, and motivate students before instruction begins.
+2. **Delivery** (Present): no wiki element named. Teachers present content through powerpoints and videos for visual and auditory learners while students demonstrate experiences for kinesthetic learners.
+3. **Training** (Practice): no wiki element named. Students attempt narrative writing through group discussion and brief narrative drafting with peer support.
+4. **Display of results** (Consolidate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). The class shares and consolidates the results of the discussion into a cohesive outcome.
+
 ## Related Designs
 - 
 

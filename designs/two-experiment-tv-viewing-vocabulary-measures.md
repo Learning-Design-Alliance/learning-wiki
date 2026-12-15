@@ -42,6 +42,12 @@ The article's empirical apparatus consists of two experiments with Dutch-speakin
 ### Claims
 - [Viewing Full Length Tv Incidental Vocabulary Learning](../claims/viewing-full-length-tv-incidental-vocabulary-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View TV material** (exposure): no wiki element named. View TV episodes as audio-visual input for incidental vocabulary learning.
+2. **Experiment 1 measures** (assessment): [Assess performance](../elements/assess-performance.md). Measure form recognition and meaning recall after viewing.
+3. **Experiment 2 measure** (assessment): [Assess performance](../elements/assess-performance.md). Measure meaning recognition after viewing.
+
 ## Related Designs
 - 
 

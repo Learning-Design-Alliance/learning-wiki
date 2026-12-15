@@ -39,6 +39,11 @@ The online education platform for data analysis, DataCamp, donated one hundred l
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **License activation** (access): no wiki element named. Activate the donated DataCamp license within the one-year subscription window.
+2. **Skill practice** (practice): [Data Analysis](../elements/data-analysis.md). Use the licenses to gain valuable experience in data analysis and coding.
+
 ## Related Designs
 - 
 

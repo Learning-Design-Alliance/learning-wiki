@@ -42,6 +42,13 @@ SBI conceptualizes transfer via schemas: generalized descriptions of word-proble
 - [Sbi Second Grade Word Problem Superior Vsp](../claims/sbi-second-grade-word-problem-superior-vsp.md) [+M]
 - [Sbi Find X Equation Solving G87](../claims/sbi-find-x-equation-solving-g87.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build schemas** (Teach problem types): [Direct instruction](../elements/direct-instruction.md). Teaches the defining features and solution methods of word-problem types using problems that vary only in cover story.
+2. **Represent structure with equations** (Scaffold representation): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Uses overarching equations as scaffolds for representing the structure of a problem.
+3. **Apply the RUN strategy** (Guide problem reading): [Provide guidance](../elements/provide-guidance.md). Learners read the problem, underline key information, and name the problem type.
+4. **Broaden schemas** (Vary superficial features): no wiki element named. Broadens schemas by systematically manipulating superficial features such as irrelevant information, pictures or graphs, and combining problem types.
+
 ## Related Designs
 - 
 

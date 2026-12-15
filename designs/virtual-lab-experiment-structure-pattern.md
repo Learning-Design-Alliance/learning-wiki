@@ -42,6 +42,16 @@ Every experiment in the manual follows the same reusable structure: an objective
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each virtual lab as a fixed simulation-session arc where the objective, theory, procedure steps and pre-lab questions prebrief students, the named simulation is enacted, and post-lab questions with data-analysis tables debrief by reconciling observed vs. calculated results
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objective** (orient): [Objective](../elements/objective.md). States what the experiment investigates.
+2. **Theory** (ground): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the relevant physical principles and equations.
+3. **Procedure** (guide): [Procedural Information](../elements/procedural-information.md). Gives step-by-step instructions for the apparatus and named simulation.
+4. **Pre-lab questions** (prebrief): [Structured Questioning](../elements/structured-questioning.md). Pose questions that prebrief students before the simulation.
+5. **Simulation enactment** (enact): [Simulation](../elements/simulation.md). Students run the assigned OER simulation following the procedure.
+6. **Post-lab questions** (debrief): [Debrief](../elements/debrief.md). Reconcile observed vs. calculated results through post-lab questions.
+7. **Data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Complete calculations tables with percent-difference comparisons.
+
 ## Related Designs
 - 
 

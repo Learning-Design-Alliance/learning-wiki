@@ -48,6 +48,15 @@ A six-week weekly two-hour session structure integrating Case-Based Learning, Sc
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each weekly session as a simulation arc — pre-class case review and theory review orient students, the role-played clinical encounter and simulator practice enact the case, and the feedback/evaluation plus summary phases debrief it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class case review** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Review the week's case materials online before coming to class.
+2. **Theory review** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Re-orient on the relevant theory in a 15-minute review before practice.
+3. **Simulated clinical encounter** (enact): [Role-Playing](../elements/role-playing.md). Role-play a clinical encounter, practicing doctor-patient communication with the SEGUE framework.
+4. **Simulator practice** (practice): [Guided Practice](../elements/guided-practice.md). Operate the dental simulator while instructors circulate to guide posture and technique.
+5. **Feedback and evaluation** (debrief): [Debrief](../elements/debrief.md). Examine the encounter and simulator work in 20 minutes of feedback and evaluation.
+6. **Summary and record writing** (consolidate): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Close with a 15-minute summary and apply the session by writing an outpatient medical record.
+
 ## Related Designs
 - 
 

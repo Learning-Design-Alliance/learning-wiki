@@ -43,6 +43,16 @@ The article grounds its flipped classroom implementation in constructivism, whic
 - [Fcm Higher Knowledge Posttest Persistence Nursing](../claims/fcm-higher-knowledge-posttest-persistence-nursing.md) [+M]
 - [Fcm Higher First Followup Skill Scores](../claims/fcm-higher-first-followup-skill-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video learning** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Learners engage with videos, animations and presentations before class so they construct meaning in advance.
+2. **Collaborative class activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Class time is organized for active, collaborative, problem-based work such as case discussion and think-pair-share.
+3. **Skills laboratory practice** (practice): [Practice](../elements/practice.md). Learners rehearse psychomotor nursing skills such as blood pressure and blood glucose measurement in the skills laboratory.
+4. **Facilitated feedback** (guide): [Provide Feedback](../elements/provide-feedback.md). Instructors act as facilitators during activities, correcting misconceptions and giving timely feedback.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

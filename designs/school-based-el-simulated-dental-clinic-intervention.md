@@ -40,6 +40,13 @@ A multi-session school-based intervention in which children first receive "a liv
 - [El Reduces High Dental Anxiety Vs Tsd](../claims/el-reduces-high-dental-anxiety-vs-tsd.md) [+M]
 - [El Smaller Sbp Pr Increases Vs Tsd](../claims/el-smaller-sbp-pr-increases-vs-tsd.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Oral health presentation** (teach): [Direct instruction](../elements/direct-instruction.md). Receive a lively 40-min presentation on oral health from dentists using slides, cartoon videos and dental models.
+2. **Tool demonstration** (show): [Demonstration](../elements/demonstration.md). Watch dentists and dental nurses demonstrate the dental tools in the simulated classroom clinic.
+3. **Simulated clinic role play** (rehearse): [Role-Playing](../elements/role-playing.md). Role-play patient, dentist, nurse and parent in 4-person groups in the classroom clinic.
+4. **Real clinic visit** (experience): no wiki element named. Visit the dental clinic for their planned PFS treatment.
+
 ## Related Designs
 - 
 

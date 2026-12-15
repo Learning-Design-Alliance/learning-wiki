@@ -40,6 +40,13 @@ A set of think-aloud interview tasks in which participants relate two quantities
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play the animation** (present scenario): [Problem Scenario](../elements/problem-scenario.md). Participants play an animated physics scenario depicting two quantities.
+2. **Think aloud** (elicit reasoning): no wiki element named. Participants relate the two quantities aloud while answering the question prompts.
+3. **Draw the graph** (externalize): [Representational Drawing](../elements/representational-drawing.md). Participants draw a graph of the relationship on the paper sheet.
+4. **Move to round two** (raise complexity): no wiki element named. Participants move between questions into slightly more complex non-motion physics contexts.
+
 ## Related Designs
 - 
 

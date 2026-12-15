@@ -45,6 +45,14 @@ A numerical experiment in which students construct a square Koch pre-fractal dru
 - Square Koch Drum Eigenmode Degeneracy [+M]
 - Fractal Drum Eigenmode Rotational Symmetry [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Construct the drum** (construct): no wiki element named. Students generate the square Koch pre-fractal structure.
+2. **Discretize the equation** (discretize): no wiki element named. Students discretize the Helmholtz equation on the drum's lattice.
+3. **Classify lattice points** (classify): no wiki element named. Students label each lattice point as internal, external, or boundary.
+4. **Solve the eigensystem** (solve): no wiki element named. Students build the sparse eigensystem and compute the first eigenmodes.
+5. **Visualize eigenmodes** (visualize): [Data Analysis](../elements/data-analysis.md). Students inspect the computed eigenmodes for degeneracy and rotational symmetry.
+
 ## Related Designs
 - 
 

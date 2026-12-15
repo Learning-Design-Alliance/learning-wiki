@@ -39,6 +39,14 @@ A TLS of four three-hour meetings (January–February 2024) for 119 students (68
 ### Claims
 - [Tls Historical Epistemological Gravitational Physics](../claims/tls-historical-epistemological-gravitational-physics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Historical gravity concepts** (builds foundations): no wiki element named. Progresses through historical models of motion from Aristotelic to Newtonian to Einstein's gravity.
+2. **Cosmology to the Einstein Telescope** (extends understanding): no wiki element named. Traces the universe from geocentrism to relativistic astrophysics and the Einstein Telescope.
+3. **Experiential activities** (engages actively): [Experimentation](../elements/experimentation.md). Learners take part in experiments, videos, and embodied activities within small cooperative groups.
+4. **Debate and discussion** (deepens through dialogue): no wiki element named. Students debate and question within a cooperative learning framework in small groups.
+5. **Formative evaluation** (checks learning): [Formative Assessment](../elements/formative-assessment.md). The sequence closes with formative evaluation of student understanding.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ A co-created intervention of seven monthly online assignments for underperformin
 - No Gpa Effect Self Reflection Intervention [~M]
 - [Self Reflection Assignment Dropout 51 Percent Compliance](../claims/self-reflection-assignment-dropout-51-percent-compliance.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Monthly self-reflection assignment** (build self-awareness): [Individual Reflection](../elements/individual-reflection.md). Complete the online assignment on school attitude, study behavior, and future goals during school hours under teacher or mentor supervision.
+2. **Reflection with teacher** (deepen reflection): [Reflection](../elements/reflection.md). Reflect on the completed assignment together with the responsible teacher or mentor.
+3. **Monthly cycle** (distribute practice): no wiki element named. Return to the assignment-and-reflection cycle every month for seven months.
+4. **Completion reward** (incentivize participation): no wiki element named. Complete at least five of the seven assignments to receive 25 Euros.
+
 ## Related Designs
 - 
 

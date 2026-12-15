@@ -43,6 +43,18 @@ A mandatory fifth-year palliative care course at Prince of Songkla University co
 - [Active Learning Palliative Knowledge Gains](../claims/active-learning-palliative-knowledge-gains.md) [+M]
 - [Palliative Attitude Misconception Shifts](../claims/palliative-attitude-misconception-shifts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (content exposure): [Flipped Classroom](../elements/flipped-classroom.md). Complete a written assignment and watch an online video before the on-site session.
+2. **Team case discussion** (guided application): [Case-Based Learning](../elements/case-based-learning.md). In teams of five, discuss video-based palliative cases using guided questions.
+3. **Home visits** (experiential practice): no wiki element named. Perform at least three home visits during the six-week family medicine rotation.
+4. **Case presentation** (demonstrate): no wiki element named. Present case findings from the home visits to attending specialists.
+5. **Final exam** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit the final multiple-choice exam used to evaluate the course.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

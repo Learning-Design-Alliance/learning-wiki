@@ -44,6 +44,14 @@ Each weekly meeting follows a recurring functional sequence: a compact conceptua
 ## Patterns Used
 - [Think-Pair-Share](../patterns/think-pair-share.md): running the weekly meeting's interactive problem-analysis segment as think-pair-share, with protected individual think time and partner exchange before students defend structural analysis against peer and instructor questions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conceptual exposition** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens each weekly meeting with a compact exposition naming the week's paradigm and its applicability conditions.
+2. **Individual think time** (prepare): [Individual Response](../elements/individual-response.md). Gives each student protected individual think time on the week's problem before any exchange.
+3. **Pair exchange** (refine): [Peer Discussion](../elements/peer-discussion.md). Has partners exchange their problem analyses before defending them publicly.
+4. **Share and defend** (defend): [Whole-Class Sharing](../elements/whole-class-sharing.md). Requires students to point to structural clues, state the brute-force baseline, and defend improvements against peer and instructor questions.
+5. **Paired problem solving** (apply): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Has pairs solve whole problems near the end of the meeting while the instructor circulates.
+
 ## Related Designs
 
 - [Lecture-Tutorial implementation pattern: targeted interactive lecture with TPS checks, followed by collaborative in-class worksheet work and a whole-class debrief](lecture-tutorial-implementation-sequence.md)

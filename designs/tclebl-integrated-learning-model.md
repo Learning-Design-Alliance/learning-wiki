@@ -46,6 +46,15 @@ TCLEBL combines four pedagogies the article describes separately: team-based lea
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): The design runs the full cycle on an authentic clinical case: the ocular toxocariasis case triggers a question, students formulate it into searchable terms, run pre-class literature searches for trials and meta-analyses, critically appraise the retrieved evidence, and apply it to justify diagnostic and treatment plans and a review article
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team case engagement** (Anchor): [Case-Based Learning](../elements/case-based-learning.md). Students in two teams take up the ocular toxocariasis case that triggers the inquiry.
+2. **Question formulation** (Focus): [Question Formulation](../elements/question-formulation.md). Students turn the question raised by the case into searchable terms.
+3. **Pre-class literature search** (Acquire): [Research](../elements/research.md). Students search the literature before class for the latest research, trials, meta-analyses, and systematic evaluations.
+4. **Evidence appraisal** (Appraise): [Resource Evaluation](../elements/resource-evaluation.md). Students critically appraise the evidence they retrieved.
+5. **In-class plan presentation** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students present diagnostic and treatment plans in class with teacher guidance.
+6. **Review article writing** (Synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students write a review article afterwards drawing together the appraised evidence.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ The article proposes that piano students have different learning styles (visual,
 ### Claims
 - [Visual Memorization Improves Reciting Invention Themes](../claims/visual-memorization-improves-reciting-invention-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assess learning style** (diagnose): no wiki element named. Assess each student's dominant learning style before selecting memorization techniques.
+2. **Style-matched memorization** (instruct): [Visual Imagery](../elements/visual-imagery.md). Match memorization instruction to the student's dominant style, supporting visual students with visual elements.
+
+## Principles Applied
+- [Cognitive Styles](../principles/cognitive-styles.md)
+
 ## Related Designs
 - 
 

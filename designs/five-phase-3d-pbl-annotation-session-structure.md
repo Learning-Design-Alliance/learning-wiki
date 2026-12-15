@@ -48,6 +48,17 @@ The experimental teaching followed five structured phases: pre-session preparati
 - [Objective multiple-choice test scores do not differ significantly between 3D-PBL-annotation teaching and traditional lecture-based learning](../claims/3d-pbl-annotation-no-objective-score-difference.md) [~W]
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](../claims/cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Distributes clinical cases and endoscopy videos one week before the session.
+2. **Session initiation** (form groups): no wiki element named. Has students self-organize into groups of 8–10 with designated leaders.
+3. **Instructor-guided exploration** (explore): [Guided Inquiry](../elements/guided-inquiry.md). Guides learners through Complete Anatomy 3D manipulation and QuPath annotation.
+4. **Facilitated discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Has groups present their work and interrogate other groups' presentations.
+5. **Conclusion** (synthesize): no wiki element named. Closes with faculty synthesizing the session and resolving contentious concepts.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [AI-assisted PBL-CBL combined teaching model integrating pre-class preparation, in-class simulation, and post-class consolidation phases](ai-assisted-pbl-cbl-combined-teaching-model.md)

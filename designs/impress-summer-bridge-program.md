@@ -44,6 +44,14 @@ The IMPRESS (Integrating Metacognitive Practices and Research to Ensure Student 
 - [Off Task Ties Decrease Impress Program](../claims/off-task-ties-decrease-impress-program.md) [+M]
 - [DHH students often experience systemic barriers to academic success, especially low expectations of what they know and can do](../claims/dhh-systemic-barriers-low-expectations.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Laboratory experiments** (practice): [Experimentation](../elements/experimentation.md). Students run intensive laboratory experiments as authentic science practice.
+2. **Small-group and whole-class discussion** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students discuss in small groups of 3-4 and with the whole class of 19-20.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [IMPRESS summer program for first-generation and DHH students engaging in authentic science practice](impress-summer-program-element.md)

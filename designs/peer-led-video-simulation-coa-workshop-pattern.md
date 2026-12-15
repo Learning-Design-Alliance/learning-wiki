@@ -40,6 +40,15 @@ A reusable training design in which experienced clinical evaluators (peer facult
 - [Sma Coa Workshops 75 Percent Preparedness Increase](../claims/sma-coa-workshops-75-percent-preparedness-increase.md) [+M]
 - [Video Simulation Consensus Scoring Workshops](../claims/video-simulation-consensus-scoring-workshops.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch evaluation videos** (Observe experts): [Demonstration](../elements/demonstration.md). Watch video recordings of real patient evaluations across the clinical spectrum to observe standardized assessments.
+2. **Analyze item-level performance** (Analyze performance): [Data Analysis](../elements/data-analysis.md). Analyze item-level performance on the recorded assessments.
+3. **Discuss scoring discrepancies** (Discuss discrepancies): [Peer Discussion](../elements/peer-discussion.md). Discuss scoring discrepancies that emerge between participants' judgments.
+4. **Reach facilitated consensus** (Build consensus): [Consensus Discussion](../elements/consensus-discussion.md). Reach facilitated consensus on scoring, mirroring clinical trial training practices.
+5. **Simulation-based practice** (Practice skills): [Simulation](../elements/simulation.md). Practice assessments through simulation-based learning.
+6. **Multidisciplinary case discussion** (Discuss cases): [Case-Based Learning](../elements/case-based-learning.md). Take part in multidisciplinary case discussions.
+
 ## Related Designs
 - 
 

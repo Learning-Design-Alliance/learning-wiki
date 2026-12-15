@@ -38,6 +38,15 @@ BO-PICT integrates Behavioural Objective-Based instruction with Peer Instruction
 
 ### Claims
 
+## Patterns Used
+- [Peer Instruction](../patterns/peer-instruction.md): running its concept tests as the individual vote, peer discussion, revote sequence during the form-three mathematics lessons
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Behavioural objectives** (orient): [Objective](../elements/objective.md). States explicit behavioural objectives in the lesson notes to anchor instruction on compound proportion and rates of work.
+2. **Peer instruction** (discuss): [Peer Instruction](../elements/peer-instruction.md). Has learners explain, compare, and revise answers through interactive peer discussion.
+3. **Concept tests** (assess): [ConcepTest](../elements/conceptest.md). Checks conceptual understanding with concept-based testing on the targeted difficulties.
+
 ## Related Designs
 - 
 

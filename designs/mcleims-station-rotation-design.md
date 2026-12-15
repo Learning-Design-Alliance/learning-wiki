@@ -45,6 +45,15 @@ The 2-day mCLEIMS course organized 108 students into six teams of six per sessio
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each station as a 2-minute facilitator pre-brief on objectives, an 18-minute team enactment of the case, and a closing summary with reflection and feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Session pre-brief** (orient): no wiki element named. Receives preparatory information and learning objectives before the station rotation begins.
+2. **Station pre-brief** (prepare): no wiki element named. Facilitator briefs the team on the objectives of the specialty station they have entered.
+3. **Enact case** (perform): [Simulation](../elements/simulation.md). Team performs the patient-case task together at the specialty station.
+4. **Team-leader summary** (report): no wiki element named. Team leader sums up the team's performance for the group.
+5. **Reflection and feedback** (debrief): [Debrief](../elements/debrief.md). Team reflects on the case and receives feedback on what happened.
+6. **Rotate to next station** (transition): no wiki element named. Team moves on to the next specialty station, continuing along the linked patient journey.
+
 ## Related Designs
 
 - [Sequential simulation as a linked patient-journey design with team-based participation and interprofessional exposure](sequential-simulation-patient-journey-theory.md)

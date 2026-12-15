@@ -39,6 +39,12 @@ A book accompanying a yearly one-semester lecture at the Department of Physics, 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the section** (instruct): no wiki element named. Studies the manual's sections teaching quantum mechanics concepts.
+2. **Evaluate the notebook** (explore): [Simulation](../elements/simulation.md). Directly evaluates the embedded Mathematica source code files attached to the section.
+3. **Work the exercises** (practice): [Practice Testing](../elements/practice-testing.md). Solves the exercises that follow the section.
+
 ## Related Designs
 - 
 

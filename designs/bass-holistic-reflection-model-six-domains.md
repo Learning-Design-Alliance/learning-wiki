@@ -41,6 +41,15 @@ The Holistic Reflection Model (HRM), developed by Bass et al. (2017), is the ref
 ### Claims
 - [Gee Time Group Interaction Pc Geriatric Nursing](../claims/gee-time-group-interaction-pc-geriatric-nursing.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reflective case report writing** (reflective writing): no wiki element named. Nursing interns write reflective case reports following the HRM's six measurable domains during geriatric clinical practice.
+2. **Online group sharing** (share): no wiki element named. Interns share their reflective case reports with others in online groups.
+3. **Feedback-driven revision** (revise): [Revision](../elements/revision.md). Interns revise their case reports with researcher feedback into a summative reflective portfolio.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - Blended Phr Learning Program Geriatric
 

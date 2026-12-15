@@ -39,6 +39,13 @@ The article's assessment methodology proceeds in four main steps repeated each t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collect** (gather evidence): [Assessment](../elements/assessment.md). Collects assessment data through direct and indirect means from faculty, students, and alumni.
+2. **Characterize** (classify data): [Data Analysis](../elements/data-analysis.md). Sorts the collected data into quantitative and qualitative types.
+3. **Analyze and plan** (interpret and plan): [Data Analysis](../elements/data-analysis.md). Analyzes results to identify correlations and trends and devises a corrective action plan.
+4. **Implement** (act and repeat): [Act](../elements/act.md). Implements the corrective action plan, then repeats the cycle in the next term.
+
 ## Related Designs
 - 
 

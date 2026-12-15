@@ -44,6 +44,21 @@ A small, inexpensive billiards table is used in a guided-inquiry activity based 
 - [After traditional instruction, students can locate a virtual image when the mirror is large relative to the object but still struggle with fixed-size mirrors and extended objects](../claims/rote-virtual-image-knowledge-fixed-size-mirrors.md) [+W]
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](../claims/gitm-beats-conventional-light-sound-waves.md) [+W]
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): Students enact the invisible behavior of light rays with a physical analog—billiard balls rolling along straight paths and banking off sidewalls to reproduce reflection and virtual-image location—then map each element (ball path, bank angle, parallax) onto the formal optics concepts of ray diagrams and image formation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Locate image by parallax** (locate): [Guided Inquiry](../elements/guided-inquiry.md). Students locate the image of the 8-ball using the method of parallax.
+2. **Draw the image** (represent): [Representational Drawing](../elements/representational-drawing.md). Students draw the located image beside the table.
+3. **Bank the cue ball** (enact): [Concrete Modeling](../elements/concrete-modeling.md). With billiard balls acting as light, students bank the cue ball off the sidewall to hit the 8-ball.
+4. **Mark the paths** (trace): [Creating Visual Representations](../elements/creating-visual-representations.md). Students mark the incident and reflected paths with tape or chalk.
+5. **Verify equal angles** (measure): no wiki element named. Students use protractors to show the angle of incidence equals the angle of reflection.
+6. **Repeat and generalize** (generalize): no wiki element named. Students repeat the procedure from a second cue-ball location to reach an operational procedure for image location via intersecting straight-line motions through the mirror.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The study operationalizes reinforcement sensitivity by administering the same vi
 - [Motivational Impairments Uncommon 22 Percent Equal Subtypes](../claims/motivational-impairments-uncommon-22-percent-equal-subtypes.md) [+M]
 - [Memory Motivation Independent Neuropsychological Domains](../claims/memory-motivation-independent-neuropsychological-domains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standard feedback-only condition** (Baseline measurement): [Provide Feedback](../elements/provide-feedback.md). Administer identical visuospatial WM and STM tasks under a standard feedback-only condition.
+2. **High-reinforcement condition** (Motivated measurement): [Reinforcement](../elements/reinforcement.md). Administer the same tasks again with a monetary reward added to heighten reinforcement.
+3. **Indexing reinforcement sensitivity** (Difference scoring): no wiki element named. Compute each learner's reinforcement sensitivity as the performance difference between the two conditions.
+4. **Subtype comparison** (Group comparison): no wiki element named. Compare ADHD-C, ADHD-I, and control learners while controlling for motivation-performance interaction.
+
 ## Related Designs
 - 
 

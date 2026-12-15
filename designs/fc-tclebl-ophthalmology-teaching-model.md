@@ -47,6 +47,16 @@ FC-TCLEBL is a self-designed ophthalmology teaching model that combines a flippe
 - [Fc Tclebl Self Evaluated Ability Gains](../claims/fc-tclebl-self-evaluated-ability-gains.md) [+M]
 - [Fc Tclebl No Theoretical Exam Difference](../claims/fc-tclebl-no-theoretical-exam-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (Initial exposure): [Flipped Classroom](../elements/flipped-classroom.md). Students study shared pre-class materials (PPTs, teaching videos, classic cases) before class.
+2. **Team preparation** (Collaborative work): [Collaborative Learning](../elements/collaborative-learning.md). Small teams prepare PowerPoint presentations on assigned subtopics of a diabetic retinopathy case.
+3. **In-class presentation** (Peer explanation): no wiki element named. Teams present their prepared presentations to the class.
+4. **Teacher recap** (Consolidation): no wiki element named. The teacher recaps key points and summarizes evidence-based medicine sources.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

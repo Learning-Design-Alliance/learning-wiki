@@ -43,6 +43,9 @@ An introductory-level CRE developed as "the first point of entry into research f
 - [Cre Research Skill Rubric Scores](../claims/cre-research-skill-rubric-scores.md) [+M]
 - [Pbl Cre Students Positive Perceptions](../claims/pbl-cre-students-positive-perceptions.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): The course replaces most taught time with stable groups of four to five students carrying out an authentic research project under a professor-mentor, culminating in a group proposal, presentation, and report
+
 ## Related Designs
 - 
 

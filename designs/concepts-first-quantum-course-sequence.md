@@ -45,6 +45,13 @@ A semester-long course design (roughly 20 lectures) that defers formal mathemati
 - [High School Math Sufficient Quantum Information Fundamentals](../claims/high-school-math-sufficient-quantum-information-fundamentals.md) [+M]
 - Pictorial Mist Notation Distinct Shapes [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classical foundations** (establish basics): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Start with shapes as (classical) bits and boxes as classical gates, deferring formal mathematics.
+2. **Pictorial superposition** (introduce concepts): [Concrete Modeling](../elements/concrete-modeling.md). Introduce superposition, the Hadamard gate, and measurement with probabilities through the mist shape notation.
+3. **Quantum applications** (apply concepts): no wiki element named. Build entanglement, quantum key distribution, algorithms, teleportation, and error correction on the pictorial concepts.
+4. **Discovery transition to linear algebra** (discover formalism): [Invention](../elements/invention.md). Omit shapes and keep coefficients so students find the matrices on their own from their pictorial experience.
+
 ## Related Designs
 - 
 

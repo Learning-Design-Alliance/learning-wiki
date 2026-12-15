@@ -40,6 +40,17 @@ A course design that embeds VR simulations inside a standard ERC BLS–AED cours
 ### Claims
 - [Bls Vr Similar Knowledge Mannequin Skills Post Course](../claims/bls-vr-similar-knowledge-mannequin-skills-post-course.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each embedded VR case as a 15-minute simulation preceded by instructor explanation of the platform and closed with a structured debriefing, while classmates observe or practice in parallel
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform orientation** (orient): no wiki element named. The instructor explains the VR platform before the simulations begin.
+2. **VR simulation case** (simulate): [Simulation](../elements/simulation.md). Perform each 15-minute BLS–AED case inside the VR simulation.
+3. **Peer observation and mannequin practice** (observe, practice): [Practice](../elements/practice.md). While a classmate's case runs, watch the VR performance on the big screen or practice on your own mannequin.
+4. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Close each simulation with a structured debriefing.
+5. **Competency assessment** (assess): [Assess performance](../elements/assess-performance.md). Measure BLS–AED competencies after training and again at six months.
+
 ## Related Designs
 - 
 

@@ -38,6 +38,13 @@ The article proposes a pilot study embedded in a normal undergraduate CS laborat
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Arm assignment** (assigns condition): no wiki element named. Is placed in a course section/lab group arm — unstructured AI use, HITL control training, or added drift.
+2. **Instructional lab projects** (practice): no wiki element named. Completes two instructional lab projects with the AI coding assistant under their arm's condition.
+3. **Common evaluation lab** (assesses performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Completes a common evaluation lab with AI access for all and no injected drift.
+4. **Traditional assessment** (assesses concepts): [Summative Assessment](../elements/summative-assessment.md). Takes a traditional assessment with questions on the drift-targeted concepts.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ The article describes spaced education (SE) as "a novel, evidence-based form of 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing repeated scheduled exposure of didactic content over time via email reinforcement, so residents' retention benefits from spaced rather than massed review
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic sessions** (teach): no wiki element named. Encounter core medical knowledge in didactic sessions that the program then reinforces.
+2. **Scheduled email reinforcement** (reinforce): [Spaced Learning](../elements/spaced-learning.md). Receive repeated scheduled exposure of didactic content over time via email reinforcement.
+3. **Multiple-choice questions** (retrieve): no wiki element named. Answer multiple-choice questions paired with the scheduled exposures.
+
 ## Related Designs
 - 
 

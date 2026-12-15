@@ -44,6 +44,18 @@ GIBLEI is an instructional approach that integrates hands-on laboratory experime
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its eight-stage laboratory cycle in which Grade 10 biology students move from semi-structured problems through hypothesizing, experimenting, and drawing conclusions, with scaffolded teacher facilitation fading across stages
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Semi-structured problem** (orient): [Problem Scenario](../elements/problem-scenario.md). Start the laboratory cycle from a semi-structured problem rather than a fully open one.
+2. **Hypothesize** (predict): no wiki element named. Formulate hypotheses about the phenomenon under investigation.
+3. **Design the experiment** (plan): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Discuss and design the experiment together under scaffolded teacher facilitation.
+4. **Experiment** (test): [Experimentation](../elements/experimentation.md). Run hands-on experiments with locally available materials to test hypotheses.
+5. **Draw conclusions** (conclude): [Data Analysis](../elements/data-analysis.md). Interpret the results and draw reflective conclusions.
+6. **Assessment** (assess): no wiki element named. Complete the cycle with assessment of the science process skills.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

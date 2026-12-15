@@ -39,6 +39,12 @@ The IMB (information-motivation-behavioral skills) model structures the training
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Information** (Informs): no wiki element named. Informs mothers about breastfeeding to build knowledge.
+2. **Motivation** (Motivates): no wiki element named. Motivates mothers to establish breastfeeding behaviour.
+3. **Behavioral skills** (Builds skills): [Simulation](../elements/simulation.md). Enables mothers to acquire and maintain breastfeeding behaviour through simulator-based training.
+
 ## Related Designs
 - 
 

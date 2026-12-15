@@ -39,6 +39,17 @@ The review enumerates the practical training components outlined in the WFUMB Po
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early hands-on** (practice): [Practice](../elements/practice.md). Get early exposure to hands-on sessions.
+2. **Varied exposure** (variation): no wiki element named. Encounter various equipment and patient positions in diverse student groups.
+3. **Structured scanning** (guidance): [Guided Practice](../elements/guided-practice.md). Scan as per guidelines in a structured way.
+4. **Pathology access** (application): [Practice](../elements/practice.md). Access common pathologies relevant to their skill levels.
+5. **Core skills** (mastery): no wiki element named. Master documentation techniques, regular anatomy, and fast and slow examinations.
+6. **Continuous assessment** (assessment): [Formative Assessment](../elements/formative-assessment.md). Use continuous assessment opportunities.
+7. **Supervised scanning** (supervised practice): [Guided Practice](../elements/guided-practice.md). Progress to scanning patients under supervision.
+8. **Independent labs** (independent practice): [Practice](../elements/practice.md). Access non-supervised skills labs post-basic.
+
 ## Related Designs
 - 
 

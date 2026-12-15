@@ -48,6 +48,13 @@ The program organizes intervention as rotation of small groups of four students 
 - [Small-Group Instruction](../elements/small-group-instruction.md): explicit, structured instruction delivered to groups of four
 - [Response to Intervention](../strategies/response-to-intervention.md): the programme is a Tier 2 intervention
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Comprehension station** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Receives explicit, structured small-group teaching in comprehension strategies on a short text.
+2. **Word study station** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Rotates to word study for explicit, structured small-group teaching in word-solving.
+3. **Phonics station** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Works on phonics with the instructor in the group of four.
+4. **Writing station** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Practices writing under explicit, structured small-group teaching.
+
 ## Related Designs
 
 - [Scholastic RISE and RISE Up](../products/scholastic-rise-and-rise-up.md) — the programme whose delivery model this is

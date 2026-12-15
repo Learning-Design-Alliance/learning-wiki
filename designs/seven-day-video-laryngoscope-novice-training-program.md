@@ -43,6 +43,13 @@ A training program in which volunteers with no prior endotracheal intubation exp
 - [Lanja Shortest Ivt Novices](../claims/lanja-shortest-ivt-novices.md) [+M]
 - [Lanja Highest Novice Success Rate](../claims/lanja-highest-novice-success-rate.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). Teaches novices airway anatomy, indications, contraindications, and video-laryngoscopy principles.
+2. **Expert demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Trainees watch experienced anesthesiologists perform the procedure before attempting it themselves.
+3. **Hands-on manikin practice** (practice): [Simulation](../elements/simulation.md). Participants practice intubation on a simulated airway manikin across seven 4-hour sessions.
+4. **Timed comparison** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners perform intubation under timed conditions once familiar with the equipment.
+
 ## Related Designs
 - 
 

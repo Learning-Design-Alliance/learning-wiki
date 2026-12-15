@@ -43,6 +43,15 @@ This unit-level design hybridizes the Teaching Personal and Social Responsibilit
 - [Eg Prepost Gains Fitness Pa Sedentary](../claims/eg-prepost-gains-fitness-pa-sedentary.md) [+M]
 - [No Motivation Change Hybrid Tpsr Gamification](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Greeting and awareness talk** (orient): no wiki element named. Opens each session with an initial greeting and an awareness talk before any activity begins.
+2. **Gamified physical activity** (practice): [Physical Education](../elements/physical-education.md). Carries out the planned physical activity wrapped in the gamified layer of narrative, challenges and immediate feedback.
+3. **Group meeting and self-reflection** (reflect): [Self-Assessment](../elements/self-assessment.md). Closes the session with a group meeting and self-reflection on personal and social responsibility.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - Tare Gamification Fidelity Checklist
 

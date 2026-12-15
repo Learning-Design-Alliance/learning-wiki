@@ -387,6 +387,7 @@ The pattern can work reasonably well for broad content coverage and for learners
 - Online lecture-heavy courses where recorded presentations and readings dominate the learning experience.
 - [KUHT-TV educational television station of the University of Houston and its televised psychology and biology course sections](../designs/kuht-tv-instruction-sections.md)
 - [Traditional lecture and practice (LP) condition](../designs/lecture-practice-condition-kapur-2011.md)
+- [Telediscussion course pattern alternating telelectures with discussion sessions](../designs/telediscussion-alternating-lecture-discussion-pattern.md)
 
 ## Impact
 - Efficient for scaling content delivery, but often criticized for weak engagement and limited feedback before summative judgment.

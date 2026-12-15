@@ -40,6 +40,13 @@ The article adopts the Parsloe and Wray conception of coaching as "a process fur
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Goal setting** (Set targets): [Goal Setting](../elements/goal-setting.md). Students set a goal such as mastering the historical periods of visual arts.
+2. **Reality check** (Assess starting point): [Self-Assessment](../elements/self-assessment.md). Students assess their initial knowledge via questionnaires and self-study.
+3. **Courses of action** (Plan with coach): [Coaching](../elements/coaching.md). Students seek courses of action in collaboration with the professor acting as coach.
+4. **Will to act** (Carry out plan): [Act](../elements/act.md). Students carry out the planned activities.
+
 ## Related Designs
 
 - [Nine-activity implementation pattern for the coaching method's will-to-act stage in art history seminars](nine-activity-coaching-will-to-act-pattern.md)

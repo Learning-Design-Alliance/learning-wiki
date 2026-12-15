@@ -41,6 +41,13 @@ The Hannover Medical School selection procedure ranked applicants on a weighted 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grade preselection** (screen): [Assess performance](../elements/assess-performance.md). Applicants are preselected on high school grades before reaching the interview stage.
+2. **Pre-interview questionnaire** (submit): [Submission](../elements/submission.md). Applicants complete a questionnaire giving the committee background on school subjects, hobbies, vocational training, and exchange experiences.
+3. **Semi-structured interview** (assess): no wiki element named. A two-physician committee interviews the applicant for 20–30 minutes, evaluates four equally weighted categories on a 0–15 scale, and agrees on a common score.
+4. **Weighted total score** (rank): [Summative Assessment](../elements/summative-assessment.md). The interview grade and Abitur grade are combined into a weighted total score from 0 to 15 points that ranks applicants.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ The article's student academic and research work (SA&RW) program is "a continuou
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the whole specialized-course period as a progression from foundations through guided research tasks to independent, growing-in-complexity research projects that build research competence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (build base): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Begin the specialized-course period with foundational study modes before research work.
+2. **Guided research tasks** (scaffold inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Move students through guided research tasks within the same study modes.
+3. **Independent research projects** (independent research): [Independent Study](../elements/independent-study.md). Complete non-standard research project tasks that grow larger in volume and deeper in content from one complexity level to another.
+4. **Diagnosis and adjustment** (assess mastery): [Assess performance](../elements/assess-performance.md). Diagnose research competency, record results, and adjust the upbringing process.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ The paper presents Wigner's Inequality (WIE) as a route to testing quantum corre
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set-theoretic derivation** (derive): no wiki element named. Work through the derivation that models particle outcomes as eight predefined anti-correlated sets and yields the bound W ≥ 0.
+2. **Optical experiment** (measure): [Experimentation](../elements/experimentation.md). Measure polarization-entangled photon pairs from the singlet Bell state across three filter settings with transmission-or-rejection outcomes.
+3. **Data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze their data to see whether any negative Wigner value rules out classical predefined correlations.
+4. **Loophole discussion** (critique): no wiki element named. Discuss loophole-closure strategies, including the perfect-anti-correlation assumption that cannot be achieved experimentally.
+
 ## Related Designs
 - 
 

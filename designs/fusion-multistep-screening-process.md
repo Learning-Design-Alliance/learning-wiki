@@ -40,6 +40,12 @@ FUSION-eligible students were identified through a multi-step screening process 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Universal number-sense screening** (screen): [Assess performance](../elements/assess-performance.md). Administer brief EN-CBM number-sense measures to all first graders to flag the lowest mathematics performers.
+2. **Teacher verification** (verify need): [Assess performance](../elements/assess-performance.md). Confirm flagged students' need through teacher recommendation and a rating of classroom mathematics performance.
+3. **Eligibility check** (confirm eligibility): no wiki element named. Apply final entry criteria of speaking English, regular attendance, and identifying and counting numbers 1-10.
+
 ## Related Designs
 - 
 

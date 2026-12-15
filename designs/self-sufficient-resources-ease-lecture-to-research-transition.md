@@ -41,6 +41,12 @@ The article argues that the transition from student to researcher often meets di
 ### Claims
 - [Pilot Summer Programme Prototype Assignments 10 Weeks](../claims/pilot-summer-programme-prototype-assignments-10-weeks.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build early intuition** (Orient): no wiki element named. Works through freely available introductory resources that promote intuition in the relevant physics early.
+2. **Study independently** (Self-study): [Independent Study](../elements/independent-study.md). Uses the package on their own without support from the authors or programme faculty.
+3. **Enter research** (Research): no wiki element named. Moves from lectured physics courses into research-oriented helium scattering studies.
+
 ## Related Designs
 - 
 

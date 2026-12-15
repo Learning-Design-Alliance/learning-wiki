@@ -41,6 +41,14 @@ The textbook asks students to repeatedly translate and connect among five repres
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Describe in words** (verbalize): no wiki element named. Students describe statistical models verbally before any formal notation.
+2. **Write word equations** (formalize informally): [Generative Processing](../elements/generative-processing.md). Students write word equations such as Thumb Length = Height + other stuff.
+3. **Map to DATA = MODEL + ERROR** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students map their word equations onto the DATA = MODEL + ERROR structure.
+4. **Write R code** (compute): [Data Analysis](../elements/data-analysis.md). Students express the same model as R code for computational, reproducible analysis.
+5. **Learn GLM notation** (generalize): no wiki element named. Students learn GLM notation, valued for generalizability, alignability, and ecological validity.
+
 ## Related Designs
 - 
 

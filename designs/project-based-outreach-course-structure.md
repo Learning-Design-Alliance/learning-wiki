@@ -47,6 +47,14 @@ A semester-long course pattern in which a driving problem — how to engage the 
 
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): dedicating the core nine-session block to a self-chosen, open-ended group project supported by teacher mentoring, culminating in a public show
+- [Project-Based Learning](../patterns/project-based-learning.md): organizing the semester around a driving problem (engaging the public with physics fundamentals) that students sustain through inquiry, build a tangible product for, and present to a large public audience
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Starter mini-projects** (warm-up): [In-Class Activities](../elements/in-class-activities.md). Tackle two starting sessions of very small hands-on projects.
+2. **Large group project** (create): no wiki element named. Devote nine sessions to a self-chosen, open-ended group project with teacher mentoring.
+3. **Show preparation** (prepare): [Public Product](../elements/public-product.md). Spend two sessions preparing the public show.
+4. **Public show** (perform): [Public Display](../elements/public-display.md). Close the course with a one-hour show to an audience of about 200 to 300.
 
 ## Related Designs
 - 

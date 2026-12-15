@@ -40,6 +40,13 @@ MATISSE (Multi-purpose Advanced Tool for the Instruments for the Solar System Ex
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Retrieve observations** (Access data): no wiki element named. Use MATISSE to retrieve pre-selected Dawn-VIR observations of Vesta inside a web browser.
+2. **Extract spectral parameters** (Measure features): [Data Analysis](../elements/data-analysis.md). Extract reflectance, radiance, band depth II, and band centers I and II from the VIR data.
+3. **Identify dark material units** (Analyse files): [Data Analysis](../elements/data-analysis.md). Analyse FITS files with the JS9 reader to identify dark material units on Vesta.
+4. **Infer classification** (Draw conclusions): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Infer HED classification and darkening-agent abundance from the spectral evidence.
+
 ## Related Designs
 - 
 

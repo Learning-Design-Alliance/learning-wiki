@@ -41,6 +41,11 @@ The article states that the experimental teaching approach "was, as a matter of 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): structuring the lesson as explicit expository teaching of the required facts, formulas and procedures followed by student problem-solving that applies that taught content
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expository teaching** (explain foundations): [Direct instruction](../elements/direct-instruction.md). Explains the required facts, rules, formulas and procedures through exposition before heuristics are used.
+2. **Heuristic problem-solving** (apply heuristics): [Practice](../elements/practice.md). Students solve problems using heuristic steps that apply the taught content.
+
 ## Related Designs
 - 
 

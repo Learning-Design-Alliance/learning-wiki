@@ -40,6 +40,9 @@ The intervention was one-on-one, 60-minute SBML for each procedure delivered by 
 - [Sbml Immediate Mastery Hospitalists](../claims/sbml-immediate-mastery-hospitalists.md) [+M]
 - [Sbml Skill Decay Hospitalists 7 Months](../claims/sbml-skill-decay-hospitalists-7-months.md) [-M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the procedure into video/demonstration viewing, feedback-rich simulator practice, and iterative rehearsal until independently passing the fixed minimum passing standard (See–Practice–Prove) for lumbar puncture and paracentesis
+
 ## Related Designs
 - 
 

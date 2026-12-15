@@ -41,6 +41,12 @@ Semiannual end-of-semester poster sessions at which students from the chemical b
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Poster presentation** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners present their independent CURE project posters to students and faculty from the biological sciences and chemistry departments.
+2. **Cross-communication** (exchange): no wiki element named. Learners from the three CUREs communicate across courses and departments at the shared week-14 session.
+3. **Rubric scoring** (assess): [Summative Assessment](../elements/summative-assessment.md). All posters are evaluated by all three course instructors on the common pretested rubric rating seven components from 0 to 3.
+
 ## Related Designs
 - 
 

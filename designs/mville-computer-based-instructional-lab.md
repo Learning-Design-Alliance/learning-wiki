@@ -40,6 +40,12 @@ A computer-based instructional laboratory component in which students engage in 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Station rotation** (access): no wiki element named. Rotates into one of the computer-equipped laboratory stations to perform experiments.
+2. **Data acquisition and analysis** (practice): [Data Analysis](../elements/data-analysis.md). Engages in computer-based data acquisition and analysis at the interface-bundle station.
+3. **Simulated advanced experiments** (extension): [Simulation](../elements/simulation.md). Performs computer-simulated intermediate and advanced experiments otherwise not accessible.
+
 ## Related Designs
 - 
 

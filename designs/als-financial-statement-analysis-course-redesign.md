@@ -40,6 +40,15 @@ A compulsory advanced course in the fully online BA degree at UOC was redesigned
 - [Als Redesign Increases Perceived Authenticity Online](../claims/als-redesign-increases-perceived-authenticity-online.md) [+M]
 - [Als Redesign Improves Perceived Employability Competencies](../claims/als-redesign-improves-perceived-employability-competencies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the role-play** (situate): [Role-Playing](../elements/role-playing.md). Act as a recently hired assistant finance manager whose superior is the instructor playing the financial manager.
+2. **Supervisor video briefings** (brief): no wiki element named. Watch short videos in the virtual classroom that recreate supervisor meetings every 18–20 days.
+3. **Four learning activities** (practice): no wiki element named. Conduct four individual learning activities that build the theoretical and practical basis for the final report.
+4. **Sector comparison** (analyze): [Data Analysis](../elements/data-analysis.md). Use the professional SABI database to compare the company's statements against its sector.
+5. **Final financial report** (produce): [Whole-task performance](../elements/whole-task-performance.md). Complete the last activity, a professional financial report drawing on all prior activities for the board meeting.
+6. **Continuous feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive personalized feedback on their work at each stage of the course.
+
 ## Related Designs
 - 
 

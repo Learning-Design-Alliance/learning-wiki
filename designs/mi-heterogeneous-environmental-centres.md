@@ -43,6 +43,12 @@ A four-week lesson design in which "the students were appointed to eight multipl
 - [Mi Strategy Higher Environmental Awareness Knowledge](../claims/mi-strategy-higher-environmental-awareness-knowledge.md) [+M]
 - [Mi Strategy Higher Environmental Attitude](../claims/mi-strategy-higher-environmental-attitude.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **MI centre work** (engage): no wiki element named. Work at an assigned multiple-intelligences centre on its modality-matched activity (reading, song, documentary, drawing, drama, pictures, field trips, or internet investigation).
+2. **Centre rotation** (rotate): no wiki element named. Move through the different centres over the four-week human and environment unit to experience the other modalities.
+3. **Project creation** (create): [Application](../elements/application.md). Create projects on the environmental unit, with teachers helping them find materials and information.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ To explore viability and assess ALICE's impact, a pilot study was conducted in a
 
 - [Approximately two-thirds of pilot students affirmed learning biology-relevant lab skills, with negative responses disappearing by spring](../claims/nexus-labs-biology-relevant-skills-perception.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Two-section instruction** (deliver instruction): no wiki element named. Teach the control section by traditional lecture while the experimental section learns through ALICE-SB mediation.
+2. **Coursework and testing** (assess progress): [Assess performance](../elements/assess-performance.md). Collect test results, homeworks, and personalized syllabi from students in both sections.
+3. **One-on-one validation** (verify results): no wiki element named. Validate test results with each student in one-on-one meetings.
+
 ## Related Designs
 - 
 

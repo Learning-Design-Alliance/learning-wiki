@@ -39,6 +39,15 @@ The educational path is published as an Italian textbook entitled Thermodynamics
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orients): no wiki element named. The path opens with an introduction before the five chapters.
+2. **Thermodynamics and kinetic theory chapters** (builds foundations): no wiki element named. The learner reads the opening chapters on thermodynamics and kinetic theory.
+3. **Entropy and second law chapters** (extends): no wiki element named. The learner reads on through entropy and the second law.
+4. **Closing section** (culminates): no wiki element named. The learner finishes with the closing section on past, future and the entropy of the Universe.
+5. **End-of-chapter exercises** (assesses): [Assess performance](../elements/assess-performance.md). The learner works the exercises proposed at the end of each chapter to test the level of understanding reached.
+6. **Resolution suggestions** (supports): [Provide guidance](../elements/provide-guidance.md). The learner consults the ideas and suggestions for resolving the exercises, provided at the end of the volume.
+
 ## Related Designs
 - 
 

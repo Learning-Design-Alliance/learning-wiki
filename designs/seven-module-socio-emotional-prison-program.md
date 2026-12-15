@@ -44,6 +44,15 @@ A theoretical-practical workshop program aiming to develop socio-emotional compe
 - [Socio Emotional Program Increases Emotional Intelligence Inmates](../claims/socio-emotional-program-increases-emotional-intelligence-inmates.md) [+M]
 - [Socio Emotional Program Increases Self Esteem Inmates](../claims/socio-emotional-program-increases-self-esteem-inmates.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Emotional self-awareness** (builds awareness): no wiki element named. Opens the module sequence by developing inmates' recognition of their own emotional states.
+2. **Emotional regulation** (develops regulation): [Emotion Regulation](../elements/emotion-regulation.md). Trains strategies for monitoring and managing emotional states through debates, group dynamics, role-playing, and videos.
+3. **Empathy** (builds empathy): no wiki element named. Works on taking others' perspectives as part of socio-emotional inclusion.
+4. **Motivation** (sustains motivation): no wiki element named. Addresses motivational competences in psychologist-led group sessions.
+5. **Assertiveness** (trains assertiveness): [Role-Playing](../elements/role-playing.md). Practices assertive interaction through role-playing and group dynamics.
+6. **Teamwork and conflict resolution** (resolves conflict): [Class Discussion](../elements/class-discussion.md). Closes the program with cooperative teamwork and conflict-resolution work through debates and group dynamics.
+
 ## Related Designs
 - 
 

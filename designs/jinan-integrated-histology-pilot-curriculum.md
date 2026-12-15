@@ -39,6 +39,13 @@ A pilot curriculum for overseas-enrolled Clinical Medicine students in which his
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Receives histology theory teaching delivered in the same 120-minute sessions as laboratory work.
+2. **Laboratory demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Observes histological structures demonstrated in the morphology laboratory alongside the theory teaching.
+3. **Microscope practice** (apply): [Practice](../elements/practice.md). Applies histological theory during microscope practice with slides and digital imaging.
+4. **Examination** (assess): [Summative Assessment](../elements/summative-assessment.md). Sits examination papers identical to the traditional course.
+
 ## Related Designs
 - [Lecture Practice Interleaved Sessions](lecture-practice-interleaved-sessions.md)
 

@@ -40,6 +40,11 @@ A blended assessment design for a predoctoral dental Restorative Dentistry cours
 ### Claims
 - [Gpa Predicts Blended Scores Low Achievers](../claims/gpa-predicts-blended-scores-low-achievers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Closed-book midterm** (measure mastery): [Assess performance](../elements/assess-performance.md). Evaluates concepts students should know even without resources being available.
+2. **Open-book final** (assess application): [Final Exam](../elements/final-exam.md). Has students solve real problems with available resources through essay questions.
+
 ## Related Designs
 - 
 

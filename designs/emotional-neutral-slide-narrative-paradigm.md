@@ -39,6 +39,13 @@ A narrated slide-show memory paradigm contrasting an emotionally arousing story 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-viewing tablet** (pre-treatment): no wiki element named. Subjects receive a placebo or propranolol tablet one hour before viewing.
+2. **Story slide show** (encoding): no wiki element named. Subjects view a brief narrated slide show of either the emotional or the matched neutral story.
+3. **One-week delay** (retention interval): no wiki element named. A week passes before subjects face any testing.
+4. **Surprise memory test** (assessment): [Assess performance](../elements/assess-performance.md). Subjects give free recall and then complete an 80-item multiple-choice recognition test.
+
 ## Related Designs
 - 
 

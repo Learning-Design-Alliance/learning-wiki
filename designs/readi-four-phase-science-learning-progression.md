@@ -42,6 +42,13 @@ The Strand 2 design work produced "a four-phase learning progression" staging th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom routines** (establishes routines): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Establishes classroom routines supporting reading, reasoning, and talking about biology.
+2. **Tailored strategies** (transitions strategies): no wiki element named. Moves students from generic strategies to those tailored to biological principles and models.
+3. **Inquiry modeling** (instantiates inquiry): [Inquiry](../elements/inquiry.md). Instantiates the routines in inquiry, constructing explanatory models motivated by driving questions or conundra that induce puzzlement.
+4. **Independent modeling** (deepens modeling): [Justification & Argumentation](../elements/justification-argumentation.md). Deepens modeling by constructing, justifying, and critiquing alternative models with more independent work.
+
 ## Related Designs
 
 - Readi Eba Reading For Understanding Framework

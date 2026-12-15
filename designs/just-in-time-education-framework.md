@@ -44,6 +44,18 @@ Just-in-time education (JITE) is an instructional approach, enunciated in 1992 a
 - Jice Insufficient For Nanotechnology Education [+W]
 - Convergence Creates Socioethical Issues [+W]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): JITE structures pre-university projects around the rich theme of nanotechnology and its socioethical issues, which no single discipline can resolve, with multidisciplinary teacher teams guiding students through disciplinary perspectives that they synthesize into integrative project work assessing both cross-disciplinary understanding and socioethical significance
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Partial grounding** (impart part): no wiki element named. Arrives from regular coursework holding only part of the knowledge the project will demand.
+2. **Project launch** (pose problem): no wiki element named. Takes on a complex multidisciplinary project set at an end-of-semester, end-of-year or end-of-pre-university milestone.
+3. **Just-in-time input** (supply at need): no wiki element named. Receives the knowledge regular coursework did not cover at the moment the project requires it.
+4. **Guided project work** (support work): no wiki element named. Carries the project forward as a single member and in teams under multidisciplinary teacher-team guidance.
+5. **Cross-disciplinary synthesis** (integrate views): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Identifies the disciplines the problem intersects and synthesizes information across them.
+6. **Socioethical assessment** (judge significance): no wiki element named. Assesses the social, ethical, legal and political significance of the technoscientific development.
+
 ## Related Designs
 - 
 

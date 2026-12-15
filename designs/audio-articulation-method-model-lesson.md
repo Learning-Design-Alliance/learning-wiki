@@ -46,6 +46,14 @@ The Audio Articulation Method, proposed by Demirezen (2004), is a pronunciation 
 ### Claims
 - [Aam Improves Interdental Fricative Pronunciation Posttest](../claims/aam-improves-interdental-fricative-pronunciation-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-sound diagnosis** (diagnose): no wiki element named. The teacher identifies the fossilized core sound that the class hour will rehabilitate.
+2. **Target-sound word corpus** (expose): no wiki element named. A corpus of 50-100 words containing the problem sound and its nearest pair is prepared for learners.
+3. **Minimal-pair work** (discriminate): [Practice](../elements/practice.md). Learners single out and practice minimal pairs contrasting the problem sound with its nearest pair.
+4. **Tongue twisters and idiomatic chunks** (drill): no wiki element named. Learners rehearse tongue twisters, proverbs, idioms, mottoes, or cliche expressions chunked around the sound.
+5. **Experiential awareness** (apply): [Practice](../elements/practice.md). Further awareness of the phonological forms is stimulated through experiential practices.
+
 ## Related Designs
 - 
 

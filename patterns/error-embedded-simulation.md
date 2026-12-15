@@ -115,6 +115,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Defect-Based Scenario Simulation: error-embedded high-fidelity simulation for specialized skills training](../designs/dbss-teaching-method-framework.md)
 - [STEMcoding Planetoids with Momentum! activity assessing CT through a buggy inelastic-collision code](../designs/planetoids-with-momentum-activity.md)
 - [Spot the difference teaching method (SDTM): a game-based observational learning model for clinical skills](../designs/spot-the-difference-teaching-method-framework.md)
+- [Opioid Room of Horrors: an error-driven simulation with four errors and four hazards for safe opioid administration training](../designs/opioid-room-of-horrors-simulation.md)
+- [Virtual Room of Error design pattern: 360-degree hazard-embedded scene with gamification, shared notebook, and real-time interprofessional teams](../designs/virtual-roe-design-pattern.md)
 
 ## Key Sources
 - Sarah Shi Hui Wong. (2026). Deliberate erring improves scientific reasoning: Learning experimentation skills by intentionally designing invalid experiments. Instructional Science. https://doi.org/10.1007/s11251-026-09819-x

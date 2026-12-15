@@ -46,6 +46,13 @@ The thinksheet is a three-step worksheet modified from the WIRC project's thinks
 ## Patterns Used
 - [Experience with Languaging Activities (ELAs) guided by a sequence of experience-based questions](../patterns/experience-with-languaging-activities.md): the thinksheet-plus-questionsheet sequence has EFL readers answer in writing what they read (identify/paraphrase key ideas), what they think of it (select and reflect), what they learned (summary and reflection), and what more they need to know (cooperative questionsheet questions on vocabulary, grammar, and the story)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read and paraphrase** (comprehension): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Students read a chunk of the story, identify one or two important ideas, and paraphrase the main ideas.
+2. **Select and reflect** (reflection): [Reflection](../elements/reflection.md). Students select the most important ideas and reflect on them.
+3. **Summarize and reflect** (summary writing): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Students write a summary and reflection.
+4. **Cooperative questionsheet** (cooperative questioning): [Question Formulation](../elements/question-formulation.md). Students work cooperatively on their questions about vocabulary, grammar, and the story.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ The course design introduces a new rope-skipping exercise in each session while 
 - [Rope Skipping Improves Ktk Total Coordination](../claims/rope-skipping-improves-ktk-total-coordination.md) [+M]
 - [Backward walking (KTK) showed no significant improvement after the fancy rope-skipping intervention](../claims/rope-skipping-no-backward-walking-improvement.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **New exercise** (introduce): no wiki element named. Each session introduces one new rope-skipping exercise.
+2. **Review prior content** (review): no wiki element named. Each session revisits the movements covered in earlier sessions.
+3. **Individual practice** (practice): [Part-task practice](../elements/part-task-practice.md). Each new movement is practiced on its own before being connected.
+4. **Individual goals** (differentiate): no wiki element named. Individualized goals are set from each student's progress.
+5. **Chain building** (connect): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Learned movements are linked into progressively longer chains, up to eight movements.
+6. **Creative routine** (perform): no wiki element named. Groups demonstrate a simple creative rope-skipping routine.
+
 ## Related Designs
 
 - [Four-module music-synchronized recess activity sequence with cooperative task structures](fsmpa-four-module-recess-pattern.md)

@@ -41,6 +41,14 @@ A classroom knowledge game in which teams answer multiple-choice questions drawn
 - [Student Mcq Repository Quality](../claims/student-mcq-repository-quality.md) [+M]
 - [Survey Positive Attitudes Mcq Authoring](../claims/survey-positive-attitudes-mcq-authoring.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Question bank access** (prepare): no wiki element named. Receive the instructor-reviewed repository of student-generated MCQs and its answer key before playing.
+2. **Team up** (organize): no wiki element named. Compete in teams of two or three.
+3. **Answer drawn MCQs** (retrieve): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Answer pseudorandomly drawn questions by picking the one correct answer among three distractors, Millionaire-style.
+4. **Race the board** (progress): no wiki element named. Advance along Trivial Pursuit spaces whose colors correspond to course chapters under a five-correct-answers-in-a-row limit.
+5. **Tie-break** (conclude): no wiki element named. Settle ties by wedge count when the two-hour game ends.
+
 ## Related Designs
 - 
 

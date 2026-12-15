@@ -45,6 +45,18 @@ The article concludes that a theoretically based, 2 h teaching model characteriz
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each of the two simulation sessions is structured as a briefing, a simulated case enactment, and a video-assisted debriefing arc
 - [Spaced Learning](../patterns/spaced-learning.md): The two simulation sessions are distributed as a double session repeated about 15 days apart, with supervised skill reinforcement filling the interval to preserve performance across the gap
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (Prepare): no wiki element named. Orients the two graduate nurses before they enact the simulated respiratory case.
+2. **Simulated case enactment** (Enact): [Simulation](../elements/simulation.md). Learners manage a life-threatening respiratory condition in the high-fidelity simulator laboratory.
+3. **Video-assisted debriefing** (Reflect): [Debrief](../elements/debrief.md). Faculty with deep clinical experience guide a reflective conversation on the enacted case.
+4. **Supervised skill reinforcement** (Reinforce): no wiki element named. Learners practice skills under supervision during the interval between the two sessions.
+5. **Spaced repeat session** (Consolidate): [Simulation](../elements/simulation.md). The full briefing–enactment–debriefing session is repeated about 15 days later to preserve performance.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

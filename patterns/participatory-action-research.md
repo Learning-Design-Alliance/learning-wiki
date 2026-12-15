@@ -124,6 +124,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [OMP-based preceptor education program (PEP) developed through participatory action research](../designs/omp-based-pep-par-program.md)
 - [Instructional design pattern: a school-based CCS project enacting the full data lifecycle with youth-led decisions](../designs/school-ccs-data-lifecycle-project-design.md)
 - [Transforming recess unit: a mathematics data-management unit in which students survey, graph, and present findings to change school practice](../designs/transforming-recess-data-unit.md)
+- [The data lifecycle: extending participatory science beyond data collection to decisions and action](../designs/data-lifecycle-framework-ccs.md)
+- [UK high school Students as Researchers partnership running since 1996](../designs/uk-high-school-students-as-researchers-since-1996.md)
 
 ## Key Sources
 - Sally Ashton-Hay. (2012). Student Voice: Reviewing two decades of the literature to guide the next 20 years. Journal of University Teaching and Learning Practice. https://doi.org/10.53761/w9tde483

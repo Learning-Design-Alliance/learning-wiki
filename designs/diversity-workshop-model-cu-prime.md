@@ -42,6 +42,14 @@ The article presents a workshop model giving student leaders of a diversity-orie
 
 - [Most CU-Prime leaders attended at least one workshop and about a third attended at least three](../claims/workshop-attendance-22-of-30-leaders.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-workshop homework** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Participants complete pre-workshop homework before each two-hour workshop.
+2. **Empathy Activity** (build empathy): no wiki element named. Learners take part in an Empathy Activity to understand challenges and successes of students from underrepresented groups in physics.
+3. **Homework debrief** (debrief): no wiki element named. The workshop debriefs the pre-workshop homework with the group.
+4. **Application Activity** (apply): no wiki element named. Learners apply equity learning to make informed programmatic decisions about their organization.
+5. **Post-workshop feedback** (gather feedback): no wiki element named. Participants give feedback that informs successive quarterly workshops in the ongoing curriculum.
+
 ## Related Designs
 
 - [Six principles of intergroup discussions guiding workshop design](six-principles-intergroup-discussions.md)

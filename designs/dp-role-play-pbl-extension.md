@@ -42,6 +42,17 @@ The DP role play is a medical simulation in which students collaboratively manag
 ### Claims
 - [Teacher Complexity Adjustment By Condition](../claims/teacher-complexity-adjustment-by-condition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group collaboration** (organize): no wiki element named. Students work in small groups so every student can join the one-hour role play.
+2. **Take on roles** (embody): [Role-Playing](../elements/role-playing.md). Students play the on-call student, junior resident, and senior resident while the teacher plays the duty nurse and the patient.
+3. **Face the emergency** (immerse): [Problem Scenario](../elements/problem-scenario.md). Students manage a deteriorating-patient emergency like those on hospital wards and in emergency rooms.
+4. **Hypothesize and question** (guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Students question and test hypotheses about the patient following the ABCDEF emergency algorithm.
+5. **Read nurse feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The duty nurse's vital-sign and lab responses steer students' next questions and decisions.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ The laboratory is organized as a sequence of interconnected activities: the Dira
 - Dirac Three Filter Light Reappears [+M]
 - Sucrose Fructose Opposite Rotation Erase [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dirac three-filter experiment** (experiment): [Experimentation](../elements/experimentation.md). Run the Dirac three-filter experiment with polarizing filters.
+2. **Sky polarization and bee vision** (observe): [Concrete Modeling](../elements/concrete-modeling.md). Examine sky polarization with polariscopes including a model of von Frisch's bee retinula.
+3. **Tyndall scattering** (experiment): [Experimentation](../elements/experimentation.md). Carry out Tyndall scattering experiments.
+4. **Birefringence art** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Make birefringence art with cellophane, plastic and stressed materials between crossed filters.
+5. **Optical activity with sugar solutions** (experiment): [Experimentation](../elements/experimentation.md). Run optical-activity experiments with sugar solutions.
+6. **Art–science discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss with pupils the relation between art and science, such as how artistic trends depended on science and technology.
+
 ## Related Designs
 
 - [Polarizers-as-operators representation: light polarization states model quantum operators, commutation relations and qubit systems](polarizers-as-quantum-operators-representation.md)

@@ -43,6 +43,12 @@ The article adopts a framework, drawn from Young et al's mapping of clinical rea
 - [Pa Medical Students Similar Data Gathering Ecrest](../claims/pa-medical-students-similar-data-gathering-ecrest.md) [+M]
 - [Pa Medical Students Similar Diagnostic Flexibility Ecrest](../claims/pa-medical-students-similar-diagnostic-flexibility-ecrest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case-based data gathering** (situated practice): [Case-Based Learning](../elements/case-based-learning.md). Learners work through the case, gathering data to recognize relevant features.
+2. **Hypothesis testing** (diagnostic reasoning): no wiki element named. Learners generate and test diagnostic hypotheses, revising them as new data arrives.
+3. **Prompted reflection** (metacognitive monitoring): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Learners monitor their own reasoning for errors and biases.
+
 ## Related Designs
 - 
 

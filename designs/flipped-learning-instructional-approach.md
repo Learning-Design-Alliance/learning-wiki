@@ -40,6 +40,17 @@ The article describes flipped learning as an instructional approach in which "th
 - [Flipped Learning Enhances Nts Performance Sbme](../claims/flipped-learning-enhances-nts-performance-sbme.md) [+M]
 - [Flipped Learning No Motivation Increase](../claims/flipped-learning-no-motivation-increase.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual content mastery** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Master new content first through structured activities in the individual learning space before group sessions.
+2. **Brief seminar** (orient): no wiki element named. Frame the approach through a brief seminar as part of the operationalised training.
+3. **Simulation practice** (apply): [Simulation](../elements/simulation.md). Practise non-technical skills in face-to-face group time during emergency simulation training.
+4. **Written debriefing** (reflect): no wiki element named. Complete individual learning assignments that include a written debriefing.
+5. **Student-conducted debriefings** (peer reflect): no wiki element named. Conduct debriefings themselves in the second training.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom as an inversion of knowledge delivery explained via zone of proximal development and cognitive-process staging](fc-inversion-zpd-account.md)

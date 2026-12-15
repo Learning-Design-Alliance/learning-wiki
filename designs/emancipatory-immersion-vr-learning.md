@@ -43,6 +43,11 @@ Emancipatory immersion, developed in the CSCL field by Enyedy and Yoon, is the c
 - [Feeling Of Taking Part In Vr Conversations](../claims/feeling-of-taking-part-in-vr-conversations.md) [+M]
 - [Students Own Bodily Responses Vr](../claims/students-own-bodily-responses-vr.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR film viewing** (immerse): no wiki element named. Students experience a VR environment presenting personal stories about exclusion and discrimination.
+2. **Collaborative reflective dialogue** (reflect): [Peer Discussion](../elements/peer-discussion.md). Students express their immersion experiences in collaborative reflective dialogues after the VR experience.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The article describes a manufacturing pipeline for case-specific 3D-printed temp
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CBCT imaging** (Capture): no wiki element named. Scan the patient-specific temporal bone to obtain DICOM imaging data.
+2. **Segmentation** (Build): no wiki element named. Import DICOM data into VESTool, resample to 0.2 mm voxels, and segment the bony volume with minimal manual effort.
+3. **Printing** (Fabricate): no wiki element named. Export the segmented model as an STL file and 3D-print it to identical specifications.
+4. **Drilling rehearsal** (Practice): [Simulation](../elements/simulation.md). Drill the printed patient-specific model to rehearse mastoidectomy and validate accuracy against the CT imaging data.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ A reusable 45-minute lesson design in which two teachers deliver a jointly prepa
 ### Claims
 - [Significant Learning Gains All Four Teaching Methods](../claims/significant-learning-gains-all-four-teaching-methods.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scripted multimedia teaching** (present): [Multimedia Instruction](../elements/multimedia-instruction.md). Two teachers deliver a jointly prepared script covering 20 content items through discussion, speech, writing, demonstration, videos and slides.
+2. **Drawing lung sounds** (represent): [Representational Drawing](../elements/representational-drawing.md). Students draw the sounds of wheezing and crackles.
+3. **Straw-breathing exercise** (simulate): [Simulation](../elements/simulation.md). Students breathe through straws to feel inhalation and exhalation difficulty.
+4. **IREDO mnemonic** (encode): no wiki element named. Students learn the IREDO mnemonic for recognizing breathing difficulties.
+
 ## Related Designs
 - 
 

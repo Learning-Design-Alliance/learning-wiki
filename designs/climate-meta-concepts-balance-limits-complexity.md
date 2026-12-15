@@ -39,6 +39,15 @@ The article introduces three cross-cutting meta-concepts introduced via a single
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First climate science topic** (Grounding): no wiki element named. Work through the opening climate science topic that the framework is sequenced after.
+2. **Meet the three meta-concepts** (Framing): [Conceptual Overviews](../elements/conceptual-overviews.md). Encounter balance/imbalance, planetary limits, and complexity through one framing sentence.
+3. **Revisit via Fig. 1** (Reinforcement): no wiki element named. Return to the Fig. 1 framework as new climate content unfolds across the semester.
+
+## Principles Applied
+- [Holistic Learning](../principles/holistic-learning.md)
+
 ## Related Designs
 - 
 

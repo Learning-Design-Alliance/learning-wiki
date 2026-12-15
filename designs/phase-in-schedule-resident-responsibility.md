@@ -43,6 +43,15 @@ A reusable program-level design in which the clinical year is broken into 2-week
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing the six Danielson Clusters across the residency year as 2-week focal periods, with residents cycling through all six once in fall and again in spring so cluster learning is spaced rather than covered once
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fall cluster cycle** (spaced introduction): [Spaced Learning](../elements/spaced-learning.md). Moves through all six Danielson Clusters as 2-week focal periods, taking on the coteaching roles and responsibilities each increment advises.
+2. **Spring cluster cycle** (spaced reinforcement): [Spaced Learning](../elements/spaced-learning.md). Cycles through all six Clusters a second time, with coursework reinforcing the focal Cluster in the same period.
+3. **Readiness-adjusted pacing** (adapt pacing): no wiki element named. Has the mentor teacher shift the phase-in timeline based on their assessment of the resident's readiness.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 
 - [Residency clinical faculty site coordinator role](residency-site-coordinator-role.md)

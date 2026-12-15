@@ -40,6 +40,13 @@ The V-CCT's dialogue is built from "four conversation flows; an MI-consistent fl
 ### Claims
 - [Typing Responses Active Mi Practice](../claims/typing-responses-active-mi-practice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the MI-consistent conversation** (anchor practice): no wiki element named. Take the practitioner role and type responses to the virtual client in the MI-consistent flow that follows the four MI processes.
+2. **Choose dialogue moves** (decide): [Decision-Making](../elements/decision-making.md). Evaluate the response options presented and select a move without being able to guess the right one from its position.
+3. **Shift between flows** (branch): no wiki element named. Move into MI-inconsistent or neutral conversations as the dialogue diverges from the MI-consistent track.
+4. **Get back on track** (recover): no wiki element named. Find the way back to the MI-consistent interaction after diverging.
+
 ## Related Designs
 - 
 

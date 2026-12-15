@@ -40,6 +40,16 @@ The article adopts Kinkade's definition of the PBL teaching model as "a curricul
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group case work** (engage case): [Case-Based Learning](../elements/case-based-learning.md). Work in small groups on case materials and learning objectives.
+2. **Hypothesis generation** (hypothesize): no wiki element named. Generate hypotheses about the given case and set learning objectives.
+3. **Out-of-class study** (self-directed learning): no wiki element named. Work outside of class hours to fulfill the learning objectives.
+4. **Reconvene and solve** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Reconvene with the small group to solve the problem.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Direct Problem-Based Learning (DPBL) as a combination of direct instruction and problem-based learning](dpbl-combines-direct-instruction-and-pbl.md)

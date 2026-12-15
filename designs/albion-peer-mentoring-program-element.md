@@ -44,6 +44,13 @@ A pilot program run in 2013-14 and 2014-15 and continuing in 2015-16 at Albion C
 - [Third-semester physics retention rose from an aggregate 50% (2008-09 through 2012-13) to 71% (2013-14 through 2014-15) under the program](../claims/third-semester-physics-retention-71-percent.md) [+W]
 - [Mathematically underprepared students who expressed physics or engineering interest at orientation were recaptured into Analytical Physics I and Calculus I in their sophomore year](../claims/advising-recaptured-underprepared-students-sophomore-year.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation interest** (identify): no wiki element named. Entering students intending physics or engineering declare their interest at orientation, flagging the mathematically underprepared.
+2. **Intensive advising** (recapture): no wiki element named. Advising recaptures mathematically underprepared students into Analytical Physics I and Calculus I in their sophomore year.
+3. **Peer mentoring groups** (coach): [Provide guidance](../elements/provide-guidance.md). Mentees join academically homogeneous groups of five to eight students where mentors act as tutors and coaches.
+4. **Active-learning coursework** (engage): [Peer Discussion](../elements/peer-discussion.md). Introductory sections of about 25 students run reading quizzes, share/pair, cooperative learning, board work, flipped classrooms, and technology-based activities.
+
 ## Related Designs
 
 - [Blended peer-mentoring program structure: academically homogeneous peer groups of five to eight students with mentors acting as tutors and coaches](peer-mentoring-homogeneous-groups-tutor-coach.md)

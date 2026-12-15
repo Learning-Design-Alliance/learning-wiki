@@ -42,6 +42,16 @@ A lesson-level sequence for STAD writing lessons: students are "formed into team
 - [Stad Elt Raises Critical Thinking Posttest](../claims/stad-elt-raises-critical-thinking-posttest.md) [+M]
 - [The STAD-based electronic learning tool group excelled in five of six critical thinking aspects, with the lecture group higher only in interpretation](../claims/stad-elt-aspect-level-critical-thinking-differences.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team formation** (Grouping): no wiki element named. Students are formed into heterogeneous teams of about five members with mixed academic abilities.
+2. **Idea sharing** (Eliciting): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Team members share their initial ideas with one another.
+3. **Cognitive conflict** (Provoking): [Cognitive Conflict](../elements/cognitive-conflict.md). The lesson creates conflicts among ideas to provoke cognitive imbalance.
+4. **Collaborative concept building** (Inquiry): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams build concepts together through inquiry and experiments.
+5. **Group presentation** (Sharing): no wiki element named. Teams present their results to the whole class.
+6. **End-of-lesson quiz** (Assessing): [Practice Testing](../elements/practice-testing.md). Students take a quiz at the end of the lesson.
+7. **Team recognition** (Rewarding): no wiki element named. Teams receive recognition for individual and group progress.
+
 ## Related Designs
 - 
 

@@ -47,6 +47,16 @@ The article frames the peer learning module (PLM) as a student-centric strategy 
 ## Patterns Used
 - [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): runs the pattern's jigsaw expert-and-teach cycle in first-year physiology tutorials: each student masters an assigned subtopic piece and teaches it to peers in a small group, with a faculty member facilitating rather than lecturing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Piece assignment** (distributes expertise): [Jigsaw](../elements/jigsaw.md). Each member is given a particular piece of the learning material — an assigned subtopic — to be responsible for.
+2. **Master the piece** (builds mastery): no wiki element named. Each student studies and masters their assigned subtopic piece.
+3. **Teach peers** (teaches peers): [Peer Teaching](../elements/peer-teaching.md). Each student explains their mastered subtopic to peers in the small group while a faculty member facilitates rather than lectures.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - Collaborative Learning
 - Cooperative Learning

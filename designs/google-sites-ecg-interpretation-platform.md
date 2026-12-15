@@ -47,6 +47,14 @@ A free web-based learning platform built with the Google Sites application, part
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit to their own interpretation of each ECG using the nine-step worksheet before answers appear, then compare their attempt with the weekly published answer key and critique/adjust their reasoning in the tutor-led debriefing sessions, repeating the cycle across the 30-tracing bank
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient on the platform** (navigate): no wiki element named. Access the homepage and ECG bank and follow the recommended three-week work progression.
+2. **Daily interpretation** (practice): [Practice](../elements/practice.md). Commit to a methodical interpretation of two pre-selected ECGs per day using the nine-step worksheet.
+3. **Compare with answer key** (self-check): [Self-Assessment](../elements/self-assessment.md). Compare their committed interpretation with the weekly published answer key.
+4. **Weekly debriefing** (feedback): [Provide Feedback](../elements/provide-feedback.md). Review and discuss the designated tracings with a supervising tutor, critiquing and adjusting their reasoning.
+5. **Cycle through the bank** (repeat): no wiki element named. Repeat the interpret-compare-debrief cycle until at least 24 of the 30 tracings are completed.
+
 ## Related Designs
 - 
 

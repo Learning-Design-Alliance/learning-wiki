@@ -40,6 +40,12 @@ An example student submission from an algebra-based introductory physics course:
 ### Claims
 - [Positive Feedback Extra Credit Physics Humanities Projects](../claims/positive-feedback-extra-credit-physics-humanities-projects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-class rolling demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Students watch an in-class demonstration that a solid cylinder outpaces a hollow one.
+2. **Solving rolling-motion problems** (practice): [Drill & Practice](../elements/drill-practice.md). Students solve problems using the physics equations proving the solid cylinder outpaces the hollow one.
+3. **Art-and-physics story project** (create): [Multi-mode expression](../elements/multi-mode-expression.md). Students write an extra-credit story in which a hoop friend uses the physics of rolling motion to cheer up his cylinder friend.
+
 ## Related Designs
 - 
 

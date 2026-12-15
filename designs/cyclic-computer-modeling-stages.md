@@ -39,6 +39,16 @@ The article presents computer modeling as a sequence of stages shown in a flowch
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running its computer-modeling sequence as an iterative cycle in which pupils analyze the object, construct an explicit model, test it through computing experiments with recurring parameter checks, and concretize/revise the model until it describes the phenomenon with adequate accuracy
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structural analysis** (Analyze): no wiki element named. Analyze the structure of the object being modeled as the first stage.
+2. **Model construction** (Build): no wiki element named. Construct a model of the studied phenomenon after analyzing the object.
+3. **Computing experiment** (Test): [Experimentation](../elements/experimentation.md). Run a computing experiment with checks and calculations for different model parameters.
+4. **Cycling** (Iterate): no wiki element named. Repeat all methodology steps for each concretized model.
+
 ## Related Designs
 
 - [Four-stage CASP-based sequence: lecture with worked examples, individual RCT analysis, instructor feedback, then collaborative group evaluation](casp-four-stage-rct-evaluation-sequence.md)

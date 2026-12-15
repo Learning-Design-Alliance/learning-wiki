@@ -40,6 +40,14 @@ The study developed two AI agents that manipulated conversational initiative whi
 - [Proactive Agent Dialogues Integrated Epistemic Reasoning](../claims/proactive-agent-dialogues-integrated-epistemic-reasoning.md) [+M]
 - [Proactive Engagement Constructive Adequate Reasoning Link](../claims/proactive-engagement-constructive-adequate-reasoning-link.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View the visualisation** (present): no wiki element named. A healthcare simulation visualisation is displayed in the display area for the learner to interpret.
+2. **Orientation** (orient): [Provide guidance](../elements/provide-guidance.md). The proactive agent initiates orientation to the displayed visual as the first move in its scripted dialogue.
+3. **Guiding questions** (scaffold): [Structured Questioning](../elements/structured-questioning.md). The agent asks its fixed, ordered guiding questions per visual to scaffold the learner's interpretation.
+4. **Analytical writing** (compose): [Multi-mode expression](../elements/multi-mode-expression.md). The learner produces multimodal analytical writing about the visualisation in the writing space.
+5. **Grounded feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The agent responds with confirmatory, clarifying, or corrective feedback grounded in visual evidence.
+
 ## Related Designs
 - 
 

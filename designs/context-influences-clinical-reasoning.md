@@ -40,6 +40,13 @@ Drawing on the perspective that context shapes clinical reasoning, the authors a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter adapted VP** (Engage): [Scenario-Based Learning](../elements/scenario-based-learning.md). Work through a virtual patient scenario redesigned to reflect the changed pandemic teaching context.
+2. **Pre-assess infection** (Screen): no wiki element named. Pre-assess whether the patient might have a COVID-19 infection before proceeding with reasoning.
+3. **Consider new diagnosis** (Differentiate): no wiki element named. Consider COVID-19 as a new differential diagnosis when reasoning about the patient.
+4. **Weigh regional probability** (Contextualize): [Contextualization](../elements/contextualization.md). Weigh the regional probability of the diagnosis as a contextual factor shaping clinical reasoning.
+
 ## Related Designs
 - 
 

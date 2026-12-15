@@ -40,6 +40,14 @@ A developmental taxonomy of children's writing used to individualize scaffolding
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Writing-phase assessment** (assess level): [Assess performance](../elements/assess-performance.md). Teachers assess each child's writing to determine which of the four development phases it is in.
+2. **Level-adapted support** (adapt support): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Mediation strategies are adapted to the child's level, e.g., pretend writing and first-sound identification for pre-phonemic writers, identifying sounds and using letters for phonemic writers.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

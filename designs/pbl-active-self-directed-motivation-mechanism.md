@@ -44,6 +44,16 @@ The review proposes that "The mechanisms through which PBL is assumed to enhance
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): the design's sequence is a PBL environment in higher/professional education—professionally relevant problems, small-group discussion with a tutor, and self-study initiated by learning issues—run to foster deep learning via active, self-directed study
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relevant problem** (drives inquiry): no wiki element named. Learners take up a professionally relevant problem that anchors the PBL cycle.
+2. **Tutored group discussion** (elaborates understanding): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Learners discuss the problem in a small group with a tutor, analyzing, comparing, contrasting, and explaining information.
+3. **Self-directed study** (sustains inquiry): [Independent Study](../elements/independent-study.md). Learners pursue self-study on the learning issues raised, selecting their own resources.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

@@ -46,6 +46,13 @@ A web-based learning environment for remote teaching of optical measurements usi
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): students ground in background literature on interferometry, practice generating optical images in numerical simulation, then run the real Mach-Zehnder interferometer via remote lab access to verify their simulated results
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background grounding** (orient): no wiki element named. Learners ground in background literature on interferometry and an introduction to the subject.
+2. **Simulated image generation** (practice): [Simulation](../elements/simulation.md). Learners practice generating optical images by numerical simulation.
+3. **Interferometric analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Learners carry out interferometric analysis, fringe counting, and Fourier filtering on the images.
+4. **Remote real experiment** (verify): [Experimentation](../elements/experimentation.md). Learners run the real Mach-Zehnder interferometer via remote lab access to check their simulated results.
+
 ## Related Designs
 - Remote Mach Zehnder Interferometer Website Portal
 - Openfoam Optical Image Simulation Portal

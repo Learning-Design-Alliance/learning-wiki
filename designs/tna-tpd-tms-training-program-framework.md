@@ -43,6 +43,12 @@ Borrowed from military simulation (the 1994 MASTER project), this framework hold
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training Needs Analysis (TNA)** (analyze needs): no wiki element named. Analyze training needs through task analysis and list the pitfalls of the procedure that must be trained before any simulator is introduced.
+2. **Training Program Design (TPD)** (design program): no wiki element named. Outline the requirements the training program must meet.
+3. **Training Media Specification (TMS)** (specify media): [Simulation](../elements/simulation.md). Specify the simulator requirements, with validation carried out in this phase.
+
 ## Related Designs
 - 
 

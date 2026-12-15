@@ -44,6 +44,13 @@ The article holds that quantum technology is intrinsically interdisciplinary and
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): the program builds discipline foundations through a core curriculum spanning physics, CS, engineering, and math plus electives outside each student's primary field, then has master's students from the hardware, software, and superconducting circuits pathways combine them in interdisciplinary group projects and cross-disciplinary second-year research projects
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core curriculum** (builds foundations): no wiki element named. Builds discipline foundations through a core curriculum spanning physics, computer science, engineering, and mathematics.
+2. **Outside-field electives** (broadens): no wiki element named. Has students take elective courses outside their primary field of study.
+3. **Interdisciplinary group projects** (integrates): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Has master's students from the hardware, software, and superconducting circuits pathways combine disciplines in teams solving challenging issues.
+4. **Second-year research project** (applies): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Has students carry out cross-disciplinary research projects in their second year.
+
 ## Related Designs
 - Collaborative Learning
 

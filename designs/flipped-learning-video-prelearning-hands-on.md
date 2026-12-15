@@ -42,6 +42,14 @@ The article defines flipped learning as "a pedagogical approach in which the ins
 - [Flipped Learning Cpr Retention No Difference Six Months](../claims/flipped-learning-cpr-retention-no-difference-six-months.md) [+M]
 - [Conventional Learning Better Cpr Immediately After Training](../claims/conventional-learning-better-cpr-immediately-after-training.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch a 15-minute Japanese Red Cross Society CPR video one week before class, replaying it as many times as needed at their own pace.
+2. **In-class hands-on session** (apply skills): [In-Class Activities](../elements/in-class-activities.md). Practice bystander CPR skills through discussion, question answering, and hands-on practice instead of a lecture.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

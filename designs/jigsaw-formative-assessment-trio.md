@@ -43,6 +43,15 @@ Within each Jigsaw cycle the courses deployed three assessment mechanisms. The a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group mental maps** (collaborative synthesis): [Collective Concept Mapping](../elements/collective-concept-mapping.md). Groups co-create a mental map of the cycle's content and present it orally.
+2. **Socrative quiz** (comprehension check): [Quizzes](../elements/quizzes.md). Each student individually completes a 20-minute Socrative multiple-choice quiz on the content.
+3. **Self/peer evaluation** (group diagnostics): [Self-Assessment](../elements/self-assessment.md). Students complete a twelve-criterion, four-point Likert form rating their own and peers' engagement, accountability, and group functioning.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

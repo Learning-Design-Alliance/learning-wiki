@@ -43,6 +43,13 @@ A deployable classroom intervention: nine short, instructor-led AI demonstration
 ### Claims
 - [Ai Demonstrations Split On Course Utility](../claims/ai-demonstrations-split-on-course-utility.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline tool literacy** (Orient): [Demonstration](../elements/demonstration.md). Builds foundational familiarity with AI tools through short instructor-led demonstrations.
+2. **Pedagogical framing** (Frame): [Demonstration](../elements/demonstration.md). Demonstrates metacognitive framing and a Socratic tutor system prompt to shape how students view AI's role in learning.
+3. **Strategic delegation** (Model): [Demonstration](../elements/demonstration.md). Models delegating low-risk programming tasks for the truss design project in weekly in-class demos.
+4. **LLM benchmarking** (Evaluate): [Demonstration](../elements/demonstration.md). Demonstrates benchmarking LLMs so students learn to evaluate and compare model outputs.
+
 ## Related Designs
 - 
 

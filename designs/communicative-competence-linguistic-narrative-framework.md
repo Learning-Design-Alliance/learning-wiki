@@ -41,6 +41,11 @@ In this study, communicative competence is a construct that "encompasses both li
 - [Effects of linguistic comprehension instruction differ by outcome domain: small for vocabulary and grammar, moderate for narrative and listening comprehension](../claims/differential-language-outcomes-small-vocabulary-grammar-moderate-narrative-listening.md) [+W]
 - [PBL and hybrid PBL improve EFL speaking proficiency, including fluency, grammar, vocabulary, and pronunciation](../claims/pbl-improves-efl-speaking-proficiency.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline language proficiency test** (assess baseline): [Assess performance](../elements/assess-performance.md). Measures students' entry-level Italian linguistic competence in vocabulary, syntax, and fluency.
+2. **Narrative Competence Task** (assess narrative): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has students structure and convey stories after the intervention to evaluate narrative competence.
+
 ## Related Designs
 - 
 

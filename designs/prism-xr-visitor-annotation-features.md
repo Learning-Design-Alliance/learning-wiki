@@ -42,6 +42,15 @@ The annotation system comprises a Visitor Annotation View (curator preset label 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Arrive at guestbook** (orient): [Peer Interaction](../elements/peer-interaction.md). Encounters the virtual guestbook at the entrance as a first point of visitor-to-visitor dialogue.
+2. **Trigger annotation view** (access): no wiki element named. Interacts with an artwork or a laptop on a display case to bring up the annotation interface.
+3. **Read curator label and comments** (orient): [Provide guidance](../elements/provide-guidance.md). Sees the curator's preset label and can expand prior visitors' comments on the artwork.
+4. **Compose own comment** (contribute): [Submission](../elements/submission.md). Enters a personal critique or commentary on the artwork using the virtual keyboard.
+5. **Feed later visitors** (dialogue): [Peer Interaction](../elements/peer-interaction.md). Has the new comment become available to subsequent visitors, sustaining the visitor-to-visitor dialogue.
+6. **View consolidated annotations** (consolidate): [Public Display](../elements/public-display.md). Sees all annotations for an artwork gathered together in the Annotation Summary View.
+
 ## Related Designs
 - 
 

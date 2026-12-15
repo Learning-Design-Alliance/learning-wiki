@@ -39,6 +39,11 @@ The article proposes that the methods and techniques used in learning-teaching e
 ### Claims
 - [Jigsaw Ii Animations Improve Epistemological Beliefs](../claims/jigsaw-ii-animations-improve-epistemological-beliefs.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Jigsaw II group work** (peer teaching): no wiki element named. Students learn and teach material in jigsaw groups, so knowledge comes from peers and sources beyond the teacher or the book.
+2. **Animations** (visual support): [Visual Imagery](../elements/visual-imagery.md). Animations support the lessons so students see that knowledge comes from many sources and that its correctness is testable.
+
 ## Related Designs
 - 
 

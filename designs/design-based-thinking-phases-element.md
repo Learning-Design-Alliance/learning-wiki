@@ -42,6 +42,14 @@ The article interprets design-based thinking as an "iterative, problem-solving p
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The design's sequence runs the iterative design cycle's phases — problem scoping with criteria and constraints, solution formulation, building and testing (conceptual) prototypes, communication with feedback, and optimization — adapted to undergraduate engineering physics where resource constraints replace physical artifacts with conceptual models
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem scoping** (frame problem): [Problem Scenario](../elements/problem-scenario.md). Identify stakeholders, criteria, constraints, assumptions and trade-offs.
+2. **Solution formulation** (generate solutions): no wiki element named. Brainstorm solutions and identify materials and metrics.
+3. **Solution production** (build & test): [Solution Development](../elements/solution-development.md). Propose and test conceptual models rather than physical prototypes.
+4. **Communication & documentation** (share designs): no wiki element named. Share designs, compare results, and incorporate feedback.
+5. **Optimization** (refine & retest): [Model Revision](../elements/model-revision.md). Refine and retest the design.
+
 ## Related Designs
 
 - [Creative Computational Problem Solving (CCPS) model: five interactive phases structuring computational thinking development through creative problem solving with programming and robotics](ccps-model-five-phases.md)

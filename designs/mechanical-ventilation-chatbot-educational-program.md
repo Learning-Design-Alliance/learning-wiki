@@ -45,6 +45,14 @@ A chatbot educational program built with the LandBot online tool to support self
 - [Chatbot Sdl Raises Education Satisfaction](../claims/chatbot-sdl-raises-education-satisfaction.md) [+M]
 - [Chatbot Sdl No Knowledge Difference](../claims/chatbot-sdl-no-knowledge-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-learning video** (baseline): no wiki element named. Watches the instructor-delivered 26-minute pre-learning video to establish a common baseline before the SDL phase.
+2. **Core content** (instruct): [Provide guidance](../elements/provide-guidance.md). Receives specialized knowledge on mechanical ventilation nursing and ventilator settings and modes, supported by photos and videos.
+3. **Chatbot conversation** (engage): no wiki element named. Converses with the chatbot by text or voice and receives encouragement.
+4. **Quizzes with feedback** (practice): [Practice Testing](../elements/practice-testing.md). Answers chatbot quizzes and receives feedback.
+5. **Alarm case scenarios** (apply): [Case-Based Learning](../elements/case-based-learning.md). Works through case-based alarm scenarios after covering ventilator settings and modes.
+
 ## Related Designs
 - 
 

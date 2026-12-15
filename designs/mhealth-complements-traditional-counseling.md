@@ -39,6 +39,15 @@ The article argues that mHealth applications should extend rather than substitut
 ### Claims
 - [Gad7 Clinically Meaningful Treatment Decline](../claims/gad7-clinically-meaningful-treatment-decline.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Telehealth counseling** (support): no wiki element named. Students reach mental health professionals through the integrated telehealth platform.
+2. **Self-management tools** (practice): no wiki element named. Students use the app for sustained stress, anxiety, and depression self-management alongside professional care.
+3. **Daily-life application** (transfer): [Application](../elements/application.md). Students apply the skills learned in therapy to daily life.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 - 
 

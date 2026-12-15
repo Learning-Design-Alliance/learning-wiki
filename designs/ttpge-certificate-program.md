@@ -46,6 +46,14 @@ A 40-hour certificate program for teachers covering “basic pedagogical formati
 - [Teachers rated all five evaluated aspects of the TTPGE positively, with theme means between 5.60 and 5.82 on a 6-point scale](../claims/ttpge-positive-ratings-all-themes.md) [+W]
 - [Teachers rated the instructors' field-related and pedagogical qualifications very positively (M = 5.72 and M = 5.82)](../claims/ttpge-instructor-qualifications-positive.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-testing** (diagnose readiness): [Assess performance](../elements/assess-performance.md). Participants are pre-tested at each practice so the instructors can analyze their readiness and needs.
+2. **Gifted students** (build knowledge): no wiki element named. Teachers take the first content stage on gifted students, learning to identify gifted children and their characteristics and needs.
+3. **Creative thinking** (train skills): no wiki element named. Teachers receive training in creative thinking for gifted and talented students in the second stage.
+4. **Critical thinking** (train skills): no wiki element named. Teachers receive training in critical thinking for gifted and talented students in the third stage.
+5. **Curriculum integration** (apply to practice): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Teachers integrate the thinking-skills training into their own curriculum, preparing enriched and differentiated lesson plans.
+
 ## Related Designs
 
 - [Two-workshop, 40-hour critical thinking faculty development intervention](ct-two-workshop-faculty-development-intervention.md)

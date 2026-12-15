@@ -43,6 +43,19 @@ A lesson-level pattern in which the discovery learning cycle of "stimulation, pr
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the lesson as a discovery inquiry cycle — stimulation, problem statement, data collection, data processing, verification, generalization — adapted to pre/while/post listening phases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stimulation** (Hook): no wiki element named. Observes a stimulus that sparks curiosity about the listening topic in the pre-listening phase.
+2. **Problem statement** (Question): [Question Formulation](../elements/question-formulation.md). Asks questions to state the problem raised by the stimulus.
+3. **Data collection** (Gather): [Investigate](../elements/investigate.md). Collects information by listening to the text during the while-listening phase.
+4. **Data processing** (Associate): [Data Analysis](../elements/data-analysis.md). Associates and processes the information gathered from listening.
+5. **Verification** (Check): no wiki element named. Tests whether the answers and conclusions drawn from the listening hold against the evidence.
+6. **Generalization** (Conclude): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Communicates generalizations drawn from the listening in the post-listening phase.
+7. **Assessment** (Assess): [Assess performance](../elements/assess-performance.md). Is assessed on listening comprehension after the core activities.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

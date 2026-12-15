@@ -45,6 +45,12 @@ A lab activity in which students measure the launch speed of a ball from a sprin
 - Reaction Time Systematic Offset In Stopwatch Timing [+M]
 - [Students overwhelmingly expect the stopwatch method to be more accurate, but the low-tech height method is actually the best of the three techniques](../claims/students-misjudge-height-method-accuracy.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Three-method measurement** (measure): [Experimentation](../elements/experimentation.md). Measure the launch speed of a ball from the spring-loaded launcher three ways: stopwatch time-of-flight, maximum height read by eye against a mounted two-meter stick, and 250-frames-per-second camera timing.
+2. **Record and compute** (analyze): [Data Analysis](../elements/data-analysis.md). Each student records ten heights and ten times, then computes averages and launch speeds from the raw readings.
+3. **Compare techniques** (compare): no wiki element named. Judge which of the three measurement techniques is actually most accurate, distinguishing random from systematic uncertainty against students' expectation that the stopwatch is best.
+
 ## Related Designs
 
 - [Box-into-cart momentum lab requiring 2D vector analysis with only stopwatch, ruler, and balance](box-into-cart-2d-momentum-lab.md)

@@ -308,7 +308,10 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   and a quotation taken from that text is not the article's.
 - **Every new design is linked to the patterns it uses, both ways** (`scripts/link_design_patterns.py --new` in every
   batch, after settling; 2026-12-15). One model proposes from the design's nearest patterns, a second confirms, and only
-  a link both agree on is written to the design's `## Patterns Used` and the pattern's `## Examples`. A pattern mined
+  a link both agree on is written to the design's `## Patterns Used` and the pattern's `## Examples`. Each new design
+  also gets a `## Sequence` of phases, each quoted from the page and naming the element it uses where two models agree,
+  and `## Principles Applied` where the page says so (`scripts/sequence_designs.py --new`). Audited 2026-12-15: element
+  links 98/100 correct, pattern links 86/100 (`eval/design-links-audit/`). A pattern mined
   from designs (`mine_patterns.py`, `write_mined_patterns.py`) names a wiki element per phase under `## Phases and
   elements`, never a Lazuli pack.
 - **Claims about a learner characteristic link into its `learner-variables/` page and back**

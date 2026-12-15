@@ -45,6 +45,14 @@ A 5-day train-the-trainer curriculum ("a 5-d training focused on creating cultur
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): The 5-day training (plus 2-day booster) equips school equity leadership teams as a first tier of trainers who then deliver the same culturally inclusive practices content to their school's teachers over the following year, with quarterly research-team check-ins supporting fidelity
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cultural foundations** (conceptualize): [Conceptual lenses for examining cultural perspectives](../elements/conceptual-cultural-lenses.md). Covers the culture cycle, independent and interdependent models of self, interpretive power, and cultural mismatch.
+2. **Inclusive practices** (instruct): no wiki element named. Teaches how culturally inclusive practices embed across planning, feedback, assessment, and engagement.
+3. **Flagship planning and resistance** (prepare): no wiki element named. Has each equity leadership team plan a flagship inclusive practice and prepare for resistance.
+4. **Cascade teaching** (peer-teach): [Peer Teaching](../elements/peer-teaching.md). ELTs deliver the same content to their colleagues in staff meetings and professional development sessions over the school year.
+5. **Quarterly check-ins** (support): no wiki element named. Research-team check-ins support fidelity of the year-long cascade.
+
 ## Related Designs
 - 
 

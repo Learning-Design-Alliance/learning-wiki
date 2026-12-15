@@ -43,6 +43,13 @@ The Smart Class teaching module is a blended learning module mixing traditional 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning pre-class preview and after-class review to online autonomous study on the Chaoxin platform while reserving in-class time for interactive teaching in the rehabilitation medical English course
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preview** (prepare): no wiki element named. Complete the pre-class preview as online autonomous study on the Chaoxin platform.
+2. **Interactive in-class teaching** (engage): [In-Class Activities](../elements/in-class-activities.md). Take part in interactive teaching of the rehabilitation medical English course during class.
+3. **After-class review** (consolidate): [Review](../elements/review.md). Carry out the after-class review through online autonomous study on the platform.
+4. **Data-informed personalization** (adapt): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Receive personalized learning plans as teachers analyze platform feedback and adapt to individual differences.
+
 ## Related Designs
 - 
 

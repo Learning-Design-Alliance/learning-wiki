@@ -40,6 +40,13 @@ A lesson-level reusable sequence from the article's mechanics summary: 'We summa
 ### Claims
 - [Haskell Programming Deepens Physics Understanding](../claims/haskell-programming-deepens-physics-understanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose state type** (classify): no wiki element named. Chooses a type for the state space of the physical situation.
+2. **Describe state change** (apply laws): [Application of Knowledge](../elements/application-of-knowledge.md). Describes how the state changes in time through Newton's laws.
+3. **Give initial state** (initialize): no wiki element named. Gives an initial state for the situation.
+4. **Make graphs or animations** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Makes graphs or animations of the analyzed situation.
+
 ## Related Designs
 - 
 

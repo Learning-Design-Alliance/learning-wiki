@@ -44,6 +44,12 @@ The article describes the spiral curriculum as an integrated design "designed to
 ## Patterns Used
 - [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): structuring the medical program as horizontally integrated, theme-based units (e.g., body-system blocks) that weave basic-science disciplines together and vertically revisit clinical themes at increasing depth across training
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated theme block** (weave disciplines): no wiki element named. Studies anatomy, physiology, and biochemistry woven together in interdisciplinary, theme-based body-system blocks.
+2. **Basic–clinical parallel** (link levels): [Integration](../elements/integration.md). Learns basic and clinical sciences in parallel throughout training rather than in separate silos, exemplified by problem-based learning.
+3. **Spiral revisit** (deepen themes): [Spiral Curriculum](../elements/spiral-curriculum.md). Revisits clinical themes at different time points across the program with increasing detail and contextualization.
+
 ## Related Designs
 - 
 

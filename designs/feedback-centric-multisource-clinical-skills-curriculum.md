@@ -42,6 +42,22 @@ A restructuring of the clinical skills simulation course that embeds feedback at
 - [Formative Assessment Osce Score Advantage](../claims/formative-assessment-osce-score-advantage.md) [+M]
 - [Positive Student Satisfaction Formative Assessment Course](../claims/positive-student-satisfaction-formative-assessment-course.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences the clinical skills course through the pattern's phases—online self-study and quizzes (Learn), filmed expert demonstrations (See), simulation practice with centralised video feedback (Practice), and OSCE performance assessment (Prove)—to build basic clinical skills before clinical practice
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online self-study** (prepare): no wiki element named. Students study course wares and videos online instead of attending large-class lectures.
+2. **Quizzes** (check): [Quizzes](../elements/quizzes.md). Students take online quizzes on the self-studied content.
+3. **Filmed demonstrations** (model): [Demonstration](../elements/demonstration.md). Students watch filmed demonstrations of the clinical skills.
+4. **Simulated skills practice** (practise): [Simulation](../elements/simulation.md). Students practise basic clinical skills in the simulation course.
+5. **Centralised video feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Students receive centralised video feedback on their filmed performances.
+6. **Reports & video assignments** (submit): no wiki element named. Students submit reports and video assignments for instructor assessment.
+7. **Instructor feedback release** (refine): [Feedback](../elements/feedback.md). Instructors assess the submissions and release feedback after one week.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

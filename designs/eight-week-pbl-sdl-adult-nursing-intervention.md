@@ -39,6 +39,15 @@ A quasi-experimental intervention at Semyung University (April–June 2019) assi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline): [Assess performance](../elements/assess-performance.md). Complete the validated five-point Likert instruments on motivation, SDLA, self-efficacy, confidence, satisfaction, and academic performance before the intervention.
+2. **PBL or SDL weeks** (learn): [Problem-Based Learning](../elements/problem-based-learning.md). Spend eight weeks in their assigned PBL or SDL class studying adult health nursing.
+3. **Post-test and final** (assess): [Summative Assessment](../elements/summative-assessment.md). Retake the six outcome instruments and sit the 30-question respiratory-system knowledge final exam scored 0 to 30.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - [Pbl Greater Learning Motivation Gains Than Sdl Nursing](../claims/pbl-greater-learning-motivation-gains-than-sdl-nursing.md)
 - [Pbl Higher Final Knowledge Test Than Sdl](../claims/pbl-higher-final-knowledge-test-than-sdl.md)

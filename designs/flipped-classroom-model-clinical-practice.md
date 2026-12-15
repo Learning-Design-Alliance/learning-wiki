@@ -41,6 +41,12 @@ The flipped classroom is a blended learning approach that "reverse[s] traditiona
 - [Flipped Classroom Higher Theoretical Scores Clinical Practice](../claims/flipped-classroom-higher-theoretical-scores-clinical-practice.md) [+W]
 - [Flipped Classroom Higher Skill Scores Clinical Practice](../claims/flipped-classroom-higher-skill-scores-clinical-practice.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students watch teaching videos or micro-lectures (often via WeChat) to prepare key concepts before class.
+2. **In-class interaction** (apply): [In-Class Activities](../elements/in-class-activities.md). Students engage in interactive Q&A, case discussion, and teaching rounds with teachers as observers and guides.
+3. **Post-class consolidation** (consolidate): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Students complete a post-class summary and review of the material.
+
 ## Related Designs
 
 - [In-class flipped classroom model for nursing practice teaching](in-class-flipped-classroom-model.md)

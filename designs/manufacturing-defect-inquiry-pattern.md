@@ -39,6 +39,17 @@ After a class creates roughly 30 panels, substantial variation in output becomes
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build panels** (fabricate): no wiki element named. Students fabricate a class set of panels whose natural variation in output becomes visible.
+2. **Compute output statistics** (quantify): [Data Analysis](../elements/data-analysis.md). Students compute statistics for panel voltage, current, and power to characterize the variation.
+3. **Diagnose defects** (diagnose): [Comparing Cases](../elements/comparing-cases.md). Students compare expected and outlier panels to diagnose defects such as bridged tabbing wire.
+4. **Power a fan in series** (apply): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Run as open inquiry, students wire panels in series to power a 12 V fan, integrating closed conducting paths and Kirchhoff's voltage loop rule.
+5. **Reflect on mistakes** (reflect): no wiki element named. In a reflection discussion, instructors frame student mistakes as interesting and valuable for learning.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

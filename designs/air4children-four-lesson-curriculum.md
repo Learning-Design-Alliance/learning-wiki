@@ -42,6 +42,13 @@ A curriculum of four lessons of one and a half hours (L01-L04) reduced from an o
 ### Claims
 - [Pilot Ai Robotics Workshop Mexican Town Feasible](../claims/pilot-ai-robotics-workshop-mexican-town-feasible.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lesson 1 — senses & circuits** (Introduce): no wiki element named. Children meet human senses and how AI identifies cats and dogs by working with protoboards and simple electric circuits.
+2. **Lesson 2 — tangram & mini code** (Explore): [In-Class Activities](../elements/in-class-activities.md). Children work a tangram activity on how AI recognizes animals or humans and get a mini code introduction.
+3. **Lesson 3 — bingo, algorithms & sensors** (Apply): no wiki element named. Children play key-term bingo, write an algorithm for cooking quesadillas, and try sensor action/reaction activities.
+4. **Lesson 4 — robot programming close** (Culminate): [Application](../elements/application.md). Children program teammates in a garden activity, see real-life AI applications, and program team robots with a logo design.
+
 ## Related Designs
 - 
 

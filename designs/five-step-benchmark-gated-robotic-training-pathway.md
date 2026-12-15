@@ -42,6 +42,17 @@ The article describes a structured, sequential training pathway for surgical tra
 - [St Trainees Complete 16 Versius Tasks Median 4 5 Days](../claims/st-trainees-complete-16-versius-tasks-median-4-5-days.md) [+M]
 - [43 Live Console Operations No Adverse Events](../claims/43-live-console-operations-no-adverse-events.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing novice robotic trainees through online didactics, first-assist observation, benchmark-tracked simulator practice, a basic skills assessment, and then supervised live operating with periodic competence-gated progression
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online didactic modules** (build foundations): no wiki element named. Trainees new to the robotic console complete online didactic modules first.
+2. **First-assist course** (role preparation): no wiki element named. Trainees take the robotic platform's first-assist course before console training.
+3. **Versius Trainer simulation** (simulated practice): [Simulation](../elements/simulation.md). Trainees work through performance-tracked virtual simulation exercises on the Versius Trainer.
+4. **Basic skills assessment** (assess mastery): [Assess performance](../elements/assess-performance.md). Trainees pass a basic surgical skills assessment, progressing only on meeting the objective benchmark.
+5. **Supervised live operating** (supervised practice): [Guided Practice](../elements/guided-practice.md). Trainees operate in live lists under approved consultants, with procedures deconstructed into modular steps and cases segmented by competence.
+
 ## Related Designs
 
 - [Intuitive Surgical certification pathway for adopting RATS surgeons](intuitive-surgical-certification-pathway-rats.md)

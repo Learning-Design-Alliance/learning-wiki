@@ -40,6 +40,11 @@ Virtual actualization is the authors' proposed concept for VET, in which e-learn
 ### Claims
 - [E Learning Limited To Theory And Digital Practical](../claims/e-learning-limited-to-theory-and-digital-practical.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual e-learning** (build theory): [Demonstration](../elements/demonstration.md). Students acquire theoretical learning outcomes through e-learning with video tutorials.
+2. **Actualization** (perform): [Whole-task performance](../elements/whole-task-performance.md). Students actualize their virtual learning outcomes into concrete projects.
+
 ## Related Designs
 
 - [The AI-IVE-PBL model integrates an AI-enabled immersive virtual environment with project-based learning across four dimensions](ai-ive-pbl-model-four-dimensions.md)

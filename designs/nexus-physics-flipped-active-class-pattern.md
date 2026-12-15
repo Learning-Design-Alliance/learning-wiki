@@ -39,6 +39,16 @@ In the small NEXUS/Physics test classes, "students did preparatory work on their
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class reading** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Read the WikiBook and do preparatory work on their own time before class.
+2. **Summary & question** (respond): [Question Formulation](../elements/question-formulation.md). Write a summary of the preparatory reading and ask a question before class.
+3. **In-class active learning** (apply): [In-Class Activities](../elements/in-class-activities.md). Spend a significant fraction of class time on discussion, clicker questions, problem solving, and some lecture.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

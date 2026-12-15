@@ -39,6 +39,13 @@ A low-cost take-home training apparatus built from a plexiglass Alphatron Surgic
 ### Claims
 - [Sufficient Exvivo Practice Improves Bowel Measurement Accuracy](../claims/sufficient-exvivo-practice-improves-bowel-measurement-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Marked-rope practice** (Drill): no wiki element named. Practice estimating bowel length on a rope marked every 5 cm in the take-home box trainer.
+2. **Coarser markings** (Fading): [Fading](../elements/fading.md). Progress to ropes with sparser marks, then 10 cm and then 50 cm, as support is reduced.
+3. **Unmarked-rope exercise** (Transfer): [Practice](../elements/practice.md). Estimate length on an unmarked rope without visual aids.
+4. **Tape-measure validation** (Feedback): [Provide Feedback](../elements/provide-feedback.md). Check the estimate against a tape measure to validate accuracy.
+
 ## Related Designs
 - 
 

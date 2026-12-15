@@ -40,6 +40,17 @@ The intervention consisted of ten weekly classroom tasks built around the Gather
 ### Claims
 - [Wm Strategies Improve Efl Vocabulary Retention](../claims/wm-strategies-improve-efl-vocabulary-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reduce memory load** (Simplify input): no wiki element named. Learners work with scrambled stories so working memory is not overloaded during the weekly task.
+2. **Color-code structure** (Mark language): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners use color-coding to distinguish verbs and nouns in the lesson material.
+3. **Build word posters** (Display vocabulary): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners make word posters to make target vocabulary visible and reusable.
+4. **Quiz with platforms** (Retrieve actively): [Quizzes](../elements/quizzes.md). Learners answer Socrative and Kahoot quizzes to practice retrieving vocabulary and past-tense forms.
+5. **Cluster ideas** (Organize content): [Graphic Organizers](../elements/graphic-organizers.md). Learners cluster material using graphic organizers to structure new language.
+6. **Complete KWL charts** (Activate knowledge): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Learners fill in KWL charts to connect what they know, want to know, and learned.
+7. **Phonological-loop listening** (Automate sound): no wiki element named. Learners complete four listening-based tasks rehearsing the phonological loop.
+8. **Check success criteria** (Judge work): no wiki element named. Learners check their performance against the printed success criteria for each task.
+
 ## Related Designs
 - 
 

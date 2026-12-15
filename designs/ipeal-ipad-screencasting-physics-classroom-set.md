@@ -41,6 +41,13 @@ The iPad Enhanced Active Learning (iPEAL) project supplied five high-school phys
 - [Screencasts Increase Student Agency Physics](../claims/screencasts-increase-student-agency-physics.md) [+M]
 - [Students Share More Digital Than Analogue Assignments](../claims/students-share-more-digital-than-analogue-assignments.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Solve and record** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Create a screencast of a textbook physics problem solution, recording think-aloud audio alongside stylus work on the iPad screen.
+2. **Share screencasts** (explain): no wiki element named. Make the recorded problem-solving screencasts available so other students can view peers' explanations.
+3. **Digital lab report** (document): no wiki element named. Produce a digital lab report that embeds videos such as the car-and-coffee-cup inertia video.
+4. **Blend with traditional work** (supplement): no wiki element named. Use the iPad screencasting and lab-report tools alongside the course's existing traditional physics assignments.
+
 ## Related Designs
 - 
 

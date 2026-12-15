@@ -41,6 +41,11 @@ The SalsaJ platform is complemented by remote observing tools in radio and optic
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquire own data** (acquire data): [Digital Tools](../elements/digital-tools.md). Pupils acquire their own images or spectra in the classroom through a web interface, using remote radio/optical observing tools, the Faulkes Telescopes, or webcam-based local acquisition.
+2. **Photometric analysis** (analyze data): [Data Analysis](../elements/data-analysis.md). Students analyze ground-based transit datasets with Agent Exoplanet web-based photometry, measuring changes in star brightness.
+
 ## Related Designs
 
 - [PIRATE robotic telescope facility for distance-teaching practical astronomy](pirate-remote-telescope-facility.md)

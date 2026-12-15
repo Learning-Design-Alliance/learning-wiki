@@ -44,6 +44,13 @@ A ten-module elective course delivered to the experimental group during the form
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): The ten-module course moves from taught research foundations (methodology, qualitative/quantitative methods, writing, citation, SPSS/NVivo/Atlas.ti) through applying them in students' own mini-research tasks (e.g., designing a questionnaire and surveying educators) to producing and defending an authentic mini-research project in module 10
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study research foundations** (teach): no wiki element named. Work through ten modules covering methodology, qualitative and quantitative methods, data interpretation, academic writing, and citation.
+2. **Learn digital research tools** (equip): no wiki element named. Get introduced to analysis software used in the discipline's research workflow.
+3. **Conduct mini-research tasks** (apply): [Research](../elements/research.md). Conduct their own mini-research projects, such as designing a questionnaire and surveying educators.
+4. **Produce and defend project** (demonstrate): no wiki element named. Culminate the course by developing a mini-research project and defending it.
+
 ## Related Designs
 - 
 

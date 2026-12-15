@@ -42,6 +42,12 @@ The article concludes that preschool children's motor competence improves more w
 - [Specialist Pe Program Outperformed Regular Pe Mabc2](../claims/specialist-pe-program-outperformed-regular-pe-mabc2.md) [+M]
 - [Brief Pe Intervention Improved Mabc2 Preschoolers](../claims/brief-pe-intervention-improved-mabc2-preschoolers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Specialist-led planned PE** (Instruct): [Physical Education](../elements/physical-education.md). Replaces regular PE classes with a specific, planned program of motor activities delivered by a PE specialist.
+2. **Structured motor practice** (Practice): [Provide Feedback](../elements/provide-feedback.md). Gives children adequate practice time with feedback on motor skills within a program of clear objectives.
+3. **Motor competence assessment** (Assess): no wiki element named. Measures improvement in preschoolers' motor competence on manual dexterity, aiming and catching, and balance.
+
 ## Related Designs
 - 
 

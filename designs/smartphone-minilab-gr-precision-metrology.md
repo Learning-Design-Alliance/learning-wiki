@@ -43,6 +43,14 @@ The principle holds that everyday mobile devices, when treated as calibrated opt
 - Bhv Four Probe Mass Triangulation Consistent [+M]
 - Bhv Photon Ring Lyapunov Consistent [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calibrate** (prepare instrument): no wiki element named. Turn the smartphone into a calibrated optical instrument by deriving an angular scale from a meter stick at a fixed distance.
+2. **Frame statistically** (structure the inquiry): [Hypothesis Testing](../elements/hypothesis-testing.md). Work within a structured statistical framework of hypothesis testing and coordinate metrology.
+3. **Investigate** (measure with the device): [Experimentation](../elements/experimentation.md). Use the daily-carried smartphone to investigate the extreme gravity of a black hole.
+4. **Validate** (verify empirically): [Data Analysis](../elements/data-analysis.md). Move beyond qualitative visualization and analytical derivations into empirical verification and statistical validation of the simulation.
+5. **Anchor** (connect to research): no wiki element named. Anchor theoretical GR concepts to current research practice.
+
 ## Related Designs
 - [Bhv Hierarchical Modular Lab Design](bhv-hierarchical-modular-lab-design.md)
 

@@ -44,6 +44,18 @@ A supplementary push-in classroom intervention for first-grade English Learners 
 ### Claims
 - [Vocab Added Larger Target Vocabulary Gains](../claims/vocab-added-larger-target-vocabulary-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly read-aloud** (grounding): no wiki element named. Hear the week's expository passage read aloud as the shared source of target words.
+2. **Word introduction** (introduce): [Direct instruction](../elements/direct-instruction.md). Introduce Tier II words with synonyms, antonyms, pictures, examples and non-examples, and definitional sentences.
+3. **Phonological awareness and decoding** (build foundations): no wiki element named. Combine vocabulary work with phonological awareness and decoding practice.
+4. **Variant strategy work** (apply): [Practice](../elements/practice.md). Practice variant-specific word strategies — semantic feature analysis or morphological word formation — through activities such as a cubes game.
+5. **Spaced revisits** (review): [Spaced Repetition](../elements/spaced-repetition.md). Revisit the taught words across the eight weeks.
+6. **Vocabulary test** (assess): [Assess performance](../elements/assess-performance.md). Take an experimental true/false sentence test of the taught words.
+
+## Principles Applied
+- [Explicit Instruction: Vocabulary](../principles/explicit-instruction-vocabulary.md)
+
 ## Related Designs
 - 
 

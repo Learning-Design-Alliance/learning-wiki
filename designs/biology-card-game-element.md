@@ -41,6 +41,13 @@ A card game in which student-players "form and justify combinations that demonst
 - [Card Game Higher Gain Than Traditional](../claims/card-game-higher-gain-than-traditional.md) [+M]
 - [Card Game Very Satisfactory Ratings](../claims/card-game-very-satisfactory-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group play** (engage): no wiki element named. Play the biology card game in small groups during break times.
+2. **Form combinations** (connect terms): [Learning Mechanic](../elements/learning-mechanic.md). Form combinations of term cards that demonstrate a clear conceptual relationship.
+3. **Justify combinations** (argue): [Justification & Argumentation](../elements/justification-argumentation.md). Justify each card combination as showing a conceptual relationship between the terms.
+4. **Submit evidence** (document): no wiki element named. Submit score sheets and pictures or videos as records of play.
+
 ## Related Designs
 - 
 

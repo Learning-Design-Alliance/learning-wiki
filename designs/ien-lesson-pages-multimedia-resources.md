@@ -39,6 +39,14 @@ Lesson pages on the iEN portal package several asynchronous learning resources f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experiment clips** (demonstrate): no wiki element named. Watch clips that explain the lesson's experiments.
+2. **Avatar explanation** (explain): [Direct instruction](../elements/direct-instruction.md). Watch an avatar video that explains the lesson.
+3. **Asynchronous teaching clips** (teach): no wiki element named. Watch video clips that provide asynchronous teaching of the lesson.
+4. **Knowledge-map summary clip** (summarize): [Concept Map](../elements/concept-map.md). Watch a clip that summarizes the lesson in a knowledge map.
+5. **E-book reading** (read): [Assigned Readings](../elements/assigned-readings.md). Read the lesson's e-book accompanying the textbook unit.
+
 ## Related Designs
 
 - [Swiss QT literary intervention package: nine mini-lessons, four literary-fiction books, literacy journals, and small-group discussions](swiss-qt-literary-intervention-package.md)

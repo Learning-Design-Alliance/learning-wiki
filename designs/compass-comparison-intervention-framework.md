@@ -43,6 +43,13 @@ COMPASS (comparison processes in students' self-concept formation) is an interve
 - [Compass Increases Dimensional Comparison Belief](../claims/compass-increases-dimensional-comparison-belief.md) [+M]
 - [Compass Increases Temporal Comparison Belief](../claims/compass-increases-temporal-comparison-belief.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Psychoeducation lecture** (teach concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Educates students about dimensional and temporal comparisons and the beliefs moderating them.
+2. **Class discussion** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Engages students in active discussion of the comparison processes and their beliefs.
+3. **Group exercises** (practice): [Guided Practice](../elements/guided-practice.md). Lets students apply the comparison concepts through group exercises.
+4. **Mnemonic posters** (aid memory): [Visual Imagery](../elements/visual-imagery.md). Uses mnemonic posters to keep the key comparison ideas memorable.
+
 ## Related Designs
 - 
 

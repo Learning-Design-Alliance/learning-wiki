@@ -43,6 +43,15 @@ A dual language version of the Story Champs narrative intervention in which 12 S
 - [Dual Language Narrative Intervention Improved English Retells](../claims/dual-language-narrative-intervention-improved-english-retells.md) [+M]
 - [English Vocabulary Large Effect Spanish Small](../claims/english-vocabulary-large-effect-spanish-small.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): Each 20-minute small-group lesson runs the cycle of pre-teaching the target vocabulary, telling/reading the story with supports, and having children retell it using story-grammar cues, with vocabulary embedded across the phases
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spanish story lessons** (teach): [Vocabulary assistance embedded directly in the text](../elements/vocabulary-assistance-in-text.md). Targets storytelling and vocabulary in 20-minute small groups using Spanish stories with embedded target words.
+2. **English story lessons** (transfer): [Vocabulary assistance embedded directly in the text](../elements/vocabulary-assistance-in-text.md). Retells comparable English stories built with equivalent linguistic features and vocabulary targets to maximize cross-linguistic transfer.
+3. **Distributed word encounters** (reinforce): [Spaced Repetition](../elements/spaced-repetition.md). Re-encounters each of the 12 target words across four lessons, two per language.
+
 ## Related Designs
 - 
 

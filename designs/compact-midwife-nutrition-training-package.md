@@ -47,6 +47,15 @@ A half-day (3.5 hours) training package developed from an integrative-review sco
 - [Compact Training Improves Midwife Confidence](../claims/compact-training-improves-midwife-confidence.md) [+M]
 - [High Satisfaction Compact Training](../claims/high-satisfaction-compact-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Participants work through a reading list emailed to them before the session.
+2. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Midwives discuss pregnancy nutrition, physical activity and weight management in their small group.
+3. **Short lectures** (instruct): no wiki element named. The dietitian delivers short lectures on nutritional requirements and activity recommendations.
+4. **Food models** (illustrate): [Concrete Modeling](../elements/concrete-modeling.md). Tangible food models make maternal nutritional requirements concrete.
+5. **Worksheets** (apply): no wiki element named. Participants complete worksheets applying the nutrition and activity guidance.
+6. **Filmed MI scripts** (demonstrate): [Demonstration](../elements/demonstration.md). Participants watch filmed conversational scripts that model raising the sensitive issue of weight.
+
 ## Related Designs
 - 
 

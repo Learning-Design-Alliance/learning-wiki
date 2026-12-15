@@ -42,6 +42,11 @@ The article concludes that in designing surgical training, team building and saf
 - [Mp Improves Surgical Performance Majority](../claims/mp-improves-surgical-performance-majority.md) [+M]
 - [Longitudinal Mixed Method Mp Evaluation](../strategies/longitudinal-mixed-method-mp-evaluation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mental practice** (rehearse): no wiki element named. Surgical trainees mentally rehearse procedures as an economical, sustainable alternative to technology-based simulation.
+2. **Shared mental rehearsal** (share envisioning): [Epistemic Games: Shared-Understanding Moves](../elements/epistemic-games-shared-understanding-moves.md). Teams share the practical envisioning derived through MP to build shared mental models and improve collective performance.
+
 ## Related Designs
 - 
 

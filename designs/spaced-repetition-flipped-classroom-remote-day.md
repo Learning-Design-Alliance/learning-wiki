@@ -44,6 +44,17 @@ The department's remote curriculum sequences a single topic across a day and int
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing the topic's learning over a day-plus sequence — live teleconference, a several-hour gap, then a chief resident-led question review of the earlier topic before the next day's session — which the authors explicitly frame as spaced repetition
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live faculty teleconference** (presents content): no wiki element named. Faculty present a live teleconference on clinical cases to open the topic.
+2. **Several-hour break** (spaces review): [Spaced Repetition](../elements/spaced-repetition.md). A several-hour gap separates the teleconference from the review, which the authors frame as spaced repetition.
+3. **Chief resident question review** (retrieval practice): no wiki element named. A chief resident leads questions revisiting the earlier topic after the break.
+4. **Independent flipped preparation** (prepares learners): [Flipped Classroom](../elements/flipped-classroom.md). Residents independently work through prerecorded webinars, assigned reading, and review questions before the next teleconference.
+5. **Next-day teleconference** (delivers instruction): no wiki element named. Residents join the next day's faculty-led teleconference that the preparation targeted.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

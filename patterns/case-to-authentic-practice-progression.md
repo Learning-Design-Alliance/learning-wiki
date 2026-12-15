@@ -116,6 +116,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three de novo manuals (tutor, practical activities, participant) supporting the PBL breastfeeding course](../designs/pbl-breastfeeding-three-manuals.md)
 - [A three-stage blended chairside teaching model integrating PBL, CBL, and seminar learning](../designs/pbl-cbl-seminar-blended-chairside-model.md)
 - [Sequencing Virtual Patients and other educational activities according to complexity, aligned with instruction and assessment](../designs/vp-blended-sequencing-alignment-pattern.md)
+- [7E-based clinical probation lesson structure combining case-based exploration, student-designed simulation, weighted evaluation and parallel-medical-record extension](../designs/7e-clinical-probation-lesson-structure.md)
+- [Interactive clinical learning pattern combining e-learning, flipped classroom, group activities, simulation and preceptorship](../designs/interactive-clinical-learning-activities-pattern.md)
+- [A 29-hour inter-professional PBL course pattern for short in-service training, delivered over four consecutive weeks](../designs/pbl-short-in-service-course-pattern.md)
+- [Use role-play, case study, and small groups to develop critical thinking in teacher education](../designs/role-play-case-study-small-groups-critical-thinking.md)
 
 ## Key Sources
 - Antonia Blanie, Cécile Shoaleh, Fabien Marquion and Dan Benhamou. (2022). Comparison of multimodal active learning and single-modality procedural simulation for central venous catheter insertion for incoming residents in anesthesiology: a prospective and randomized study. BMC Medical Education 22:357. https://doi.org/10.1186/s12909-022-03437-0

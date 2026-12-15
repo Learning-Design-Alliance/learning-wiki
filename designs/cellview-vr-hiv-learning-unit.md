@@ -41,6 +41,13 @@ An immersive VR learning environment built on the tool cellVIEW for this study, 
 
 - [In an immersive VR learning environment, visual-only text yields higher recall than audio-visual text (reverse modality effect)](../claims/vr-reverse-modality-effect-recall.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the VRLE** (immerse): no wiki element named. Put on a head-mounted display with roomscale tracking and controllers to enter the immersive virus environment.
+2. **Guided 3D tour** (explore): [Simulation](../elements/simulation.md). Move freely through a guided tour of the HIV cell, with structures becoming visible on approach.
+3. **Explanatory text** (explain): [Provide guidance](../elements/provide-guidance.md). Receive verbal explanatory texts as integrated visual text that rotates with position, or as audio via headset.
+4. **Self-paced finish** (complete): no wiki element named. Work through the roughly 11-minute learning phase at one's own pace, with no replay possible.
+
 ## Related Designs
 
 - [Networked 3D insulin-protein CSCL environment with supporting website](3d-insulin-cscl-environment.md)

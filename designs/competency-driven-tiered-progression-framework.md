@@ -41,6 +41,14 @@ An explanatory framework in which laparoscopic training is organized around a ti
 - [Tiered Laparoscopic Training High Satisfaction Across Cohorts](../claims/tiered-laparoscopic-training-high-satisfaction-across-cohorts.md) [+M]
 - [Post Training Self Assessed Laparoscopic Skill Improvements](../claims/post-training-self-assessed-laparoscopic-skill-improvements.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frontline needs assessment** (diagnose needs): no wiki element named. Gauges frontline needs to anchor the curriculum before the framework is built.
+2. **Competency-based framework construction** (structure competencies): [Competency-Based Learning](../elements/competency-based-learning.md). Builds a competency-based framework tailored to stage-specific development.
+3. **Iterative hands-on training module refinement** (iterative practice): [Practice](../elements/practice.md). Trains learners through hands-on modules refined iteratively.
+4. **High-fidelity simulation integration** (simulated practice): [Simulation](../elements/simulation.md). Integrates high-fidelity simulation into the training sequence.
+5. **Continuous performance evaluation with feedback-driven optimization** (evaluate & optimize): [Formative Assessment](../elements/formative-assessment.md). Continuously evaluates performance and optimizes the training through feedback.
+
 ## Related Designs
 - 
 

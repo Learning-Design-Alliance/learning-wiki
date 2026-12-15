@@ -40,6 +40,13 @@ A low-cost home experiment in which a transparent container with temperature-con
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulate the inversion** (simulate): [Simulation](../elements/simulation.md). Run the temperature-controlled container as an isobaric troposphere and introduce smoke that oscillates under the inversion.
+2. **Track the smoke** (collect data): [Experimentation](../elements/experimentation.md). Record the smoke dynamics with video tracking software and temperature probes.
+3. **Fit the oscillator model** (analyze): [Data Analysis](../elements/data-analysis.md). Fit damping frequency and smoke density to model the motion as a damped harmonic oscillator.
+4. **Compare with the numerical model** (compare): no wiki element named. Check the experimental fits against a numerical simulation of the system.
+
 ## Related Designs
 - 
 

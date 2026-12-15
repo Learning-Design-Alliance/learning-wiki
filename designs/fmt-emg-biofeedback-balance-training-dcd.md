@@ -41,6 +41,12 @@ The FMT program delivered "task-specific training concurrent with electromyograp
 ### Claims
 - [Fmpt Fmt Improve Composite Equilibrium Score Dcd](../claims/fmpt-fmt-improve-composite-equilibrium-score-dcd.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task-specific balance practice** (practice): [Practice](../elements/practice.md). Performs modified Movement Assessment Battery balance items and a 2-leg balance exercise while balance is perturbed.
+2. **EMG bargraph feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Watches visual bargraph signals of rectus femoris and gluteus maximus activity, with a beep capping contractions below 70% MVIC.
+3. **Repeated practice schedule** (drill): [Drill & Practice](../elements/drill-practice.md). Repeats the balance strategies for 10 minutes per session, twice weekly for 12 weeks.
+
 ## Related Designs
 - 
 

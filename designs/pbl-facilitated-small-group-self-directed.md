@@ -44,6 +44,16 @@ The article describes PBL as "a range of pedagogical approaches that encourage s
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): Running algebra instruction as small facilitated groups exploring research problems, with students self-directing inquiry and the teacher fading facilitation over time
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem engagement** (anchor): [Problem-Based Learning](../elements/problem-based-learning.md). Learning is driven by structured exploration of a research problem rather than lectures.
+2. **Facilitated group exploration** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Learners work in small facilitated groups through discussion, problem solving, and peer study.
+3. **Self-directed inquiry** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students take the initiative to inquire and apply what they learn back to the problem.
+4. **Fading facilitation** (release): [Fading](../elements/fading.md). The teacher's interventions diminish so students become responsible for their own learning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

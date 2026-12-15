@@ -47,6 +47,17 @@ The article proposes a hybrid learning design that combines productive failure's
 - [Near Transfer Teacher Expertise Interaction One Model](../claims/near-transfer-teacher-expertise-interaction-one-model.md) [~M]
 - [Adult learners perceive AI as supporting consolidation-phase comparison, knowledge reorganization, and transfer](../claims/ai-supports-consolidation-comparison-reorganization-transfer.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploration and Generation** (Explore and generate): [Comparing Cases](../elements/comparing-cases.md). Explore two highly contrasting computer models that share deep structure before instruction.
+2. **Scaffolded comparison** (Guide comparison): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Write out similarities and differences of the models across climate and non-climate domains.
+3. **Consolidation** (Teach and consolidate): [Demonstration](../elements/demonstration.md). Receive teacher-led presentation of correct solutions and targeted concepts.
+4. **Knowledge assembly** (Abstract and assemble): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Abstract schemas and assemble new knowledge from the consolidation.
+
+## Principles Applied
+- [Productive Failure](../principles/productive-failure.md)
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

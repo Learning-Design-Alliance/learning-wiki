@@ -44,6 +44,13 @@ The course redesign organizes each module around "four core components that supp
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): its weekly AI modules teach prompting strategies and run exercises where students inspect, diagnose, and revise AI-generated outputs (e.g., the Santa's Workshop case), cycling prompt–evaluate–refine
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame outcomes** (orient): no wiki element named. State explicit learning outcomes framed by What/Why/How questions in lesson plans.
+2. **Watch short videos** (present): no wiki element named. Watch 4–10 minute videos that create a flipped-classroom dynamic before applying ideas.
+3. **Work AI modules** (practice): [Erroneous Examples](../elements/erroneous-examples.md). Inspect, diagnose, and revise AI-generated outputs, cycling prompt–evaluate–refine through the Santa's Workshop case.
+4. **Read curated texts** (reinforce): [Assigned Readings](../elements/assigned-readings.md). Engage curated readings that reinforce foundational knowledge.
+
 ## Related Designs
 - 
 

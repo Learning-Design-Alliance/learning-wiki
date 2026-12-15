@@ -42,6 +42,13 @@ The article describes a reusable course-level design: an illustrated story follo
 - [Storytelling Improved Metabolism Attitudes](../claims/storytelling-improved-metabolism-attitudes.md) [+M]
 - [Functional Knowledge Exam Questions Mixed](../claims/functional-knowledge-exam-questions-mixed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course story materials** (orient): no wiki element named. Encounter the illustrated story materials and optional introductory video before the course begins.
+2. **Story slide opening** (engage): no wiki element named. Open each lecture with a few story slides advancing the hero's-journey plotline.
+3. **Traditional lecture content** (instruct): [Lectures](../elements/lectures.md). Receive the traditional lecture content, with existing lectures reordered to match the story chronology.
+4. **Storyline revisit** (reinforce): [Spaced Repetition](../elements/spaced-repetition.md). Re-encounter the full storyline as it is revisited across the three course parts.
+
 ## Related Designs
 
 - [Eight-step digital storytelling production sequence embedded in a writing course](ds-eight-step-production-sequence.md)

@@ -39,6 +39,14 @@ The article's concrete online TBL implementation: 90-minute sessions on the vide
 ### Claims
 - [Online Tbl Improves Topic Specific Dktest](../claims/online-tbl-improves-topic-specific-dktest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **iRAT** (individual answer): [Individual Response](../elements/individual-response.md). Answers each of six true-or-false problems individually before any team discussion.
+2. **Breakout-room discussion** (team deliberation): [Peer Discussion](../elements/peer-discussion.md). Discusses each problem within a five-student breakout-room team on Webex.
+3. **tRAT vote** (group decision): no wiki element named. Enters the team's agreed answer as a group tRAT vote.
+4. **Teacher feedback** (corrective feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate teacher feedback and clarification right after the team vote.
+5. **Plenary discussion** (whole-class clarification): [Class Discussion](../elements/class-discussion.md). Takes part in an interactive plenary discussion to resolve remaining questions.
+
 ## Related Designs
 - 
 

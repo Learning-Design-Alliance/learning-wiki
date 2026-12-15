@@ -46,6 +46,18 @@ Rapid-cycle deliberate practice (RCDP) is a clinical simulation strategy charact
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running the pediatric EVD management simulation for nursing students as short repetitive task cycles with in-scenario coach interruptions, immediate directive feedback, and repetition until mastery
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the EVD simulation** (engage): [Simulation](../elements/simulation.md). Enters the pediatric external ventricular drainage management scenario run as an RCDP simulation.
+2. **Short task cycles** (practice): [Drill & Practice](../elements/drill-practice.md). Performs short, repetitive cycles of specific tasks, each lasting no more than five minutes.
+3. **Coach interruption** (interrupt): [Coaching](../elements/coaching.md). Is paused by the facilitator, using the checklist of expected actions to spot when correction is needed.
+4. **Directive feedback pause** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate directive feedback during the brief pause, instead of waiting for a post-event debrief.
+5. **Repeat until mastery** (iterate): [Iterative Learning](../elements/iterative-learning.md). Adjusts practice in real time and repeats the cycles until mastery of EVD management.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ The paper describes the teaming structures used to drive improvement in NCS part
 
 - [High-performing CHSRI schools shared four practices for guiding and sustaining instructional improvement: defining leadership responsibilities, creatively distributing them, institutionalizing routines, and focusing team work on school-wide goals](../claims/chsri-four-improvement-practices.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analyze the data** (diagnose): [Data Analysis](../elements/data-analysis.md). The team works through student outcome and early-warning data together in its bi-weekly meeting.
+2. **Set intervention strategies** (decide): no wiki element named. The team agrees on which interventions to try in response to what the data shows.
+3. **Progress monitor** (track): no wiki element named. The team keeps watching student outcomes to see whether the interventions it set are working.
+
 ## Related Designs
 
 - Four Stages Data Strategy Understand Collect Transform Socialize

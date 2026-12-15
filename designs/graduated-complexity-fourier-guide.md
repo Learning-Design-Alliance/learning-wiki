@@ -39,6 +39,13 @@ The course uses a structured group guide, implemented as a follow-up to the Four
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fourier-transform sequence** (foundation): no wiki element named. Complete the Fourier-transform didactic sequence that this guide follows up on.
+2. **Guide levels** (scaffold): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Advance through the structured group guide's gradual levels of complexity.
+3. **Four contexts** (practice): [Practice](../elements/practice.md). Apply the Fourier transform across discrete or continuous, periodic or aperiodic signal contexts.
+4. **Simulation build** (construct): [Simulation](../elements/simulation.md). Build a simulation environment as the outcome of progressing through the guide.
+
 ## Related Designs
 - Matlab Filter Error Analysis Activity
 

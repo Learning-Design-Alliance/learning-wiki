@@ -42,6 +42,12 @@ EETAM is a modified version of Toulmin's argumentation model in which, after stu
 - [Eetam Significant Over Comparison Tam Not](../claims/eetam-significant-over-comparison-tam-not.md) [+M]
 - [Qualitative Eetam Belief Change Tam None](../claims/qualitative-eetam-belief-change-tam-none.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Subject argument (A0)** (construct): [Argument Construction](../elements/argument-construction.md). Learn the science topic through Toulmin argumentation and build a first argument about subject knowledge.
+2. **Epistemological round (A1)** (discuss): [Argumentation](../elements/argumentation.md). Join the teacher-opened second argumentation round on a dimension of epistemological beliefs, one Schommer dimension per week.
+3. **Reuse A0 in A1** (transfer): [Argumentation](../elements/argumentation.md). Deploy the first-stage argument as data, warrant, backing, or rebuttal within the epistemological argument.
+
 ## Related Designs
 
 - [Toulmin Model of Argumentation as a framework for structuring scientific argumentation in science classrooms.](toulmin-model-argumentation-framework.md)

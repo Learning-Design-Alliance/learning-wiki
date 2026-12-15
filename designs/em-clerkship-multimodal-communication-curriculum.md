@@ -39,6 +39,12 @@ The article's curriculum has two parts: "1) an asynchronous video on communicati
 ### Claims
 - [Multimodal Curriculum Patient Feedback Improves Cat Max Scores](../claims/multimodal-curriculum-patient-feedback-improves-cat-max-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch communication video** (model skills): no wiki element named. Students watch an asynchronous ~13-minute video on communication skills built from narrated slides and interviews with high-rated EM faculty and social work staff.
+2. **Patient CAT survey** (assess): [Assess performance](../elements/assess-performance.md). Trained staff administer the CAT to eligible discharged ED patients who can identify the student by photo, producing scores and free-response comments.
+3. **Face-to-face feedback meeting** (deliver feedback): [Provide Feedback](../elements/provide-feedback.md). Clerkship directors meet with the student to hand over the patient's CAT scores and comments and discuss ways to improve.
+
 ## Related Designs
 - 
 

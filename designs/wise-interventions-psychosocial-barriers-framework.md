@@ -44,6 +44,15 @@ The article frames its intervention within "wise interventions," programs "desig
 - [Summer Nudge Campaign Increases Community College Reenrollment](../claims/summer-nudge-campaign-increases-community-college-reenrollment.md) [+M]
 - [Nudge Effect Concentrated Among Stem Pathway Students](../claims/nudge-effect-concentrated-among-stem-pathway-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target the underlying mindset** (redirect): no wiki element named. The nudge targets the attitude, belief, or mindset underlying the maladaptive behavior rather than the behavior itself.
+2. **Social belonging** (normalize): [Belonging](../elements/belonging.md). Struggle is normalized so students dissociate their social identities from college obstacles.
+3. **Values affirmation** (affirm): no wiki element named. Self-worth is reestablished when students face identity threat.
+4. **Self-transcendent purpose** (motivate): no wiki element named. Learning is connected to helping others and making a difference.
+5. **Recursive reinforcement** (reinforce): no wiki element named. The environment reinforces the students' new beliefs in a recursive process.
+6. **Enduring persistence** (sustain): no wiki element named. The behavior change endures past the end of treatment, showing up as reenrollment and STEM persistence.
+
 ## Related Designs
 - 
 

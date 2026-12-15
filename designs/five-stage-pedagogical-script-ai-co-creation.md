@@ -44,6 +44,15 @@ A structured session protocol tutors follow to move clients from an "Oracle" min
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): the Iterative Co-Prompting stage, in which clients craft structured prompts for the AI, evaluate its outputs against their task needs, and refine their prompts or products across repeated cycles
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem Framing** (Scoping): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The client articulates and scopes their self-selected task before any tools are suggested.
+2. **Tool-Task Mapping** (Mapping): no wiki element named. The tutor and client match appropriate AI tools to the framed task.
+3. **Iterative Co-Prompting** (Co-creating): [Guided Practice](../elements/guided-practice.md). The client crafts structured prompts, evaluates AI outputs against task needs, and refines across repeated cycles with tutor support.
+4. **Deployment & Verification** (Verifying): [Act](../elements/act.md). The client implements the co-created solution and verifies its outputs against their task.
+5. **Ethical Reflection** (Reflecting): [Individual Reflection](../elements/individual-reflection.md). The client completes a required session-end checklist reflecting on ethical aspects of their AI use.
+6. **Verified Summary** (Documenting): no wiki element named. The session closes with a facilitator-verified summary of tools used and next steps.
+
 ## Related Designs
 - 
 

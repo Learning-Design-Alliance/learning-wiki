@@ -44,6 +44,14 @@ This pattern is the article's own enumerated set of methods for creating a stude
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team-defined mission** (shared purpose): no wiki element named. The team creates its own mission to anchor shared dialogue.
+2. **Behavioral standards** (setting norms): no wiki element named. The team defines its own behavioral standards for working together.
+3. **Cultural understandings** (cultural understanding): no wiki element named. The team builds shared cultural understandings and expectations to develop cultural intelligence.
+4. **Self-assessments** (expectation setting): [Self-Assessment](../elements/self-assessment.md). Learners use self-assessments to develop realistic expectations for interpersonal understanding.
+5. **Team-led project** (authentic application): no wiki element named. Teams implement the foundation within student team-led projects.
+
 ## Examples
 
 - [Student-co-created acceptable/unacceptable behavior guides for conflict management](../strategies/student-co-created-behavior-guides.md)

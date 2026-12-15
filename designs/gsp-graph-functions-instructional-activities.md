@@ -39,6 +39,12 @@ A ten-week set of instructional activities in which Form Six students used Geome
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sketchpad access** (setup): no wiki element named. Each student works at one computer equipped with the Geometer's Sketchpad software.
+2. **Worksheet graphing** (guided drawing): [Creating Visual Representations](../elements/creating-visual-representations.md). Work through Sketchpad worksheets to draw algebraic, trigonometric and absolute value functions.
+3. **Explore and investigate** (inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Explore, discover and investigate the concepts of graphing functions.
+
 ## Related Designs
 - 
 

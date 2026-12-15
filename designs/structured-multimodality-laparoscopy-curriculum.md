@@ -41,6 +41,14 @@ The curriculum is delivered in three 4-hour sessions: basic skills are trained o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trainer orientation** (instruct): [Procedural Information](../elements/procedural-information.md). Receive a standardized introduction and instructions on using the box and VR trainers from trained staff before any tests and exercises.
+2. **Box-trainer basics** (practice): [Part-task practice](../elements/part-task-practice.md). Repeatedly train eight basic-skill exercises such as suturing and cutting tasks on the box trainer.
+3. **VR basic-skill drills** (drill): [Drill & Practice](../elements/drill-practice.md). Drill camera manipulation, eye-hand coordination, clip application, and two-handed maneuvers on the VR trainer.
+4. **VR procedural practice** (practice): [Simulation](../elements/simulation.md). Practice procedural skills and complete laparoscopic cholecystectomies on the VR trainer.
+5. **Learning-curve tracking** (assess): [Assess performance](../elements/assess-performance.md). Have time, precision, economy of motion, instrumental distance, and misaligned clips permanently recorded for learning-curve analysis.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ A computer-based courseware developed by the research team to introduce the part
 - [Courseware Particle Concept Understanding Gains](../claims/courseware-particle-concept-understanding-gains.md) [+M]
 - [Gains in drawing the sub-microscopic level of changing states of matter after a courseware unit did not differ significantly between male and female students](../claims/courseware-reduces-visual-spatial-gender-gap.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Particle concept** (introduce): no wiki element named. Introduces that all matter consists of particles separated by particle-free space.
+2. **Animated experiments** (visualize): [Visual Imagery](../elements/visual-imagery.md). Presents experiments with animations so students can visualize the sub-microscopic level.
+3. **Changing states of matter** (extend): no wiki element named. Follows the particle concept unit with the topic of changing states of matter.
+
 ## Related Designs
 - 
 

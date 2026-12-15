@@ -118,6 +118,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Integrated longitudinal PBL curriculum design for pharmacology and CPT education](../designs/integrated-longitudinal-pbl-cpt-curriculum.md)
 - [R-ISAM: a five-phase spiral framework for fully integrated anatomical sciences education](../designs/r-isam-five-phase-spiral-framework.md)
 - [Spiral curriculum theory: vertical and horizontal integration that revisits clinical themes at increasing depth](../designs/spiral-curriculum-vertical-horizontal-integration-theory.md)
+- [Offer the integrated flipped case-based pharmacology design as a transferable framework for programs considering curricular change](../designs/integrated-pharmacology-framework-road-map.md)
+- [Elective vertical integrated courses on cardiovascular and respiratory systems (Jinan University, 2012)](../designs/jinan-vertical-integrated-courses-cardiovascular-respiratory.md)
 
 ## Key Sources
 - Boadum O, Wilson TD, Thompson K, Robertson EM, Notebaert A. (2026). Self-directed learning readiness in preclinical medical education: Patterns, variation, and academic outcomes from a mixed longitudinal and cross-sectional study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09867-4

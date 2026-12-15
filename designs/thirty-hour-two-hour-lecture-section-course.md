@@ -39,6 +39,12 @@ The course was sized and segmented as follows: "The course was initially designe
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Newton's physics lectures** (present content): [Lectures](../elements/lectures.md). Attends the two-hour lecture block covering the course's Newton's physics section.
+2. **Relativity lectures** (present content): [Lectures](../elements/lectures.md). Attends the two-hour lecture block covering Einstein's theory of relativity.
+3. **General-relativistic world lectures** (present content): [Lectures](../elements/lectures.md). Attends the two-hour lecture block covering the general-relativistic world.
+
 ## Related Designs
 - 
 

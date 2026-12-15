@@ -40,6 +40,14 @@ The course is divided into three phases (imperative programming, object-oriented
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sprint assignment** (pacing): [Self-Paced Learning](../elements/self-paced-learning.md). Works through the sprint's one assignment, regulating pace within the two-week sprint structure.
+2. **Soft deadline** (submit): no wiki element named. Hands in the assignment at the soft deadline at sprint end.
+3. **Hard deadline fallback** (replan): no wiki element named. Meets face-to-face to replan after missing a hard deadline, with no punishment or lost points.
+4. **Burndown chart** (track): [Progress Tracking](../elements/progress-tracking.md). Plots remaining achievements as a burndown chart to make progression visible.
+5. **Group progress meeting** (compare): [Check In](../elements/check-in.md). Meets a TA in a group of about 10 each sprint to compare progress.
+
 ## Related Designs
 - 
 

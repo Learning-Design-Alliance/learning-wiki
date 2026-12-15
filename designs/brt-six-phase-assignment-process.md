@@ -42,6 +42,15 @@ Each weekly assignment is structured under six phases corresponding to BRT's cog
 
 - [A course schedule guided by Bloom's Revised Taxonomy is proposed to raise the planned contribution ratings of six program learning outcomes](../claims/brt-schedule-raised-plo-degrees.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Remember** (retrieve): [Retrieval](../elements/retrieval.md). Retrieves relevant knowledge from long-term memory at the start of each weekly assignment.
+2. **Understand** (comprehend): no wiki element named. Grasps the design concepts behind each week's interdisciplinary clue.
+3. **Apply** (apply): no wiki element named. Uses the week's design concepts in the weekly assignment task.
+4. **Analyze** (analyze): [Problem Scenario](../elements/problem-scenario.md). Works through discipline-specific clues as design problems that foster analysis.
+5. **Evaluate** (judge): no wiki element named. Judges design ideas as the weekly clues and instructor critiques foster evaluation.
+6. **Create** (produce): no wiki element named. Produces an original design each week.
+
 ## Related Designs
 
 - [Bloom-level mapping of exercise difficulty levels in AI exercise generation](bloom-mapped-exercise-difficulty-generation.md)

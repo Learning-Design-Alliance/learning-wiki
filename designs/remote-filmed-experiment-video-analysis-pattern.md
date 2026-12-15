@@ -41,6 +41,12 @@ A lesson-level instructional pattern in which a laboratory experiment is filmed 
 ### Claims
 - [Remote Projectile Experiment Aided Knowledge Motivation](../claims/remote-projectile-experiment-aided-knowledge-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Filmed experiment** (present): [Demonstration](../elements/demonstration.md). A laboratory projectile experiment is filmed and shown to the remote student audience.
+2. **Video analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyze the recorded flight data and fit curves using Tracker, OriginLab, or Excel.
+3. **Conceptual questions** (assess): [Conceptual Questioning](../elements/conceptual-questioning.md). Students answer conceptual and calculation questions on oblique projectile motion and its application.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ A reusable unit-level design in which an expert coordinating group trains local 
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Scaling paediatric and neonatal resuscitation training capacity across countries by having an expert Spanish coordinating group train local instructors, who then progress through supervised to independent teaching and join the educational team for subsequent countries, reducing dependence on the coordinating group
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CPR training and preparation** (Foundational training): [Practice](../elements/practice.md). Builds paediatric and neonatal resuscitation skills in local health professionals as the first step toward becoming instructors.
+2. **Instructor training** (Qualify instructors): [Direct instruction](../elements/direct-instruction.md). The expert coordinating group explicitly trains local professionals in how to teach resuscitation courses.
+3. **Supervised teaching** (Supported practice): [Guided Practice](../elements/guided-practice.md). New instructors teach real courses under expert oversight before taking them over alone.
+4. **Independent teaching** (Autonomous delivery): no wiki element named. Local instructors deliver and certify courses on their own and join the educational team for the next country.
+
 ## Related Designs
 - 
 

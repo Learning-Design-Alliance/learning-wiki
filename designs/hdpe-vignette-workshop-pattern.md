@@ -46,6 +46,13 @@ This lesson-level pattern organizes a clinical-skills workshop around five clini
 - [Hdpe Session Increases Student Confidence](../claims/hdpe-session-increases-student-confidence.md) [+M]
 - [Hdpe Session Objective Achievement Ratings](../claims/hdpe-session-objective-achievement-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vignette differential brainstorm** (generate): [Case-Based Learning](../elements/case-based-learning.md). In pairs, students brainstorm differential diagnoses from a clinical vignette using the worksheet's differential prompts.
+2. **Maneuver selection and rationale** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Students determine the relevant HDPE maneuvers and establish a rationale for each in the worksheet's maneuver-justification tables.
+3. **Facilitated small-group discussion** (consolidate): [Class Discussion](../elements/class-discussion.md). Students join a facilitator-led small-group discussion of diagnostic approach, indicated maneuvers, and expected findings.
+4. **Supervised pair practice** (practice): [Guided Practice](../elements/guided-practice.md). Pairs perform the selected maneuvers while the facilitator circulates, observing directly and giving feedback.
+
 ## Related Designs
 - 
 

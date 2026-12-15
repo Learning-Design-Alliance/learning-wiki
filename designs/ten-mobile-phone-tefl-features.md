@@ -41,6 +41,14 @@ A set of ten mobile-phone features integrated into EFL teaching over seven weeks
 ### Claims
 - [Mobile Phone Features No Significant Achievement Gain](../claims/mobile-phone-features-no-significant-achievement-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Capture language** (collect): no wiki element named. Use the notes, camera and voice-memo features to record language met in or outside the classroom.
+2. **Reinforce vocabulary** (practice): [Practice](../elements/practice.md). Reinforce vocabulary through text messaging and circular writing.
+3. **Access tools** (support): no wiki element named. Draw on phone-memory listening material, installed dictionaries, internet resources and social networking.
+4. **Skill pre-activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Tackle instructor-built pre-activities for reading, writing, speaking or listening drawn from the collected material.
+5. **Comprehension check** (check): no wiki element named. Respond to the weekly comprehension checking on the language and materials.
+
 ## Related Designs
 - 
 

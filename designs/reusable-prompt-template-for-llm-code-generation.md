@@ -41,6 +41,13 @@ The lesson taught students a reusable template for constructing prompts, built u
 ### Claims
 - [Prompting Lesson Raises Self Efficacy](../claims/prompting-lesson-raises-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the objectives** (instruct): [Provide guidance](../elements/provide-guidance.md). Covers the five learning objectives students need in order to fill each template slot.
+2. **Build the template** (scaffold): [Prompts](../elements/prompts.md). Builds up a reusable prompt template across lesson sections so learners remember every objective.
+3. **Phrase the prompt** (compose): [Writing Prompts](../elements/writing-prompts.md). Fills the input, output, and transformation slots to specify computational intent in natural language.
+4. **Assess the output** (evaluate): no wiki element named. Assesses the output the phrased prompt produces, the final Gulf of Envisioning dimension.
+
 ## Related Designs
 
 - [Structured prompt-template and keyword-card interaction design for human-LLM co-creation](structured-prompt-template-keyword-interaction-design.md)

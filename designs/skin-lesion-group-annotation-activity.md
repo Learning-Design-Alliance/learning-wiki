@@ -44,6 +44,12 @@ An educational activity integrated into two existing courses: Data Mining (5 ECT
 - Annotation Task Familiarity Gains Subjectivity Bias [+M]
 - [Moderate Kappa Versus Perceived Consensus Gap](../claims/moderate-kappa-versus-perceived-consensus-gap.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual dataset exploration** (explore): [Data Analysis](../elements/data-analysis.md). Work individually in a Jupyter notebook exploring ISIC or PAD-UFES-20 skin lesion images, including agreement analysis.
+2. **Group annotation** (annotate): [Peer Interaction](../elements/peer-interaction.md). As a group, annotate 100–200 skin lesion images for visible hair on a 3-point ordinal scale using Label Studio or a CSV template.
+3. **Agreement comparison** (compare): no wiki element named. Compare annotations across group members, who labelled the same subset, to examine inter-annotator agreement.
+
 ## Related Designs
 - 
 

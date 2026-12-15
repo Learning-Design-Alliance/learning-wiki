@@ -46,6 +46,14 @@ The online feedback practice model is an asynchronous teaching model for laborat
 - [Instructor Survey Clo Attainment Aun Qa](../claims/instructor-survey-clo-attainment-aun-qa.md) [+M]
 - [Online Feedback Practice Greater Score Variability](../claims/online-feedback-practice-greater-score-variability.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study materials** (study): [Independent Study](../elements/independent-study.md). Study the instructional videos, images and text files that instructors upload to the virtual classroom system.
+2. **Practice the lab work** (apply): [Practice](../elements/practice.md). Carry out the laboratory practice using practical learning devices they equip themselves with.
+3. **Submit practice evidence** (submit): [Submission](../elements/submission.md). Submit video recordings, images and report files of their practice.
+4. **Receive feedback** (feedback): [Feedback](../elements/feedback.md). Receive feedback messages evaluating the submitted practical results against the CLOs each cycle.
+5. **Self-feedback and self-directed learning** (reflect): no wiki element named. Undertake self-feedback and self-directed learning before repeating the cycle.
+
 ## Related Designs
 - 
 

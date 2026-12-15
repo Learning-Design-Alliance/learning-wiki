@@ -42,6 +42,11 @@ A physics virtual lab demonstrating buoyancy in a liquid tank, in which students
 
 - [Critiquing problematic inquiry cases before virtual-lab inquiry augments the effect of virtual labs on middle school students' scientific literacy more than teacher demonstration](../claims/critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Critique flawed designs** (evaluate): [Erroneous Examples](../elements/erroneous-examples.md). Students work through a critique worksheet, evaluating problematic inquiry scenarios and flawed experimental designs before running their own inquiry.
+2. **Virtual lab inquiry** (experiment): [Experimentation](../elements/experimentation.md). Students manipulate variables in the buoyancy tank virtual lab and conduct their own experiments about Buoyancy.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ An enhanced podcast teaching airway management was produced in four randomised v
 - [Combined Mental Practice Modeling Synergistic Knowledge Retention](../claims/combined-mental-practice-modeling-synergistic-knowledge-retention.md) [+M]
 - [Combined Strategy Key Events Gain Only](../claims/combined-strategy-key-events-gain-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrated presentation** (instruct): [Direct instruction](../elements/direct-instruction.md). Listen to the narrated presentation teaching airway management.
+2. **Video demonstration** (model): [Modeling](../elements/modeling.md). Watch the video demonstration of skills added for the modeling and combined versions.
+3. **Guided mental practice** (rehearse): no wiki element named. Mentally rehearse the airway skills with guided mental practice added for the mental practice and combined versions.
+4. **Knowledge quiz** (assess): [Assess performance](../elements/assess-performance.md). Complete the multiple-choice knowledge quizzes one week after studying.
+5. **Simulated airway crisis** (apply): [Simulation](../elements/simulation.md). Manage a manikin-based simulated airway crisis with skills scored by two blinded raters.
+
 ## Related Designs
 - 
 

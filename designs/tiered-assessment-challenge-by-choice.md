@@ -45,6 +45,12 @@ Tiered assessment is a differentiated assessment strategy in which all students 
 ## Patterns Used
 - [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): structuring the electromagnetics assessment as student-chosen tiers running from a foundational pass-level tier to optional higher-order tasks (challenge by choice), with an aggregation method tracking achievement across tiers and communicating progress
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational tier** (demonstrate): [Assessment](../elements/assessment.md). Attempt the lowest tier of assessment tasks, sized so successful completion is a passing score.
+2. **Optional advanced tiers** (choose): [Learner Choice](../elements/learner-choice.md). Choose whether to attempt higher-tier tasks demonstrating higher-level objectives like originality and insight.
+3. **Progress tracking** (track): no wiki element named. Have achievement across the tiers tracked and progress communicated back to the student.
+
 ## Related Designs
 - Differentiated Assessment Frameworks
 

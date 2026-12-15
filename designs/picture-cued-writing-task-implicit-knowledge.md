@@ -41,6 +41,13 @@ A time-pressured picture-cued writing test was used to measure learners' implici
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Picture-cued pretest** (elicit baseline): [Writing Prompts](../elements/writing-prompts.md). Write a coherent story of at least 150 words from 10 sequential pictures with word prompts, under 30-minute time pressure.
+2. **Posttest 1** (re-measure): [Writing Prompts](../elements/writing-prompts.md). Write a story from a second, different set of sequential pictures to measure article accuracy in a new piece of writing.
+3. **Posttest 2** (re-measure): [Writing Prompts](../elements/writing-prompts.md). Write a story from a third picture set to check whether written CF improves linguistic accuracy in new writing.
+4. **Target-Like-Use scoring** (assess): [Assess performance](../elements/assess-performance.md). Apply the Target-Like-Use formula to calculate accuracy of article use.
+
 ## Related Designs
 
 - [Focused communication tasks defined by the task-naturalness, task-utility and task-essentialness design criteria](focused-communication-tasks-design-criteria.md)

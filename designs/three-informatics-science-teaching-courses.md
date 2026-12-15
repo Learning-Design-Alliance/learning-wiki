@@ -39,6 +39,13 @@ The proposal includes information and communication technology formation aligned
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instrumental tools** (Build tool fluency): no wiki element named. Covers basic ICT tools for editing texts, spreadsheets and presentations and Internet resources.
+2. **Informatics for fundamental-level teaching** (Explore pedagogical uses): no wiki element named. Treats possibilities of using informatics in science teaching at the fundamental level.
+3. **Subject-specific informatics** (Apply to a discipline): no wiki element named. Treats the use of informatics in teaching biology, physics or chemistry, for students opting for the high-school career.
+4. **Advanced technology applications** (Produce and experiment): [Simulation](../elements/simulation.md). Prepares future teachers for computer-controlled experiments, simulating physical phenomena, and elaborating hypertexts and learning objects.
+
 ## Related Designs
 - 
 

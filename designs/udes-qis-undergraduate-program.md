@@ -41,6 +41,13 @@ A specialized bachelor's degree launched in fall 2022, focused on quantum softwa
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (builds foundations): no wiki element named. Learners build mathematics, physics and computer science foundations.
+2. **Integrative projects** (applies knowledge): [Application](../elements/application.md). Learners integrate their foundations in integrative project courses.
+3. **Professional development** (develops professionalism): no wiki element named. Learners take professional development courses.
+4. **Internships** (practice immersion): no wiki element named. Learners complete three mandatory internships.
+
 ## Related Designs
 - 
 

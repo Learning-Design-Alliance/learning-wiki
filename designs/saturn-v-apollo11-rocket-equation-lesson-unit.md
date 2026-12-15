@@ -43,6 +43,13 @@ A teacher handout and worksheet-based lesson unit in which students "berechnen a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Apollo program orientation** (orient): no wiki element named. Students become familiar with the Apollo program as the context for the calculation unit.
+2. **Graph the launch flight profile** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Students graph the launch flight profile of the Saturn V.
+3. **Compute multi-stage velocities** (calculate): [Application of Knowledge](../elements/application-of-knowledge.md). Students compute velocities of the multi-stage rocket using realistic figures on the worksheets.
+4. **Determine key flight parameters** (apply): [Application](../elements/application.md). Students determine key rocket-flight parameters by applying the rocket equation to the three-stage Saturn V under gravity.
+
 ## Related Designs
 - 
 

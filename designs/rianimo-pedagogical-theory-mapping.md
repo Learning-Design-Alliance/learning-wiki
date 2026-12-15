@@ -40,6 +40,14 @@ The article explicitly grounds the riAniMO program in a set of pedagogical theor
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **E-learning preparatory phase** (individual experimentation): [Experimentation](../elements/experimentation.md). Lets individuals experiment in an online environment with gamified reviews and on-demand paths.
+2. **In-situ simulation phase** (situated practice): [Simulation](../elements/simulation.md). Runs progressive scenarios in the real workplace with horizontal peer and facilitator feedback and reflection on experience.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - Rianimo Blended Team Based Cpr Program
 

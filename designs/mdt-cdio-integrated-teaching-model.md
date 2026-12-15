@@ -49,6 +49,13 @@ The article integrates the multidisciplinary team (MDT) model with the Conceiveâ
 - [Mdt Cdio Higher Practical Assessment Scores](../claims/mdt-cdio-higher-practical-assessment-scores.md) [+M]
 - [Mdt Cdio Higher Satisfaction All Dimensions](../claims/mdt-cdio-higher-satisfaction-all-dimensions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conception** (Diagnose): [Problem Scenario](../elements/problem-scenario.md). Work through open-ended clinical cases that require generating a differential diagnosis.
+2. **Design** (Collaborate): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Form five-student groups with assigned clinical roles to run a simulated MDT consultation.
+3. **Implementation** (Practice): [Application of Knowledge](../elements/application-of-knowledge.md). Carry out care plans through physician critique, bedside care, surgical participation, and an MDT Full Process Log.
+4. **Operation** (Reflect): no wiki element named. Follow up on patients and consolidate learning through weekly debriefing sessions.
+
 ## Related Designs
 
 - [Multidisciplinary team teaching as a mechanism for communication, clinical reasoning, and collaborative decision-making](mdt-teaching-collaborative-competencies.md)

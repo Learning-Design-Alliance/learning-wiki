@@ -42,6 +42,14 @@ The DST is a surgical educational system in which both a console-side surgeon an
 - [Dst Learning Curve Descends After Plateau](../claims/dst-learning-curve-descends-after-plateau.md) [+M]
 - [Dsts1 Significant Surgical Time Reduction P3](../claims/dsts1-significant-surgical-time-reduction-p3.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided start** (guide): [Provide guidance](../elements/provide-guidance.md). The console-side surgeon guides the trainee, develops tissue deployment initially, and stands ready to take over delicate tasks.
+2. **Clipping and stapling** (practice): [Part-task practice](../elements/part-task-practice.md). The trainee begins with the simplest reliably performable techniques, vascular clipping and stapling.
+3. **Energy-device handling** (advance): [Guided Practice](../elements/guided-practice.md). The trainee advances to handling an energy device for dissection while the console-side surgeon remains available to take over.
+4. **Active field development** (integrate): [Practice](../elements/practice.md). The trainee actively develops the field, combining clipping, stapling, and energy-device skills.
+5. **Lymph node dissection** (culminate): no wiki element named. The trainee's graduated delegation culminates in performing suprapancreatic lymph node dissection.
+
 ## Related Designs
 - 
 

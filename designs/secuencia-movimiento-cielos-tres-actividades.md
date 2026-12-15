@@ -40,6 +40,12 @@ El artículo presenta una "secuencia didáctica acerca de algunas cuestiones de 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ciclo día-noche** (Introduce rotation): no wiki element named. Works the day-night cycle and the movements of the Earth as the first activity of the progressive sequence.
+2. **Las cuatro estaciones** (Extend concepts): no wiki element named. Addresses the four seasons through annual translation and the tilt of the Earth's axis as the second activity of the progressive sequence.
+3. **Mini sistema solar** (Construct model): [Concrete Modeling](../elements/concrete-modeling.md). Builds a mini solar system with low-cost materials (styrofoam spheres, rods, wires, plasticine) as the third activity of the progressive sequence.
+
 ## Related Designs
 - 
 

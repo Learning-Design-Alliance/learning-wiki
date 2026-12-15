@@ -39,6 +39,14 @@ The authors propose that "We identified three main learning approaches: empirica
 ### Claims
 - [Abstraction Hierarchy No Outcome Hierarchy](../claims/abstraction-hierarchy-no-outcome-hierarchy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial test (level 0)** (diagnose): [Formative Assessment](../elements/formative-assessment.md). An initial test determines each student's prior knowledge, which is assumed to influence learning rate.
+2. **Empirical sublevel** (concretize): [Demonstration](../elements/demonstration.md). Learners study reflection and refraction through demonstrations and Snell's law calculations.
+3. **Conceptual sublevel** (bridge): no wiki element named. Learners take the conceptual approach to the topic via Fermat's principle of least time.
+4. **Theoretical sublevel** (abstract): no wiki element named. Learners take the theoretical approach, meeting Maxwell's equations as the overarching framework.
+5. **Topic mastery** (consolidate): no wiki element named. Students combine the approaches to master the topic through problem-solving success and topic explanation.
+
 ## Related Designs
 - 
 

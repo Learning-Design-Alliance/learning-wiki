@@ -41,6 +41,12 @@ The article argues that integrating explicit instruction on how AI models proces
 ### Claims
 - Dual Role Prompt Engineering Contextual Vulnerability [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Effective interaction** (instruct): [Provide guidance](../elements/provide-guidance.md). Learners receive explicit instruction on how AI models process prompts, recognize system boundaries, and respond to linguistic cues.
+2. **Adversarial exploitation** (expose): no wiki element named. Learners are taught how the same interaction techniques can be exploited through prompt injection.
+3. **Cognitive resilience** (apply): no wiki element named. Learners identify and resist direct and indirect prompt injection attempts.
+
 ## Related Designs
 - 
 

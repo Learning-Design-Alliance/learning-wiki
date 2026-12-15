@@ -48,6 +48,14 @@ A lesson/programme-level design in which learners follow a progressive strength-
 ## Patterns Used
 - [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): sustaining learners in a self-paced home programme by running the support policy with an automated eCoach in place of human mentors: initial training to set up independent use, in-app progress tracking as the progress signal, on-demand guidance and safety information, and proactive automated reminders as the outreach that keeps learners engaged
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial training** (onboard): [Procedural Information](../elements/procedural-information.md). Complete initial training so they can use the programme independently.
+2. **Guided exercise sessions** (guide practice): [Coaching](../elements/coaching.md). Perform strength-and-balance exercises at home with audio-visual instructions and safety information from the animated eCoach.
+3. **Self-paced progression** (pace): [Personalized Pacing](../elements/personalized-pacing.md). Move through the progressive curriculum at their own pace and convenience, with challenge tailorable to ability.
+4. **Progress tracking** (monitor): [Assess performance](../elements/assess-performance.md). Check their exercise progress in the app as they work through the programme.
+5. **Automated reminders** (sustain): no wiki element named. Receive proactive reminders that keep them engaging with the home programme.
+
 ## Related Designs
 
 - [Self-paced sequential mobile learning with mandatory theme progression](self-paced-sequential-vr-app-learning.md)

@@ -39,6 +39,17 @@ A seven-week MOOC developed by a Chinese university in 2014 and offered on the i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture-based unit** (Transmit): no wiki element named. Works through a traditional lecture-based unit as the course opening.
+2. **Case-based unit** (Apply): [Case-Based Learning](../elements/case-based-learning.md). Analyzes cases as the unit's learning design.
+3. **Project-based unit** (Inquire): no wiki element named. Carries out a project-based unit, investigating and producing solutions.
+4. **Case-and-reading unit** (Apply): [Case-Based Learning](../elements/case-based-learning.md). Analyzes cases combined with reading activities.
+5. **Problem-based unit** (Solve): no wiki element named. Engages with a problem-based unit design.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

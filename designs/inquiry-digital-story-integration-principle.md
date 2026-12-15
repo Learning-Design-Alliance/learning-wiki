@@ -43,6 +43,15 @@ The article proposes that giving prospective teachers the opportunity to conduct
 - [Inquiry Digital Story Lower Research Resistance](../claims/inquiry-digital-story-lower-research-resistance.md) [+M]
 - [Tech Resistance Within Not Between](../claims/tech-resistance-within-not-between.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conduct research** (investigate): [Research](../elements/research.md). Conduct research as the first opportunity given to prospective teachers.
+2. **Prepare a digital story** (create): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Prepare a digital story using the inquiry-based learning approach.
+3. **Integrate into real instruction** (apply): no wiki element named. Integrate the digital story into teaching at an application preschool and kindergarten.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

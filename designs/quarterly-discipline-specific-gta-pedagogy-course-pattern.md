@@ -40,6 +40,18 @@ Biology 301 is a required graduate course meeting weekly for 50 minutes across a
 - [Postcourse Gta Maps Shift To Instructive](../claims/postcourse-gta-maps-shift-to-instructive.md) [+M]
 - [Quarter Pedagogy Course Insufficient Student Focused Shift](../claims/quarter-pedagogy-course-insufficient-student-focused-shift.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Share classroom experiences** (share): [Peer Discussion](../elements/peer-discussion.md). GTAs open each weekly meeting by sharing experiences from their own biology teaching.
+2. **Read a pedagogy paper** (read): [Assigned Readings](../elements/assigned-readings.md). Read a pedagogy paper on a topic such as classroom discourse, metacognition, or formative assessment.
+3. **Experience a technique** (experience): [In-Class Activities](../elements/in-class-activities.md). First experience an active-learning technique themselves before taking up the week's reading.
+4. **Discuss the paper** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the week's pedagogy paper in light of the technique just experienced.
+5. **Develop and present activities** (create): [Practice](../elements/practice.md). Develop and present their own active-learning activities, practicing pedagogical skills for their sections.
+6. **Reflect biweekly** (reflect): no wiki element named. Pause every two weeks to reflect on their teaching and learning in the course.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

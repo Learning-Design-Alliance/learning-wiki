@@ -40,6 +40,13 @@ The article proposes a design framework in which generative AI drives the core g
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **State stress situation** (personalize): no wiki element named. The player states their stress situation and a scene design agent personalizes virtual scenes around it.
+2. **Enter rendered scene** (immerse): no wiki element named. An image-generation agent renders the personalized scenes the player then plays in.
+3. **CBT dialogue with NPC** (guide): [Provide guidance](../elements/provide-guidance.md). An LLM-powered NPC conducts multi-turn CBT-informed dialogue, moving from empathic acceptance through Socratic guidance to cognitive restructuring.
+4. **Mini-game micro-intervention** (regulate): [Emotion Regulation](../elements/emotion-regulation.md). Built-in mini-games are invoked as micro-interventions when the player shows emotional bias.
+
 ## Related Designs
 - Reverie Genai Cbt Serious Game
 

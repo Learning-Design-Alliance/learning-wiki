@@ -46,6 +46,18 @@ The GLBCC is a constructivist instructional model that integrates cognitive conf
 ## Patterns Used
 - [Develop Understanding](../patterns/develop-understanding.md): running its conceptual-change lesson arc in Grade XI physics: eliciting students' existing conceptions, refuting them through deliberately introduced cognitive conflict, guiding construction and application of the restructured concept, and reflective evaluation of the changed understanding
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Engage): no wiki element named. Orients learners to the topic through authentic case studies drawn from natural phenomena.
+2. **Cognitive conflict** (Disrupt): [Cognitive Conflict](../elements/cognitive-conflict.md). Deliberately introduces discrepant events or contradictory information that challenge learners' existing physics concepts.
+3. **Disclosure** (Elicit): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Brings students' existing conceptions into the open so they can be examined and refuted.
+4. **Construct** (Restructure): [Generative Processing](../elements/generative-processing.md). Guides learners to build a restructured concept by connecting prior knowledge with new experiences.
+5. **Application** (Practice): [Case-Based Learning](../elements/case-based-learning.md). Has learners apply the restructured concept in context.
+6. **Reflective evaluation** (Consolidate): [Self-Assessment](../elements/self-assessment.md). Has learners reflectively evaluate their changed understanding.
+
+## Principles Applied
+- [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
+
 ## Related Designs
 - 
 

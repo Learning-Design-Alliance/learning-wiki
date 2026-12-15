@@ -41,6 +41,16 @@ A researcher-developed, group-based verbal working memory training for students 
 - [Vwm Intervention Greater Vwm Capacity Gains Sld](../claims/vwm-intervention-greater-vwm-capacity-gains-sld.md) [+M]
 - [Vwm Intervention Improves Reading Comprehension Sld](../claims/vwm-intervention-improves-reading-comprehension-sld.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rehearsal techniques** (teach strategy): no wiki element named. Learners are taught rehearsal techniques in the first stage of rising cognitive load.
+2. **Sequencing tasks** (practice): no wiki element named. Learners practice sequencing tasks as the second stage steps the load up.
+3. **Phonological loop exercises** (exercise): no wiki element named. Learners work through phonological loop exercises at the highest-load third stage.
+4. **Generalization week** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Learners spend the final week applying trained skills to academic and everyday contexts.
+
+## Principles Applied
+- [Cognitive Load Management](../principles/cognitive-load-management.md)
+
 ## Related Designs
 - 
 

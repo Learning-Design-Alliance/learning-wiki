@@ -42,6 +42,13 @@ EMME are recordings of a model's eye movements performed during a task, overlaid
 - [For recall performance, the study found no significant three-way interaction between modeling condition, prior knowledge activation and domain knowledge, so the model-observer similarity hypotheses were not supported.](../claims/no-three-way-interaction-recall-emme.md) [-W]
 - [The exploratory analyses provided first evidence that social comparison orientation interacts with (alleged) model competence regarding EMME effectiveness.](../claims/social-comparison-orientation-moderates-emme.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to the gaze cue** (Introduce): no wiki element named. Read an introductory text explaining that the spotlight represents a model's eye movements and that its size shows fixation time.
+2. **Watch the model's gaze** (Model): [Modeling](../elements/modeling.md). View short EMME videos in which a spotlight overlays the task material to show where and how long the model looks.
+3. **Read with gaze guidance** (Guide): [Multimedia Learning](../elements/multimedia-learning.md). Process the first four pages of the illustrated mitosis text while the EMME demonstrate strategies like inspecting the picture before reading.
+4. **Transfer and test** (Assess): no wiki element named. Read the remaining pages without guidance and complete posttest items on Part 2.
+
 ## Related Designs
 - Emme Three Perspectives Effectiveness
 

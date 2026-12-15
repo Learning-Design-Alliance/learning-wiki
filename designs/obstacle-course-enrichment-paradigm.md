@@ -44,6 +44,13 @@ The Obstacle Course is an enrichment paradigm delivered outside animal housing t
 - [Oc Enrichment Cross Modal Object Recognition](../claims/oc-enrichment-cross-modal-object-recognition.md) [+M]
 - [Oc Enrichment View Invariant Object Recognition](../claims/oc-enrichment-view-invariant-object-recognition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the obstacle course** (engage): [Practice](../elements/practice.md). Mice run a square track of 12 object-based obstacles, interacting with each one before proceeding.
+2. **Meet changing obstacles** (vary): no wiki element named. Each session adds two new obstacles and rearranges three, so mice experience 132 obstacles over the enrichment period.
+3. **Repeat daily over nine weeks** (spaced practice): [Spaced Repetition](../elements/spaced-repetition.md). Sessions recur 1 h/day, 6 days/week for 9 weeks rather than in a single massed exposure.
+4. **Lap-time monitoring** (measure): [Assess performance](../elements/assess-performance.md). Beam sensors and an Arduino board record lap times so enrichment level can be matched by fixing duration or laps completed.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,16 @@ LDHF is a capacity-building approach defined in the article as one that promotes
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing short simulation-based newborn-resuscitation workshops over time, with structured on-the-job practice between sessions, to retain clinical skills among community midwives
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation workshop** (train): [Simulation](../elements/simulation.md). Attends a short, targeted in-service simulation-based HBB workshop.
+2. **On-the-job practice** (practice): [Practice](../elements/practice.md). Practises newborn resuscitation skills through structured ongoing sessions on the job.
+3. **On-site supervision** (support): [Provide guidance](../elements/provide-guidance.md). Receives intermittent on-site supervision between workshop sessions.
+4. **Spaced recurrence** (revisit): [Spaced Learning](../elements/spaced-learning.md). Returns for the next high-frequency recurring workshop spaced over time.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

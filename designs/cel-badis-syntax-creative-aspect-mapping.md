@@ -39,6 +39,18 @@ The article assigns each CEL-BaDiS syntax to the creative-thinking aspects it cl
 ### Claims
 - [Cel Badis Higher Creative Thinking N Gain](../claims/cel-badis-higher-creative-thinking-n-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analysing** (analyse): no wiki element named. Learners analyse scientific articles as the first syntax of the sequence.
+2. **Association** (associate): [Elaboration](../elements/elaboration.md). Learners make associations, which the authors map to elaboration.
+3. **Questioning** (question): no wiki element named. Learners pose questions, training the fluency and originality aspects.
+4. **Creating** (create): no wiki element named. Learners create, training originality.
+5. **Communicating** (communicate): no wiki element named. Learners communicate their work, training flexibility.
+6. **Persuasion and networking** (market): no wiki element named. Learners market the finished product through persuasion and networking, training flexibility.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - [Cel Badis Six Syntax Model](cel-badis-six-syntax-model.md)
 

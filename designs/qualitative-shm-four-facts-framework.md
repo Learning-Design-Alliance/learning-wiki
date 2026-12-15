@@ -40,6 +40,12 @@ The article proposes analyzing simple harmonic motion qualitatively using only k
 ### Claims
 - [Qualitative Shm Analysis Reveals Features Weak Math Students](../claims/qualitative-shm-analysis-reveals-features-weak-math-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Start from known facts** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Open the analysis using only the elementary kinematics and mechanics knowledge students already have before SHM is introduced.
+2. **Derive qualitative results** (derive): no wiki element named. Derive eight qualitative results about the motion from the four listed facts.
+3. **Sketch the velocity-time curve** (represent): [Representational Drawing](../elements/representational-drawing.md). Use the qualitative results to sketch the velocity-time curve, whose shape is set by the gradient-acceleration fact.
+
 ## Related Designs
 - 
 

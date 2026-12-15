@@ -42,6 +42,13 @@ A low-cost digital weather station built at the authors' workplace that students
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the station** (setup): no wiki element named. Sensors are connected via the I²C bus with a shared 3.3 V supply before use.
+2. **Measure the environment** (data collection): no wiki element named. Students measure temperature, pressure, air humidity, and light intensity during school activities.
+3. **Store or transfer data** (capture): no wiki element named. After measurement, data reaches a computer via USB serial port or USB flash drive.
+4. **Analyze and interpret** (interpretation): [Data Analysis](../elements/data-analysis.md). Learners analyze and interpret the collected weather data.
+
 ## Related Designs
 - 
 

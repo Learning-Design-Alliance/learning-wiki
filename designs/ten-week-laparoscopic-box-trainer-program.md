@@ -40,6 +40,13 @@ A structured laparoscopic simulation curriculum delivered on standard box traine
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supervisor-led session** (guide): [Provide guidance](../elements/provide-guidance.md). Attend weekly one-hour weekend sessions where surgical supervisors facilitate and instruct.
+2. **Watch the exercise video** (model): [Demonstration](../elements/demonstration.md). Watch a video showing the exercise to be performed.
+3. **Practice on the box trainer** (practice): no wiki element named. Complete each of the ten exercises on a standard box trainer.
+4. **Master the time target** (assess): [Assess performance](../elements/assess-performance.md). Perform against graded time targets, repeating until competent time is mastered before progressing.
+
 ## Related Designs
 - 
 

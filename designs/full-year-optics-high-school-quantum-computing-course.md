@@ -43,6 +43,15 @@ The article describes the first full-year high school course on quantum computin
 - [Classical Optics Represents Quantum States High School](../claims/classical-optics-represents-quantum-states-high-school.md) [+M]
 - [Quantum Course Transfer Matrix Algebra Classical Computing](../claims/quantum-course-transfer-matrix-algebra-classical-computing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulate light** (explore): [Simulation](../elements/simulation.md). Manipulate light in the Virtual Quantum Optics Lab to build quantum concepts.
+2. **Implement protocols** (apply): no wiki element named. Run quantum protocols and algorithms on real and simulated quantum computers.
+3. **Program in Python** (practice): no wiki element named. Write Python code in Google Colab as a course skill.
+4. **Inquiry experiments** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carry out inquiry-based experiments integrated across the course.
+5. **Collaborate** (share): no wiki element named. Work together as part of the course's integrated activities.
+6. **Just-in-time skills** (support): [Provide guidance](../elements/provide-guidance.md). Receive skill instruction just when it is needed.
+
 ## Related Designs
 - 
 

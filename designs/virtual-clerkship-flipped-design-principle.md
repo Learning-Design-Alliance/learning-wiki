@@ -44,6 +44,15 @@ The article converted a traditional 4-week clerkship into a 2-week virtual rotat
 - [Virtual Flipped Neurology Clerkship Shelf Scores Comparable](../claims/virtual-flipped-neurology-clerkship-shelf-scores-comparable.md) [+M]
 - [Virtual Rotation Time And Resource Perceptions Favorable](../claims/virtual-rotation-time-and-resource-perceptions-favorable.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete recommended asynchronous preparatory work before the synchronous case sessions.
+2. **Synchronous case sessions** (apply): [Case-Based Learning](../elements/case-based-learning.md). Analyze salient clinical scenarios in interactive case-based synchronous sessions rather than passive lectures.
+3. **Shelf examination** (assess): [Summative Assessment](../elements/summative-assessment.md). Demonstrate the neurology clinical knowledge base on the NBME shelf examination.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - Flipped Learning
 - Mayer Multimedia Learning Theory

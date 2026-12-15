@@ -45,6 +45,13 @@ The AVP framework inserts an explicit behavioral-state module between the traine
 - [Avp Faithful Realization Alignment](../claims/avp-faithful-realization-alignment.md) [+M]
 - [Avp Weight Ablation Exploration Dominant](../claims/avp-weight-ablation-exploration-dominant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trainee turn** (practice): [Role-Playing](../elements/role-playing.md). The trainee produces a conversational turn with the virtual patient, practicing empathic responding and exploratory probing.
+2. **Per-turn scoring** (assess): [Assessment Mechanic](../elements/assessment-mechanic.md). LLM evaluators score the trainee's empathy and exploration on every turn.
+3. **Disclosure level update** (update): [Adaptive Learning](../elements/adaptive-learning.md). A dynamics module accumulates the turn scores into an ordinal disclosure level (G/M/H).
+4. **Conditioned patient reply** (respond): [Simulation](../elements/simulation.md). The LLM generates the patient's next utterance conditioned on that level, so what the patient reveals stays contingent on the trainee's performance.
+
 ## Related Designs
 
 - [Transcript-derived patient profiles conditioning virtual patient behavior across seven dimensions](transcript-derived-virtual-patient-profiles.md)

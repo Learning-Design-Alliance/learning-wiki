@@ -48,6 +48,14 @@ A tablet game designed by a multidisciplinary team of early childhood educators,
 - [Game accuracy increases across sessions only in the encoding phase of the word-object task, and encoding accuracy exceeds recognition accuracy](../claims/encoding-accuracy-exceeds-recognition-across-sessions.md) [+W]
 - [Preschoolers benefit more from the tablet game than toddlers (cross-experiment comparison)](../claims/preschoolers-benefit-more-than-toddlers-tablet-game.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Encoding** (expose): no wiki element named. Presents a new word-object or letter-sound association a single time within a trial.
+2. **Recognition** (test): no wiki element named. Asks the child to recognize the just-encoded association in the same trial.
+3. **Vocalization** (produce): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has preschoolers say the response aloud for the supervising educator to evaluate.
+4. **Contingent feedback** (reinforce): [Immediate Feedback](../elements/immediate-feedback.md). Responds contingently to the child's answers right away within the game.
+5. **Remote monitoring** (oversee): no wiki element named. Lets a supervising educator watch and manage the child's sessions from afar.
+
 ## Related Designs
 - 
 

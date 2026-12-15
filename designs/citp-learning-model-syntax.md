@@ -49,6 +49,15 @@ The CITP learning model combines the Complex Instruction model with the Team Pro
 - [Citp Affects Cognitive Learning Results](../claims/citp-affects-cognitive-learning-results.md) [+M]
 - [Citp Affects Retention](../claims/citp-affects-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role cards** (assign roles): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Students take randomly assigned role cards as facilitator, note-taker, or recorder.
+2. **Idea selection** (select ideas): [Decision-Making](../elements/decision-making.md). Students choose ideas from the learning material.
+3. **Information gathering** (gather information): no wiki element named. Students collect information on the chosen ideas.
+4. **Discovery/Investigation** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). The teacher instructs students to solve problems through discovery/investigation.
+5. **Creative work** (create): no wiki element named. The students make creative work.
+6. **Presentation** (present): no wiki element named. The teacher instructs the students to present the results of their work in front of the class.
+
 ## Related Designs
 - 
 

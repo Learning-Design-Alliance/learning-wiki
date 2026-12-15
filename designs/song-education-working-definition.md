@@ -41,6 +41,14 @@ The article defines song education as its working definition: "the melodic singi
 - [Song Education Cultural Gains](../claims/song-education-cultural-gains.md) [+M]
 - [Song Education Lexicogrammatical Gains Limited](../claims/song-education-lexicogrammatical-gains-limited.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Song exposure** (exposure): no wiki element named. Learners receive sufficient and proper exposure to English songs.
+2. **Instructor guidance** (guidance): [Provide guidance](../elements/provide-guidance.md). The instructor guides learners as an integral part of the teaching-learning process.
+3. **Melodic singing** (practice): [Practice](../elements/practice.md). Learners practice the melodic singing of English songs.
+4. **Appreciation** (appreciation): no wiki element named. Learners appreciate the English songs they have sung and heard.
+5. **Analysis** (analysis): no wiki element named. Learners analyze English songs for phonological, lexico-grammatical and cultural gains.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ Learning interactives are generated in four stages (Figure 2): Planning (from a 
 ### Claims
 - [Generate Then Refine Raises Usable Simulations 3 5 To 69 3](../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (set objectives): no wiki element named. Turns an educator's request into teacher-approved learning objectives and a simulation idea.
+2. **Scaffolding** (level goals): no wiki element named. Expands the objectives into K=5 levelled goals the learner climbs.
+3. **Gen-UI** (generate simulation): [Simulation](../elements/simulation.md). Renders the idea and goals as a generated simulation UI via generate-then-refine critiques.
+4. **Guidance** (support solving): [Provide guidance](../elements/provide-guidance.md). Equips the interactive with tour, hints, solutions and feedback for the learner.
+
 ## Related Designs
 - 
 

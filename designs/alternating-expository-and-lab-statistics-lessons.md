@@ -40,6 +40,11 @@ The study's didactic activities for basic Statistics were organized so that thei
 ### Claims
 - [Positive Attitude Modeling Strategies Statistics Course](../claims/positive-attitude-modeling-strategies-statistics-course.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expository lesson** (present content): [Direct instruction](../elements/direct-instruction.md). Receives traditional expository teaching of basic statistics content.
+2. **Computer-lab practical lesson** (apply knowledge): [Simulation](../elements/simulation.md). Applies statistics content through software work, model creation and simulation on everyday-focused content, alternating with the expository lessons.
+
 ## Related Designs
 - 
 

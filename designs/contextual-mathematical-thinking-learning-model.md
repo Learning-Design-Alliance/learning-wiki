@@ -45,6 +45,18 @@ A learning model the authors develop by combining constructivism, problem-based 
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structuring its Grade VIII geometry lessons around contextual problems — opening with a contextual problem, individual and group investigation, presentation and discussion, and reflection — to develop higher-order thinking
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual problem** (orient): [Problem Presentation](../elements/problem-presentation.md). Opens the lesson by presenting students with a contextual problem.
+2. **Critical/analytical questioning** (provoke): [Conceptual Questioning](../elements/conceptual-questioning.md). Poses critical and analytical questions to raise students' thinking.
+3. **Investigation** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Has students investigate the contextual problem individually and in groups.
+4. **Presentation and discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Has students present their investigation findings and discuss them.
+5. **Reflection** (reflect): no wiki element named. Has students reflect on what they learned.
+6. **Higher-order thinking test** (assess): [Summative Assessment](../elements/summative-assessment.md). Closes the sequence with a test of higher-order thinking.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

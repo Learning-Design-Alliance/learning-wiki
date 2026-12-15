@@ -41,6 +41,15 @@ The article situates reading guides within high-structure (and flipped) course d
 - [Reading Guide Completion Exam Performance Correlation](../claims/reading-guide-completion-exam-performance-correlation.md) [+M]
 - [Reading Guide Implementation Recommendations](../strategies/reading-guide-implementation-recommendations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class content acquisition** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete instructor-designed reading guides to acquire course content before class.
+2. **In-class active learning** (apply): [In-Class Activities](../elements/in-class-activities.md). Spend class time on clicker questions, group work, discussion, and formative testing of misconceptions.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

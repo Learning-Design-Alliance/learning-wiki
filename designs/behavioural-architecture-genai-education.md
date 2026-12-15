@@ -41,6 +41,14 @@ The paper proposes behavioural architecture as an alternative to AI bans and con
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline pathway** (orient): no wiki element named. Start from the instructor-set pathway that gives the system something to adapt from.
+2. **Build learner understanding** (profile): no wiki element named. Surface personality, motivation and emotion through conversation to build the system's understanding early in the student's education.
+3. **Co-author the record** (co-author): no wiki element named. Have the student co-author the record the system keeps, distributing the designer role among educator, student and system.
+4. **Refine continuously** (refine): no wiki element named. Refine the system's understanding of the student over months rather than within a single course window.
+5. **Adapt to the learner** (adapt): [Adaptive Learning](../elements/adaptive-learning.md). Adapt to how the student learns, not only to what they learn next.
+
 ## Related Designs
 - 
 

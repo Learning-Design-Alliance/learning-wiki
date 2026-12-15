@@ -38,6 +38,14 @@ A reform approach that organizes introductory algebra concepts and skills around
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Function-centered framing** (organize): no wiki element named. Organizes the whole algebra course around the function as the central concept, treated as an underlying theme rather than a single chapter.
+2. **Real-world entry** (situate): no wiki element named. Situates the study of functions in real-world contexts that learners analyze.
+3. **Representation exploration** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students use a graphing calculator to explore different representations of functions.
+4. **Linking representations** (connect): no wiki element named. Learners link the symbolic, tabular and graphical views of the same function.
+5. **Operations over manipulation** (extend): no wiki element named. Learners work with operations on functions instead of practicing symbolic manipulation as the primary activity.
+
 ## Related Designs
 
 - [SURGE Symbolic: a disciplinarily integrated game organized around navigating and coordinating formal representations](surge-symbolic-disciplinarily-integrated-game.md)

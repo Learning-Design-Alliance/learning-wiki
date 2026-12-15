@@ -39,6 +39,11 @@ CNIP 2SC is a computer-mediated instructional package developed by the researche
 ### Claims
 - [Metacognitive Training Significant Numeracy Effect](../claims/metacognitive-training-significant-numeracy-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Computer-based teaching** (instruct): no wiki element named. Pupils are taught the numeracy concepts (Numbers and Numeration, Basic Operations, Measurement) through computers rather than the chalk method, with the researcher as teacher.
+2. **Exercise series** (practice): [Drill & Practice](../elements/drill-practice.md). Pupils work through the package's series of exercises while the researcher serves as teacher/facilitator.
+
 ## Related Designs
 - 
 

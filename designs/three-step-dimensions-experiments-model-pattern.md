@@ -42,6 +42,13 @@ The project follows the sequence typical of engineering and physics practice: st
 ### Claims
 - [Pbl Viscous Film Minimal Supervision Solution](../claims/pbl-viscous-film-minimal-supervision-solution.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dimensional analysis** (simplify): no wiki element named. Perform dimensional analysis to rationally simplify the problem.
+2. **Experiments** (measure): [Experimentation](../elements/experimentation.md). Design experiments whose data reveal an empirical relationship among the dimensionless parameters.
+3. **Theoretical modeling** (explain): no wiki element named. Build a theoretical model explaining the experimental data.
+4. **Report** (document): no wiki element named. Submit a short report after about a month, before solutions are discussed.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ This pattern is a laboratory examination design in which total test time is stan
 - [Most students paradoxically prefer bell-pacing, a pacing structure that led to greater reactive test anxiety, independent of the pacing structure itself.](../claims/students-prefer-pacing-structure-that-increases-anxiety.md) [~M]
 - [Students identifying as women reported higher levels of reactive test anxiety than students identifying as men, even after controlling for assigned pacing condition.](../claims/women-higher-reactive-test-anxiety-anatomy-lab.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced station progression** (pace): [Self-Paced Learning](../elements/self-paced-learning.md). Move through sequential specimen stations at their own discretion within a fixed total exam time.
+2. **Station questions** (assess): [Assess performance](../elements/assess-performance.md). Answer two questions at each specimen station focused on identifying anatomical structures.
+3. **Rest stations** (pause): no wiki element named. Pause at three evenly dispersed rest stations spread through the station sequence.
+4. **Linear completion** (complete): no wiki element named. Finish stations in order without revisiting, inside the standardized total time.
+
 ## Related Designs
 - 
 

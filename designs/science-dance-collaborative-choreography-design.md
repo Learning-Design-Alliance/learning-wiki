@@ -44,6 +44,14 @@ Two disciplinary courses (Polymer Science and Dance Choreography) each taught as
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): each course teaches its own discipline separately (~80% of sessions, plus basic choreography exercises and science-concept introductions as foundations), then mixed science–dance groups combine both in an integrative build—choreography developed from scientific concepts and performed as the shared artifact that neither discipline could produce alone
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Separate disciplinary instruction** (teach each discipline): no wiki element named. Each course covers its required disciplinary content in its own sessions.
+2. **Foundational exercises and concepts** (build shared basics): no wiki element named. Students do basic choreography exercises and get introduced to science concepts suited for choreography.
+3. **Interdisciplinary group development** (build shared choreography): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Small mixed science–dance groups propose and develop choreography based on scientific concepts.
+4. **Performance** (demonstrate the artifact): no wiki element named. Groups perform their collaborative choreography for an audience.
+5. **Post-performance discussion** (reflect together): [Class Discussion](../elements/class-discussion.md). The audience and performers discuss the performances.
+
 ## Related Designs
 - 
 

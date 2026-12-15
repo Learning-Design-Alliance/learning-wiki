@@ -43,6 +43,15 @@ The Los Padillas Wildlife Sanctuary is a 5-acre experiential education facility 
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): the fourth-grade pond-restoration unit, which launches an authentic restoration project, sustains inquiry through researching ponds across town and learning from experts, and produces the restored pond as its tangible product
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pond research** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Fourth-graders research ponds across town to open their restoration unit.
+2. **Expert learning** (guidance): [Provide guidance](../elements/provide-guidance.md). Learners learn from experts as part of the unit.
+3. **Pond restoration** (act): [Act](../elements/act.md). Learners carry out the restoration of a pond as the unit's project.
+
 ## Related Designs
 
 - [Genius Hour: student-elected enrichment blocks in the extended day with showcase events](genius-hour-elected-enrichment-blocks.md)

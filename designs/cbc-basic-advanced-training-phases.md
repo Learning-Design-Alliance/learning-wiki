@@ -40,6 +40,19 @@ The Colégio Brasileiro de Cirurgiões training pathway is divided into a basic 
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing robotic surgery training from theoretical didactics (Learn) through procedural observation (See) and simulation practice (Practice) to supervised real console surgery (Do) with a final standard-based evaluation (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical training** (build knowledge): no wiki element named. Complete at least 30 hours of theoretical training in robotic surgery.
+2. **Simulation training** (rehearse skills): [Simulation](../elements/simulation.md). Practice technical competencies in simulation for at least 20 hours.
+3. **In-service exposure** (immerse): no wiki element named. Gain in-service exposure in the clinical setting for at least 4 hours.
+4. **Procedural observation** (observe experts): [Demonstration](../elements/demonstration.md). Observe at least 5 robotic procedures being performed.
+5. **Assistant participation** (assist): [Guided Practice](../elements/guided-practice.md). Participate as an assistant in at least 10 procedures in the advanced phase.
+6. **Console surgery under supervision** (perform supervised): [Procedural Learning](../elements/procedural-learning.md). Perform console surgery under supervision in at least 10 procedures.
+7. **Final evaluation** (certify): [Summative Assessment](../elements/summative-assessment.md). Undergo final evaluation by a qualified tutor.
+
 ## Related Designs
 
 - [Hybrid training model combining short-term certification and fellowship pathways for robotic cardiac surgery in Brazil](hybrid-training-model-robotic-cardiac-surgery-brazil.md)

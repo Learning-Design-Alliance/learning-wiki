@@ -39,6 +39,12 @@ The study implemented seven lessons as 11 online reading comprehension modules, 
 ### Claims
 - [Qmp Automated Formative Evaluations No Significant Reading Gains](../claims/qmp-automated-formative-evaluations-no-significant-reading-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the paper** (input): [Assigned Readings](../elements/assigned-readings.md). Read a paper in the field of kinesiology assigned within the online module.
+2. **Do the exercises** (practice): no wiki element named. Complete several exercises related to that reading.
+3. **Get automated feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive automated immediate feedback from the formative evaluation of the exercises.
+
 ## Related Designs
 - 
 

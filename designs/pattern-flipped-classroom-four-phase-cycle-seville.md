@@ -41,6 +41,16 @@ The article organises its flipped classroom implementation, following Reidsema e
 ### Claims
 - [Flipped Classroom Knowledge Acquisition Gains Seville](../claims/flipped-classroom-knowledge-acquisition-gains-seville.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vision** (content exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students watch illustrative YouTube videos and Blackboard video tutorials for each content block before class.
+2. **Activities** (pre-class processing): no wiki element named. Students take Cornell-method notes on the pre-class content.
+3. **Synthesis** (retrieval warm-up): [Practice Testing](../elements/practice-testing.md). The session opens with a Kahoot quiz and doubt-solving.
+4. **Implementation** (application): [Application](../elements/application.md). Students create, review, and consolidate the concepts through tasks such as analysing the film 300.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

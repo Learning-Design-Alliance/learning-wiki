@@ -40,6 +40,15 @@ The intervention is an asynchronous, mastery-based package consisting of a grade
 - [Module Usage Less Chemistry Experience](../claims/module-usage-less-chemistry-experience.md) [+M]
 - [Postquiz Scores Improve Mastery](../claims/postquiz-scores-improve-mastery.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prequiz** (diagnose): [Quizzes](../elements/quizzes.md). Complete the graded prequiz in week 1.
+2. **Feedback with module links** (direct): [Provide Feedback](../elements/provide-feedback.md). Receive feedback with hyperlinks to the relevant modules.
+3. **Choose modules** (navigate): no wiki element named. Choose which of the six optional modules to engage.
+4. **Student-narrated videos** (instruct): no wiki element named. Watch optional 5–20 min instructional videos narrated by former students.
+5. **Practice problems** (practice): no wiki element named. Work the 22 practice problems targeting the six chemistry-in-biology concepts.
+6. **Postquiz** (assess mastery): [Assess performance](../elements/assess-performance.md). Take the graded postquiz in week 2 before midterm 1, with mastery at 90% correctness.
+
 ## Related Designs
 - 
 

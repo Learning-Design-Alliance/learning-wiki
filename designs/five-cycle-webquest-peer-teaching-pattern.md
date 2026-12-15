@@ -41,6 +41,15 @@ The intervention pattern organized instruction into five cycles of four 120-minu
 ## Patterns Used
 - [WebQuest](../patterns/webquest.md): The design's five cycles run the WebQuest pattern's phases in its setting: an orientation session frames the WebQuest, candidates surf teacher-curated WebQuest lessons in the lab, work in sub-groups to gather and transform information, and prepare lesson plans as culminating artifacts peer-taught and assessed against the WebQuest's evaluation rubric
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (frame): no wiki element named. Candidates are oriented to the WebQuest before the cycles begin.
+2. **Surf** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Candidates surf the WebQuest's teacher-curated lessons in the university lab.
+3. **Teamwork** (collaborate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Sub-groups work together to gather and transform information.
+4. **Information exchange** (share): [Peer Discussion](../elements/peer-discussion.md). Sub-groups exchange the information they gathered in one big circle.
+5. **Peer-teaching** (teach): [Peer Teaching](../elements/peer-teaching.md). Each candidate chooses a WebQuest lesson, prepares a lesson plan, and peer-teaches it at the end of the cycle.
+6. **Feedback and assessment** (assess): [Provide Feedback](../elements/provide-feedback.md). A post conference assesses the peer-taught performance against the WebQuest's evaluation rubric.
+
 ## Related Designs
 - 
 

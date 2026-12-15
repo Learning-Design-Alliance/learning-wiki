@@ -45,6 +45,17 @@ A two-part elective for fourth-year medical students consolidating osteoporosis 
 - [Pbl Elective Osteoporosis Course I Higher Test Scores](../claims/pbl-elective-osteoporosis-course-i-higher-test-scores.md) [+M]
 - [Pbl Elective Osteoporosis Course Ii Higher Test Scores](../claims/pbl-elective-osteoporosis-course-ii-higher-test-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-directed e-learning** (instruct): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Delivers 10 hours of self-directed e-learning on an online platform as a structured knowledge framework before the seminars.
+2. **Case topic preparation** (prepare): no wiki element named. Students prepare an assigned case topic before the seminar.
+3. **PBL case seminar** (apply): no wiki element named. Students present their reasoning in interactive seminars built on clinical cases while faculty guide the debate.
+4. **Faculty feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Faculty give feedback on students' case reasoning aligned with established clinical practice.
+5. **Multiple-choice assessment** (assess): [Assess performance](../elements/assess-performance.md). A scaled multiple-choice test with a 70% passing threshold determines mastery.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

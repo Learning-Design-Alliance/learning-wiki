@@ -42,6 +42,16 @@ The review argues that EVH training should use a surgical skill curriculum train
 - Melt Evh Training Programme [+M]
 - [Progressive Structured Evh Training Strategy](../strategies/progressive-structured-evh-training-strategy.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the EVH programme from theoretical knowledge through equipment practice to progressively introduced clinical skills, with OSATS performance assessment at each stage
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical knowledge** (build knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners gain theoretical knowledge reinforcing vein integrity preservation.
+2. **Equipment training** (train coordination): no wiki element named. Learners train on equipment to improve hand-eye coordination.
+3. **Progressive clinical skills** (apply skills): no wiki element named. Clinical practical skills are introduced gradually.
+4. **OSATS evaluation** (assess mastery): [Assess performance](../elements/assess-performance.md). Every step is evaluated with validated OSATS, with benchmark criteria allowing progression.
+
 ## Related Designs
 - 
 

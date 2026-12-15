@@ -41,6 +41,16 @@ The article applies the pedagogy of multiliteracies, in which literacy is treate
 ### Claims
 - [Preschool Folktale Program Increased Critical Thinking Qualitative](../claims/preschool-folktale-program-increased-critical-thinking-qualitative.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experiencing** (Encounter): no wiki element named. Learners experience the known and the new within each folk-tale thematic unit.
+2. **Conceptualizing** (Naming): no wiki element named. Learners conceptualize by naming and with theory.
+3. **Analyzing** (Critical analysis): no wiki element named. Learners analyse functionally and critically.
+4. **Applying** (Creative application): [Application](../elements/application.md). Learners apply their learning appropriately and creatively.
+
+## Principles Applied
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - 
 

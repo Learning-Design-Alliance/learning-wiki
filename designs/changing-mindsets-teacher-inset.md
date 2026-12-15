@@ -39,6 +39,13 @@ A professional development course of two half-days of training in which Universi
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept introduction** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens the first training session by introducing Dweck's mindset concept and the US evidence of impact.
+2. **Culture reconsideration** (reframe): no wiki element named. Has teachers reconsider whole-school and classroom culture around expectations, language, rewards, and mistakes.
+3. **Classroom application** (apply): no wiki element named. Teachers apply the approach and specific techniques in their own classrooms at their discretion.
+4. **Review and troubleshooting** (support): [Provide guidance](../elements/provide-guidance.md). Second session, 6–8 weeks later, reviews teachers' experiences and helps resolve implementation challenges.
+
 ## Related Designs
 - 
 

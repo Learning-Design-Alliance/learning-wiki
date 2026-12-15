@@ -43,6 +43,14 @@ The event paired a six-day series of introductory Spanish- and English-language 
 ### Claims
 - [Spanish Quantum Hackathon 220 Registrants 66 Percent Beginners](../claims/spanish-quantum-hackathon-220-registrants-66-percent-beginners.md) [+W]
 
+## Patterns Used
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): The five-day hackathon runs the full sprint sequence—teams of 2-5 form around a shared challenge, the six-day introductory workshop series levels up beginners' skills, and teams intensively build a first quantum computing project with mentor support—adapted for Spanish-speaking beginners in Latin America
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Six-day introductory workshops** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduce quantum computing applications such as optimization, chemistry, algorithms, machine learning and games at an introductory level.
+2. **Five-day hackathon build** (apply): [Guided Practice](../elements/guided-practice.md). Build a first quantum computing project in a team of 2-5 with mentor support in Spanish.
+
 ## Related Designs
 - 
 

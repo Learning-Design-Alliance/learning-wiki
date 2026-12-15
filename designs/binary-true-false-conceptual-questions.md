@@ -39,6 +39,11 @@ The article recommends replacing four-choice multiple-choice items with a binary
 ### Claims
 - [80 Percent Students Complete Within 50 Minutes](../claims/80-percent-students-complete-within-50-minutes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conceptual True/False section** (assess concepts): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answer decidable True/False statements worth fixed credit per item in the conceptual section of the timed test.
+2. **Free-response quantitative problems** (solve problems): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Work free-response quantitative problems with the time saved by the binary conceptual format.
+
 ## Related Designs
 - [Efficient One Hour Unit Test Format](efficient-one-hour-unit-test-format.md)
 

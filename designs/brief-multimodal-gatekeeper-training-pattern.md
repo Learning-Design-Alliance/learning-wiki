@@ -44,6 +44,13 @@ A two-hour community event pattern combining three components in fixed order: "T
 - [Brief Gatekeeper Training Self Efficacy Gains](../claims/brief-gatekeeper-training-self-efficacy-gains.md) [+M]
 - [Gatekeeper Training High Satisfaction No Harm](../claims/gatekeeper-training-high-satisfaction-no-harm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Film screening** (engage): no wiki element named. Opens the two-hour community event by screening a film appropriate to the population.
+2. **QPR lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents questioning, persuading, and referring in a 15-minute lecture before practice.
+3. **Dyadic role play** (practice): [Role-Playing](../elements/role-playing.md). Has learners rehearse gatekeeper skills in dyads with a scripted scenario and skill feedback form.
+4. **Expert Q&A panel** (answer questions): [Open-Ended Discussion](../elements/open-ended-discussion.md). Closes the event with a moderated panel of bicultural, bilingual experts responding to written audience questions.
+
 ## Related Designs
 - 
 

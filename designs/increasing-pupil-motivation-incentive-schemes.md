@@ -42,6 +42,14 @@ Two incentive schemes for Year 11 pupils in deprived English secondary schools, 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Endowment** (allocates stake): no wiki element named. Pupils are given £80 per half-term or event tickets framed as theirs to lose.
+2. **Effort monitoring** (monitors effort): [Assess performance](../elements/assess-performance.md). Schools monitor pupils' effort across attendance, behaviour, classwork and homework.
+3. **Threshold deduction** (deducts losses): no wiki element named. Fixed-rate amounts are deducted when pupils miss thresholds in the four domains.
+4. **Feedback letter** (reports performance): [Provide Feedback](../elements/provide-feedback.md). Pupils receive letters each half-term detailing performance and how it determined rewards.
+5. **Reward** (delivers reward): no wiki element named. Pupils keep the remaining money or attend a pupil-chosen event if enough tickets are retained.
+
 ## Related Designs
 - 
 

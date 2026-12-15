@@ -42,6 +42,15 @@ Each experimental exercise pairs an open task text (e.g. "Calculatethemomentofin
 ### Claims
 - [Survey Motivation Interest Positive Reports Criticized](../claims/survey-motivation-interest-positive-reports-criticized.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture demonstration** (orient): [Demonstration](../elements/demonstration.md). Sees demonstration experiments in the lecture that visualize the physical content of the exercise topic.
+2. **Open authentic task** (pose problem): [Problem Scenario](../elements/problem-scenario.md). Receives an open task text asking for a physical quantity to be calculated from measured data.
+3. **Detailed hints** (scaffold): [Provide guidance](../elements/provide-guidance.md). Works through hints covering physical assumptions, experimental precautions, modelling approximations and data-analysis preparation.
+4. **Measurement** (experiment): [Experimentation](../elements/experimentation.md). Sets up the apparatus and takes measurements, applying physical concepts to the authentic experimental problem.
+5. **Data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyses the measured data to obtain the requested quantity and estimate measurement uncertainties.
+6. **Tutorial debrief** (discuss): no wiki element named. Discusses experimental problems and limitations of the setup and measuring devices in an additional tutorial.
+
 ## Related Designs
 - Smart Physics Lab Concept
 

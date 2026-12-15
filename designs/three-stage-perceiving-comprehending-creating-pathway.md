@@ -39,6 +39,12 @@ Drawing on the Beijing Normal University "Black Box, Grey Box, White Box" cognit
 ### Claims
 - [Dual Track Comparison Activates Isomorphism Awareness](../claims/dual-track-comparison-activates-isomorphism-awareness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perceiving (black box)** (experience): [Simulation](../elements/simulation.md). Use AI-powered graphing tools experientially to perceive what AI does.
+2. **Comprehending (grey box)** (activation): [Comparing Cases](../elements/comparing-cases.md). Activate isomorphism awareness through dual-track comparative analysis and reflection on prediction failures.
+3. **Creating (white box)** (creation): no wiki element named. Experience the machine learning pipeline with graphical programming tools to create with AI.
+
 ## Related Designs
 
 - Awareness Of Technological Isomorphism

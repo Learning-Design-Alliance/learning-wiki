@@ -40,6 +40,12 @@ For each objective, an expert Russian teacher writes a detailed script describin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expert presentation** (present content): [Direct instruction](../elements/direct-instruction.md). Receives the expert teacher's scripted presentation of the material for each objective.
+2. **Continuous questioning** (elicit answers): [Structured Questioning](../elements/structured-questioning.md). Answers the questions the script poses on every screen, roughly every half minute.
+3. **Scripted responses** (respond adaptively): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Gets the script's planned response to their answer, including handling of misconceptions.
+
 ## Related Designs
 - Genie2 Its System
 

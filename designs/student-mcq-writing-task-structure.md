@@ -44,6 +44,16 @@ A reusable course-level design in which each student creates at least two MCQs p
 - [Student Mcqs Majority Application Analysis](../claims/student-mcqs-majority-application-analysis.md) [+M]
 - [Shallow Peer Feedback Student Mcqs](../claims/shallow-peer-feedback-student-mcqs.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scaffolding session** (Prepares): [Provide guidance](../elements/provide-guidance.md). A 30-minute session introduces the pedagogical rationale and question-writing guidance before the task begins.
+2. **MCQ authoring** (Generates questions): [Question Formulation](../elements/question-formulation.md). Each student writes at least two MCQs per topic module with a stem, correct answer, plausible distractors, and explanations justifying each option.
+3. **Peer rating** (Reviews peers): [Peer Review](../elements/peer-review.md). Students rate peers' questions on a six-point scale and tag them by topic, with commenting encouraged but not required.
+4. **Answering peer MCQs** (Practices retrieval): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Each student correctly answers at least twenty peer-generated MCQs per module.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

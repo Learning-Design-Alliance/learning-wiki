@@ -46,6 +46,17 @@ The CCL model is a collaborative-based learning model designed to enhance studen
 - [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](../claims/constructivist-strategies-enhance-critical-thinking-engagement.md) [+W]
 - [Student responses to CCL-PhET learning were very positive, averaging about 90% across the four groups](../claims/ccl-phet-very-positive-student-response.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification** (orient): [Simulation](../elements/simulation.md). Groups identify the science problem they will work on while exploring a PhET simulation.
+2. **Idea exploration** (generate ideas): no wiki element named. Groups explore ideas for approaching the problem they identified.
+3. **Collaborative experimentation** (test ideas): [Experimentation](../elements/experimentation.md). Groups experiment together to try out the ideas they explored.
+4. **Elaboration of creativity items** (create): no wiki element named. Groups elaborate their experimental findings into creative products such as unusual uses, hypotheses, and science productions.
+5. **Evaluation** (evaluate): no wiki element named. Groups evaluate the creative work they produced at the end of the sequence.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Engineering Design-Based Learning (EDBL) as a six-stage iterative pedagogical framework](edbl-six-stage-framework.md)

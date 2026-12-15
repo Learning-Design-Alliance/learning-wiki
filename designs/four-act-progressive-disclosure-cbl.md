@@ -40,6 +40,13 @@ A scripted 4-act CBL model that progressively releases key information with teac
 - [Genai Progressive Disclosure Cbl Case Analysis](../claims/genai-progressive-disclosure-cbl-case-analysis.md) [+M]
 - [Genai Cbl Reasoning Dimensions](../claims/genai-cbl-reasoning-dimensions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Act 1: Problem framing** (frame and hypothesize): no wiki element named. Frames the case problem and generates initial hypotheses from the minimum information released.
+2. **Act 2: History and lab cues** (elicit and verify): [Progressive Disclosure](../elements/progressive-disclosure.md). Elicits the occupational history and works with laboratory cues released only at this stage.
+3. **Act 3: Field investigation** (investigate and attribute): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Conducts the field investigation and attributes the exposure.
+4. **Act 4: Management and prevention** (decide and act): [Decision-Making](../elements/decision-making.md). Makes management and prevention decisions for the case.
+
 ## Related Designs
 - 
 

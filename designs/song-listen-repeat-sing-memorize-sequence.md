@@ -43,6 +43,14 @@ The article's experimental treatment followed a fixed sequence of activities bui
 - [Music Improves Children Intonation](../claims/music-improves-children-intonation.md) [+M]
 - [Music Improves Children Stress Pattern Recognition](../claims/music-improves-children-stress-pattern-recognition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lyrics preview** (prepare): no wiki element named. Learners read the distributed lyrics and ask about new words before hearing the song.
+2. **Repeated listening** (model): [Demonstration](../elements/demonstration.md). Learners listen to the song twice, treating the recorded music as the pronunciation model.
+3. **Part-by-part repetition** (drill): [Part-task practice](../elements/part-task-practice.md). The researchers stop the song part by part and students repeat each part carefully.
+4. **Group singing** (perform): [Guided Practice](../elements/guided-practice.md). Students sing along with the recorded music several times while the teacher does not sing.
+5. **Memorization** (consolidate): no wiki element named. Students memorize the song in groups.
+
 ## Related Designs
 - 
 

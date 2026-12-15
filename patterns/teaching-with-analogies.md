@@ -123,6 +123,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Gravitational analogy between mechanical and electrical potential energy as a framework for teaching electric potential and voltage](../designs/gravitational-analogy-electric-potential.md)
 - [Four-level structural analogy between QTris and qubit Quantum Mechanics: observables, states, unitary operations, measurement](../designs/qtris-qm-four-level-structural-analogy.md)
 - [Acoustic–quantum analogy: the straw pipe as a formal model of the infinite square well](../designs/straw-infinite-well-acoustic-quantum-analogy.md)
+- [Population-dynamics progression framework for introducing MCMC: two states, three states, then many discrete and continuous states](../designs/population-dynamics-mcmc-teaching-framework.md)
 
 ## Key Sources
 - Dincer, S. (2011). Exploring the Impacts of Analogies on Computer Hardware. The Turkish Online Journal of Educational Technology, 10(2). https://eric.ed.gov/?id=EJ932231

@@ -44,6 +44,13 @@ Forskarkursen ("The science course") is a special course at Hulebäcksgymnasiet 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the course sequences months of weekly preparatory training (reading scientific papers, discussing ethical dilemmas) into a one-week research stint inside a university research group, culminating in an authentic research artifact (report and poster presentation)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Application & selection** (select): no wiki element named. Students apply to the course and are chosen for motivation rather than grades.
+2. **Weekly preparation** (prepare): no wiki element named. Students spend weekly lesson hours training to read scientific papers and discuss ethical scientific dilemmas.
+3. **University research week** (research): [Research](../elements/research.md). Students carry out a one-week research stint inside a university research group.
+4. **Report & poster** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students culminate the course by producing a report and poster presentation of their research.
+
 ## Related Designs
 - 
 

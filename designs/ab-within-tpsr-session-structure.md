@@ -43,6 +43,16 @@ The article's hybrid EG sessions combined TPSR strategies with 10 minutes of act
 ### Claims
 - [Ab Tpsr Pattern Timing Across Intervention](../claims/ab-tpsr-pattern-timing-across-intervention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Awareness** (set expectations): no wiki element named. The teacher sets expectations and explains the session's value to open the session.
+2. **Responsibility in action** (practice): [Exercise Breaks](../elements/exercise-breaks.md). Learners work on tasks embedding responsibility strategies, with active breaks of 5–10 minutes of physical activity inserted.
+3. **Group assembly/meeting** (check understanding): [Class Discussion](../elements/class-discussion.md). The group assembles and open questions check the session's objectives.
+4. **Self and co-evaluation** (evaluate): [Self-Assessment](../elements/self-assessment.md). Learners evaluate themselves and each other using the thumb technique.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 - 
 

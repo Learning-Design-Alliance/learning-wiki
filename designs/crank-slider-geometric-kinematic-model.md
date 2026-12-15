@@ -43,6 +43,14 @@ A closed-form model derived from mechanism geometry: cart position x(t) = R cos(
 - Crank Slider Video Model Fit R2 095 [+M]
 - [Crank Slider Accelerometer Fit Agreement Video](../claims/crank-slider-accelerometer-fit-agreement-video.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running the full cycle in a calculus-based intro physics setting: students construct the closed-form crank-slider model from mechanism geometry, derive velocity/acceleration predictions, and collect video and accelerometer data to quantify model–experiment agreement (R² fit)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Geometric derivation** (derive): no wiki element named. Derive a closed-form position equation for the cart from the crank and rod geometry, then differentiate it for velocity and acceleration.
+2. **Test predictions** (test): [Experimentation](../elements/experimentation.md). Test the model's predicted cart motion against experimental measurements of the mechanism.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The pattern substitutes a data logger with a smartphone so that every student ca
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Personal equipment** (equip): no wiki element named. Each student uses a personal smartphone as their own measuring tool instead of sharing a data logger in a scheduled lab.
+2. **Conduct experiments** (experiment): [Experimentation](../elements/experimentation.md). Students run authentic physics experiments with sensor-aware apps anytime and anywhere.
+3. **Analyze data** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyze the real-time experimental data collected with their personal device.
+
 ## Related Designs
 - 
 

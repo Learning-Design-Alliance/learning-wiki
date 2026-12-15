@@ -45,6 +45,14 @@ An elective course, "Competence and Safety in Pain Medicine", combining training
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Short lectures** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Begin the training with two short lectures on pain-medicine topics.
+2. **Simulated-patient scenarios** (practice): [Role-Playing](../elements/role-playing.md). Work through three simulated-patient scenarios in small groups of three students.
+3. **Scenario feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive feedback after each simulated-patient scenario.
+4. **Ward bedside teaching** (apply): [Guided Practice](../elements/guided-practice.md). Learn in clinical situations with real acute and chronic pain patients on the ward.
+5. **Practical examinations** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Sit checklist-based practical examinations on communication and therapy skills on the two exam days.
+
 ## Related Designs
 - 
 

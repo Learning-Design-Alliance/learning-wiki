@@ -41,6 +41,12 @@ The article names and describes four core pedagogical principles. "Theory-Practi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fundamental concepts** (explain): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts the progression with rigorous theoretical explanations of fundamental concepts.
+2. **Hands-on implementation** (practice): [Practice](../elements/practice.md). Combines each topic's theory with hands-on implementation exercises.
+3. **Authentic application** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Grounds examples and exercises in real-world use cases and industry scenarios.
+
 ## Related Designs
 - 
 

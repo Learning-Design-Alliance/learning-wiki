@@ -44,6 +44,13 @@ A curricular pattern in which more experienced students teach basic clinical ski
 - [Aalplus Osce Feedback Ratings](../claims/aalplus-osce-feedback-ratings.md) [+M]
 - [Aalplus Cross Cohort Consistency](../claims/aalplus-cross-cohort-consistency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Near-peer teaching** (teach): [Peer Teaching](../elements/peer-teaching.md). More experienced students teach basic clinical skills to junior students over multiple semesters.
+2. **Theory and hands-on practice** (practice): [Practice](../elements/practice.md). Students combine theory with hands-on practice of basic clinical skills in the consecutive curriculum.
+3. **Formative OSCE** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students complete a compulsory but unmarked OSCE rated by tutor assessors with standardized checklists.
+4. **Structured feedback** (feedback): [Feedback](../elements/feedback.md). Tutors point out completed and missing checklist points and give proposals for improvement.
+
 ## Related Designs
 - Peer Teaching
 - Formative Assessment

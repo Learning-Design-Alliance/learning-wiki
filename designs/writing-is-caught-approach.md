@@ -39,6 +39,13 @@ An approach to writing instruction holding that writing competence is "acquired 
 ### Claims
 - [Fus Meaningful Writing No Quality Advantage](../claims/fus-meaningful-writing-no-quality-advantage.md) [-S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Literacy-rich immersion** (Immerse): no wiki element named. Immerses young writers in a literacy-rich environment full of real reasons to write and read.
+2. **Purposeful real writing** (Write): no wiki element named. Writes plentifully for real purposes across genres, purposes, and audiences in meaningful contexts.
+3. **Sharing & collaboration** (Share): no wiki element named. Shares and displays writing so learner-authored texts become things peers read and respond to.
+4. **Teachable-moment instruction** (Responsive guidance): [Provide guidance](../elements/provide-guidance.md). Receives in-the-moment guidance at teachable moments instead of systematic explicit teaching.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ An instructional tool in which bilingual kindergarten teachers worked as "cultur
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): running weekly detective-framed treasure hunts in which small teams solve sequenced culturally-themed puzzles and analyze clues on Gather.town maps, followed by post-game reflection debriefs
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cultural detective role** (embody): [Role-Playing](../elements/role-playing.md). Work as cultural detectives in small groups inside the Gather.town virtual environment.
+2. **Weekly treasure hunt** (explore): no wiki element named. Navigate weekly treasure hunts across culturally-themed maps with spatial audio.
+3. **Puzzle and clue solving** (analyze): no wiki element named. Solve sequenced culturally-themed puzzles and analyze clues in small teams.
+4. **Post-game reflection debrief** (reflect): [Class Discussion](../elements/class-discussion.md). Discuss the cultures encountered in post-game reflection discussions.
+
 ## Related Designs
 - 
 

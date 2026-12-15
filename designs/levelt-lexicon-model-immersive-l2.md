@@ -42,6 +42,13 @@ The study grounds its intervention in Levelt's (1989) lexicon model of language 
 - [Peer Support Gains Low Achievers](../claims/peer-support-gains-low-achievers.md) [+M]
 - Peer Support Immersive Multimedia Speaking [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersive input** (exposure): [Multimedia Learning](../elements/multimedia-learning.md). Experience recorded native-speaker video and audio as the main medium of instruction in place of the teacher.
+2. **Repeated replay** (practice): [Drill & Practice](../elements/drill-practice.md). Replay video clips and recordings over and over until the language can be reproduced as native speakers do.
+3. **Peer negotiation** (negotiation): [Peer Interaction](../elements/peer-interaction.md). Negotiate meaning and form with peers in peer support activities.
+4. **Teacher scaffolding** (support): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Receive teacher scaffolding and feedback when peers cannot push learners' ZPD.
+
 ## Related Designs
 - 
 

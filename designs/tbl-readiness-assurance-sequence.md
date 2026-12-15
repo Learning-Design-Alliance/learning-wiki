@@ -45,6 +45,15 @@ The article describes TBL as an instructional activity sequence of three main st
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): running the readiness-assurance phases in its healthcare-professions setting: individual closed-answer IRAT, team GRAT consensus retest on the same questions, appeals, and instructor clarification after pre-class preparation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students complete assigned reading materials before class so they come prepared to every session.
+2. **IRAT** (assess individually): [Individual Response](../elements/individual-response.md). Each student answers the readiness assurance test MCQs individually.
+3. **GRAT** (build consensus): [Consensus Discussion](../elements/consensus-discussion.md). Teams re-answer the same MCQs through consensus-building discussion.
+4. **Appeals** (restore credit): no wiki element named. Teams appeal disputed answers to restore credit.
+5. **Instructor feedback** (clarify misconceptions): [Provide Feedback](../elements/provide-feedback.md). The instructor gives whole-class feedback addressing misconceptions.
+6. **Application** (apply concepts): no wiki element named. Prepared participants move on to application-stage problem solving with course concepts.
+
 ## Related Designs
 - 
 

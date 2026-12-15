@@ -42,6 +42,15 @@ The DeepSeek-assisted writing condition is the AI-scaffolded instructional setti
 - [Deepseek Assisted Writing Higher Intrinsic Motivation](../claims/deepseek-assisted-writing-higher-intrinsic-motivation.md) [+M]
 - [Deepseek Assisted Writing Higher Writing Self Efficacy](../claims/deepseek-assisted-writing-higher-writing-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft the abstract** (task): no wiki element named. Drafts a 500-600-word IEEE-formatted abstract within the 90-minute laboratory session.
+2. **AI-assisted composing** (support): [Provide guidance](../elements/provide-guidance.md). Uses DeepSeek for ideas generation, organising contents, integrating literature, and developing academic expression.
+3. **Iterative revision** (refine): [Generative Processing](../elements/generative-processing.md). Reviews and modifies AI outputs across multiple iterations rather than accepting them passively.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

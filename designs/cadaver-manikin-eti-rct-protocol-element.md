@@ -40,6 +40,12 @@ This element is the study's training-and-assessment protocol: fourth-year medica
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instructor-led training session** (practice): [Guided Practice](../elements/guided-practice.md). Complete a 30-minute instructor-led ETI session on an unembalmed cadaver or a Laerdal airway management trainer.
+2. **Cadaver ETI test** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform endotracheal intubation by direct laryngoscopy on a separate unembalmed cadaver.
+3. **Blinded video review** (evaluate): [Assess performance](../elements/assess-performance.md). Have the recorded intubation performance scored by two intervention-blinded reviewers for time to successful ETI and POGO.
+
 ## Related Designs
 - [Cadaver Vs Manikin Similar Time To Eti](../claims/cadaver-vs-manikin-similar-time-to-eti.md)
 

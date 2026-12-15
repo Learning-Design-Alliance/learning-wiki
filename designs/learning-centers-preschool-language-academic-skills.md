@@ -41,6 +41,12 @@ Learning centers are classroom arrangements that the study established and organ
 ### Claims
 - [Learning Center Arrangements Support Language Literacy Math Skills](../claims/learning-center-arrangements-support-language-literacy-math-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up centers** (prepare): no wiki element named. Learning centers are established and organized within the preschool classroom so children can use them.
+2. **Daily center use** (engage): no wiki element named. Children use the centers for about 75–90 minutes daily for eight weeks to support language and academic skills.
+3. **Measure outcomes** (assess): [Assess performance](../elements/assess-performance.md). Children's language and academic outcomes are measured with standardized scales and teacher interviews.
+
 ## Related Designs
 - [Daily 75 90 Minute Learning Center Sessions](../strategies/daily-75-90-minute-learning-center-sessions.md)
 

@@ -42,6 +42,14 @@ Origami instruction is "a lesson delivery where the teacher leads students to di
 - Origami Manova Omnibus 17 Percent Variance [+M]
 - [Origami Geometric Knowledge Significant Gain](../claims/origami-geometric-knowledge-significant-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher-led folding** (construct): [Guided Practice](../elements/guided-practice.md). Learners fold each of the six origami models while the teacher leads the folding phase.
+2. **Unfold and deduce** (discover): [Guided Inquiry](../elements/guided-inquiry.md). Unfold the completed model so learners deduce geometric properties from the resultant figure.
+3. **Shape discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the shapes formed by folding and their properties.
+4. **Summary time** (consolidate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Summarize the geometric vocabulary, concepts and properties covered in the lesson.
+5. **Peer teaching** (teach): [Peer Teaching](../elements/peer-teaching.md). In the final lesson on lesson design, learners run peer teaching sessions.
+
 ## Related Designs
 - 
 

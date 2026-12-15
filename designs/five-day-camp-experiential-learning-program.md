@@ -40,6 +40,16 @@ A five-day camp intervention in which 46 Faculty of Sports Sciences students eng
 ### Claims
 - [Camp Time Group Interaction Life Skills Wellbeing](../claims/camp-time-group-interaction-life-skills-wellbeing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Camp experiential activities** (engage): no wiki element named. Take part actively in the camp's experiential activities instead of regular academic routines.
+2. **Interactive gamified techniques** (enact): [Role-Playing](../elements/role-playing.md). Adopt roles and perspectives through role-playing, conscience alley, and thought tracking.
+3. **Life skills & wellbeing development** (develop): no wiki element named. Build life skills across the five WHO domains and subjective wellbeing.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

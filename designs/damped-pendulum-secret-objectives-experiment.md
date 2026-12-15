@@ -42,6 +42,14 @@ A simple pendulum with a paper cone on the bob is presented as a worked example 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expect viscous decay** (Activate expectation): [Prediction](../elements/prediction.md). Students bring the expectation that the pendulum's amplitude decays exponentially, as viscous damping predicts.
+2. **Run the pendulum** (Experiment): [Experimentation](../elements/experimentation.md). Students experiment with a simple pendulum whose string is secretly secured with a friction-introducing knot at the pivot.
+3. **Observe the decay data** (Analyze data): [Data Analysis](../elements/data-analysis.md). Students observe and analyze the amplitude data, which shows linear rather than exponential decay.
+4. **Hit the discrepancy** (Confront): [Discrepant Events](../elements/discrepant-events.md). Students confront their preconceptions when the observed data disagree with the damping model they expected.
+5. **Identify the mechanism** (Revise model): no wiki element named. Students revise their model to identify the dominant damping mechanism and test the limits of the theoretical model.
+
 ## Related Designs
 - 
 

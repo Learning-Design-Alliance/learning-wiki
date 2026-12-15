@@ -46,6 +46,14 @@ Each module in the set "lasts for 3 weeks (21 weeks total for the whole set)", w
 
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): running its theory→model→real-experiment arc across the module's days: theory reading with starter code in the introduction, students coding models as simulation homework, then an experimental session checking the models against reality
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): the final day's comparing, redesigning, and redoing work, where students juxtapose their coded models with experimental results and revise them
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orient): [Assigned Readings](../elements/assigned-readings.md). Opens each module with theory reading and instructor-provided starter code.
+2. **Model-building homework** (build): [Simulation](../elements/simulation.md). Students code models as simulation homework and design experiments.
+3. **Experimental session** (test): [Experimentation](../elements/experimentation.md). An experimental session checks the students' coded models against reality.
+4. **Final comparison day** (revise): [Model Revision](../elements/model-revision.md). Students compare, redesign, and redo their work.
 
 ## Related Designs
 - 

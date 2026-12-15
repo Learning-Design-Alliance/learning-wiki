@@ -41,6 +41,15 @@ The study organized Microsoft Mathematics activities during lectures based on th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem solving** (solve): [Technology Integration](../elements/technology-integration.md). Uses Microsoft Mathematics during lecture to work toward solving Calculus problems.
+2. **Calculation** (compute): [Drill & Practice](../elements/drill-practice.md). Uses the tool for calculation practice of focused skills.
+3. **Visualization** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Uses the tool to see a function, the concept taught, or a problem situation more clearly.
+4. **Graphing** (graph): [Technology Integration](../elements/technology-integration.md). Uses the tool to graph functions and link parameters to their graphical representation.
+5. **Exploratory** (explore): no wiki element named. Uses the tool to explore functions and problem situations rather than only receive conclusions.
+6. **Confirmatory** (confirm): [Immediate Feedback](../elements/immediate-feedback.md). Uses the tool to check and confirm results against the graphical representation.
+
 ## Related Designs
 
 - [Three-purpose framework for using Microsoft Mathematics in Calculus lectures](three-purpose-tool-use-microsoft-mathematics.md)

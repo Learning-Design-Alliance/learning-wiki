@@ -44,6 +44,14 @@ The article designed a five-phase learning tactic embedded in the campus Integra
 ## Patterns Used
 - [Structured Peer Review](../patterns/structured-peer-review.md): structuring the essay-writing sequence so students exchange peer feedback on their argumentative essay drafts and then revise them before the post-test
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction with pre-test** (Orient and baseline): [Assess performance](../elements/assess-performance.md). Introduce the tactic and measure learners' starting knowledge with a pre-test.
+2. **Reading and essay writing** (Build and produce): [Argument Construction](../elements/argument-construction.md). Have learners read source material and write an argumentative essay draft.
+3. **Peer feedback** (Exchange critique): [Peer Feedback](../elements/peer-feedback.md). Have students exchange detailed feedback on each other's argumentative essay drafts.
+4. **Revision** (Improve the draft): [Revision](../elements/revision.md). Have learners revise their essays based on the peer feedback received.
+5. **Post-test** (Measure outcomes): [Assess performance](../elements/assess-performance.md). Assess learning gains in essay writing, feedback quality, and domain knowledge after revision.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,16 @@ The report organizes the intervention around a "4-step formative assessment proc
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Create assignments** (prepare): no wiki element named. Teacher creates standards-aligned assignments from OERs or Skill Builders.
+2. **Assist students** (support): [Immediate Feedback](../elements/immediate-feedback.md). Students work with help delivered as immediate feedback, hints, and explanations.
+3. **Assess class performance** (measure): [Assess performance](../elements/assess-performance.md). Teacher reviews performance reports to identify student needs.
+4. **Analyze answers together** (discuss): [Class Discussion](../elements/class-discussion.md). Whole class discusses misconceptions using projected anonymized reports.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [AI-integrated LMS for middle school with bounded, policy-gated AI assistance embedded in everyday coursework](ai-integrated-lms-bounded-assistance-middle-school.md)

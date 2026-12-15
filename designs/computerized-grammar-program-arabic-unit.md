@@ -39,6 +39,18 @@ A researcher-designed computerized instructional program covering one unit from 
 
 ### Claims
 
+## Patterns Used
+- [Programmed Instruction](../patterns/programmed-instruction.md): delivering the Arabic grammar unit as a computerized sequence of small steps ordered easy-to-difficult, each with immediate feedback, culminating in unit evaluation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives** (orient): no wiki element named. Starts the unit by presenting its general and specific objectives.
+2. **New concepts** (present): no wiki element named. Presents the unit's new grammar concepts.
+3. **Activities and games** (practice): no wiki element named. Works through the unit's activities and educational games.
+4. **Easy-to-difficult steps** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves through the grammar content in sequential steps ordered from easy to difficult.
+5. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate feedback on each step before continuing.
+6. **Unit evaluation** (assess): [Summative Assessment](../elements/summative-assessment.md). Completes the evaluation that ends the grammar unit.
+
 ## Related Designs
 - 
 

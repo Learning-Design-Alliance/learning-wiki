@@ -40,6 +40,12 @@ Research-project groups observed with the Lick Observatory 1-m telescope remotel
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn observing** (prepare): no wiki element named. Students first learn about observing before their session can be scheduled.
+2. **Remote observing session** (collect): [Research](../elements/research.md). Research-project groups observe with the Lick 1-m telescope remotely from the CfAO conference room, assisted by an on-site astronomer, to gather project data.
+3. **Project data analysis** (analyze): no wiki element named. Groups analyze the data their observing session supplied for their research projects.
+
 ## Related Designs
 
 - [Night-laboratory station rotation with three simultaneous activities for large non-major classes](night-lab-station-rotation.md)

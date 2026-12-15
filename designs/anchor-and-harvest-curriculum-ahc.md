@@ -39,6 +39,14 @@ AHC is a domain-informed, rule-based training system for Craftax-Full that, as t
 ### Claims
 - [Ahc Beats Native Ppo Craftax](../claims/ahc-beats-native-ppo-craftax.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Achievement-unit practice** (target subskills): [Part-task practice](../elements/part-task-practice.md). Trains on achievement, family, and depth units enumerated from Craftax's fixed achievement set.
+2. **Progress harvest** (assess progress): no wiki element named. Has its session-ending training states harvested as five-part progress signatures.
+3. **Start-state practice** (stage practice): [Drill & Practice](../elements/drill-practice.md). Practices from start states built by combining harvested signatures with procedurally generated floor-indexed worlds.
+4. **Difficulty annealing** (adapt challenge): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Trains under a difficulty parameter that is annealed toward native dynamics.
+5. **Original-task anchor** (anchor transfer): [Practice](../elements/practice.md). Closes each cycle by practicing the original task under ordinary resets.
+
 ## Related Designs
 - 
 

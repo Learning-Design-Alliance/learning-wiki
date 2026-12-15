@@ -44,6 +44,12 @@ A preregistered experimental paradigm in which children watch an experimenter de
 - [Young children can self-initiate external metacognitive strategies and transfer them across contexts, with flexibility increasing over the preschool and early school years](../claims/young-children-self-initiate-external-metacognitive-strategies.md) [+W]
 - [From age 6, children deploy effective external strategies on most trials, with strategy number, combination, and order varying widely within and across age groups](../claims/from-age-six-effective-external-strategies-most-trials.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experimenter demonstration** (modeling): [Demonstration](../elements/demonstration.md). An experimenter shows children how to mark the hidden prize's location so they can retrieve it later.
+2. **Test trials** (practice): no wiki element named. Children get six trials as opportunities to spontaneously adopt the external marking strategy.
+3. **Transfer task** (assessment): [Transfer Tasks](../elements/transfer-tasks.md). Children who used the marking strategy at least once tackle a conceptually similar but structurally distinct task to assess strategy flexibility.
+
 ## Related Designs
 - 
 

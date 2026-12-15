@@ -39,6 +39,12 @@ The model operationalizes abstract environmental factors into measurable interve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physical environment immersion** (immersion): no wiki element named. Surrounds students with campus-level evidence-based cultural immersion.
+2. **Classroom guideline integration** (instruction): [Simulation](../elements/simulation.md). Integrates six BPSO guidelines into eight core courses through evidence-based situational simulations.
+3. **Practice application** (application): [Application of Knowledge](../elements/application-of-knowledge.md). Creates clinical and community-based application opportunities.
+
 ## Related Designs
 
 - [Ecological education model for evidence-based practice competency integrates educational ecology theory with the IEO framework](ecological-education-model-ebp-nursing.md)

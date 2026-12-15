@@ -41,6 +41,11 @@ Event Horizon, by Faisal Abdu'Allah with Maryam Ladoni, consists of photographic
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View the portraits** (encounter): [Public Display](../elements/public-display.md). See scientists holding self-selected meaningful artifacts that reveal something about each of them.
+2. **Join the installation** (contribute): [Public Product](../elements/public-product.md). Choose a personally meaningful artifact and be photographed so your portrait is added to the installation.
+
 ## Related Designs
 - Messages Icecube Gallery Exhibit
 

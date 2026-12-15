@@ -41,6 +41,15 @@ The article's software embodies a repeating lesson-unit design: each grammatical
 ## Patterns Used
 - [Programmed Instruction](../patterns/programmed-instruction.md): running the grammar content as small self-paced sections, each with an active exercise response that is immediately confirmed or corrected, behind a Test Yourself check and a closing exam
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Audio-visual explanation** (present content): [Direct instruction](../elements/direct-instruction.md). Opens each grammatical sub-title with audio-visual explanation and examples.
+2. **Exercises** (practice): [Practice](../elements/practice.md). Works exercises to check understanding of the sub-title.
+3. **Immediate feedback** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate feedback after the completion of each section.
+4. **Test Yourself** (self-check): [Quizzes](../elements/quizzes.md). Completes the Test Yourself section that ends the unit's components.
+5. **Drills** (consolidate): [Drill & Practice](../elements/drill-practice.md). Works drills that support overall understanding.
+6. **Comprehensive exam** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Sits the comprehensive exam drawn from General Secondary Certificate examinations that closes the program.
+
 ## Related Designs
 
 - [Didactic template structuring each e-learning lesson with objectives, explanation, practice, self-assessment and tests](elearning-lesson-didactic-template.md)

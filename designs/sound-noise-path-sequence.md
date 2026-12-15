@@ -41,6 +41,15 @@ A unit-level sequence that starts by introducing waves and characterizing sound 
 ### Claims
 - [Optional Lab Distributed Time Weak Assessment Limits](../claims/optional-lab-distributed-time-weak-assessment-limits.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sound as waves** (introduce): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Introduces waves and characterizes sound as a particular wave.
+2. **Production and phonemes** (study): no wiki element named. Studies human sound production and phonemes.
+3. **Hearing and transduction** (study): no wiki element named. Studies how sound is perceived and transduced by the ear.
+4. **Defining noise** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Arrives at a shared definition of noise.
+5. **Signal-to-noise ratio** (extend): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Extends noise to physical measurements via signal-to-noise ratio.
+6. **Interest-shaped issues** (tailor): no wiki element named. Shapes later issues on students' interests such as environment, pollution, health and music.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,16 @@ A client-server, browser-shell software developed to display learning scenes and
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through learning scenes** (present content): no wiki element named. Progresses through a fixed sequence of learning scenes on the IF-Clauses EFL grammar topic.
+2. **Interact while activity is recorded** (capture activity): no wiki element named. Mouse, keyboard and screen activity is recorded for each learning scene the learner completes.
+3. **Bayesian updater processes the data** (update model): no wiki element named. Recorded timer feedbacks are stored and fed to the Bayesian updater to update the learner model.
+4. **Receive next style-matched scene** (adapt delivery): [Adaptive Learning](../elements/adaptive-learning.md). The system supplies the next pre-generated scene matched to the learner's learning style.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 
 - [Bayesian student modeling middleware based on FSLSM with dynamic threshold updating](bayesian-student-modeling-middleware-fslsm.md)

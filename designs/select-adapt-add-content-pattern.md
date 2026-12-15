@@ -41,6 +41,13 @@ The SCY design pattern treats instructional design as selecting a reusable pedag
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define goals** (frame): no wiki element named. Decide the target group and learning goals before choosing a scenario.
+2. **Select scenario** (select): [Scenario-Based Learning](../elements/scenario-based-learning.md). Choose one of the 12 reusable pedagogical scenario blueprints.
+3. **Adapt scenario** (adapt): [Scenario-Based Learning](../elements/scenario-based-learning.md). Tailor the scenario to context by leaving out LASs or ELOs that do not fit.
+4. **Instantiate with content** (instantiate): no wiki element named. Specify assignments, resources, and ELO-specific information within the scenario framework.
+
 ## Related Designs
 - 
 

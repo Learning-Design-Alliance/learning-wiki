@@ -42,6 +42,18 @@ A unit-level instructional design that taught the twelfth-grade topic linear pro
 - [No Achievement Difference Realistic Context Linear Programming](../claims/no-achievement-difference-realistic-context-linear-programming.md) [+M]
 - [8Th Graders Perceived Realistic Context Material Lifelike Easier](../claims/8th-graders-perceived-realistic-context-material-lifelike-easier.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Review prerequisites** (reinforce): no wiki element named. Review prerequisite linear inequalities with two variables before new content.
+2. **Enter realistic context** (situate): [Real-World Math](../elements/real-world-math.md). Encounter rewritten textbook content set in the local farming and agricultural product sale business.
+3. **Learn through contextual questions** (guide): [Guided Inquiry](../elements/guided-inquiry.md). Work through a series of contextual questions that lead toward the mathematical concepts.
+4. **Introduce linear programming** (teach): no wiki element named. Move through three units introducing linear programming after the prerequisite review.
+5. **Work in cooperative teams** (collaborate): no wiki element named. Learn the material together in six heterogeneous teams of six students.
+6. **Apply the concept** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Apply linear programming in a final unit after it has been introduced.
+
+## Principles Applied
+- [Cultural & Life Experiences Connections](../principles/cultural-life-experiences-connections.md)
+
 ## Related Designs
 - 
 

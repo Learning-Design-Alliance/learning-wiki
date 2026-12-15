@@ -44,6 +44,14 @@ A student laboratory setup in which a red LED source is modulated by an optical 
 - Lock In Sensitivity Orders Of Magnitude Improvement [+M]
 - Modulated Power Law Distance Fit [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modulated source setup** (configure): no wiki element named. Sets up the chopper-modulated red LED, the light sensor at its 100× gain setting, and the USB-6210 acquisition interface.
+2. **Acquire at each distance** (measure): [Experimentation](../elements/experimentation.md). Varies the source-detector distance between 5.7 cm and 270 cm while the LabView VI acquires 20,000 samples at 600 Hz at each distance.
+3. **Chopper on/off contrast** (compare): [Comparing Cases](../elements/comparing-cases.md). Takes data sets with the chopper on and off to see the difference between modulated and non-modulated techniques.
+4. **Software demodulation** (demodulate): [Data Analysis](../elements/data-analysis.md). Works with the stored reference and detector time streams to demodulate the signal in software.
+5. **Frequency-domain analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyzes the acquired time-stream data in the frequency domain to understand the lock-in technique.
+
 ## Related Designs
 - 
 

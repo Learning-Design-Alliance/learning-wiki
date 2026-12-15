@@ -40,6 +40,15 @@ A three-credit, three-hours-per-week semester course in which students read and 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read and discuss articles** (foundation): [Assigned Readings](../elements/assigned-readings.md). Read and discussed one or two teaching-and-learning articles weekly.
+2. **Pair up and choose focus** (planning): [Class Discussion](../elements/class-discussion.md). Worked in pairs of their choosing, chose their tutorial focus, and set goals and performance targets discussed in class.
+3. **Design tutorials** (creation): no wiki element named. Designed two 25-minute introductory physics tutorials on DC circuits and electromagnetic induction.
+4. **Iterate with instructor and TA** (refinement): [Review](../elements/review.md). Iterated tutorial versions with the instructor and TA before testing them on classmates.
+5. **Test on classmates** (rehearsal): [Peer Teaching](../elements/peer-teaching.md). Tested the tutorial versions on classmates.
+6. **Deliver in college recitations** (performance): no wiki element named. Delivered the tutorials in authentic college recitation classes.
+
 ## Related Designs
 
 - [Adapted Engineering LA Program pedagogy workshop with weekly online reflections](engineering-la-pedagogy-workshop-element.md)

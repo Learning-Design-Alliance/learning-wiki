@@ -40,6 +40,12 @@ Integrative learning is an instructional design that helps students make connect
 ### Claims
 - [Water Module Changes All Four Daet Themes](../claims/water-module-changes-all-four-daet-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Semester learning tasks** (structure work): [Learning Tasks](../elements/learning-tasks.md). The module is broken into components and learning tasks spread across the semester.
+2. **Data collection & analysis** (investigate): [Data Analysis](../elements/data-analysis.md). Each task requires students to collect data and subject it to thorough analysis.
+3. **Holistic decision analysis** (integrate perspectives): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students learn engineering decisions cannot be made without consulting a broad range of constituents, as social issues shape those decisions.
+
 ## Related Designs
 - 
 

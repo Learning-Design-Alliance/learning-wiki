@@ -43,6 +43,13 @@ The cascade model is a tiered training structure in which "the participants are 
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): scaling phonics training to rural EFL teachers by first training a selected tier of provincial-level trainers, who then cascade the same training through county-level trainers down to ordinary teachers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruit and assess trainers** (select): [Assess performance](../elements/assess-performance.md). Recruit well-performed EFL teachers with an English diploma and assess them through oral test, written test, trial teaching, and descriptive assessment before they serve as trainers.
+2. **Expert training tier** (train): no wiki element named. Phonics experts train the selected teachers as provincial-level trainers in pronunciation, phonics, and training skills.
+3. **County training tier** (cascade): no wiki element named. Provincial-level trainers, acting as agents of change, train local trainers at county level.
+4. **Ordinary teacher training tier** (deliver): no wiki element named. County-level trainers deliver the same phonics training down to ordinary rural EFL teachers.
+
 ## Related Designs
 
 - [In-service professional support system for rural EFL teachers](rural-efl-professional-support-system.md)

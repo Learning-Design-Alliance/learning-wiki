@@ -49,6 +49,17 @@ The article frames haptic virtual reality simulation as a training tool that "co
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](../claims/haptic-simulator-force-feedback-accuracy-gains.md) [~W]
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](../claims/vr-enhances-practical-skill-acquisition-with-barriers.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Haptic simulator training** (immerse): [Simulation](../elements/simulation.md). Train on endodontic access cavity preparation in a haptic virtual reality environment pairing 3D visualization with tactile feedback.
+2. **Supervised practice** (supervise): no wiki element named. Attempt preparations under a single instructor following a standard protocol, with faculty oversight.
+3. **On-screen validation** (validate): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate on-screen validation of each access cavity preparation attempt.
+4. **Deliberate repetition** (automatize): [Drill & Practice](../elements/drill-practice.md). Repeat procedures in the controlled setting to automatize procedural steps and reduce cognitive load.
+5. **Clinical transition** (transfer): no wiki element named. Move into first-time endodontic treatment of real patients carrying the automatized skills.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 
 - [Simulation-based mastery learning (SBML) framework integrating constructivist and behavioral learning theories](sbml-constructivist-behavioral-framework-probing.md)

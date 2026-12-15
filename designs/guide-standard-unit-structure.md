@@ -40,6 +40,13 @@ Each GUIDE unit is the smallest teaching-ready element, corresponding to one con
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core-idea slides** (present): [Direct instruction](../elements/direct-instruction.md). Slides introduce the problem, define inputs/outputs, highlight common pitfalls, and include an example.
+2. **Short video** (review): no wiki element named. Students use a short video for self-study and review of the unit.
+3. **Colab lab** (practice): no wiki element named. Students execute a runnable end-to-end workflow and see the expected artifacts.
+4. **Related papers** (connect): no wiki element named. Students read related papers connecting the unit to its research context.
+
 ## Related Designs
 - 
 

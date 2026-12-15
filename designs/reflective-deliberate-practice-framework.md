@@ -42,6 +42,16 @@ Reflective Deliberate Practice (RDP) is a proposed synergistic debriefing framew
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): the practice half of its proposed RDP framework, in which interprofessional ED teams run short resuscitation cycles with moment-of-error coach interruption, immediate directive feedback, and rewind-and-repeat, paired alongside reflective debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rapid-cycle practice** (practice): [Practice](../elements/practice.md). Run short resuscitation cycles as an interprofessional ED team.
+2. **Moment-of-error feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Stop at the moment of error for directive coach feedback, then rewind and repeat the cycle.
+3. **Reflective debriefing** (debrief): [Debrief](../elements/debrief.md). Reflect on the why behind performance in interval or final cumulative debriefing alongside the practice.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - [Deliberate Practice](../principles/deliberate-practice.md)
 - Debriefing

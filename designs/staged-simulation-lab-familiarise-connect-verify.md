@@ -39,6 +39,13 @@ The RTR laboratory activity sequences learning into stages designed to manage co
 ### Claims
 - [Rtr Predominantly Active Hands On Learning](../claims/rtr-predominantly-active-hands-on-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interface familiarisation** (orient): [Simulation](../elements/simulation.md). Students first familiarise themselves with the simulation interface.
+2. **Theory connection** (connect): no wiki element named. Connect selected theories and phenomena of special relativity to their observations.
+3. **Student-designed verification** (apply): [Experimentation](../elements/experimentation.md). Apply their understanding by designing and carrying out an experiment to verify time dilation.
+4. **Visual log book** (document): [Creating Visual Representations](../elements/creating-visual-representations.md). Throughout, keep in pairs a visual log book connecting abstract theory to visual effects, which is assessed.
+
 ## Related Designs
 - 
 

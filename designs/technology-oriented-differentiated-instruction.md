@@ -39,6 +39,13 @@ The article presents technology-oriented Differentiated Instruction as an approa
 ### Claims
 - [Technology Oriented Di Raises Third Grade Science Motivation](../claims/technology-oriented-di-raises-third-grade-science-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multi-format content** (receive): [Multimedia Instruction](../elements/multimedia-instruction.md). Encounter the same science content presented in more than one way.
+2. **Preferred-style work** (practice): no wiki element named. Work through tasks and activities that meet their desires in their preferred style.
+3. **Chosen-media product** (express): [Multi-mode expression](../elements/multi-mode-expression.md). Express their understanding in the media they choose.
+4. **Active participation** (engage): no wiki element named. Feel ownership of the lesson and take part actively.
+
 ## Related Designs
 - 
 

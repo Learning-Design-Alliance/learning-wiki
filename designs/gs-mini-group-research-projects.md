@@ -45,6 +45,15 @@ A course component in which graduate students work in small groups of 2-4 to car
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the component from literature-review foundations and class-time interview-technique practice into an independent research cycle that produces an authentic artifact — analyzed student-reasoning data and a draft of research-based learning materials
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Literature review** (ground): [Research](../elements/research.md). Build the project on a literature review that grounds the instrument design.
+2. **Interview-technique practice** (practice): [Guided Practice](../elements/guided-practice.md). Practice clinical interview techniques in class before conducting their own interviews.
+3. **Clinical interviews** (gather): [Interviews](../elements/interviews.md). Design interview protocols and conduct individual interviews on a topic.
+4. **Survey development** (develop): no wiki element named. Use the interview results to develop free-response and multiple-choice surveys to get written data.
+5. **Data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze data from a relevant population.
+6. **Learning-materials draft** (design): no wiki element named. Design a draft set of narrowly focused learning materials matched to their data and the literature.
+
 ## Related Designs
 - 
 

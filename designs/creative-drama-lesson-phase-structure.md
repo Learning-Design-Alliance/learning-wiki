@@ -44,6 +44,12 @@ The article's example drama lesson is organized into named phases: "Preparation"
 ## Patterns Used
 - [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): running its sixth-grade IT lesson as a warm-up, group improvisation, and relaxation drama cycle to teach communication tools
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (warm-up): [Act It Out](../elements/act-it-out.md). Warms up with music and freeze-animation of communication tools.
+2. **Improvisation** (improvise): [Role-Playing](../elements/role-playing.md). Students with the same tools gather in the same groups and create a scene with these tools, guided by open-ended questions.
+3. **Relaxation** (unwind): no wiki element named. Learners share feelings, walk to music, and do muscle relaxation.
+
 ## Related Designs
 - 
 

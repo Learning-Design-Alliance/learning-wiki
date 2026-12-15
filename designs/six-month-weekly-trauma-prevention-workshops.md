@@ -41,6 +41,12 @@ The article's educational model consists of "Weekly educational workshops" held 
 - [Road Safety Education Reduces Drunk Driving Adolescents](../claims/road-safety-education-reduces-drunk-driving-adolescents.md) [+M]
 - [Road Safety Education Reduces Seat Belt Non Use Drivers](../claims/road-safety-education-reduces-seat-belt-non-use-drivers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-program survey** (baseline measure): [Assess performance](../elements/assess-performance.md). Each student completes an individual survey on safety-device use and attitudes toward alcohol and driving before the workshops begin.
+2. **Weekly workshops** (teach): [Visual Imagery](../elements/visual-imagery.md). Students attend weekly two-hour sessions over six months explaining trauma mechanisms, crash images, pre-hospital care, surgery, and lasting sequelae.
+3. **Post-program survey** (measure impact): [Assess performance](../elements/assess-performance.md). Students complete the individual survey again after the workshops to measure behavioral impact.
+
 ## Related Designs
 - 
 

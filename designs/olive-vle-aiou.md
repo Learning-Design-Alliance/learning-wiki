@@ -39,6 +39,13 @@ Olive (Online Learning Institute of Virtual Education) is the virtual learning e
 ### Claims
 - [Online Instruction Improves Tefl Teaching Skills Pakistan](../claims/online-instruction-improves-tefl-teaching-skills-pakistan.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online study material** (deliver content): no wiki element named. Learners study the online study material delivered through the Olive virtual learning environment.
+2. **Tutorials** (guide learning): [Provide guidance](../elements/provide-guidance.md). Learners take part in tutorials supporting the online MA TEFL programme.
+3. **Assignment submission** (collect work): [Submission](../elements/submission.md). Learners submit their assignments through the VLE.
+4. **Tutor feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Tutors give feedback on the assignments learners have submitted.
+
 ## Related Designs
 - 
 

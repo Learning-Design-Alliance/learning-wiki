@@ -41,6 +41,13 @@ A university international relations course built around the board game Diplomac
 ### Claims
 - [Game Sessions Increase Epistemic Emotions Except Boredom](../claims/game-sessions-increase-epistemic-emotions-except-boredom.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Work through the reading that opens each weekly cycle before the lecture.
+2. **Lecture with small-group discussion** (instruct): [Peer Discussion](../elements/peer-discussion.md). Attend the 1.5-hour lecture and discuss concepts in small groups.
+3. **Game session** (apply): [Negotiation](../elements/negotiation.md). Play Diplomacy in two-player teams, negotiating under three revised win-conditions tied to IR theories.
+4. **Online discussion tasks** (reflect): no wiki element named. Complete online discussion tasks following the game session.
+
 ## Related Designs
 - 
 

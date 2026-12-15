@@ -43,6 +43,20 @@ A debriefer training course in which a trainer plays a standardized learner (an 
 - [The authors argue SL simulation via video conference is a flexible debriefer-training model adaptable across expertise levels and professions, enabling deliberate hands-on practice regardless of distance or time](../claims/sl-simulation-flexible-distance-independent-training.md) [+W]
 - [Beta testing of the course led to design changes: dropping pre-briefing, focusing each session on one PEARLS element, and adding breakout-room individual feedback](../claims/beta-tests-shaped-sl-simulation-course-design.md) [+W]
 
+## Patterns Used
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): novice physician debriefers rehearse debriefing in five short repeated Zoom encounters with a trainer playing a standardized learner, with the performance named (PEARLS elements) and judged (OSAD) and immediate individual trainer feedback after each encounter
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-watch and plan** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Pre-watch the sample video and prepare a debriefing plan from the provided 72-slide self-learning materials.
+2. **Breakout-room wait** (prepare and reflect): no wiki element named. Wait in a separate Zoom breakout room, preparing and reflecting before taking a turn.
+3. **SL debrief simulation** (practice): [Simulation](../elements/simulation.md). Practice debriefing while the trainer plays a standardized learner, with each session targeting one PEARLS framework element.
+4. **Recorded for OSAD rating** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have the conducted simulation video recorded so the debriefing performance can receive an OSAD rating.
+5. **Immediate individual feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate individual trainer feedback right after the debriefing practice.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

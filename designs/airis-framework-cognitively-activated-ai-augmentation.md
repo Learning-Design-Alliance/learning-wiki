@@ -40,6 +40,15 @@ AIRIS (Activate – Inquire – Reflect with Intelligent Support) is a three-pha
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activate** (prepare): [Prediction](../elements/prediction.md). Students commit to predictions about the phenomenon before AI use, building on prior direct instruction.
+2. **Inquire** (investigate): [Inquiry](../elements/inquiry.md). Students investigate the physics problem with intelligent AI support during AI use.
+3. **Reflect** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Students evaluate AI outputs and evidence to refine their understanding after AI use.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

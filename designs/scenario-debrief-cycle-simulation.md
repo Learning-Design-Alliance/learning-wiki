@@ -42,6 +42,15 @@ Each training unit pairs a short immersive simulation with a longer instructor-f
 ### Claims
 - [Sbme Increases Readiness Neurological Emergencies](../claims/sbme-increases-readiness-neurological-emergencies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live simulation** (experience): [Simulation](../elements/simulation.md). Act through a short immersive emergency-care scenario while instructors adjust the simulated patient's condition based on participant performance.
+2. **Video-assisted debriefing** (guided reflection): [Debrief](../elements/debrief.md). Examine the scenario in an instructor-facilitated debrief that uses video aids to address gaps in knowledge and skills.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - [Practice With Simulated People](../patterns/practice-with-simulated-people.md)
 

@@ -44,6 +44,13 @@ A training curriculum for RNs, PTs, and OTs delivered in two 4-hour sessions led
 ### Claims
 - [Adapted Cr Training Increases Home Care Clinician Knowledge](../claims/adapted-cr-training-increases-home-care-clinician-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background on Cardiac Rehabilitation** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Grounds learners in cardiac rehabilitation background before the competency content.
+2. **Clinical foundations** (teach): no wiki element named. Teaches exercise physiology with the FITT equation and 2-minute walk test, nutrition, and risk factor management.
+3. **Patient engagement strategies** (teach): no wiki element named. Covers behavioral change and motivational interviewing, caregiver engagement, and the teach-back method.
+4. **Application to Practice** (transfer): no wiki element named. Has learners apply the adapted AACVPR competencies to home care practice.
+
 ## Related Designs
 - 
 

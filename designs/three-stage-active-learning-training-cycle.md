@@ -43,6 +43,12 @@ A weekly preparation cycle in which a coordination team distinct from the teache
 ### Claims
 - [Active Learning Reduces Failure Rate Intro Physics Chile](../claims/active-learning-reduces-failure-rate-intro-physics-chile.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activity design** (prepare): no wiki element named. A coordination team distinct from the teachers designs the coming week's activities, starting two weeks before the semester.
+2. **Joint review** (review): no wiki element named. The coordination team reviews the designed activities with the professors and teaching assistants who will run them.
+3. **Classroom implementation** (implement): [In-Class Activities](../elements/in-class-activities.md). The teachers then implement the activities as active learning in lectures, with professors and teaching assistants present simultaneously.
+
 ## Related Designs
 - 
 

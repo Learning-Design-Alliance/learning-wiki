@@ -44,6 +44,12 @@ Freshman Projects is a required one-credit semester course at Loyola University 
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): The course dedicates the semester to an open-ended project each student defines with a faculty advisor and carries through to an end-of-term presentation, matching the pattern's choose–advise–present arc
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project design** (define): no wiki element named. Each first-year student designs a project with a faculty member.
+2. **Semester investigation** (investigate): [Research](../elements/research.md). Carries out an experimental and/or theoretical analysis across the semester.
+3. **Final presentation** (communicate): no wiki element named. Presents the project's findings at the end of the term.
+
 ## Related Designs
 - [Undergraduate Particle Physics Education Recommendations](../strategies/undergraduate-particle-physics-education-recommendations.md)
 

@@ -40,6 +40,16 @@ The program's core instructional pattern is a roughly two-month stay in which th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Match to a host program** (placement): no wiki element named. Is matched to a research group's training program that fits their skills and interests.
+2. **Integrate into the group** (immersion): no wiki element named. Is embedded in the active research group as fully as possible.
+3. **Work on a real project** (authentic work): [Whole-task performance](../elements/whole-task-performance.md). Carries out a real project within the group, from data analysis to component design.
+4. **Group meetings** (presentation): [Peer Interaction](../elements/peer-interaction.md). Presents and discusses their results with the group in a wide professional environment.
+
+## Principles Applied
+- [Mentoring and Coaching](../principles/mentoring-and-coaching.md)
+
 ## Related Designs
 - 
 

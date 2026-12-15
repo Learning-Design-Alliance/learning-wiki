@@ -41,6 +41,17 @@ A faculty development programme conducted remotely between 2020 and 2022 in whic
 - [Web20 Tool Use Increased Large Effects](../claims/web20-tool-use-increased-large-effects.md) [+M]
 - [A UDL-based faculty development programme significantly increased medical educators' adoption of all three UDL principles from zero prior use](../claims/udl-training-increases-principle-adoption-medical-faculty.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Remote session** (deliver): no wiki element named. Attend a four-hour training session delivered live on the university's distance education platform.
+2. **Interactive videos** (present): no wiki element named. Engage with interactive videos presented as part of the session.
+3. **Hands-on tool training** (practice): [Digital Tools](../elements/digital-tools.md). Get hands-on training in UDL-aligned Web 2.0 tools such as Padlet, Wooclap, and Kahoot.
+4. **Group activities** (collaborate): no wiki element named. Work through collaborative group activities with fellow faculty during the session.
+5. **Real-time Q&A** (clarify): [Class Discussion](../elements/class-discussion.md). Ask questions and get answers in real time during the session.
+
+## Principles Applied
+- [Universal Design For Learning](../principles/universal-design-for-learning.md)
+
 ## Related Designs
 - 
 

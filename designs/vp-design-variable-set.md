@@ -40,6 +40,15 @@ The authors deliberately encoded a set of design variables into two 30-minute mu
 ### Claims
 - [Vp Learning Core Phenomenon Four Categories](../claims/vp-learning-core-phenomenon-four-categories.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Worked example** (model): [Worked Examples](../elements/worked-examples.md). Studies a worked example as one of the case's built-in learning strategies.
+2. **Navigate the case** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Moves through the musculoskeletal VP case under its branching or linear narrative with freedom of navigation.
+3. **Menu-driven history taking** (inquire): no wiki element named. Takes the virtual patient's history by choosing which questions to ask from menus.
+4. **Differential diagnosis listing** (hypothesize): no wiki element named. Lists candidate diagnoses for the case to apply clinical reasoning to musculoskeletal medicine.
+5. **Answer embedded questions** (assess): [Assess performance](../elements/assess-performance.md). Answers the case's multiple-choice, key feature, and Bayesian reasoning questions.
+6. **Feedback and score** (correct): [Provide Feedback](../elements/provide-feedback.md). Receives feedback from the case's feedback mechanisms and sees the visible scoring system.
+
 ## Related Designs
 - 
 

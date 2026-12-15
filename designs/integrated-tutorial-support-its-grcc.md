@@ -42,6 +42,14 @@ ITS is a short-term developmental education intervention combining supplemental 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First-day screening** (diagnose): [Assess performance](../elements/assess-performance.md). A first-day arithmetic survey identifies students placing in the lowest third of Beginning Algebra.
+2. **Small-group tutoring** (practice): [Guided Practice](../elements/guided-practice.md). Students attend mandatory twice-weekly tutoring in groups of up to three, with instruction tailored to individual needs.
+3. **Worksheet practice** (drill): no wiki element named. ALEKS-generated worksheets on prerequisite arithmetic topics guide instruction.
+4. **Final Quiz** (assess): [Summative Assessment](../elements/summative-assessment.md). Students must pass the Final Quiz at 80% within the first weeks of the course.
+5. **Review and retake** (remediate): [Mastery Progression](../elements/mastery-progression.md). Students review and retake the quiz until they meet the 80% passing standard.
+
 ## Related Designs
 - 
 

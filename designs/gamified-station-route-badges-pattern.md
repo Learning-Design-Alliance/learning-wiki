@@ -46,6 +46,17 @@ The article's experimental design used a 9-session gamified experience organised
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): stretching the escape-room structure across nine sessions: a thematic route map frames the mission, each station's tasks and puzzles gate progress, and earned badges release the clues needed to solve the riddles
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Follow the route** (orient): no wiki element named. Follow a thematic route map whose stations correspond to the nine sessions.
+2. **Station tasks and puzzles** (gate progress): [Learning Mechanic](../elements/learning-mechanic.md). Complete tasks and solve puzzles at each station to advance along the route.
+3. **Earn badges, unlock clues** (unlock): [Gamification](../elements/gamification.md). Earn badges for trying and effort that release the clues needed to solve the riddles.
+4. **Exchange rewards** (exchange): [Gamification](../elements/gamification.md). Exchange earned rewards for benefits such as more response time or speaking before peers.
+5. **Final mission** (culminate): [Mission-Based Learning](../elements/mission-based-learning.md). Take on the final mission or culminating game that closes the nine-session route.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

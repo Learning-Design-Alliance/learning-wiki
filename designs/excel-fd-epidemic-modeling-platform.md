@@ -40,6 +40,12 @@ The modeling platform is Microsoft Excel (or compatible spreadsheet programs), c
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Implement the FD model** (build model): [Guided Practice](../elements/guided-practice.md). Implement finite difference algorithms one row per computational step in preformatted spreadsheets, following condensed FD instructions.
+2. **Chart model behavior** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Plot semi-log charts and use NORM.DIST for Gaussian transition functions.
+3. **Fit model to data** (calibrate): [Data Analysis](../elements/data-analysis.md). Fit models to data with Solver's least-squares engine.
+
 ## Related Designs
 - Scaffolded Spreadsheet Epidemic Modeling Sequence
 

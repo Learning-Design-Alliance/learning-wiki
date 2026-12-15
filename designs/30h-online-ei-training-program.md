@@ -40,6 +40,16 @@ A 30-h emotional intelligence training program delivered wholly online to univer
 ### Claims
 - [Ei Training Improved Final Academic Achievement](../claims/ei-training-improved-final-academic-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly online session** (attend): no wiki element named. Joins a 90-min online session each week across the seven-week program.
+2. **Intrapersonal and interpersonal EI** (awareness): no wiki element named. Covers intrapersonal and interpersonal emotional intelligence through presentations, discussions, activities, and role-playing.
+3. **Adaptability and decision-making** (decide): [Decision-Making](../elements/decision-making.md). Works on adaptability and decision-making in the weekly session.
+4. **General mood and self-expression** (express): no wiki element named. Covers general mood and self-expression.
+5. **Stress management** (manage stress): no wiki element named. Covers stress management.
+6. **Emotional understanding and emotion management** (regulate): [Emotion Regulation](../elements/emotion-regulation.md). Covers emotional understanding and emotion management.
+7. **Forum dialog** (dialog): [Open-Ended Discussion](../elements/open-ended-discussion.md). Takes part in forums promoting dialog between participants throughout the program.
+
 ## Related Designs
 - 
 

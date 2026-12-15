@@ -40,6 +40,14 @@ The article's organizing account of mechanics: a system's state is 'characterize
 ### Claims
 - [Haskell Programming Deepens Physics Understanding](../claims/haskell-programming-deepens-physics-understanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Haskell foundations** (prerequisite): no wiki element named. Spend about seven weeks learning the Haskell subset of types, functions and higher-order functions.
+2. **State as a type** (represent): no wiki element named. Characterize a system's state by a type and specify initial conditions as a value of that type.
+3. **Write the AccelerationFunction** (encode dynamics): no wiki element named. Write an AccelerationFunction that specifies the system of first-order differential equations.
+4. **Iterate the step function** (simulate): [Simulation](../elements/simulation.md). Iterate a step function to yield an infinite list of State values.
+5. **Plot or animate** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Use the resulting State values for plotting or animation.
+
 ## Related Designs
 - 
 

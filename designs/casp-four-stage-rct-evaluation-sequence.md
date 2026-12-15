@@ -43,6 +43,13 @@ A lesson/unit-level instructional pattern for teaching critical appraisal of cli
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Principles with example evaluations** (introduce): [Worked Examples](../elements/worked-examples.md). Introduces critical-appraisal principles and provides example RCT evaluations for students to study.
+2. **Individual RCT analysis** (practice): [Individual Response](../elements/individual-response.md). Has each student independently complete an assigned RCT analysis task.
+3. **Instructor feedback** (refine): [Feedback](../elements/feedback.md). Instructors give constructive feedback on each student's individual analysis before group tasks begin.
+4. **Collaborative drug evaluation** (apply): [Team-Based Inquiry](../elements/team-based-inquiry.md). Groups evaluate new drug studies together using CASP, mirroring real-world pharmacy evaluation scenarios.
+
 ## Related Designs
 
 - [Teacher's guide structure for reciprocal-teaching lessons](reciprocal-teaching-teachers-guide-structure.md)

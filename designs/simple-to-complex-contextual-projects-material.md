@@ -39,6 +39,17 @@ The material's design pattern arranges content in good order from introduction t
 ### Claims
 - [Exposition Material Validation Rating](../claims/exposition-material-validation-rating.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction and main concepts** (present): no wiki element named. Presents the material's introduction and main concepts in good order before examples and practice.
+2. **Contextual examples and illustrations** (model): [Worked Examples](../elements/worked-examples.md). Has learners study examples, illustrations and problem examples, with daily-life contextual examples serving as models.
+3. **Graded texts** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves learners through reading texts from easy to difficult and finally abstract passages.
+4. **Integrated projects** (practice): [Guided Practice](../elements/guided-practice.md). Has learners work through four integrated projects whose steps guide them in learning Bahasa Indonesia.
+5. **Exposition essay writing** (produce): no wiki element named. Guides learners to construct and write exposition essays using the contextual examples as models.
+
+## Principles Applied
+- [Guided Practice](../principles/guided-practice.md)
+
 ## Related Designs
 - [Exposition Text Process Learning Material](exposition-text-process-learning-material.md)
 

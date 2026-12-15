@@ -40,6 +40,12 @@ In the collaborative classroom the paper describes, "the teacher is a facilitato
 ### Claims
 - [Collaborative Learning Is An Extension Of Social Constructionism Into Composition](../claims/collaborative-learning-is-an-extension-of-social-constructionism-into-composition.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Getting ideas** (generate): [Peer Discussion](../elements/peer-discussion.md). Students work together to get ideas for their papers through conversation.
+2. **Organizing ideas** (organize): [Peer Discussion](../elements/peer-discussion.md). Students talk with each other to organize the ideas they have generated.
+3. **Drafting** (compose): [Peer Collaboration](../elements/peer-collaboration.md). Students work together through several drafts until the paper is completed.
+
 ## Related Designs
 
 - [Writing workshop as a student-centered, process-based approach to teaching writing](writing-workshop-approach-framework.md)

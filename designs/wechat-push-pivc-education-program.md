@@ -44,6 +44,16 @@ A mobile continuing-education intervention in which nurses received "two to thre
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing concise PIVC micro-messages twice daily across a 10-day schedule instead of a single massed session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline assessment** (screen): [Assess performance](../elements/assess-performance.md). Measure nurses' baseline PIVC knowledge, targeting those scoring below 75%.
+2. **Spaced micro-messages** (deliver content): no wiki element named. Read two to three concise PIVC messages pushed twice daily across the 10-day framework from basics to complication prevention.
+3. **Reading check** (monitor reading): no wiki element named. Confirm timely reading of the pushed messages via WeChat read-receipt feedback.
+4. **Outcome assessment** (measure outcomes): [Assess performance](../elements/assess-performance.md). Show gains in PIVC knowledge and observed placement practice against control.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

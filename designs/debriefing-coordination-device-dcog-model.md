@@ -44,6 +44,16 @@ The article reconceptualises the three-phase simulation debriefing through distr
 - [Debriefing analysis and application phases operate as distributed metacognition on the publicly shared account](../claims/distributed-metacognition-analysis-application.md) [+W]
 - [The facilitator builds the shared account by shifting between narrator, mentor, and monitor roles and consolidating group consensus](../claims/facilitator-role-shifting-shared-account.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Description** (conversational remembering): [Debrief](../elements/debrief.md). Learners voice private recollections of the simulation and build them into a public, shared account.
+2. **Analysis** (distributed metacognition): [Debrief](../elements/debrief.md). The facilitator and learners metacognitively examine the publicly shared account of performance.
+3. **Application** (distributed metacognition): [Debrief](../elements/debrief.md). The group extends metacognitive work on the shared account toward professional knowledge and judgment in acute care.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Distributed Cognition](../principles/distributed-cognition.md)
+
 ## Related Designs
 
 - [The three-phase debriefing model (description, analysis, application) structuring the post-simulation discussions](three-phase-debriefing-model-description-analysis-application.md)

@@ -39,6 +39,15 @@ The FOCUS curriculum pattern coordinates a credit-bearing course scope and seque
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Just-in-time foundations** (prepare): no wiki element named. Developmental concepts are sequenced just before the credit-bearing content they support, such as systems of equations before matrix methods.
+2. **Deconstruct misunderstanding** (unlearn): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). The approach dismantles learners' memorized, context-bound rules by deconstructing their misunderstandings.
+3. **Reconstruct concepts** (rebuild): no wiki element named. Learners rebuild generalizable conceptual knowledge in place of the dismantled rules.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 
 - [FOCUS Intervention co-requisite program with wrap-around academic support services](focus-intervention-program-element.md)

@@ -43,6 +43,14 @@ Ein Unterrichtsmaterial für die Klassen 10–13, in dem Lernende Audiodateien d
 - Apollo11 Echo Ranging Solution Example 2 4 Percent [+M]
 - Apollo11 Systematic Uncertainty Acceptable School Experiment [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Echo analysis** (Analyze): [Data Analysis](../elements/data-analysis.md). Evaluate the original Apollo 11 radio-traffic audio files with Audacity to locate the echoes.
+2. **Signal timing** (Measure): no wiki element named. Determine the signal travel time from the echoes in the radio transmission.
+3. **Measurement statistics** (Compute): [Data Analysis](../elements/data-analysis.md). Statistically evaluate the measurement series using mean, standard deviation, and SEM.
+4. **Distance check** (Compare): no wiki element named. Compare the calculated Earth–Moon distance with the actual value.
+5. **Error estimate** (Estimate): no wiki element named. Estimate the systematic delays from radio and cable routes and ground signal processing that were initially neglected.
+
 ## Related Designs
 - 
 

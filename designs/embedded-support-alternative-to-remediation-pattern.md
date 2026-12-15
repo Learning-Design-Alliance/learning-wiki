@@ -40,6 +40,11 @@ A course-design pattern in which underprepared students are enrolled directly in
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core course** (content coverage): no wiki element named. Takes General Chemistry-IS, the college-level course covering typical freshman chemistry content instead of being routed into remediation.
+2. **TA-led sessions** (supported practice): [Small-Group Instruction](../elements/small-group-instruction.md). Practices problem solving in weekly 1.25-hour TA-led sessions with groups capped at 12 students.
+
 ## Related Designs
 - 
 

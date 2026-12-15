@@ -42,6 +42,11 @@ A custom pediatric box trainer ("35.6 cm wide by 35.6 cm long by 7.0 cm tall") w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated suturing practice** (practice): [Simulation](../elements/simulation.md). Learners perform pediatric laparoscopic intracorporeal suturing in the box trainer built to reproduce pediatric surgical ergonomics.
+2. **Automated skill scoring** (assessment): [Assess performance](../elements/assess-performance.md). Recorded trial video and sensor streams are turned into motion analysis features that automatically score the learner's skill.
+
 ## Related Designs
 - 
 

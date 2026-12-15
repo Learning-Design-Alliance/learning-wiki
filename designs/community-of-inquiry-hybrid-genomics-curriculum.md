@@ -43,6 +43,16 @@ The article grounds its hybrid course redesign in the Community of Inquiry conce
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning rote knowledge acquisition to asynchronous online work and collaborative engagement with faculty to in-person time by what each mode does that the other does not
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online modules** (acquire): no wiki element named. Students first obtain rote knowledge through asynchronous online modules.
+2. **Online discussion boards** (reinforce): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students reinforce that rote knowledge through online discussion boards.
+3. **In-person faculty collaboration** (apply): no wiki element named. Students engage collaboratively with faculty during in-person meetings.
+4. **Feedback-driven iteration** (iterate): no wiki element named. Student feedback gathered informally and formally is applied to each iteration of the curriculum.
+
+## Principles Applied
+- [Community of Inquiry](../principles/community-of-inquiry.md)
+
 ## Related Designs
 - 
 

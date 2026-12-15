@@ -44,6 +44,12 @@ The measurement setup combines commercial app log data with daily diaries: log t
 - [Between-person value is weakly linked to app engagement, with no significant between-person links to subjective engagement measures](../claims/between-person-value-engagement-weak-correlation.md) [+W]
 - [The three-phase model received partial support with weak self-report–behaviour correspondence in fifth graders' mobile vocabulary learning](../claims/partial-support-three-phase-model-weak-selfreport-links.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-learning diary** (gauge motivation): [Daily Before-and-After SRL Learning Diary](../elements/daily-before-and-after-srl-learning-diary.md). Answer single-item diary items on expectancy, value facets, and cost facets before the first app interaction.
+2. **App vocabulary session** (practice vocabulary): no wiki element named. Study and test vocabulary items in the Cabuu app while log timestamps record each activity.
+3. **Post-learning diary** (report experience): [Daily Before-and-After SRL Learning Diary](../elements/daily-before-and-after-srl-learning-diary.md). Answer single-item diary items on satisfaction, effort, and task delay after app use.
+
 ## Related Designs
 - 
 

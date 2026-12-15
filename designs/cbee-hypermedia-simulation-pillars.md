@@ -41,6 +41,12 @@ The article's organizing account is that computer-based engineering education re
 - Iee Heat Mass Transfer Semiconductor [+M]
 - Cbe Enhance Not Deliver Content [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hypermedia theory exploration** (explore theory): [Hypertext Navigation](../elements/hypertext-navigation.md). Explore non-sequential, student-centred theory content with adaptive sequencing.
+2. **Simulation practice** (authentic practice): [Simulation](../elements/simulation.md). Experiment on a computer model of a real system for authentic engineering practice.
+3. **Coupled iteration** (iterate): no wiki element named. Move two-way between the hypermedia theory content and the simulation engine as learning patterns are chosen.
+
 ## Related Designs
 - 
 

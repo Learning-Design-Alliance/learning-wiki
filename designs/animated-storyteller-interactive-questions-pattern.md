@@ -39,6 +39,13 @@ The web course design combines an animated storyteller narrative with multimedia
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story opening** (hook): no wiki element named. Draws learners into an animated storyteller narrative that frames the health topic.
+2. **Multimedia segment** (present): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Delivers content through videos and animations interspersed between story segments.
+3. **Decision question** (decide): [Decision-Making](../elements/decision-making.md). Answers interactive questions that force use of decision-making skills.
+4. **Bridge to hands-on training** (prepare): no wiki element named. Completes the 20–30 minute e-course as preparation before practical CPR training.
+
 ## Related Designs
 - 
 

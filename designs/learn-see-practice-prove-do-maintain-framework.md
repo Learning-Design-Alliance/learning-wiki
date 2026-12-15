@@ -44,6 +44,18 @@ The curriculum is structured around the 'learn, see, practice, prove, do, mainta
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): the design's entire curriculum is sequenced through the pattern's six phases — online preprocedural modules (learn), expert procedure video (see), simulation practice with faculty guidance (practice), assessment to a competence standard (prove), supervised live procedures (do), and periodic simulation/case-review refreshers (maintain) — for training residents in an invasive bedside procedure
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (acquire knowledge): no wiki element named. Complete online comprehensive preprocedural education modules and assessments on paracentesis and ultrasound.
+2. **See** (observe expert): [Demonstration](../elements/demonstration.md). View a video of the procedure properly performed.
+3. **Practice** (guided rehearsal): [Simulation](../elements/simulation.md). Practice the procedure in a simulation laboratory with faculty guidance and deliberate practice.
+4. **Prove** (demonstrate competence): [Performance-Based Assessment](../elements/performance-based-assessment.md). Be assessed completing the simulated procedure against a minimum competence standard.
+5. **Do** (supervised performance): no wiki element named. Perform live procedures under supervision once the competence standard is demonstrated.
+6. **Maintain** (sustain retention): no wiki element named. Return to simulation and case reviews at intervals to prevent skill decay.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

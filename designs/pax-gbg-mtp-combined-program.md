@@ -44,6 +44,13 @@ The combined program pairs the PAX Good Behavior Game, a team-based group contin
 ## Patterns Used
 - [Professional Development](../patterns/professional-development.md): training early-career teachers in the PAX GBG classroom management practice and running sustained biweekly video-based MTP coaching cycles in which they enact it with their own students and receive individualized feedback across the school year
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PAX GBG training day** (train): no wiki element named. Attends one weekend day of training in the PAX GBG team-based group contingency classroom management practice.
+2. **MTP training day** (train): no wiki element named. Completes one day of MyTeachingPartner training before the coaching cycles begin.
+3. **Enact PAX GBG with own students** (practice): [Practice](../elements/practice.md). Enacts the PAX GBG classroom management practice with their own students in sustained biweekly video-based coaching cycles.
+4. **Receive individualized coaching feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives individualized feedback on their teaching across the school year.
+
 ## Related Designs
 - 
 

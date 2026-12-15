@@ -41,6 +41,12 @@ SCRIPT adopts the standard four-models ITS approach: "a Pedagogical Model, a Lea
 
 - [SCRIPT serves as a research platform enabling keystroke-level data collection and controlled comparison of ITS components](../claims/script-research-platform-data-collection.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task selection** (select task): no wiki element named. The outer loop selects the next programming task using task-to-skill relations and difficulty information from the domain model.
+2. **Step feedback** (generate feedback): [Provide Feedback](../elements/provide-feedback.md). As the learner works through steps inside programming tasks, the inner loop generates feedback to each step.
+3. **Competency tracing** (update competency): [Assess performance](../elements/assess-performance.md). The learner model derives the learner's competency state from their UI actions via a knowledge tracing algorithm, informing the next task selection.
+
 ## Related Designs
 
 - [Scrutable interfaces for generative AI: manipulable knowledge representations that let users shape outputs without understanding the model](scrutable-interfaces-knowledge-representation-generative-ai.md)

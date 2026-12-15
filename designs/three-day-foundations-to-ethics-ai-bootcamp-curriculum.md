@@ -41,6 +41,12 @@ A comprehensive AI curriculum for teenagers that "balances the foundational conc
 - [Quiz Grades Highest Rational Agents Turing Test](../claims/quiz-grades-highest-rational-agents-turing-test.md) [+M]
 - [Engagement Higher Ethics Foundational Topics](../claims/engagement-higher-ethics-foundational-topics.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations of AI** (introduce): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Covers foundational AI concepts first to prepare students for more complex topics.
+2. **Learning Agents** (advance): no wiki element named. Builds on Day 1 with rational agents, search, supervised learning, and neural networks.
+3. **AI and Ethics** (apply): no wiki element named. Closes the bootcamp with prompt engineering and AI fairness, bias, and safety.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ New Finnish HEMS physicians complete a structured onboarding period before indep
 ### Claims
 - Cumulative Prehospital Anaesthesia Experience Lower 30 Day Mortality [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Suitability selection** (Screen recruits): [Assess performance](../elements/assess-performance.md). Tests psychological capacity and interpersonal skills, plus interviews, before recruits enter the programme.
+2. **Skill stations** (Build core skills): [Part-task practice](../elements/part-task-practice.md). Train advanced airway management and prehospital anaesthesia skills in focused station practice.
+3. **Full-scale simulations** (Rehearse whole missions): [Simulation](../elements/simulation.md). Practice prehospital critical care in full-scale simulated missions before real patients.
+4. **On-scene senior support** (Support real cases): [Guided Practice](../elements/guided-practice.md). Perform on real missions with a senior physician present for support.
+5. **Independent practice** (Work solo): no wiki element named. Practice independently as a HEMS physician once onboarding is complete.
+
 ## Related Designs
 - 
 

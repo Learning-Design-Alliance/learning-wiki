@@ -41,6 +41,12 @@ The article's concluding recommendation is that tailored education, not equipmen
 - [Pocus Training Increases Nurse Cannulation Confidence](../claims/pocus-training-increases-nurse-cannulation-confidence.md) [+M]
 - [Pocus High Uptake Two Months Post Training](../claims/pocus-high-uptake-two-months-post-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online lecture modules** (build foundations): [Conceptual Overviews](../elements/conceptual-overviews.md). Work through recorded online lecture modules on POCUS before hands-on training.
+2. **Face-to-face practical training** (guided practice): [Guided Practice](../elements/guided-practice.md). Practise POCUS vascular access assessment and cannulation hands-on with sonographer support on site.
+3. **Practical assessment** (assess mastery): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate proficiency in the basic functions of POCUS at a face-to-face practical assessment.
+
 ## Related Designs
 - [Pocus Four Module Hd Nurse Training Programme](pocus-four-module-hd-nurse-training-programme.md)
 

@@ -45,6 +45,15 @@ A reusable lesson-level design for simulation-based resuscitation training: a 3-
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): The session runs the full three-phase arc: orientation to the manikins, roles and scenario objectives before immersion (prebrief), each group enacting a 10-minute shock resuscitation case in real time (enact), and a 20-minute structured debriefing after each scenario (debrief)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Goals and pre-test** (baseline check): [Assess performance](../elements/assess-performance.md). Opens the session with goals and objectives and a 10-minute pre-test.
+2. **Orientation** (prebrief): no wiki element named. Orients learners to the manikins, roles, and scenario objectives before immersion.
+3. **Group assignment** (organize): no wiki element named. Assigns learners to four groups, one for each shock-type scenario.
+4. **Resuscitation enactment** (practice): [Simulation](../elements/simulation.md). Each group runs a 10-minute shock resuscitation in real time with assigned roles.
+5. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Holds a structured debriefing after each scenario.
+6. **Post-test and survey** (assess): [Assess performance](../elements/assess-performance.md). Closes the session with a post-test and confidence survey.
+
 ## Related Designs
 - 
 

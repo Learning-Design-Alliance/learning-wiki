@@ -39,6 +39,12 @@ The article describes a reusable design in which "The role of multimedia as a me
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multimedia presentation** (present): [Multimedia Instruction](../elements/multimedia-instruction.md). Multimedia serves as a means of teaching, presenting material visually to the future teachers.
+2. **Learning the technology** (skill-building): no wiki element named. Students learn the technology of creating multimedia tools themselves.
+3. **Creative multimedia production** (produce): [Multimedia Projects](../elements/multimedia-projects.md). Students produce creative multimedia projects that they use in their own teaching practice.
+
 ## Related Designs
 
 - [Three-stage methodology for developing cognitive independence of future Informatics teachers through multimedia tools](three-stage-multimedia-cognitive-independence-methodology.md)

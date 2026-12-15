@@ -39,6 +39,13 @@ The experimental treatment consisted of three grafted activities over four weeks
 ### Claims
 - [Steam Significantly Lowered Class Anxiety](../claims/steam-significantly-lowered-class-anxiety.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **LightBot coding puzzle** (practice): no wiki element named. Students work through a coding puzzle using commands like move forward, turn right, turn left, light up, jump, and repeat.
+2. **Scaled classroom map drawing** (apply): [Creating Visual Representations](../elements/creating-visual-representations.md). Students work in groups to draw a fully scaled map of the classroom, abstracting away irrelevant details like desk colors and focusing on relevant measurements.
+3. **Engineering the map** (iterate): [Model Revision](../elements/model-revision.md). Students design, produce, test, and modify their own maps as an engineering process.
+4. **OS Map comparison** (compare): [Comparing Cases](../elements/comparing-cases.md). Students compare map types of the same region to build map-working skills.
+
 ## Related Designs
 - 
 

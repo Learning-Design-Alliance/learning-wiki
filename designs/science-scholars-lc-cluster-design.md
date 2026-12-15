@@ -44,6 +44,14 @@ A six-semester-hour learning community in which two newly created courses, neith
 ## Patterns Used
 - [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): organizing the two-course cluster around the theme of distinguishing scientific from pseudoscientific thinking, with team-taught instructors from different departments modeling their fields' perspectives on that theme and students synthesizing them in integrative writing and a culminating group research debate
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared theme across two courses** (frame): no wiki element named. Move through two linked courses organized around distinguishing scientific from pseudoscientific thinking.
+2. **Instructors model disciplinary perspectives** (model): [Modeling](../elements/modeling.md). Observe team-taught instructors from different departments model their fields' perspectives on the shared theme.
+3. **Integrative writing** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Synthesize the two fields' perspectives in major writing assignments read by both instructors.
+4. **Group research project** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carry out a group research project on the theme together.
+5. **Team-run debate** (debate): [Argumentation](../elements/argumentation.md). Argue their research conclusions against opposing teams in a large debate.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,11 @@ The UBMS design pattern combines practical STEM settings with expert contact: gr
 ### Claims
 - [Ubms Intensive Academic Instruction](../claims/ubms-intensive-academic-instruction.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on settings** (Immerses learners): [Hands-on Learning](../elements/hands-on-learning.md). Participants gain direct practical experience in laboratories, computer facilities, and at field sites.
+2. **Scientist contact** (Connects to experts): no wiki element named. Participants learn from mathematicians and scientists at the host institutions.
+
 ## Related Designs
 - 
 

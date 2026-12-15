@@ -41,6 +41,13 @@ Two parallel lab conditions within one introductory experimental physics course.
 ### Claims
 - [Pepper Salt No Significant Outcome Differences](../claims/pepper-salt-no-significant-outcome-differences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experimentation labs** (explore): [Experimentation](../elements/experimentation.md). In weekly two-hour group lab sections, learners run open-ended experimentation-based activities rather than receiving conclusions.
+2. **Growing independence** (release): no wiki element named. The lab sequence shifts learners from guided activities toward independent inquiry as their freedom increases.
+3. **Student-proposed investigation** (investigate): [Research](../elements/research.md). Students propose and lead their own final investigation, gathering evidence and communicating outcomes in small groups.
+4. **Connect to research** (connect): no wiki element named. In semester 2, partner particle physicists connect students' lab work to contemporary research.
+
 ## Related Designs
 - 
 

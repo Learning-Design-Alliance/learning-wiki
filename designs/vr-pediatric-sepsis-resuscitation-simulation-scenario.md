@@ -40,6 +40,14 @@ A VR simulation scenario coded in Unity and accessed via an Oculus Rift headset 
 ### Claims
 - [Vr Simulation Participants Prioritize Virtual Patient Exam](../claims/vr-simulation-participants-prioritize-virtual-patient-exam.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR orientation** (Orient): no wiki element named. A trained facilitator gives a 5-minute orientation to VR navigation and equipment functionality before the scenario begins.
+2. **Sepsis resuscitation scenario** (Simulate): [Simulation](../elements/simulation.md). A nurse and a physician move freely and interact in a virtual high-acuity room to recognize and initially manage an 8-year-old patient's sepsis and developing shock.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

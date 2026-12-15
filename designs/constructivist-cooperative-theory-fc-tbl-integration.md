@@ -46,6 +46,16 @@ The authors ground their FC-TBL instructional model in constructivist and cooper
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): the design's FC-TBL seminar sequence explicitly integrates team-based learning, running its readiness-assurance and team-application phases with immediate feedback during in-class activities for graduate nursing postgraduates
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Learners engage with pre-class materials provided before the seminar.
+2. **Readiness assurance** (assess readiness): [Immediate Feedback](../elements/immediate-feedback.md). Learners work through readiness-assurance activities in class with immediate feedback.
+3. **Team application** (apply): [Cooperative Learning](../elements/cooperative-learning.md). Teams apply learning in team-application activities while the instructor guides academic exchange with immediate feedback.
+4. **After-class support** (support): no wiki element named. Learners receive individualized pedagogical support after class.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [FC with TBL model grounded in Piaget's active learning theory and Bloom's taxonomy](fc-tbl-pedagogical-theory-basis.md)

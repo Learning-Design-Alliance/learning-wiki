@@ -39,6 +39,13 @@ The intervention organized instruction into repeating 4-day cycles: "The interve
 ### Claims
 - [Plug In Proximal Moderate Effects Fifth Grade](../claims/plug-in-proximal-moderate-effects-fifth-grade.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit instruction and tutor modeling** (demonstrate): [Modeling](../elements/modeling.md). Opens the cycle with explicit instruction while the tutor models the comprehension strategy.
+2. **Supported and independent practice** (practice): [Guided Practice](../elements/guided-practice.md). Adds supported practice that moves learners toward independent practice of the strategy.
+3. **Independent practice with trade books** (apply): [Practice](../elements/practice.md). Has learners apply the strategy on their own while reading trade books.
+4. **Collaborative reading with student coaches** (peer apply): [Peer Collaboration](../elements/peer-collaboration.md). Uses a collaborative reading approach in which student coaches apply the strategy to a biographical text.
+
 ## Related Designs
 - Plug In Comprehension Strategy Element
 

@@ -40,6 +40,11 @@ Representational scripting integrates collaboration scripts with representationa
 - [Matched Representational Tools Better Complex Task Performance](../claims/matched-representational-tools-better-complex-task-performance.md) [+M]
 - [Matched Tools Phase Appropriate Representations](../claims/matched-tools-phase-appropriate-representations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem–solution** (solve qualitatively): no wiki element named. Follow the collaboration script to work the problem–solution part-task with a matched causal tool, making qualitative causal inferences.
+2. **Solution–evaluation** (evaluate quantitatively): [Simulation](../elements/simulation.md). Move to the solution–evaluation part-task with a matched simulation tool, making quantitative inferences about the solution.
+
 ## Related Designs
 - 
 

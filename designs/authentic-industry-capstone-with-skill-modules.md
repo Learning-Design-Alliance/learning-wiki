@@ -43,6 +43,13 @@ This course-level design pairs a year-long authentic project sponsored by a quan
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Industry-skills lectures** (instruct): no wiki element named. Attend weekly class meetings with lectures on industry skills such as programming, measurement uncertainty, and linear regression.
+2. **Essential Skills Modules** (train): no wiki element named. Complete the four Essential Skills Modules on project management, bystander-intervention training, and company visits.
+3. **Sponsored capstone project** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Carry out the year-long authentic project sponsored by a quantum-industry company.
+4. **Metacognitive reflection** (reflect): no wiki element named. Reflect metacognitively on the experience through weekly reflection questions and photovoice.
+
 ## Related Designs
 - 
 

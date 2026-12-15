@@ -39,6 +39,12 @@ The system is a GPT-3.5 Turbo deployment in completion mode, accessed via the Mi
 ### Claims
 - [Scaffolded Cot Human Level Agreement Gpt35 Grading](../claims/scaffolded-cot-human-level-agreement-gpt35-grading.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Answer conceptual question** (respond): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answers a multiple-choice conceptual question on a water-slide physics problem.
+2. **Write explanation** (produce): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Writes a written explanation of their reasoning for the conceptual question.
+3. **Receive automated grade** (assess): [Assess performance](../elements/assess-performance.md). Has the written explanation graded by GPT-3.5 Turbo for partial credit against a binary rubric.
+
 ## Related Designs
 
 - [LLM-assisted partial-credit grading and feedback workflow with grading confidence index](llm-partial-credit-grading-confidence-workflow.md)

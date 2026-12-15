@@ -42,6 +42,12 @@ A physical apparatus set comprising a large glass container battery (~35 cm tall
 - Hydraulic Resistance R Fourth Trend [+M]
 - Hydraulic Capacitance Fourteen Percent Below Predicted [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch experiment videos** (show): no wiki element named. Watch the freely available YouTube videos of the hydraulic analogue experiments.
+2. **Collect unique dataset** (measure): [Experimentation](../elements/experimentation.md). Gather their own measurements from the recorded experiments — mass flowrate on the digital scale, tube radii via ImageJ, fluid heights from the video.
+3. **Analyze dataset** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze their unique dataset to build understanding of Ohm's law and RC circuit charging.
+
 ## Related Designs
 - 
 

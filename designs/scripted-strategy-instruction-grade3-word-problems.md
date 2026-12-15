@@ -43,6 +43,13 @@ The intervention comprised "20scriptedlessons administeredover 8 weeks," each 30
 ## Patterns Used
 - [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): delivering its 20 scripted lessons as recurring small-group (2–4) tutoring sessions three times weekly, each running the same fixed routine of warm-up, explicit strategy instruction, guided practice with feedback, and independent practice without feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (activate): no wiki element named. Opens each 30-minute scripted lesson in the fixed routine.
+2. **Instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Tutors deliver explicit strategy instruction for word problems from the script.
+3. **Guided practice** (coach): [Guided Practice](../elements/guided-practice.md). Children attempt the strategy steps with tutor feedback.
+4. **Independent practice** (consolidate): no wiki element named. Children solve word problems alone without feedback in the final phase.
+
 ## Related Designs
 - 
 

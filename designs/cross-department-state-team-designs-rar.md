@@ -40,6 +40,12 @@ The report's first lesson is that a state education agency should assemble staff
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Convene cross-department team** (assemble): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Assemble staff from many departments so each office contributes distinct expertise and shared responsibility.
+2. **Co-design the RAR** (design): no wiki element named. Leverage the perspectives of multiple departments in the design process.
+3. **Deliver the RAR** (deliver): no wiki element named. Deliver the resource allocation review to produce more effective resource allocation and support for schools.
+
 ## Related Designs
 
 - [Utah USBE resource allocation review process for schools eligible for comprehensive improvement support](utah-usbe-rar-process.md)

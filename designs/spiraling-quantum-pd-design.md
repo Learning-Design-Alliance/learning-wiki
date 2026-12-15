@@ -43,6 +43,14 @@ The professional learning program applies prior K-12 quantum education recommend
 - [Elementary Teachers Limited Quantum Knowledge Pop Culture](../claims/elementary-teachers-limited-quantum-knowledge-pop-culture.md) [+M]
 - [Teacher Concerns Quantum Content And Pedagogy](../claims/teacher-concerns-quantum-content-and-pedagogy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Accessible concept entry** (introduce): no wiki element named. Presents abstract quantum concepts through visuals, hands-on approaches, and analogies rather than mathematics.
+2. **Interactive slides** (engage): no wiki element named. Teachers work through interactive Google Slides that support their learning.
+3. **Small group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Teachers discuss in small groups as the sessions support and assess their learning.
+4. **Misconception surfacing** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Deliberately surfaces teachers' misconceptions about atomic structures and quantum concepts.
+5. **Spiral revisit** (revisit): [Spaced Repetition](../elements/spaced-repetition.md). Returns to the same concepts across subsequent professional development sessions.
+
 ## Related Designs
 - 
 

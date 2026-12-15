@@ -42,6 +42,12 @@ An eight-session cognitive-behavioral group counseling program designed for the 
 - [Cbgc Increases Psychological Resilience](../claims/cbgc-increases-psychological-resilience.md) [+M]
 - [Cbgc Improves Academic Emotions Experimental](../claims/cbgc-improves-academic-emotions-experimental.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly group session** (counsel): [Small-Group Instruction](../elements/small-group-instruction.md). Meet for a one-hour group counseling session once a week across eight weeks.
+2. **Cognitive activity** (reframe): no wiki element named. Work through cognitive activities such as 'My Strengths'.
+3. **Behavioral exercise** (practice): no wiki element named. Carry out behavioral exercises like 'My emotions are mine'.
+
 ## Related Designs
 - 
 

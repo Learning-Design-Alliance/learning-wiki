@@ -43,6 +43,11 @@ The article's explanatory framework holds that achieving dialogic microteaching 
 - [Student Centered Shift Persisted Only Experimental Group](../claims/student-centered-shift-persisted-only-experimental-group.md) [+M]
 - [3D Animation Reflection More Student Centered](../claims/3d-animation-reflection-more-student-centered.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Puppet-mediated role-play** (perform): [Role-Playing](../elements/role-playing.md). Role-plays imaginary students through tangible puppets in dialogic microteaching.
+2. **Perspective-taking reflection** (reflect): [Perspective-Taking](../elements/perspective-taking.md). Reflects afterward by switching into the 3D first-person viewpoints of the imaginary students.
+
 ## Related Designs
 - 
 

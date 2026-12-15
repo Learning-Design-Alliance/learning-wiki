@@ -42,6 +42,12 @@ ViMAP-MoMo organizes kinematics learning into a sequence in which "The sequence 
 ### Claims
 - [Vimap Phase2 Model Validation Initial Conditions](../claims/vimap-phase2-model-validation-initial-conditions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physics of Aesthetics** (Build fluency): [Creating Visual Representations](../elements/creating-visual-representations.md). Builds programming fluency by drawing constant-speed and constant-acceleration shapes.
+2. **Real-world modeling** (Model motion): [Model Revision](../elements/model-revision.md). Students model real-world motion of balls on ramps with iterative validation.
+3. **Graphing** (Graph motion): [Data Analysis](../elements/data-analysis.md). Introduces graphing of motion and reverse-engineering of speed-time graphs.
+
 ## Related Designs
 - 
 

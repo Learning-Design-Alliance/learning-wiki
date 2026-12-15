@@ -37,6 +37,12 @@ The article proposes that summer sport and leisure activity camps, emphasizing l
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily joint activity** (Engage): [Peer Interaction](../elements/peer-interaction.md). Children participate in activities and games with peers on a daily basis in a fun, less-competitive camp setting.
+2. **Building relationships** (Connect): [Belonging](../elements/belonging.md). The daily peer contact fosters inclusion and develops close relationships and friendships.
+3. **Attitude development** (Internalize): no wiki element named. The camp's emphasis on fun and being part of a team, rather than competition and winning, improves attitudes toward inclusion.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The experimental group's instructional material was a pamphlet titled "The Metaf
 ### Claims
 - [Textual Metafunction Instruction Improves Efl Writing](../claims/textual-metafunction-instruction-improves-efl-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the metafunction** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Read chapter one's introduction to metafunction and the theoretician before the detailed sections.
+2. **Study the textual metafunction** (teach): [Direct instruction](../elements/direct-instruction.md). Work through the taught section on the textual metafunction, its components, and cohesion and coherence.
+3. **Learn the essay form** (teach): [Procedural Information](../elements/procedural-information.md). Follow chapter three's instruction in how to write a standard three-paragraph essay in English.
+4. **Check understanding** (self-check): [Self-Assessment](../elements/self-assessment.md). After each chapter and section, complete the exercises to check understanding.
+
 ## Related Designs
 - 
 

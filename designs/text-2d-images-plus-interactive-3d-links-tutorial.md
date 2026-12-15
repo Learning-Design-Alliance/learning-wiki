@@ -40,6 +40,13 @@ The tutorial is a series of Web pages displaying text and 2D images of the middl
 - 3D Ear Model Improves 3D Relationship Quiz Scores [+M]
 - Ear Model Trial Groups Baseline Equivalent [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phase 1 tutorial** (build baseline): no wiki element named. Work through Web pages of text and 2D images to learn the names and appearances of the ear structures.
+2. **Qualifying quiz** (gate mastery): [Assess performance](../elements/assess-performance.md). Pass a quiz on the structures before continuing to the next phase.
+3. **3D model exploration** (manipulate model): [Simulation](../elements/simulation.md). Click links to open the 3D ear model in the browser and rotate, zoom, and hover to identify structures.
+4. **Phase 2 quiz** (assess transfer): [Assess performance](../elements/assess-performance.md). Answer the 3D-relationship quiz without returning to the tutorial Web pages.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ A computerized instructional program that teaches the RIDE collaboration rules b
 - [Ride Instruction Increases Deciding Together Encouraging Activities](../claims/ride-instruction-increases-deciding-together-encouraging-activities.md) [+M]
 - [Ride Instruction Increases Specific Communicative Activities](../claims/ride-instruction-increases-specific-communicative-activities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rule presentation** (instruct): [Provide guidance](../elements/provide-guidance.md). Teaches the RIDE collaboration rules up front through a recorded audio and visual presentation.
+2. **Example-chat practice** (practice): no wiki element named. Has learners practice applying the RIDE rules with example chats.
+3. **Shared discovery work** (apply): [Simulation](../elements/simulation.md). Dyads complete logical-reasoning assignments in the shared SimQuest discovery environment, communicating through a chat channel.
+4. **Rule pop-up prompts** (remind): [Provide guidance](../elements/provide-guidance.md). Pops up a prompt reminding learners of one of the RIDE rules each time an assignment is opened.
+5. **Evaluation form** (assess): [Self-Assessment](../elements/self-assessment.md). Learners complete an evaluation form reporting how easily they applied the rules.
+
 ## Related Designs
 - 
 

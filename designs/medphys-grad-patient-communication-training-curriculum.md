@@ -42,6 +42,12 @@ An introductory patient communication training curriculum for medical physics gr
 - [Confidence Gains Patient Communication Training Medphys](../claims/confidence-gains-patient-communication-training-medphys.md) [+M]
 - [Simulated Patient Competence Scores Increase Postlecture](../claims/simulated-patient-competence-scores-increase-postlecture.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (Teach concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Social workers deliver foundational patient communication concepts in a 1.5-hour lecture.
+2. **Simulated patient encounter** (Practice skills): no wiki element named. Students interact with trained simulated patients to apply communication skills.
+3. **Rubric scoring** (Assess performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Encounters are scored with a communication rubric to measure competence.
+
 ## Related Designs
 - 
 

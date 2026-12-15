@@ -44,6 +44,12 @@ The module uses a hierarchical navigation pattern: the user first chooses upper 
 - [RehAmpTT was fully developed and implemented within 10 months, comprising 78 web pages and about 85 pages of text](../claims/rehamptt-developed-10-months-78-pages.md) [+W]
 - [No evaluation of use, comprehensibility or effectiveness of RehAmpTT has been conducted in the main target group](../claims/rehamptt-no-evaluation-conducted.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose limb type** (orient): [Hypertext Navigation](../elements/hypertext-navigation.md). The user first chooses rehabilitation content for the upper or lower extremity.
+2. **Select treatment phase** (sequence): [Hypertext Navigation](../elements/hypertext-navigation.md). The user selects one of the three consecutive, colour-coded treatment phases.
+3. **Browse focus topics** (deliver): [Hypertext Navigation](../elements/hypertext-navigation.md). The user reaches topic-level content on the nine focus topics marked by pictograms.
+
 ## Related Designs
 
 - [Flexible hypertext-based online course design with hierarchical navigation and multiple representations](flexible-hypertext-course-design-pattern.md)

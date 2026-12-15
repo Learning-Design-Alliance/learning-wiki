@@ -40,6 +40,12 @@ The article describes a battery administered to 87 summoned students to probe fa
 ### Claims
 - Instinct Story Tests Failed Arousal Introspections [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Will-profile writing** (measure): [Performance-Based Assessment](../elements/performance-based-assessment.md). Writes a phrase at normal, rapid, and slow rates to yield tension and perseverance quotients.
+2. **High Standard Frequency Test** (measure): no wiki element named. Takes the abbreviated Rosanoff, Martin, and Rosanoff frequency test scored by agreement with responses of 100 eminent men of science.
+3. **Story deletion tests** (measure): no wiki element named. Completes three story-based deletion tests for fear, sex, and aggression, with the aggression time divided by the three tests' total time.
+
 ## Related Designs
 - 
 

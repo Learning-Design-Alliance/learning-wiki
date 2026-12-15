@@ -43,6 +43,15 @@ The article organizes its learning environment around four research-based design
 - [Appreciation Gap Narrowed During Doing Phases](../claims/appreciation-gap-narrowed-during-doing-phases.md) [+M]
 - [Estimated Understanding Group Differences Doing Phases](../claims/estimated-understanding-group-differences-doing-phases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embodied sequence** (Ground the concept): [Concrete Modeling](../elements/concrete-modeling.md). Meet the number sequence to be sorted in an embodied, dancer-based representation.
+2. **White-box array** (Expose the mechanism): no wiki element named. Work with the sequence stored in a transparent, inspectable array representation.
+3. **Black-box array** (Force explicit operations): [Experimentation](../elements/experimentation.md). Operate on the sequence in a hidden array, performing comparison operations explicitly.
+4. **Color-scale bar** (Visualize the state): [Visual Imagery](../elements/visual-imagery.md). Read the sequence as an illustrated color-scale bar, exploiting complementarity across representations.
+5. **Sample-input patterns** (Build recognition): no wiki element named. Recognize sorting patterns on carefully selected sample inputs.
+6. **Random-input orchestration** (Apply independently): [Practice](../elements/practice.md). Orchestrate the sorting process on random inputs.
+
 ## Related Designs
 - 
 

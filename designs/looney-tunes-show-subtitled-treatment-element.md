@@ -40,6 +40,11 @@ The main instrument of the study was the English animated sitcom "The Looney Tun
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch subtitled segments** (present input): no wiki element named. View shorter segments of the sitcom episodes with English subtitles to aid comprehension.
+2. **Pause on conditionals** (direct attention): [Attention](../elements/attention.md). Teacher pauses and replays each occurrence of a conditional sentence so learners notice the target structure.
+
 ## Related Designs
 - 
 

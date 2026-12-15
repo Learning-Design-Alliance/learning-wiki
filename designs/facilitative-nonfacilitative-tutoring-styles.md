@@ -40,6 +40,15 @@ The study defines two contrasting tutoring styles for PBL small groups, operatio
 - [Facilitative Tutoring Higher Effectiveness Motivation Pbl](../claims/facilitative-tutoring-higher-effectiveness-motivation-pbl.md) [+M]
 - [Qualitative Tutor Style Autonomy And Uncertainty](../claims/qualitative-tutor-style-autonomy-and-uncertainty.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Forming** (Group setup): no wiki element named. The PBL small group forms under a trained tutor within the eight-item protocol.
+2. **Storming** (Process intervention): no wiki element named. The tutor manages intra-group conflict, intervening actively if facilitative or only in acute necessity if non-facilitative.
+3. **Norming** (Consolidation): [Provide Feedback](../elements/provide-feedback.md). The facilitative tutor offers orientation, explanation and corrective feedback as the group norms its working mode.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -38,6 +38,13 @@ A tutorial question in an air-resistance unit asks students to find an equation 
 ### Claims
 - [Students Incorrect Minus Sign Ma Term Scalar Equation](../claims/students-incorrect-minus-sign-ma-term-scalar-equation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take up the tutorial problem** (present problem): [Problem Presentation](../elements/problem-presentation.md). Students take up an air-resistance question about a ball thrown downward faster than terminal velocity, with +y taken downward.
+2. **Set up the scalar equation** (formulate): no wiki element named. Students use Newton's Second Law to write a scalar equation with the stated signs before solving.
+3. **Surface the sign issue** (expose errors): [Misconception Probes](../elements/misconception-probes.md). The deliberately uncommon conditions raise the sign issue, surfacing incorrect sign placements in the ma term.
+4. **Solve for the velocity** (solve): no wiki element named. Students solve the differential equation to obtain the ball's velocity.
+
 ## Related Designs
 
 - [Coffee-filter terminal-velocity lab activity for comparing linear and drag models](coffee-filter-terminal-velocity-model-comparison-lab.md)

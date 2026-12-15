@@ -45,6 +45,13 @@ Students set up two field research sites (grassy field and paved area) of ideall
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up field sites** (prepare sites): no wiki element named. Set up grassy and paved research sites sized to match the MODIS satellite swath.
+2. **Collect field data** (gather data): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Collect surface temperature, surface condition, and atmospheric condition data with infrared thermometers over 10 consecutive school days.
+3. **Enter data on GLOBE** (submit data): [Submission](../elements/submission.md). Convert collection times to Universal Greenwich Time and enter the data on the GLOBE Web site.
+4. **Ground-truth satellite data** (ground truth): no wiki element named. Provide ground truth for the data the satellite was collecting.
+
 ## Related Designs
 - 
 

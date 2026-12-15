@@ -43,6 +43,12 @@ The article's lesson plan teaches literature in three phases. In Language Consid
 - [Integrated Approach Critical Thinking Improvement](../claims/integrated-approach-critical-thinking-improvement.md) [+M]
 - [Integrated Approach Attitudes Toward Reading Literature](../claims/integrated-approach-attitudes-toward-reading-literature.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Language Consideration** (read): [Assigned Readings](../elements/assigned-readings.md). Students read a literary text at home with a vocabulary list including culturally meaningful items.
+2. **Cultural Consideration** (contextualize): [Pre-Reading Activities](../elements/pre-reading-activities.md). The instructor provides background and cultural information in a pre-reading stage.
+3. **Enrichment Consideration** (discuss & extend): [Class Discussion](../elements/class-discussion.md). The class holds an instructor-facilitated discussion followed by post-reading writing and language activities.
+
 ## Related Designs
 - 
 

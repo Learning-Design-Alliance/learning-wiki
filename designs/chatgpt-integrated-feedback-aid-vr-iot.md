@@ -43,6 +43,12 @@ A VR learning environment for embedded IoT tasks in which ChatGPT supplies targe
 - [Gpt Feedback Hots Problem Solving Critical Thinking Limited Creativity](../claims/gpt-feedback-hots-problem-solving-critical-thinking-limited-creativity.md) [+M]
 - [Gpt Feedback Vr Improves Srl](../claims/gpt-feedback-vr-improves-srl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bloom-aligned units** (structure): no wiki element named. Progress through six learning units sequenced by Bloom's taxonomy.
+2. **VR task practice** (practice): [Simulation](../elements/simulation.md). Carry out embedded IoT tasks inside the VR learning environment.
+3. **GPT feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive targeted, real-time ChatGPT feedback on task performance in place of traditional VR feedback.
+
 ## Related Designs
 - 
 

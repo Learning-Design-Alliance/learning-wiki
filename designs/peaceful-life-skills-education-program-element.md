@@ -47,6 +47,15 @@ A 12-week peace-education program developed by the author and delivered to 5-yea
 - [Peaceful Life Skills Program Higher Posttest Social Adaptation](../claims/peaceful-life-skills-program-higher-posttest-social-adaptation.md) [+M]
 - [Peaceful Life Skills Within Group Gains](../claims/peaceful-life-skills-within-group-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepared environment** (set up): no wiki element named. Children enter the environment and materials the instructor prepares before each activity.
+2. **Story and pictures** (present): [Visual Imagery](../elements/visual-imagery.md). Meet the week's peace skill through pictures, stories and emotion cards.
+3. **Narration and discussion** (discuss): no wiki element named. Explore the theme through narration, discussion and question-and-answer.
+4. **Drama, puppets and games** (practice): [Role-Playing](../elements/role-playing.md). Act out and play through the skill with puppets, drama, games, music, arts and experiments.
+5. **Small and large groups** (participate): no wiki element named. Work with peers as all children join in small and large groups.
+6. **Closing assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Close each day with assessment and the children's own comments.
+
 ## Related Designs
 - 
 

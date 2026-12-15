@@ -40,6 +40,14 @@ A 20-question multiple-choice mock exam in an introductory psychology lecture, a
 - [Classification Tree Detects Cheaters Accuracy 095](../claims/classification-tree-detects-cheaters-accuracy-095.md) [+M]
 - [Classification Tree Identifies Cheating Form 093](../claims/classification-tree-identifies-cheating-form-093.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Induce cheating forms** (Manipulation): no wiki element named. Recruit participants via accompanying studies to induce pre-knowledge and test collusion so cheaters are known beforehand.
+2. **Mock exam** (Practice): [Practice Testing](../elements/practice-testing.md). Take a 20-question multiple-choice mock exam with no fixed question order and no time limit, one week before the final.
+3. **Behavior logging** (Capture): [Assessment Mechanic](../elements/assessment-mechanic.md). Record each examinee's responses, response times, revisions and question sequence during the e-exam.
+4. **Final exam** (Assessment): no wiki element named. Sit the curricular final exam one week after the mock exam.
+5. **Cheater detection** (Classification): no wiki element named. Evaluate 18 indicators against known ground truth to detect cheaters and identify the cheating form.
+
 ## Related Designs
 - 
 

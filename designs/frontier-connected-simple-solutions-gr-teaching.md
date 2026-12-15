@@ -42,6 +42,12 @@ The article advocates introducing beginning general relativity students to caref
 - Gr Infinite Plane Requires Pressures Tensions [+M]
 - Relativistic Plane Acceleration Velocity Dependent [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the chosen solutions** (present): no wiki element named. Introduces beginning students to carefully chosen exact solutions that are simple enough to compute by hand.
+2. **Compute by hand** (practice): [Drill & Practice](../elements/drill-practice.md). Computes the Einstein tensor and geodesic equations for the given metrics as a doable exercise, building computational practice and conceptual insight.
+3. **Connect to frontier research** (motivate): no wiki element named. Sees the brane-world connection linking the same solutions to current research topics, generating interest.
+
 ## Related Designs
 - 
 

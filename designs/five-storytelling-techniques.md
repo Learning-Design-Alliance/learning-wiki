@@ -41,6 +41,15 @@ The article enumerates five classroom techniques: scaffold building a story tied
 - [Students Fail To Value Stories](../claims/students-fail-to-value-stories.md) [+W]
 - [Essay Question Story Value Satisfactory Answers](../claims/essay-question-story-value-satisfactory-answers.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scaffolded story building** (scaffold): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Students build a story tied to blended symbols and based on principles with support.
+2. **Graph stories** (foster coherence): [Creating Visual Representations](../elements/creating-visual-representations.md). Students tell a story in graphs with multiple variables to keep it coherent.
+3. **Scaffold removal** (fade support): [Fading](../elements/fading.md). Students solve problems requiring both a story and fundamental principles without the scaffold.
+4. **Essay reflection** (provoke reflection): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Students answer essay questions that make them think about their thinking.
+5. **Story blending** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students blend two independent stories to reconcile personal experience with physical reasoning.
+6. **Variation** (vary contexts): no wiki element named. Students meet changed situations and perspectives so they focus on process rather than answers.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The article describes a data-capture and processing workflow in which the built-
 ### Claims
 - Video Data Nonlinear Regression Fitted Parameters [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame-by-frame video review** (capture): no wiki element named. Views the laboratory recording in Windows 10's Video Editor frame by frame at a 0.033 s time step, capturing about 130 frames over 4.5 s (2.5 periods).
+2. **Deviation entry** (record): no wiki element named. Enters the measured deviations into Excel, replacing the standard once-per-period amplitude reading with a dense time series.
+3. **Solver parameter optimisation** (optimise): [Data Analysis](../elements/data-analysis.md). Optimises the model function's four free parameters by minimising the SSD merit function with the Solver add-in.
+4. **Fit-quality check** (verify): no wiki element named. Checks the quality of the fitted damped-oscillation model with a weighted chi-square.
+
 ## Related Designs
 - 
 

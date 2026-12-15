@@ -43,6 +43,12 @@ A patient-specific tibial cutting guide for medial UKA, 3D printed in medical gr
 - [Psi Raises Trainee Uka Accuracy To Expert Level](../claims/psi-raises-trainee-uka-accuracy-to-expert-level.md) [+M]
 - [Psi Reduces Trainee Error All Planes](../claims/psi-reduces-trainee-error-all-planes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-operative planning** (prepare): no wiki element named. Start from a CT-based 3D plan of the intended tibial cut.
+2. **Video demonstration** (model): [Demonstration](../elements/demonstration.md). Watch a video demonstration or training before first use, since unfamiliar users made large sagittal errors.
+3. **Guided tibial cut** (perform): no wiki element named. Deliver the planned saw cut through the patient-specific guide via a standard minimally invasive incision.
+
 ## Related Designs
 - 
 

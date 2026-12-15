@@ -38,6 +38,14 @@ A second Require-GenAI task in which GenAI has a dual role: "it is simultaneousl
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive AI image** (present artifact): [Erroneous Examples](../elements/erroneous-examples.md). Receive a GenAI-generated image of a child swinging a water balloon in horizontal circles.
+2. **Independent error identification** (diagnose): [Erroneous Examples](../elements/erroneous-examples.md). Identify the physically impossible elements in the image without GenAI's help.
+3. **Regenerate accurate image** (correct): [Model Revision](../elements/model-revision.md). Use GenAI to generate a more accurate image based on the errors found.
+4. **Correct free body diagram** (construct): [Creating Visual Representations](../elements/creating-visual-representations.md). Ask GenAI to construct a correct free body diagram of the circular swing.
+5. **Three-way error classification** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Classify what GenAI identified, what the student identified independently, and what the student believes GenAI misidentified.
+
 ## Related Designs
 - [Remora Free Body Diagram Task](remora-free-body-diagram-task.md)
 

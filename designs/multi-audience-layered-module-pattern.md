@@ -45,6 +45,13 @@ The student modules share a reusable design: an interactive simulation whose phy
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adjust the simulation** (Explore): [Simulation](../elements/simulation.md). Learners manipulate an interactive simulation's physical parameters to investigate astrophysics concepts.
+2. **Read layered explanatory text** (Understand): [Multimedia Learning](../elements/multimedia-learning.md). Learners read explanatory text written for their audience level alongside the simulation.
+3. **Discuss in class** (Reflect): [Class Discussion](../elements/class-discussion.md). Learners take part in group classroom discussion of the module's content.
+4. **Follow advanced hyperlinks** (Extend): [Hypertext Navigation](../elements/hypertext-navigation.md). Higher-level learners follow hyperlinks to more advanced material at their own pace.
+
 ## Examples
 -
 

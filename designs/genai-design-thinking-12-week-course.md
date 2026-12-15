@@ -46,6 +46,14 @@ A 12-week undergraduate design thinking course in which generative AI tools were
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the 12-week course's sequence runs Design Thinking's five stages as an iterative design cycle—open design challenge, investigation, ideation, building/prototyping, and testing with revision—with ChatGPT and DALL·E integrated into each phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open design challenge** (Frame challenge): [Problem Scenario](../elements/problem-scenario.md). Learners take up an open design challenge that opens the iterative design cycle.
+2. **Investigation** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners investigate the challenge, with ChatGPT and DALL·E integrated into the phase.
+3. **Ideation** (Generate ideas): [Generative Processing](../elements/generative-processing.md). Learners generate ideas for the challenge, with ChatGPT and DALL·E integrated into the phase.
+4. **Building/prototyping** (Build prototypes): no wiki element named. Learners build prototypes of their ideas, with ChatGPT and DALL·E integrated into the phase.
+5. **Testing with revision** (Test, revise): [Model Revision](../elements/model-revision.md). Learners test their prototypes and revise them, with ChatGPT and DALL·E integrated into the phase.
+
 ## Related Designs
 - 
 

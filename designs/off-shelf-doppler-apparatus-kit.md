@@ -44,6 +44,14 @@ A low-cost laboratory kit for quantitative Doppler measurements: a sound source 
 - [Free Fall Doppler G Within 10 Percent](../claims/free-fall-doppler-g-within-10-percent.md) [+M]
 - [Pendulum Doppler G One Percent](../claims/pendulum-doppler-g-one-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the kit** (prepare): no wiki element named. Assemble the off-the-shelf apparatus: digital voice recorder, directional microphone, and PC with spectrum analysis software.
+2. **Move the tone source** (generate): [Experimentation](../elements/experimentation.md). Drop or swing the recorder playing the synthesized steady tone so its motion Doppler-shifts the emitted frequency.
+3. **Record the signal** (capture): no wiki element named. Capture the passing tone with the directional microphone into the PC running spectrum analyzer software.
+4. **Extract spectra** (transform): [Data Analysis](../elements/data-analysis.md). Run the provided GNU Octave script to extract spectra from the recording.
+5. **Quantify the shift** (measure): [Data Analysis](../elements/data-analysis.md). Read the shifted frequency from the spectra to measure the Doppler effect quantitatively, inferring g in the free-fall or pendulum runs.
+
 ## Related Designs
 
 - [Fan-reflection 40 kHz acoustic Doppler apparatus with DrDAQ ADC and spectrum analysis](fan-ultrasound-doppler-drdaq-apparatus.md)

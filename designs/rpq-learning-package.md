@@ -43,6 +43,12 @@ RPQ is a learning package combining a teaching method with modern-physics topics
 - [Rpq Shifts Attitudes Logical Creative Thinking](../claims/rpq-shifts-attitudes-logical-creative-thinking.md) [+M]
 - [ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes](../claims/ed-outperforms-rpq-especially-concrete-thinkers.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Autonomous reading** (build knowledge): [Assigned Readings](../elements/assigned-readings.md). Students autonomously read teacher-suggested popular articles and online resources on recent physics discoveries.
+2. **Presenting results** (share learning): [Peer Teaching](../elements/peer-teaching.md). Students present their learning results to peers through PowerPoint presentations.
+3. **Questioning** (clarify gaps): [Question Formulation](../elements/question-formulation.md). Students question unclear elements of the readings and peer-presented materials, with sections split into three teams to encourage discussion.
+
 ## Related Designs
 
 - [Experimenting and Discussion (ED) learning package](ed-learning-package.md)

@@ -41,6 +41,12 @@ The article's simulation lab ran over three weeks (one day per week per section 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each maternity simulation lab session as a briefing (patient report and work-allocation meeting), recorded hands-on practice, and a recurring 20-minute reflective debrief after every 40 minutes of practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (orient): no wiki element named. Opens each session with a patient report and a work-allocation meeting before any practice.
+2. **Recorded practice** (enact): [Simulation](../elements/simulation.md). Students practice antenatal, labor and delivery, and postpartum skills hands-on while the practice is recorded.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Runs a 20-minute debrief on the recorded practice after every 40 minutes of practice.
+
 ## Related Designs
 
 - [Standardized simulation session structure of pre-briefing, brief simulation, and structured debriefing using the 4Es technique](prebriefing-brief-simulation-debriefing-4es-structure.md)

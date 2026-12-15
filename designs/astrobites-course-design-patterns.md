@@ -43,6 +43,15 @@ Two prior university courses illustrate reusable designs for incorporating Astro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See the model blog** (orient): [Modeling](../elements/modeling.md). Astrobites is presented as a model blog before students begin their own.
+2. **Blog problem-solving techniques** (document): no wiki element named. Students maintain their own blogs to record problem-solving techniques.
+3. **Produce original content** (create): no wiki element named. Students produce original content such as interviews with astronomers and research-topic summaries.
+4. **Select the week's paper** (choose): no wiki element named. The rotating presenter uses Astrobites to pick an interesting research paper.
+5. **Gather background and context** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). The presenter draws background information and context from Astrobites before the seminar.
+6. **Summarize for the seminar** (present): no wiki element named. The student summarizes the selected paper for the week's seminar on a rotating basis.
+
 ## Related Designs
 - 
 

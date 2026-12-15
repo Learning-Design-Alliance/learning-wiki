@@ -48,6 +48,17 @@ This pattern is an eight-week sequence of face-to-face sessions, each 95 minutes
 - [Ei Programme Improves Msceit Posttest Trainee Teachers](../claims/ei-programme-improves-msceit-posttest-trainee-teachers.md) [+M]
 - [Ei Integration Does Not Harm Academic Performance](../claims/ei-integration-does-not-harm-academic-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded EI sessions** (embed): no wiki element named. Attends weekly 95-minute face-to-face sessions integrated into the regular Educational Psychology course so no extra out-of-class work is needed.
+2. **Own emotions** (perceive): no wiki element named. Learns to perceive and understand one's own emotions.
+3. **Others' emotions** (perceive): no wiki element named. Learns to perceive and understand others' emotions.
+4. **Decision-making** (decide): [Decision-Making](../elements/decision-making.md). Applies emotional information when making decisions.
+5. **Mood and self-expression** (express): no wiki element named. Works on expressing emotions and controlling mood.
+6. **Stress management** (regulate): [Emotion Regulation](../elements/emotion-regulation.md). Trains controlling stress.
+7. **Managing self and others** (regulate): [Emotion Regulation](../elements/emotion-regulation.md). Manages one's own emotions and influences others' moods.
+8. **Feedback session** (close): [Provide Feedback](../elements/provide-feedback.md). Closes the programme with a feedback session on the work done.
+
 ## Related Designs
 - 
 

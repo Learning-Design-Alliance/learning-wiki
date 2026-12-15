@@ -42,6 +42,14 @@ A teaching sequence constructing the link between CO2 emissions and Earth's mean
 - [Secondary Students Gases Not Emit Absorb Radiation](../claims/secondary-students-gases-not-emit-absorb-radiation.md) [+M]
 - [Students Interpret Ir Images As Temperature](../claims/students-interpret-ir-images-as-temperature.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Infrared detection** (introduce): [Experimentation](../elements/experimentation.md). Learners begin by detecting infrared radiation, using a camera whose spectral range makes it visible.
+2. **Solids** (experiment): [Experimentation](../elements/experimentation.md). Learners interpret infrared-camera experiments on how solids emit and absorb radiation.
+3. **Gases and CO2** (experiment): [Experimentation](../elements/experimentation.md). Learners interpret camera experiments that make the emission and absorption of CO2 visible.
+4. **Interface radiative balance** (reason): no wiki element named. Learners reason a radiative balance only at the interface between the Terre-atmosphère system and Espace.
+5. **Temperature evolution** (connect): no wiki element named. Learners construct the link between CO2 emissions and the rise in Earth's mean temperature.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,16 @@ A 3-day training curriculum derived from Kenyan Ministry of Health materials plu
 ### Claims
 - [Chw Rdt Competency Maintained 12 Months](../claims/chw-rdt-competency-maintained-12-months.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **3-day training** (instruct): [Procedural Information](../elements/procedural-information.md). Delivers a 3-day curriculum of Ministry of Health materials plus skills-oriented sessions on performing and interpreting RDTs.
+2. **Competence demonstration** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Culminates training in an observed demonstration of competence in completing the RDT procedure and interpreting test results.
+3. **Equipped for community use** (equip): no wiki element named. Sends CHWs out with full testing supplies to test independently in their communities.
+4. **12-month follow-up** (verify): [Assess performance](../elements/assess-performance.md). Re-observes CHW performance at follow-up, interrupting only when critical safety or accuracy steps are performed incorrectly.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

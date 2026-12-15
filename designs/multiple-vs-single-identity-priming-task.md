@@ -40,6 +40,12 @@ A brief pre-test identity priming manipulation in which students either reflecte
 - [Exploratory Multiple Identity Benefit Second Generation](../claims/exploratory-multiple-identity-benefit-second-generation.md) [~M]
 - [Multiple Identity Priming No Three Way Buffering](../claims/multiple-identity-priming-no-three-way-buffering.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identity priming questionnaire** (prime identity): [Individual Reflection](../elements/individual-reflection.md). Reflect on multiple aspects of the self, or on a single cultural identity, by rating a brief adapted identity questionnaire on a 5-point Likert scale.
+2. **Manipulation check** (check salience): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Produce an open-ended "Who am I?" self-description used to check that the priming made identity salient.
+3. **Performance task** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Take the test with identity salience still active from the priming.
+
 ## Related Designs
 - 
 

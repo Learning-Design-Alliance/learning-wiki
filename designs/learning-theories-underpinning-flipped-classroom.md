@@ -41,6 +41,14 @@ The article states the flipped classroom "is underpinned by many learning theori
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class phase** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Learners complete pre-class activities at their own pace before class.
+2. **In-class phase** (apply): [In-Class Activities](../elements/in-class-activities.md). Learners learn actively and socially through collaborative meaning-making during class.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+
 ## Related Designs
 - Flipped Classroom Student Centred Approach Najmi
 

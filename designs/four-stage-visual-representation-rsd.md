@@ -38,6 +38,13 @@ For forming geographical representations visually, the article divides the means
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Present definite characteristics** (present): [Visual Imagery](../elements/visual-imagery.md). Show remote-sensing images that visually represent definite characteristics of geographical objects and phenomena.
+2. **Form representations** (encode): [Visual Imagery](../elements/visual-imagery.md). Learners form representations about geographical objects and phenomena from the shown images.
+3. **Preserve and reproduce** (retain): [Retrieval](../elements/retrieval.md). Learners preserve the formed representations and reproduce them from memory.
+4. **Apply into concept formation** (consolidate): [Application of Knowledge](../elements/application-of-knowledge.md). Regularly apply the received ideas into the process of concepts formation.
+
 ## Related Designs
 - 
 

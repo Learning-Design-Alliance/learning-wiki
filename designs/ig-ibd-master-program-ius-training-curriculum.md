@@ -48,6 +48,15 @@ A standardized three-phase competency-based training curriculum implemented acro
 - [Sustained primary competence (κ ≥ 0.8) was achieved by 37.5–62.5% of trainees for basic parameters within 99 examinations, with pathologic segment identification, BWT, and qualitative vascularization each reaching 62.5%](../claims/primary-competence-achievement-rates-basic-parameters.md) [+W]
 - [Between-trainee variance in learning patterns varies by parameter complexity, with subjective evaluations showing high inter-operator variability (mesenteric hypertrophy ICC = 0.479) and small bowel dilation showing minimal clustering (ICC = 0.038)](../claims/between-trainee-variance-varies-by-parameter-complexity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical module** (teach theory): [Conceptual Overviews](../elements/conceptual-overviews.md). An intensive 8-h module covers the principles of IUS — bowel wall anatomy, probe technical principles, vascular Doppler parameters, and case-based image interpretation.
+2. **Supervised practical training** (guide practice): [Guided Practice](../elements/guided-practice.md). Trainees perform 30 supervised scans over one week under expert sonographers before working independently.
+3. **Independent assessment phase** (assess competency): [Performance-Based Assessment](../elements/performance-based-assessment.md). Trainees independently perform 99 examinations judged through blinded expert reassessment for competency.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [Tiered training system progressing from admission assessment through graded practice to supervised independent operation](tiered-training-admission-graded-practice.md)

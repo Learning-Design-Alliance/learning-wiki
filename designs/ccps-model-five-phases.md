@@ -44,6 +44,17 @@ The CCPS model (Chevalier et al., 2020, 2021) is a framework for structuring the
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its guided creative challenges as an iterative cycle in which pre-service teachers understand the problem, generate ideas, formalize and build a programming/robotics artifact, then evaluate, debug, and improve it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understanding** (Frame the problem): [Problem Scenario](../elements/problem-scenario.md). Take in the guided creative challenge and work out what the problem is asking.
+2. **Idea Generation** (Generate ideas): no wiki element named. Brainstorm possible approaches to the challenge before committing to one.
+3. **Formalization** (Formalize the solution): no wiki element named. Fix the chosen idea as a precise, shareable form the programming/robotics artifact can be built from.
+4. **Implementation/Programming** (Build the artifact): [Act](../elements/act.md). Build and run the programming/robotics artifact at the rotating stations.
+5. **Evaluation** (Evaluate and improve): no wiki element named. Analyze outcomes, debug errors, and improve the process iteratively.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 
 - [Design-based thinking operationalized through Capobianco et al.'s iterative phases](design-based-thinking-phases-element.md)

@@ -38,6 +38,15 @@ The article demonstrates a class experiment in which one class practices a skill
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline): [Assess performance](../elements/assess-performance.md). Take the first of five identical tests to establish starting performance before any practice.
+2. **Practice trials** (practice): [Drill & Practice](../elements/drill-practice.md). Practice translating English into a code across twenty-two trials between tests.
+3. **Spaced re-tests** (measure): [Assess performance](../elements/assess-performance.md). Retake the same five tests twelve working days apart, with control classes taking them without intervening practice.
+4. **Plot learning curves** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Plot their own learning curves from their test scores.
+5. **Compute and compare** (analyze): [Data Analysis](../elements/data-analysis.md). Compute percentage gains and compare morning and evening performances.
+6. **Transfer discussion** (reflect): [Argument Construction](../elements/argument-construction.md). Write discussions of transfer and interference grounded in their own results.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ The practical organizes classical quantum circuit simulation around four state-r
 - Qcp Circuit Representation [+M]
 - [Method Selection Shifted 2023 2024](../claims/method-selection-shifted-2023-2024.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recap worksheet** (prepare): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Complete a recap worksheet on unitary operations, tensor products, gates in Dirac notation, and density matrices before the methods.
+2. **State vectors** (introduce): no wiki element named. Study the state-vector representation, its exponential memory cost, and how it illustrates non-locality.
+3. **Density matrices** (extend): no wiki element named. Work the density matrix sheet, trading quadratic memory for the ability to model noise, considering only pure states.
+4. **Stabilizer formalism** (specialize): no wiki element named. Study the stabilizer formalism's efficient tableaux representation and its restriction to stabilizer states and Clifford gates.
+5. **Matrix product states** (scale): no wiki element named. Work the MPS sheet, whose memory use depends on the degree of entanglement, after an introduction to tensors.
+6. **Choose a simulator** (apply): no wiki element named. Make an informed choice of simulator for a use case by weighing the four methods' tradeoffs.
+
 ## Related Designs
 - 
 

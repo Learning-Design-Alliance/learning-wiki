@@ -41,6 +41,13 @@ A researcher-developed Android application, built with B4A, whose educational co
 - [Nursing App High Satisfaction Usability](../claims/nursing-app-high-satisfaction-usability.md) [+M]
 - [Nursing App Higher Scores All Nine Skills](../claims/nursing-app-higher-scores-all-nine-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Register and log in** (onboard): no wiki element named. Register with a personal password to install and log in.
+2. **Study the nine skills** (instruct): [Demonstration](../elements/demonstration.md). Study each clinical skill as text with instructional images and videos.
+3. **Search and browse** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Search procedures and medications and browse the gallery at their own pace.
+4. **Ask and get feedback** (support): [Provide Feedback](../elements/provide-feedback.md). Submit questions and use the chat-room-like feedback section.
+
 ## Related Designs
 - 
 

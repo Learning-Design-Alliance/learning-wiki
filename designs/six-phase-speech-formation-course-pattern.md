@@ -38,6 +38,15 @@ The article describes a phased organization of advanced-training academic work g
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lection** (orient): [Direct instruction](../elements/direct-instruction.md). A lection gives learners prior acquaintance with the aim of the action.
+2. **Practicum** (compose base): [Guided Practice](../elements/guided-practice.md). A practicum has learners compose a pattern serving as the approximate base of the action.
+3. **Seminar** (materialize): [Act It Out](../elements/act-it-out.md). A seminar has learners execute the action in material and materialized form.
+4. **Lesson modeling** (verbalize): [Articulation](../elements/articulation.md). Lesson modeling forms the action as produced speech.
+5. **Examination** (present speech): [Performance-Based Assessment](../elements/performance-based-assessment.md). An examination has learners present their speech.
+6. **Giving the lesson** (internalize): [Act](../elements/act.md). Giving the lesson executes the action in the intellectual plane.
+
 ## Related Designs
 - 
 

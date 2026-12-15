@@ -39,6 +39,13 @@ The treatment embedded the rubric in a staged sequence across four weeks: clarif
 ### Claims
 - [Rubric Instruction Improves Efl Writing Performance](../claims/rubric-instruction-improves-efl-writing-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rubric vocabulary** (clarify criteria): [Rubrics](../elements/rubrics.md). Clarifies rubric vocabulary so learners can read the criteria before working with samples.
+2. **Sample analysis** (analyze examples): no wiki element named. Learners analyze exemplary and defective writing samples by answering yes-no checklist questions.
+3. **Teacher modeling** (model scoring): [Modeling](../elements/modeling.md). The teacher models scoring decisions on imperfect model essays.
+4. **Peer scoring and justified judgment** (apply criteria): [Peer Review](../elements/peer-review.md). Students analyze, judge and score samples and peers' drafts while justifying their scores.
+
 ## Related Designs
 - 
 

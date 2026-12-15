@@ -40,6 +40,10 @@ The intervention material is a set of 12 books read by the experimental group: 9
 ### Claims
 - [Middle-school students who read a mostly science-fiction book set alongside the science curriculum gained significantly in science curiosity, in a study whose groups already differed at pre-test](../claims/science-fiction-books-increase-science-curiosity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the book set** (reading): [Assigned Readings](../elements/assigned-readings.md). Read 12 pre-selected science-fiction and genre-alternating children's books alongside the science curriculum.
+
 ## Related Designs
 - 
 

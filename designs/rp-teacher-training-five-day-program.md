@@ -40,6 +40,10 @@ The intervention element is a teacher training comprising 'ﬁve full-day traini
 ### Claims
 - [Teachers Rate Rp Training Relevant Low Use](../claims/teachers-rate-rp-training-relevant-low-use.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practice phase** (apply): [Practice](../elements/practice.md). Implement the training content, such as Check-In and Restorative Circle, with the class before the next training day.
+
 ## Related Designs
 - 
 

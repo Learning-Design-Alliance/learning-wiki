@@ -46,6 +46,19 @@ The workshop runs for two weeks every Chilean winter in hybrid mode: online clas
 - Workshop Survey Transferable Skills [+M]
 - [Workshop Survey Science Careers](../claims/workshop-survey-science-careers.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): structuring the workshop's core as small stable groups of girls running an open-ended detector-based research cycle under near-peer physics-student tutors, culminating in a scientific report with feedback
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online lessons** (teach): no wiki element named. Join online classes on particle physics, electronics and scientific methodology.
+2. **Detector assembly and data taking** (experiment): [Experimentation](../elements/experimentation.md). Assemble detectors and take data in tutor-led groups during the in-person days.
+3. **Programming and data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Spend a second online week programming and analyzing their data.
+4. **Scientific question** (formulate): [Question Formulation](../elements/question-formulation.md). Come up with a scientific question from their own results.
+5. **Research report** (report): [Submission](../elements/submission.md). Complete a scientific report in a format of their choice with question, introduction, analysis and summary sections.
+6. **Constructive feedback** (feedback): no wiki element named. Receive constructive feedback in a safe space.
+7. **Closing talk** (inspire): no wiki element named. Hear a closing talk by a female scientist.
+
 ## Related Designs
 - 
 

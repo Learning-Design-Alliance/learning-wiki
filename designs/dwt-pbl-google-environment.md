@@ -40,6 +40,15 @@ An 8-week online collaborative environment for problem-based learning, developed
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the online environment** (situate): [Digital Tools](../elements/digital-tools.md). Work in an 8-week online collaborative environment built on Google tools.
+2. **Collaborative problem solving** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Solve real designed problems together using Nelson's collaborative problem solving method.
+3. **Save weekly work** (document): [Digital Tools](../elements/digital-tools.md). Save weekly work in blogs and Google Drive.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

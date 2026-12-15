@@ -41,6 +41,14 @@ A prototype clinical competency committee meeting developed in the prototyping p
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-meeting briefing** (prepare): no wiki element named. The program director briefs members beforehand on the CCC's purpose, assessment forms, and interpretation of EPA levels and CanMEDS competencies.
+2. **Assessment data delivery** (collect): [Submission](../elements/submission.md). Residents deliver multiple assessment data prior to the meeting.
+3. **Independent written judgments** (assess): [Assess performance](../elements/assess-performance.md). CCC members write independent judgments combining the previously gathered scores from multiple frontline workplace assessors.
+4. **Structured discussion** (consensus): no wiki element named. A neutral chair leads structured discussion toward shared judgments of each resident.
+5. **Feedback formulation** (feedback): [Provide Feedback](../elements/provide-feedback.md). The committee formulates positive feedback and three points for improvement for each resident.
+
 ## Related Designs
 - 
 

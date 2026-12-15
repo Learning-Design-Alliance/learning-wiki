@@ -40,6 +40,12 @@ The article recommends three design features for improving competence in online 
 - [Feedback Features Fostered Competence Autonomy](../claims/feedback-features-fostered-competence-autonomy.md) [+M]
 - [All In One Lesson Structure Supported Autonomy Competence](../claims/all-in-one-lesson-structure-supported-autonomy-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior knowledge section** (prepare): [Quizzes](../elements/quizzes.md). Reads prior knowledge explanations and completes self-check practice on them.
+2. **Chunked content** (scaffold): [Provide guidance](../elements/provide-guidance.md). Works through new content in manageable chunks supported by scaffolding.
+3. **Self-check** (feedback): [Provide Feedback](../elements/provide-feedback.md). Clicks self-check buttons to receive informative and correctness feedback on answers.
+
 ## Related Designs
 - 
 

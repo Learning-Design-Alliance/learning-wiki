@@ -43,6 +43,12 @@ The California Office to Reform Education (CORE) districts, a network of 10 dist
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multiple-measures measurement** (measure): [Assess performance](../elements/assess-performance.md). Collect growth, achievement, graduation, social-emotional, and climate indicators across the two domains.
+2. **Dashboard report card** (organize): no wiki element named. Organize the indicators into a dashboard on a school report card.
+3. **Evaluate and plan improvements** (improve): no wiki element named. Use the report card to evaluate progress and plan improvements.
+
 ## Related Designs
 
 - [California's 2010s systemic alignment of standards, curriculum frameworks, instructional materials, assessments, teacher education, equitable funding, and multiple measures accountability](california-systemic-alignment-2010s.md)

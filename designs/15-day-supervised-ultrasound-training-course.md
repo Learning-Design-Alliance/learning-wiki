@@ -40,6 +40,14 @@ A short training course delivered by an experienced sonographer that prepared th
 ### Claims
 - [After 15 days of training, three novices' maximal coronal aortic measurements were within 0.5 cm of experienced assessors' in 85-97% of scans](../claims/novices-15-day-training-accurate-coronal-aortic-measurement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic theory** (teach): [Direct instruction](../elements/direct-instruction.md). Attends didactic sessions on ultrasonography principles, aortic anatomy, hemodynamics, AAA pathology and epidemiology.
+2. **Standardized protocol practice** (apply): [Practice](../elements/practice.md). Practices the standardized protocol of four anterior-posterior aortic diameter measurements.
+3. **Supervised practice** (guide): [Guided Practice](../elements/guided-practice.md). Performs examinations under one-to-one and group supervision plus self-directed and peer-directed practice.
+4. **Trainer feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receives performance feedback during supervised sessions and on stored images.
+5. **Volume practice** (automate): [Drill & Practice](../elements/drill-practice.md). Repeats full ultrasound examinations toward screening standard, averaging 50 per novice.
+
 ## Related Designs
 - 
 

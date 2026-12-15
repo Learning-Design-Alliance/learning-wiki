@@ -45,6 +45,13 @@ The article proposes a data-driven team-formation framework with three stages: "
 - [Dynamic Skill Matching Higher Skill Coverage](../claims/dynamic-skill-matching-higher-skill-coverage.md) [+M]
 - [Manual Assignment Highest Preference Satisfaction](../claims/manual-assignment-highest-preference-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Review project options** (orient): no wiki element named. Reads project summary descriptions made available before the surveys.
+2. **Report skills** (assess): [Self-Assessment](../elements/self-assessment.md). Completes a survey capturing their detailed and granular skill sets at the start of the course.
+3. **State preferences** (choose): no wiki element named. Expresses project preferences in the survey so these can be integrated during team formation.
+4. **Get matched to a team** (match): no wiki element named. Is assigned to a project team by the dynamic matching algorithm that prioritizes unfulfilled skills.
+
 ## Related Designs
 
 - [LLM-based project skill extraction workflow using a fine-tuned Llama 3.2 instruct model](llm-llama-skill-extraction-workflow.md)

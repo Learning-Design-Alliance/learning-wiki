@@ -49,6 +49,14 @@ The course combined three task types on weekly exercise sheets: nine smartphone-
 - [Self-reported time spent on experimental tasks does not significantly differ from time spent on programming tasks](../claims/exp-pro-time-on-task-no-difference.md) [~W]
 - [Affective responses favour standard recitation tasks: curiosity and interest were higher for Rec than for Exp and Pro tasks, and reference to reality was higher for Rec and Exp than Pro](../claims/affective-responses-rec-favoured.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First guided Exp-task** (guided practice): [Guided Practice](../elements/guided-practice.md). Do the first smartphone experimental task with guidance during recitation before self-directed work.
+2. **Smartphone experimental tasks** (hands-on experimentation): [Experimentation](../elements/experimentation.md). Run the smartphone-based experimental tasks self-directed in groups of three at home on the weekly exercise sheets.
+3. **Python programming tasks** (code application): [Application](../elements/application.md). Apply physics formulas within provided code in the pre-written Jupyter notebooks.
+4. **Standard recitation tasks** (problem-solving practice): [Practice](../elements/practice.md). Solve the roughly fifty standard textbook recitation tasks on the weekly exercise sheets.
+5. **Exam-prerequisite grading** (assessment): [Assess performance](../elements/assess-performance.md). Collect graded task points toward the exam prerequisite.
+
 ## Related Designs
 
 - [Interactive Jupyter notebook companion guiding students through DFT-based vibration analysis with smartphone accelerometer data](jupyter-notebook-companion-dft-vibration-task.md)

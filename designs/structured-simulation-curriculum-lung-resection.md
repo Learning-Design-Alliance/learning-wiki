@@ -43,6 +43,18 @@ The training pattern used in this study: all residents first complete a baseline
 - [Lung Model Higher Posttraining Anatomy Scores](../claims/lung-model-higher-posttraining-anatomy-scores.md) [+M]
 - [Lung Model Greater Trainee Confidence](../claims/lung-model-greater-trainee-confidence.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the 2-day surgical curriculum as Learn (standardized manual and video pre-learning), See (live demonstrations by senior surgeons), and Practice (supervised hands-on simulator rehearsal with real-time faculty feedback)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline anatomy test** (assess): [Assess performance](../elements/assess-performance.md). Residents first complete a baseline anatomy test before training.
+2. **Standardized preparation** (prepare): [Procedural Information](../elements/procedural-information.md). Receive standardized preparatory materials: a step-by-step procedural manual and a training video.
+3. **Anatomy review** (refresh): [Conceptual Overviews](../elements/conceptual-overviews.md). Each session opens with a brief anatomy review.
+4. **Expert demonstration** (model): [Demonstration](../elements/demonstration.md). Senior surgeons give technical demonstrations.
+5. **Supervised practice** (practice): [Guided Practice](../elements/guided-practice.md). Each trainee gets approximately 30 minutes of supervised, hands-on practice.
+6. **Feedback and peer observation** (feedback): [Provide Feedback](../elements/provide-feedback.md). Small teams train with real-time faculty feedback and peer observation.
+
 ## Related Designs
 
 - [Padova resident CVC training pathway (didactic lessons, simulation center practice, and supervised procedural experience)](padova-resident-cvc-training-pathway.md)

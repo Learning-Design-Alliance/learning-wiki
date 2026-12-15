@@ -40,6 +40,14 @@ Each project in the study was guided by five basic steps drawn from Johnson (200
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose a question** (frame): [Question Formulation](../elements/question-formulation.md). The teacher-researcher asks a question or identifies a problem to guide the inquiry project.
+2. **Plan data collection** (plan): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Decide what types of data to collect and how often to gather them.
+3. **Collect and analyze** (investigate): [Investigate](../elements/investigate.md). Gather the planned data and analyze it over the two-year action research process.
+4. **Apply findings** (apply): [Act](../elements/act.md). Describe how the findings from the inquiry could be used and applied in practice.
+5. **Report findings** (share): no wiki element named. Share the findings with relevant participants and beyond to document and publicize the change.
+
 ## Related Designs
 - 
 

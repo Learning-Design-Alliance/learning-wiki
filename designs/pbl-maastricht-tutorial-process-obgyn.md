@@ -41,6 +41,15 @@ The article describes PBL sessions as "small groups with about eight to ten stud
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First tutorial session** (launch inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). The small group discusses the scenario under the Maastricht seven steps, choosing a secretary and coordinator.
+2. **Individual self-study** (study independently): no wiki element named. Each student carries out individual self-study between the two sessions.
+3. **Second tutorial session** (share findings): [Peer Discussion](../elements/peer-discussion.md). Participants discuss the results of each student's individual studies while the facilitating professor keeps them on topic.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,18 @@ The article's BL delivery combined a one-day block workshop covering all EBM con
 - [Focus Groups Prefer Blended Ebm Theory Practice Link](../claims/focus-groups-prefer-blended-ebm-theory-practice-link.md) [+M]
 - [Blended Higher Second Assessment Task](../claims/blended-higher-second-assessment-task.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Block workshop** (Delivers concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Cover all the EBM concepts in a single one-day block workshop instead of spreading them across tutorials.
+2. **Patient identification** (Grounds in practice): [Case-Based Learning](../elements/case-based-learning.md). Identify a real patient on clinical rotation and take a history to anchor the assigned topic.
+3. **Critical appraisal** (Applies evidence): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Critically appraise an article and apply it to the identified patient's scenario.
+4. **Quasi-journal-club presentation** (Presents to peers): [Peer Teaching](../elements/peer-teaching.md). Present the patient-based appraisal to the tutorial group in a quasi-journal-club format.
+5. **Facilitated peer discussion** (Supports peers): [Peer Discussion](../elements/peer-discussion.md). Tutors facilitate peer-to-peer learning rather than leading structured tutorial activities.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 

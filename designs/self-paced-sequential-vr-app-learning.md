@@ -45,6 +45,12 @@ A mobile learning design in which nursing students work through patient safety t
 - [Nursing students raised concerns about group formation, teaching pace, evaluation methods, and off-task risk during self-directed study](../claims/concerns-grouping-pace-evaluation-self-discipline.md) [~W]
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](../claims/pace-flexibility-appreciated-language-learning-study.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Distributed app use** (scheduling): no wiki element named. Use the application more than three times across the two weeks.
+2. **Self-paced theme study** (learning): [Self-Paced Learning](../elements/self-paced-learning.md). Learn the five patient safety themes on the smartphone application at their own pace.
+3. **Sequential completion gate** (gating): no wiki element named. Complete one theme before proceeding to the next one.
+
 ## Related Designs
 
 - [Progressive home-based digital exercise pattern with eCoach guidance, reminders and self-paced progression](progressive-ecoach-digital-exercise-pattern.md)

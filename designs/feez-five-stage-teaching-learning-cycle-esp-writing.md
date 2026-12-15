@@ -42,6 +42,17 @@ The Writing for Service Industry course implements the genre-based approach, und
 ## Patterns Used
 - [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): structuring the ESP writing course's core instruction so undergraduates build the context, analyze modeled business texts, jointly construct a text with the teacher, then independently write business correspondence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Building the context** (contextualize): no wiki element named. Undergraduates build the context for the business writing genre.
+2. **Modeling and deconstructing the text** (model): [Modeling](../elements/modeling.md). Learners analyze modeled business texts.
+3. **Joint construction of the text** (guide): [Guided Practice](../elements/guided-practice.md). Learners jointly construct a text with the teacher.
+4. **Independent construction of the text** (practice): [Practice](../elements/practice.md). Learners independently write business correspondence.
+5. **Linking related texts** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Learners link related texts to connect the genre to other texts.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

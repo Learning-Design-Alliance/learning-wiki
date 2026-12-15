@@ -39,6 +39,12 @@ A preliminary census of exceptional children was taken by questionnaire to teach
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher questionnaire census** (Screen): no wiki element named. Take a preliminary census of exceptional children by questionnaire to their teachers.
+2. **Rough five-group classification** (Sort): no wiki element named. Roughly classify the surveyed children into five groups, from feeble-minded or insane to physically defective children of good intelligence.
+3. **Intensive case studies** (Investigate): [Case Study](../elements/case-study.md). Use the classification to organize the department's subsequent intensive case studies of individual children.
+
 ## Related Designs
 - 
 

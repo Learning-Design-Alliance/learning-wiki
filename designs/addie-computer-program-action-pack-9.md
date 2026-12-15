@@ -43,6 +43,16 @@ A researcher-designed computer-based program whose content was taken from the li
 - [Addie Computer Program Improves Listening Comprehension Ninth Graders](../claims/addie-computer-program-improves-listening-comprehension-ninth-graders.md) [+M]
 - [Addie Computer Program Improves Reading Comprehension Ninth Graders](../claims/addie-computer-program-improves-reading-comprehension-ninth-graders.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Listen** (present): no wiki element named. Listen to the Action Pack 9 audio scripts, replaying them as often as his ability requires.
+2. **Read** (explain): [Visual Imagery](../elements/visual-imagery.md). Work through the reading comprehension texts with pictures that aid explanation.
+3. **Answer** (practice): [Practice Testing](../elements/practice-testing.md). Access questions and answers through the program to facilitate comprehension.
+4. **Master or review** (gate): [Mastery Progression](../elements/mastery-progression.md). Move on only after mastering the task, receiving additional support in learning and reviewing the information first when mastery is not achieved.
+
+## Principles Applied
+- [Mastery Learning](../principles/mastery-learning.md)
+
 ## Related Designs
 - 
 

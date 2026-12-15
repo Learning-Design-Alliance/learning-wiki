@@ -43,6 +43,13 @@ The article describes and evaluates a compensatory local admission procedure in 
 - [Tms Predicts Study Continuity Gpa Does Not](../claims/tms-predicts-study-continuity-gpa-does-not.md) [+M]
 - [Mediocre Leavers High Tms Match Best Leavers](../claims/mediocre-leavers-high-tms-match-best-leavers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **School-leaving grades** (credential): no wiki element named. Supplies the school-leaving GPA as the first measure of merit.
+2. **Aptitude test** (assessment): [Assess performance](../elements/assess-performance.md). Sits the standardised TMS as an additional measure of merit.
+3. **Compensatory ranking** (weighting): no wiki element named. A ranking formula combines both scores so strength on one offsets weakness on the other.
+4. **Selection** (admission): no wiki element named. Admits applicants to undergraduate medical training by the weighted ranking.
+
 ## Related Designs
 - 
 

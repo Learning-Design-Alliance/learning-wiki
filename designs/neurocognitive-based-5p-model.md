@@ -44,6 +44,14 @@ The 5P model is an innovative instructional model integrating research-based lea
 - [5P Model Improves Attention Accuracy](../claims/5p-model-improves-attention-accuracy.md) [+M]
 - [5P Model Improves Mood Smaller Effect](../claims/5p-model-improves-mood-smaller-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Persuasion** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Learners investigate their prior knowledge as the research cycle opens.
+2. **Planning** (prepare): no wiki element named. Learners plan their research before gathering data.
+3. **Performance** (investigate): [Data Analysis](../elements/data-analysis.md). Learners collect and analyse data for their research.
+4. **Production** (interpret): no wiki element named. Learners interpret their results into findings.
+5. **Presentation** (communicate): no wiki element named. Learners write and present research reports.
+
 ## Related Designs
 - 
 

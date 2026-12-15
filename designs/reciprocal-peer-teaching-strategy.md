@@ -47,6 +47,18 @@ Reciprocal peer teaching is an instructional strategy for cooperative learning i
 ## Patterns Used
 - [Peer Teaching](../patterns/peer-teaching.md): running its cooperative-learning sessions as a turn-taking routine in which students in small groups alternate between teaching and being taught, explaining content and exchanging roles
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare** (ready learners): [Provide guidance](../elements/provide-guidance.md). The teacher prepares the learning model so students develop precision in their learning.
+2. **Group** (organize): [Peer Collaboration](../elements/peer-collaboration.md). Students are matched into couples or small groups who will take turns teaching each other.
+3. **Predict** (anticipate): [Reciprocal Teaching](../elements/reciprocal-teaching.md). The student-teacher opens the cycle by predicting, then exchanges roles with the next student.
+4. **Question** (probe): [Reciprocal Teaching](../elements/reciprocal-teaching.md). The student-teacher poses questions about the learning content for the group.
+5. **Clarify** (resolve): [Reciprocal Teaching](../elements/reciprocal-teaching.md). The student-teacher clarifies understanding of the content, with scaffolding support.
+6. **Summarize** (consolidate): [Reciprocal Teaching](../elements/reciprocal-teaching.md). The student-teacher closes the cycle by summarizing, then roles exchange again.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - [Concentrated Language Encounter Process](concentrated-language-encounter-process.md)
 

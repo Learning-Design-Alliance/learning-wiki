@@ -41,6 +41,12 @@ In the six-week quasi-experiment, the experimental group used Nano AI as its GAI
 - [GAI-supported fifth-grade groups show more social CPS behaviors (participation, conflict management) but fewer overt cognitive behaviors (task planning, solution reasoning) than control groups](../claims/gai-shifts-cps-toward-social-behaviors.md) [+W]
 - [Students most frequently used GAI for knowledge acquisition (60.440% of logs), followed by visualization requests (24.725%) and analytical support (8.242%)](../claims/gai-log-themes-knowledge-acquisition-dominant.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join a small group** (team up): [Peer Collaboration](../elements/peer-collaboration.md). Work in a group of five to six members on the curriculum's project tasks.
+2. **Work through sequential modules** (progress): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Complete six project tasks across weekly 80-minute sessions in the project-based science curriculum.
+3. **Consult Nano AI** (get support): no wiki element named. Use the GAI tool during collaboration for knowledge acquisition, visualization requests, and analytical support.
+
 ## Related Designs
 
 - [GAI as an epistemic arbiter mediating the transition from social conflict to collaborative reasoning](gai-epistemic-arbiter-framework.md)

@@ -43,6 +43,13 @@ A semester-long University of Arizona course for ecology and evolution Ph.D. stu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Read historically important modeling papers before class, supported by reading guides.
+2. **Reading quiz** (check): [Practice Testing](../elements/practice-testing.md). Complete graded quizzes on the assigned papers.
+3. **Model classification** (analyze): no wiki element named. Classify the model used in each assigned theory paper.
+4. **Take-home final** (assess): [Summative Assessment](../elements/summative-assessment.md). Complete a take-home final exam applying the approach to a new theory paper.
+
 ## Related Designs
 - 
 

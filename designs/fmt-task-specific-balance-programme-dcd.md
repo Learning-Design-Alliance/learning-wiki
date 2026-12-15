@@ -45,6 +45,13 @@ A 3-month task-specific balance training programme adapted from the balance-asse
 - [Fmt Reduces Ust Sway Velocity Dcd](../claims/fmt-reduces-ust-sway-velocity-dcd.md) [+M]
 - [Fmt No Vestibular Visual Ratio Change Dcd](../claims/fmt-no-vestibular-visual-ratio-change-dcd.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supervised sessions** (coaching): no wiki element named. A physiotherapist supervises and a trained research assistant conducts each training session.
+2. **Repeated balance practice** (drill): [Drill & Practice](../elements/drill-practice.md). Children practise task-specific balance manoeuvres adapted from MABC assessment items over long sessions.
+3. **EMG biofeedback** (real-time feedback): [Immediate Feedback](../elements/immediate-feedback.md). Children watch visual bar-graph signals of muscle activity from the rectus femoris and gluteus maximus while moving.
+4. **Knowledge of results** (feedback): [Provide Feedback](../elements/provide-feedback.md). The assistant gives verbal knowledge-of-results feedback at the end of each session.
+
 ## Related Designs
 - 
 

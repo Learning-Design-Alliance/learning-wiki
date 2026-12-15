@@ -40,6 +40,11 @@ A course-design pattern for interdisciplinary data science teaching: objectives 
 - [Ids Course Survey High Satisfaction Coteaching](../claims/ids-course-survey-high-satisfaction-coteaching.md) [+W]
 - [Ids Course Collaborative Learning Weaker Rating](../claims/ids-course-collaborative-learning-weaker-rating.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on data labs** (skill-building): [Data Analysis](../elements/data-analysis.md). Train tool use and reporting by manipulating real data with R and/or Python in small groups.
+2. **Semester group project** (apply): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Define and explore a dataset within the business domain it emerged from in mixed-majors teams.
+
 ## Related Designs
 - 
 

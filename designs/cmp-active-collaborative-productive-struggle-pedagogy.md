@@ -39,6 +39,15 @@ The instructional design carried from the original Quantway and Statway pathways
 ### Claims
 - [Quantway Statway Corequisite 65 Percent Success](../claims/quantway-statway-corequisite-65-percent-success.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic context** (Situates): no wiki element named. Learners take up rich problems set in real contexts such as citizenship, personal finance, medical literacy, and social justice.
+2. **Productive struggle** (Grapples): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Small groups work through problems together, struggling with minimal instructor support.
+3. **Productive persistence** (Sustains): no wiki element named. Supports for mindset and belonging help students keep engaging through the struggle.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Same-faculty cohort pairing of college-level and corequisite courses](same-faculty-cohort-pairing.md)

@@ -47,6 +47,17 @@ Simulation problem-based learning in which small groups of three to four nursing
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each 15–20 minute simulator run as an arc where the instructor-presented case orients the group to the scenario and objectives, students enact the delivery phases on the Noelle simulator, and the session closes with instructor checklist evaluation and self-reflection debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case prebrief** (orient): [Problem Scenario](../elements/problem-scenario.md). Small groups analyze instructor-presented clinical cases and derive the nursing problems for the delivery scenario.
+2. **Simulator run** (enact): [Simulation](../elements/simulation.md). Groups perform basic skills such as Leopold's maneuvers and fetal monitoring across delivery phases 1–4 in 15–20 minute runs on the Noelle simulator.
+3. **Checklist evaluation** (assess): [Assess performance](../elements/assess-performance.md). The instructor evaluates skill transfer against a structured evaluation checklist.
+4. **Self-reflection debrief** (reflect): [Debrief](../elements/debrief.md). Students close the run with self-reflection debriefing on their simulator performance.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [S-PBL program: three 3-hour simulation with problem-based learning sessions using high-risk obstetrics-gynecology scenarios](spbl-high-risk-obgyn-program.md)

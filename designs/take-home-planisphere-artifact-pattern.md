@@ -39,6 +39,13 @@ The program's planisphere activity has students build a two-disc take-home artif
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the planisphere** (construct artifact): [Creating Visual Representations](../elements/creating-visual-representations.md). Students build a two-disc take-home planisphere, one disc with Western names of celestial objects and one with Boorong names.
+2. **Correlate with the familiar** (activate prior knowledge): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Use the Boorong disc's familiar constellations as half-tone references to link known sky objects to new names and stories.
+3. **Guided demonstration** (model usage): [Demonstration](../elements/demonstration.md). Guides show how to use the completed planisphere and its connection to seasonal cycles with Stellarium.
+4. **Keep and use at home** (retain and transfer): no wiki element named. Students keep the planisphere as a take-home artifact for later star-finding, direction-finding, and time-telling.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ A virtual exhibition guide taking the form of the exhibition's curator is presen
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the curator** (interact): no wiki element named. The learner encounters the curator avatar in the virtual exhibition and interacts through selectable dialogue options.
+2. **Background story** (context): no wiki element named. The learner asks the curator to provide the background story of the exhibition.
+3. **Highlights tips** (guide): [Provide guidance](../elements/provide-guidance.md). The learner asks the curator for tips on the highlights of the exhibition.
+4. **Navigate the space** (orient): no wiki element named. The learner gets help finding their way through the exhibition and can request a map of the space.
+
 ## Related Designs
 - 
 

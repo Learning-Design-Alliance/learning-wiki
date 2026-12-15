@@ -39,6 +39,14 @@ The module is organized into five sections, each using a different instructional
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expository content on bullous diseases** (present content): no wiki element named. Work through the classic expository structure of epidemiology, pathogenesis, clinical features, microscopy, immunofluorescence, differential diagnosis, and treatment.
+2. **Consolidation tests** (consolidate learning): [Practice Testing](../elements/practice-testing.md). Take tests to consolidate the learning from the bullous diseases section.
+3. **Case-study sections** (apply via cases): [Case Study](../elements/case-study.md). Work through the drug-reaction and psoriasiform reaction pattern sections using case-study methodology.
+4. **Step-by-step WSI analysis** (guided diagnosis): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Answer questions with feedback as clinical information is progressively disclosed until a final diagnosis is reached.
+5. **General pathology test** (assess mastery): no wiki element named. Complete the general inflammatory skin pathology test covering the whole module.
+
 ## Related Designs
 - 
 

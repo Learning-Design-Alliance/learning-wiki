@@ -41,6 +41,14 @@ Schools are the article's format for teaching base qualifications within the pro
 
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening lecture** (present): [Lectures](../elements/lectures.md). Opens each school with a roughly sixty-minute lecture on its topic.
+2. **Live demonstration** (model): [Demonstration](../elements/demonstration.md). A supervisor demonstrates a minimal working example of the topic.
+3. **Matching exercise** (practice): [Guided Practice](../elements/guided-practice.md). Students work on an exercise matched to the demonstrated concepts with instructor support.
+4. **Plenum discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Students present, reflect on and discuss their results in the plenum while critical parts are addressed explicitly.
+5. **Follow-up tasks** (extend): [Practice](../elements/practice.md). Some schools assign tasks afterward that feed the next session or an intermediate exam.
+
 ## Related Designs
 - 
 

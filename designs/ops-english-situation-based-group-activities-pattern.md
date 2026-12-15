@@ -39,6 +39,13 @@ The OPS-English design pattern combines situation-based activities that give stu
 ### Claims
 - [Ops English Post Test Significant Speaking Gain](../claims/ops-english-post-test-significant-speaking-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Situation-based discussion** (engage): [Peer Discussion](../elements/peer-discussion.md). Discuss and prepare oral presentations with a wide range of vocabulary within situation-based activities.
+2. **Pronunciation drilling** (drill): [Drill & Practice](../elements/drill-practice.md). Continuously drill pronunciation while listening and pronouncing.
+3. **Group work on oral assignments** (collaborate): [Group Work](../elements/group-work.md). Work collaboratively on oral assignments, with stronger learners supporting weaker ones.
+4. **Oral presentation** (present): no wiki element named. Talk and present orally in a friendly, active classroom atmosphere.
+
 ## Related Designs
 - 
 

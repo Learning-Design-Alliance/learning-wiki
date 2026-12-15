@@ -40,6 +40,12 @@ A six-question instrument about fine visual details of films (e.g., Agatha's hai
 ### Claims
 - [Ai Access Nearly Eliminates Judgment Suspension](../claims/ai-access-nearly-eliminates-judgment-suspension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Film-detail questions** (assess): [Assess performance](../elements/assess-performance.md). Answers six hard questions about fine visual details of films under uncertain knowledge.
+2. **AI advice** (advise): no wiki element named. May seek advice and receives a pre-generated, almost-always-wrong AI answer to the question.
+3. **Judgment and confidence** (judge confidence): [Self-Assessment](../elements/self-assessment.md). Commits to or suspends judgment on the answer while suspension, correctness, and confidence are recorded.
+
 ## Related Designs
 
 - [Film-plus-cloze metacognitive assessment paradigm with confidence judgments and answer withdrawal](film-cloze-confidence-withdrawal-metacognition-paradigm.md)

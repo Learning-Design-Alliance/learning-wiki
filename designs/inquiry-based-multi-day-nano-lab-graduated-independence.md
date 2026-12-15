@@ -42,6 +42,18 @@ The lab is designed to support inquiry-based learning by having students discove
 ### Claims
 - [Iron Oxide Lab Summative Assessment Positive Response](../claims/iron-oxide-lab-summative-assessment-positive-response.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily question-driven inquiry** (frames discovery): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Orients each lab day around a scientific question students must discover the answer to.
+2. **Monitored technique execution** (builds skills): [Guided Practice](../elements/guided-practice.md). Has students execute new synthesis and air-sensitive techniques under close supervision.
+3. **Manual-guided sample preparation** (applies procedures): [Practice](../elements/practice.md). Has students prepare samples by following the Student Manual after synthesis.
+4. **Independent data analysis** (hands over responsibility): [Data Analysis](../elements/data-analysis.md). Has students carry out all data analysis themselves for the closing discussion.
+5. **Ongoing diagnostic checks** (assesses progress): [Formative Assessment](../elements/formative-assessment.md). Pairs hands-on lab work with diagnostic and formative assessment at every step.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - Inquiry Based Learning
 

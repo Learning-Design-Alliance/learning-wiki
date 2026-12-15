@@ -44,6 +44,13 @@ This pattern structures a brief psychomotor-skills course for surgical novices: 
 - [Novice Laparoscopy Learning Curve Two Hour Training](../claims/novice-laparoscopy-learning-curve-two-hour-training.md) [+M]
 - [Crossover Nonfamiliar System No Performance Difference](../claims/crossover-nonfamiliar-system-no-performance-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical & technical introduction** (introduce): [Direct instruction](../elements/direct-instruction.md). Delivers the theoretical and technical grounding before hands-on trainer work.
+2. **Graded box-trainer tasks** (practice): no wiki element named. Performs tasks of increasing difficulty and complexity on standard box trainers.
+3. **Five repeatable attempts** (drill): [Drill & Practice](../elements/drill-practice.md). Repeats each task five times rapidly to capture the full learning curve.
+4. **Crossover transfer task** (transfer): [Transfer Tasks](../elements/transfer-tasks.md). Finishes with a crossover task on the non-familiar viewing system.
+
 ## Related Designs
 - 
 

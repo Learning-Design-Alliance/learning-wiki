@@ -45,6 +45,18 @@ The article contrasts two idealized learning environments for fostering adaptive
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): The explicit environment runs the direct-instruction sequence: the teacher demonstrates strategies with explicit efficiency criteria, then has students practice them to build a repertoire of routinely executed strategies
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Same problems from the start** (engage): no wiki element named. Work the same multi-digit addition and subtraction problems that both environments use from the beginning.
+2. **Explicit: strategy demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). In the explicit environment, watch the teacher demonstrate strategies with explicit efficiency criteria.
+3. **Explicit: practice to routine** (practice): [Drill & Practice](../elements/drill-practice.md). Practice the demonstrated strategies to build a repertoire of routinely executed strategies.
+4. **Implicit: analyze and categorize problems** (analyze): [Generative Processing](../elements/generative-processing.md). In the implicit environment, analyze number characteristics and sort problems as easy, smart, or other.
+5. **Implicit: generate own strategies** (generate): [Generation](../elements/generation.md). Generate their own strategies while the teacher mentors without presenting official strategies or preferences.
+6. **Implicit: compare efficiency** (compare): no wiki element named. Compare the efficiency of the strategies they generated themselves.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

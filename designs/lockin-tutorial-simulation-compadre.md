@@ -42,6 +42,13 @@ A research-based tutorial for developing a functional understanding of lock-in a
 ### Claims
 - [Lockin Tutorial Improves Prepost Scores All Cases](../claims/lockin-tutorial-improves-prepost-scores-all-cases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Completes a pretest taken before the tutorial to measure entering understanding of lock-ins.
+2. **Tutorial** (build understanding): [Provide guidance](../elements/provide-guidance.md). Works through a research-based tutorial that develops a functional understanding of lock-in amplifiers.
+3. **Simulation** (manipulate variables): [Simulation](../elements/simulation.md). Manipulates reference frequency, time constant, filter rolloff, and input-signal characteristics in the simulation built into the tutorial's structure.
+4. **Posttest** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Completes the posttest that documents score improvement after the tutorial.
+
 ## Related Designs
 - Predict Check Simulated Lockin Experiments
 

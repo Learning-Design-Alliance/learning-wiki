@@ -41,6 +41,13 @@ The mathematics teaching and integration strategies (MTIS) treatment was incorpo
 ### Claims
 - [Mtis Treatment Improves Preservice Mathematics Ability](../claims/mtis-treatment-improves-preservice-mathematics-ability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Component lecture** (present): [Direct instruction](../elements/direct-instruction.md). Hear a lecture on the seven components of a math-enhanced lesson.
+2. **Sub-standard assignment** (assign): no wiki element named. Receive a randomly assigned NCTM sub-standard to become responsible for.
+3. **Peer teaching** (practice): [Peer Teaching](../elements/peer-teaching.md). Teach two assigned NCTM sub-standards to peers as math-enhanced micro-teaching lessons.
+4. **Role-play observation** (observe): [Role-Playing](../elements/role-playing.md). Watch peers teach math-enhanced lessons while role-playing as secondary students.
+
 ## Related Designs
 - 
 

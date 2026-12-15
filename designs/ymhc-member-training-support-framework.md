@@ -44,6 +44,14 @@ The YMHC provides all members with a common support structure: intensive preserv
 - [YMHC members completed more than 130 certifications by March 2025, and 46% found certifications instrumental in securing employment](../claims/ymhc-certifications-employment-outcomes.md) [+W]
 - [Relationship-centered near-peer support from young adults (ages 18-24) creates conditions for student engagement with mental health support across YMHC sites](../claims/near-peer-support-drives-youth-engagement-ymhc.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preservice training** (prepare): no wiki element named. Members complete intensive training in behavioral health skills such as Youth Mental Health First Aid, trauma-informed care, and suicide risk screening before serving.
+2. **Site onboarding** (integrate): no wiki element named. Members are onboarded into the partner site that hosts and supervises their service.
+3. **Ongoing supervision** (supervise): no wiki element named. Members receive regular supervision from licensed professionals while serving as near-peer navigators.
+4. **Career coaching** (develop): [Coaching](../elements/coaching.md). Each member receives individualized coaching on their career pathway.
+5. **Credentialing** (certify): no wiki element named. Members pursue recognized credentials such as Community Health Worker or Certified Peer Support Specialist.
+
 ## Related Designs
 
 - [Rural multisite rotation: each member works across a rotation of sites to maximize coverage where resources are scarce](rural-multisite-member-rotation.md)

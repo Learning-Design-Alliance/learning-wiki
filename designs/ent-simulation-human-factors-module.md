@@ -45,6 +45,13 @@ A two-week undergraduate otolaryngology rotation combining entrustable professio
 - [Simulation Module Improved Comfort Knowledge Theatre](../claims/simulation-module-improved-comfort-knowledge-theatre.md) [+M]
 - [Simulation Module Improved Simulation Human Factors Ratings](../claims/simulation-module-improved-simulation-human-factors-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior lecture series** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Build shared otolaryngology knowledge through a common lecture series before the module begins.
+2. **Human factors discussions** (Discuss): [In-Class Activities](../elements/in-class-activities.md). Work through non-technical skills in six small-group discussions on compassionate care, communication, resilience, teamwork and professionalism.
+3. **Clinical simulations** (Practice): [Simulation](../elements/simulation.md). Perform suturing, flexible nasendoscopy and grommet insertion on manikins in a clinical procedure room.
+4. **Entrustable professional activities** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate readiness for the hospital and theatre while senior clinical staff observe and evaluate performance.
+
 ## Related Designs
 - 
 

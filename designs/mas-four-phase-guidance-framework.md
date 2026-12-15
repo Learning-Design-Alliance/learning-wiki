@@ -40,6 +40,16 @@ The MAS guidance process is organized as a four-phase scaffold for a design task
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Goal-setting** (set goals): [Structured Questioning](../elements/structured-questioning.md). Teachers self-question to set and adjust their objectives for the design task.
+2. **Content selection** (select content): [Structured Questioning](../elements/structured-questioning.md). Teachers self-question to select and adjust the contents of the activity.
+3. **Method design** (design methods): [Structured Questioning](../elements/structured-questioning.md). Teachers self-question to design and adjust their methods for the activity.
+4. **Process optimization** (optimize procedures): [Structured Questioning](../elements/structured-questioning.md). Teachers self-question to monitor and optimize their procedures for the activity.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - Mas Based Ai Pedagogical Agent
 

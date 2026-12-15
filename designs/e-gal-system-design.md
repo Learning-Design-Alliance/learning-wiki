@@ -41,6 +41,13 @@ e-GAL is a system design for e-learning platforms with gesture-aided learning (G
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the lesson** (sequence): no wiki element named. Work through the ordered list of gesture-enhanced content items that makes up the lesson.
+2. **Watch the avatar** (demonstrate): [Demonstration](../elements/demonstration.md). Observe the animated humanoid avatar perform the recorded gesture paired with the content.
+3. **Rehearse with gestures** (rehearse): [Act It Out](../elements/act-it-out.md). Learn vocabulary words through gesture-aided rehearsal.
+4. **Motion monitoring** (monitor): no wiki element named. Have their motion data recorded by the monitoring module for the instructor to review.
+
 ## Related Designs
 - 
 

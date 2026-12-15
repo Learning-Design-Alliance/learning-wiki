@@ -42,6 +42,13 @@ A four-lesson (or eight 45-minute lesson) introductory quantum physics curriculu
 ### Claims
 - [Heralded Photon Course Less Mechanistic Conceptions](../claims/heralded-photon-course-less-mechanistic-conceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite terms** (prepare): no wiki element named. Introduce technical terms such as dark count event or dead time via an explanatory video analogy before the experiments.
+2. **Screen experiments** (explore): [Simulation](../elements/simulation.md). Work with interactive screen experiments presenting real experiments from different perspectives.
+3. **Worksheet tasks** (practice): no wiki element named. Tackle the problem and discussion tasks on worksheets accompanying each lesson.
+4. **Toward interference** (advance): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Progress from single photons at a beam splitter to single-photon interference in a Michelson interferometer.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ A two-hour physics show at the University of Bonn, developed and performed entir
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): the volunteering undergraduates choose and develop their own physics-show project within the scope of the demonstration collection, iterate it through daily rehearsals with staff assistance, and culminate in public performances for a real audience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruit the team** (enlist): no wiki element named. About 25-30 second-year undergraduates volunteer each January, participating for no credit.
+2. **Choose experiments** (select): no wiki element named. Students pick the show's experiments from the demonstration collection with staff and workshop assistance.
+3. **Daily rehearsals** (iterate): [Guided Practice](../elements/guided-practice.md). Students rehearse the show daily through the last 8-10 days before the first performance.
+4. **Public performance** (perform): [Public Display](../elements/public-display.md). Students stage the show for a 520-people auditorium of school classes and general-public audiences.
+
 ## Related Designs
 - 
 

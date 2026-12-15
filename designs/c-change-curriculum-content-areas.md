@@ -44,6 +44,17 @@ The Institute's curriculum pairs career-advancement content with cross-cultural 
 - [Peer Mentoring Improved Secondary Cross Cultural Outcomes](../claims/peer-mentoring-improved-secondary-cross-cultural-outcomes.md) [+M]
 - [Group Peer Mentoring Improved Vitality Self Efficacy](../claims/group-peer-mentoring-improved-vitality-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form relationships** (connect): no wiki element named. Learners form relationships within the facilitated group peer mentoring format.
+2. **Identify core values** (reflect): [Individual Reflection](../elements/individual-reflection.md). Learners identify their personal core values and align them with career and personal goals.
+3. **Build listening skills** (communicate): no wiki element named. Learners develop listening skills for the mentoring relationship.
+4. **Experiential group content** (experience): no wiki element named. Learners take up strengths, mindfulness, teamwork, diversity, mentoring and leadership, and vitality content through experiential, cognitive, and affective methods.
+5. **Draft career plans** (apply): [Guided Practice](../elements/guided-practice.md). Learners draft written career plans with guidance from peers.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

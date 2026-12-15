@@ -46,6 +46,15 @@ The CBLMM is a structured instructional model for mobile website design educatio
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): running the course as a blend in which asynchronous online self-study (stage 1) precedes in-person sessions devoted to lectures, group activities, and project presentations (stages 2–6)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online self-study** (prepare): no wiki element named. Complete asynchronous online self-study of the course content before coming to class.
+2. **In-class lectures** (instruct): no wiki element named. Attend synchronous in-class lectures on mobile website design.
+3. **Group activities** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Work in teams on in-class problem-solving activities.
+4. **Project presentations** (present): no wiki element named. Present their real-world mobile website design projects.
+5. **Summarization and evaluation** (evaluate): no wiki element named. Summarize the work and evaluate project outcomes with AI-supported UX evaluation.
+6. **Discussion and reflection** (reflect): [Class Discussion](../elements/class-discussion.md). Discuss the projects and reflect on what they learned.
+
 ## Related Designs
 - 
 

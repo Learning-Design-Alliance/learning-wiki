@@ -43,6 +43,14 @@ The model integrates task-based learning, in which "students visit the patients 
 - [Ml Tbl Knowledge Gain Otolaryngology Clerkship](../claims/ml-tbl-knowledge-gain-otolaryngology-clerkship.md) [+M]
 - [Ml Tbl Dops Higher Than Controls All Tasks](../claims/ml-tbl-dops-higher-than-controls-all-tasks.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient at rotation start** (prepare): [Advance Organizers](../elements/advance-organizers.md). Receive task-specific micro-videos and a study guide of tasks, objectives and key points via social media at the start of the rotation.
+2. **Perform clinical tasks** (perform): [Whole-task performance](../elements/whole-task-performance.md). Visit patients and carry out the essential tasks in the real clinical setting.
+3. **Consult videos on demand** (support): [Procedural Information](../elements/procedural-information.md). Consult the micro-videos on demand while performing the tasks.
+4. **Ask teachers if needed** (guide): [Provide guidance](../elements/provide-guidance.md). Ask teachers only when the on-demand videos leave a need unmet.
+5. **Monitored task encounters** (monitor): no wiki element named. Have task encounters systematically monitored across the rotation.
+
 ## Related Designs
 - 
 

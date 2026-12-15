@@ -40,6 +40,13 @@ The study used "an action research approach, divided into four phases: needs ass
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs assessment** (identify needs): no wiki element named. Gather faculty and student nominations of diseases to determine what the mobile education should cover.
+2. **Application design** (develop): no wiki element named. Develop content, have experts validate it, and build the app in three steps (server, application, management panel).
+3. **Training** (deliver): no wiki element named. Produce videos, set up a Telegram learning group, and install the app for learners.
+4. **Evaluation** (measure outcomes): [Assess performance](../elements/assess-performance.md). Combine exam scores with a student questionnaire to evaluate the education process.
+
 ## Related Designs
 - [Med Ed Common Diseases Android App](med-ed-common-diseases-android-app.md)
 

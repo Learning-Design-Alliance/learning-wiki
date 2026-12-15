@@ -43,6 +43,17 @@ Linear pedagogy is a PE pedagogical approach grounded in Information Processing 
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): structuring its PE lessons as teacher-led demonstration and modelling, simplified skill drills with corrective feedback, then independent application once children show mastery
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Start the lesson with a teacher-led warm-up.
+2. **Demonstration and modelling** (show): [Demonstration](../elements/demonstration.md). Observe the teacher demonstrate and model the target movement pattern.
+3. **Skill drills** (practise): [Drill & Practice](../elements/drill-practice.md). Repeat simplified skill drills, with skills broken into simpler movements, while receiving corrective feedback.
+4. **Application activity** (apply): [Practice](../elements/practice.md). Apply the skill in an application activity once children show mastery.
+5. **Cool down** (close): no wiki element named. End the lesson with a cool down.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - Nonlinear Pedagogy Ecological Dynamics
 

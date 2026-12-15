@@ -41,6 +41,14 @@ Eine deutschsprachige Unterrichtseinheit, in der 'die Schülerinnen und Schüler
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Investigation task** (orient): [Problem Presentation](../elements/problem-presentation.md). Learners take up the task of investigating the ISS power supply.
+2. **Background texts** (ground): [Assigned Readings](../elements/assigned-readings.md). Learners read background texts on electricity basics, the solar constant and the ISS power system.
+3. **Telemetry data** (investigate): [Data Analysis](../elements/data-analysis.md). Learners use real-time ISS telemetry or the supplied archive data.
+4. **Power calculations** (apply): [Application](../elements/application.md). Learners calculate collector areas and radiation and electrical power on the worksheets.
+5. **Discussion questions** (reflect): no wiki element named. Learners answer the unit's discussion questions.
+
 ## Related Designs
 - 
 

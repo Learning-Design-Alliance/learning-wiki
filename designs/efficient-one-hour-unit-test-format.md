@@ -42,6 +42,13 @@ An assessment artifact for calculus-based introductory physics in which "a unit 
 - [Efficient Design Unit Test Scores 76 To 79](../claims/efficient-design-unit-test-scores-76-to-79.md) [+M]
 - [Grading one efficient-design unit test takes about 6 minutes or less, about 3 hours for a class of about 30 students](../claims/six-minutes-grading-per-student-test.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantitative question 1** (assess problem-solving): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Answers 3 to 5 free-response subparts on a central topic.
+2. **Quantitative question 2** (assess problem-solving): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Works the second page's 3 to 5 free-response subparts on a new central topic.
+3. **Quantitative question 3** (assess problem-solving): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Completes the third quantitative question's 3 to 5 subparts on its central topic.
+4. **Conceptual True/False question** (assess concepts): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answers 10 True/False subparts assessing conceptual understanding across the full unit.
+
 ## Related Designs
 - 
 

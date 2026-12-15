@@ -39,6 +39,17 @@ A self-contained e-learning programme covering local anaesthesia in seven chapte
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study theory chapters** (Build knowledge): no wiki element named. Work through the self-paced chapters on jaw anatomy, pharmacokinetics, patient information, documentation and the German accounting system.
+2. **Watch handling video** (Observe materials use): [Demonstration](../elements/demonstration.md). Watch the video demonstrating handling of the anaesthesia materials.
+3. **Watch injection videos** (Observe technique): no wiki element named. Watch injections performed at different intraoral sites to learn practical injection technique.
+4. **Learn complications** (Extend knowledge): no wiki element named. Study the chapter on complications such as intoxication, nerve injury, allergic reactions and vasovagal syncope.
+5. **Take practice quiz** (Check understanding): [Formative Assessment](../elements/formative-assessment.md). Complete the low-stakes practice quiz to check theoretical knowledge.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

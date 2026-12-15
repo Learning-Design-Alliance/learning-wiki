@@ -41,6 +41,13 @@ The outreach program is structured as four sequenced components: "Overview of QM
 ### Claims
 - [Qist Outreach Without Advanced Math](../claims/qist-outreach-without-advanced-math.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **QM and QIST overview lecture** (build background): [Conceptual Overviews](../elements/conceptual-overviews.md). Builds conceptual background with an overview lecture on quantum mechanics and quantum information science.
+2. **Formalism practice** (practice): [Practice](../elements/practice.md). Gives students a calculational tool through hands-on practice with the Q is for Quantum formalism.
+3. **IBM Q simulator practice** (test predictions): [Experimentation](../elements/experimentation.md). Lets students test predictions on simulators and hardware in IBM Q experience sessions.
+4. **Quantum algorithm game** (introduce algorithms): [Learning Mechanic](../elements/learning-mechanic.md). Introduces quantum algorithms as students solve a game based on a quantum algorithm.
+
 ## Related Designs
 - 
 

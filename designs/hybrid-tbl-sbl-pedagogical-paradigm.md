@@ -45,6 +45,19 @@ The article proposes an integrated pedagogy that sequences team-based learning's
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its simulation component for infant dysphagia training as a pre-briefing, scenario enactment, and facilitator-led debriefing arc
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (Prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Learners study a micromodule before class to build foundational knowledge of infant dysphagia care.
+2. **IRAT** (Assess individually): [Practice Testing](../elements/practice-testing.md). Each learner individually takes a readiness assurance test on the prepared material.
+3. **TRAT** (Assess as team): no wiki element named. Teams retake the same readiness test together, deliberating to reach shared answers.
+4. **Immediate feedback** (Confirm knowledge): [Immediate Feedback](../elements/immediate-feedback.md). Learners receive immediate feedback on the readiness tests to close gaps before simulation.
+5. **Pre-briefing** (Orient): no wiki element named. The facilitator briefs learners on the scenario, roles, and expectations before enactment.
+6. **Scenario** (Enact): [Simulation](../elements/simulation.md). Learners enact the infant dysphagia simulation scenario, applying assessment and management decisions.
+7. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). A facilitator-led debriefing at closing helps learners examine performance and consolidate collaborative clinical reasoning.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

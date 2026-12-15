@@ -39,6 +39,12 @@ The article proposes an architecture in which EJS-generated simulations send rea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation in unit** (deliver): [Simulation](../elements/simulation.md). The LMS serves an EJS simulation to students within a curricular unit.
+2. **Recorded interaction** (capture): no wiki element named. Students act on the simulation while every mouse, touch, view-element and model action is sent to the LRS in real time.
+3. **Grades as context** (assess): no wiki element named. Test grades are stored together with the interaction record as user context.
+
 ## Related Designs
 - Ejs Authoring Toolkit
 - Ejs Moodle Plugin Learning Analytics

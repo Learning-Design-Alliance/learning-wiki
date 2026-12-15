@@ -40,6 +40,12 @@ The article organizes its intervention around Fairclough's three-dimensional mod
 ### Claims
 - [Cda Instruction Improves Efl Reading Comprehension](../claims/cda-instruction-improves-efl-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Description** (describe): [Conceptual Questioning](../elements/conceptual-questioning.md). Analyze the text's linguistic features by answering the ten-question model.
+2. **Interpretation** (interpret): [Provide guidance](../elements/provide-guidance.md). Interpret the texts' ideological meanings with guidance from a CDA-experienced teacher.
+3. **Explanation** (explain): [Provide guidance](../elements/provide-guidance.md). Explain the texts' ideological meanings as the third level of the model.
+
 ## Related Designs
 - 
 

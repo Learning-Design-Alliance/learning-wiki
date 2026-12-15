@@ -45,6 +45,15 @@ The curriculum consists of two case-based courses, Clinical Research 1 (design a
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Students move from taught foundations in clinical research methods through guided, research-shaped group work to producing the artifacts of a full study—protocol, registration, ethics approval, data analysis and report—simulated end-to-end on the remdesivir trial and hypertension cohort cases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case immersion** (Anchor): [Case Study](../elements/case-study.md). Ground the course in a single published study that students will carry through the whole research process.
+2. **Role adoption** (Situate): [Role-Playing](../elements/role-playing.md). Take on investigator and rotating research-team roles within small groups.
+3. **Protocol and approval** (Design): [Simulation](../elements/simulation.md). Simulate writing the protocol, registering the study, and obtaining ethical approval.
+4. **Implementation** (Execute): [Simulation](../elements/simulation.md). Act out trial or study implementation through group role play rather than equipment-based simulation.
+5. **Data analysis** (Analyze): [Data Analysis](../elements/data-analysis.md). Analyze the simulated study's data as part of the end-to-end research process.
+6. **Reporting** (Communicate): no wiki element named. Produce the study report as the final artifact of the simulated research process.
+
 ## Related Designs
 - 
 

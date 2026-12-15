@@ -45,6 +45,13 @@ A suite of fourteen computational modeling homework questions delivered in WebAs
 - [Students solved analytic and computational homework problems with similar success rates (84.6% vs 85.8%)](../claims/analytic-vs-computational-homework-equal-success.md) [+M]
 - [Prior programming experience did not predict success on the proctored computational evaluation.](../claims/prior-programming-experience-no-advantage.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Randomized problem assignment** (present problem): [Problem Presentation](../elements/problem-presentation.md). Each student is assigned a computational homework question with a unique random set of initial conditions.
+2. **VPython model building** (construct models): [Simulation](../elements/simulation.md). Students build a computational model, applying Newton's Second Law iteratively in VPython to predict motion.
+3. **Weekly answer submission** (submit work): [Submission](../elements/submission.md). Students submit final numeric answers in WebAssign, which grades results weekly without grading uploaded code.
+4. **Proctored novel-problem evaluation** (assess transfer): no wiki element named. After a semester of homework, students complete a proctored computational evaluation on a novel central force problem.
+
 ## Related Designs
 
 - [VPython computational modeling homework in introductory mechanics](vpython-computational-modeling-homework-mechanics.md)

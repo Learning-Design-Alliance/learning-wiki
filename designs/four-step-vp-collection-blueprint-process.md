@@ -39,6 +39,13 @@ The article proposes a replicable planning process for VP collections, run by an
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define criteria** (Frame): [Criteria Development](../elements/criteria-development.md). Define and categorize criteria (e.g., key symptoms, age, sex) into disease-, patient-, encounter- and learner-related groups.
+2. **Identify data sources** (Ground): no wiki element named. Identify external data sources against which the representativeness of the collection will be assessed.
+3. **Populate the blueprint** (Build): no wiki element named. Fill the blueprint with the planned collection of 200 virtual patients.
+4. **Refine and reach consensus** (Consolidate): [Consensus Discussion](../elements/consensus-discussion.md). Refine the blueprint and reach consensus across the interdisciplinary partnership.
+
 ## Related Designs
 - 
 

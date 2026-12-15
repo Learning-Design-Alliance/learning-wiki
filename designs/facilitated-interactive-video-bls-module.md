@@ -42,6 +42,12 @@ A 40-minute facilitated session built around a 4-minute-45-second interactive an
 - [Bls Video Vs Simulation Osce No Difference](../claims/bls-video-vs-simulation-osce-no-difference.md) [+M]
 - [Bls Video Vs Simulation Knowledge Gain No Difference](../claims/bls-video-vs-simulation-knowledge-gain-no-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch instructional video** (present content): [Direct instruction](../elements/direct-instruction.md). View the animated video covering the adult BLS algorithm, CPR technique, and AED use.
+2. **Respond at embedded pauses** (elicit responses): no wiki element named. Answer the prompts embedded in the video as it pauses for learner responses.
+3. **Receive instructor feedback** (correct performance): [Immediate Feedback](../elements/immediate-feedback.md). Get real-time instructor feedback during the scheduled facilitated session.
+
 ## Related Designs
 - 
 

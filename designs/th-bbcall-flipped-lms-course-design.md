@@ -50,6 +50,16 @@ The article's organizing framework consolidates Brain-Based Computer-Assisted La
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the self-paced BBCALL content as segmented, learner-paced LMS modules with embedded formative checks, immediate feedback on submitted answers, and follow-up in-class engagement, in place of in-class content attainment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced BBCALL module study** (pre-class exposure): [Flipped Classroom](../elements/flipped-classroom.md). Work through segmented, learner-paced LMS modules of intentional instructional content before class.
+2. **Embedded formative checks** (check & feedback): [Immediate Feedback](../elements/immediate-feedback.md). Answer embedded quiz items and receive feedback on submitted answers during the module.
+3. **In-class engagement** (apply & engage): no wiki element named. Engage with the content in class rather than attaining it through in-class delivery.
+4. **Session-based formative assessment** (assess & consolidate): [Formative Assessment](../elements/formative-assessment.md). Consolidate learning across the fourteen sessions through core engagement plus formative assessment.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Active Learning Framework: pre-workshop, active workshop and post-workshop consolidation replacing lecture-tutorial format](active-learning-framework-three-components.md)

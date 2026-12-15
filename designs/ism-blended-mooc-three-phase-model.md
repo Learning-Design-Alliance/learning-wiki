@@ -43,6 +43,15 @@ The article develops a blended MOOC implementation model using Interpretive Stru
 - [MICMAC analysis identifies learner analysis and institutional support as key driving factors with high driving power and low dependence](../claims/micmac-driving-factors-learner-analysis.md) [+W]
 - [Formative assessment and continuous feedback are prioritized over traditional offline final examinations in the evaluation phase](../claims/formative-assessment-over-final-exams-bmooc.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (prepare): [Audience Analysis](../elements/audience-analysis.md). Analyzes learners and sets objectives and materials for the blended MOOC.
+2. **Implementation** (deliver): no wiki element named. Runs the blended MOOC through technology access, teaching methods, and participation.
+3. **Evaluation** (assess): [Formative Assessment](../elements/formative-assessment.md). Prioritizes formative assessment and continuous feedback over final examinations.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

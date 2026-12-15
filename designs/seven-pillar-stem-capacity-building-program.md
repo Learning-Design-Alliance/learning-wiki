@@ -42,6 +42,15 @@ For undergraduate and workforce labs, the article specifies a "Capacity and know
 
 - [The WRL rubric transferred unchanged across four industry sectors, with research- and industry-mentored capstones yielding broadly comparable pillar profiles](../claims/wrl-rubric-transferred-across-sectors.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative problem-solving** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work through problems together as the first of the program's seven STEM pillars.
+2. **Technical skill-building** (build skills): [Application](../elements/application.md). Build computational analysis, programming, and data-architecture skills by coding programs in Java, Web design, and database technology.
+3. **Portfolio building** (produce evidence): no wiki element named. Create project portfolios that document the technical work they have done.
+4. **Mentoring** (guide): [Provide guidance](../elements/provide-guidance.md). Receive career or expert mentoring alongside the technical pillars.
+5. **Micro-credentialing** (credential): no wiki element named. Earn industry-recognized micro-credentials recognizing the competencies they have built.
+6. **Policy discussion** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Engage in policy discussions connecting their new skills to broader issues.
+
 ## Related Designs
 
 - [CIS 102Q Problem Solving Using LEGO Robotics service-learning course with four cooperative labs](cis102q-lego-robotics-service-learning-course.md)

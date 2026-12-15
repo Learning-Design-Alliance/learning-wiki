@@ -42,6 +42,13 @@ The program's linguistic components were intentionally developed based on theori
 ### Claims
 - [Call Program Oral Subdomain Larger Effect Than Written](../claims/call-program-oral-subdomain-larger-effect-than-written.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model the sentence** (model): [Modeling](../elements/modeling.md). Program characters model the sentence so language frames serve as comprehensible input.
+2. **Joint repetition** (scaffold): [Guided Practice](../elements/guided-practice.md). Learners repeat the sentence jointly with the program characters before producing it alone.
+3. **Independent production** (practice): [Practice](../elements/practice.md). Students produce complete sentences on their own in scaffolded conversational interactions, with purposeful repetition for fluency and automaticity.
+4. **Instant corrective feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). A Speech Recognition Engine gives instant corrective feedback as learners hypothesize utterance formulation and test out sentences.
+
 ## Related Designs
 - 
 

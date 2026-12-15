@@ -40,6 +40,12 @@ A reading-instruction framework 'initiated by Grellet (1990)' whose exercises tr
 ### Claims
 - [Efl Students Unfamiliar Sensitizing Techniques](../claims/efl-students-unfamiliar-sensitizing-techniques.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Local-content reading** (input): [Assigned Readings](../elements/assigned-readings.md). Learners read pictured texts drawn from local content, adapted for EFL learners' contexts.
+2. **Sensitizing exercises** (practice): [Practice](../elements/practice.md). Learners complete exercises generated from the texts that train literal, interpretive, and critical reading.
+3. **Skills assessment** (assess): [Assess performance](../elements/assess-performance.md). Learners' reading skills, comprehension, and sensitizing skills are measured with separate instruments.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The article describes a prospective, two-armed randomised controlled trial "rand
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline test (T0)** (measure entry): [Assess performance](../elements/assess-performance.md). Classify new pictures of skin lesions so each GP's starting diagnostic competence is scored.
+2. **Randomised allocation** (assign arms): no wiki element named. Are allocated centrally at the GP level to the feedback-plus-equipment arm or the course-only arm.
+3. **Training course with teledermatology feedback** (develop skill): [Provide Feedback](../elements/provide-feedback.md). Take the training course, with the intervention arm additionally receiving multifaceted teledermatology feedback plus equipment.
+4. **Post and follow-up tests (T1, T2)** (measure progress): [Assess performance](../elements/assess-performance.md). Classify fresh sets of skin-lesion pictures so competence is re-scored on a visual analogue scale.
+
 ## Related Designs
 - 
 

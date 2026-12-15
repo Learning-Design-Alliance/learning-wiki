@@ -43,6 +43,18 @@ The Fundamentals of POCUS Certification Program is a one-year, part-time hybrid 
 - [Pocus Confidence Improved Hybrid Certification](../claims/pocus-confidence-improved-hybrid-certification.md) [+M]
 - [Pocus Competency Ucat Improved](../claims/pocus-competency-ucat-improved.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences the POCUS program through the pattern's phases: online didactics (Learn), hands-on workshops with expert demonstration and feedback-rich practice (See/Practice), supervised real-patient scanning (Do), a dedicated skills-refreshment module (Maintain), and a final OSCE/exam against a standard (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online theory** (acquire knowledge): no wiki element named. Works through asynchronous online units of POCUS theory.
+2. **Hands-on workshop** (develop skill): [Practice](../elements/practice.md). Builds scanning skill in two-day hands-on workshops.
+3. **Supervised clinical practice** (apply skills): [Guided Practice](../elements/guided-practice.md). Scans patients under supervision with faculty feedback via an LMS.
+4. **Skills refreshment** (refresh skills): no wiki element named. Revisits and refreshes POCUS skills before assessment.
+5. **E-portfolio** (compile evidence): [Submission](../elements/submission.md). Compiles the e-portfolio weighted at 40% of the grade.
+6. **Competency assessment** (certify competence): [Summative Assessment](../elements/summative-assessment.md). Sits the final written exam and OSCE.
+
 ## Related Designs
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)
 

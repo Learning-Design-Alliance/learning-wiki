@@ -42,6 +42,17 @@ The control intervention was a 12-lesson (6 multiplication, 6 division) program 
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): running its five-step explicit-teaching sequence — reviewing prerequisite arithmetic combinations, direct teaching across the three knowledge-representation modes, guided practice with reinforcement, and independent practice handed over against a fluency success criterion — to build fluent, accurate recall of multiplication and division combinations in small groups of primary students with LD/MID
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Review prerequisites** (reactivates prior learning): no wiki element named. Reviews prerequisite arithmetic combinations before new teaching begins.
+2. **Direct teaching** (presents new content): [Direct instruction](../elements/direct-instruction.md). Teaches the arithmetic combinations directly through the three modes of knowledge representation.
+3. **Guided practice** (supports first attempts): [Guided Practice](../elements/guided-practice.md). Has students practice with teacher support and reinforcement before working alone.
+4. **Independent practice** (builds fluency): no wiki element named. Has students practice alone until they reach the fluency success criterion.
+5. **Final assessment** (records progress): [Assess performance](../elements/assess-performance.md). Assesses students at the end and records results in a progress table.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

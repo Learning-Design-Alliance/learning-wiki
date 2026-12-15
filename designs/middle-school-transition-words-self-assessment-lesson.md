@@ -39,6 +39,14 @@ A middle school lesson vignette in which English learners and native English-spe
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set personal learning goal** (goal setting): no wiki element named. Students write personal learning goals based on the success criterion.
+2. **Revise drafts** (revision): [Revision](../elements/revision.md). Students revise their drafts with optional partner brainstorming and sentence stems.
+3. **Exchange peer feedback** (peer feedback): [Peer Review](../elements/peer-review.md). Students exchange peer feedback aligned to the success criteria.
+4. **Rate with rubric** (self-assessment): [Self-Assessment](../elements/self-assessment.md). Students rate their own writing against the rubric.
+5. **Set next goal** (goal setting): no wiki element named. Students set a new personal learning goal for the next lesson.
+
 ## Related Designs
 
 - [Middle school biotechnology fermented-drinks lesson demonstrating asset-based instruction and divergent formative assessment](middle-school-biotechnology-fermented-drinks-lesson.md)

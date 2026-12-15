@@ -41,6 +41,11 @@ A short educational text, created for the intervention group and grounded in Wal
 - [Brief Ai Literacy Intervention No Over Reliance Reduction](../claims/brief-ai-literacy-intervention-no-over-reliance-reduction.md) [-M]
 - [Brief Ai Literacy Intervention Increases Under Reliance](../claims/brief-ai-literacy-intervention-increases-under-reliance.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read AI-literacy text** (instruct): [Assigned Readings](../elements/assigned-readings.md). Read a short online text covering how LLMs predict the next token, their hallucinations and biases, and prompting/usage strategies.
+2. **Complete reliance task** (assess reliance): no wiki element named. Complete the reliance task that the text was delivered before.
+
 ## Related Designs
 - 
 

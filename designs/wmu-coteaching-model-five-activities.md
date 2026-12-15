@@ -40,6 +40,16 @@ A professional development model in which an experienced research-based instruct
 - [Coteaching Immediate Reformed Practices](../claims/coteaching-immediate-reformed-practices.md) [+M]
 - [Coteaching Beliefs Shift Toward Interactive Structure](../claims/coteaching-beliefs-shift-toward-interactive-structure.md) [+M]
 
+## Patterns Used
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): structuring the co-teaching sequence as modeling, coaching, scaffolding and fading: the experienced instructor sets up and models the course, the new instructor takes charge on alternating weeks with reused materials, then teaches alone the next semester as support fades
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Course setup** (structure): [Modeling](../elements/modeling.md). The experienced instructor sets up the course structure in advance so the new faculty member can observe how a research-consistent course runs.
+2. **Alternating lead** (shared practice): no wiki element named. The two instructors take turns being in charge of the shared course week by week while the other observes and supports.
+3. **Reusing materials** (practice): no wiki element named. The new instructor reuses the prior course materials while teaching under the co-teaching arrangement.
+4. **Solo teaching** (independence): [Fading](../elements/fading.md). The new faculty member teaches the course alone the following semester, taking full responsibility.
+
 ## Related Designs
 - [Coteaching Three Design Components](coteaching-three-design-components.md)
 - [Phys Tec Intro Physics Course Structure](phys-tec-intro-physics-course-structure.md)

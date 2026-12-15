@@ -46,6 +46,17 @@ The intervention is an eight-component postgraduate research methods program: fl
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the program from flipped lecture foundations through guided research-like tasks (article critiques, study design exercises, CASP appraisal rounds) to an authentic final research proposal with oral defense
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flipped lecture foundations** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Watch self-produced video lectures before class to build foundational research methods knowledge.
+2. **Weekly article critiques** (appraise): [Resource Evaluation](../elements/resource-evaluation.md). Critique research articles in gamified weekly groups to build critical appraisal skill.
+3. **Study design tasks** (apply): [Guided Practice](../elements/guided-practice.md). Attempt study design exercises in class with faculty support.
+4. **CASP appraisal rounds** (peer critique): [Peer Review](../elements/peer-review.md). Appraise articles in structured CASP rounds with peers using shared criteria.
+5. **Roundtable discussions** (discuss): [Class Discussion](../elements/class-discussion.md). Analyze and reflect on methods content in faculty-led roundtable discussions.
+6. **Expert lectures** (observe): no wiki element named. Watch online lectures in which experts present how research is done.
+7. **Skill activities** (extend): no wiki element named. Carry out supplementary skill activities that extend and apply methods learning.
+8. **Proposal and defense** (capstone): [Performance-Based Assessment](../elements/performance-based-assessment.md). Develop an authentic research proposal and defend it orally.
+
 ## Related Designs
 - 
 

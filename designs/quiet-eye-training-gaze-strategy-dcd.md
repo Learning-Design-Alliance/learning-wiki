@@ -51,6 +51,15 @@ Quiet eye training (QET) teaches learners to adopt the gaze behaviour of skilled
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): explicitly teaching the quiet-eye gaze strategy: the instructional videos explain and model the expert's gaze behaviour, understanding is checked by questioning, and coaches reinforce the gaze instructions while guiding practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch expert gaze videos** (model): [Direct instruction](../elements/direct-instruction.md). Learners watch instructional videos that explain and model the expert's quiet-eye gaze strategy (target fixation before the throw, tracking the ball before the catch).
+2. **Understanding check** (check): [Formative Assessment](../elements/formative-assessment.md). Coaches question participants to confirm they understand the gaze instructions before practice.
+3. **Coached practice** (guide): [Guided Practice](../elements/guided-practice.md). Children practise throwing and catching across four weekly group sessions while coaches reinforce the gaze instructions.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

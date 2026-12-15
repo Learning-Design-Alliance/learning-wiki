@@ -44,6 +44,15 @@ An interactive online e-learning course for credentialled diabetes educators cov
 - [Elearning 12Week Asking Behaviour Increase](../claims/elearning-12week-asking-behaviour-increase.md) [+M]
 - [Elearning Only Confidence To Refer Gain 12Week](../claims/elearning-only-confidence-to-refer-gain-12week.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning objectives** (orient): no wiki element named. Sets out the learning objectives for identifying and supporting diabetes distress.
+2. **Consultation skills videos** (demonstrate): [Demonstration](../elements/demonstration.md). Shows consultation skills being demonstrated on video for educators to observe.
+3. **Check understanding** (check): [Formative Assessment](../elements/formative-assessment.md). Gives opportunities to check understanding of the material.
+4. **Practice skills** (practice): [Guided Practice](../elements/guided-practice.md). Provides opportunities to practice consultation and communication skills.
+5. **Self-reflect** (reflect): [Self-Assessment](../elements/self-assessment.md). Prompts educators to self-reflect on their learning.
+6. **Plan actions** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Has educators plan actions for applying what they learned.
+
 ## Related Designs
 - 
 

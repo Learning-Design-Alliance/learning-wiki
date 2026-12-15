@@ -41,6 +41,13 @@ The article frames its second set of activities around the distinction between u
 - Ld Extrapolation Minimum Neutron Star Mass [+W]
 - Model Predicts Own Breakdown [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame the distinction** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners are given the interpolation-versus-extrapolation distinction that frames the activity set.
+2. **Identify the model's domain** (delimit): no wiki element named. The class identifies and discusses the domain where the model initially applies.
+3. **Extrapolate to neutron stars** (extend): [Application of Knowledge](../elements/application-of-knowledge.md). Learners exploit the liquid-drop model far beyond its initial remit in the neutron-star activities.
+4. **Discuss model limits** (reflect): no wiki element named. The class discusses what happens when a model is taken too far and where it breaks down.
+
 ## Related Designs
 - 
 

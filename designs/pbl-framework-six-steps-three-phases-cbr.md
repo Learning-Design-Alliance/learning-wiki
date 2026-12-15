@@ -42,6 +42,18 @@ The article's framework, built from a thematic synthesis of 14 articles on PBL, 
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): Running its course sequence as a problem-centred unit: students start from a problem scenario, identify what they know and their knowledge gaps, then move through self-directed learning and reporting with tutor guidance, judged on learning rather than problem solving alone
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Know the problem scenario** (Engage): [Problem Scenario](../elements/problem-scenario.md). Start from a problem scenario that launches the PBL unit.
+2. **Identify facts** (Orient): no wiki element named. Establish what is already known about the problem.
+3. **Identify knowledge gaps** (Frame inquiry): no wiki element named. Pinpoint what still needs to be learned to address the problem.
+4. **Develop resources** (Self-directed study): no wiki element named. Pursue self-directed learning to gather the needed knowledge.
+5. **Gain insights into applying knowledge** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Work out how the newly gained knowledge applies to the problem.
+6. **Reflect on knowledge gain** (Consolidate): no wiki element named. Reflect on and connect what was learned, judged on learning rather than problem solving alone.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

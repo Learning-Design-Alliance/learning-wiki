@@ -42,6 +42,16 @@ A simulation-based training protocol for inexperienced anesthesia nurses combini
 - [Cervical Immobilized Vl Faster Higher First Attempt Success](../claims/cervical-immobilized-vl-faster-higher-first-attempt-success.md) [+M]
 - [Vl Better Glottic View And Lower Difficulty](../claims/vl-better-glottic-view-and-lower-difficulty.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Device-operation video** (instruct): no wiki element named. Watches a device-operation video introducing the laryngoscopes before any hands-on work.
+2. **Lecture and demonstration** (explain): [Direct instruction](../elements/direct-instruction.md). Attends an anesthesiologist-led lecture and demonstration on the Laerdal Airway Management Trainer manikin.
+3. **Randomized hands-on practice** (practice): [Practice](../elements/practice.md). Performs randomized intubations across devices and neck positions until completing 18 endotracheal intubations.
+4. **Performance measurement** (assess): [Assess performance](../elements/assess-performance.md). Has intubation performance measured across laryngoscopes under normal and cervical immobilized conditions.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

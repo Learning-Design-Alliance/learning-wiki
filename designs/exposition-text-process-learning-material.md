@@ -40,6 +40,14 @@ A printed learning package for first-year senior high school Bahasa Indonesia co
 - [Exposition Material Higher Achievement Posttest](../claims/exposition-material-higher-achievement-posttest.md) [+M]
 - [Exposition Material Higher Essay Marks](../claims/exposition-material-higher-essay-marks.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study theory** (instructs): no wiki element named. Works through the sub-chapter presenting exposition-text theory.
+2. **Study examples** (models): no wiki element named. Studies contextual exposition-text examples ordered from simple to complex.
+3. **Study visuals** (illustrates): [Visual Imagery](../elements/visual-imagery.md). Reads the figures, tables and illustrations supporting the text.
+4. **Guided projects** (guides practice): [Guided Practice](../elements/guided-practice.md). Completes four integrated guided projects.
+5. **Formal report** (produces): no wiki element named. Writes a formal academic report on exposition text with a process.
+
 ## Related Designs
 - 
 

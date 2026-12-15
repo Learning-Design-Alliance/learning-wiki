@@ -38,6 +38,11 @@ Site C's intervention is "a set of five technology-enhanced, project-and-rubric-
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project work** (produce): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners produce project work within technology-enhanced ninth-grade language arts units.
+2. **Rubric-based evaluation** (evaluate): no wiki element named. Project work is evaluated against rubric criteria within the units.
+
 ## Related Designs
 - 
 

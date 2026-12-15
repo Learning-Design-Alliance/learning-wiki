@@ -41,6 +41,16 @@ A project-based course structure in which recruited university students form tea
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the program as a team project on the authentic challenge of flying a payload on a high-altitude balloon, where the semester of aerospace training serves as the sustained inquiry that builds the knowledge the payload demands and the second semester is spent creating that tangible product
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form teams** (grouping): [Cooperative Learning](../elements/cooperative-learning.md). Recruited university students form teams that stay together through the program.
+2. **Training semester** (training): no wiki element named. Teams receive training in various aerospace subjects over one semester.
+3. **Payload build** (building): no wiki element named. Teams spend the second semester designing and building a payload, with minimal help from the supervising instructor.
+4. **Balloon flight** (launch): no wiki element named. The teams' finished payload flies on a high-altitude balloon.
+
 ## Related Designs
 - 
 

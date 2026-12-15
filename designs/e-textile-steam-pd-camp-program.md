@@ -44,6 +44,12 @@ A five-day professional development program at a Turkish university, run as two 
 - [E Textile Pd Perceived Benefits](../claims/e-textile-pd-perceived-benefits.md) [+M]
 - [E Textile Pd Transfer Confidence](../claims/e-textile-pd-transfer-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitated circuit projects** (build): no wiki element named. Build early structured e-textile projects starting from serial and parallel circuits in small groups with facilitator support.
+2. **Sensor and Arduino projects** (extend): [Problem Scenario](../elements/problem-scenario.md). Advance through structured projects on sensors and Arduino programming, working problem-based scenarios via engineering design stages.
+3. **Open-ended project** (design): no wiki element named. Design and develop their own open-ended e-textile STEAM project after completing the structured projects.
+
 ## Related Designs
 - 
 

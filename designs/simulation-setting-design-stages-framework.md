@@ -44,6 +44,15 @@ The article frames health simulation design as "the structure adopted for its el
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): runs its CRA training sessions through the framework's application arc of briefing (prebriefing learners on the case), intrasimulation (enacting the scenario), and debriefing (structured reflection linking experience to theory and practice)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (Instruct): no wiki element named. Prebriefs learners on the case.
+2. **Intrasimulation** (Enact): [Simulation](../elements/simulation.md). Learners enact the proposed simulation scenario.
+3. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Participants reflect on experiences and articulate theory and practice through critical thinking.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Three-phase clinical simulation framework: preparation, participation and debriefing](clinical-simulation-three-phase-framework-caregivers.md)

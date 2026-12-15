@@ -42,6 +42,15 @@ The VGC activity was "designed as a structured, project-based learning experienc
 ### Claims
 - [Vgc Constructs Above Neutral Large Effects](../claims/vgc-constructs-above-neutral-large-effects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cultural orientation** (Orient): [Peer Interaction](../elements/peer-interaction.md). Learners open the project with a cultural icebreaker using 'Cultural Data Points' to orient mixed-institution teams.
+2. **Dataset setup** (Set up): no wiki element named. Teams select a dataset and set up a shared Google Colab workspace.
+3. **Cleaning & planning** (Organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Teams clean the data and plan the work with responsibilities divided across institutions.
+4. **Analysis & modeling** (Analyze): [Data Analysis](../elements/data-analysis.md). Teams analyze the dataset and build models.
+5. **Structured reporting** (Communicate): no wiki element named. Teams report their findings using the Question-Analysis-Conclusion (QAC) structure.
+6. **Reflection & closure** (Reflect): no wiki element named. Learners close the project through a post-project survey and a shared Figma Jam Board.
+
 ## Related Designs
 - 
 

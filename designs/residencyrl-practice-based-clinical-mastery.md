@@ -44,6 +44,17 @@ The article's organizing premise is that clinical competence, for AI as for phys
 - [Residencyrl Generalizes Out Of Domain](../claims/residencyrl-generalizes-out-of-domain.md) [+M]
 - [Residencyrl Reduces Missed Red Flags](../claims/residencyrl-reduces-missed-red-flags.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated encounter** (Practice): [Simulation](../elements/simulation.md). Works through multi-turn simulated clinical encounters instead of static knowledge testing.
+2. **Escalating scenario curriculum** (Escalate challenge): no wiki element named. Moves through routine, targeted history-taking, and adversarial scenario types of rising challenge.
+3. **Supervised feedback** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). Receives diverse feedback across supervised encounters.
+4. **Growing autonomy** (Fade support): [Fading](../elements/fading.md). Takes on progressively greater autonomy as academic knowledge becomes clinical expertise.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [Five-agent DPT simulated classroom on a static-friction problem](dpt-five-agent-simulated-classroom.md)

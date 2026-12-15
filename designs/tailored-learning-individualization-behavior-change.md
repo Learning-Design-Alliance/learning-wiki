@@ -41,6 +41,16 @@ The article frames KeepCoool within the didactic shift away from one-size-fits-a
 ### Claims
 - [Keepcoool Knowledge Score Increase](../claims/keepcoool-knowledge-score-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (assess baseline): [Assess performance](../elements/assess-performance.md). Measure each participant's baseline knowledge and professional group before tailoring.
+2. **Tailored information** (individualize): [Adaptive Learning](../elements/adaptive-learning.md). Individualize information for each participant, targeting their professional group and addressing them personally.
+3. **Tailored feedback** (respond to learner): [Provide Feedback](../elements/provide-feedback.md). Give feedback matched to the participant's baseline knowledge.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

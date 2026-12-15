@@ -39,6 +39,15 @@ Reflective inquiry is defined in the article as "a thinking process through whic
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inquiry activities** (investigate): [Inquiry](../elements/inquiry.md). Learners carry out investigation, hypothesis formulation and data interpretation.
+2. **Reflective thinking** (reflect): [Reflection](../elements/reflection.md). Learners relate new knowledge to prior understanding and understand their own thinking.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+- [Journaling](../principles/journaling.md)
+
 ## Related Designs
 - 
 

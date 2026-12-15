@@ -43,6 +43,12 @@ A rotation-level instructional pattern that structures endocrinology residency t
 - [Clinical Pathway Cbt Higher Theoretical Scores](../claims/clinical-pathway-cbt-higher-theoretical-scores.md) [+M]
 - [Clinical Pathway Cbt Higher Mini Cex Scores](../claims/clinical-pathway-cbt-higher-mini-cex-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pathway manual study** (foundation): [Procedural Information](../elements/procedural-information.md). Residents undertake supervised independent study of clinical pathway manuals for common disorders.
+2. **Supervised patient care** (apply): [Guided Practice](../elements/guided-practice.md). Residents deliver supervised patient care and issue orders according to the pathways.
+3. **Lectures and case discussion** (consolidate): [Case-Based Learning](../elements/case-based-learning.md). Residents attend twice-weekly instructor lectures and lead discussion of representative rare-disease cases following full admission-to-orders protocols.
+
 ## Related Designs
 - 
 

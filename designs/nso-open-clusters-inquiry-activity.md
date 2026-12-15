@@ -43,6 +43,18 @@ The NSO hosts an inquiry-based activity, designed by the author, in which studen
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a dataset** (select): no wiki element named. Choose from the B and V image datasets or arrange observations of a chosen cluster.
+2. **Inquiry learning** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learn about open clusters, HR diagrams, and photometry without a teacher leading each step.
+3. **Analyse data** (analyse): [Data Analysis](../elements/data-analysis.md). Analyse their data with a spreadsheet package such as Excel, guided by screenshots and screencasts.
+4. **Upload a CMD** (produce): no wiki element named. Upload their analysed results as a colour-magnitude diagram.
+5. **Discuss findings** (discuss): [Peer Discussion](../elements/peer-discussion.md). Discuss their findings with other students.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

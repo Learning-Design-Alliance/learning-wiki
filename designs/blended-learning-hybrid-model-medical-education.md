@@ -41,6 +41,11 @@ The article describes blended learning as "a hybrid educational model that combi
 ### Claims
 - [Blended Videos Deeper Understanding Pharmacology](../claims/blended-videos-deeper-understanding-pharmacology.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live demonstration** (demonstrates): [Demonstration](../elements/demonstration.md). Delivers the in-person instruction of the blend as live demonstrations for medical undergraduates.
+2. **QR-code-linked videos** (supplements): [Digital Learning](../elements/digital-learning.md). Supplements the live demonstrations with online digital videos that learners access by scanning QR codes.
+
 ## Related Designs
 - 
 

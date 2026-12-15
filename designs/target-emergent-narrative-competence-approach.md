@@ -41,6 +41,15 @@ The TARGET project's approach combines emergent narrative with learning-goal gui
 ### Claims
 - [Cases Enable Drama Manager Intervention](../claims/cases-enable-drama-manager-intervention.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Emergent story play** (immerse): no wiki element named. Acts inside a serious game whose story emerges from play with the narrative engine and its characters rather than following a fixed script.
+2. **Case-triggered dramatic point** (challenge): [Scenario-Based Learning](../elements/scenario-based-learning.md). Runs into a dramatic point the engine stages by triggering a case tied to a learning objective.
+3. **Competence use** (practice): no wiki element named. Uses the competence that case carries, such as conflict management or time management, to get through the situation.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [Narrative cases associated to learning objectives for narrative inspiration](narrative-cases-learning-objective-inspiration.md)

@@ -41,6 +41,15 @@ The CWB curriculum organized writing practice into five two-week exercises acros
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): organizing the ten-week writing practice as repeated two-week cycles in which students draft a complete essay, receive timely teacher scores and suggestions, and revise their work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided pre-writing** (Plan): [Structured Questioning](../elements/structured-questioning.md). Works through basic and advanced guidance question sets to plan the piece before writing.
+2. **Supported translating** (Draft): [Guided Practice](../elements/guided-practice.md). Translates the plan into writing with tips and reference links at hand.
+3. **Completion** (Submit): no wiki element named. Completes a full piece of writing during the exercise's student week.
+4. **Teacher rating** (Rate): [Provide Feedback](../elements/provide-feedback.md). Receives timely teacher scores and suggestions on the completed piece.
+5. **Reviewing** (Review): [Review](../elements/review.md). Reviews the completed work in light of the teacher's scores and suggestions.
+6. **Revision** (Revise): [Revision](../elements/revision.md). Revises the piece using the feedback, which the progressive cycle makes expedient.
+
 ## Related Designs
 - 
 

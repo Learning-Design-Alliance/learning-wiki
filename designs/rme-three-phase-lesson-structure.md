@@ -39,6 +39,15 @@ The article describes the RME treatment as a lesson-level pattern with three pha
 ### Claims
 - 
 
+## Patterns Used
+- [Context-Based Learning](../patterns/context-based-learning.md): running the lesson as a context-based sequence: opening with realistic problems connected to students' existing experience, having groups explore and apply contextual questions cooperatively, and consolidating through discussion
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Realistic problem introduction** (introduce): [Problem Presentation](../elements/problem-presentation.md). Teachers introduce realistic problems and help students understand the problem setting, revising previous concepts and connecting them with student experience.
+2. **Collaborative contextual work** (explore): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students work in groups with books of contextual questions, sharing ideas, analysing patterns, making guesses and expanding problem-solving strategies.
+3. **Discussion-based assessment** (assess): [Class Discussion](../elements/class-discussion.md). Students discuss problems and discover strategies while teachers guide the discussion toward solving problems efficiently and effectively.
+
 ## Related Designs
 
 - [Culture-based mathematics lesson pattern embedding local cultural contexts (pela gandong, masohi) into contextual problems](maluku-culture-based-mathematics-lesson-pattern.md)

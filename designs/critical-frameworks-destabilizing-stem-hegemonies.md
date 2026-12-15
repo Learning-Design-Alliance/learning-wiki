@@ -39,6 +39,11 @@ The seminar series organizes its critique of STEM knowledge production around a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Critical framework lens** (frame): [Conceptual lenses for examining cultural perspectives](../elements/conceptual-cultural-lenses.md). Learners take up named critical frameworks as lenses for destabilizing hegemonic logics and hierarchies in STEM.
+2. **Framework panel discussions** (connect): [Class Discussion](../elements/class-discussion.md). Learners join panel discussions that connect each framework to knowledge and technology production and community inequities.
+
 ## Related Designs
 - 
 

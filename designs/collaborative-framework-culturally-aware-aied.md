@@ -43,6 +43,13 @@ The article contributes a "collaborative framework for culturally aware AIED" or
 - [Mandatory Human In The Loop Review Ai Outputs](../claims/mandatory-human-in-the-loop-review-ai-outputs.md) [+M]
 - [Cultural Map Boundary Object Distributed Cognition](../claims/cultural-map-boundary-object-distributed-cognition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Participatory elicitation** (elicit): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Students and community partners jointly elicit cultural knowledge to ground the work.
+2. **Bilingual cultural mapping** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners represent the elicited knowledge in bilingual cultural maps that act as boundary objects.
+3. **Stakeholder validation** (validate): [Review](../elements/review.md). Community partners review the AI outputs as a validation mechanism before work is finalized.
+4. **Open-source release** (release): no wiki element named. Students' final projects are released as open-source software to widen participation.
+
 ## Related Designs
 
 - [Multidisciplinary conceptual framework of child development, intercultural communication, and culturally sustaining pedagogy for robot-mediated interaction](multidisciplinary-framework-robot-mediated-interaction.md)

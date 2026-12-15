@@ -40,6 +40,19 @@ The article describes a reusable one-month curriculum in which trainees are grou
 - [Pal Simulation Pgy Cpe Significant Gains](../claims/pal-simulation-pgy-cpe-significant-gains.md) [+M]
 - [Reflective Essays Three Pal Simulation Themes](../claims/reflective-essays-three-pal-simulation-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team grouping** (Form teams): no wiki element named. Group trainees into teams of about three structured by the Resuscitation Triangle and High-Performance Team Dynamics frameworks.
+2. **Clinical observation** (Observe): no wiki element named. Observe real ED cases as grounded material for later case and lesson-plan work.
+3. **Reverse-selection lesson plan development** (Design cases): no wiki element named. With mentor guidance, each group develops confidential lesson plans and designs cases outside its specialty interest to challenge the other group.
+4. **Peer-facilitated simulation drills** (Practice): [Simulation](../elements/simulation.md). Run high-fidelity resuscitation drills in a full afternoon of peer-facilitated simulation.
+5. **GAS-model debriefing and peer feedback** (Reflect): [Debrief](../elements/debrief.md). Debrief each drill using the GAS model with peer feedback.
+6. **Closing presentation** (Demonstrate): no wiki element named. Close the drill afternoon with a 5-minute presentation.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Four-phase simulation-with-CBL session design for CPR training](four-phase-simulation-cbl-session-design-cpr.md)

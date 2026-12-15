@@ -39,6 +39,14 @@ Eriksson and colleagues' hierarchical framework, in which disciplinary discernme
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided tour** (guide): [Provide guidance](../elements/provide-guidance.md). An instructor leads learners through astronomical visualizations so they can cross into increasingly advanced levels of discernment.
+2. **Name objects** (recognize): no wiki element named. Identify and name planetary moons in the representation, the simplest discernment task.
+3. **Assign meaning** (interpret): no wiki element named. Notice features of the visualization and reflect on them to construct meaning from a disciplinary perspective.
+4. **Combine principles** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Combine independent orbits, gravitational capture, accretion, and impact ejection into holistic understanding of moon-formation scenarios.
+5. **Analyze and critique** (critique): no wiki element named. Analyze and critique the astronomical representation at the most sophisticated level of discernment.
+
 ## Related Designs
 - [Narrative Journey Fulldome Model](narrative-journey-fulldome-model.md)
 

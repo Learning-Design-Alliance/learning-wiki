@@ -44,6 +44,14 @@ The intervention consists of an asynchronous preparation video on communicative 
 - [Online Communication Training Acceptance Equals Presence](../claims/online-communication-training-acceptance-equals-presence.md) [+M]
 - [Online Group Double Self Assessed Gain](../claims/online-group-double-self-assessed-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students watch a preparation video on communicative competences and audiology before the synchronous session.
+2. **Simulated consultation** (practice): [Role-Playing](../elements/role-playing.md). Pairs of students conduct a consultation with a simulated patient portraying a hearing-impaired person.
+3. **Structured peer feedback** (observe): [Peer Review](../elements/peer-review.md). Observers use COM-ON-Check and NURSE-based tasks to structure feedback on the consultation.
+4. **Self-reflection** (reflect): no wiki element named. Students reflect on their own performance in the consultation.
+5. **Patient and tutor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The simulated patient and tutor give feedback on the consultation.
+
 ## Related Designs
 - 
 

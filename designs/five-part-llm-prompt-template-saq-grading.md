@@ -41,6 +41,13 @@ The approach gives large-language models instructor-guided few-shot prompt templ
 - [Ai Graded Saqs Fewer Regrade Requests](../claims/ai-graded-saqs-fewer-regrade-requests.md) [+M]
 - [Human Grading Raises Perceived Feedback Helpfulness](../claims/human-grading-raises-perceived-feedback-helpfulness.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Answer the SAQ** (produce): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). The learner writes a short answer to a short-answer question targeting critical thinking.
+2. **Submit ungraded answer** (submit): [Submission](../elements/submission.md). The learner's new ungraded answer enters the five-part prompt template for grading.
+3. **GPT-4 grading** (assess): [Assess performance](../elements/assess-performance.md). GPT-4 grades the answer against the instructor's criteria and instructor-graded example answers in the prompt.
+4. **Receive grade and feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The learner gets the generated grade and personalized feedback through the course's learning platform.
+
 ## Related Designs
 - 
 

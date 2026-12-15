@@ -41,6 +41,16 @@ The article describes CBL as "a case-based, problem-based, student-oriented, and
 ### Claims
 - [Clinical Thinking No Group Difference](../claims/clinical-thinking-no-group-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Typical case** (present): [Case-Based Learning](../elements/case-based-learning.md). The teacher selects a typical otoendoscopy case for learners to work through.
+2. **Case interpretation** (analyze): no wiki element named. Learners interpret the case in depth to build clinical thinking.
+3. **Guided discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The teacher leads in-depth discussion of the case instead of lecturing.
+4. **Clinical integration** (apply): no wiki element named. Learners discuss pre- and post-operative management of the case as it connects to real operations.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

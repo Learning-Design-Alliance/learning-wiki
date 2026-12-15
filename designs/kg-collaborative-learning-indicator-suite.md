@@ -44,6 +44,16 @@ A set of six graph-based indicators the article uses to assess collaborative lea
 - [Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning](../claims/kg-feedback-knowledge-elaboration.md) [+W]
 - [Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning](../claims/kg-feedback-group-performance-posttest-artefacts.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online collaborative discussion** (collaborate): [Collaborative Discussion](../elements/collaborative-discussion.md). Groups of college students learn together online, producing the discussion transcripts the assessment draws on.
+2. **Knowledge graph construction** (capture): no wiki element named. Each group's knowledge graph is automatically constructed from its online discussion transcripts.
+3. **Automated indicator assessment** (assess): [Assess performance](../elements/assess-performance.md). Six graph-based indicators measure the group's collaborative knowledge building, knowledge depth, and convergence.
+4. **Personalized feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Learners receive intragroup and intergroup assessment results with personalized feedback.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - Kg Automated Assessment Feedback Tool
 

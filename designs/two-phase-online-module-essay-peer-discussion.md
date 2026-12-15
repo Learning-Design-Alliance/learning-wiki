@@ -43,6 +43,14 @@ Each short online pedagogy module comprised “an individual study phase and a s
 - [Short Online Training Shifts Interpretations Learning Focused Video](../claims/short-online-training-shifts-interpretations-learning-focused-video.md) [+M]
 - [Short Online Training Shifts Interpretations Content Focused Video](../claims/short-online-training-shifts-interpretations-content-focused-video.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual study** (study): no wiki element named. Participants work through the module's self-study materials on their own.
+2. **Reflective essay** (reflect): [Individual Reflection](../elements/individual-reflection.md). Each participant writes a reflective essay on the module's pedagogical concepts.
+3. **Small-group peer discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Mixed-experience groups of four to six share and talk through their essays in Google Docs.
+4. **Peer commentary** (review): [Peer Review](../elements/peer-review.md). Group members comment on each other's essays.
+5. **Teacher feedback** (feedback): [Feedback](../elements/feedback.md). A monitoring teacher gives each participant personal written feedback after the module.
+
 ## Related Designs
 
 - [Argumentative Essay Writing online module with FeedbackFruits peer feedback](aew-module-feedbackfruits-peer-feedback.md)

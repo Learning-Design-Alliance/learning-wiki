@@ -40,6 +40,17 @@ An interactive 1-hour workshop delivered at standing faculty development session
 ### Claims
 - [What Why When Where How Narrative Framework](what-why-when-where-how-narrative-framework.md) [+M]
 
+## Patterns Used
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): sequencing the What-Why-When-Where-How noticing framework, step-by-step analysis of useful vs. not-useful examples, and practice diagnosing mock learner videos to build faculty's vision of what makes narrative evaluations useful
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See the value** (motivate): no wiki element named. Learn why narrative comments are worth writing for CCC use.
+2. **Learn the framework** (instruct): no wiki element named. Take in Radical Candor's approach to actionable feedback and the What Why When Where How narrative framework.
+3. **Analyze examples** (analyze): [Comparing Cases](../elements/comparing-cases.md). Work step by step through useful and not useful narrative comment examples.
+4. **Practice on videos** (practice): [Case-Based Learning](../elements/case-based-learning.md). Formulate narrative evaluations on mock learner videos.
+5. **Get scored** (assess): [Assess performance](../elements/assess-performance.md). Have narrative evaluations scored by two trained CCC-member graders on the six-item rubric.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ Detector-specific exercises on real LHC data: ATLAS offered a W-path probing pro
 
 - [U.S. masterclass students were generally satisfied in 2011, with some improvement in overall satisfaction over 2010 despite the change from LEP to LHC exercises](../claims/masterclass-student-satisfaction-improved-2010-2011.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Setup** (prepare): no wiki element named. Downloads the analysis software and data to local computers before the masterclass.
+2. **Real-data exercise** (analyze): [Data Analysis](../elements/data-analysis.md). Works detector-specific exercises on real LHC data using the assigned software.
+3. **Mass plot** (construct): [Creating Visual Representations](../elements/creating-visual-representations.md). Builds a dilepton mass plot from event displays.
+
 ## Related Designs
 
 - [CMS Data Analysis School: an immersive workshop devoting 90% of time to hands-on analysis work with real published measurements](cms-data-analysis-school.md)

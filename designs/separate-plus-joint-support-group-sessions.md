@@ -40,6 +40,12 @@ This intervention design pattern combines parallel age-specific group sessions w
 ### Claims
 - [Mothers Report More Positive Child Behaviour After Groups](../claims/mothers-report-more-positive-child-behaviour-after-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mother group sessions** (learn skills): no wiki element named. Mothers learn coping with the HIV diagnosis, parenting skills, and child development in their own age-specific group sessions.
+2. **Child group sessions** (learn skills): no wiki element named. Children learn coping, problem-solving, emotional intelligence, and social skills in parallel sessions of their own.
+3. **Joint practice sessions** (practice skills): [Practice](../elements/practice.md). Mothers and children practice together the skills learnt in their separate sessions, applying the knowledge in a fun way.
+
 ## Related Designs
 - Kgolo Mmogo Support Group Intervention Manual
 

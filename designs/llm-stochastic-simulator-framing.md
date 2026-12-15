@@ -40,6 +40,12 @@ Building on Murray Shanahan's framing of LLMs as "stochastic simulators rather t
 ### Claims
 - [Llm Resampling Reveals Stochastic Flips](../claims/llm-resampling-reveals-stochastic-flips.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the object game** (engage): no wiki element named. Play a 20 Questions-style game with a model whose system prompt says it is thinking of an object.
+2. **Resample identical histories** (experiment): [Experimentation](../elements/experimentation.md). Use re-sample and restart to observe the model's behavior under identical histories and watch answers flip stochastically.
+3. **Revise the mental model** (reframe): [Model Revision](../elements/model-revision.md). Treat the secret object as emergent from the conversation trajectory, replacing the retrieval/oracle mental model with a generative probabilistic one.
+
 ## Related Designs
 - 
 

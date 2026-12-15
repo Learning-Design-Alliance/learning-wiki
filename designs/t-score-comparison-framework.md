@@ -41,6 +41,12 @@ The t'-score takes the difference between two measurements A and B and normalize
 ### Claims
 - [Sqilab Iterate Improve Measurement Quality](../claims/sqilab-iterate-improve-measurement-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite instruction** (instruct): [Provide guidance](../elements/provide-guidance.md). Students are first instructed in standard deviation, standard uncertainty in the mean, and t'-scores before applying the framework.
+2. **Apply the t'-score** (apply): [Data Analysis](../elements/data-analysis.md). Learners compute t'=(A−B)/√(δA²+δB²) to quantify how different two measurements are relative to their combined uncertainty.
+3. **Act on the score** (follow up): no wiki element named. Learners take the follow-up action the framework prescribes for their score's magnitude.
+
 ## Related Designs
 - 
 

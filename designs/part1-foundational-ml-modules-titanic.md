@@ -42,6 +42,13 @@ Part 1 comprises four integrated modules: data science fundamentals and explorat
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Data fundamentals & exploration** (explore): [Data Analysis](../elements/data-analysis.md). Learn data science fundamentals through exploratory analysis of the Titanic dataset.
+2. **Feature engineering & preprocessing** (prepare): no wiki element named. Engineer features and preprocess the data.
+3. **Model development & evaluation** (compare): [Experimentation](../elements/experimentation.md). Implement multiple algorithms on consistent datasets for direct performance comparisons.
+4. **Advanced ML concepts** (extend): [Application of Knowledge](../elements/application-of-knowledge.md). Build feedforward networks, CNNs, and RNNs for sequence prediction.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,20 @@ A whole-course design in which students first find existing reviews, then collec
 - [Publication Goal Graduate Course Learning Outcomes](../claims/publication-goal-graduate-course-learning-outcomes.md) [+M]
 - [Peer Review Dual Role Writing And Understanding](../claims/peer-review-dual-role-writing-and-understanding.md) [+M]
 
+## Patterns Used
+- [Structured Peer Review](../patterns/structured-peer-review.md): its multi-round peer review of student-drafted sections — in-class discussion, two randomly chosen student reviewers, then electronic commenting and editing — with required revision before the work is judged via journal submission
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Find existing reviews** (Orient): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students first find existing reviews to map the research topic.
+2. **Define the table of contents** (Agree): [Consensus Discussion](../elements/consensus-discussion.md). The class collectively defines the table of contents the course will follow.
+3. **Own and elaborate a section** (Elaborate): no wiki element named. One student takes authority over a section and elaborates its content.
+4. **In-class defence presentation** (Defend): [Justification & Argumentation](../elements/justification-argumentation.md). The owning student defends the section in class like a research defence.
+5. **In-class discussion** (Discuss): [Class Discussion](../elements/class-discussion.md). Peer review of the section opens with in-class discussion.
+6. **Two-student review** (Review): [Peer Review](../elements/peer-review.md). Two randomly chosen students review the section.
+7. **Electronic commenting and editing** (Refine): [Feedback](../elements/feedback.md). Peers comment electronically and the section is edited.
+8. **Journal submission** (Publish): [Submission](../elements/submission.md). The finished review is submitted to a journal.
+
 ## Related Designs
 - 
 

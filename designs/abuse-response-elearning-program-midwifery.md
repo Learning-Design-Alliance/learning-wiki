@@ -42,6 +42,14 @@ A self-paced e-learning program developed by the authors for midwifery continuin
 - [Elearning Abuse Program Raises Knowledge Scores](../claims/elearning-abuse-program-raises-knowledge-scores.md) [+M]
 - [Elearning Abuse Program High Satisfaction](../claims/elearning-abuse-program-high-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (baseline check): [Assess performance](../elements/assess-performance.md). Complete a pretest online before starting the program.
+2. **Watch section videos** (deliver content): no wiki element named. Work through the sections of each chapter by watching short videos on abuse response, prevention, and cooperation.
+3. **Pass section quiz** (gate mastery): [Assess performance](../elements/assess-performance.md). Answer each section's multiple-choice quiz and must answer correctly to proceed.
+4. **Roleplay chapter** (practice response): [Role-Playing](../elements/role-playing.md). Take the final chapter covering roleplay after the chapters on laws, prevention, and cooperation.
+5. **Post-test** (measure outcome): [Summative Assessment](../elements/summative-assessment.md). Complete a post-test online after finishing the program.
+
 ## Related Designs
 - 
 

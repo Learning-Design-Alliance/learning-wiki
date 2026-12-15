@@ -45,6 +45,12 @@ A 10-minute simulated hypovolemic shock scenario in a replicated single-patient 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the hypovolemic shock simulation as a 10-minute pre-brief, a 10-minute enacted high-fidelity scenario, and a 30-minute PEARLS debrief for senior nursing students
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-briefing** (Prepare): no wiki element named. Orients the 4–5 participating students before the simulated scenario begins.
+2. **Simulated shock scenario** (Enact): [Simulation](../elements/simulation.md). Students work through a 10-minute hypovolemic shock case in a replicated single-patient ICU room, practicing communication, teamwork, patient assessment and shock interventions.
+3. **PEARLS debriefing** (Reflect): [Debrief](../elements/debrief.md). A 30-minute structured debrief examines the enacted scenario and builds self-confidence and shock assessment skills.
+
 ## Related Designs
 - 
 

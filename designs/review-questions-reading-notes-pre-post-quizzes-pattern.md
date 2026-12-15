@@ -45,6 +45,15 @@ This course-level design delivers repeated review identically to all students th
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+M]
 - [Mechanics courses were a partial exception: some identical-question scores were significantly lower in flipped classes and the gender gap was generally not improved there](../claims/mechanics-flipped-outlier.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reading-notes review** (first exposure): no wiki element named. Work through the reading notes before class, answering the open-ended review questions embedded there.
+2. **Pre-quiz** (prepare): [Quizzes](../elements/quizzes.md). Answer 6-12 true/false review questions before class to encourage preparation.
+3. **Post-quiz** (reinforce): [Quizzes](../elements/quizzes.md). Complete 6-12 multiple-choice review questions within 24 hours after each lecture.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,16 @@ The article describes an introductory physics course for life sciences built aro
 - [Ipls1 Mechanistic Diffusion Advantage](../claims/ipls1-mechanistic-diffusion-advantage.md) [+M]
 - [Ipls General Quantitative Skills Gain](../claims/ipls-general-quantitative-skills-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic biological context** (anchor): [Anchored Instruction](../elements/anchored-instruction.md). Enters each unit through an authentic biological context integral to the unit rather than an add-on.
+2. **Expansive framing** (connect): no wiki element named. Draws on prior or concurrent biology and chemistry coursework, framed as connected to other disciplines and futures.
+3. **Cognitive apprenticeship** (model): [Expert Modeling](../elements/expert-modeling.md). Observes the instructor demonstrate problem-solving with attention to decision-making steps and simplifying assumptions.
+4. **Preparation for future learning** (transfer): no wiki element named. Applies physical ideas to recognize biomedical situations where they add understanding.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 
 - [Preparation for Future Learning (PFL) as the transfer framework underlying the Swarthmore IPLS course](pfl-transfer-framework-ipls-swarthmore.md)

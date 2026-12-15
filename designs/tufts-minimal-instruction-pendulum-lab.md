@@ -44,6 +44,13 @@ The Tufts pendulum lab runs over three sessions of up to 14 students, instructed
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the Galileo challenge elicits students' expectation of confirming Galileo's claims, their precise measurements reveal an empirical discrepancy, and the whole-class meaning-making session reconciles the observed outcome with that expectation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Measurement challenge** (Explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students take up how precisely they can measure a pendulum period, with half-page sheets that present the challenge but give no instructions on how to accomplish it.
+2. **Galileo framing** (Predict): [Prediction](../elements/prediction.md). The challenge is framed against Galileo's claims, leading students to expect to confirm them and setting up an empirical discrepancy.
+3. **Discrepancy** (Observe): [Experimentation](../elements/experimentation.md). Students' precise measurements of the pendulum reveal an empirical discrepancy with the outcome they expected.
+4. **Meaning-making session** (Explain): [Open-Ended Discussion](../elements/open-ended-discussion.md). A whole-class discussion reconciles the observed outcome with students' expectations, framed by the al-Haytham quote about submitting only to argument and demonstration.
+
 ## Related Designs
 - 
 

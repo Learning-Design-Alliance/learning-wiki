@@ -41,6 +41,13 @@ Integrative Teaching Consultation is a team of pedagogues and psychologists head
 ### Claims
 - [Set Alone Insufficient For Teaching Improvement](../claims/set-alone-insufficient-for-teaching-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supported reflection and goal-setting** (goal-setting): no wiki element named. The teacher collaborates with a consultant to reflect on their teaching and set improvement goals.
+2. **Preparation** (preparation): no wiki element named. The teacher prepares for the classroom observation.
+3. **Teaching observation** (observation): no wiki element named. The teacher's teaching is observed with pre-defined aspects.
+4. **Feedback meeting** (feedback): [Provide Feedback](../elements/provide-feedback.md). SET results are considered with consultative feedback to translate them into concrete measures of teaching behavior.
+
 ## Related Designs
 - 
 

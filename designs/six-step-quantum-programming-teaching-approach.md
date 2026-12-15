@@ -41,6 +41,15 @@ The article proposes a six-step teaching approach for quantum computer programmi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantum Foundation** (grounding): no wiki element named. Establishes the quantum foundation before any software work begins.
+2. **Quantum Software Engineering Lifecycle** (structuring): no wiki element named. Teaches quantum software engineering and its development lifecycle.
+3. **Containerization** (provisioning): no wiki element named. Provides containerized environments for quantum computer programming education.
+4. **Qiskit Programming** (practice): [Practice](../elements/practice.md). Learners program with the Qiskit package.
+5. **PennyLane Programming** (practice): [Practice](../elements/practice.md). Learners program with the PennyLane framework.
+6. **Ocean SDK Programming** (practice): [Practice](../elements/practice.md). Learners program with the Ocean SDK, including work on real QPUs.
+
 ## Related Designs
 
 - [Six-step engineering design process as the teaching and learning sequence](engineering-design-six-step-ict-sequence.md)

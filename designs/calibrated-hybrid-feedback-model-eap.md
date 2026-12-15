@@ -43,6 +43,18 @@ The article proposes a hybrid model of feedback provision in which language inst
 - [Chatgpt Feedback Aligns With Human Scoring But Weak On Rhetorical Structure](../claims/chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure.md) [+M]
 - [Students Prefer Hybrid Ai Instructor Feedback](../claims/students-prefer-hybrid-ai-instructor-feedback.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): delivering formative feedback on EAP writing, where the instructor sets the AI's role through calibrated prompts, students produce their writing before AI comments appear, and the instructor critically evaluates and pedagogically reframes every AI output so the human decision supersedes the AI's
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Student writing** (produce): no wiki element named. Write academic argumentative pieces that the hybrid feedback process responds to.
+2. **GenAI comments** (immediate comments): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate AI-generated comments on their writing, produced through the instructor's calibrated prompts.
+3. **Instructor reframing** (deepen): [Provide Feedback](../elements/provide-feedback.md). Receive the instructor's pedagogically reframed feedback that adds depth and pedagogical value on top of the AI comments.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [Hybrid TA-plus-ChatGPT mediation model for AI-supported instruction](hybrid-ta-chatgpt-mediation-model.md)

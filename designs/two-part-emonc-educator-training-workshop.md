@@ -41,6 +41,16 @@ A two-part capacity-building workshop upskilled midwifery educators to deliver t
 ### Claims
 - [Educator Training Improved Emonc Knowledge Confidence](../claims/educator-training-improved-emonc-knowledge-confidence.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the educator workshop as self-directed pre-learning of EmONC complications and pedagogy, then face-to-face expert demonstration, hands-on practice with return demonstrations in small breakout groups, and skills transfer to real teaching
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual theory days** (present theory): [Direct instruction](../elements/direct-instruction.md). Delivers the two-day virtual theoretical component, including a module on facilitating online teaching.
+2. **Self-directed study** (prepare): no wiki element named. Has learners work through EmONC complications and teaching pedagogy on their own before the skills days.
+3. **Skills breakouts** (practice skills): [Practice](../elements/practice.md). Puts educators through hands-on skills training in small groups sized for sufficient practice time.
+4. **Return demonstrations** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has participants show skills back and transfer them after the hands-on training.
+
 ## Related Designs
 - 
 

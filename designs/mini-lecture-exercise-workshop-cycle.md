@@ -41,6 +41,14 @@ The 3-hour workshop is broken into intervals of approximately 10 minutes of lect
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class reading** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Read the lecture notes before attending the workshop.
+2. **Expectation reset** (orient): no wiki element named. Justify the workshop approach in the first lecture to reset passive-learning expectations.
+3. **Mini-lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Establish context and motivation through roughly 10 minutes of lecturing.
+4. **Live worked example** (model): [Worked Examples](../elements/worked-examples.md). See worked examples demonstrated live before attempting exercises.
+5. **Practical exercise block** (practice): [Guided Practice](../elements/guided-practice.md). Work through roughly 30 minutes of practical exercises with teaching assistants and peers providing support.
+
 ## Related Designs
 - 
 

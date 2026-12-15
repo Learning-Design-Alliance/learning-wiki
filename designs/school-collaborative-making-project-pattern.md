@@ -46,6 +46,14 @@ Drawing on craft (sloyd) tradition, the authors characterize school-based collab
 ## Patterns Used
 - [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): anchoring its collaborative making projects in a rich integrative theme developed by teacher teams from multiple subject domains, with students' co-invented multi-material artifacts serving as the synthesis of those disciplinary perspectives
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Thematic anchoring** (orients project): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Grounds the collaborative making project in an integrative theme developed by teacher teams from multiple subject domains.
+2. **Design ideation** (co-invents ideas): [Invention](../elements/invention.md). Students co-invent what to make, opening the holistic creation process with their own design ideas.
+3. **Experimentation** (tests ideas): [Experimentation](../elements/experimentation.md). Students try out and experiment with their design ideas as part of the creation process.
+4. **Fabrication** (builds artifacts): [Makerspace](../elements/makerspace.md). Students fabricate multi-material artifacts, combining soft and hard materials with digital fabrication instruments.
+5. **Evaluation** (assesses products): no wiki element named. Students evaluate the final productions that synthesize the disciplinary perspectives of the theme.
+
 ## Related Designs
 
 - [Identity-Centered E-Textile Making](identity-centered-e-textile-making.md)

@@ -39,6 +39,16 @@ This pattern embeds quality assurance structurally in the authoring workflow rat
 ### Claims
 - [Teachers Rarely Test Ai Tutor Bots Before Publication](../claims/teachers-rarely-test-ai-tutor-bots-before-publication.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Test the bot** (run scenarios): [Simulation](../elements/simulation.md). Run the draft tutor against a suite of pre-defined test scenarios with simulated student profiles.
+2. **Correct failures** (fix the tutor): [Model Revision](../elements/model-revision.md). Revise the tutor based on the evidence from failed test cases.
+3. **Verify the fixes** (confirm passing): [Assess performance](../elements/assess-performance.md). Re-check that all test cases are marked as passed before anything moves forward.
+4. **Publish** (release the tutor): no wiki element named. Submit the tutor for release only once the completed test-correct-verify cycle unlocks publication.
+
+## Principles Applied
+- [Design tools so productive usage is guaranteed by affordances and constraints rather than instructions](../principles/productive-usage-guaranteed-by-design.md)
+
 ## Related Designs
 - Promptdecipher Authoring System
 

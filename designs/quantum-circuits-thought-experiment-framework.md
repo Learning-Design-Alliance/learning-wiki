@@ -44,6 +44,13 @@ The article proposes representing quantum thought experiments as quantum circuit
 - Wigner Friend Observers As Quantum Systems Resolves Paradox [+M]
 - Double Slit Entanglement Decoherence No Classical Measurement [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite workshop** (builds foundation): no wiki element named. Introduces basic quantum circuit formalism separately for new quantum learners before the design begins.
+2. **Storytelling entry** (engages): [Problem Scenario](../elements/problem-scenario.md). Draws newcomers in through a compelling story-based entry point into each quantum thought experiment.
+3. **Worked examples** (models): [Worked Examples](../elements/worked-examples.md). Demonstrates translating thought experiments into quantum circuits in Qiskit across six thought experiments.
+4. **Device activities** (applies): no wiki element named. Learners implement the novel activities themselves on near-term quantum devices.
+
 ## Related Designs
 
 - [Entanglement extension of QTris via the Controlled-X card and triangular-tile Bell states](qtris-controlled-x-entanglement-extension.md)

@@ -44,6 +44,16 @@ HBOPPPS is a hybrid teaching method introduced in 2019 that incorporates online 
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures each Physiology lesson as the six-phase BOPPPS loop (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary), with in-class sign-in, multiple-choice questions and task allocation
 - [Blended Learning](../patterns/blended-learning.md): splits the course between modes: pre-class guidance, micro-lecture videos, science stories and chapter tests run online via the resource library and Xuexi Tong app, while in-person class time is spent on interactive participatory work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class guidance** (Orient and deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Receive course guidance and watch micro-lecture videos online through the Xuexi Tong app before class.
+2. **Bridge-in** (Capture interest): no wiki element named. Open each Physiology lesson with the BOPPPS bridge-in step.
+3. **Objectives** (Set goals): no wiki element named. Frame the lesson around understanding healthy human body functions and linking course stages.
+4. **Pre-assessment** (Check starting knowledge): no wiki element named. Probe learners' entering understanding with in-class multiple-choice questions.
+5. **Participatory learning** (Active practice): [In-Class Activities](../elements/in-class-activities.md). Spend in-person class time on interactive participatory work with allocated tasks.
+6. **Post-assessment** (Test learning): [Practice Testing](../elements/practice-testing.md). Complete chapter tests and virtual simulation experiments online after class.
+7. **Summary** (Consolidate): no wiki element named. Close the six-phase BOPPPS loop with a summary of the lesson.
+
 ## Related Designs
 
 - Mastery Learning

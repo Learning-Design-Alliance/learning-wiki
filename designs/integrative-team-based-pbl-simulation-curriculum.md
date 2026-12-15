@@ -43,6 +43,15 @@ An 18-week, two-credit elective Emergency Care course design in which team-based
 - [Integrative Curriculum Higher Course Teacher Evaluations](../claims/integrative-curriculum-higher-course-teacher-evaluations.md) [+M]
 - [Topsis Ranks Integrative Curriculum First](../claims/topsis-ranks-integrative-curriculum-first.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team-based PBL** (problem-solving): [Problem-Based Learning](../elements/problem-based-learning.md). Works through emergency-care problems in teams.
+2. **Scenario simulation** (practice): [Simulation](../elements/simulation.md). Monitors simulated patients' physiological parameters in the simulation room.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - Three Stage Team Based Pbl Simulation Procedure
 

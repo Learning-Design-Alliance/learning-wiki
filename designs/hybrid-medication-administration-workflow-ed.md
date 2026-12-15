@@ -41,6 +41,14 @@ The article describes a hybrid medication management workflow integrating paper-
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive order** (ordering): no wiki element named. Receive the medication order verbally in the emergency pathway or as a handwritten order otherwise.
+2. **Transcribe to HIMS** (transcribing): no wiki element named. Transcribe the handwritten order into the HIMS in the non-emergency pathway.
+3. **CDSS safety checks** (safety checking): [Just-in-Time Information](../elements/just-in-time-information.md). Check the order at the point of care against dose limits, drug–drug interactions, and patient-specific allergy alerts.
+4. **Rapid administration** (administering): no wiki element named. Administer the medication rapidly using emergency carts in the emergency pathway.
+5. **Retrospective documentation** (documenting): no wiki element named. Document the administration retrospectively in the emergency pathway.
+
 ## Related Designs
 
 - [Sustainable Development Pedagogy (SDP) AI model converting zero-paper mandates into design catalysts](sustainable-development-pedagogy-sdp-model.md)

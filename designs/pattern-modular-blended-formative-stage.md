@@ -43,6 +43,12 @@ The formative stage is a year-long modular blended course of "approximately 120 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring its year-long course as a blend — in-person seminars and hands-on trainings for practice and interaction, online workshops and self-directed project work online, with LMS-tracked tasks and asynchronous alternatives supporting persistence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical-methodological block** (ground theory): [Lectures](../elements/lectures.md). Build the theoretical and methodological foundations of graphic digital competence through in-person seminars and lectures.
+2. **Practical-technological block** (hands-on practice): [Practice](../elements/practice.md). Develop instrumental skills in hands-on trainings guided by standardized scenarios, checklists, and exemplary and counter-exemplary visualizations.
+3. **Reflective-evaluative block** (reflect and evaluate): no wiki element named. Reflect on and evaluate their developing competence against learning outcomes tied to rubric criteria.
+
 ## Related Designs
 - 
 

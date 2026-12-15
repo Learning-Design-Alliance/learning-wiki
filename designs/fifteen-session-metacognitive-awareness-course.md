@@ -41,6 +41,13 @@ The treatment was a fifteen-week topic-based listening and speaking course "base
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Centering learning** (focus attention): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Learners overview the upcoming work and focus attention before performing.
+2. **Arranging and planning** (plan): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Learners identify the task's purpose and plan their listening and speaking.
+3. **Task practice** (practice): [Practice](../elements/practice.md). Learners practice recognition-to-production tasks under the study's three planning conditions.
+4. **Evaluating learning** (evaluate): [Self-Assessment](../elements/self-assessment.md). Learners self-edit and self-evaluate their performance.
+
 ## Related Designs
 - 
 

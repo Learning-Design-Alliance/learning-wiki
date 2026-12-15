@@ -41,6 +41,14 @@ A computerized, self-paced training program delivered on tablet computers in whi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning** (study): no wiki element named. Studies paired-associates memory material in the learning phase of each task.
+2. **Delay** (wait): no wiki element named. Pauses through the delay interval before being tested on the pairs.
+3. **Recognition** (test): [Retrieval](../elements/retrieval.md). Retrieves the learned pairs in a recognition phase.
+4. **Monitoring** (judge): [Metacognition](../elements/metacognition.md). Makes confidence judgments about their own memory performance to build monitoring accuracy and calibration.
+5. **Feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receives visual and auditory feedback on their recognition responses.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,12 @@ A scripted 8-week number sense intervention delivered to groups of four low-inco
 - [Number Sense Intervention Nsb Gains Low Income Kindergarten](../claims/number-sense-intervention-nsb-gains-low-income-kindergarten.md) [+M]
 - [Wj Calculation Transfer Immediate Posttest Only](../claims/wj-calculation-transfer-immediate-posttest-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group session** (targeted teaching): [Small-Group Instruction](../elements/small-group-instruction.md). Work in a group of four with a trained instructor in scripted 30-minute lessons.
+2. **Number sense practice** (skill building): no wiki element named. Build base-ten cards, play number games, sequence numbers, subitize, and compare numbers.
+3. **Story problems and game** (application): no wiki element named. Solve story problems and play the adapted Great Race number board game.
+
 ## Related Designs
 - 
 

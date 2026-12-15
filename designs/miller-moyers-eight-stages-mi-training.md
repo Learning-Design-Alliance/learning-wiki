@@ -40,6 +40,17 @@ The article adopts Miller and Moyers' staged account of developing MI competence
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **MI Spirit** (Orient): no wiki element named. Starts the eight-stage sequence with the foundational Spirit of motivational interviewing.
+2. **OARS skills** (Model): no wiki element named. Builds client-centred skills through the course's recorded lectures and demonstration videos.
+3. **Recognise change talk** (Identify): no wiki element named. Trains recognising and reinforcing client change talk, checked with knowledge-checking quizzes.
+4. **Elicit change talk** (Practice): no wiki element named. Develops skill in eliciting and strengthening change talk.
+5. **Roll with resistance** (Respond): no wiki element named. Learns to roll with resistance rather than confront it.
+6. **Change plan** (Plan): no wiki element named. Works toward developing a change plan with the client.
+7. **Consolidate commitment** (Consolidate): no wiki element named. Consolidates the client's commitment to change.
+8. **Switch and maintain** (Transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Learns to switch between MI and other approaches so skills are maintained in future practice.
+
 ## Related Designs
 - 
 

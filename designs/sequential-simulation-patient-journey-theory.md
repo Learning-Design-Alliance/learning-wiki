@@ -42,6 +42,14 @@ The article defines sequential simulation as a design that "integrates environme
 
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](../claims/mcleims-open-ended-themes.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the patient journey** (immerse): [Simulation](../elements/simulation.md). Experience a recreated clinical pathway spanning the entire patient journey.
+2. **Rotate through linked stations** (sequence): no wiki element named. Move through sequential simulation stations as part of a team.
+3. **Decide as a team** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Work through patient needs, system transitions, and team-based decision points.
+4. **Receive continuous narrative and feedback** (feedback): no wiki element named. Get role expectations and feedback that carry across stations.
+5. **Reflect openly** (reflect): no wiki element named. Offer open-ended reflections on realism, the simulation patient, and interprofessional collaboration.
+
 ## Related Designs
 
 - [Multi-scenario simulation day pairing lecture with role-based team clinical cases.](multi-scenario-simulation-day-pattern.md)

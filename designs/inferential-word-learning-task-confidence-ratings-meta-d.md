@@ -39,6 +39,11 @@ A cross-modal experimental instrument in which participants learn 20 pseudowordâ
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ambiguous-scene disambiguation** (infer word meanings): no wiki element named. Learns 20 pseudowordâ€“referent pairings by disambiguating semantically ambiguous scenes, such as selecting a table with a "dax".
+2. **Referent selection with confidence rating** (test and monitor): [Metacognition](../elements/metacognition.md). Selects the referent for each pseudoword while rating confidence in the choice on a 4-point scale.
+
 ## Related Designs
 - 
 

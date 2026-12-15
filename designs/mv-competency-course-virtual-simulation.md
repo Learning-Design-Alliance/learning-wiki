@@ -43,6 +43,18 @@ An 8-month online competency-based MV course built on 20 competencies adapted fr
 - [Confidence Increase Mv Skills Course](../claims/confidence-increase-mv-skills-course.md) [+M]
 - [Virtual Sba No Pgy Difference](../claims/virtual-sba-no-pgy-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (teach): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive the 20-minute didactic lecture that opens each module's live online meeting.
+2. **Simulator training** (train): [Simulation](../elements/simulation.md). Train on mechanical ventilation scenarios in the Xlung virtual simulator during the live meeting.
+3. **Self-directed study** (study): no wiki element named. Work through the module's self-directed learning material delivered via Google Classroom.
+4. **Retention quiz** (consolidate): [Practice Testing](../elements/practice-testing.md). Take the module's retention quiz to consolidate the material.
+5. **Deliberate practice** (drill): [Drill & Practice](../elements/drill-practice.md). Spend a month in deliberate simulator practice to prepare for assessment.
+6. **Virtual SBA** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete the virtual simulation-based assessment of mechanical ventilation competencies.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [Fully online virtual bedside teaching course for pharmacy students (Universität München)](virtual-bedside-teaching-online-course-munich.md)

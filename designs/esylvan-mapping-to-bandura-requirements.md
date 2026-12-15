@@ -39,6 +39,13 @@ The paper enumerates how eSylvan instantiated each of Bandura's four requirement
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attention** (capture focus): [Attention](../elements/attention.md). Focuses the learner on the individualized lesson with headsets and digital pencil.
+2. **Retention** (build retention): [Drill & Practice](../elements/drill-practice.md). Builds retention through one-on-one teacher work and repetitive problem sets.
+3. **Reproduction** (reproduce skill): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Has the learner reproduce the skill by showing and explaining work.
+4. **Motivation** (sustain motivation): no wiki element named. Sustains motivation through praise and digital tokens.
+
 ## Related Designs
 
 - [Mapped set of Blackboard tools (Syllabus, Content, Calendar, Self Test, Quiz, Drop Box) each tied to specific student learning activities](blackboard-tool-activity-mapping.md)

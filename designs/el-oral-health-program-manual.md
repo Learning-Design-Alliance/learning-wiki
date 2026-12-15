@@ -39,6 +39,17 @@ A school-based oral health education program in which teachers, trained in a sem
 ### Claims
 - [El Better Hygiene Than Tl At 6 Months](../claims/el-better-hygiene-than-tl-at-6-months.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group projects** (apply): [Application](../elements/application.md). Children work in groups on oral health projects within the preset course.
+2. **Extramural visits** (experience): no wiki element named. Groups make visits to a dentist, vet, pharmacy and supermarket.
+3. **Present outcomes** (perform): no wiki element named. Groups present their project outcomes through theatrical play, posters, songs, crafts and role playing.
+4. **Upload products** (share): no wiki element named. Children upload their project products to the program's web-site.
+5. **Dentist supplement** (supplement): [Demonstration](../elements/demonstration.md). A dentist lecture and demonstration supplements the classroom work.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

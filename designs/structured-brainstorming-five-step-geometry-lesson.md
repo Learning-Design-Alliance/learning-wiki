@@ -42,6 +42,16 @@ A lesson-level sequence in which the teacher begins by "phrasing and framing the
 ### Claims
 - [Brainstorming Outperforms Conventional Geometry Posttest](../claims/brainstorming-outperforms-conventional-geometry-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame the problem** (frames problem): [Problem Presentation](../elements/problem-presentation.md). The teacher opens the session by phrasing and framing the geometry problem.
+2. **Group idea generation** (generate ideas): [Peer Discussion](../elements/peer-discussion.md). Students discuss in small groups, generating ideas freely without criticism.
+3. **Whole-class evaluation** (evaluate ideas): [Class Discussion](../elements/class-discussion.md). The whole class evaluates ideas while the teacher consolidates correct ideas and corrects misconceptions.
+4. **Final solution** (reach solution): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Each group works toward a final solution to the problem.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

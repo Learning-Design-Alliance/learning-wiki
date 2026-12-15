@@ -40,6 +40,16 @@ A light-touch behavioural nudging component of the Take Your Place outreach prog
 ### Claims
 - [Text Nudge Null Effect He Applications Pooled](../claims/text-nudge-null-effect-he-applications-pooled.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive nudges** (nudge): no wiki element named. Receives up to 14 personalised text messages timed to the UCAS application window from late October to mid-January.
+2. **Prepare application steps** (inform): [Procedural Information](../elements/procedural-information.md). Reads message information about preparatory steps such as drafting a personal statement and identifying appropriate degree courses.
+3. **Navigate UCAS** (guide): [Provide guidance](../elements/provide-guidance.md). Follows practical guidance on navigating the UCAS website and meeting deadlines.
+4. **Follow signposts** (signpost): no wiki element named. Follows message signposts to teachers, web pages and videos for further information.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

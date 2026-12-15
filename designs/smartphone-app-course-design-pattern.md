@@ -41,6 +41,16 @@ The course design pattern observed in the article: after installing the apps, st
 ### Claims
 - Smartphone App Method More Problems Solved [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **App setup** (prepare): no wiki element named. Install the course apps on their smartphones before the second session.
+2. **Initial demonstration** (model): [Demonstration](../elements/demonstration.md). Watch the teacher's initial demonstration of the apps via video projection.
+3. **Reproduce examples** (guided practice): [Guided Practice](../elements/guided-practice.md). Reproduce the teacher-projected examples on their own devices.
+4. **Share results** (share): no wiki element named. Share their results freely with one another.
+5. **Rising difficulty** (practice): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Solve problems whose difficulty increases over the semester as the course program specifies.
+6. **Macro design** (build tools): no wiki element named. Learn to design spreadsheet macros, including macros that invoke other macros, using Visual Basic.
+7. **Own equations** (create): no wiki element named. Design their own equations for the problems they consider hardest, such as computing central tendency from a supplied data set with handyCalc and a macro.
+
 ## Related Designs
 - 
 

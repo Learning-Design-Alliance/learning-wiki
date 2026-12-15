@@ -41,6 +41,15 @@ The article grounds its mobile game design in elements of a theoretical model de
 ### Claims
 - [Mobile Game Significant Pre Post Phishing Improvement](../claims/mobile-game-significant-pre-post-phishing-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Threat framing** (motivate): no wiki element named. The game presents phishing threats so learners perceive their severity and susceptibility.
+2. **Teacher-fish tips** (guide): [Provide guidance](../elements/provide-guidance.md). A teacher fish provides tips for identifying phishing URLs.
+3. **Avoidance decision** (practice): [Learning Mechanic](../elements/learning-mechanic.md). Learners judge each URL and use the AVOID button to reject phishing ones.
+
+## Principles Applied
+- [Motivation](../principles/motivation.md)
+
 ## Related Designs
 
 - [TTAT-derived game design framework for avoiding phishing attacks through motivation](ttat-derived-phishing-game-design-framework.md)

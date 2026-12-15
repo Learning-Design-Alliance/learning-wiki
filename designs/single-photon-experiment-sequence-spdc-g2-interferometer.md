@@ -42,6 +42,13 @@ A sequence of three quantum optics experiments, commonly used together in underg
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SPDC entangled-pair detection** (observe entanglement): [Experimentation](../elements/experimentation.md). Students set up detectors to measure pairs of entangled photons created by spontaneous parametric down-conversion.
+2. **g(2) correlation measurement** (distinguish models): no wiki element named. Learners use the entangled pairs as a heralded single-photon source with a beam splitter to measure g(2) and distinguish quantum anti-correlation from classical correlation.
+3. **Single-photon interferometry** (observe interference): [Experimentation](../elements/experimentation.md). Learners send heralded single photons through a Mach-Zehnder interferometer with a piezo-actuated mirror.
+4. **Quantum eraser** (which-path erasure): [Experimentation](../elements/experimentation.md). Learners finish the sequence with a quantum eraser using half-wave plates and a 45-degree polarizer.
+
 ## Related Designs
 - 
 

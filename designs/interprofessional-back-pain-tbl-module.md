@@ -52,6 +52,15 @@ A 2.5-hour interprofessional TBL session on back pain piloted within the Musculo
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): structuring the 2.5-hour module as a TBL unit: prescribed out-of-class preparation, a pre-class individual IRAT, in-class team tests with immediate feedback, and team application through clinical problem-solving in mixed medical–physiotherapy teams with trained facilitators
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Out-of-class preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Complete compulsory pre-class readings and pre-recorded lectures before the session.
+2. **Individual readiness test** (assess readiness): [Individual Response](../elements/individual-response.md). Sit an online 10-MCQ IRAT individually before class.
+3. **Mixed team allocation** (form teams): no wiki element named. Join an established medical team of four to six with two or three physiotherapy students allocated into it.
+4. **Team test** (test together): [Collaborative Learning](../elements/collaborative-learning.md). Answer the test questions together in the mixed medical–physiotherapy team.
+5. **Immediate feedback** (receive feedback): [Immediate Feedback](../elements/immediate-feedback.md). Get immediate feedback on the team's answers right after the team test.
+6. **Clinical problem-solving** (apply): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work through clinical problem-solving activities as an interprofessional team.
+
 ## Related Designs
 - 
 

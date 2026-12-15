@@ -40,6 +40,16 @@ This pattern structures each course topic as a recurring four-phase cycle. The f
 - [Flipped Classroom Greater Secc Gains Adult Health Nursing](../claims/flipped-classroom-greater-secc-gains-adult-health-nursing.md) [+M]
 - [Flipped Classroom High Satisfaction Nursing Students](../claims/flipped-classroom-high-satisfaction-nursing-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students review assigned reading materials on the e-campus platform before class.
+2. **Team-based learning** (apply): [Practice Testing](../elements/practice-testing.md). Students take an individual quiz, then settle answers through group discussion and an appeal process.
+3. **Clinical simulation** (practice): no wiki element named. Learners work through a simulation exercise built on an actual clinical case.
+4. **Post-class assignments** (reflect): no wiki element named. Students complete assignments, reflection reports, and evaluations on the platform.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)

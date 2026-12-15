@@ -42,6 +42,12 @@ ART is a three-step mnemonic strategy for story writing in which students first 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask** (plan content): [Structured Questioning](../elements/structured-questioning.md). Students ask themselves the WWW, W=2, H=2 cue questions to think about their story content.
+2. **Reflect** (illustrate ideas): [Creating Visual Representations](../elements/creating-visual-representations.md). Students illustrate their story ideas with art media such as markers, watercolor paints, or play dough.
+3. **Text** (compose story): no wiki element named. Students use their aesthetic story plan to generate the sentences of their story.
+
 ## Related Designs
 - 
 

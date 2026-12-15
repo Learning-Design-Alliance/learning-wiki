@@ -42,6 +42,12 @@ The workshop comprised "three sequential phases: a brief introductory lecture, u
 ### Claims
 - [Renal Biopsy Simulation Workshop Increased Student Confidence](../claims/renal-biopsy-simulation-workshop-increased-student-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory lecture** (present content): [Direct instruction](../elements/direct-instruction.md). Covers indications, complications, ultrasound principles, sterile technique, and needle handling in a ~5-minute lecture.
+2. **Peer ultrasound practice** (practice): [Practice](../elements/practice.md). Students scan each other with ultrasound, about five minutes per student, under supervision.
+3. **Simulated biopsy practice** (apply skill): [Simulation](../elements/simulation.md). Students practice hands-on simulated biopsy, about five minutes each, supervised by a nephrologist.
+
 ## Related Designs
 - 
 

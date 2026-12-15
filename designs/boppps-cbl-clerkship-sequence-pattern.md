@@ -39,6 +39,20 @@ This pattern operationalizes BOPPPS combined with CBL across a one-week clinical
 ### Claims
 - [Boppps Cbl Higher Pt Test Total Scores](../claims/boppps-cbl-higher-pt-test-total-scores.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running the clerkship as the BOPPPS closed loop: pre-class videos with pre-assessment, case-based participatory learning with the instructor as facilitator, then post-assessment and summary
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class videos** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students preview pre-recorded video lectures before the in-class session.
+2. **Pre-assessment** (assess baseline): [Assess performance](../elements/assess-performance.md). Students take a pre-assessment test before class.
+3. **Case introduction** (present case): [Case-Based Learning](../elements/case-based-learning.md). The instructor develops and introduces a representative clinical case to the students.
+4. **Independent diagnosis** (apply independently): [Individual Response](../elements/individual-response.md). Each student independently works out a diagnosis and treatment plan.
+5. **Student speech** (present plan): no wiki element named. Each student gives a 10-minute speech presenting their diagnosis and treatment plan.
+6. **Facilitated discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Students join a question-driven discussion with the instructor facilitating rather than lecturing.
+7. **Post-assessment** (assess learning): [Summative Assessment](../elements/summative-assessment.md). After class, students take a post-assessment test.
+8. **Summary and extension** (consolidate): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). A summary closes the loop, with critical-thinking questions or homework extending learning beyond the classroom.
+
 ## Related Designs
 
 - [Six-phase BOPPPS-CBL lesson structure for clinical case teaching](boppps-cbl-six-phase-lesson-structure.md)

@@ -41,6 +41,18 @@ In Block 4, students could indicate one of 11 pre-set competencies (including re
 ### Claims
 - [Instructor Philosophies Ntdis Authentic Individualized](../claims/instructor-philosophies-ntdis-authentic-individualized.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening seminar** (Orient): [Provide guidance](../elements/provide-guidance.md). Attend a mandatory seminar explaining the assessment rationale and competencies.
+2. **Choose competencies & weights** (Decide): [Decision-Making](../elements/decision-making.md). Choose one of 11 pre-set competencies for assessment and set each competency's weight toward the final grade.
+3. **Session assessment** (Assess): [Assess performance](../elements/assess-performance.md). Be assessed on the chosen competency at each session.
+4. **Progress tracking** (Track progress): [Progress Tracking](../elements/progress-tracking.md). Monitor completion through the LMS progress bar.
+5. **Individualized feedback** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). Receive dictated individualized feedback and descriptor rankings while numerical grades stay hidden.
+6. **End-of-block grading** (Finalize grades): no wiki element named. See numerical grades only once the block ends.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,16 @@ SLC is a learning approach that "use science literature including reflection jou
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its seven-stage investigation sequence—students formulate their own questions, make predictions, plan and conduct observations, and draw conclusions—as an inquiry cycle in grade-11 physics on direct current electricity
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Questions** (frame questions): [Question Formulation](../elements/question-formulation.md). Students formulate their own questions to open the investigation of direct current electricity.
+2. **Prediction** (predict outcomes): [Prediction](../elements/prediction.md). Students, in assigned group roles, document their predictions before observing.
+3. **Planning** (plan observation): no wiki element named. Students plan the observation they will carry out.
+4. **Observation** (gather data): [Investigate](../elements/investigate.md). Students conduct the planned observation and collect inquiry data.
+5. **Conclusions** (draw conclusions): [Scientific Reasoning](../elements/scientific-reasoning.md). Students draw conclusions from their observations and inquiry data.
+6. **New questions or ideas** (extend inquiry): [Question Formulation](../elements/question-formulation.md). Students raise new questions or ideas that continue the cycle.
+7. **Conclusion journal** (journal conclusions): no wiki element named. Students record their conclusions in a journal that joins the science record of learning artifacts.
+
 ## Related Designs
 - 
 

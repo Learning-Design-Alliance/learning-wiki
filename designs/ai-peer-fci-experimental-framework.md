@@ -40,6 +40,13 @@ A website-based experimental framework in which students complete a 30-question 
 ### Claims
 - [Ai Peer Dialogue Improves Fci Gains](../claims/ai-peer-dialogue-improves-fci-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modified FCI pre-test** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Students complete a 30-question modified FCI pre-test that surfaces their wrong answers across six sub-concepts.
+2. **Explain wrong answers** (articulate): [Justification & Argumentation](../elements/justification-argumentation.md). Students explain their reasoning for the answers they got wrong.
+3. **AI Peer dialogue** (remediate): [Provide Feedback](../elements/provide-feedback.md). Students discuss each wrong answer with an AI Peer prompted to correct the misconception.
+4. **Original FCI post-test** (measure): [Assess performance](../elements/assess-performance.md). Students take the original FCI as post-test to measure conceptual gains.
+
 ## Related Designs
 - 
 

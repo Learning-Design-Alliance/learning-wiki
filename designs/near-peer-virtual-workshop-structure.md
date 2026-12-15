@@ -41,6 +41,13 @@ Each workshop follows a recurring session architecture: review sessions "start w
 ### Claims
 - [Quizzes Reinforce Anatomy Understanding Perceived](../claims/quizzes-reinforce-anatomy-understanding-perceived.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simplified concept explanations** (explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens each review session with simplified explanations of neuro-musculoskeletal or visceral concepts.
+2. **Cadaveric prosection images** (illustrate): [Visual Imagery](../elements/visual-imagery.md). Follows the concept explanations with explanations of cadaveric prosection images.
+3. **Clinical cases** (apply): [Case-Based Learning](../elements/case-based-learning.md). Consolidates the anatomical concepts by working through medical clinical cases.
+4. **Interactive quizzes** (reinforce): [Practice Testing](../elements/practice-testing.md). Reinforces anatomy understanding through interactive quizzes at the end of the session.
+
 ## Related Designs
 - Fmss Anatomy Club Near Peer Program
 

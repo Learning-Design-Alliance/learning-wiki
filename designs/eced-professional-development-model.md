@@ -41,6 +41,13 @@ ECED's professional development combines an initial institute, recurring on-site
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Institute** (launch): [Modeling](../elements/modeling.md). Opens each year with a three-day institute that orients and reflects with teachers, supports pacing, and models strategies and lessons.
+2. **Site visits** (coach): [Coaching](../elements/coaching.md). Brings coaches into classrooms four times a year for workshops, model lessons, strategies, and individual and group coaching.
+3. **Phone check-ins** (sustain): no wiki element named. Keeps support going between visits through regular monthly remote check-ins.
+4. **Second year** (extend): no wiki element named. Repeats the institute, site visits, and check-ins across an optional but recommended second year.
+
 ## Related Designs
 
 - [Learning Lab: educator pipeline and dissemination initiative for newcomer education](oakland-international-learning-lab-educator-pipeline.md)

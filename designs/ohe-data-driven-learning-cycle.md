@@ -45,6 +45,13 @@ The article implements corpus-based lexical instruction as a discovery process i
 - Corpus Instruction Outperforms Conventional Vocabulary [+M]
 - [Experimental-group students reported satisfaction with corpus-based lexical teaching while finding some materials too challenging](../claims/corpus-lexical-teaching-student-satisfaction.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe** (Inspect data): [Data Analysis](../elements/data-analysis.md). Observe instructor-edited language data with target lexical items displayed in KWIC format.
+2. **Hypothesize** (Form hypotheses): [Prediction](../elements/prediction.md). Hypothesize the lexical use based on the observed data.
+3. **Report** (Share hypotheses): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Report their hypothesis to the whole class.
+4. **Find out** (Verify usage): no wiki element named. Find out the correct ways of using the target words.
+
 ## Related Designs
 - 
 

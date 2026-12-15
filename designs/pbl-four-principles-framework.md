@@ -47,6 +47,15 @@ The article describes PBL as a student-centered teaching approach introduced by 
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running radiology teaching as tutor-guided small-group work on organ-system-based clinical scenarios, with students learning through practice on the problems rather than lectures
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clinical scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Engage with organ-system-based clinical scenarios that place imaging in a clinical context.
+2. **Tutor-guided small group** (collaborate): no wiki element named. Work through the scenario together in a small group under a tutor's guidance.
+3. **Practice on problems** (apply): [Practice](../elements/practice.md). Learn radiology through practice on the problems rather than passive lectures.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - Problem Based Learning

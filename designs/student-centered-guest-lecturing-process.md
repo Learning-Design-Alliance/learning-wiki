@@ -47,6 +47,15 @@ The article defines a repeatable lesson-level sequence for guest lecturing in on
 - [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): student groups study the course content and generate the questions that the guest expert then answers in a pure question-and-answer interview, so the speaker session runs as an investigation resolving learner-posed questions
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): the recorded guest interview serves as shared video input: question preparation sets a purpose before viewing, all students watch the recording, and they consolidate it afterward through forum reflection and a term paper on the video series
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team formation** (organize): no wiki element named. Students form and coordinate teams through discussion forums in the course management tool.
+2. **Question generation** (prepare): [Question Formulation](../elements/question-formulation.md). Students study course content and work in groups to determine the questions the guest speaker will answer.
+3. **Guest interview** (investigate): no wiki element named. An on-site representative or instructor interviews the guest speaker in a pure question-and-answer format, remotely if needed, and the interview is recorded and shared.
+4. **Forum reflection** (reflect): [Peer Discussion](../elements/peer-discussion.md). Students revisit the recorded interview and reflect on it in discussion forums.
+5. **Speaker cycle repeats** (repeat): no wiki element named. The question-generation, interview, and reflection process runs again with additional guest speakers when available.
+6. **Term paper** (synthesize): [Generative Processing](../elements/generative-processing.md). Students review the whole video series and write a term paper summarizing lessons learned.
+
 ## Related Designs
 - 
 

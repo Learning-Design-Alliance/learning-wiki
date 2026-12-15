@@ -39,6 +39,15 @@ The article's Table 2 provides a pedagogical description and classification of s
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flip station** (prepare): no wiki element named. Learners work through self-paced learning, multimedia review, or mini-lectures at the flip station.
+2. **Practice station** (apply): [Practice](../elements/practice.md). Learners engage in active learning, inquiry-based activities, and scaffolding at the practice station.
+3. **Independent station** (consolidate): [Independent Study](../elements/independent-study.md). Learners do individual work and reviews on their own at the independent station.
+4. **Teacher support station** (support): [Provide guidance](../elements/provide-guidance.md). Learners get clarification, tutoring, and feedback from the teacher at the teacher support station.
+5. **Feedback station** (refine): [Provide Feedback](../elements/provide-feedback.md). Learners exchange peer and lesson feedback at the feedback station.
+6. **Assessment station** (assess): [Assess performance](../elements/assess-performance.md). Learners complete quizzes, tests, or cumulative knowledge-based activities at the assessment station.
+
 ## Related Designs
 - 
 

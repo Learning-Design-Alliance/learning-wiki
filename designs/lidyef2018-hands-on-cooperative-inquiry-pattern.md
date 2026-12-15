@@ -45,6 +45,15 @@ The program's instructional pattern combines three student-focused techniques: e
 - [Lidyef2018 Ten Student Projects](../claims/lidyef2018-ten-student-projects.md) [+M]
 - [Lidyef2018 Experiment Reports 4 2](../claims/lidyef2018-experiment-reports-4-2.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundation lectures** (orient): [Direct instruction](../elements/direct-instruction.md). Build baseline understanding through basic-level lectures enriched with visualization and daily-life examples.
+2. **Group experiments** (experiment): [Experimentation](../elements/experimentation.md). Run semi-free hands-on experiment setups in groups of five instead of following cookbook procedures.
+3. **Self-chosen projects** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Pursue a self-chosen inquiry project within basic safety and originality guidelines.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - Cooperative Learning
 

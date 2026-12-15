@@ -42,6 +42,15 @@ Across the fifteen control works the topic ordering progresses with the semester
 ### Claims
 - [Weekly Control Works First Year Mechanics Relativity 2005](../claims/weekly-control-works-first-year-mechanics-relativity-2005.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early control works** (assess foundations): [Assess performance](../elements/assess-performance.md). Solve pursuit-trajectory, coordinate-system and curvature problems in the earliest weekly control works.
+2. **Middle control works** (assess relativity): [Assess performance](../elements/assess-performance.md). Work problems on Lorentz transformations, rapidity, and relativistic addition of velocities.
+3. **Later control works** (extend assessment): [Assess performance](../elements/assess-performance.md). Tackle small-oscillation, anharmonic-perturbation and particle-decay kinematics problems in works 11 through 15.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

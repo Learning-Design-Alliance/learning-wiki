@@ -43,6 +43,16 @@ A reusable instructional design for continuing professional education in which a
 ### Claims
 - [Cme Copd 50 Percent Nonoverlap Effect](../claims/cme-copd-50-percent-nonoverlap-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (present content): [Lectures](../elements/lectures.md). Hear short didactic lectures on guideline-based COPD diagnosis, staging, and management.
+2. **Audience response** (check understanding): [Formative Assessment](../elements/formative-assessment.md). Answer audience-response questions that punctuate the lectures.
+3. **Case-based learning** (apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Work through the clinical cases around which the program's active formats are layered.
+4. **Hands-on demonstration** (model skills): [Demonstration](../elements/demonstration.md). Take part in hands-on demonstrations as one of the program's formats.
+5. **Discussion groups** (analyze together): [Class Discussion](../elements/class-discussion.md). Discuss the cases and management strategies in small discussion groups.
+6. **Role playing** (practice interactions): [Role-Playing](../elements/role-playing.md). Rehearse patient encounters and adherence strategies through role playing.
+7. **Case-vignette assessment** (measure mastery): [Assess performance](../elements/assess-performance.md). Complete case-vignette surveys immediately after the program.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ This curriculum pattern organizes a single 2- to 3-hour session into a sequence:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prework** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Learners complete prework assignments before the session.
+2. **Site-selection debate** (debate): [Justification & Argumentation](../elements/justification-argumentation.md). Learners lead a debate to select the procedure site.
+3. **Steps competition** (retrieve): [Retrieval Practice](../elements/retrieval-practice.md). Teams compete to list the steps of the procedure.
+4. **Deliberate-practice stations** (practice): [Part-task practice](../elements/part-task-practice.md). Learners rotate through four hands-on stations practicing separate components of the procedure.
+5. **Integrated task-trainer performance** (perform): [Whole-task performance](../elements/whole-task-performance.md). Learners perform the full procedure on a task trainer.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - [Sim Us Guided Pediatric Cvc Training Program](sim-us-guided-pediatric-cvc-training-program.md)
 

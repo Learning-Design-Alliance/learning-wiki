@@ -41,6 +41,13 @@ The study used two scripted emergency scenarios on a high-fidelity computer-base
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the simulated ER** (immerse): [Simulation](../elements/simulation.md). Step into a mock emergency room equipped with real medications and equipment.
+2. **Role-play the emergency team** (perform): [Role-Playing](../elements/role-playing.md). Act as the treating team managing emergency clinical deterioration under acute stress.
+3. **Respond to scripted deterioration** (decide): [Scenario-Based Learning](../elements/scenario-based-learning.md). Interpret remotely controlled vital signs and make management decisions as the case unfolds.
+4. **Time-capped close** (conclude): no wiki element named. Finish the case at the fixed thirty-minute mark regardless of clinical management.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,15 @@ The article names and describes a learning framework in which quantitative criti
 - [Comparison Cycles Model Critique](../claims/comparison-cycles-model-critique.md) [+M]
 - [Comparison Cycles Reflection Sophistication](../claims/comparison-cycles-reflection-sophistication.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquire data** (Collect): no wiki element named. Acquire new data in a setting that relates data to scientific models.
+2. **Compare data to models** (Compare): [Data Analysis](../elements/data-analysis.md). Compare new data to existing data and/or models using analysis tools such as weighted χ2.
+3. **Decide how to act** (Decide): [Decision-Making](../elements/decision-making.md). Decide how to act on the comparison using a simplified expert decision tree.
+4. **Act on the comparison** (Act): no wiki element named. Improve the data or adjust or evaluate the model.
+5. **Reflect** (Reflect): [Reflection](../elements/reflection.md). Reflect on the comparison and the action taken.
+6. **Repeat the cycle** (Iterate): [Iterative Learning](../elements/iterative-learning.md). Practice the cycle deliberately with targeted feedback across repeated comparisons and decisions.
+
 ## Related Designs
 - 
 

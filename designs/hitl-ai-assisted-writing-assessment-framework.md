@@ -40,6 +40,14 @@ A decision-oriented operational framework integrating LLM-based scoring of the W
 - [Ai Scoring Systematic Under Grading Bias Pass Fail](../claims/ai-scoring-systematic-under-grading-bias-pass-fail.md) [+M]
 - [Hitl Workflow Reduces Human Scoring Workload 50 Percent](../claims/hitl-workflow-reduces-human-scoring-workload-50-percent.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calibration** (validate): no wiki element named. Runs a 50–100-text calibration to validate the AI model and adapt prompts to the current test topic.
+2. **Automated scoring** (score): [Assess performance](../elements/assess-performance.md). Scores all Writing responses automatically with the LLM model.
+3. **Cut-score assignment** (assign proficiency): no wiki element named. Applies IRT and Bookmark cut scores to assign proficiency levels before routing decisions.
+4. **Human review** (oversight): no wiki element named. Has humans review candidates whose pass/fail outcome depends on the Writing section.
+5. **Recalibration** (recalibrate): no wiki element named. Recalibrates cut scores after the human review.
+
 ## Related Designs
 
 - [Report Assessment & Feedback (RAF) procedure with human-in-the-loop approval of all feedback reports](raf-procedure-human-in-the-loop.md)

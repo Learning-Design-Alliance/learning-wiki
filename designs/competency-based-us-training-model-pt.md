@@ -41,6 +41,11 @@ The article proposes a competency-based education model for training physical th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fundamental competencies** (Establish foundation): [Mastery Progression](../elements/mastery-progression.md). Demonstrate the competencies common to all ultrasound use before advancing.
+2. **Application-specific competencies** (Specialize): [Competency-Based Learning](../elements/competency-based-learning.md). Achieve the competencies for a specific ultrasound application such as RUSI, diagnostic, interventional or research US.
+
 ## Related Designs
 - 
 

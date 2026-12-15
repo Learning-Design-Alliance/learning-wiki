@@ -46,6 +46,12 @@ The intervention comprised two complementary components: an outreach component a
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): structuring the 15-week program so dental students meet authentic community needs (oral health promotion at preschools and an elderly care center) through service paired with curricular integration and structured reflection to build social responsibility, empathy, and understanding of community health needs
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Outreach service** (Serve community): [Application](../elements/application.md). Deliver oral health promotion and preventive education at external organizations like preschools and an elderly care center.
+2. **Clinical component** (Treat patients): [Whole-task performance](../elements/whole-task-performance.md). Provide examination and treatment at the university matched to each population served.
+3. **Structured reflection** (Integrate learning): [Integration](../elements/integration.md). Reflect on service experiences with curricular integration to build social responsibility, empathy, and understanding of community health needs.
+
 ## Related Designs
 - 
 

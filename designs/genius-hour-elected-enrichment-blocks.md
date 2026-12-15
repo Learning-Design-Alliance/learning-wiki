@@ -43,6 +43,12 @@ Genius Hour is Los Padillas's extended-day enrichment structure in which "Studen
 ### Claims
 - [Los Padillas Student Belonging Above District](../claims/los-padillas-student-belonging-above-district.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose an activity** (select focus): [Decision-Making](../elements/decision-making.md). Students pick one extracurricular activity, from coding and robotics to knitting and mariachi, to pursue for the cycle.
+2. **Daily Genius Hour block** (sustained practice): no wiki element named. Students work on their chosen activity every day across the six-week cycle in small classes with individualized attention and academic skills woven in informally.
+3. **Genius Hour Showcase** (share products): no wiki element named. The cycle closes with a showcase where students' produced work is observed by parents and caregivers as family engagement.
+
 ## Related Designs
 
 - [Los Padillas Wildlife Sanctuary (5-acre experiential education facility)](los-padillas-wildlife-sanctuary.md)

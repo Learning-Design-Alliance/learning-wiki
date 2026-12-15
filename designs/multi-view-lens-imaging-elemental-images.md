@@ -42,6 +42,14 @@ The article proposes reinterpreting Kepler's point-to-point account of lens imag
 - Elemental Images Sharp Only Where They Coincide [+M]
 - Elemental Images Grow And Overlap As Screen Recedes [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Holistic starting point** (activate): no wiki element named. Begin from the students' camera-obscura-style holistic preconceptions that the account is built to match.
+2. **Pinhole array** (reveal): [Concrete Modeling](../elements/concrete-modeling.md). Cover the lens with a pinhole array so each point on the lens shows a whole image.
+3. **Screen recedes** (explore): [Experimentation](../elements/experimentation.md). Vary the translucent screen's distance and watch the elemental images grow and overlap.
+4. **Coincidence sharpness** (observe): no wiki element named. See that the composite screen image is sharp only where the elemental images coincide.
+5. **Multi-view account** (reinterpret): no wiki element named. Reinterpret Kepler's point-to-point imaging as a superposition of elemental images from different viewpoints.
+
 ## Related Designs
 - 
 

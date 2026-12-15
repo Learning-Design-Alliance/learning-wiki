@@ -41,6 +41,13 @@ An instructional resource for undergraduate and graduate electrostatics that tea
 ### Claims
 - [Image Method Energy Naive Student Mistake](../claims/image-method-energy-naive-student-mistake.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Charge-wall case** (anchor): no wiki element named. Starts from the familiar charge-wall case to introduce the energy-computation pitfall.
+2. **Wedge symmetry treatment** (extend): no wiki element named. Adds a symmetry treatment of wedges to the example progression.
+3. **Charge-sphere case** (explicit work): [Worked Examples](../elements/worked-examples.md). Works the less symmetric charge-sphere case explicitly.
+4. **General theorems** (generalize): no wiki element named. Proves general theorems covering arbitrary conductors and multiple source charges.
+
 ## Related Designs
 - 
 

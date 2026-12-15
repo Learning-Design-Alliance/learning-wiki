@@ -42,6 +42,13 @@ The article describes self-developed 3D and 4D VR educational materials containi
 - [Vr Blended Training Increased Nurse Familiarity Treatment Knowledge](../claims/vr-blended-training-increased-nurse-familiarity-treatment-knowledge.md) [+M]
 - [Nurses Positive Responses Vr Materials 85 92 Percent](../claims/nurses-positive-responses-vr-materials-85-92-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study VR materials** (present content): [Direct instruction](../elements/direct-instruction.md). Study the self-developed 3D and 4D VR materials' detailed oral cancer treatment information, accessed by QR code on a headset or smartphone display.
+2. **VR game choices** (practice decisions): [Simulation](../elements/simulation.md). Interact with the VR game by making treatment and care choices.
+3. **Choice feedback** (give feedback): [Immediate Feedback](../elements/immediate-feedback.md). Learn from the VR app whether each choice made in the game was correct.
+4. **Bedside assignment** (apply learning): [Application of Knowledge](../elements/application-of-knowledge.md). Apply the VR training in bedside pre-treatment patient education with real patients.
+
 ## Related Designs
 
 - [Blended training model combining VR simulation, thinking-path tracking map method, and bedside assignments](vr-thinking-path-bedside-assignment-blended-model.md)

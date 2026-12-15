@@ -39,6 +39,12 @@ A six-week course of mentoring and workshops for Year 5 pupils, delivered in sch
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mindset workshops** (teach): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). PSA-led mentoring and weekly two-hour workshops teach pupils about the malleable nature of intelligence to develop a growth mindset.
+2. **Hands-on strategy work** (practice): no wiki element named. Pupils work hands-on on maths and literacy tasks showing how not giving up and exploring different strategies helps find solutions.
+3. **Follow-on sessions and visits** (extend): no wiki element named. Continue for four further weeks with sessions and visits delivered by the Education Business Partnership and Pompey Study Centre.
+
 ## Related Designs
 - 
 

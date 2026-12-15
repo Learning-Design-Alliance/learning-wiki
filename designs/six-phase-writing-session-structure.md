@@ -42,6 +42,15 @@ The session design of the intervention organizes the first 14 sessions into a re
 ### Claims
 - [Game Based Writing Intervention Outperformed Waiting Control](../claims/game-based-writing-intervention-outperformed-waiting-control.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided reading** (supported reading): [Guided Practice](../elements/guided-practice.md). Open the session with guided reading of narrative texts.
+2. **Isolated word reading** (isolated practice): [Part-task practice](../elements/part-task-practice.md). Read 22 preselected isolated words.
+3. **Graphoneme tracing** (kinesthetic tracing): [Drill & Practice](../elements/drill-practice.md). Trace 5 graphonemes to link letters and sounds.
+4. **Literacy games** (game practice): [Learning Mechanic](../elements/learning-mechanic.md). Play cloze, meta-phonological, prosodic, morphological, and spelling games.
+5. **Dictation** (spelling recall): [Practice Testing](../elements/practice-testing.md). Write the preselected words from Phase 1 to dictation.
+6. **Orthographic rule review** (rule review): no wiki element named. Review orthographic rules with the trainer.
+
 ## Related Designs
 - 
 

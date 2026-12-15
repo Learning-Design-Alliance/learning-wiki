@@ -39,6 +39,17 @@ A cognitive strategy the authors name and define for performing difficult polyrh
 ### Claims
 - [Synthesis Strategy Improves Polyrhythmic Tapping](../claims/synthesis-strategy-improves-polyrhythmic-tapping.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calculate least common denominator** (Compute): [Cognitive Strategies](../elements/cognitive-strategies.md). Calculates the least common denominator for the polyrhythm's unequal durations.
+2. **Determine the units** (Analyze): [Cognitive Strategies](../elements/cognitive-strategies.md). Determines the units of the rhythmic structure.
+3. **Match units to notations** (Represent): [Cognitive Strategies](../elements/cognitive-strategies.md). Matches the determined units with suitable notations.
+4. **Classify note forms** (Organize): [Cognitive Strategies](../elements/cognitive-strategies.md). Classifies the note forms produced by the matching.
+5. **Arrange units to the beat** (Organize): [Cognitive Strategies](../elements/cognitive-strategies.md). Arranges the grouped units according to the meter's main beat.
+6. **Relate old and new structure** (Compare): [Cognitive Strategies](../elements/cognitive-strategies.md). Identifies the relationship between the original and new structure.
+7. **Mental pre-rhythmic synthesizing** (Rehearse): [Cognitive Strategies](../elements/cognitive-strategies.md). Synthesizes the rhythm in the mind beforehand, counting it mentally during performance.
+8. **Apply the rhythm** (Perform): [Practice](../elements/practice.md). Applies the rhythm using the integrated hierarchical approach.
+
 ## Related Designs
 - 
 

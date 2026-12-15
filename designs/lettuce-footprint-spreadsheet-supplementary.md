@@ -39,6 +39,13 @@ The article releases a spreadsheet with the lettuce carbon footprint computation
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scope discussion** (frame): [Class Discussion](../elements/class-discussion.md). The class defines the footprint scope and identifies the data needed.
+2. **Build the footprint** (compute): [Data Analysis](../elements/data-analysis.md). Learners build a multi-process life cycle carbon footprint in a spreadsheet.
+3. **Check against the release** (verify): [Worked Examples](../elements/worked-examples.md). The class checks its computation against the released spreadsheet's commented, source-cited breakdown.
+4. **Reuse as reference** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Learners reuse the spreadsheet as a reference for future footprints.
+
 ## Related Designs
 - 
 

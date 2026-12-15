@@ -43,6 +43,17 @@ The article proposes an ITS architecture that treats assessment not as an endpoi
 - [Its Prepost Gains All Seven Bars Dimensions](../claims/its-prepost-gains-all-seven-bars-dimensions.md) [+M]
 - [Practice Frequency Predicts Posttest Performance](../claims/practice-frequency-predicts-posttest-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practice upload** (Perform and submit): [Submission](../elements/submission.md). Learner records an on-camera oral presentation and uploads it asynchronously for analysis.
+2. **Multimodal scoring** (Assess performance): [Assess performance](../elements/assess-performance.md). The performance layer scores the upload with an Overall Rating and six BARS dimension scores.
+3. **Expressive diagnosis** (Interpret signals): no wiki element named. The diagnosis layer interprets audience-facing cues from the learner's records as behavioral signals.
+4. **Conversational coaching** (Explain and guide): [Provide guidance](../elements/provide-guidance.md). The Conversational AI Tutor answers the learner's questions grounded in their own retrieved analytic evidence.
+5. **Behavioral adjustment** (Act on insight): no wiki element named. The learner uses the interpretation to adjust their presentation behavior in the next practice cycle.
+
+## Principles Applied
+- [Feedback Loops](../principles/feedback-loops.md)
+
 ## Related Designs
 
 - [cc-self-train adaptive learning system: a three-layer hook-based engagement observation and scaffolding adjustment mechanism](cc-self-train-adaptive-learning-system.md)

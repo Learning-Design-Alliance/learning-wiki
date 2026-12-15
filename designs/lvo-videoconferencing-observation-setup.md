@@ -43,6 +43,11 @@ A low-cost, easy-to-operate videoconferencing installation enabling remote, unob
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live remote observation** (observe): [Observation](../elements/observation.md). Watch preschool children's developmental behaviors unobtrusively via the live videoconference feed projected on a large screen.
+2. **Recorded make-up viewing** (review): [Observation](../elements/observation.md). View recorded sessions to make up missed observations, with segments accumulating into a reusable video library.
+
 ## Related Designs
 - Instructor Facilitated Collective Lvo
 

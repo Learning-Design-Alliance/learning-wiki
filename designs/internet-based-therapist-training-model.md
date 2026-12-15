@@ -42,6 +42,14 @@ The article proposes that clinically-rich training websites — carrying detaile
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): The website-based training sequence runs the pattern's phases in its setting: online didactic treatment information for Learn, a library of complete acted treatments with commentaries for See, formative knowledge tests and ongoing feedback for Practice/Prove, web-centred supervision referring repeatedly to the website for supervised real-world Do, and refresher courses for Maintain
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (build knowledge): [Direct instruction](../elements/direct-instruction.md). Works through the website's online didactic treatment information.
+2. **See** (model performance): [Demonstration](../elements/demonstration.md). Studies complete acted treatments with commentaries from the website's library.
+3. **Practice/Prove** (formative assessment): [Formative Assessment](../elements/formative-assessment.md). Takes formative knowledge tests and receives ongoing feedback, earning certificates.
+4. **Do** (supervise practice): [Coaching](../elements/coaching.md). Treats real cases under web-centred supervision that refers repeatedly to the website.
+5. **Maintain** (refresh skill): no wiki element named. Returns for refresher courses to keep the treatment skill current.
+
 ## Related Designs
 - 
 

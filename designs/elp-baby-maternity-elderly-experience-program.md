@@ -42,6 +42,17 @@ A semester-long experiential learning program for freshmen nursing students comp
 - [Elp Increased Self Reflection Nursing Freshmen](../claims/elp-increased-self-reflection-nursing-freshmen.md) [+M]
 - [Elp Increased Critical Thinking Disposition Nursing Freshmen](../claims/elp-increased-critical-thinking-disposition-nursing-freshmen.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intelligent baby care** (embodied experience): [Simulation](../elements/simulation.md). Students home-care a real intelligent baby for two days, responding to its chip-sensor feeding and diapering cues.
+2. **Maternity experience** (embodied simulation): [Simulation](../elements/simulation.md). Students wear a pregnancy dress for 4 h that simulates fetal limb pressure and 25–30 pounds of weight gain.
+3. **Elderly experience** (embodied simulation): [Simulation](../elements/simulation.md). Students wear assistive appliances for 4 h simulating visual impairment, restricted movement, and joint stiffness.
+4. **Journal writing** (reflection): [Reflection](../elements/reflection.md). Students write journals about their ELP experiences.
+5. **Group discussion** (consolidation): [Integration](../elements/integration.md). Students share their experiences in group discussion to consolidate them.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

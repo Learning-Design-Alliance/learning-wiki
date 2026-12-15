@@ -44,6 +44,17 @@ The Mindfulness + Reflection intervention is a 6-week pull-out curriculum of 30 
 - [A 12-week mindfulness-based Kindness Curriculum produced greater gains in teacher-rated social competence than a wait-list control in preschool children](../claims/kc-greater-gains-teacher-rated-social-competence.md) [+W]
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](../claims/mindfulness-sel-reduces-preschool-mental-health-difficulties.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mindfulness practice** (Calm and focus): no wiki element named. Children do a brief mindfulness and relaxation practice with small props to settle attention and reduce stress.
+2. **Small-group EF games** (Practice skills): [Small-Group Instruction](../elements/small-group-instruction.md). Children play EF-challenging games together in a pull-out group of 8–12.
+3. **Escalating challenge** (Raise difficulty): no wiki element named. Children progress through increasing levels of executive-function challenge within each game.
+4. **Reflection protocol** (Notice and discuss): [Reflection Activities](../elements/reflection-activities.md). Children notice and discuss their thoughts, emotions, and behavioral tendencies after the practices and games.
+
+## Principles Applied
+- [Mindfulness Activities](../principles/mindfulness-activities.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Teacher-delivered mindfulness-based SEL program combining adapted Kindness Curriculum, body-oriented activities, and emotion circles](pwb-adapted-kc-yoga-emotion-circle-program.md)

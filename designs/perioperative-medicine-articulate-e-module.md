@@ -48,6 +48,16 @@ An interactive, approximately 1-hour e-module created on the Articulate Storylin
 - [Perioperative E Module Improves Knowledge](../claims/perioperative-e-module-improves-knowledge.md) [+M]
 - [Perioperative E Module Improves Confidence](../claims/perioperative-e-module-improves-confidence.md) [+M]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): Delivering the module's content as brief audiovisual didactic segments punctuated by embedded interactive prompts (drag-and-drop risk categorization, case-based decision questions) with immediate feedback from frequent self-assessment quizzes, and a case vignette revisited as a follow-up application task
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Audiovisual didactics** (instruct): no wiki element named. Watch brief audiovisual didactics presenting the perioperative medicine content.
+2. **Embedded interactive elements** (apply): [Decision-Making](../elements/decision-making.md). Work embedded activities such as drag-and-drop surgical risk categorization and case-based clinical decision prompts.
+3. **Self-assessment quizzes** (assess): [Self-Assessment](../elements/self-assessment.md). Take frequent self-assessment quizzes on the content and receive immediate feedback on answers.
+4. **Case vignette** (contextualize): [Case-Based Learning](../elements/case-based-learning.md). Revisit a single case vignette at multiple points to place the objectives in clinical context.
+
 ## Related Designs
 - 
 

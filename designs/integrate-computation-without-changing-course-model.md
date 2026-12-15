@@ -39,6 +39,12 @@ The article presents a model for computational instruction that non-specialist f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flipped computational materials** (prepare): no wiki element named. Receives computational instruction through adaptable materials outside lecture time.
+2. **Computational modeling** (practice): no wiki element named. Builds fluency by mapping physical situations to computational tasks and numerically solving differential equations.
+3. **Open-ended assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrates how they use computation in an open-ended format.
+
 ## Related Designs
 - 
 

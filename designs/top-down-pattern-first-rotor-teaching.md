@@ -42,6 +42,13 @@ The article contrasts a "bottom-up approach" of deriving eigenvalues and selecti
 ### Claims
 - Pattern Location Leads To Quantum Number Assignment [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pattern location** (identify patterns): [Data Analysis](../elements/data-analysis.md). Students first locate common spectral patterns using the catalogue in Table 1 and Figures 3–8.
+2. **Puzzle solving** (assign quantum numbers): no wiki element named. Puzzle-solving skills are invoked to identify spectral patterns and assign quantum numbers before theory is met.
+3. **Meet the theory** (present theory): no wiki element named. After patterns are located, students meet the underlying asymmetric rigid rotor theory.
+4. **Determine constants** (apply to spectra): no wiki element named. Students use the patterns to determine approximate rotational constants of molecules.
+
 ## Related Designs
 - 
 

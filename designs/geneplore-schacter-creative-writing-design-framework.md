@@ -41,6 +41,14 @@ The article grounds its creative writing unit in Finke et al.'s dual-process Gen
 ### Claims
 - [Cwi Transfer To Argumentative Quality Moderated By Csc](../claims/cwi-transfer-to-argumentative-quality-moderated-by-csc.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fictionworld generation** (generate): [Generative Processing](../elements/generative-processing.md). Learners generate story material in the generative fictionworld mode of the dual-process cycle.
+2. **Writingrealm exploration** (explore): no wiki element named. Learners explore and refine the generated material in the explorative writingrealm, alternating back and forth.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 
 - [Fink's Integrated Course Design framework for aligning learning goals, teaching activities, and feedback and assessment](fink-integrated-course-design-framework.md)

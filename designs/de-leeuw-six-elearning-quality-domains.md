@@ -43,6 +43,15 @@ A six-domain framework of e-learning quality for postgraduate health professiona
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (Prepare): [Audience Analysis](../elements/audience-analysis.md). Identifies the needs of the target audience before the modules are built.
+2. **Design** (Structure): [Learning Objectives](../elements/learning-objectives.md). Structures the eTRIO modules so each section carries explicit learning objectives.
+3. **Communication** (Connect): no wiki element named. Builds communication into the modules as one of the quality domains.
+4. **Content** (Deliver): no wiki element named. Lets learners move through the web-based modules with their progress saved.
+5. **Assessment** (Assess): no wiki element named. Measures learners' progress against the section objectives as a quality domain.
+6. **Maintenance** (Sustain): no wiki element named. Keeps the modules usable long-term by updating information and links.
+
 ## Related Designs
 - 
 

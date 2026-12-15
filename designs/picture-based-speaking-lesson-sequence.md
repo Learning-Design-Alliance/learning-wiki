@@ -40,6 +40,12 @@ The article describes a recurring lesson structure in which each session had "th
 ### Claims
 - [Pictorial Aids Improve Efl Speaking Proficiency](../claims/pictorial-aids-improve-efl-speaking-proficiency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-activity** (activate): no wiki element named. Warm-up questions activate learners' prior knowledge for the lesson topic.
+2. **Main activity** (practice): [In-Class Activities](../elements/in-class-activities.md). Learners work through picture sequences with comprehension checks, brainstorming and prediction.
+3. **Post-activity** (interact): [Peer Interaction](../elements/peer-interaction.md). Learners carry out pair and group speaking tasks such as dialogues, discussions and role plays from Top Notch 2.
+
 ## Related Designs
 - 
 

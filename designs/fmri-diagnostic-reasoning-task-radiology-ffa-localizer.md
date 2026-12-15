@@ -40,6 +40,11 @@ A task and scanning protocol built for the scanner: "66 radiographs were extract
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **FFA localization** (localize): no wiki element named. Identify each learner's right-FFA ROI with alternating face and object image blocks before the diagnostic task.
+2. **Diagnostic-reasoning runs** (assess): [Assess performance](../elements/assess-performance.md). Present each abnormal radiograph for 2s or 10s (short runs first), then a scrambled mask, and record a yes/no diagnostic judgment by button box.
+
 ## Related Designs
 - 
 

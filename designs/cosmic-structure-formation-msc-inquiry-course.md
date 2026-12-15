@@ -40,6 +40,13 @@ A series of university MSc courses of about 40 hours taught at ETH Zurich from 2
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Generate and refine questions** (launch inquiry): [Question Formulation](../elements/question-formulation.md). Learners generate and refine their own questions to guide the dialogic research experience.
+2. **Make and test assumptions** (test ideas): [Experimentation](../elements/experimentation.md). Learners make assumptions and test them as part of mirroring authentic research.
+3. **Develop a research path** (pursue inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners develop their own research path through the course's open-ended investigation.
+4. **Share and justify with peers** (communicate results): [Justification & Argumentation](../elements/justification-argumentation.md). Learners share, explain and justify their ideas and results with peers.
+
 ## Related Designs
 - 
 

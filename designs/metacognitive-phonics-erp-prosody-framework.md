@@ -42,6 +42,15 @@ The article's explanatory framework holds that older L2 learners can overcome Cr
 ### Claims
 - Phonics Prosody Course Improves L2 Orthography [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pattern instruction** (instruct): no wiki element named. Teach phonics patterns through meta-cognitive reasoning rather than memorised sight words.
+2. **Prosodic reinforcement** (reinforce): [Drill & Practice](../elements/drill-practice.md). Work through rhyme, song and dictation exercises that reinforce the phonic patterns and create ERP events.
+3. **Lexis transfer** (apply): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Use the learned patterns to recognise or invent new lexis intuitively.
+
+## Principles Applied
+- [Teach the conceptual underpinnings of L2 forms rather than only their structural aspects or formulaic units](../principles/teach-conceptual-underpinnings-of-l2-forms.md)
+
 ## Related Designs
 - 
 

@@ -140,6 +140,20 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three-phase instructional workflow with iFlytek Spark in property law sessions](../designs/three-phase-genai-workflow-property-law.md)
 - [Two-hour classroom AI literacy workshop combining LLM concepts with agency-preserving regulation practice](../designs/two-hour-ai-literacy-regulation-workshop.md)
 - [Writing Lab six-lesson lesson-series pattern alternating divergent and convergent thinking with a fixed compare-contrast, generate, select, apply, evaluate activity cycle](../designs/writing-lab-alternating-divergent-convergent-lesson-pattern.md)
+- [Custom-built web application integrating an AI chatbot into a three-part diagnostic reasoning case](../designs/ai-integrated-diagnostic-reasoning-web-application.md)
+- [Concept-mapping lesson sequence with individual maps, display, and reference-map comparison](../designs/cm-lesson-sequence-display-and-reference-maps.md)
+- [Compound Line Graph lesson (Jiangsu Education Edition, Grade 5) integrating AI prediction comparison into mathematics instruction](../designs/compound-line-graph-ai-integration-lesson.md)
+- [Guided group reflection using the Mamede and Schmidt deliberate reflection framework](../designs/ggr-deliberate-reflection-framework.md)
+- [Klamen et al.'s online video-based critical clinical competency curriculum for deliberate clinical reasoning practice](../designs/klamen-online-clinical-reasoning-ccc-curriculum.md)
+- [AI-integrated analogy-generation survey activity on the Morse potential curve](../designs/morse-potential-ai-analogy-survey-activity.md)
+- [Classroom-oriented multi-metric HOM instructional module for upper-division quantum optics](../designs/multi-metric-hom-instructional-module.md)
+- [Pair-based, discovery-oriented LLM analysis activity following an eight-week disciplinary module](../designs/pair-based-discovery-llm-analysis-activity.md)
+- [The P-A.I.R. framework: a four-step structured AI-use cycle of identify, explain, replicate, and reflect](../designs/pair-framework-identify-explain-replicate-reflect.md)
+- [Reasoning-Centered Product Loop: Orient, Visualize, Repair, Retrieve, Verify](../designs/reasoning-centered-product-loop.md)
+- [Five-function personalized example feedback pattern: on-demand analysis, similar better example, colored highlighting, dismissible suggestions, reflection space](../designs/relex-five-design-functionalities.md)
+- [Three instructional supports for scaffolding preservice teachers' revision of mathematical explanations](../designs/three-instructional-supports-pst-explanation-revision.md)
+- [Three-week module structure distributing simulation, experiment, and comparison work across days](../designs/three-week-simulation-experiment-module-structure.md)
+- [Strategic friction via required written justification as a cognitive forcing function for critical AI uptake](../designs/written-justification-cognitive-forcing-function.md)
 
 ## Key Sources
 - Ates, H. (2026). Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00614-9

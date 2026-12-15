@@ -38,6 +38,14 @@ The article conceptualizes "principled resistance" as "deliberate, theory-ground
 ### Claims
 - [Dual Evaluation Convergence Coherence Temporal](../claims/dual-evaluation-convergence-coherence-temporal.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (prepare): [Provide guidance](../elements/provide-guidance.md). Get briefed on the CTML principles the system enforces.
+2. **AI draft** (produce): no wiki element named. Work from AI-generated instructional video content.
+3. **Algorithmic gate** (verify): no wiki element named. Pass the draft through the automated layer that checks structural integrity and raises flags.
+4. **Human review** (evaluate): [Review](../elements/review.md). Review the draft for nuanced pedagogical mismatches before finalizing.
+5. **Principled resistance** (respond): no wiki element named. Reject, manually revise, or override the AI output where it fails pedagogical standards.
+
 ## Related Designs
 - 
 

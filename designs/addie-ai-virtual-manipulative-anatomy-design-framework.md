@@ -41,6 +41,9 @@ The article's design framework adopts the ADDIE (Analysis, Design, Development, 
 - [Chatgpt Virtual Manipulatives Higher Anatomy Achievement](../claims/chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) [+M]
 - [Chatgpt Virtual Manipulatives Cognitive Load No Group Difference](../claims/chatgpt-virtual-manipulatives-cognitive-load-no-group-difference.md) [~M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): applying multimedia design principles to pair anatomical explanations with interactive 3D visuals and manage cognitive load, with AI-personalized feedback pacing interaction to the learner's capacity
+
 ## Related Designs
 - 
 

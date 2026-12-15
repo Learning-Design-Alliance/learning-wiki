@@ -47,6 +47,14 @@ A text-based chatbot with non-generative AI capability that sent 2-3 scheduled, 
 ## Patterns Used
 - [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): supporting learners in large asynchronous online courses through proactive, progress-customized outreach (scheduled messages triggered by gradebook signals) and on-demand help, with automated bot outreach dividing the work with a human TA who takes over unmatched queries and maintains the knowledge base
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scheduled outreach** (Nudge & inform): [Provide Feedback](../elements/provide-feedback.md). Receives 2-3 scheduled, customized texts per week with reminders and feedback on individual progress.
+2. **Text in a question** (Ask & get answered): no wiki element named. Texts the bot and gets an answer drawn from the pre-programmed knowledge base.
+3. **TA takeover** (Escalate & resolve): no wiki element named. Gets a manual response from the course TA when the bot's match is a low-probability one.
+4. **Request practice quiz** (Practice before exams): [Quizzes](../elements/quizzes.md). Texts #quizme to request multiple-choice practice quizzes before exams.
+5. **Connect to supports** (Link to help): no wiki element named. Is pointed to academic supports such as tutoring through the bot's outreach.
+
 ## Related Designs
 
 - [Custom-built online waves module with simulations integrated with a chatbot](waves-module-simulations-integrated-chatbot.md)

@@ -42,6 +42,13 @@ The article enumerates the abilities its exercise set was meant to form: describ
 ### Claims
 - [Supplementary Exercises Improve Organized Efl Writing](../claims/supplementary-exercises-improve-organized-efl-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Chronological description** (describe): [Practice](../elements/practice.md). Works a supplementary exercise targeting describing events successively in chronological order.
+2. **Main-fact selection** (select): [Practice](../elements/practice.md). Works a supplementary exercise targeting choosing main facts while describing things, characters and places.
+3. **Causal relations** (relate): [Practice](../elements/practice.md). Works a supplementary exercise targeting establishing causal relations in acts and events.
+4. **Conclusions and summaries** (conclude): no wiki element named. Works a supplementary exercise targeting forming conclusions and summaries.
+
 ## Related Designs
 - 
 

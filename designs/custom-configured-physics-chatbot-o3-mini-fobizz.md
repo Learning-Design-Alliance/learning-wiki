@@ -41,6 +41,16 @@ The study's chatbot condition used OpenAI's o3-mini model accessed via the Fobiz
 - [Chatbot Affective Gains Over Textbook Physics](../claims/chatbot-affective-gains-over-textbook-physics.md) [+M]
 - [Chatbot Tiered Support Reduce Cognitive Load Vs Textbook Physics](../claims/chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): Running a conversational AI tutor whose pedagogical policy—shaped through iterative prompt refinement—guides ninth-grade physics students toward independent problem solving by assessing their understanding, asking guiding reflective questions instead of giving direct corrections, and building on what students got right
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assess understanding** (diagnose): [Assess performance](../elements/assess-performance.md). The chatbot accurately assesses the student's current understanding of the physics problem.
+2. **Guide with reflective questions** (guide): [Structured Questioning](../elements/structured-questioning.md). The chatbot poses guiding reflective questions rather than directly correcting the student.
+3. **Build on what's right** (feedback): [Provide Feedback](../elements/provide-feedback.md). The chatbot affirms correct reasoning before prompting reconsideration of flawed parts.
+4. **Toward independent problem solving** (fade support): no wiki element named. The tutor guides students toward independent problem solving and conceptual understanding.
+
 ## Related Designs
 - 
 

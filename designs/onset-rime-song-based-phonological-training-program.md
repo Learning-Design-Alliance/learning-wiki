@@ -44,6 +44,12 @@ A small-group phonological awareness training program adapted from Torgesen et a
 - [Ancova Post Training Group Differences](../claims/ancova-post-training-group-differences.md) [+M]
 - [Onset-rime-level phonological training did not improve lexical tone awareness or orthographic knowledge](../claims/no-training-gains-tone-awareness-orthographic-knowledge.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up sound games** (warm up): no wiki element named. Play first- and last-sound games before moving into analysis and synthesis work.
+2. **Sound analysis and synthesis** (practice): [Part-task practice](../elements/part-task-practice.md). Identify and pronounce the beginning and ending sounds of characters in isolation.
+3. **Singing with highlighted characters** (reinforce): [Attention](../elements/attention.md). Sing familiar songs while trainers highlight the targeted characters in the lyrics.
+
 ## Related Designs
 - 
 

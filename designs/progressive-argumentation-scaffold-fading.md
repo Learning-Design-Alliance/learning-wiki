@@ -40,6 +40,17 @@ The study implemented a four-semester progression of argumentation scaffolds in 
 - [Scaffolding Shifts Argument Topics Toward Physics Principles](../claims/scaffolding-shifts-argument-topics-toward-physics-principles.md) [+M]
 - [Concentration Factor Larger In Scaffolded Semesters](../claims/concentration-factor-larger-in-scaffolded-semesters.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn CER definitions** (introduce): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Receive definitions of claim, evidence, and reasoning before writing full arguments.
+2. **Label provided statements** (recognize): no wiki element named. Label provided statements as claim, evidence, or reasoning before producing their own.
+3. **List own CER** (practice): [Guided Practice](../elements/guided-practice.md). List their own claim, evidence, and reasoning with written scaffolds still in place.
+4. **Construct own arguments** (produce): [Argument Construction](../elements/argument-construction.md). Construct their own full arguments as the final step of the progression.
+5. **Scaffolds fade across semesters** (fade): [Fading Scaffolding](../elements/fading-scaffolding.md). Progress through semesters in which argumentation supports are progressively reduced.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

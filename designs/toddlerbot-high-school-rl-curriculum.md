@@ -44,6 +44,16 @@ The curriculum targets grades 9-12 with four students in two pairs, one ToddlerB
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Python prerequisite** (prepare): no wiki element named. Run and modify a short Python program before entering the RL labs.
+2. **Build and check** (construct): no wiki element named. Assemble the open-hardware ToddlerBot and complete electrical checks before any physical trials.
+3. **Safe startup** (launch): no wiki element named. Start the physical robot safely under mentor supervision.
+4. **RL labs** (train): [Experimentation](../elements/experimentation.md). Run reward-based training on shared computers to see how trying different actions guides learning.
+5. **Sim-physical comparison** (compare): [Simulation](../elements/simulation.md). Compare simulation results with physical measurements on the assembled robot.
+6. **Failure diagnosis** (diagnose): no wiki element named. Diagnose failures observed in the robot or its training.
+7. **Closing demonstration** (showcase): no wiki element named. Demonstrate the finished robot's behavior in a closing demonstration.
+
 ## Related Designs
 
 - [Project-based robotics + AI curriculum structured by P3 Task Taxonomy with backward design](p3-taxonomy-robotics-ai-curriculum.md)

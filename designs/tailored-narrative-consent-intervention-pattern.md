@@ -41,6 +41,15 @@ A lesson-level design for improving research-participants' understanding: inform
 - [Narrative Intervention Improves Trial Procedure Understanding](../claims/narrative-intervention-improves-trial-procedure-understanding.md) [+M]
 - [Intervention Concept Specific Effects Mixed](../claims/intervention-concept-specific-effects-mixed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrative presentation** (present): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). A neutral outside presenter delivers hierarchical, modular trial information as a ChiChewa story with vignettes and colourful pictures, mapping randomisation, double-blinding and placebo onto farming, numbered paper draws and identical fertiliser bags.
+2. **Teach-back** (restate): [Retrieval Practice](../elements/retrieval-practice.md). Participants repeat the explanations in their own words to show and consolidate their understanding.
+3. **Peer discussion** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Participants talk through the procedures with each other to deepen and check their understanding.
+
+## Principles Applied
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

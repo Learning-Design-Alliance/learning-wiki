@@ -39,6 +39,15 @@ The department developed locally written PER-informed laboratories to replace tr
 ### Claims
 - [Combined Rt Labs Perl Lecture Ie Region Fci](../claims/combined-rt-labs-perl-lecture-ie-region-fci.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives** (sets goals): no wiki element named. Open the lab by stating its objectives.
+2. **Overview** (orients): no wiki element named. Orient students to the lab's ideas before hands-on work.
+3. **Explorations** (guided exploration): [Guided Inquiry](../elements/guided-inquiry.md). Explore qualitative measurements or thought experiments targeting persistent conceptual difficulties, guided by TA questioning.
+4. **Investigations** (gathers data): [Investigate](../elements/investigate.md). Take quantitative data, then graph and interpret it.
+5. **Summary** (consolidates): no wiki element named. Close the lab with a summary.
+6. **Lab homework** (reinforces): no wiki element named. Complete laboratory homework instead of a formal write-up.
+
 ## Related Designs
 - 
 

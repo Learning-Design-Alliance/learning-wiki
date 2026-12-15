@@ -45,6 +45,17 @@ DBSS is an instructional method that uses simulation technology to create highly
 ## Patterns Used
 - [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): Runs its core sequence as a realistic high-fidelity clinical scenario with deliberately embedded procedural flaws or latent risks that nurse anesthetists must detect, analyze, and resolve, then consolidate through reflection, adapted to specialized anesthesia nursing training
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersive scenario** (immerse): [Simulation](../elements/simulation.md). Enters a highly realistic, immersive clinical environment run as a high-fidelity scenario.
+2. **Embedded flaws** (challenge): no wiki element named. Confronts deliberately embedded procedural flaws and latent risks that disrupt routine execution.
+3. **Detect and resolve** (problem-solve): [Problem Scenario](../elements/problem-scenario.md). Identifies, analyzes, and resolves the embedded problems within the running scenario.
+4. **Reflective consolidation** (consolidate): [Debrief](../elements/debrief.md). Consolidates the experience through reflection after the scenario.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,17 @@ The SCCDP's conceptual framework is grounded in competency-based education (CBE)
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define competency goals** (Set targets): [Learning Goals](../elements/learning-goals.md). Establish clearly defined competency goals at each stage of the program.
+2. **Stepwise progression** (Advance stages): [Competency-Based Learning](../elements/competency-based-learning.md). Move learners through a step-by-step progression from a basic stage to an advanced stage.
+3. **Competency-based assessment** (Measure competence): no wiki element named. Assess learners' competencies longitudinally at four time points.
+4. **Continuous feedback** (Guide learning): no wiki element named. Provide continuous feedback to enable goal-oriented learning.
+5. **Longitudinal evaluation** (Track outcomes): no wiki element named. Frame the new-nurse program's longitudinal outcome evaluation.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - [Sccdp Stepwise Competency Program Element](sccdp-stepwise-competency-program-element.md)
 

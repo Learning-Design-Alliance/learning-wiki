@@ -40,6 +40,12 @@ The article introduces a framework in which a simulated task generates raw data,
 - [Svm Classifies Skilled Novice Vr Neurosurgery 92 Accuracy](../claims/svm-classifies-skilled-novice-vr-neurosurgery-92-accuracy.md) [+M]
 - [Four Metrics Selected From 270 Negative Weights](../claims/four-metrics-selected-from-270-negative-weights.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated task** (practice): [Simulation](../elements/simulation.md). The learner performs a complex simulated task, such as VR neurosurgical tumor resection, that generates raw performance data.
+2. **Scored and classified** (assess): [Assess performance](../elements/assess-performance.md). The learner's raw data become normalized metrics that a trained model turns into an expertise-group classification.
+3. **Transparent metric breakdown** (feedback): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). The learner sees how each metric contributed to the model's classification decision.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,13 @@ The camp's novel design pattern trains students through a complete engineering d
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its capstone as an iterative engineering design cycle in which novice teams imagine and plan a model architecture, build and program it, then test and refine it while the instructor facilitates rather than directs
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Imagine & plan the model** (envision): no wiki element named. Students imagine and create an architecture of the model and plan the work before building.
+2. **Team task division** (organize): [Collaborative Learning](../elements/collaborative-learning.md). Learners work in teams and divide the work into sub-tasks to handle complexity.
+3. **Free exploration** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students freely explore and experiment to develop divergent thinking, with the instructor guiding only on request.
+4. **Construct, program, test & refine** (iterate): [Model Revision](../elements/model-revision.md). Teams build and program their model, then test it and refine it in an iterative design cycle.
+
 ## Related Designs
 
 - [Ev3 Summer Camp Curriculum Element](ev3-summer-camp-curriculum-element.md)

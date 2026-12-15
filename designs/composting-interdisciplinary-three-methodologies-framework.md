@@ -46,6 +46,14 @@ The article proposes composting as a curricular bridge between environmental edu
 ## Patterns Used
 - [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): The design runs Biology, Physics and Chemistry content (biodegradation, thermophilic processes, respiration equations, temperature data analysis) inside the authentic real-world phenomenon of school composting, exercising all three scientific methodologies within that context rather than as isolated subject matter
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guiding questions** (frames inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Learners pursue guiding questions on biodegradation, aerobic and thermophilic processes, and microorganism classification.
+2. **Observation** (gathers evidence): no wiki element named. Learners monitor the school composter's temperature, aeration, moisture and C:N.
+3. **Experimentation** (tests hypotheses): [Experimentation](../elements/experimentation.md). Learners exercise experimentation on the windrow composter as the second methodology of science.
+4. **Mathematical analysis** (reveals patterns): [Data Analysis](../elements/data-analysis.md). Learners turn monitored temperature data into graphs and rates.
+5. **Chemical reasoning** (builds explanations): [Scientific Reasoning](../elements/scientific-reasoning.md). Learners use chemical equations like glucose respiration to reason about conservation of matter and energy transformation.
+
 ## Related Designs
 - 
 

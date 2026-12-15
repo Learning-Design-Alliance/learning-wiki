@@ -44,6 +44,15 @@ The Type 3 assessment is organized as a project unit (a class Field Day, includi
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Field Day project unit** (situate): [Learning Tasks](../elements/learning-tasks.md). Enter the class Field Day project, including the cookie-selling sub-project, as the unit of work for the math goals.
+2. **Everyday activities** (apply): [Application](../elements/application.md). Do the Field Day's everyday activities so mathematics is learned and applied in environmental situations.
+3. **Embedded student pages** (assess): [Assess performance](../elements/assess-performance.md). Complete student pages at relevant times so every student is assessed on each activity's critical objectives.
+
+## Principles Applied
+- [Assessment for Learning](../principles/assessment-for-learning.md)
+
 ## Examples
 -
 

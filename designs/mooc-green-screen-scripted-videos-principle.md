@@ -39,6 +39,11 @@ The article argues that MOOC videos should be produced as videos, using green-sc
 ### Claims
 - [Mooc Video Quality Best Liked 30 Percent](../claims/mooc-video-quality-best-liked-30-percent.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teaser video** (launch curiosity): [Video Prompts](../elements/video-prompts.md). Opens the course with a short teaser produced in the same green-screen workflow.
+2. **Scripted course videos** (deliver instruction): no wiki element named. Teach statistical mechanics and computational physics through carefully scripted green-screen videos that learners replay and view non-linearly.
+
 ## Related Designs
 - 
 

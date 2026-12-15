@@ -47,6 +47,15 @@ A worked example intervention inserted between two rounds of a commercial comput
 ## Patterns Used
 - [Worked Examples](../patterns/worked-examples.md): presenting complete, before-the-problem worked examples (with integrated diagrams and steps, no fading) between two rounds of the SafeCracker puzzle game to improve learners' content understanding and problem-solving strategy retention and transfer
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First game round** (Initial problem-solving): no wiki element named. Plays the SafeCracker computer puzzle game before studying the examples.
+2. **Study worked examples** (Studying solutions): [Worked Examples](../elements/worked-examples.md). Studies complete, before-the-problem worked examples with integrated diagrams and steps, no fading.
+3. **Second game round** (Applying strategies): no wiki element named. Plays the puzzle game again, applying the strategies from the worked examples.
+
+## Principles Applied
+- [Worked Examples](../principles/worked-examples.md)
+
 ## Related Designs
 
 - [Diagnostic computer-based arithmetical puzzle task implemented in Imagine Logo](imagine-logo-arithmetical-puzzle-task.md)

@@ -44,6 +44,12 @@ The article proposes a conceptual framework that repositions AI in the architect
 - [Peer Critique Social Bias Challenge](../claims/peer-critique-social-bias-challenge.md) [+W]
 - [Professor Led Constraint Recall Challenge](../claims/professor-led-constraint-recall-challenge.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recall & Understanding** (Summarize): no wiki element named. LLMs deliver automated summaries so studio students recall and understand core material.
+2. **Application & Analysis** (Apply): [Case Study](../elements/case-study.md). Learners work through interactive case studies that LLMs mediate to apply and analyze design reasoning.
+3. **Synthesis & Evaluation** (Evaluate): [Problem Scenario](../elements/problem-scenario.md). Learners tackle hypothetical design scenarios that push them to synthesize and evaluate design decisions.
+
 ## Related Designs
 - 
 

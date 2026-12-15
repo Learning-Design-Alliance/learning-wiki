@@ -46,6 +46,13 @@ The article names and describes a paradigm for Course-based Undergraduate Resear
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the course so students move from learning research methods and simulation skills (foundations), through structured assigned calculations on an instructor-selected materials set (guided research practice), to generating and analyzing a novel class dataset and an individually chosen property, drawing conclusions not known beforehand (authentic research production)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (build skills): [Practice](../elements/practice.md). Learn and use research methods and simulation skills as the foundation for the research work.
+2. **Guided calculations** (guided practice): [Guided Practice](../elements/guided-practice.md). Calculate structures assigned from an instructor-selected materials set using web-based simulation tools, contributing data to the class dataset.
+3. **Dataset analysis** (authentic research): [Data Analysis](../elements/data-analysis.md). Analyze the novel class dataset they generated to draw conclusions not known beforehand.
+4. **Individual property** (independent exploration): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Additionally calculate an individual property of their own choice beyond the assigned set.
+
 ## Related Designs
 - 
 

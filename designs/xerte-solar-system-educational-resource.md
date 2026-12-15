@@ -39,6 +39,12 @@ An Educational Resource on the Solar System was built with XERTE, an open-source
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multimedia presentation** (Present content): [Multi-mode expression](../elements/multi-mode-expression.md). Learners view videos and pictures with MP3 sound effects introducing the Solar System.
+2. **Interactive activities** (Engage actively): no wiki element named. Learners manipulate content through click-to-reveal and drag-and-drop tasks.
+3. **Formative exercises** (Check understanding): [Immediate Feedback](../elements/immediate-feedback.md). Learners complete matching, quiz, true/false, MCQ, closed test and classifying exercises with instant feedback.
+
 ## Related Designs
 
 - [Two reusable learning objects on meta-analysis (Introduction to Meta-analysis; Presenting and interpreting Meta-analysis)](meta-analysis-rlos-nottingham.md)

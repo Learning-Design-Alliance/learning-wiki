@@ -44,6 +44,14 @@ This pattern organises an undergraduate physics lab around student decision-maki
 - [Arduino Lab No Eclass Deterioration](../claims/arduino-lab-no-eclass-deterioration.md) [+M]
 - [No Exam Score Difference Arduino Vs Traditional Sections](../claims/no-exam-score-difference-arduino-vs-traditional-sections.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session guidelines** (orient): no wiki element named. Read loosely specified pre-session documents that frame each lab activity without a step-by-step recipe.
+2. **Assigned groups, rotating roles** (organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Join an assigned group of three or four and take on a different role each experimental session.
+3. **Apparatus and strategy design** (decide): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Design their own apparatus from Arduino and smartphone components and decide their measurement strategies.
+4. **Data acquisition** (measure): [Experimentation](../elements/experimentation.md). Edit the data-acquisition code and carry out the measurements with their self-built apparatus.
+5. **Data analysis** (interpret): [Data Analysis](../elements/data-analysis.md). Analyze their collected measurements using Python and Bayesian reasoning.
+
 ## Related Designs
 - 
 

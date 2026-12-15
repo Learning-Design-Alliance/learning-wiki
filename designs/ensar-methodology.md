@@ -43,6 +43,18 @@ ENSAR is a five-component pedagogical methodology in which learners first experi
 - [Qureka Box Ensar Average Grade Increase 3 91 Points](../claims/qureka-box-ensar-average-grade-increase-3-91-points.md) [+M]
 - [Ensar Gains Largest For Low Prior Knowledge Groups](../claims/ensar-gains-largest-for-low-prior-knowledge-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experience** (concretizes): [Concrete Modeling](../elements/concrete-modeling.md). Learners first experience the abstract concept through 3D materials and models.
+2. **Name** (labels): no wiki element named. Learners then learn the correct name of the concept they experienced.
+3. **Speak** (verbalizes): no wiki element named. Learners speak about the concept in structured peer-to-peer sentences.
+4. **Apply** (applies): [Application](../elements/application.md). Learners apply the concept creatively.
+5. **Repeat** (consolidates): [Spaced Repetition](../elements/spaced-repetition.md). Learners repeat the concept at home for long-term retention.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - Qureka Box Toolkit

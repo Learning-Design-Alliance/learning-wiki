@@ -40,6 +40,17 @@ The experimental condition followed a recurring lesson routine: (a) modeling gra
 - [Gos Instruction Higher Vks Stage 4 Word Knowledge](../claims/gos-instruction-higher-vks-stage-4-word-knowledge.md) [+M]
 - [Gos Instruction Raises Positive Achievement Emotions](../claims/gos-instruction-raises-positive-achievement-emotions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeling organizers** (demonstrates): [Modeling](../elements/modeling.md). The teacher models how graphic organizers work for the target vocabulary.
+2. **Guided practice** (supports): [Guided Practice](../elements/guided-practice.md). Students practice using the organizers with teacher support.
+3. **Reading the text** (presents content): [Assigned Readings](../elements/assigned-readings.md). Students read a selected social studies textbook text containing the target words.
+4. **Generating questions** (elicits inquiry): [Question Formulation](../elements/question-formulation.md). Students generate comprehension questions about the text they read.
+5. **Filling in organizers** (structures): [Graphic Organizers](../elements/graphic-organizers.md). Students fill in concept definition maps, circle thinking maps and word-questioning organizers with visuals.
+6. **Using words in sentences** (applies): [Practice](../elements/practice.md). Students use the target words in clarifying sentences.
+7. **Discussing meanings** (consolidates): [Class Discussion](../elements/class-discussion.md). Students discuss word meanings with partners using think-pair-share.
+8. **Displaying products** (celebrates): no wiki element named. Students hang their finished organizers on the classroom walls to see and take pride in.
+
 ## Related Designs
 - 
 

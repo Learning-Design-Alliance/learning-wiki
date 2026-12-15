@@ -41,6 +41,12 @@ A multi-modal educational intervention for senior medical students consisting of
 - [Tic Training Before Simulation Improves Checklist Performance](../claims/tic-training-before-simulation-improves-checklist-performance.md) [+M]
 - [Tic Curriculum Increases Familiarity Comfort Knowledge](../claims/tic-curriculum-increases-familiarity-comfort-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive didactic** (teach principles): [Conceptual Overviews](../elements/conceptual-overviews.md). Teaches trauma-informed care principles in a short interactive session.
+2. **Case-based discussion** (apply principles): [Case-Based Learning](../elements/case-based-learning.md). Discusses TIC modifications to common ED procedures such as laceration repair and incision and drainage.
+3. **Splinting simulation** (practice skills): [Simulation](../elements/simulation.md). Performs splinting on a standardized patient who discloses childhood trauma.
+
 ## Related Designs
 - 
 

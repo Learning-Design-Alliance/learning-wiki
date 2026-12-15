@@ -39,6 +39,14 @@ The RKMMF is a phased methodological framework the article uses to structure dev
 ### Claims
 - [Sma Coa Workshops 75 Percent Preparedness Increase](../claims/sma-coa-workshops-75-percent-preparedness-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs assessment** (Aligns to audience): no wiki element named. Conduct a preliminary needs assessment to align the workshops with the target audience's real-world challenges.
+2. **Knowledge mining** (Extracts expert content): no wiki element named. Mine knowledge with expert content leads to develop the clinical evaluator training.
+3. **Group sharing** (Validates findings): no wiki element named. Share findings in groups with medical experts so they can validate them.
+4. **External validation** (Checks via survey): no wiki element named. Validate the findings externally through pre-workshop surveys adapted from the Kirkpatrick model.
+5. **Knowledge translation** (Evaluates outcomes): [Assess performance](../elements/assess-performance.md). Translate the mined knowledge and evaluate the workshops with post-workshop evaluation.
+
 ## Related Designs
 - 
 

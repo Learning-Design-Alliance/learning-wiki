@@ -39,6 +39,19 @@ A one-day workshop pattern using the Synectics creative problem-solving approach
 
 ### Claims
 
+## Patterns Used
+- [Workshop Model](../patterns/workshop-model.md): structuring the one-day session as explicit teaching of Synectics creative techniques followed by a protected block of split-group exercises and team practice of those techniques, closed with reflective practice
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ice breaker** (climate setting): no wiki element named. Opens the workshop with an ice breaker that creates a collaborative climate.
+2. **Synectics explanation** (instruction): [Conceptual Overviews](../elements/conceptual-overviews.md). Explains the Synectics principles before the exercises begin.
+3. **Split-group exercises** (experiential practice): [Collaborative Learning](../elements/collaborative-learning.md). Runs experiential learning exercises in split groups.
+4. **Team technique practice** (application): [Practice](../elements/practice.md). Teams practice creative techniques such as brainstorming, excursions and metaphors.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

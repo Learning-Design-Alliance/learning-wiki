@@ -43,6 +43,16 @@ The article describes a 16-week portfolio procedure in which experimental-group 
 ## Patterns Used
 - [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): Running the whole 16-week writing course as a portfolio cycle: co-developed criteria, session-by-session drafting and feedback, credited revisions, then end-of-term curation of polished papers with drafts and a justificatory meta-analytical cover letter, with grading deferred to the final portfolio evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Co-develop criteria** (set standards): [Criteria Development](../elements/criteria-development.md). Build a scoring guide or rubric together with the teacher before drafting begins.
+2. **Session drafts** (produce): [Submission](../elements/submission.md). Submit a draft of work at every class session as a structured checkpoint.
+3. **Instructor feedback** (inform): [Feedback](../elements/feedback.md). Receive emailed feedback on each submitted draft within two days.
+4. **Credited revision** (improve): [Revision](../elements/revision.md). Revise drafts in response to feedback, earning credit for the revisions.
+5. **Portfolio curation** (curate): [Portfolio](../elements/portfolio.md). Assemble two polished papers with all their drafts into a term-end portfolio.
+6. **Cover letter** (justify): no wiki element named. Write a meta-analytical cover letter justifying the selection of portfolio pieces.
+7. **Final evaluation** (grade): [Assess performance](../elements/assess-performance.md). Present the portfolio for independent evaluation that determines the term grade.
+
 ## Related Designs
 - 
 

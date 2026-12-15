@@ -41,6 +41,17 @@ The study used a laboratory-formed "Internet Memory Research panel" of 1354 subj
 - [Repeated retrieval enhances long-term retention more than repeated study, with multiple tests better than one (review-reported laboratory studies with undergraduates)](../claims/repeated-retrieval-beats-restudy-long-term.md) [+W]
 - [Repeatedly recalling a text without feedback or rereading produces the best one-week retention, while repeated studying leads on a final test at the end of the session](../claims/repeated-recall-without-feedback-beats-repeated-study-at-one-week-but-not-five-minutes.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the panel** (enroll): no wiki element named. Joins the laboratory-formed volunteer panel for multi-session long-term memory experiments.
+2. **First web session** (test): no wiki element named. Completes an initial recall session on trivia facts through the browser-based experiment.
+3. **Reminder to return** (prompt): no wiki element named. Receives email prompts to come back for later sessions within set completion windows.
+4. **Spaced retest sessions** (retrieval): [Retrieval Practice](../elements/retrieval-practice.md). Returns at longer delays to recall the trivia again across repeat sessions.
+5. **Final test** (assess): [Assess performance](../elements/assess-performance.md). Takes a final test measuring long-term retention after the retention interval.
+
+## Principles Applied
+- [Retrieval Practice](../principles/retrieval-practice.md)
+
 ## Related Designs
 - 
 

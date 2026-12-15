@@ -43,6 +43,15 @@ The Problem-Based Learning model appoints teachers to formulate questions repres
 - [Gil Posttest Mean Exceeds Pbl Explanatory Writing](../claims/gil-posttest-mean-exceeds-pbl-explanatory-writing.md) [-M]
 - [Gil Pbl Prepost Significant Improvement Explanatory Writing](../claims/gil-pbl-prepost-significant-improvement-explanatory-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-discussion** (present problem): [Problem Presentation](../elements/problem-presentation.md). The teacher's formulated question representing an authentic real-world problem opens discussion in small groups.
+2. **Independent learning** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students investigate the problem on their own to build knowledge and problem-solving skill.
+3. **Reporting** (offer solutions): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Small groups offer their solutions to the problem, with teachers monitoring and facilitating the process.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

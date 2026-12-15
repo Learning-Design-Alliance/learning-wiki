@@ -45,6 +45,16 @@ The programme deployed a repeating six-phase structure in each of its seven two-
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): refining each PhD student's outreach product through after-session drafting, then iterative peer feedback followed by expert feedback over 2-3 weeks until the product is finalized and uploaded
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Homework Tasks** (prepare): no wiki element named. Completes pre-session homework tasks that prepare students before the session.
+2. **Theory** (ground): [Conceptual Overviews](../elements/conceptual-overviews.md). Engages with the workshop's theoretical background paired with an activity students perform, observe, or experience.
+3. **Brainstorm** (generate): no wiki element named. Brainstorms outreach ideas in-session.
+4. **After-Session Tasks** (produce): [Act](../elements/act.md). Produces the outreach product through after-session drafting.
+5. **Peer Feedback** (refine): [Peer Feedback](../elements/peer-feedback.md). Receives an initial round of peer feedback on the draft product.
+6. **Expert Feedback** (refine): [Feedback](../elements/feedback.md). Receives iterative expert feedback over 2-3 weeks to refine the product.
+7. **Upload** (publish): [Public Product](../elements/public-product.md). Uploads the finalized product to the network website or YouTube channel.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The article organizes the activity's science content around three binary systems
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the three system types** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Encounter the taxonomy of three binary systems whose gravitational wave signals differ in shape.
+2. **Match templates to noisy data** (apply): [Data Analysis](../elements/data-analysis.md). Match templates for each binary-system type to noisy data.
+3. **Post-activity discussion** (reflect): [Class Discussion](../elements/class-discussion.md). Discuss the matching task and the idea that systems are distinguishable by their signals.
+
 ## Related Designs
 - 
 

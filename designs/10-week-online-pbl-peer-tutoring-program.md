@@ -41,6 +41,14 @@ A voluntary intervention embedded in the Early Education and Educational Managem
 - [Pbl Tutoring Online Raised Vigor Masters](../claims/pbl-tutoring-online-raised-vigor-masters.md) [+M]
 - [Pbl Tutoring Online Raised Absorption Masters](../claims/pbl-tutoring-online-raised-absorption-masters.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Voluntary enrollment** (opt in): no wiki element named. Students choose to join the program and are informed of the research purpose.
+2. **Zoom workshops** (deliver): no wiki element named. Attend 20 workshops over 10 weeks, aligned with the curriculum.
+3. **Collaborative projects** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Work on collaborative activities and common projects with non-formal interactions.
+4. **Facilitated peer learning** (facilitate): [Peer Interaction](../elements/peer-interaction.md). Teachers facilitate peer learning among the master's students.
+5. **Guided self-assessment** (reflect): [Self-Assessment](../elements/self-assessment.md). Develop self-assessment skills and respond to teacher prompts in learning diaries.
+
 ## Related Designs
 - 
 

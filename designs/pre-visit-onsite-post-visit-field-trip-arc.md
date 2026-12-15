@@ -40,6 +40,12 @@ The Sea Turtle Trek packet structures a park field trip as three sequential acti
 - [Field Trip Activity Series Builds Knowledge](../claims/field-trip-activity-series-builds-knowledge.md) [+W]
 - [Learning Cycle Effective Science Learning](../claims/learning-cycle-effective-science-learning.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-visit preparation** (Prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Learners complete classroom preparation activities before the park trip.
+2. **On-site activities** (Apply): no wiki element named. Learners take part in hands-on activities at the park during the field trip.
+3. **Post-visit follow-up** (Consolidate): no wiki element named. Learners return to the classroom for follow-up activities after the trip.
+
 ## Related Designs
 
 - [Mono-communal preparation visits followed by bi-communal joint activity days](mono-communal-then-bicommunal-astronomy-days.md)

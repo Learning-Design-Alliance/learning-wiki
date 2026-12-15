@@ -49,6 +49,16 @@ The article's process "begins with statement by the instructor of a problem or g
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running its ideation as repeatable cycles in which students first commit their own anonymous ideas, the displayed pool of alternatives is critiqued with positive and negative comments and adjudicated via a co-constructed metric, and new ideas are generated to refine the group solution before cycling again
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem launch** (frames problem): [Problem Presentation](../elements/problem-presentation.md). The instructor opens the cycle by stating a problem or goal for the class.
+2. **Anonymous ideation** (generates ideas): [Individual Response](../elements/individual-response.md). Students submit unrestrained ideas individually and anonymously by digital ink before any group discussion.
+3. **Questioning** (raises questions): [Question Formulation](../elements/question-formulation.md). Learners respond to the request for questions about the problem and the pooled ideas.
+4. **Positive critique** (affirms ideas): [Peer Review](../elements/peer-review.md). The class contributes positive critical comments on the submitted ideas.
+5. **Negative critique** (critiques ideas): [Peer Review](../elements/peer-review.md). The class contributes negative critical comments on those same ideas.
+6. **Metric construction** (builds criteria): [Consensus Discussion](../elements/consensus-discussion.md). The group constructs a metric from the positive and negative comments to determine the final group solution.
+7. **New ideas and cycling** (refines solution): [Solution Development](../elements/solution-development.md). Students generate new ideas using practiced idea-generation methods, and the procedure cycles again to refine the group solution.
+
 ## Examples
 -
 

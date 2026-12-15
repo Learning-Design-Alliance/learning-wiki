@@ -39,6 +39,12 @@ The study's instructional arrangement contrasts two lesson-level designs for pra
 ### Claims
 - [Ai Feedback Nearly Doubles Technical Skill Gain Kwara](../claims/ai-feedback-nearly-doubles-technical-skill-gain-kwara.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline assessment): [Assess performance](../elements/assess-performance.md). Take a pre-test measuring technical skill before instruction.
+2. **AI-tutored practical work** (skill practice): [Immediate Feedback](../elements/immediate-feedback.md). Carry out laboratory and practical tasks while the Kwara-STEM AI Tutor diagnoses and corrects work in real time.
+3. **Post-test** (outcome assessment): [Assess performance](../elements/assess-performance.md). Take a post-test measuring technical skill gain after instruction.
+
 ## Related Designs
 - 
 

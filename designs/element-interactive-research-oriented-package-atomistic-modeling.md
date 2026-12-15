@@ -48,6 +48,13 @@ A package of three interactive 90-minute lecture units plus about 10% of self-st
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the package sequences taught foundations (interactive lecture units on modeling concepts), guided research-shaped practice (group worksheets and paired computer exercises applying a modeling method), and independent research production (a voluntary small-group research-proposal sketch on a self-chosen topic, presented for bonus points)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive lecture units** (teach foundations): [In-Class Activities](../elements/in-class-activities.md). Students work through worksheets in groups of four during the units, with lecturers acting as learning companions rather than transmitting knowledge.
+2. **Paired computer exercises** (apply method): [Guided Practice](../elements/guided-practice.md). Pairs apply a computer-based modeling method in tutorial-style computer exercises with an instructor per one to two small groups.
+3. **Research-proposal sketch** (produce research): [Independent Study](../elements/independent-study.md). In voluntary self-study, small groups of up to four sketch a research proposal on a self-chosen topic.
+4. **Proposal presentation** (present proposal): [Performance-Based Assessment](../elements/performance-based-assessment.md). Groups present their proposal sketch to earn bonus points worth up to 10% of the exam's achievable points.
+
 ## Related Designs
 
 - [Knowledge model: a vector-space student profile for content-based bonus-exercise recommendation](vector-space-knowledge-model-bonus-recommendation.md)

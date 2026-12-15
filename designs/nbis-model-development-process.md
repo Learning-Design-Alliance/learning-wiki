@@ -40,6 +40,14 @@ The program was developed following the "Network-Based Instructional System Desi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analysis** (diagnose needs): no wiki element named. Conducts needs interviews with nine nursing home practitioners and a literature review.
+2. **Design** (plan instruction): no wiki element named. Sets goals, content, multimedia materials, and chatbot support.
+3. **Production** (build materials): no wiki element named. Creates storyboards and Chrome-optimized software.
+4. **Implementation** (deliver training): [Provide guidance](../elements/provide-guidance.md). Runs guided training meetings and a two-week web deployment.
+5. **Evaluation** (measure outcomes): [Summative Assessment](../elements/summative-assessment.md). Measures critical thinking disposition.
+
 ## Related Designs
 - 
 

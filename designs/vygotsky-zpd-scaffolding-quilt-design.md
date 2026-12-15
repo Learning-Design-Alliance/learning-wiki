@@ -39,6 +39,16 @@ The tutorial's design framework combines Vygotsky's zone of proximal development
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Innovation questions** (prepare): no wiki element named. Students first answer questions representing the innovation dimension.
+2. **Guided teaching-learning sequences** (scaffold): [Scaffolding](../elements/scaffolding.md). Students receive scaffolding via guided teaching-learning sequences representing the efficiency dimension.
+3. **Transfer assessment** (assess transfer): [Transfer Tasks](../elements/transfer-tasks.md). Transfer is assessed through near and far transfer questions.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 
 - [Flipped learning as a social-constructivist, student-centred model grounded in Vygotsky's zone of proximal development](flipped-learning-social-constructivist-zpd-framework.md)

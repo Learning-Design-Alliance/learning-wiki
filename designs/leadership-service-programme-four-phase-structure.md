@@ -42,6 +42,13 @@ The article's Table 1 organizes the leadership training programme into four phas
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): the programme trains students then has them plan and carry out real voluntary service activities (practice camp, school visits, elder academy, festival events) for the community, closing with evaluation and experience sharing so the service develops their leadership, service-organization skills and empathy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruitment** (intake): no wiki element named. Recruit 50 students into a Volunteer Social Service Team.
+2. **Volunteer training** (prepare): [Practice](../elements/practice.md). Build problem-solving and team-building skills through monthly group meetings, training sessions, and a volunteers' training camp.
+3. **Experience and action period** (serve): [Act](../elements/act.md). Plan and carry out real voluntary service activities for the community, from a practice camp and school visits to elder academy participation and festival events.
+4. **Evaluation and experience sharing** (evaluate): [Self-Assessment](../elements/self-assessment.md). Consolidate life experiences at a graduation ceremony and let students evaluate their own performance and self-image.
+
 ## Related Designs
 - 
 

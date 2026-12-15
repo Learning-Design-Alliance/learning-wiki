@@ -46,6 +46,15 @@ A blended online and offline implementation of the BOPPPS teaching model in whic
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): organizes all teaching around the six BOPPPS modules — bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary — with the objective module prioritized before class
 - [Blended Learning](../patterns/blended-learning.md): splits course work between online (MOOC plus an independent SPOC with exercise and discussion banks supporting offline learning) and in-person parts in an undergraduate bioengineering course
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (engage): no wiki element named. Opens the blended lesson as the bridge-in (B) module.
+2. **Objective** (orient): [Objective](../elements/objective.md). Is prioritized before class so all activities direct students toward the learning objective.
+3. **Pre-assessment** (diagnose): no wiki element named. Assesses learners before the participatory learning module.
+4. **Participatory learning** (practice): no wiki element named. Engages students in participatory learning and critical thinking.
+5. **Post-assessment** (assess): no wiki element named. Checks students against the learning objectives after participatory learning.
+6. **Summary** (consolidate): no wiki element named. Closes the sequence with the summary (S) module.
+
 ## Related Designs
 
 - [HBOPPPS hybrid teaching model with online resource library for Physiology at Harbin Medical University](hboppps-hybrid-physiology-teaching-model.md)

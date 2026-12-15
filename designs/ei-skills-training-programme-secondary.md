@@ -40,6 +40,12 @@ A training programme delivering instruction in emotional intelligence skills —
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline measure): [Assess performance](../elements/assess-performance.md). Completes the LOCS and ASES before the emotional intelligence training begins.
+2. **EI skills sessions** (instruct): no wiki element named. Attends 30-minute sessions twice weekly over six weeks, receiving instruction in self-awareness, self-motivation, self-regulation, empathy, and relationship skills.
+3. **Post-test** (outcome measure): [Assess performance](../elements/assess-performance.md). Completes the LOCS and ASES again after the six-week treatment ends.
+
 ## Related Designs
 - 
 

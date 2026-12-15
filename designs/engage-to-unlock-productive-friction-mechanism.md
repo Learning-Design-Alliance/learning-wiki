@@ -46,6 +46,16 @@ Engage-to-Unlock is an interaction method in which generative capabilities becom
 - [Engage To Unlock Error Classification Advantage](../claims/engage-to-unlock-error-classification-advantage.md) [+M]
 - [Time Matched Unlock Does Not Reproduce Engagement State](../claims/time-matched-unlock-does-not-reproduce-engagement-state.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): Sequences the argumentative writing task so learners first produce their own position and argumentative development unaided (the unlock criterion), after which the AI's generative role is constrained/unlocked and learners critically evaluate AI-generated content for evidence and reasoning errors
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft under Teach-me** (scaffolded drafting): [Argument Construction](../elements/argument-construction.md). Drafts an argumentative essay with the restricted Teach-me assistant, developing a position and argumentative rationale before any generative help.
+2. **Engagement detection** (gate check): [Assess performance](../elements/assess-performance.md). Has the draft checked by an LLM-based discourse classifier for the required engagement elements.
+3. **Tell-me unlocks** (unlock): no wiki element named. Gains access to the generative Tell-me text-generation mode once the engagement criterion is met.
+4. **Evaluate AI output** (critique): [Resource Evaluation](../elements/resource-evaluation.md). Evaluates the AI-generated content for evidence and reasoning errors.
+
 ## Related Designs
 - 
 

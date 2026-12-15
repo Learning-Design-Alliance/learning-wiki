@@ -41,6 +41,12 @@ Each simulation scene was standardized to include "a goal, the required non-tech
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scene goal** (orient): [Goal Setting](../elements/goal-setting.md). Take on the scene's stated goal, such as identifying the need for basic hand hygiene and performing it.
+2. **Non-technical skills** (reason): [Decision-Making](../elements/decision-making.md). Apply the required non-technical skill of clinical reasoning to the situation.
+3. **Concrete operations** (execute): [Simulation](../elements/simulation.md). Carry out the scene's concrete operations by guiding the nurse avatar to the sink and activating it.
+
 ## Related Designs
 - 
 

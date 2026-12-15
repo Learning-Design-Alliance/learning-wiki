@@ -46,6 +46,17 @@ The article develops an analogy between a mass in a homogeneous gravitational fi
 ## Patterns Used
 - [Teaching with Analogies](../patterns/teaching-with-analogies.md): introducing electric potential and voltage by mapping the familiar gravitational potential-energy-vs-height system onto charges in a homogeneous electric field, applying the mapping to dc-circuit questions (height-encoding of potential), and noting where the analogy breaks down (homogeneous straight conductors, no time-varying magnetic field)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activate gravitational prior knowledge** (Recall): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Draw on learners' existing intuitive link between potential energy and height from basic mechanics.
+2. **Map the gravitational analogy** (Analogize): [Analogies](../elements/analogies.md). Map the familiar mass-in-gravity system onto a charge in a homogeneous electric field, formalised through potential energy differences.
+3. **Define potential and voltage** (Formalize): no wiki element named. Introduce electric potential as object-independent so voltage is defined as potential difference rather than energy per charge.
+4. **Apply to dc circuits via height encoding** (Apply): [Concrete Modeling](../elements/concrete-modeling.md). Use a two-dimensional circuit model in which potential is encoded as height so voltage drops can be read off as height differences.
+5. **Note where the analogy breaks down** (Bound): no wiki element named. Mark the limits of the analogy for homogeneous straight conductors and the absence of time-varying magnetic fields.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The article describes the Singapore approach to primary mathematics as combining
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete manipulatives** (enact): [Concrete Modeling](../elements/concrete-modeling.md). Handles concrete manipulatives to enact the new maths concept.
+2. **Pictorial representation** (represent): [Representational Drawing](../elements/representational-drawing.md). Represents the concept pictorially, using bar models.
+3. **Secure mastery** (consolidate): [Mastery Progression](../elements/mastery-progression.md). Secures understanding of the concept before the class moves on to the next.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ The article describes a four-week sequence of classroom games used to elicit tar
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Questioning game** (elicit speaking): no wiki element named. Students play a questioning game in week 1 to use the target language through questioning.
+2. **Role-play dialogues** (elicit speaking): [Role-Playing](../elements/role-playing.md). Students perform group role-play dialogues in week 2 to use the target language through role-play.
+3. **Imagination game** (elicit speaking): no wiki element named. Students play an imagination game in week 3 to use the target language through imagination.
+4. **Story continuation** (elicit speaking): [Peer Interaction](../elements/peer-interaction.md). Students collaboratively continue a story in week 4 to use the target language through creative storytelling.
+
 ## Examples
 -
 

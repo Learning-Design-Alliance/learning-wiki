@@ -43,6 +43,18 @@ The program combined a PBL module (three 2-hour sessions using OR-specific case 
 - [Knowledge gains occurred in all three PZ-PUKT subdomains, with staging and wound description remaining comparatively weaker](../claims/knowledge-gains-all-pz-pukt-subdomains.md) [+W]
 - [Four of five attitude dimensions rose significantly from pre-test to post-test, but the responsibility dimension did not change significantly, in one single-group pre-test–post-test study](../claims/responsibility-attitude-dimension-unchanged.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case trigger and problem listing** (Launch inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Engage with OR-specific case triggers and list the device-related pressure injury problems to solve.
+2. **Evidence search and solution planning** (Investigate and plan): [Problem-Based Learning](../elements/problem-based-learning.md). Search evidence and plan group solutions for the identified MDRPI risks.
+3. **Facilitator guideline summary** (Consolidate): no wiki element named. Close each PBL session with facilitator summaries tied to prevention guidelines.
+4. **Scenario execution** (Perform): [Simulation](../elements/simulation.md). Execute weekly OR scenarios with real devices, checklists, and defined team roles.
+5. **Structured debriefing** (Reflect): [Debrief](../elements/debrief.md). Debrief each scenario through a Description–Analysis–Application framework.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Seven-step Maastricht PBL tutorial cycle with progressive case disclosure and group presentation](maastricht-seven-step-pbl-tutorial-cycle.md)

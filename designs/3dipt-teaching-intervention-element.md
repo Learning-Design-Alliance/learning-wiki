@@ -49,6 +49,12 @@ The observation group received 3DIPT-assisted teaching for 6 months in addition 
 - [3DIPT-assisted teaching produces higher social medical curiosity scores than traditional teaching after 6 months](../claims/3dipt-higher-social-medical-curiosity.md) [+W]
 - [3DIPT-assisted teaching produces higher self-directed anatomy learning scores than traditional teaching after 6 months](../claims/3dipt-higher-self-directed-anatomy-learning.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform Construction** (visualize anatomy): [Simulation](../elements/simulation.md). Explore organ models reconstructed from hospital MDCT data in a digital medical virtual software platform.
+2. **Model Printing** (make anatomy tangible): [Concrete Modeling](../elements/concrete-modeling.md). Study physical 3D-printed organ models, dyed for teaching, built from sliced G-code on stereolithography equipment.
+3. **Interactive Discussion** (discuss and consolidate): [Class Discussion](../elements/class-discussion.md). Join short WeChat group video conferences with rotating department teachers, 3D printing professionals, and fellow interns.
+
 ## Related Designs
 - 
 

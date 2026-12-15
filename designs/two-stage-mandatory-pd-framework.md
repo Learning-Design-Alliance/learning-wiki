@@ -42,6 +42,13 @@ The review proposes designing mandatory PD as two stages: a system-delivered pro
 - [Desimone Five Elements Common Mandatory Pd](../claims/desimone-five-elements-common-mandatory-pd.md) [+M]
 - [School Extended Elements Implementation](../claims/school-extended-elements-implementation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **System-delivered PD** (Builds foundation): no wiki element named. Teachers participate in a mandatory, system-delivered professional development program built on Desimone's five elements.
+2. **Classroom implementation** (Applies learning): no wiki element named. Teachers put the knowledge and skills acquired in the system-delivered program into practice in their own classrooms.
+3. **School-extended monitoring** (Sustains implementation): [Provide Feedback](../elements/provide-feedback.md). School leaders monitor and evaluate teachers' classroom implementation, giving feedback and clarifying implementation issues.
+4. **Continued support** (Extends learning): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Support continues beyond the system-delivered program through school-extended activities so learning and motivation are sustained.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The article positions astronomy teaching as a resource for basic formation, valu
 ### Claims
 - [Astronomy Cpd Expanded School Content 44 Percent](../claims/astronomy-cpd-expanded-school-content-44-percent.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contact with specialists** (connect): no wiki element named. Meets astronomy specialists and researchers, moving beyond textbook-only practice.
+2. **Participatory dialogue** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Takes part in participatory dialogue that changes teaching and learning conceptions.
+3. **Critical reflection** (reflect): no wiki element named. Critically reflects on their own pedagogical practice.
+4. **Classroom insertion** (apply): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Inserts the new practices and knowledge into their classroom teaching.
+
 ## Related Designs
 - [Ifes Guarapari Astronomy Cpd Course](ifes-guarapari-astronomy-cpd-course.md)
 

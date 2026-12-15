@@ -39,6 +39,17 @@ The concept attainment model, historically linked with Jerome S. Bruner and his 
 ### Claims
 - [Cam Superior Physics Concept Understanding](../claims/cam-superior-physics-concept-understanding.md) [+M]
 
+## Patterns Used
+- [Concept Attainment](../patterns/concept-attainment.md): teaching specific ninth-grade physics concepts by running the pattern's sequence of comparing labelled examples that contain the concept with non-examples so learners infer and classify the concept
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Compare examples and non-examples** (compare): [Comparing Cases](../elements/comparing-cases.md). Inspect examples that contain the concept alongside examples that do not.
+2. **Attain the concept** (categorize): no wiki element named. Identify the specific physics concept through categorizing the compared examples.
+
+## Principles Applied
+- [Pairing Non-examples with Examples](../principles/pairing-non-examples-with-examples.md)
+
 ## Related Designs
 - 
 

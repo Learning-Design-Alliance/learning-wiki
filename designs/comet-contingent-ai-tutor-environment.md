@@ -44,6 +44,12 @@ CoMeT is "a browser-based environment in which a learner works through a short p
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): it runs its chat tutor as a software tutoring policy that rations what the tutor gives away via an escalation ladder, keeps the learner doing the reasoning, and judges solutions on unaided performance through authored test cases rather than model judgement
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (decide): [Decision-Making](../elements/decision-making.md). Settles the decisions the program turns on before any code is written, with the editor locked.
+2. **Monitoring** (monitor): no wiki element named. Monitors their own solution as they work, with the tutor escalating support one rung at a time when a decision point stalls them.
+3. **Evaluating** (evaluate): no wiki element named. Judges their own solution against the authored test cases that decide correctness, never the model.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The Paediatric Physical Examination Skills (PPES) course is an online multimedia
 - [Ppes High Users Osce 7 Point Ate](../claims/ppes-high-users-osce-7-point-ate.md) [+M]
 - [Ppes Survey Positive Perceptions](../claims/ppes-survey-positive-perceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module navigation** (navigate): no wiki element named. Work through the five online modules on the university's Canvas instance.
+2. **Skills demonstration** (model): [Demonstration](../elements/demonstration.md). Watch local instructors and patients demonstrate paediatric examination skills in clinical settings.
+3. **Skills testing** (assess): [Practice Testing](../elements/practice-testing.md). Check their examination performance against the testing videos in the recorded sequence.
+4. **Feedback viewing** (feedback): [Provide Feedback](../elements/provide-feedback.md). Watch the feedback videos that follow the testing videos.
+
 ## Related Designs
 - 
 

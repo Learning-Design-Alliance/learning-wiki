@@ -44,6 +44,13 @@ A lesson/course-level design in which a contemporary science topic (quantum comp
 - [Course Fostered Optimistic Futures Outlook](../claims/course-fostered-optimistic-futures-outlook.md) [+M]
 - [Students Scot Views Human Steering Technology](../claims/students-scot-views-human-steering-technology.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantum computing grounding** (anchor content): no wiki element named. Move from scientific knowledge of a contemporary topic to emerging technologies and their future possibilities.
+2. **Three futures lenses** (futures thinking): no wiki element named. Employ, by turns, the probable, possible and preferable futures thinking methods.
+3. **Backcasting exercise** (enact agency): no wiki element named. Imagine themselves as active participants reaching a preferable future and work back from it.
+4. **Socio-scientific group projects** (sustained inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Run group projects on personally chosen socio-scientific problems throughout the module, supported by the Futures Cone visualisation and systems thinking tools.
+
 ## Related Designs
 - 
 

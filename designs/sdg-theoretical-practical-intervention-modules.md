@@ -44,6 +44,14 @@ An intervention embedded in education-degree subjects at the Universities of Mur
 - [In the total sample, post-test knowledge of global citizenship rose from 3.60 to 3.86 (p = 0.008), with significant gains also in Agenda 2030, sustainable development, and the SDGs](../claims/total-sample-posttest-gains-global-citizenship.md) [+W]
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](../claims/social-justice-exception-significant-gains.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-depth SDG discussion** (build knowledge): [Class Discussion](../elements/class-discussion.md). Discuss SDG 4, SDG 5, and SDG 10 in depth as the theoretical content of the subject.
+2. **Relate SDGs to topics** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Relate the SDGs to each topic covered in the subject.
+3. **SDG activities and service-learning design** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Design a file with activities related to the SDGs and a service-learning project.
+4. **Debates** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Hold debates on the SDGs.
+5. **Didactic unit design** (apply): [Application](../elements/application.md). Design didactic units that include the SDGs and UNESCO competencies.
+
 ## Related Designs
 - 
 

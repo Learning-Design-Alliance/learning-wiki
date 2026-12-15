@@ -42,6 +42,13 @@ A feasible and innovative long-term intervention including cognitive and physica
 - [Combo Pa Breaks Improve Shifting](../claims/combo-pa-breaks-improve-shifting.md) [+M]
 - [Cognitively Engaging Pa Breaks Improve Math](../claims/cognitively-engaging-pa-breaks-improve-math.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher training** (prepare): no wiki element named. Regular class teachers complete a half-day training before delivering the breaks.
+2. **Daily PA breaks** (energize): [Exercise Breaks](../elements/exercise-breaks.md). Children take two prescribed 10-minute PA breaks each day for 20 weeks in combo, aerobic, or cognition game variants.
+3. **Implementation monitoring** (monitor): no wiki element named. Teachers self-report implemented breaks and implementation accuracy for compliance.
+4. **Outcome evaluation** (measure): no wiki element named. Executive functions and mathematics, spelling and reading achievement are evaluated.
+
 ## Related Designs
 - 
 

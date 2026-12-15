@@ -39,6 +39,13 @@ The AI-integrated take-home exam requires each submission to contain three chara
 ### Claims
 - [Majority Groups Adopted Probing Approach](../claims/majority-groups-adopted-probing-approach.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompt record** (prompt AI): [Question Formulation](../elements/question-formulation.md). Handle ChatGPT through prompts and responses, keeping a raw record whose prompts reflect understanding and analysis.
+2. **Commentary on AI responses** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). Comment on the AI-generated answers, evaluating the response content in depth.
+3. **Concluding statement** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Write their own concluding thoughts, applying ChatGPT's response alongside other sources.
+4. **Exam submission** (assess): no wiki element named. Submit the three-part take-home exam so its components can be evaluated to gauge the learning.
+
 ## Related Designs
 - 
 

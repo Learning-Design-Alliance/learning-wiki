@@ -39,6 +39,14 @@ In the transformed course, the laboratory notebook was enhanced and served as "t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Notebook coaching** (prepare): [Provide guidance](../elements/provide-guidance.md). Students are coached in keeping scientific lab notebooks using goals, approach, and exemplar versions.
+2. **In-lab recording** (document): [Journaling](../elements/journaling.md). Students record activities, measurements, models, and analysis in the notebook as they work.
+3. **In-lab analysis and plotting** (analyze): [Data Analysis](../elements/data-analysis.md). Students do most of their analysis and plotting during lab rather than afterward.
+4. **Plot taping** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Students print their plots and tape them into the notebook.
+5. **Formative feedback** (feedback): [Formative Assessment](../elements/formative-assessment.md). Faculty interact with the notebook as the primary communication artifact, giving formative feedback instead of grading lab reports.
+
 ## Related Designs
 
 - [Transformed introductory lab course design: shared unknown-outcome activities with group work, prediction, uncertainty use, and electronic lab notebooks](transformed-lab-shared-unknown-outcome-activities.md)

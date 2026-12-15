@@ -39,6 +39,13 @@ The experimental intervention was a weekly two-hour course for eight weeks (16 h
 ### Claims
 - [Active Listening Training Vocabulary Gain](../claims/active-listening-training-vocabulary-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define listening concepts** (orient): [Direct instruction](../elements/direct-instruction.md). Sessions begin by defining active listening and its listening types.
+2. **Study type-linked materials** (input): no wiki element named. Students study informative texts, narrative texts, a poem and a video, each tied to a listening type.
+3. **Perform active-listening activities** (practice): [Practice](../elements/practice.md). Learners carry out activities that follow the process steps of the active listening method.
+4. **Apply each listening type** (apply): [Application](../elements/application.md). As sessions progress, each listening type is applied to a curriculum-appropriate text.
+
 ## Related Designs
 - 
 

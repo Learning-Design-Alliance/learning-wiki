@@ -47,6 +47,14 @@ The article recommends orchestrating feedback sources so that "peer feedback as 
 - [Plenary Self Feedback Engagement Declines](../claims/plenary-self-feedback-engagement-declines.md) [-M]
 - [Speaking Gain Differs By Feedback Source Group4 Beats Group2](../claims/speaking-gain-differs-by-feedback-source-group4-beats-group2.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perform** (Deliver): no wiki element named. Learners give public speaking performances that will be discussed and critiqued.
+2. **Whole-class discussion** (Discuss): [Class Discussion](../elements/class-discussion.md). The class discusses the performances before any feedback is given.
+3. **Group peer feedback** (Critique): [Peer Feedback](../elements/peer-feedback.md). Groups deliver oral peer feedback on the performances.
+4. **Teacher feedback** (Validate): [Provide Feedback](../elements/provide-feedback.md). The teacher follows peer feedback to validate, clarify, and complement it.
+5. **After-class self-feedback** (Reflect): [Self-Assessment](../elements/self-assessment.md). Learners conduct self-feedback after class instead of plenary self-critique.
+
 ## Related Designs
 - 
 

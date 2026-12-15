@@ -45,6 +45,16 @@ The framework maps the acoustics of a pipe open at both ends onto a particle in 
 ## Patterns Used
 - [Teaching with Analogies](../patterns/teaching-with-analogies.md): using the familiar straw-pipe acoustics as the analog system, explicitly mapped feature-by-feature onto the infinite square well (mode shapes ↔ wavefunctions, shared zero-at-boundaries conditions, k-quantization ↔ energy quantization) as a conceptual bridge before formal treatment, with the analogy's limits stated (well only a first approximation of hydrogen)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Measure the straw's spectrum** (measure): [Experimentation](../elements/experimentation.md). Students measure the straw pipe's quantized frequency spectrum before the quantum analogy is introduced.
+2. **Map pipe onto well** (map): [Analogies](../elements/analogies.md). Maps the pipe's acoustics feature-by-feature onto the infinite square well as a conceptual bridge.
+3. **Formal treatment** (formalize): no wiki element named. Treats the quantum system formally once the analogy has bridged students into it.
+4. **Interpretation discussion** (discuss): no wiki element named. Grounds discussion of the Copenhagen interpretation and Heisenberg uncertainty relations in the analogy.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

@@ -47,6 +47,12 @@ The course is a core compulsory module (two credits, 40 contact hours) organized
 - [Fc Tbl Seminar Improves Research Competence Nursing Graduates](../claims/fc-tbl-seminar-improves-research-competence-nursing-graduates.md) [+M]
 - [Fc Tbl Seminar Improves Research Self Efficacy Nursing Graduates](../claims/fc-tbl-seminar-improves-research-self-efficacy-nursing-graduates.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Complete assigned preparatory materials individually before class.
+2. **In-class team application** (apply): [Team-Based Inquiry](../elements/team-based-inquiry.md). Work in stable teams on structured application tasks, producing shared products such as article critiques, concept maps, or evidence syntheses.
+3. **Post-class reflection** (reflect): no wiki element named. Write individual reflective summaries and revise presentations based on feedback.
+
 ## Related Designs
 
 - [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)

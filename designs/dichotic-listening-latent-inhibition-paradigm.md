@@ -42,6 +42,12 @@ An experimental apparatus and procedure for studying latent inhibition in adult 
 - [The inattention manipulation was behaviorally verified: only one of 10 nonmonitored-ear subjects reported hearing the CS during preexposure versus eight of 10 monitored-ear subjects](../claims/inattention-manipulation-verified-by-report.md) [+W]
 - [Latent inhibition occurs irrespective of whether preexposure was to the monitored or the nonmonitored ear](../claims/latent-inhibition-irrespective-monitored-ear.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dichotic preexposure** (preexpose): [Attention](../elements/attention.md). Attend to one ear of a dichotic tape, counting repetitions of paired nonsense syllables while a white-noise CS is superimposed on one track.
+2. **Scoreboard conditioning test** (test): no wiki element named. Watch a scoreboard and press a button whenever they expect a point to be raised, aiming to bring their score down to zero.
+3. **Criterion termination** (assess): [Assess performance](../elements/assess-performance.md). End the experiment after five consecutive correct presses to the CS or 31 CS presentations, using CSs to termination as the learning criterion.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The article organizes Big Data instruction as a sequence of three project phases
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Network-data simplification** (easy practice): [Simulation](../elements/simulation.md). Students simplify network data using a simulator in the easiest first project phase.
+2. **Android app development** (apply skills): [Application of Knowledge](../elements/application-of-knowledge.md). Students develop an Android app as the middle project phase, building on experience from the earlier phase.
+3. **Big visual data and 3D reconstruction** (advanced application): [Application of Knowledge](../elements/application-of-knowledge.md). Students edit big visual data and carry out 3D reconstruction in the most difficult phase.
+
 ## Related Designs
 - 
 

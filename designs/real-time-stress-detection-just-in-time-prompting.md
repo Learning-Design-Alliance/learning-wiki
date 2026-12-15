@@ -39,6 +39,13 @@ This design pattern pairs continuous wearable physiological monitoring with an M
 ### Claims
 - [Mhelp Treatment Steeper Decline Moments Of Stress](../claims/mhelp-treatment-steeper-decline-moments-of-stress.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Wearable monitoring** (monitor): no wiki element named. A wearable sensor continuously collects the learner's heart rate data.
+2. **Stress detection** (flag): no wiki element named. An ML algorithm flags elevated stress moments in real time.
+3. **Confirm the moment** (confirm): [Check In](../elements/check-in.md). The user confirms the detected stress moment, building awareness of approaching high-stress periods.
+4. **Calming exercise** (regulate): [Emotion Regulation](../elements/emotion-regulation.md). The app prompts a breathing or focus exercise to pull the learner out of a panicked or high anxiety state.
+
 ## Related Designs
 - 
 

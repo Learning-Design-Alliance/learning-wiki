@@ -41,6 +41,13 @@ In the MBP+VR condition, each 75-minute group session was complemented by an ind
 ### Claims
 - [Vr Exposure Improves Mbp Adherence Not Efficacy](../claims/vr-exposure-improves-mbp-adherence-not-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group MBP session** (group practice): no wiki element named. Attend the shortened 75-minute group mindfulness-based program session.
+2. **Health screening** (screening): no wiki element named. Complete a pre-use health check before using the VR.
+3. **Settling in** (setup): no wiki element named. Are seated by the psychologist in a quiet, secure place for the VR session.
+4. **Guided VR exercise** (guided practice): [Guided Practice](../elements/guided-practice.md). Practice a mindfulness or self-compassion exercise guided by a voice-over in VR.
+
 ## Related Designs
 - 
 

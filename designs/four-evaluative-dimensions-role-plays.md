@@ -42,6 +42,13 @@ Students not playing a role are divided into observer groups that report on four
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observer grouping** (assign): no wiki element named. Divide the students not playing a role into observer groups for the ethics role play.
+2. **Observe and analyse** (observe): [Observation](../elements/observation.md). Observers take notes and analyse the conduct and argumentations of the players during the game.
+3. **Report on four dimensions** (report): [Peer Review](../elements/peer-review.md). Observer groups report their findings on the normative, performative, informative and responsibility dimensions of the communication.
+4. **Evaluate roles and outcome** (evaluate): [Self-Assessment](../elements/self-assessment.md). Players use the observers' reported findings to evaluate their own roles and the outcome of the game.
+
 ## Related Designs
 - 
 

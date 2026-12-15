@@ -52,6 +52,17 @@ The study's session design: read a passage, do a distractor task, answer mixed-f
 - [Multiple Choice Retrieval Questions With Competitive Alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md)
 - [Automated generation of seven vocabulary activity types with distractor collision prevention](generated-activity-types-collision-prevention.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study phase** (study): [Assigned Readings](../elements/assigned-readings.md). Reads a 980-word passage on Problem Solving for 15 minutes.
+2. **First distractor task** (distractor): no wiki element named. Completes a 1-minute word search puzzle to clear working memory and prevent mental rehearsal.
+3. **Retrieval practice phase** (retrieval practice): [Retrieval Practice](../elements/retrieval-practice.md). Answers 10 MCQs and 10 short-answer questions within 15 minutes, five lower-order and five higher-order each.
+4. **Second distractor task** (distractor): no wiki element named. Does a second distractor task before the final test.
+5. **Final test phase** (assess): [Assess performance](../elements/assess-performance.md). Takes a final test of 20 slightly modified MCQs, given immediately or after three weeks.
+
+## Principles Applied
+- [Retrieval Practice](../principles/retrieval-practice.md)
+
 ## Examples
 -
 

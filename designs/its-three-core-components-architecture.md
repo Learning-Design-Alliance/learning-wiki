@@ -39,6 +39,17 @@ The article describes ITS as autonomous technologies that continuously assess le
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work tutor-selected task** (practice): no wiki element named. Answers second-grade addition and subtraction tasks chosen for them by the tutor.
+2. **Continuous assessment** (assess): [Assess performance](../elements/assess-performance.md). Has every response scored in real time as the student model tracks progress and misconceptions.
+3. **Tailored support** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives hints and error-specific feedback while working, as determined by the tutoring model.
+4. **Mastery-based progression** (adapt): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Moves on to new tasks only after the tutor's knowledge tracing shows mastery of the current ones.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 
 - [A co-orchestration technology ecosystem combining intelligent tutoring systems, peer tutoring, and a teacher-facing orchestration tool.](element-dynamic-pairing-co-orchestration-ecosystem.md)

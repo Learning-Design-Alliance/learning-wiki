@@ -43,6 +43,18 @@ An implementation of the tutor-web drilling system in Kenyan community libraries
 ### Claims
 - [Kenya Library Model Participation 1301 Students](../claims/kenya-library-model-participation-1301-students.md) [+M]
 
+## Patterns Used
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): running the tutor-web KCSE drillsets as mastery-gated levels where students attempt, get feedback, and retry until they ace, with the 1M SMLY reward paid for acing (accuracy/mastery) rather than mere activity
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Account assignment** (onboarding): no wiki element named. Receives a pre-registered account assigned by the librarian.
+2. **Tutor-web drilling** (practice): [Drill & Practice](../elements/drill-practice.md). Drills KCSE drillsets on the library's shared tablets.
+3. **Acing the drill set** (assessment): [Assess performance](../elements/assess-performance.md). Aces a KCSE drill set to demonstrate mastery.
+4. **SmileyCoin reward** (reward): no wiki element named. Collects the predefined 1 M SMLY for acing the drill set.
+5. **Tablet purchase** (redemption): no wiki element named. Buys a tablet with 1M SMLY via the QR-code payment address.
+6. **Persistent studying** (persistence): no wiki element named. Keeps studying over time since rewards do not depend on prior knowledge.
+
 ## Related Designs
 - 
 

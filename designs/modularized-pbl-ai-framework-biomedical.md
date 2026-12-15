@@ -49,6 +49,16 @@ A four-module instructional architecture that embeds generative AI inside proble
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): The design's module sequence runs the ask–acquire–appraise–apply cycle in its setting: authentic biomedical briefs anchor the problem, Problem Formation turns the brief into an answerable problem/question, Knowledge Inquiry Supported by AI gathers candidate sources and baseline knowledge, literature critique and team-instrumented debugging appraise and test that material, and Problem-Solving applies the findings to a prototype presented with peer review
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem Formation** (anchor): [Question Formulation](../elements/question-formulation.md). Turns authentic biomedical briefs with curated deidentified datasets into an answerable problem.
+2. **Knowledge Inquiry Supported by AI** (ground): [Guided Inquiry](../elements/guided-inquiry.md). Gathers candidate sources and baseline knowledge with GenAI acting as scaffold and summarizer.
+3. **Problem-Solving** (build): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Prototypes solutions in interdisciplinary teams with team-instrumented debugging.
+4. **Presentation** (share): [Peer Review](../elements/peer-review.md). Presents reports and demos and submits them for peer review.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Five-week modular online course structure following the Architecture of Engagement framework](architecture-of-engagement-modular-mentor-course.md)

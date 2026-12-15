@@ -43,6 +43,12 @@ The article's organizing design account is that physical components (3D-printed 
 ### Claims
 - [Medusa Blood Flow Simulation Highest Rated](../claims/medusa-blood-flow-simulation-highest-rated.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trajectory planning** (planning): [Simulation](../elements/simulation.md). Plans a surgical trajectory that the physical skull and silicone brain lobes restrict to achievable real-world scenarios.
+2. **Clip application** (practice): [Simulation](../elements/simulation.md). Applies clips on patient-specific virtual models with non-destructive interaction and unlimited training iterations.
+3. **Strategy assessment** (assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has the chosen clipping strategy objectively assessed through the virtual blood flow calculation.
+
 ## Related Designs
 - Medusa Mixed Reality Clipping Simulator
 

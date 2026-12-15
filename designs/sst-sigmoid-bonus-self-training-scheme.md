@@ -48,6 +48,15 @@ The SST scheme motivates voluntary, unsupervised multiple-choice homework by add
 - [Homework participants scored sensibly higher on the initial level test (0.39 vs 0.31), suggesting self-selection into the scheme](../claims/sst-level-test-self-selection-039-vs-031.md) [~W]
 - [Class averages fluctuated little across the four cohorts 2014-15 to 2017-18, arguing against cohort or test-difficulty bias](../claims/sst-cohort-averages-stable-across-years.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opt in** (choose): no wiki element named. Decide voluntarily to take part in the homework scheme.
+2. **Self-train** (practice): no wiki element named. Work through unsupervised multiple-choice exercises matching the course calculations.
+3. **Return homework** (submit): [Submission](../elements/submission.md). Return the completed homework so it can be computer-graded.
+4. **Computer grading** (grade): [Assess performance](../elements/assess-performance.md). Have the homework scored automatically into homework points.
+5. **Mid-term test** (measure): [Assess performance](../elements/assess-performance.md). Sit the supervised mid-term test that the bonus is weighted against.
+6. **Sigmoid bonus** (weight): no wiki element named. Receive the mid-term grade plus a sigmoidally weighted homework bonus.
+
 ## Related Designs
 - 
 

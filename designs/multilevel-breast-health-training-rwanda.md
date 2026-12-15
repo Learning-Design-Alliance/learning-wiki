@@ -50,6 +50,14 @@ The intervention trained three levels of Rwanda's health system simultaneously. 
 - [Rwanda Breast Training Biopsy Incidence](../claims/rwanda-breast-training-biopsy-incidence.md) [+M]
 - [Rwanda Breast Training Early Stage Incidence](../claims/rwanda-breast-training-early-stage-incidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Symptom training** (teach): no wiki element named. Teaches all three levels the signs and symptoms of benign and malignant breast disease, with CHWs learning the message that community members should visit their health center for any breast symptom.
+2. **Skills training** (train): no wiki element named. Trains nurses to perform clinical breast examination and hospital clinicians in diagnostic breast ultrasound and ultrasound-guided core needle biopsy.
+3. **Clinical algorithms** (equip): [Procedural Information](../elements/procedural-information.md). Gives nurses simple clinical algorithms for managing breast symptoms.
+4. **Ongoing mentorship** (support): [Provide guidance](../elements/provide-guidance.md). Sustains nurses with ongoing mentorship from a hospital-based nurse-midwife trained in breast health.
+5. **Weekly breast clinics** (apply): no wiki element named. Has trained hospital clinicians put ultrasound and biopsy skills to work in newly launched weekly breast clinics.
+
 ## Related Designs
 - 
 

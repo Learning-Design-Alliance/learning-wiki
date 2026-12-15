@@ -45,6 +45,15 @@ The article's MCL architecture combines asynchronous and synchronous collaborati
 ### Claims
 - Group Application Android Mcl [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Store content** (captures materials): no wiki element named. Participants store files, audio and video in the store component.
+2. **Publish to feed** (shares content): no wiki element named. Learners upload their stored materials to their RSS feed.
+3. **Notify group** (alerts members): [Communication Channels](../elements/communication-channels.md). The requesting user multicasts a message to notify their collaborative group.
+4. **Retrieve materials** (gets content): no wiki element named. Group members download the required information from the requesting user's RSS feed.
+5. **Collaborate asynchronously** (works together): [Peer Collaboration](../elements/peer-collaboration.md). Members begin collaboration on the shared multimedia materials.
+6. **Discuss synchronously** (talks in real time): [Collaborative Discussion](../elements/collaborative-discussion.md). All members join real-time audio and video discussion via H.323 point-to-multipoint communication.
+
 ## Related Designs
 - 
 

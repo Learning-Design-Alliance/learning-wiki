@@ -46,6 +46,16 @@ Each lesson conformed to the same instructional format with seven activities: st
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): structuring each small-group lesson around one story: pre-teaching vocabulary in story context, reading the story aloud, having children retell it as a group and individually with story-grammar icons as support, and closing with vocabulary review
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vocabulary pre-teaching** (pre-teach): no wiki element named. Introduces targeted vocabulary words in the context of the story before reading.
+2. **Story reading with icons** (present): [Graphic Organizers](../elements/graphic-organizers.md). Reads the story aloud twice while icons representing story grammar elements support the telling.
+3. **Story-part naming** (practice): [Practice](../elements/practice.md). Children name the parts of the story using Story Gestures.
+4. **Group retell** (guided practice): [Guided Practice](../elements/guided-practice.md). The small group retells the story together with icon supports each session.
+5. **Individual retell** (independent practice): [Fading](../elements/fading.md). Each child retells the story alone as visual supports are progressively removed.
+6. **Peer listening games** (engage): [Practice](../elements/practice.md). Waiting peers play listening games such as Story Bingo, Story Cubes, and Story Sticks.
+7. **Vocabulary review** (review): no wiki element named. The lesson closes by reviewing the targeted vocabulary using photos or classroom objects.
+
 ## Related Designs
 - 
 

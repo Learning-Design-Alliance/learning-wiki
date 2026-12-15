@@ -42,6 +42,17 @@ The article uses the Entrustable Professional Activities (EPA) framework as the 
 ### Claims
 - [Large Scale Summative Pj Osce Feasible German Model Curriculum](../claims/large-scale-summative-pj-osce-feasible-german-model-curriculum.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Aligned clerkships** (build competence): [Practice](../elements/practice.md). Acquires practical clinical competencies during the curriculum and clinical clerkships whose objectives align with the selected EPAs.
+2. **EPA-based OSCE stations** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Performs clinical tasks at examination stations structured around the EPAs defined in the NKLM.
+3. **Readiness verdict** (judge readiness): [Summative Assessment](../elements/summative-assessment.md). Is judged summatively on whether acquired competencies suffice to enter the Practical Year.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+- [Summative Assessment](../principles/summative-assessment.md)
+- [Educational Readiness](../principles/educational-readiness.md)
+
 ## Related Designs
 
 - [Competency-based medical education with entrustable professional activities as a structured framework to define, assess, and operationalize competencies in prehospital pediatric care](cbme-epa-framework-prehospital-pediatric-care.md)

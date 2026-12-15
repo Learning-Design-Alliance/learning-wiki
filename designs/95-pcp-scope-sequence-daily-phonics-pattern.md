@@ -39,6 +39,13 @@ The program organizes instruction around a scope and sequence of lessons per gra
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sequenced lesson progression** (sequence): no wiki element named. Moves lesson by lesson through the grade's scope and sequence of phonics skills.
+2. **Daily explicit phonics lesson** (teach): [Explicit Teaching](../elements/explicit-teaching.md). Receives a short daily session of explicit instruction focused on the lesson's specific phonics skills.
+3. **High-frequency word examples** (example): no wiki element named. Studies the examples of high-frequency words each lesson provides.
+4. **Related skills information** (extend): no wiki element named. Reads the lesson's information about other skills addressed within the topic.
+
 ## Related Designs
 - 
 

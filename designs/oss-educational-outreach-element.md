@@ -39,6 +39,13 @@ OSS was an educational outreach package delivered monthly over nine months at ea
 ### Claims
 - [Oss No Additional Competence Impact](../claims/oss-no-additional-competence-impact.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Themed didactic sessions** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend multidisciplinary didactic sessions structured around the visit's theme, such as emergency assessment, triage and treatment.
+2. **Discipline break-outs** (practice): no wiki element named. Join discipline-specific break-out sessions for their own discipline.
+3. **Clinical and lab mentoring** (mentor): [Provide guidance](../elements/provide-guidance.md). Receive clinical and laboratory mentoring from the four-member mobile team at their facility.
+4. **Continuous quality improvement** (improve): [Assess performance](../elements/assess-performance.md). Carry out continuous quality improvement activities organized around facility performance indicators.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,17 @@ Quantum Forge (Q-Forge) is an upper-division, two-semester capstone course at CU
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): student teams sustain year-long inquiry on an authentic, industry-supplied driving problem and produce a tangible deliverable, such as optimizing a heat exchanger for a dilution refrigerator
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Partner with a quantum company** (situate): [Problem Scenario](../elements/problem-scenario.md). Join a student team partnered with a quantum-industry company and take on its authentic project.
+2. **Build workforce skills** (instruct): [Provide guidance](../elements/provide-guidance.md). Attend weekly lectures and skill-development modules that build skills for the quantum workforce.
+3. **Visit quantum companies** (expose): no wiki element named. Tour local quantum companies during class meetings to see the industry firsthand.
+4. **Meet partner employees** (connect): no wiki element named. Interact with the partner company's employees throughout the year.
+5. **Carry out the project** (apply): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Apply skills with the team to the company's project, such as optimizing heat exchangers for a dilution refrigerator.
+
 ## Related Designs
 - 
 

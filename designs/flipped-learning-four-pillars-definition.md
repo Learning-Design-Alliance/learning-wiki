@@ -40,6 +40,16 @@ The article presents flipped learning, per the 2014 Flipped Learning Network, as
 - [Gamification Flipped Environment Higher Knowledge Scores](../claims/gamification-flipped-environment-higher-knowledge-scores.md) [+M]
 - [Gamification Methods Higher Satisfaction](../claims/gamification-methods-higher-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students read the content before class to build foundational knowledge individually.
+2. **In-class scenario solving** (apply): [Problem Scenario](../elements/problem-scenario.md). Students solve scenario assignments in class.
+3. **Guided application** (guide): [Provide guidance](../elements/provide-guidance.md). The instructor guides students in applying concepts and engaging creatively with content.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

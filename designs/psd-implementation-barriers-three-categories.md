@@ -39,6 +39,13 @@ The baseline audit revealed five barriers that the authors grouped into three ca
 ### Claims
 - [Psd Baseline Audit Poor Compliance](../claims/psd-baseline-audit-poor-compliance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline audit** (diagnose): [Assess performance](../elements/assess-performance.md). Audits current practice on the neurology ward to reveal barriers to evidence-based depression care.
+2. **Brainstorming meeting** (surface barriers): [Challenge Identification](../elements/challenge-identification.md). Convenes working group members to identify barriers before selecting strategies.
+3. **Categorizing barriers** (organize): [Data Analysis](../elements/data-analysis.md). Groups the identified barriers into system-related, nurse-related, and patient-related categories.
+4. **GRiP strategy mapping** (select strategies): no wiki element named. Uses the barrier taxonomy to organize the GRiP matrix linking each barrier to strategies such as optimized workflow, financial incentives, group training, and education materials.
+
 ## Related Designs
 - 
 

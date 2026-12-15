@@ -41,6 +41,14 @@ The pandemic-modified laboratory course delivered weekly materials online: TAs r
 ### Claims
 - [Kahoot Players Significant Gains Non Players Not](../claims/kahoot-players-significant-gains-non-players-not.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Get weekly materials** (prepare): no wiki element named. Receives the laboratory manual, worksheets, videos, virtual experiments, and Kahoot! access codes from the class website before meetings.
+2. **Watch weekly videos** (instruct): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watches TA-recorded narrated experiment and theory videos for the week's laboratory.
+3. **Run virtual experiment** (simulate): [Simulation](../elements/simulation.md). Follows instructions to carry out simulated experiments in PhET-based web virtual laboratories.
+4. **Analyze and conclude** (analyze): [Data Analysis](../elements/data-analysis.md). Collects data from the simulated experiments, performs error analysis, and draws conclusions.
+5. **Optional Kahoot! quiz** (reinforce): [Optional Quizzes or Discussion Sections](../elements/optional-quizzes-or-discussion-sections.md). Optionally answers nine quiz questions whose answers can be found in the manual or videos.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,15 @@ The paper sketches a wholetheme K-12 classroom in which a broadly based year-lon
 
 - [Luminous Science Transdisciplinary Curriculum](luminous-science-transdisciplinary-curriculum.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Questioning** (frame questions): [Question Formulation](../elements/question-formulation.md). Students begin the cycle by generating questions within the year-long theme.
+2. **Problem formulation** (define problems): no wiki element named. Students reflectively formulate problems from their questions.
+3. **Solution creation** (generate solutions): no wiki element named. Students create possible solutions to the problems they have formulated.
+4. **Data collection** (gather data): [Investigate](../elements/investigate.md). Students collect data relevant to their hypothesized solutions.
+5. **Testing solutions** (test hypotheses): [Experimentation](../elements/experimentation.md). Students construct a test of their hypothesized solutions.
+6. **Reflection on results** (reflect): [Reflection](../elements/reflection.md). Students reflect upon the results, with learning located in the reflective process following activity.
+
 ## Examples
 -
 

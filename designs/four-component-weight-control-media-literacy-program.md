@@ -46,6 +46,13 @@ The intervention comprised four sequenced components: "(1) Unmasking the Tricks:
 - [The media literacy intervention showed no significant effect on adolescents’ purchase intentions for weight-control products](../claims/media-literacy-intervention-no-effect-on-purchase-intention.md) [+W]
 - [Intervention-group students improved significantly from baseline to follow-up on conceptual and critical media literacy and persuasion resistance efficacy, while the comparison group did not change](../claims/intervention-group-significant-prepost-gains-comparison-unchanged.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unmasking the Tricks** (recognize tactics): [Class Discussion](../elements/class-discussion.md). Students learn to recognize the purposes and tactics of digital marketing for weight-control products.
+2. **Digital Sleuths** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students explore algorithms and the sponsorship economic models behind digital marketing.
+3. **Armor Up** (practice resistance): no wiki element named. Students practice resistance strategies against persuasive digital marketing messages.
+4. **Creative Crusaders** (create): no wiki element named. Students create reverse marketing posts tailored to adolescents.
+
 ## Related Designs
 
 - [Three-component theory-based session sequence: awareness session, motivation session, then two practical skills sessions](awareness-motivation-skills-session-sequence.md)

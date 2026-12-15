@@ -41,6 +41,13 @@ The MTIS treatment was incorporated into the teaching methods course at the Univ
 - [Mtis No Effect Mathematics Teaching Efficacy](../claims/mtis-no-effect-mathematics-teaching-efficacy.md) [+M]
 - [Mtis No Effect Personal Teaching Efficacy](../claims/mtis-no-effect-personal-teaching-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Math-enhanced lesson lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Receives a lecture on the seven components of a math-enhanced lesson, added beyond the course's normal requirements.
+2. **NCTM sub-standards assignment** (assign): no wiki element named. Is randomly assigned NCTM sub-standards to contextualize within agriculture for the upcoming math-enhanced lessons.
+3. **Math-enhanced micro-teaching** (practice): [Peer Teaching](../elements/peer-teaching.md). Delivers two required math-enhanced micro-teaching lessons to peers using the seven components.
+4. **Peer lesson observation** (observe): [Role-Playing](../elements/role-playing.md). Watches up to 12 peer math-enhanced lessons while roleplaying as secondary students.
+
 ## Related Designs
 - 
 

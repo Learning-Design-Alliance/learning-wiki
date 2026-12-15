@@ -45,6 +45,13 @@ A standardized educational intervention developed from prior overdose education 
 - [Delivery Modality No Differential Superiority](../claims/delivery-modality-no-differential-superiority.md) [+M]
 - [Od Education High Acceptability All Modalities](../claims/od-education-high-acceptability-all-modalities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (orient): no wiki element named. Learners move through the 3 introductory slides that open the computer curriculum in Qualtrics.
+2. **Opioid effects** (instruct): [Direct instruction](../elements/direct-instruction.md). Learners view educational slides teaching the first knowledge domain, the effects of opioids.
+3. **Overdose risks and symptoms** (instruct): [Direct instruction](../elements/direct-instruction.md). Learners view educational slides teaching how to recognize opioid overdose symptoms and risk factors.
+4. **Overdose response** (instruct): [Direct instruction](../elements/direct-instruction.md). Learners view educational slides teaching the recommended naloxone-free response behaviors.
+
 ## Related Designs
 - 
 

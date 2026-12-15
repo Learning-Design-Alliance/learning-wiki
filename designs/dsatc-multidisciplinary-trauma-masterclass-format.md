@@ -45,6 +45,13 @@ The DSATC course is a three-day multidisciplinary masterclass combining the surg
 - [Trauma Masterclass Self Efficacy Increase](../claims/trauma-masterclass-self-efficacy-increase.md) [+M]
 - [Porcine Lab Hands On Workshops Most Educational](../claims/porcine-lab-hands-on-workshops-most-educational.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Work through the DSTC course manual and recommended anesthesiology articles before the course days.
+2. **Lectures** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend lectures on trauma care during the three physical course days.
+3. **Small-group case discussions** (apply): [Case-Based Learning](../elements/case-based-learning.md). Discuss trauma cases in small groups to apply surgical and anesthetic concepts.
+4. **Hands-on lab workshops** (practice): [Simulation](../elements/simulation.md). Work simulated trauma cases in multidisciplinary teams at operating tables in the anatomy and porcine laboratories.
+
 ## Related Designs
 - 
 

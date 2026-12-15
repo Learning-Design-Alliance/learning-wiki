@@ -40,6 +40,13 @@ A low-cost teaching-laboratory kit for demonstrating the acoustic Doppler effect
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up apparatus** (prepare): no wiki element named. Aim a 40 kHz transmitter and receiver at a spinning computer fan.
+2. **Acquire Doppler signal** (capture): [Experimentation](../elements/experimentation.md). Record the reflected-wave Doppler signal from the spinning fan with the DrDAQ ADC.
+3. **Average spectra** (analyze): [Data Analysis](../elements/data-analysis.md). Examine the frequency spectrum of the received signal in PicoScope.
+4. **Export and interpret** (interpret): [Data Analysis](../elements/data-analysis.md). Work with the exported spectral data in Excel to connect the measurement to astrophysical redshift.
+
 ## Related Designs
 
 - [Off-the-shelf Doppler measurement apparatus: PC, directional microphone, digital voice recorder, and GNU Octave spectrum analysis](off-shelf-doppler-apparatus-kit.md)

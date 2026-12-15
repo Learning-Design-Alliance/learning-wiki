@@ -46,6 +46,13 @@ A laboratory analogue of a classroom used to measure learning, attention, and ar
 - [Sleepy behaviors (eyes closed, head down) showed medium-sized but non-significant effects of sleep restriction](../claims/sleepy-behaviors-nonsignificant-medium-effects.md) [+W]
 - [Experimental sleep restriction causally extends adolescent sleep-loss effects beyond sleepiness to attention and learning](../claims/sleep-restriction-effects-extend-beyond-sleepiness.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take the seat** (situate): no wiki element named. Sit behind a table facing the television positioned about six feet away.
+2. **Watch the film** (view): no wiki element named. View a 30-minute educational film presented on the television.
+3. **Complete the quiz** (assess): [Quizzes](../elements/quizzes.md). Answer a 12-item multiple-choice quiz on the film content.
+4. **Be monitored** (record): no wiki element named. For a subset, be video-recorded and EEG-monitored across the session.
+
 ## Related Designs
 
 - [CytonRK: a custom head-mounted portable EEG recorder for classroom use](cytonrk-portable-eeg-headset.md)

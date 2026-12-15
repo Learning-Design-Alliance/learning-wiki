@@ -40,6 +40,13 @@ The article develops a methodological system of blended learning in computer sci
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target setting** (Set goals): no wiki element named. Establishes the educational demands and state standards the course must meet.
+2. **Content development** (Build skills): no wiki element named. Develops learners' information-activity skills and ICT modelling.
+3. **Roadmap activity** (Guide process): [Procedural Information](../elements/procedural-information.md). Learners follow a schedule and roadmap with determined check points in the subject information environment.
+4. **Rated assessment** (Score performance): [Assess performance](../elements/assess-performance.md). A module and rating system scores learners against their competency development level.
+
 ## Related Designs
 
 - [Eight-stage methodology for developing and validating e-teaching materials, from goal setting through correction to efficiency checking](eight-stage-e-teaching-materials-development-methodology.md)

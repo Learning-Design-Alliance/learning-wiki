@@ -49,6 +49,18 @@ A three-session workshop implementing all six BOPPPS stages for pre-anesthesia c
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): the workshop explicitly runs all six BOPPPS phases—Telegram bridge-in video, stated objectives, diagnostic pre-quiz, scenario-based participatory learning (simulation, role-play, discussion, problem-solving), group case-scenario post-assessment, and instructor summary—adapted to pre-anesthesia care
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in video** (hook): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Receives a bridge-in video through a Telegram group before class.
+2. **Objectives and pre-assessment** (orient and diagnose): [Practice Testing](../elements/practice-testing.md). Gets guiding questions, objectives, and a diagnostic quiz before the session.
+3. **Participatory learning** (active practice): [Simulation](../elements/simulation.md). Practices pre-anesthesia care through simulation, role-play, group discussion, and problem-solving.
+4. **Real-time feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receives formative feedback during the scenario-based activities.
+5. **Post-assessment** (assess): no wiki element named. Completes a group case-scenario assessment after the participatory phase.
+6. **Summary** (consolidate): no wiki element named. Hears an instructor summary closing the session.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [BOPPPS-plus-scenario-simulation training program for junior circulating nurses](boppps-scenario-simulation-training-program-element.md)

@@ -41,6 +41,14 @@ A set of six writing tasks administered to the experimental group over one semes
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Biweekly writing task** (assign): [Writing Prompts](../elements/writing-prompts.md). Receives a writing task every two weeks tied to a theme prescribed in the textbook.
+2. **Collaborative product** (collaborate): [Group Work](../elements/group-work.md). Produces a group product such as a poster, brochure, advertisement, or news report on the topic.
+3. **Individual paragraph** (write): no wiki element named. Writes an individual paragraph on the same topic as the group product.
+4. **WhatsApp sharing** (share): [Submission](../elements/submission.md). Posts the group product and individual paragraph in the WhatsApp group.
+5. **Peer commenting** (respond): [Peer Review](../elements/peer-review.md). Comments on the work classmates have shared in the WhatsApp group.
+
 ## Related Designs
 - 
 

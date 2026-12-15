@@ -42,6 +42,14 @@ A grade-by-grade curriculum (Table 1) that defers formal arithmetic drills until
 - [Benezet Deferred Arithmetic 4 Month Catchup](../claims/benezet-deferred-arithmetic-4-month-catchup.md) [+M]
 - [Steamer Problem Experimental Second Graders](../claims/steamer-problem-experimental-second-graders.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Everyday numeracy** (builds numeracy): no wiki element named. Builds numbers, telling time, measurement, and estimation through games, license plates, and other everyday activities.
+2. **Wide reading** (supplies material): [Assigned Readings](../elements/assigned-readings.md). Gives children many books to read as the raw material for later talk.
+3. **Oral storytelling** (develops expression): no wiki element named. Encourages oral English by having children tell the stories of the books they read.
+4. **Arithmetic as needed** (responsive teaching): no wiki element named. Teaches arithmetic when the need comes up, kept off the plane of formal drill.
+5. **Formal arithmetic drills** (formalizes arithmetic): [Drill & Practice](../elements/drill-practice.md). Introduces formal arithmetic drills only once learners reach grade 6.
+
 ## Related Designs
 - 
 

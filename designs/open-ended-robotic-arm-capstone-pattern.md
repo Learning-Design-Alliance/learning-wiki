@@ -39,6 +39,14 @@ The course culminated in "an open ended, ill structured final design project as 
 ### Claims
 - [Assimilator Higher Open Ended Synchronous Online](../claims/assimilator-higher-open-ended-synchronous-online.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Capstone brief** (launch): [Problem Scenario](../elements/problem-scenario.md). Takes on the course's culminating challenge, an open-ended, ill-structured robotic-arm project worth 25% of the grade, inside a work envelope simulating real engineering constraints.
+2. **Pair and divide** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Works in teams of two over the 4-week window, splitting responsibility for arm and gripper components.
+3. **Open-ended design** (explore): no wiki element named. Generates a robotic-arm solution in Solid Edge solid modeling software capable of picking up a ping pong ball and a pencil.
+4. **Economy choices** (decide): [Decision-Making](../elements/decision-making.md). Weighs cost and material trade-offs while keeping the design within the given work envelope.
+5. **Constraint check and demo** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has the finished solution analyzed against size and economy constraints and demonstrates it via animation.
+
 ## Related Designs
 
 - [Capstone engineering design process with free exploration for novice robotics learners](ev3-capstone-design-process-pattern.md)

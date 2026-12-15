@@ -43,6 +43,14 @@ The article describes Duolingo's design as scaffolding, in which learners progre
 
 - [Game-Based Mastery Learning (e.g., Duolingo Pattern)](../patterns/game-based-mastery-learning.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unit practice** (practice): [Practice](../elements/practice.md). Work through answer items grouped into manageable units.
+2. **Heart loss** (assess): [Assess performance](../elements/assess-performance.md). Record incorrect answers as lost hearts to gate advancement.
+3. **Error feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Show incorrect answers the user can learn from.
+4. **Session cutoff** (constrain): no wiki element named. End the day's session once all hearts are gone.
+5. **Level advance** (gate progression): [Mastery Progression](../elements/mastery-progression.md). Move into the next level only after showing competence at the previous one.
+
 ## Examples
 -
 

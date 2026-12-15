@@ -40,6 +40,13 @@ The article proposes a 'Hidden Time' t*, defined as "a time not detected by the 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conventional-clock free-fall attempt** (experience): [Experimentation](../elements/experimentation.md). Students first time a free-fall themselves with a conventional clock and run into the limits of precise time measurement.
+2. **Hidden Time discussion** (reframe): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Introduce the Hidden Time t* as undetected time that accounts for the initial Y-offset.
+3. **Three-time distinction** (distinguish): no wiki element named. Separate effective motion time tx, chronometer-measured time tm, and hidden t* in the incline experiment.
+4. **Bridge to time dilation** (derive): no wiki element named. Match the experimental H = H(tm) relations to the theoretical H = H(tx) model to set up time-dilation-like derivations.
+
 ## Related Designs
 - 
 

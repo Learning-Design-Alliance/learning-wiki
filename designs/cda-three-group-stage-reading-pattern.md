@@ -40,6 +40,15 @@ During treatment, students were divided into three groups, each addressing one s
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form analysis groups** (grouping): no wiki element named. Students are divided into three groups, each addressing one stage of CDA analysis.
+2. **Describe** (describe): no wiki element named. Group A describes vocabulary and sentence structure using context.
+3. **Interpret** (interpret): no wiki element named. Group B interprets by writing about the topic from background knowledge.
+4. **Explain** (explain): [Guided Inquiry](../elements/guided-inquiry.md). Group C explains using a question list, bringing ideologies and reading against the text.
+5. **Present results** (present): [Whole-Class Sharing](../elements/whole-class-sharing.md). Representatives of each group present their analysis results to the class.
+6. **Integrated discussion** (integrate): [Class Discussion](../elements/class-discussion.md). The three layers are integrated in a whole-class discussion with teacher support.
+
 ## Related Designs
 - 
 

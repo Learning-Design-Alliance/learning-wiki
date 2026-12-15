@@ -40,6 +40,13 @@ Two reading-response treatments used to integrate HOTS into an ESL reading cours
 - [Hots Task1 Online Response Positive Perceptions](../claims/hots-task1-online-response-positive-perceptions.md) [+W]
 - [Hots Task2 Offline Response Positive Perceptions](../claims/hots-task2-offline-response-positive-perceptions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group debate** (Elicit views): [Peer Interaction](../elements/peer-interaction.md). Debate the issue in class groups, voicing views and drawing on prior knowledge before the reading work.
+2. **Read articles** (Build input): [Assigned Readings](../elements/assigned-readings.md). Read pre-selected newspaper articles on crime and on the goods and services tax.
+3. **Critical response** (Critique): no wiki element named. Post a critical response to the issues either online via the i-learn portal or offline as handwritten comments pasted on the board.
+4. **Essay assignment** (Assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Complete an essay assignment following each reading-response task.
+
 ## Related Designs
 - 
 

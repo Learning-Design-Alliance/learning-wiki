@@ -41,6 +41,13 @@ The CPE assignment provides students a structured Jupyter Notebook template guid
 ### Claims
 - [Student Cpe Ct Engagement Baseline](../claims/student-cpe-ct-engagement-baseline.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem Statement** (frame): no wiki element named. Students define the problem and its system boundaries with a uniform sign convention.
+2. **First Iteration/Solution** (model): [Experimentation](../elements/experimentation.md). Students build a first computational solution and test hypotheses on the notebook canvas.
+3. **Second Iteration/Solution** (refine): [Model Revision](../elements/model-revision.md). Students critique or improve upon their first model and implement refinement.
+4. **Conclusion** (argue): [Argument Construction](../elements/argument-construction.md). Students synthesize their findings into a scientific argument.
+
 ## Related Designs
 - 
 

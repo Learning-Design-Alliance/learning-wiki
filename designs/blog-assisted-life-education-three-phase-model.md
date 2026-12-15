@@ -45,6 +45,15 @@ The article proposes an ideal instructional model, shown in Figure 5, organized 
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): its implementation sequence has students commit to their own blog publication, juxtapose it with other groups' posts, critique via comments, and revise their own work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (prepare): no wiki element named. Teachers design topics, become familiar with blog functions, and arrange heterogeneous grouping before students begin.
+2. **Film and experiential activities** (experience): no wiki element named. Learners watch films and take part in experiential activities at the start of implementation.
+3. **Blog publication** (produce): [Submission](../elements/submission.md). Students publish their own work on the blog.
+4. **Cross-group reading and comments** (critique): [Peer Review](../elements/peer-review.md). Students read other groups' posts and critique them via comments.
+5. **Revision** (revise): no wiki element named. Students revise their own posts in response to the comments received.
+6. **Finish** (revisit): [Hypertext Navigation](../elements/hypertext-navigation.md). Instructional films, learning sheets, data, photos, and portfolios remain on the blogs for students to browse at any time.
+
 ## Related Designs
 
 - [Uschool blog platform with e-portfolio scoring for blog-assisted life education](uschool-blog-platform-eportfolio-element.md)

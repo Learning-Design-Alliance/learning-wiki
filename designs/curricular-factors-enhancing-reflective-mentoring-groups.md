@@ -43,6 +43,13 @@ The article identifies a set of program setup factors that participants said cou
 - [Obligation Without Coercion Mentoring Participation](../claims/obligation-without-coercion-mentoring-participation.md) [+M]
 - [Pivotal Point Courage Security Reflective Groups](../claims/pivotal-point-courage-security-reflective-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Program orientation** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens with a comprehensive explanation of what professional competence means and why reflection matters, with the school's values openly stated.
+2. **Curricular integration** (connect): no wiki element named. Embeds the group work meaningfully into the whole curriculum, linked to experiences that can evoke dilemmas.
+3. **Group entry and trust** (compose): no wiki element named. Places students in randomized mentoring groups where participation is obliged without coercion while security, trust and interest in each other develop.
+4. **Moderated reflective discourse** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Engages in reflective discourse in the mentoring group, facilitated by moderators who participate as positive peer and faculty role models and learning group members.
+
 ## Related Designs
 - 
 

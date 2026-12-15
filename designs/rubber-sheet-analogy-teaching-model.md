@@ -39,6 +39,11 @@ The rubber sheet analogy (RSA) compares the fabric of space-time to a stretched 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rubber sheet model** (illustrates): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Compares the fabric of space-time to a stretched rubber sheet, where a weight makes a warp and a marble falls toward or around it.
+2. **Weaknesses card** (confronts limits): no wiki element named. Explicitly addresses what the analogy hides, such as the temporal dimension and the friction that exists on the sheet but not in the Universe.
+
 ## Related Designs
 - 
 

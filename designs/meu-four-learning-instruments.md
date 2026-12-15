@@ -39,6 +39,12 @@ The program classifies its activity designs by dominant learning instrument. "We
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening activity** (engage): [Gain attention](../elements/gain-attention.md). Begin each lesson with a toy, game, role-play, or history activity.
+2. **Formal explanation** (instruct): no wiki element named. Follow the opening activity with formal explanation of the concept.
+3. **Drawing out meaning** (consolidate): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Have the teacher draw out meaning so the activity connects to conceptual understanding.
+
 ## Related Designs
 - 
 

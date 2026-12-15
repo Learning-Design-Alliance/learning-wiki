@@ -42,6 +42,19 @@ The article's experimental course followed a structured flipped pattern: before 
 ### Claims
 - [Flipped Learning Higher Exam Scores Preservice Teachers](../claims/flipped-learning-higher-exam-scores-preservice-teachers.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each course unit around recorded lecture videos as shared input: staged steps and electronic question forms prepare students before viewing, students watch the 10-15 minute videos as the common content presentation, and in-class group discussion plus after-class group work consolidate and apply what the videos presented
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch 10-15 minute recorded lecture videos in staged steps before class.
+2. **Monitoring forms** (monitor): no wiki element named. Complete electronic forms with 3-5 random questions that monitor activity and guide preparation.
+3. **In-class group activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Learn through group discussion and in-class activities using varied group-work techniques.
+4. **After-class group work** (consolidate): no wiki element named. Do group work and assignments after class.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [OCW-integrated flipped classroom: pre-class self-study of open course materials followed by in-class collaborative group learning with TA support](ocw-flipped-classroom-two-stage-design.md)

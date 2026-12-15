@@ -41,6 +41,18 @@ A set of example-tracing tutors for fractions learning created with the Cognitiv
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](../claims/interleaved-representations-better-learning.md) [~W]
 - [CTAT-built example-tracing tutors have been shown to be effective in helping students learn in real educational settings, often with large pre/post effect sizes.](../claims/example-tracing-tutors-effective-real-settings-large-effect-sizes.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trace tutor examples** (study examples): no wiki element named. Work through example-tracing tutors covering fraction identification through fraction addition.
+2. **Manipulate a representation** (concretize): [Concrete Modeling](../elements/concrete-modeling.md). Manipulate one graphical representation — pie chart, numberline, or set — before solving symbolically.
+3. **Solve symbolically** (practice): [Guided Practice](../elements/guided-practice.md). Solve the fraction problem symbolically after working with the graphic.
+4. **Get feedback and hints** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive error feedback and three-level hints on their steps.
+5. **Self-explain** (explain): no wiki element named. Select a self-explanation answer from a drop-down menu.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

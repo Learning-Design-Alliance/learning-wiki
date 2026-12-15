@@ -39,6 +39,12 @@ The BOLOS Time 2 battery included a 12-week diary study in which participants co
 ### Claims
 - [Weekly Control Correlates With Memory Problems](../claims/weekly-control-correlates-with-memory-problems.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **End-of-week report** (record): [Journaling](../elements/journaling.md). Completes a weekly report of everyday experiences covering memory problems, perceived control, and health and well-being.
+2. **Mail-back** (submit): no wiki element named. Fills out the paper-and-pencil diary at home and mails it back within 24 hours.
+3. **Twelve-week participation** (sustain): no wiki element named. Repeats the weekly diary across the 12-week study, completing at least two weeks with complete Time 1 and Time 2 data for inclusion.
+
 ## Related Designs
 - 
 

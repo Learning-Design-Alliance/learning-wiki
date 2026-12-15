@@ -59,6 +59,14 @@ ELPAS is an online course developed at Freiburg University focusing on "team wor
 - [Elpas Systems Thinking Gain](../claims/elpas-systems-thinking-gain.md) [+M]
 - [Elpas Attitude Dimension Gains](../claims/elpas-attitude-dimension-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Course access** (entry): [Learning Management Systems](../elements/learning-management-systems.md). Log into the course on the university's ILIAS platform with a student ID and course-specific password.
+2. **Module navigation** (navigation): [Hypertext Navigation](../elements/hypertext-navigation.md). Complete the three linked major modules in any order the learner chooses.
+3. **Virtual group work** (collaboration): no wiki element named. Work through the course together in a virtual group of six students.
+4. **Case-based activities** (application): [Case-Based Learning](../elements/case-based-learning.md). Work on multiple choice tests, video analysis and case studies.
+5. **Course completion** (completion): no wiki element named. Finish the course within three months at a total study time of 6 to 8 hours.
+
 ## Related Designs
 - 
 

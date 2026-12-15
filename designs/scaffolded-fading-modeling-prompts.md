@@ -42,6 +42,15 @@ A course-level design pattern in which lab guides early in the semester contain 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): running its guided labs through the modeling steps—constructing a model, predicting, collecting data, comparing, and refining—with explicit prompts for each phase that fade across the semester
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompted modeling labs** (guided practice): [Guided Practice](../elements/guided-practice.md). Work through each lab's modeling steps—constructing a model, predicting, collecting data, comparing, refining—with explicit prompts in early-semester guides.
+2. **Fading prompts** (fading support): [Fading Scaffolding](../elements/fading-scaffolding.md). Progressively lose the explicit prompts as later guides give more freedom about when and how to model.
+3. **Independent modeling** (independent application): no wiki element named. Apply modeling to experiments without prompts, with internalization expected in later weeks.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

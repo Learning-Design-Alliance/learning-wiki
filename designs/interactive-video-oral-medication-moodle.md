@@ -41,6 +41,11 @@ A faculty-produced interactive educational video demonstrating oral medication a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab video viewing** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the three-part interactive video demonstrating oral medication administration, released on Moodle before the laboratory session.
+2. **Laboratory session** (practice): no wiki element named. Attend the laboratory session for which the video was released two days earlier.
+
 ## Related Designs
 - 
 

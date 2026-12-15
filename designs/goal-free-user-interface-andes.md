@@ -45,6 +45,13 @@ A goal-aligned user interface displays relevant goals as blank boxes or constrai
 - [Shapiro Equation Decomposition Algorithm](../claims/shapiro-equation-decomposition-algorithm.md) [+M]
 - [Heuristic Blame Assignment Kappa 078](../claims/heuristic-blame-assignment-kappa-078.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter solution steps** (solve): no wiki element named. Work the physics problem by entering solution steps — anywhere and in any order on the goal-free blank canvas, or into goal-marked boxes in the goal-aligned interface.
+2. **Get immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate feedback on each entered step so the student stays on a recognizable solution path.
+3. **Request hints** (guide): [Provide guidance](../elements/provide-guidance.md). Call up goal scaffolding on demand via next-step and what's-wrong hint buttons when stuck.
+4. **Embedded assessment** (assess): [Assess performance](../elements/assess-performance.md). Have steps recognized for correctness and blame assigned for errors without location-based goal cues.
+
 ## Related Designs
 - 
 

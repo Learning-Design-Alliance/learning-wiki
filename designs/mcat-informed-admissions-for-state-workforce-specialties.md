@@ -40,6 +40,14 @@ The article recommends that public state medical schools charged with meeting st
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select at admission** (screen): no wiki element named. Use the predictive link between MCAT and USMLE scores to admit students suited to a needed specialty.
+2. **Support exam preparation** (support): [Provide guidance](../elements/provide-guidance.md). Give admitted students extra study support for the USMLE licensing examinations.
+
+## Principles Applied
+- [Link program elements to workforce entry points and employer-recognized credentials so learners see an immediate economic payoff](../principles/link-programs-to-workforce-entry.md)
+
 ## Related Designs
 - [Usmle Scores Associated With Residency Specialty Manova](../claims/usmle-scores-associated-with-residency-specialty-manova.md)
 

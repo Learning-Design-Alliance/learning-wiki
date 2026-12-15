@@ -45,6 +45,14 @@ The HybridLab method at the Lithuanian University of Health Sciences combines di
 - [Hybridlab Correct Action Sequence](../claims/hybridlab-correct-action-sequence.md) [+M]
 - [Hybridlab Satisfaction Higher Confidence Similar](../claims/hybridlab-satisfaction-higher-confidence-similar.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online platform study** (prepare): no wiki element named. Study the course content by distance learning on the e-learning platform before practical training.
+2. **Entry test** (gate): [Assess performance](../elements/assess-performance.md). Pass an online test of 10 questions with a perfect score to be allowed to start practical training.
+3. **Peer hands-on simulation** (practice): [Simulation](../elements/simulation.md). In groups of three, work through electronic scenarios in the skill lab using tablets, checklists and learning algorithms.
+4. **Peer feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive direct feedback from fellow learners on their performance in the training sessions.
+5. **Remote instructor assessment** (assess): [Assess performance](../elements/assess-performance.md). Have video-recorded sessions reviewed remotely by teachers who give feedback by email.
+
 ## Related Designs
 - 
 

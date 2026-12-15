@@ -51,6 +51,16 @@ A lesson-level design pattern the article demonstrates with an Italian fifth-gra
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): structuring its slides as words paired with relevant pictures — printed words next to images, narration with visuals, signaling and gradual build-up from key terms to sentences — to make second-language social-studies content comprehensible for emergent bilinguals
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build prior knowledge** (prepare): no wiki element named. Slides present essential information extracted from the original text to build prior knowledge before the key terms appear.
+2. **Key terms with images** (present): [Multimedia Instruction](../elements/multimedia-instruction.md). Slides limit text to key terms, printed words placed next to relevant pictures, key terms highlighted, spoken words added.
+3. **Short signaled sentences** (expand): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Linguistic complexity increases gradually to short sentences with corresponding images and signaled key phrases.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+- [Contiguity Principle (Spatial and Temporal)](../principles/contiguity.md)
+
 ## Examples
 -
 

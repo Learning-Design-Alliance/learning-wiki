@@ -44,6 +44,16 @@ MAIC (Massive AI-empowered Course) is a proposed form of online education in whi
 - [Students reported significant perceived gains in abstract and critical thinking, with other higher-order thinking effects ambiguous](../claims/perceived-higher-order-thinking-gains.md) [+W]
 - [MAIC's script generation function outscores baseline and human script generation on five Likert-rated dimensions](../claims/maic-funcgen-outperforms-baselines.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teaching and initiation** (instruct): [Provide guidance](../elements/provide-guidance.md). Receives the class delivered by the teacher agent, supported by teaching-assistant and customizable classmate agents.
+2. **In-depth discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Takes part in in-depth discussion within the agent-driven classroom's interaction categories.
+3. **Emotional companionship** (support): no wiki element named. Receives emotional companionship from the agents while learning.
+4. **Session orchestration** (manage): no wiki element named. Moves through a class session run by the Session Controller, Class State Receptor, and Manager Agent.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 
 - [Multi-agent teacher-in-the-loop architecture for context personalization](multi-agent-teacher-in-the-loop-architecture.md)

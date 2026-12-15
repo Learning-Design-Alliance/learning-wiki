@@ -41,6 +41,16 @@ PBLCS combines problem-based learning with cooperative learning as a student-cen
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem posed** (launch): [Problem Presentation](../elements/problem-presentation.md). The teacher poses the problem to the students as the driver of the lesson.
+2. **Cooperative teamwork** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Students take up the real problem together as a cooperative team.
+3. **Guided solving** (guide): no wiki element named. Students work toward the solution while the teacher guides without handing over final answers.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

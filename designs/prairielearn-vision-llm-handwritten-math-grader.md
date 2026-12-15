@@ -42,6 +42,15 @@ The article presents a prototype AI-assisted grading tool integrated into Prairi
 
 - [Most AI grading errors (87% for the best model) were attributable to transcription failures rather than rubric misapplication](../claims/transcription-failures-dominate-grading-errors.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): running AI grading as a gated sequence: the rubric and the AI's constrained role (single-call transcription plus rubric scoring, asynchronous, final image only) are fixed before it runs, students' handwritten work is produced before any AI output appears, and human graders review and override AI evaluations, with human-assigned grades always taking precedence
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Handwritten photo submission** (submit work): [Submission](../elements/submission.md). Learners submit open-ended mathematical responses as handwritten photographs, of which only the final uploaded image is graded.
+2. **AI transcription and rubric grading** (assess performance): [Assess performance](../elements/assess-performance.md). After submissions close, a single LLM call transcribes each handwritten derivation and evaluates it against the instructor-defined rubric.
+3. **Human review and override** (verify grades): no wiki element named. Human graders may review and override AI evaluations before final grades stand.
+
 ## Related Designs
 - 
 

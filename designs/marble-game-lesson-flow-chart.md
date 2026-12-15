@@ -41,6 +41,17 @@ The article presents a 16-step flow chart (Table 2) for a 120-minute socio-pedag
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Marble game** (play and score): [Learning Mechanic](../elements/learning-mechanic.md). Play the marble game with referee scoring as the core activity of the lesson.
+2. **Flash-card work** (recall vocabulary): [Retrieval Practice](../elements/retrieval-practice.md). Work through flash cards to practice target-language words and expressions.
+3. **Clothesline reading** (read displayed language): [Practice](../elements/practice.md). Read vocabulary and expressions hung on the clothesline to reinforce communication in the target languages.
+4. **Puzzle solving** (apply knowledge): no wiki element named. Solve puzzles as a structured task applying the lesson's vocabulary.
+5. **Plenary recitation** (recite together): [Retrieval](../elements/retrieval.md). Recite in plenary, recalling the lesson's language aloud with the whole group.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - [Educational Marble Game Kit](educational-marble-game-kit.md)
 

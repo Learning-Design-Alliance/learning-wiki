@@ -46,6 +46,13 @@ OFST is a structured, team-based, task-driven online teaching model adapted from
 - [Ofst Quiz Practical Application Correct Rate Increase](../claims/ofst-quiz-practical-application-correct-rate-increase.md) [+M]
 - [Ofst Student Perceptions Of Steps](../claims/ofst-student-perceptions-of-steps.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher guidance** (guide): [Provide guidance](../elements/provide-guidance.md). The teacher guides learners through foundational content, building lower-order skills.
+2. **Self-regulated learning** (self-study): no wiki element named. Learners work through the material on their own to develop autonomy.
+3. **Team learning and practice** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Interprofessional teams learn and practice together through case-based problem-solving.
+4. **Experience sharing** (share): no wiki element named. Learners share their experiences and give peer feedback under instructor moderation, aligned with evaluate and create.
+
 ## Related Designs
 - 
 

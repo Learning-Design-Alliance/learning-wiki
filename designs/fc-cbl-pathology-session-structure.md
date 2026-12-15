@@ -44,6 +44,17 @@ A lesson-level design in which students study preprovided materials (learning pu
 - [Fc Cbl Higher Post Quiz Scores Pathology](../claims/fc-cbl-higher-post-quiz-scores-pathology.md) [+M]
 - [Fc Cbl Advantage Case Analysis Not Basic Knowledge](../claims/fc-cbl-advantage-case-analysis-not-basic-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (Initial exposure): [Pre-Class Preparation](../elements/pre-class-preparation.md). Study preprovided materials (learning purposes, annotated PowerPoints, video lectures, case handouts) one week before class.
+2. **Prepare own PPTs** (Consolidation): [Creating Visual Representations](../elements/creating-visual-representations.md). Prepare their own presentation slides from the preprovided materials.
+3. **Group presentation** (Peer teaching): no wiki element named. In pre-assigned groups of 7–8, take turns presenting and interpreting the cases for peers.
+4. **Case discussion** (Application): [Case-Based Learning](../elements/case-based-learning.md). Discuss real clinical cases that are not disclosed until class.
+5. **Instructor guidance and summary** (Consolidation): no wiki element named. Receive instructor guidance and a summary to close the session.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

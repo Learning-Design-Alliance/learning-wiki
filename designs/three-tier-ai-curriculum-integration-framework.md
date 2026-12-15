@@ -43,6 +43,12 @@ The review proposes a conceptual model (Figure 3) offering "a clear three -tiere
 ### Claims
 - Ai Modalities Taxonomy Nursing Education [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Level 1: Digital literacy** (Foundation): [Technology Integration](../elements/technology-integration.md). Introduces intelligent tutoring systems in the first year to build basic digital literacy and theoretical knowledge.
+2. **Level 2: Simulated competency** (Practice): [Simulation](../elements/simulation.md). Introduces virtual patient simulations and natural language processing tools in the middle years to cultivate clinical reasoning and documentation skills in a safe environment.
+3. **Level 3: Advanced synthesis** (Synthesis): no wiki element named. Uses predictive learning analytics and clinical decision support models to monitor longitudinal performance and prepare students for data-heavy clinical ecosystems.
+
 ## Related Designs
 - 
 

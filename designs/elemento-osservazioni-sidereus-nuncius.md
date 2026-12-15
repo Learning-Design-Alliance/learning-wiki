@@ -40,6 +40,12 @@ Nel Sidereus Nuncius la parte dedicata ai satelliti di Giove contiene "una lunga
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the source** (access): no wiki element named. Learners access the first edition of the Sidereus Nuncius as a pdf from Internet Archive or a modern edition.
+2. **Read the typographic observations** (read data): [Data Analysis](../elements/data-analysis.md). Learners read the long series of observations from 7 January to 2 March 1610, in which the circle is Jupiter and the asterisks the visible satellites.
+3. **Reconstruct the observation map** (reconstruct): [Data Analysis](../elements/data-analysis.md). Learners assign the plotted points to the individual satellites to rebuild a map of the observations.
+
 ## Related Designs
 - [Strategia Quadretti Sinusoidi Satelliti](../strategies/strategia-quadretti-sinusoidi-satelliti.md)
 

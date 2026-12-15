@@ -41,6 +41,14 @@ The article describes a Jupyter notebook that "acts as a personal guide to the s
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sine-wave introduction** (introduce): no wiki element named. Introduces sampling rate and signal length through a sine wave.
+2. **DFT demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Shows the discrete Fourier transform applied to a sine wave.
+3. **Noise and frequency components** (practice): no wiki element named. Adds noise and asks students to add frequency components themselves.
+4. **Aliasing and data handling** (demonstrate): [Demonstration](../elements/demonstration.md). Discusses aliasing and demonstrates handling datasets with thousands of points.
+5. **Build own analysis code** (independent practice): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Has students build their own analysis code by copying and modifying notebook examples.
+
 ## Related Designs
 
 - [Three co-existing recitation task types: smartphone experimental, programming, and standard recitation tasks](three-task-types-recitation-mechanics.md)

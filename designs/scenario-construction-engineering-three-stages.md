@@ -39,6 +39,12 @@ The article applies a case-construction engineering methodology, attributed to P
 ### Claims
 - [Pediatric Sedation Insitu Scenario Cvi Above 80](../claims/pediatric-sedation-insitu-scenario-cvi-above-80.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose the clinical case** (case selection): no wiki element named. A defined clinical problem or case is chosen before structuring begins.
+2. **Assemble structuring items** (structuring): no wiki element named. The order of structuring items for the station is assembled.
+3. **Construct the simulated station** (construction): [Simulation](../elements/simulation.md). The complete simulated station is built with instructions, checklists and decision flowcharts.
+
 ## Related Designs
 
 - [Typical case discussion and scenario simulation class mode: half of class time for case discussion and simulation practice](typical-case-discussion-scenario-simulation-class-mode.md)

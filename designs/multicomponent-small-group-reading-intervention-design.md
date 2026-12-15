@@ -47,6 +47,17 @@ The reading instruction delivered identically in RANX and RMATH was multicompone
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): delivering each reading component (decoding, repeated reading, comprehension, stretch text) through explicit teacher-modeling, guided-practice, and independent-practice routines with specific feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Decoding and sight words** (build word reading): [Direct instruction](../elements/direct-instruction.md). Receive systematic decoding instruction and sight word practice in a small group.
+2. **Repeated reading** (build fluency): no wiki element named. Reread text with the teacher modeling and giving feedback.
+3. **Targeted comprehension** (build comprehension): no wiki element named. Work through targeted comprehension instruction on the lesson's text.
+4. **Stretch text application** (apply skills): no wiki element named. Read text-based stretch text activities that extend the practiced skills.
+5. **Independent practice with feedback** (consolidate): no wiki element named. Move from teacher modeling through guided practice to independent practice with specific feedback.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ At Oakland International, all students learn English language skills alongside a
 ## Patterns Used
 - [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): Every college-preparatory subject pairs a content objective with a language objective so newcomer English learners practice English while learning the academic content, with performance-based assessment of both
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Paired objectives** (anchor): [Objective](../elements/objective.md). Pair a content objective (the "bricks") with a language objective (the "mortar") in every subject.
+2. **Heterogeneous groups** (grouping): no wiki element named. Learn together in groups mixed across grades and language backgrounds.
+3. **Project-based learning** (project work): no wiki element named. Practice language skills while building content knowledge through projects centered on students' lives and cultures.
+4. **Performance assessment** (assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). End each unit by demonstrating content knowledge and language skills through performance-based assessment.
+
 ## Related Designs
 
 - Internationals Network Five Core Principles

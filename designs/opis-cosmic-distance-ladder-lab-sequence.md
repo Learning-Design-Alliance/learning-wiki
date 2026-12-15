@@ -43,6 +43,15 @@ OPIS! is a series of eight interconnected labs for non-majors and potential majo
 - [Opis Introduction Enrollment And Majors Increases](../claims/opis-introduction-enrollment-and-majors-increases.md) [+M]
 - [Skynet Observing Significant Stem Attitude Improvement](../claims/skynet-observing-significant-stem-attitude-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instrument training** (prepare): [Guided Practice](../elements/guided-practice.md). Complete an introductory lab learning to use Skynet and the Afterglow image-analysis application before any data collection.
+2. **Competing models of Venus** (compare): no wiki element named. Open the ladder by weighing geocentric against heliocentric models of Venus from their own observations.
+3. **Own-data collection** (gather): [Research](../elements/research.md). Collect their own images and spectra using the same research instrumentation as professionals.
+4. **Reproducing discoveries** (reproduce): [Data Analysis](../elements/data-analysis.md). Analyze the images and spectra they collected to reproduce discoveries of the past 400 years.
+5. **Climbing the distance ladder** (extend): no wiki element named. Advance through interconnected labs from asteroid parallax to standard candles to galaxy rotation curves, each rung building on the last.
+6. **Multi-messenger capstone** (synthesize): no wiki element named. Culminate the sequence in a multi-messenger capstone lab.
+
 ## Related Designs
 
 - [Skynet Robotic Telescope Network](../products/skynet-robotic-telescope-network.md)

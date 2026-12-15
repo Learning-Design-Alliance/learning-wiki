@@ -39,6 +39,12 @@ Three anatomical variations were modelled: "normal anatomy" (NA), "short cystic 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model review** (prepare): [Concrete Modeling](../elements/concrete-modeling.md). Reviews the 3D model matching the case's anatomy at most checklist steps before the procedure.
+2. **Mental rehearsal** (rehearse): no wiki element named. Fuses mental rehearsal with the anatomical model, practiced repeatedly on a personal computer.
+3. **Simulated procedure** (perform): [Simulation](../elements/simulation.md). Undertakes the simulated procedure for the patient-specific anatomical variant.
+
 ## Related Designs
 - 
 

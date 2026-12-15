@@ -46,6 +46,12 @@ A simulation module developed to prepare nursing students for dealing with a eut
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the module as a preparatory phase (online module, good-practice video, scenario orientation) before the euthanasia role-play, closed by a structured debriefing session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory phase** (preparation): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Complete an online PowerPoint, good-practice video, and simulation scenario covering conversation techniques and the legal framework before the simulation session.
+2. **Simulation role-play** (enactment): [Role-Playing](../elements/role-playing.md). Enact the euthanasia request scenario in a simulation role-play.
+3. **Debriefing session** (reflection): [Debrief](../elements/debrief.md). Reflect on the role-play experience in a structured DML debriefing session.
+
 ## Related Designs
 - 
 

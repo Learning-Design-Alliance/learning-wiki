@@ -45,6 +45,14 @@ A training package of four simulation scenarios targeting oversedation, hemorrha
 - [In Situ Simulation Improves Self Efficacy Outpatient Hysteroscopy Emergencies](../claims/in-situ-simulation-improves-self-efficacy-outpatient-hysteroscopy-emergencies.md) [+M]
 - [In Situ Simulation Identifies Latent Safety Threats](../claims/in-situ-simulation-identifies-latent-safety-threats.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-situ scenario** (simulate emergency): [Simulation](../elements/simulation.md). Manage a timed hysteroscopy emergency (e.g., hemorrhage or vasovagal reaction) as an interprofessional team in the real outpatient procedural setting.
+2. **Debrief** (reflect): [Debrief](../elements/debrief.md). Unpack the team's handling of the scenario and its events in a facilitated debrief of up to 45 minutes.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

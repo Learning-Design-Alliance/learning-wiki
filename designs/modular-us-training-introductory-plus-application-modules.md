@@ -42,6 +42,13 @@ The article's proposed curriculum pattern sequences ultrasound training as an 'i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory module** (Foundation): [Practice](../elements/practice.md). Cover fundamental ultrasound knowledge and proficiency through didactic and/or practical instruction.
+2. **Application-specific module** (Application): [Application of Knowledge](../elements/application-of-knowledge.md). Train one or several specific ultrasound applications such as RUSI, diagnostic or interventional use.
+3. **Practical examination** (Assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Culminate each module in a practical examination of safety, technical aspects, and image generation and interpretation competence.
+4. **Supplementation** (Extension): no wiki element named. Supplement the modules with mentorship, supervision and case-based examination.
+
 ## Related Designs
 - 
 

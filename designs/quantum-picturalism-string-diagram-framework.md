@@ -41,6 +41,11 @@ Quantum Picturalism (QP) is a framework for studying, teaching and practising qu
 - Qp Teleportation Proof Reveals Shared Building Blocks [+M]
 - [Qp Visual Approach Lowers Technical Barrier](../claims/qp-visual-approach-lowers-technical-barrier.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the diagram language** (instruction): [Provide guidance](../elements/provide-guidance.md). Learners are taught the diagrammatic substitution rules and the spider/wire/phase vocabulary via the course episodes and tutorial book.
+2. **Calculate quantum protocols** (application): [Representational Drawing](../elements/representational-drawing.md). Learners use diagrammatic reasoning and graphical substitution to calculate quantum protocols such as teleportation.
+
 ## Related Designs
 - 
 

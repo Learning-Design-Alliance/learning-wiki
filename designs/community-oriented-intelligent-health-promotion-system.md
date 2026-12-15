@@ -43,6 +43,14 @@ The community-oriented intelligent health promotion system, established through 
 ### Claims
 - Resident Satisfaction Perceived Benefits [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll** (onboard): no wiki element named. Participants are invited to enroll through a family-contracted physician at a community health service center.
+2. **Undergo health assessment** (assess): no wiki element named. The cabin's internet-based instruments and questionnaire capture the participant's health indicators and responses.
+3. **Receive assessment report** (report): [Provide Feedback](../elements/provide-feedback.md). The system intelligently produces a comprehensive assessment report from the collected indicators and responses.
+4. **Receive personalized guidance plan** (guide): [Provide guidance](../elements/provide-guidance.md). The system formulates a personalized health guidance plan, including a customized exercise prescription.
+5. **Deliver health education** (educate): no wiki element named. Trained postgraduate nursing students deliver health education to the resident based on the assessment and plan.
+
 ## Related Designs
 - 
 

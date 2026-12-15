@@ -42,6 +42,15 @@ FCI is described as a learning approach in which "teachers shift direct learning
 ### Claims
 - [Fci Improves Iraqi Efl Writing Posttest](../claims/fci-improves-iraqi-efl-writing-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class individual learning** (content exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Learners study instructional videos or preview materials in the individual learning space before class.
+2. **In-class active learning** (application): [In-Class Activities](../elements/in-class-activities.md). Class time is spent on student-centred practice, application, and interaction rather than lecture.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom as constructivist blended learning that moves lower-order Bloom's levels outside class](flipped-classroom-constructivist-blended-model.md)

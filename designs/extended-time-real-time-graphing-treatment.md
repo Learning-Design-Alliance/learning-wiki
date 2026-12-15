@@ -42,6 +42,13 @@ The article's null result and stated limitation motivate allocating extended tim
 ## Patterns Used
 - [Real-Time Data Representation](../patterns/real-time-data-representation.md): running the kinematic graphing treatment—students sketch a predicted graph, watch the robot's motion render the live trace, and interpret the match—with extended or repeated sessions rather than one brief encounter
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sketch a predicted graph** (predict): [Prediction](../elements/prediction.md). Learners commit to a predicted kinematic graph before seeing the motion.
+2. **Watch the live trace** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). The robot's motion renders the live trace so learners get instantaneous feedback on their sketch.
+3. **Interpret the match** (interpret): [Data Analysis](../elements/data-analysis.md). Learners interpret how their sketched graph matches the robot's live trace.
+4. **Extended repeated sessions** (repeat): no wiki element named. Learners continue the graphing cycle across extended or repeated sessions rather than one brief encounter.
+
 ## Related Designs
 - 
 

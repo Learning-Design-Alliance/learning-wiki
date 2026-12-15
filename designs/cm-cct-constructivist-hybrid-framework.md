@@ -44,6 +44,17 @@ The article's conceptual framework pairs concept maps and conceptual change text
 - [The experimental group improved significantly from pre- to post-test while the control group did not](../claims/cm-cct-within-group-gain-control-null.md) [+M]
 - [Experimental-group students reported in post-intervention interviews that CM-CCT teaching eliminated their nanoscale misconceptions](../claims/student-reflections-cm-cct-misconception-elimination.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Organize concepts** (organize): [Concept Mapping](../elements/concept-mapping.md). Organize and connect nanoscale concepts using concept map components such as hierarchical structure, focus questions, parking lot, and cross links.
+2. **Problem presentation** (present problem): no wiki element named. Work through a conceptual change text that opens by presenting a problem.
+3. **Identify misconceptions** (surface misconceptions): no wiki element named. Identify their nanoscience misconceptions through critical reflection, self-questioning, and peer discussions.
+4. **Conceptual elaboration** (elaborate): no wiki element named. Elaborate the scientific concepts that replace the identified misconceptions.
+5. **Evaluation** (evaluate): no wiki element named. Evaluate their revised understanding of nanoscale concepts.
+
+## Principles Applied
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

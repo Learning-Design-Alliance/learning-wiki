@@ -43,6 +43,11 @@ This lesson-level pattern pairs symbolic calculation with a concrete visual mode
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): students translate between the symbolic longitude equations and the Longitude Clock's concrete model of Earth's rotation, cross-checking each representation against the other
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher demonstration** (model): [Demonstration](../elements/demonstration.md). The teacher may demonstrate the first example for students who struggle with the equations.
+2. **Clock cross-check** (verify): [Concrete Modeling](../elements/concrete-modeling.md). Students cross-check their computed longitudes against the Longitude Clock's concrete model of Earth's rotation.
+
 ## Related Designs
 - Longitude Clock Cardboard And Java App
 

@@ -45,6 +45,14 @@ A researcher-designed training program delivered through an obligatory "Teaching
 - [An interactive training program produced statistically significant differences among three teaching methods on overall non-cognitive skills and on empathy, growth mindset and grit; post hoc tests found it beat traditional teaching, and the article does not report its comparison with a no-training control](../claims/interactive-training-significant-overall-three-dimensions.md) [~M]
 - [Program Failed Planning Locus Self Confidence](../claims/program-failed-planning-locus-self-confidence.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Film introduction** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Short illustrative films introduce the concepts for the six non-cognitive skills, replacing textbooks.
+2. **Brainstorm and dialogue** (explore): [Open-Ended Discussion](../elements/open-ended-discussion.md). Interactive training depends on brainstorming, discussion, and dialogue around the targeted skills.
+3. **Team work** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Students work in teams, individually or in groups, on the training tasks.
+4. **Planned activities** (practice): [Practice](../elements/practice.md). Learners carry out planned interactive activities that apply the six skills.
+5. **Project assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Progress is assessed through practical interactive projects instead of pen-and-paper exams.
+
 ## Related Designs
 - 
 

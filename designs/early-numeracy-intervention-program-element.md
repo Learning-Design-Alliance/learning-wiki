@@ -41,6 +41,18 @@ A Tier 2 preventative early numeracy intervention focused on number and operatio
 - [Tier2 Early Numeracy Intervention Temi Pm Total Gain](../claims/tier2-early-numeracy-intervention-temi-pm-total-gain.md) [+M]
 - [Temi O Computation Gain Sat10 Mp Marginal](../claims/temi-o-computation-gain-sat10-mp-marginal.md) [+M]
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): Runs recurring small-group tutoring sessions four days per week for 19 weeks, each following the same fixed routine of a 3-minute warm-up on familiar material followed by two 10-minute scripted targeted lessons with concrete/visual representations and daily progress monitoring that informs subsequent instruction
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening and grouping** (place): [Assess performance](../elements/assess-performance.md). Beginning-of-year TEMI-PM screening identifies at-risk first graders and forms them into small tutoring groups.
+2. **Small-group tutoring sessions** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Learners meet a trained tutor in 25-minute pullout sessions four days per week across 19 weeks.
+3. **Daily warm-up** (open): no wiki element named. Each session day begins with a short 3-minute warm-up before the lessons.
+4. **Scripted lessons** (teach): no wiki element named. Learners move through 11 units of 8 days, receiving two 10-minute scripted lessons on counting, place value, and addition/subtraction strategies.
+5. **Concrete and visual representation work** (represent): [Concrete Modeling](../elements/concrete-modeling.md). Lessons use concrete and visual representations to make number and operation ideas visible.
+6. **Daily progress monitoring** (monitor): [Formative Assessment](../elements/formative-assessment.md). Tutors monitor each learner's progress daily across the 76 sessions.
+
 ## Related Designs
 - 
 

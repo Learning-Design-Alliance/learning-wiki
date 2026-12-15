@@ -41,6 +41,15 @@ The intervention module integrated pediatric nutrition topics with dedicated in-
 - [Integrated Infant Feeding Module Higher Repeated Test Scores](../claims/integrated-infant-feeding-module-higher-repeated-test-scores.md) [+M]
 - [Integrated Module Higher Osce Scores](../claims/integrated-module-higher-osce-scores.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the module from didactic lectures on feeding behavior and oral-motor problems, through video-case demonstration and role-play practice of counseling skills, to OSCE-assessed performance
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated multidisciplinary lectures** (instruct): [Direct instruction](../elements/direct-instruction.md). Presents integrated pediatric nutrition topics through dedicated in-depth lectures on feeding behavior and oral–motor problems delivered by a multidisciplinary team.
+2. **Video-case workshop** (apply): [Case-Based Learning](../elements/case-based-learning.md). Engages students hands-on with actual feeding cases shown via audiovisual media.
+3. **Role-play session** (practice): [Role-Playing](../elements/role-playing.md). Has fifth-year students act through feeding cases to build counseling skills for feeding problems.
+
 ## Related Designs
 - 
 

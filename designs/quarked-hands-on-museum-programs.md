@@ -46,6 +46,11 @@ Two hands-on education programs at the KU Natural History Museum, taught by a pr
 - [Teachers Judge Quarked Programs Valuable](../claims/teachers-judge-quarked-programs-valuable.md) [+M]
 - [Over half of surveyed students would tell friends they enjoyed the program, and 46% would mention specific program content](../claims/students-would-share-enjoyment-with-friends.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demonstration** (show): [Demonstration](../elements/demonstration.md). The professional museum educator presents physical demonstrations such as the density beaker apparatus.
+2. **Hands-on activities** (explore): [Experimentation](../elements/experimentation.md). Learners take part in hands-on activities like density experiments and building atom models.
+
 ## Related Designs
 - Quarked Multimedia Project
 

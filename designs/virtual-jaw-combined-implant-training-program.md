@@ -44,6 +44,15 @@ A preclinical training program in which students first receive two-hour theory l
 - [Operation Training Improves Theory Only In Combined Groups](../claims/operation-training-improves-theory-only-in-combined-groups.md) [+M]
 - [Combined Training Higher Student Satisfaction](../claims/combined-training-higher-student-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory lectures** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive two-hour theory lectures on implant apparatus and operative procedure before hands-on work.
+2. **Simulated operation training** (practice): [Simulation](../elements/simulation.md). Complete an eight-hour operation training session on a virtual simulation system and a jaw simulation model, following the Dentium implant surgical manual.
+3. **Operation scoring** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Are given a subjective operation score by a senior clinician.
+4. **Accuracy analysis** (measure): [Assess performance](../elements/assess-performance.md). Have implant placement accuracy analyzed from CBCT scans for angular, apical, and entrance deviation.
+5. **Theory examinations** (test): no wiki element named. Sit theoretical examinations whose two results are compared.
+6. **Satisfaction survey** (survey): no wiki element named. Rate the training on a Likert satisfaction questionnaire.
+
 ## Related Designs
 - 
 

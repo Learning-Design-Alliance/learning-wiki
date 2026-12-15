@@ -39,6 +39,14 @@ A 150-minute simulator training program delivered in two sessions separated by a
 ### Claims
 - [Naive Medical Students Gain Laparoscopic Skills Simulator Training](../claims/naive-medical-students-gain-laparoscopic-skills-simulator-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline pre-test** (Establish control): [Assess performance](../elements/assess-performance.md). Collect each naive student's pre-training times and scores so they serve as their own controls.
+2. **Session 1 task practice** (Build skills): no wiki element named. Practice the five isolated, timed FLS-style laparoscopic tasks in the box simulator.
+3. **One-week interval** (Space sessions): [Spaced Repetition](../elements/spaced-repetition.md). Separate the two training sessions by a one-week interval before returning to the tasks.
+4. **Session 2 practice** (Rehearse again): no wiki element named. Repeat the timed, penalty-scored tasks in the second 150-minute program session, with the guide-wire task made harder.
+5. **Penalty scoring** (Score performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Score accomplishment time minus baseline and penalties, expressed as a percentage of expert performance.
+
 ## Related Designs
 - 
 

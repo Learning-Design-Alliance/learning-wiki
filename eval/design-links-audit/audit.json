@@ -1,0 +1,1835 @@
+{
+ "summary": {
+  "auditor": "anthropic/claude-sonnet-5.5",
+  "seed": 20261215,
+  "population": {
+   "element": 13486,
+   "pattern": 1271
+  },
+  "element": {
+   "graded": 100,
+   "correct": 98,
+   "share": 0.98,
+   "wilson95": [
+    0.93,
+    0.994
+   ]
+  },
+  "pattern": {
+   "graded": 100,
+   "correct": 86,
+   "share": 0.86,
+   "wilson95": [
+    0.779,
+    0.915
+   ]
+  },
+  "pattern_rejudged_only": {
+   "graded": 30,
+   "correct": 23
+  },
+  "cost_usd": 1.063
+ },
+ "items": [
+  {
+   "kind": "element",
+   "design": "learning-interactives-generation-pipeline",
+   "target": "simulation",
+   "correct": true,
+   "why": "The Gen-UI step generates an interactive simulation UI (with entities, knobs, actions and telemetry) that learners manipulate, which matches the Simulation element's definition as an interactive model of a system.",
+   "cost": 0.003972,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "controversy-mapping-project-sequence",
+   "target": "research",
+   "correct": true,
+   "why": "In the surf-and-scrape step students search the internet for information on a controversial issue, which is investigative information-gathering and fits the Research element's emphasis on searching and gathering evidence.",
+   "cost": 0.004362,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "pi-three-component-lesson-sequence",
+   "target": "direct-instruction",
+   "correct": true,
+   "why": "The 'Explicit information' step is a lecture explaining the target structure and its meaning before any activity, which is explicit teacher-led explanation and matches the direct instruction element's description.",
+   "cost": 0.00375,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "georgia-doe-lead-certification-pilot",
+   "target": "provide-guidance",
+   "correct": true,
+   "why": "The element defines providing guidance as including coaching support during skill acquisition, and the step 'Coached progression' supports schools with coaching as they work toward stage benchmarks, which matches.",
+   "cost": 0.004428,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "puc-fc-teaching-model",
+   "target": "provide-feedback",
+   "correct": true,
+   "why": "The step has postgraduates give students feedback reports on their performance within 48 hours, which matches the Provide Feedback element: information about the gap between current and desired performance.",
+   "cost": 0.004082,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "quizziz-intro-game-lab-structure",
+   "target": "class-discussion",
+   "correct": true,
+   "why": "The closing step explicitly has the introductory game's results discussed in light of observed phenomena in a whole-class session, which fits class discussion, though the page doesn't detail how much students take part.",
+   "cost": 0.006906,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "tales-of-virtue-king-teaching-concepts-reading-material",
+   "target": "assigned-readings",
+   "correct": true,
+   "why": "In the 'Read virtue tales' step, learners read nine curated tales as reading material, which is what the Assigned Readings element describes (curated texts placed in learners' hands).",
+   "cost": 0.003662,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "interprofessional-simulation-emergency-module",
+   "target": "simulation",
+   "correct": true,
+   "why": "The 'Scenario enactment' step has learners act in simulated emergency cases (prehospital, handover, ED) in real time, which matches the element's definition of a simulation where the learner is the actor in a simplified environment.",
+   "cost": 0.004614,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "reform-based-instructional-method-mathematics",
+   "target": "practice-testing",
+   "correct": true,
+   "why": "Supervised short written review exercises at the end of each lesson are low-stakes recall/application problems, which fit the element's definition of practice testing.",
+   "cost": 0.005256,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "tailored-multifaceted-audit-feedback-strategy-principle",
+   "target": "assess-performance",
+   "correct": true,
+   "why": "The baseline audit evaluates nurses' actual practice against evidence-based compliance criteria, which is performance assessment that measures current performance and reveals gaps before instruction.",
+   "cost": 0.005174,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "daily-individualized-tutoring-rti-monitoring-pattern",
+   "target": "formative-assessment",
+   "correct": true,
+   "why": "Weekly progress monitoring is ongoing, low-stakes gathering of evidence on each student's response to tutoring, and it is used to adjust the tutoring focus, which matches the element's definition of formative assessment.",
+   "cost": 0.004014,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "deliberate-practice-haptic-simulation",
+   "target": "simulation",
+   "correct": true,
+   "why": "Step 2 has learners perform operative dental procedures repeatedly in haptic simulation, where they act, see the consequences and adjust, which matches the Simulation element's definition.",
+   "cost": 0.003874,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "fls-based-laparoscopic-box-simulator-program",
+   "target": "assess-performance",
+   "correct": true,
+   "why": "The baseline pre-test step has students perform the tasks and collects their pre-training times and scores against criteria, which is a performance assessment, so 'Assess performance' fits.",
+   "cost": 0.004048,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "boppps-cbl-clerkship-sequence-pattern",
+   "target": "assess-performance",
+   "correct": true,
+   "why": "The step has students take a pre-assessment test before class, which is a performance assessment that evaluates what learners can do, so it uses this element.",
+   "cost": 0.005912,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "saudi-weighted-cognitive-admission-criteria",
+   "target": "assess-performance",
+   "correct": true,
+   "why": "The achievement test step has applicants take the ACT, which evaluates their demonstrated comprehension, application and inference against scoring criteria, so it matches the 'Assess performance' element.",
+   "cost": 0.003802,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "fusion-daily-lesson-format-pattern",
+   "target": "direct-instruction",
+   "correct": true,
+   "why": "The Explicit Instruction step teaches the strategy through explain, model, practice, and feedback, which matches the element's definition of direct instruction as explicit explanation and demonstration followed by structured practice and feedback.",
+   "cost": 0.004124,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "chsh-card-game-demonstration",
+   "target": "data-analysis",
+   "correct": true,
+   "why": "Computing Si for each dealt pair of cards is learners transforming and organizing data to identify a pattern (Si only takes \u00b12), which matches the Data Analysis element's description.",
+   "cost": 0.004154,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "research-shaped-homework-ai-permitted",
+   "target": "whole-task-performance",
+   "correct": true,
+   "why": "The 'Research-shaped sheet' step has students tackle a self-contained, authentic assignment that integrates several methods, data representations, and workflows as in professional research, which matches the element's definition of engaging learners in authentic, complex, integrated tasks.",
+   "cost": 0.00413,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "hack-week-model",
+   "target": "collaborative-learning",
+   "correct": true,
+   "why": "The step has small teams jointly working on hacks and creative projects in a collaborative environment, which is what the Collaborative Learning element describes (structured teams jointly completing tasks and building shared understanding).",
+   "cost": 0.003678,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "balance-model-didactical-model-linear-equations",
+   "target": "concrete-modeling",
+   "correct": true,
+   "why": "The step uses a hanging mobile, a physical, tangible representation that makes the abstract idea of equality visible, which is exactly what Concrete Modeling means.",
+   "cost": 0.003918,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "four-stage-lexical-skills-development-model",
+   "target": "whole-task-performance",
+   "correct": true,
+   "why": "The step has learners apply lexical skills while integrating them with other speech skills in oral and written communication, which matches whole-task performance: authentic tasks that coordinate multiple skills at once.",
+   "cost": 0.004144,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "vivepaper-chemotherapy-spill-vr-module",
+   "target": "demonstration",
+   "correct": true,
+   "why": "The step has learners watch 360-degree instructional videos that show spill-management procedures, which is a demonstration of the target performance that learners can observe before acting.",
+   "cost": 0.00426,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "scaffolded-computational-final-project-rubric",
+   "target": "argument-construction",
+   "correct": false,
+   "why": "Argument construction means building a structured claim\u2013evidence\u2013reasoning case (e.g., Toulmin's model), but the 'Write the report' step only has students write up outcomes and communicate findings, with no argumentation framework or defended position described.",
+   "cost": 0.00458,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "four-hour-modular-obstetric-us-sim-course",
+   "target": "demonstration",
+   "correct": true,
+   "why": "The 'See' step has learners watch an instructor demonstrate scanning with real-time 3D guidance, which is the expert-performance modeling the Demonstration element describes.",
+   "cost": 0.00431,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "computation-after-experiments-modeling-instruction",
+   "target": "in-class-activities",
+   "correct": true,
+   "why": "The element defines in-class activities as structured tasks such as problem solving during class, and the step has students work through force and motion problem-solving sessions in class, so it fits.",
+   "cost": 0.003932,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "three-component-text-processing-lesson-model",
+   "target": "knowledge-synthesis",
+   "correct": true,
+   "why": "The step integrates information across multiple texts, which matches Knowledge Synthesis, defined as integrating information from multiple sources into a single coherent account.",
+   "cost": 0.003902,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "re-experiencing-gla",
+   "target": "video-based-reflection",
+   "correct": true,
+   "why": "In step 2 the learner rewatches a recording of their own past performance in immersive VR to review it, which matches the element's definition of reviewing a recording of one's own activity to analyze it, even though the reflective interpretation is mostly carried out in step 5.",
+   "cost": 0.00439,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "simulation-placement-station-debrief-pattern",
+   "target": "peer-discussion",
+   "correct": true,
+   "why": "The design page explicitly says each student leads \"the peer discussions on assessment and treatment planning\" at their station, which is a structured conversation among classmates and fits the Peer Discussion element.",
+   "cost": 0.004306,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "scientific-method-standardization-replication-framework",
+   "target": "experimentation",
+   "correct": true,
+   "why": "The Standardization step has learners run the germination experiment under shared precepts, which is hands-on experimentation, the element the link names.",
+   "cost": 0.003448,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "codesigned-ai-literacy-lesson-plans",
+   "target": "creating-visual-representations",
+   "correct": true,
+   "why": "In the 'Image creation' step, learners use AI image tools to create images from their own texts, which is externalizing understanding as visuals, matching the element's definition.",
+   "cost": 0.004164,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "mtp-ms-structured-inquiry-situated-cognition-model",
+   "target": "structured-questioning",
+   "correct": true,
+   "why": "The step has teachers pose questions to guide children toward key constructs, which matches structured questioning, where the instructor uses purposeful questions to scaffold inquiry instead of giving answers directly.",
+   "cost": 0.004422,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "pisg-psgi-classroom-script-sequences",
+   "target": "individual-response",
+   "correct": true,
+   "why": "In the PISG script, students work individually on the inquiry task before small-group work, which matches Individual Response, where learners commit to their own answer before group discussion.",
+   "cost": 0.005962,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "phoenix-voice-llm-peer-agent-group-learning",
+   "target": "knowledge-building-discourse",
+   "correct": true,
+   "why": "In the 'Peer contribution' step Phoenix speaks as an equal peer to support the group's knowledge co-construction, which is the collective idea improvement through discussion that the Knowledge-Building Discourse element describes.",
+   "cost": 0.00491,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "sel-skills-training-program-pe-element",
+   "target": "practice",
+   "correct": true,
+   "why": "The 'Practice' step has learners rehearse each skill through role play and cooperative group learning, which is active application of skills as the Practice element describes.",
+   "cost": 0.00408,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "dimensional-analysis-symbolic-regression-prompting-framework",
+   "target": "data-analysis",
+   "correct": true,
+   "why": "In step 4, learners read the formula the LLM produced and infer physics principles from the empirical data, which is the interpretation and justification of evidence that the Data Analysis element describes.",
+   "cost": 0.004194,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "open-ended-data-challenge-course-structure",
+   "target": "submission",
+   "correct": true,
+   "why": "The LaTeX report step has learners hand in a completed three-page report on each challenge, which is an instance of Submission, where learners deliver finished work for evaluation.",
+   "cost": 0.004136,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "interprofessional-back-pain-tbl-module",
+   "target": "collaborative-problem-solving",
+   "correct": true,
+   "why": "Step 6 has interprofessional teams work through clinical problem-solving activities together, which matches the Collaborative Problem-Solving element, a small group working on a problem jointly.",
+   "cost": 0.004654,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "ctml-clt-gagne-framework-segmented-video",
+   "target": "multimedia-instruction",
+   "correct": true,
+   "why": "The 'Present content' step delivers the venipuncture procedure through segmented, interactive video that combines verbal narration with pictorial content, which is exactly what the Multimedia Instruction element describes.",
+   "cost": 0.00469,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "hapa-seven-session-hypertension-teaching-program",
+   "target": "class-discussion",
+   "correct": true,
+   "why": "The design describes each of the seven sessions, including the final recovery self-efficacy session, as a weekly lecture and group-discussion session, so the step uses class discussion.",
+   "cost": 0.004406,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "blog-assisted-life-education-three-phase-model",
+   "target": "submission",
+   "correct": true,
+   "why": "Publishing group work on the blog is the delivery of work that is then peer-reviewed, which matches the Submission element's definition.",
+   "cost": 0.005254,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "rapid-cycle-deliberate-practice-low-cost-simulators",
+   "target": "simulation",
+   "correct": true,
+   "why": "The step has learners practice emergency protocols on custom maternal simulators in small groups, which is a simulation in which the learner acts in a simplified environment where errors are safe, matching the element's definition.",
+   "cost": 0.004124,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "blended-learning-large-group-model",
+   "target": "lectures",
+   "correct": true,
+   "why": "Step 1 is a face-to-face overview lecture that opens each topic, which is an instructor-led presentation of content, so it uses the Lectures element.",
+   "cost": 0.003512,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "ucla-cs-dual-language-risa-biliteracy",
+   "target": "self-assessment",
+   "correct": true,
+   "why": "The step has students reflect on their own bilingual or multilingual reader selves as part of the RISA, a self-assessment tool, which matches the element's definition of learners judging their own progress and ownership.",
+   "cost": 0.004158,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "seven-module-socio-emotional-prison-program",
+   "target": "emotion-regulation",
+   "correct": true,
+   "why": "The 'Emotional regulation' step trains learners to monitor and manage their emotional states, which is what the Emotion Regulation element covers, so the link fits the step as described.",
+   "cost": 0.004444,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "exam-aligned-blended-three-phase-design",
+   "target": "pre-class-preparation",
+   "correct": true,
+   "why": "The step has learners study videos, courseware, case analyses and practice questions uploaded a week before class, which is exactly the Pre-Class Preparation element: engaging with materials before a live session so class time can be used for discussion and application.",
+   "cost": 0.0044,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "fsi-science-of-learning-principles-embedded",
+   "target": "attention",
+   "correct": true,
+   "why": "The animated arrow sweeping from 0 to the fraction is a signaling/cueing move that directs learners' attention to the critical feature, which matches the Attention element's definition (signaling, salience, arrows).",
+   "cost": 0.004396,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "viola-adjusted-erzurum-folk-song-arrangements",
+   "target": "practice",
+   "correct": true,
+   "why": "The step describes students actively practising the adjusted viola song for one week in individual lessons, which is applying a skill through practice, matching the Practice element.",
+   "cost": 0.003198,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "pathways-over-time-cure-course",
+   "target": "experimentation",
+   "correct": true,
+   "why": "In this step, teams run cross-species complementation experiments on MET genes, which means they test hypotheses, vary conditions and observe outcomes, matching the Experimentation element.",
+   "cost": 0.00413,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "microboone-undergraduate-teaching-laboratory-experiment",
+   "target": "creating-visual-representations",
+   "correct": true,
+   "why": "In the step students create visualisations of their analysis results to show demonstrators, which is learners producing visual representations, and data visualisation is an explicit learning goal.",
+   "cost": 0.005972,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "tpsr-session-structure-cbpa-pattern",
+   "target": "self-assessment",
+   "correct": true,
+   "why": "The design's fourth step is 'self- and co-assessment', in which learners judge their own and each other's responsibility and learning, which matches the Self-Assessment element's definition of learners judging their own work or progress.",
+   "cost": 0.003652,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "dictionary-entry-pbl-workflow",
+   "target": "provide-feedback",
+   "correct": true,
+   "why": "The Evaluation step has teachers review team entries and give feedback each cycle against established criteria, which is exactly the Provide Feedback element (information about the gap between current and desired performance).",
+   "cost": 0.003974,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "shape-color-associative-learning-task-sdt",
+   "target": "drill-practice",
+   "correct": true,
+   "why": "The step has learners repeatedly answer yes/no to shape\u2013color pairings and get feedback on each trial until the associations are learned, which matches Drill & Practice (repeated focused responses with feedback).",
+   "cost": 0.004122,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "one-hour-narrative-evaluation-workshop-rubric",
+   "target": "assess-performance",
+   "correct": true,
+   "why": "In the 'Get scored' step, learners' narrative evaluations are evaluated against a six-item rubric by trained graders, which is the criterion-referenced evaluation of learner-produced performance that the 'Assess performance' element describes.",
+   "cost": 0.004312,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "linear-pedagogy-information-processing",
+   "target": "demonstration",
+   "correct": true,
+   "why": "The step has learners watch the teacher demonstrate and model the target movement pattern, which matches the Demonstration element's definition of presenting a model of a skill for learners to observe before they attempt it.",
+   "cost": 0.004166,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "change-of-activities-within-lesson",
+   "target": "class-discussion",
+   "correct": true,
+   "why": "The step 'Organized discussion' is a structured group discussion of the material, which matches the Class Discussion element, a structured conversational format guided by an instructor or protocol.",
+   "cost": 0.003318,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "qed-high-school-teaching-sequence",
+   "target": "simple-to-complex-sequencing",
+   "correct": true,
+   "why": "The sequence runs from atomic structure through the electromagnetic interaction, waves and photons to QED, and step 2 is a stage in that simple-to-complex ordering, so linking it to this element is consistent with the page.",
+   "cost": 0.003844,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "mville-conceptual-physics-three-aspects",
+   "target": "justification-argumentation",
+   "correct": true,
+   "why": "The step has learners evaluate the merit of arguments in scientific controversies, which is the kind of claim-evidence-reasoning work the Justification & Argumentation element describes.",
+   "cost": 0.0036,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "scgy-structured-clinical-gap-year-program",
+   "target": "research",
+   "correct": true,
+   "why": "The step has participants take up research opportunities at the practice, which is learners acting as investigators, so it matches the Research element.",
+   "cost": 0.005186,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "four-case-vignettes-regulation-problems",
+   "target": "provide-guidance",
+   "correct": true,
+   "why": "The familiarization step has learners work through a soccer-team example vignette that models how to distinguish the three social levels, which is scaffolding with a worked example, and that is what 'Provide guidance' covers.",
+   "cost": 0.004,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "research-process-tracing-workshop-pattern",
+   "target": "experimentation",
+   "correct": true,
+   "why": "In step 4 students run a dice-game random-walk experiment to test their collision hypothesis, which matches the element's definition of generating a hypothesis, gathering data, and checking it against the evidence.",
+   "cost": 0.004222,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "flash-instructional-software-english-grammar",
+   "target": "practice",
+   "correct": true,
+   "why": "The 'Exercises' step has students actively work through grammar exercises (lexis formation, comprehension, sentence construction, transformation), which is practice as defined by the element, and the page quote about finishing an exercise supports this.",
+   "cost": 0.003738,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "team-software-development-methodology-course",
+   "target": "collaborative-learning",
+   "correct": true,
+   "why": "In the 'Team software development' step, students work in teams of 4-6 to jointly develop an application into working software, which is a structured team task and matches the Collaborative Learning element.",
+   "cost": 0.003816,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "four-condition-communicative-task-treatment",
+   "target": "performance-based-assessment",
+   "correct": true,
+   "why": "The step has learners complete oral production tests, which means producing observable speech rather than selecting answers, and that fits performance-based assessment.",
+   "cost": 0.003318,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "escaramujo-cosmic-ray-detector",
+   "target": "data-analysis",
+   "correct": true,
+   "why": "Step 3 has learners take cosmic ray measurements and analyze the raw plain-text data, which fits the Data Analysis element's definition of inspecting, interpreting, or transforming data to answer questions.",
+   "cost": 0.00452,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "inclusive-meeting-facility-practices",
+   "target": "accommodations",
+   "correct": true,
+   "why": "Required microphone use, auto captioning, linked slides and supplied connectors are alternate routes to the same presentation content, which fits the element's definition of accommodations as barrier removal for access.",
+   "cost": 0.003728,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "caregiver-mediated-joint-engagement-intervention",
+   "target": "guided-practice",
+   "correct": true,
+   "why": "The design describes guided practice with interventionist feedback in each session, and step 4 has caregivers and children attempt play techniques with the interventionist actively supporting them, which matches the element's definition of attempting a task with active support.",
+   "cost": 0.004322,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "number-fact-retrieval-task-arbitrary-facts",
+   "target": "assess-performance",
+   "correct": true,
+   "why": "The 'Score performance' step quantifies performance as a 0\u2013100 recall score alongside response times, which is the evaluation of learner performance against criteria that the 'Assess performance' element describes.",
+   "cost": 0.003826,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "pomdp-particle-filter-mpc-problem-sequencing",
+   "target": "summative-assessment",
+   "correct": true,
+   "why": "The certification exam step judges learners' cumulative Python and data science skills at the end of the sequence with a government-endorsed exam, which fits the definition of summative assessment.",
+   "cost": 0.004316,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "pomdp-particle-filter-mpc-problem-sequencing",
+   "target": "adaptive-difficulty",
+   "correct": true,
+   "why": "In step 4, model predictive control picks the difficulty level of the learner's next problem from the estimated knowledge state, which is adaptive difficulty as the element page defines it.",
+   "cost": 0.004366,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "concept-focused-discussion-environment-cfde",
+   "target": "hypertext-navigation",
+   "correct": true,
+   "why": "The step has learners click concept links in the text to open related discussion content, which is link-based hypertext navigation, even though the destination is a discussion frame on the same screen rather than a separate page.",
+   "cost": 0.003814,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "three-learning-technologies-subjectness",
+   "target": "independent-study",
+   "correct": true,
+   "why": "In step 3 pupils with formed learning skills run their own individual educational program with the teacher only consulting, which matches Independent Study, where the learner takes primary responsibility without direct instructor mediation and the instructor designs and checks progress.",
+   "cost": 0.004272,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "phys2150-photovoltaics-cure-element",
+   "target": "research",
+   "correct": true,
+   "why": "The Research Onboarding step brings students into an authentic research project framed by a mentor-set research question, which matches the Research element of learners acting as investigators.",
+   "cost": 0.005752,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "transformed-lab-shared-unknown-outcome-activities",
+   "target": "peer-discussion",
+   "correct": true,
+   "why": "In the 'Cross-group checking' step, students check results with partners or other groups, which is structured conversation with peers about their findings and fits peer discussion, even though the page describes it as checking and combining data rather than explicitly debating ideas.",
+   "cost": 0.004828,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "btt-bimanual-tracking-task-paradigm",
+   "target": "adaptive-difficulty",
+   "correct": true,
+   "why": "The step describes a staircase-like level paradigm that adapts individually to participants' improving skill, which is task difficulty adjusted to learner performance, matching the Adaptive Difficulty element.",
+   "cost": 0.004394,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "doctor-patient-communication-learning-software-xjtu",
+   "target": "role-playing",
+   "correct": true,
+   "why": "The page says friends or family 'could play the role of the patient' and answer questionnaires built from the intern's scenario answers, so the step does use a patient role-play, though the role is played by friends and family rather than by the intern.",
+   "cost": 0.009618,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "three-stage-spoc-pbl-course-structure",
+   "target": "direct-instruction",
+   "correct": true,
+   "why": "In step 3 the teacher delivers offline teaching of localization diagnosis methods, which is explicit instructor-led presentation of new content, matching the definition of direct instruction.",
+   "cost": 0.004564,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "kuwait-pediatrics-nine-station-final-osce",
+   "target": "whole-task-performance",
+   "correct": true,
+   "why": "Students perform authentic clinical tasks on real patients and simulated parents, which integrates history, examination and communication under real-world conditions and matches the element's focus on authentic, complex task performance.",
+   "cost": 0.007338,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "goodod-guideline-curriculum",
+   "target": "simple-to-complex-sequencing",
+   "correct": true,
+   "why": "The design page says the modules are ordered by inter-module dependence and increasing complexity, which is simple-to-complex sequencing as the element defines it (prerequisites first, then more complex content).",
+   "cost": 0.003824,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "unit-with-strong-writing-task-multi-cell-coverage",
+   "target": "retrieval",
+   "correct": true,
+   "why": "The 'Recall details' step has learners recall specific details from memory (the Remember cell), which is what the Retrieval element describes: pulling information out of memory through recall.",
+   "cost": 0.003738,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "blended-flipped-course-redesign-projects",
+   "target": "creating-visual-representations",
+   "correct": true,
+   "why": "The step has students build physical models and visualizations of problems with digital tools, which is learners externalizing understanding through models and visuals, matching the Creating Visual Representations element.",
+   "cost": 0.003746,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "geiger-counter-uranium-source-optical-bench-setup",
+   "target": "experimentation",
+   "correct": true,
+   "why": "The 'Extended measurement' step has students run a hands-on measurement of background and weak uranium sources and record counts, which is experimentation (gathering data under set conditions), even though it lacks explicit predictions.",
+   "cost": 0.003712,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "ccs-question-cycle-model",
+   "target": "class-discussion",
+   "correct": true,
+   "why": "The 'Reasoning discussion' step has the instructor moderating whole-class discussion while volunteers explain their reasoning, which is the structured, instructor-guided collective analysis that the Class Discussion element describes.",
+   "cost": 0.004138,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "poceeg-elearning-module-element",
+   "target": "provide-guidance",
+   "correct": true,
+   "why": "The 'Normal waveforms' step gives learners a systematic framework and an audio-guided walkthrough of normal EEG waveforms, which is scaffolding/modeling of the kind the 'Provide guidance' element covers.",
+   "cost": 0.004572,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "hvrs-complementary-simulation-theory",
+   "target": "simulation",
+   "correct": true,
+   "why": "Training on a haptic virtual reality simulator is a simulation in which the learner acts inside a simplified, safe environment and sees the consequences, which matches the element's definition.",
+   "cost": 0.00457,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "patient-in-classroom-session-protocol",
+   "target": "case-based-learning",
+   "correct": true,
+   "why": "In step 3, small groups apply course theory to a real patient case, which matches the element's definition of applying theoretical concepts to a realistic patient scenario.",
+   "cost": 0.003954,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "antagonistic-design-agent-steerable-pushback",
+   "target": "eliciting-student-thinking",
+   "correct": true,
+   "why": "The step has designers externalize their reasoning and context via text, visuals, and think-aloud so the agent can examine it, which matches eliciting student thinking.",
+   "cost": 0.00638,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "dice-simulation-based-learning-method",
+   "target": "simulation",
+   "correct": true,
+   "why": "In this step students build and run their own Monte Carlo simulations to generate data, and the design itself says it combines problem-oriented learning with simulations, so the Simulation element fits.",
+   "cost": 0.005512,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "mtp-ms-structured-inquiry-situated-cognition-model",
+   "target": "guided-inquiry",
+   "correct": true,
+   "why": "In the 'Hands-on investigation' step, children investigate with materials and observe phenomena under teacher guidance, which fits the Guided Inquiry element's definition of learners investigating problems with facilitator support.",
+   "cost": 0.004564,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "cyclical-integrated-reading-writing-cycle",
+   "target": "peer-discussion",
+   "correct": true,
+   "why": "In the 'Discussion-board responses' step, students respond to readings on a course discussion board, which is a form of structured online conversation with classmates and so fits the Peer Discussion element.",
+   "cost": 0.004264,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "blended-learning-cpd-component-mix-periodontology",
+   "target": "case-based-learning",
+   "correct": true,
+   "why": "The step is case-based seminars where learners work through interactive cases to build clinical reasoning, which matches the Case-Based Learning element's definition of applying concepts to realistic scenarios.",
+   "cost": 0.004314,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "seven-step-pbl-cpr-scenario-sequence",
+   "target": "justification-argumentation",
+   "correct": true,
+   "why": "In the 'Share solutions' step, students present summaries and give reasons for their solutions, which is justification: supporting a claim with explicit reasoning.",
+   "cost": 0.004382,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "moodle-resource-activity-evaluation-course-pattern",
+   "target": "adaptive-mastery-learning",
+   "correct": false,
+   "why": "The step only describes individualisation depending on options students select, with no mastery criteria, performance estimation, or adaptive sequencing of difficulty, so it does not use adaptive mastery learning.",
+   "cost": 0.004296,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "small-informal-first-year-seminar-principle",
+   "target": "belonging",
+   "correct": true,
+   "why": "The step describes students becoming a tight-knit community of engineers that keeps them in the discipline, which is the sense of belonging the element defines, and the design's goals name belonging explicitly.",
+   "cost": 0.004046,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "thinking-math-curriculum-design-pattern",
+   "target": "spaced-learning",
+   "correct": true,
+   "why": "Step 4 revisits concepts with practice spaced across the sequence for long-term retention, which is exactly the spaced learning element (practice distributed over time), and the page quote supports it.",
+   "cost": 0.00422,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "qps-module-medical-interns",
+   "target": "summative-assessment",
+   "correct": true,
+   "why": "The post-module assessment is an end-of-module judgment of learner performance that captures cumulative learning gains, which matches the Summative Assessment element's definition.",
+   "cost": 0.005418,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "integrative-teaching-consultation-framework",
+   "target": "provide-feedback",
+   "correct": true,
+   "why": "The feedback meeting gives teachers consultative feedback on their observed teaching and SET results so they can turn it into concrete changes, which matches the Provide Feedback element.",
+   "cost": 0.00377,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "gta-prep-orientation-followups-pattern",
+   "target": "class-discussion",
+   "correct": true,
+   "why": "The Follow-Up meetings are described as interactive sessions where GTAs discuss their teaching using classroom observations as discussion examples, which is class discussion.",
+   "cost": 0.0057,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "el-gpt4o-simulated-beginner-lbt-system",
+   "target": "erroneous-examples",
+   "correct": true,
+   "why": "Step 1 presents GPT-4o-generated erroneous English sentences for the learner to identify, correct, and explain, which matches the element's definition of examples that intentionally contain mistakes for learners to analyze and repair.",
+   "cost": 0.004344,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "ohe-data-driven-learning-cycle",
+   "target": "data-analysis",
+   "correct": true,
+   "why": "In the Observe step learners inspect instructor-edited KWIC concordance data to notice patterns in word use, which matches the Data Analysis element's definition of inspecting and interpreting data to identify patterns.",
+   "cost": 0.004064,
+   "rejudged": false
+  },
+  {
+   "kind": "element",
+   "design": "hack-week-model",
+   "target": "peer-interaction",
+   "correct": true,
+   "why": "The 'Peer learning' step has participants at various career stages learning from and with one another, which is direct engagement among learners and matches the Peer Interaction element.",
+   "cost": 0.003472,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "spiral-curriculum-vertical-horizontal-integration-theory",
+   "target": "integrated-spiral-curriculum",
+   "correct": true,
+   "why": "The design's sequence runs theme-based horizontal integration (body-system blocks) followed by spiral revisiting of clinical themes at increasing depth, which are the core phases of the Integrated Spiral Curriculum pattern, even though it omits objective mapping, cases and integrated assessment.",
+   "cost": 0.008156,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "lecture-based-tip-whole-class-checkouts",
+   "target": "peer-instruction",
+   "correct": true,
+   "why": "The design runs a Peer Instruction step in its sequence, with students voting on conceptual questions and discussing answers with peers between tutorial activities, which follows the pattern's question, vote, discussion cycle adapted to the large-enrollment setting.",
+   "cost": 0.003734,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "rcdp-acls-simulation-program-structure",
+   "target": "rapid-cycle-deliberate-practice",
+   "correct": false,
+   "why": "The pattern page says this ACLS design is 'a variant of this pattern, not an instance of it', and the design's sequence differs from the pattern's core: it gives video-based feedback after a full first simulation rather than a coach interruption at the critical error, and it reruns the whole scenario rather than rewinding to the interruption point.",
+   "cost": 0.01044,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "dick-carey-model-pbl-seven-jumps",
+   "target": "problem-based-learning",
+   "correct": true,
+   "why": "The design's courses run tutorial groups through the structured 7-jumps PBL cycle (clarify terms, define problem, brainstorm, set objectives, private study, share results) with trained tutors, which is the PBL pattern's phase sequence adapted to an in-service setting.",
+   "cost": 0.003392,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "wigner-inequality-theory-experiment-data-framework",
+   "target": "predict-observe-explain-cycle",
+   "correct": false,
+   "why": "The design is a general hypothesis-derivation-experiment-analysis-falsification arc with no step where students commit to an explicit prediction before observing or explain a mismatch with it, so it does not run the POE phases.",
+   "cost": 0.010122,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "cbvt-sequential-incremental-video-program",
+   "target": "staged-skill-training",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's Learn (didactics on instruments and technique), See (demonstration with tips and common mistakes) and Practice (rehearsal on a homemade board) phases in order, adding a submission gate in place of a graded Prove step and deferring Do and Maintain, which is a reasonable adaptation to its setting.",
+   "cost": 0.005604,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "boppps-integrated-model-bim",
+   "target": "boppps",
+   "correct": true,
+   "why": "The design's sequence runs all six BOPPPS phases in order (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary), adapting each to public health with PBL, TBL, and CBL in the slots, which is the pattern's phase structure applied to this setting.",
+   "cost": 0.005846,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "prebriefing-brief-simulation-debriefing-4es-structure",
+   "target": "prebrief-enact-debrief-simulation-session",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's three phases in order (10-minute pre-briefing, capped 8-minute simulation, 20-minute structured 4Es debriefing), adapted to midwifery students, so it uses the pattern rather than merely sharing a topic.",
+   "cost": 0.005398,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "four-hour-interactive-ebm-workshop",
+   "target": "evidence-informed-inquiry-cycle",
+   "correct": true,
+   "why": "The workshop's four-step sequence (PICO question formulation from cases, database searching, validity appraisal, and applying evidence to patient decisions) runs the pattern's phases in order, adapted to a 4-hour resident setting, and the case-based teaching supplies the trigger.",
+   "cost": 0.0051,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "keller-type-course-structure-model",
+   "target": "mastery-learning",
+   "correct": true,
+   "why": "The design is a Keller-type mastery course in which each unit ends in an assessment, students must show mastery before advancing, and extra opportunities (Na \u226b Nu) allow rechecks, so it runs the pattern's gate-correct-recheck policy even though the corrective work is only implicit.",
+   "cost": 0.006402,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "billiards-table-virtual-image-activity",
+   "target": "analog-enactment-game",
+   "correct": true,
+   "why": "The sequence has students use billiard balls as a physical analog for light, enact reflection by banking the ball, record paths and angles with tape and protractors, and extend from a second cue-ball position to ray-based image location, which follows the pattern's phases adapted to optics.",
+   "cost": 0.009558,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "worksheet-just-in-time-concepts-fading-support",
+   "target": "4cid-four-component-instructional-design",
+   "correct": true,
+   "why": "The design's sequence runs the 4C/ID phases adapted to Alice programming: whole-task problem worksheets, just-in-time concept introduction, tutored feedback, support that fades, and an unaided challenge task, and the design's own claim concerns 'Alice with 4C-ID'.",
+   "cost": 0.004558,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "sppa-ca-mapping-model",
+   "target": "constructive-alignment",
+   "correct": true,
+   "why": "The design explicitly operationalises Biggs' Constructive Alignment by mapping CLOs to assessment tasks and teaching-learning activities, then uses that mapping to find gaps, plan revision and evaluate the course, which fits the pattern's core aim of checking and repairing outcome\u2013activity\u2013assessment alignment.",
+   "cost": 0.00473,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "model-robot-programming-subject-pattern",
+   "target": "project-based-learning",
+   "correct": true,
+   "why": "The semester centres on a group robot project (problem, algorithm/program, build, document) that ends in public presentation and multi-party evaluation, which matches the pattern's produce and present-and-evaluate phases, adapted to a course setting.",
+   "cost": 0.007736,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "ebm-three-pillar-course-framework",
+   "target": "cross-disciplinary-contextualization",
+   "correct": false,
+   "why": "The design only shows the first phase (selecting probability and statistics content for authentic medical use) and a general medical framing, with no evidence of the other phases (opening units with a real phenomenon, bridging groups, hands-on investigation, free-response assessment), so it shares the topic and one ingredient rather than running the pattern's sequence.",
+   "cost": 0.004854,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "il-linked-course-pattern",
+   "target": "linked-course-learning-community",
+   "correct": true,
+   "why": "The design runs the pattern's core sequence of co-enrolling a cohort in a content course and a support course, building the support course from the content course's own materials, and practicing study strategies on live coursework, and the pattern itself cites the IL course model as an example.",
+   "cost": 0.007158,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "three-phase-inquiry-model-starters-investigations-meaning-making",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "The three-phase model runs a condensed version of the staged inquiry cycle: Starters covers orienting on phenomena and raising questions, Investigations covers learner-planned team inquiry and evidence gathering, and Meaning making covers sharing findings and concluding with instructor synthesis. The pattern page itself names this design as one of its two users.",
+   "cost": 0.005,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "tales-of-virtue-king-teaching-concepts-reading-material",
+   "target": "story-based-lesson-cycle",
+   "correct": false,
+   "why": "The design's sequence has only two steps (reading the tales, then DR-TA comprehension) and never lays out the pattern's prepare, interactive read-aloud, retell and extend phases; the claimed prediction and daily-life follow-up phases are not in the sequence, and DR-TA is silent reading with prediction rather than a teacher read-aloud, so this is a shared story topic rather than use of the pattern.",
+   "cost": 0.004996,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "7e-learning-cycle-model-adesoji",
+   "target": "5e-instructional-model",
+   "correct": true,
+   "why": "The 7E design's sequence runs the 5E phases in order (engage, explore, explain, elaborate, evaluate), adds elicit and extend around them, and adapts them to senior secondary chemistry, and the pattern page itself names the 7E learning cycle as a variant.",
+   "cost": 0.005238,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "writing-workshop-approach-framework",
+   "target": "workshop-model",
+   "correct": true,
+   "why": "The design's sequence (mini-lesson, sustained writing and rewriting with the teacher conferring, then an author's chair share) runs the Workshop Model's phases, adapted to EFL writing instruction.",
+   "cost": 0.00406,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "boppps-structured-digital-rpp-model",
+   "target": "boppps",
+   "correct": true,
+   "why": "The design explicitly structures each peer-practice session through all six BOPPPS phases, with reciprocal operator/assessor practice in the participatory slot that the pattern names as an option, so it runs the full pattern adapted to nursing skills with a digital platform.",
+   "cost": 0.005612,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "lens-inquiry-lab-sequence",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "The Lens Inquiry sequence runs the pattern's phases in its own setting: demonstrations orient, students generate questions, groups plan and investigate with facilitator guidance as instructor control fades, then posters and an instructor-led synthesis cover the conclude-and-share phases.",
+   "cost": 0.005588,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "mai-modified-anchored-instruction-nsp",
+   "target": "anchored-instruction",
+   "correct": true,
+   "why": "MAI is a direct adaptation of Anchored Instruction: it organizes lessons around an authentic narrative anchor (newspaper story problems), embeds the target concepts in the anchor's problem, connects the anchor to the concepts, and judges the unit on transfer, which matches the pattern's phases, with only media and complexity adjusted.",
+   "cost": 0.00498,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "office-hours-experience-tps-quantitative-problem-solving-model",
+   "target": "think-pair-share",
+   "correct": true,
+   "why": "The design's post-problem segment runs sequences of Think-Pair-Share questions (individual think, paired discussion, public voting/sharing), adapted to a 200+ student lecture with error-modeling answer choices, so it uses the pattern's phases rather than just sharing a topic.",
+   "cost": 0.004536,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "cyclic-computer-modeling-stages",
+   "target": "modeling-cycle",
+   "correct": true,
+   "why": "The design's sequence of model construction, computing experiment with parameter checks, and repeating the whole cycle for each concretized (revised) model matches the Modeling Cycle's build, test and refine loop, adapted to computer modeling, even though prediction and comparison are not named separately.",
+   "cost": 0.00666,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "quantum-simulator-exercise-progression",
+   "target": "use-modify-create-progression",
+   "correct": false,
+   "why": "The sequence moves from exploration to simplification exercises to review puzzles (discover, apply, review), and the final unknown-gate identification is a retrieval puzzle rather than learners authoring their own artifact for a new problem, so it does not run the use, modify and create phases.",
+   "cost": 0.006974,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "hands-on-science-hos-program-ut-austin",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "The HoS session sequence (instructor-posed question, data collection and analysis, explanation, peer justification) follows the pattern's staged inquiry phases, adapted to a teacher-directed setting where teacher control is high at the start.",
+   "cost": 0.007526,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "three-activities-grades-calibration-framework",
+   "target": "generate-compare-revise-cycles",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's phases: students commit to a grade estimate first, compare it with the actual grade, then reflect on the cause of the mismatch to improve future estimates, which matches Commit, Compare, Critique/Revise adapted to grade calibration.",
+   "cost": 0.004892,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "simulation-based-clinical-research-curriculum",
+   "target": "research-integrated-teaching",
+   "correct": false,
+   "why": "The design's sequence is a case-anchored simulation of a published study (case immersion, role play, simulated protocol, implementation, analysis, report) with no taught-foundations phase and no original research on an open question, so it does not run the pattern's phases and only shares the topic of research.",
+   "cost": 0.005234,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "contextualized-unit-design-real-world-tasks",
+   "target": "context-based-learning",
+   "correct": true,
+   "why": "The design's sequence broadly follows the pattern's phases in a contextual-teaching setting: real-world contextualized content, then video and case-study exploration, then team-based work, then application through problem scenarios, artifacts and authentic assessment; it omits an explicit transfer phase and uses industry rather than learners' own context, which is an adaptation rather than a mismatch.",
+   "cost": 0.009352,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "dpbl-integrated-model",
+   "target": "direct-problem-based-learning",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's four phases in order (direct instruction on theory and objectives, problem presentation, small-group problem-solving, then evaluation and conclusion), adapted to the Computer Networks course.",
+   "cost": 0.004904,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "ct-two-workshop-faculty-development-intervention",
+   "target": "content-pedagogy-practice-integration",
+   "correct": true,
+   "why": "The sequence follows the pattern's phases in a faculty-development setting: study critical thinking and its pedagogy, teach real BSN students between workshops, then reflect and critique course grids to connect the learning to that practice.",
+   "cost": 0.009012,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "ten-day-sequenced-pivc-microlearning-framework",
+   "target": "spaced-learning",
+   "correct": false,
+   "why": "The design delivers a different new topic each day in a progressive sequence, with no repeated exposure or retrieval of the same material across gaps and no assessment horizon, so it is micro-learning chunking rather than the spaced-learning pattern.",
+   "cost": 0.007062,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "gamified-station-route-badges-pattern",
+   "target": "educational-escape-room",
+   "correct": true,
+   "why": "The nine-session design runs the escape-room structure of a narrative route frame, gated puzzles, and clue release via badges, adapted to a multi-session gamified setting, which the pattern explicitly permits.",
+   "cost": 0.007838,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "stateful-diesel-exercise-sde",
+   "target": "game-based-mastery-learning",
+   "correct": true,
+   "why": "The sequence follows the pattern's gate\u2013correct\u2013recheck loop (main scene, review loop with hints, modified retry), and a cumulative score awarded per successful transition reports progress, as the pattern's game layer does, though spaced return of earlier levels is absent.",
+   "cost": 0.007886,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "simulation-setting-design-stages-framework",
+   "target": "prebrief-enact-debrief-simulation-session",
+   "correct": true,
+   "why": "The design's application stage runs briefing, then intrasimulation (enacting the scenario), then debriefing (structured reflection linking theory and practice), which matches the pattern's prebrief-enact-debrief phases in order and in purpose.",
+   "cost": 0.00471,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "b-boppps-blended-teaching-model",
+   "target": "boppps",
+   "correct": true,
+   "why": "The design's sequence runs all six BOPPPS phases (bridge-in, objective, pre-assessment, participatory learning, post-assessment, summary) in order, adapted to a blended MOOC/SPOC setting, so it uses the pattern rather than merely sharing a topic.",
+   "cost": 0.005592,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "online-codesign-cycle-embedded-dsr",
+   "target": "design-based-learning",
+   "correct": true,
+   "why": "The online co-design cycle (planning, exploring, designing, discussing, evaluating) is iterative and has higher-education students prototype and refine mini games, which matches the pattern's investigate, ideate, build, test, and revise phases adapted to an online setting.",
+   "cost": 0.00792,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "pbl-four-principles-framework",
+   "target": "problem-based-learning",
+   "correct": true,
+   "why": "The design runs a PBL sequence (clinical problem scenario, tutor-guided small-group work, practice on the problems) adapted to radiology, and the pattern page names medical curricula as a setting-specific design that may use it.",
+   "cost": 0.00391,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "giblei-guided-inquiry-laboratory-approach",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's phases (orient on a semi-structured problem, hypothesize, plan the experiment, experiment, draw conclusions, assess) with scaffolded teacher facilitation, adapted to Grade 10 biology labs.",
+   "cost": 0.00551,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "two-stage-human-narrative-genai-comic-creation",
+   "target": "human-gated-ai-collaboration",
+   "correct": true,
+   "why": "The design fixes the narrative and panel layouts through human work and reviewer validation before any AI output, restricts DALL-E 3 to generating visual elements inside those layouts, and has humans assemble the final comic. That matches the pattern's human-first, constrained-AI, human-finalizes ordering, even though an explicit critique-of-AI-output step is not spelled out.",
+   "cost": 0.009806,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "tgfu-se-hybrid-model",
+   "target": "season-format-with-persisting-teams-and-culminating-event",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's four phases in order (fixed teams with duty roles, training via modified games, scheduled formal competition with record keeping, and a culminating event), adapted to a PE basketball unit, so it genuinely uses the pattern.",
+   "cost": 0.005572,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "pair-framework-identify-explain-replicate-reflect",
+   "target": "generate-compare-revise-cycles",
+   "correct": true,
+   "why": "P-A.I.R. has students attempt new problems independently (commit), then compare their solutions with the AI's (compare and critique), and reflect on the differences, which follows the pattern's commit-before-seeing-the-external-candidate order, adapted to AI use in physics, and the pattern page itself names P-A.I.R. as a design that uses this shape.",
+   "cost": 0.005548,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "upper-division-lab-modeling-framework",
+   "target": "modeling-cycle",
+   "correct": true,
+   "why": "The design's sequence of construct models, use them for prediction and data interpretation, compare, and revise through four pathways follows the Modeling Cycle's phases, adapted to treat both the physical system and the measurement tools as modeling targets in upper-division labs.",
+   "cost": 0.006556,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "em-electrostatics-model-generation-lab",
+   "target": "modeling-cycle",
+   "correct": true,
+   "why": "The sequence builds models from demonstrations, designs experiments to test them, and uses the models to predict other groups' outcomes, which matches the pattern's core model-construction, prediction and testing phases as adapted to this setting, though explicit comparison and revision cycles are thin.",
+   "cost": 0.008524,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "klamen-online-clinical-reasoning-ccc-curriculum",
+   "target": "generate-compare-revise-cycles",
+   "correct": true,
+   "why": "Students commit their own differential and justifications before seeing the expert panels' reasoning and then compare against them, matching the pattern's commit and compare phases with an expert model as the external candidate, though the explicit adjudication and revision steps are only implied.",
+   "cost": 0.008692,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "six-month-three-phase-sl-programme",
+   "target": "service-learning",
+   "correct": true,
+   "why": "The design is a course-integrated service-learning elective whose sequence of preparation, real community service tied to class knowledge, and structured reflection (presentation and essay) follows the pattern's core phases, adapted to its setting.",
+   "cost": 0.006554,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "lbl-pbl-cbl-cttm-three-phase-mode",
+   "target": "blended-learning",
+   "correct": true,
+   "why": "The design splits its sequence into an online pre-class PBL phase and in-person lecture and ward CBL phases, assigning each to the suited mode, which is the blended learning pattern.",
+   "cost": 0.005764,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "spaced-education-qstream-approach",
+   "target": "spaced-learning",
+   "correct": true,
+   "why": "The design's sequence is built around spacing: clinical questions are distributed over an 8-week schedule and each item is repeated until answered correctly twice, which is the pattern's policy of distributing learning opportunities, so the link reflects use of the pattern rather than a shared topic.",
+   "cost": 0.00392,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "calibrated-hybrid-feedback-model-eap",
+   "target": "human-gated-ai-collaboration",
+   "correct": true,
+   "why": "The design's sequence matches the pattern's phases: the instructor's calibrated prompts set the AI's role, students write before any AI comments appear, the AI gives constrained feedback, and the instructor evaluates and reframes it so the human judgment is final.",
+   "cost": 0.008576,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "adi-instructional-model-eight-steps",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "ADI's sequence follows the pattern's cycle: task and research question, student-designed method, investigation, data-based argument, then argumentation and written reports to conclude and share, with the teacher's control fading as groups work on their own.",
+   "cost": 0.008248,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "ctml-clt-gagne-framework-segmented-video",
+   "target": "gagnes-9-events-of-instruction",
+   "correct": true,
+   "why": "The design's sequence runs Gagn\u00e9's phases in order (gain attention, state objectives, present content, elicit performance with feedback, assess) and adapts them to a venipuncture video, which matches the pattern's lesson architecture for a bounded procedural target.",
+   "cost": 0.004722,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "llm-chrome-extension-gradescope-feedback-drafts",
+   "target": "human-gated-ai-collaboration",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's core phases: the TA grades unaided first, the AI then produces a draft only within a constrained role, and the TA decides whether to use, edit, or ignore it, which is the gating the pattern describes, even though the criteria-setting and explicit critique phases are only implicit.",
+   "cost": 0.00535,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "tutor-web-library-model-smileycoin",
+   "target": "game-based-mastery-learning",
+   "correct": false,
+   "why": "The sequence only has drilling, an ace-based SMLY reward and a tablet purchase, with no level gating, retry-until-criterion loop or returning earlier levels, so it shares only the accuracy-based reward ingredient with the pattern.",
+   "cost": 0.00818,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "implement-holistic-reflective-learning-geriatric-clinical-education",
+   "target": "blended-learning",
+   "correct": true,
+   "why": "The design combines online teaching, assessment and written feedback with in-person geriatric clinical practice, which is the online/face-to-face division of work that the Blended Learning pattern describes.",
+   "cost": 0.00618,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "dt-five-stage-math-functions-framework",
+   "target": "design-based-learning",
+   "correct": true,
+   "why": "The design's sequence (bibliographic investigation, collaborative problem definition, ideating with mathematical functions, building tangible prototypes, and iteratively refining them with teacher and expert feedback) runs the pattern's investigate, ideate, build, test and revise phases in a real-problem setting, so it uses the pattern rather than merely sharing a topic.",
+   "cost": 0.005508,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "bespoke-lecture-video-generation-pipeline",
+   "target": "multimedia-learning",
+   "correct": true,
+   "why": "The pipeline's narration, slide-and-chart, and timed-reveal stages explicitly apply Mayer's multimedia principles to decide what visuals accompany the spoken words and how they are paced, which matches the pattern's decisions about pictures, word placement, and pacing.",
+   "cost": 0.007388,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "boppps-pbl-integrated-model",
+   "target": "boppps",
+   "correct": true,
+   "why": "The design explicitly runs the full six-stage BOPPPS sequence (Bridge-in through Summary) as its course structure, with PBL embedded in the participatory learning phase, which matches the pattern's phases and its stated slot-based use.",
+   "cost": 0.005384,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "pbl-traditional-combination-immunochemistry-course",
+   "target": "direct-problem-based-learning",
+   "correct": true,
+   "why": "The sequence runs expository lecture first, then small-group analysis of teacher-designed cases, which is DPBL's core direct-teaching-then-group-problem-solving structure, even though the explicit evaluation phase is missing.",
+   "cost": 0.007504,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "cdio-ilb-three-course-block-structure",
+   "target": "integrated-discipline-project-curriculum",
+   "correct": true,
+   "why": "The design has separate courses teach each discipline's content while all feed one shared industry-driven design project with unified outcomes, which is the pattern's core move of separate discipline foundations combined in a single integrative build, even though the anchor and assessment phases are not detailed.",
+   "cost": 0.00791,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "ed-based-physics-lab-task-scaffolded-multi-week",
+   "target": "design-based-learning",
+   "correct": false,
+   "why": "The design's sequence covers only the challenge, hands-on and computational inquiry, discussion and a report, with no build, test or revise phase, so the link's claim that teams 'test and revise launcher designs' is not shown in the design.",
+   "cost": 0.009198,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "five-step-simulation-learning-model-probability",
+   "target": "predict-observe-explain-cycle",
+   "correct": true,
+   "why": "The design's Problem\u2192Prediction\u2192Model\u2192Test\u2192Evaluation sequence commits learners to a prediction first, has them observe outcomes by running the simulation and generating data, and then evaluates the data against the estimate, so it runs the POE phases with added problem and model-building steps, as the pattern allows.",
+   "cost": 0.004988,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "three-mode-multidisciplinary-course-delivery",
+   "target": "research-integrated-teaching",
+   "correct": true,
+   "why": "The design's sequence of interactive lectures, hands-on labs with data analysis, and student-drafted research plans for individual projects follows the pattern's foundations, guided practice, and independent research production phases, adapted to this setting, even though the final report-and-feedback phase is only loosely present.",
+   "cost": 0.004706,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "3d-game-simulation-platform-vital-signs",
+   "target": "interactive-video-lecture",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's phases in order: 3D videos pause for embedded multiple-choice questions, answers get immediate feedback (applause or text explanations), and a game module follows to apply the skills, all adapted to the nursing vital-signs setting.",
+   "cost": 0.004934,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "boppps-cbl-clerkship-sequence-pattern",
+   "target": "boppps",
+   "correct": true,
+   "why": "The design's sequence runs the BOPPPS loop (pre-class videos and pre-assessment, case-based participatory learning with the instructor as facilitator, post-assessment, summary), adapted to a clinical clerkship, and the pattern page names this design as an example with CBL in the participatory slot.",
+   "cost": 0.005802,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "multimodal-suturing-workshop-design",
+   "target": "staged-skill-training",
+   "correct": true,
+   "why": "The workshop's sequence of online preparation, live expert demonstration, feedback-rich foam-model practice, and OSCE competency assessment runs the pattern's Learn\u2013See\u2013Practice\u2013Prove phases, adapted to the suturing setting, and the Do and Maintain phases are legitimately beyond a single session.",
+   "cost": 0.005496,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "simulation-partial-replacement-intervention-package",
+   "target": "prebrief-enact-debrief-simulation-session",
+   "correct": true,
+   "why": "Each simulation day runs an initial briefing, then real-time enactment on full-body mannequins, then a structured PEARLS debrief, which matches the pattern's prebrief-enact-debrief phases in a nursing-home setting; the added preparation and reflection steps do not change this.",
+   "cost": 0.005252,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "fresh-frozen-cadaver-five-task-fls-curriculum",
+   "target": "staged-skill-training",
+   "correct": true,
+   "why": "The design's sequence of live demonstration, repeated practice on cadaver tasks, then blinded GOALS-scored assessment runs the pattern's See, Practice and Prove phases, adapted to a cadaver lab, and the pattern says its designs vary in step count and in whether maintenance is included.",
+   "cost": 0.008434,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "climate-collab-cscil-lesson-series",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "The design runs repeated inquiry cycles through orientation, conceptualization (question framing), investigation, and conclusion, with teacher control fading toward independent self-chosen research in the final cycle, which matches the pattern's staged phases and fading of control.",
+   "cost": 0.005468,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "pathways-over-time-cure-course",
+   "target": "research-integrated-teaching",
+   "correct": true,
+   "why": "The design's sequence of boot-camp foundations, scaffolded lab modules, then authentic cross-species complementation experiments mirrors the pattern's foundations \u2192 guided research practice \u2192 independent research production phases, adapted to a CURE setting, even though the report-and-feedback phase is not explicit.",
+   "cost": 0.006814,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "modeling-discourse-management-think-pair-share",
+   "target": "think-pair-share",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's phases (individual think, group exchange, share with the whole class) and adapts them to the setting with groups of four, whiteboards and teacher seeding, so it uses the pattern rather than merely sharing a topic.",
+   "cost": 0.00409,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "integrated-teaching-methodology-itm",
+   "target": "peer-instruction",
+   "correct": true,
+   "why": "The design's sequence has an in-class quiz answered individually on a student response system, then peer discussion in which learners compare and revise their answers, which matches the pattern's question \u2192 vote \u2192 discuss \u2192 revote cycle adapted to a large lecture course.",
+   "cost": 0.006162,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "sctm-stratified-cognitive-teaching-module",
+   "target": "cognitive-apprenticeship",
+   "correct": true,
+   "why": "The design's sequence explicitly runs the CAM phases (modeling, coaching, scaffolding, fading, articulation, reflection) within each tier, matching the pattern's phases adapted to a stratified math setting, even though exploration is omitted.",
+   "cost": 0.004942,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "constructive-alignment-whisper-exam-design",
+   "target": "constructive-alignment",
+   "correct": true,
+   "why": "The design's sequence (communicate objectives, case-based teaching, aligned collaborative exam) enacts the pattern's outcome-activity-assessment alignment and explicitly uses it as its rationale.",
+   "cost": 0.006236,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "monte-carlo-area-ratio-principle",
+   "target": "analog-enactment-game",
+   "correct": false,
+   "why": "The design enacts random sampling and tabulates counts, but it has no phase that builds an analog isomorphic to the target system and no explicit mapping of game elements to formal counterparts or predict-and-extend step, so it shares ingredients (enactment, data tabulation) rather than running the pattern's phases.",
+   "cost": 0.004644,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "digital-fraction-bar-learning-environment-six-groups",
+   "target": "generate-compare-revise-cycles",
+   "correct": true,
+   "why": "Each of the five tasks has students commit to a hypothesis, set it against the empirical result from manipulating the fraction bars, and revise their verbal reasoning before the next task, which follows the pattern's commit, compare, revise cycle with the bar feedback as the external candidate.",
+   "cost": 0.005018,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "progressive-sentence-disclosure-method",
+   "target": "multimedia-learning",
+   "correct": true,
+   "why": "The design's sequence pairs each revealed sentence component with time-matched text, image, and audio cues to manage load, which applies the pattern's choices about pictures and word placement; the design is system-paced and not response-dependent, so the fit is partial.",
+   "cost": 0.007718,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "ibl-five-phase-cycle-framework",
+   "target": "staged-inquiry-cycle",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's inquiry phases (orientation, conceptualization, investigation, conclusion, discussion, which match the review the pattern cites), adapted so each phase gets its own prompt in teacher\u2013ChatGPT lesson design.",
+   "cost": 0.007434,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "project-based-clil-model-yufrizal",
+   "target": "content-and-language-integrated-learning",
+   "correct": true,
+   "why": "The design teaches science subject matter through English, integrates language-form practice within the subject study, and assesses English oral presentations, which matches the pattern's core shape of dual content and language objectives, and the pattern page itself cites this project-based CLIL model as an example of that shape in a different setting.",
+   "cost": 0.004312,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "euthanasia-simulation-module-nursing",
+   "target": "prebrief-enact-debrief-simulation-session",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's three phases: a preparatory phase that includes scenario orientation (prebrief), a euthanasia role-play simulation (enact), and a structured DML debriefing session (debrief), adapted to a nursing-education setting.",
+   "cost": 0.004458,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "pbedm-three-phase-team-project-intervention",
+   "target": "project-based-learning",
+   "correct": false,
+   "why": "The design runs lectures, then team task development, then peer review, with no authentic driving question launching the project, no sustained inquiry phase, and no public presentation to an audience beyond the class, so it shares only the team-product and peer-feedback ingredients rather than running the Project-Based Learning sequence.",
+   "cost": 0.005044,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "community-of-inquiry-hybrid-genomics-curriculum",
+   "target": "blended-learning",
+   "correct": true,
+   "why": "The design splits the course so online modules and discussion boards carry rote knowledge acquisition and reinforcement while in-person meetings are reserved for collaborative work with faculty, and it iterates on student feedback, which matches the Blended Learning pattern's policy of dividing work by what each mode does best and monitoring learner response.",
+   "cost": 0.00441,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "sags-sdl-seven-phase-intervention",
+   "target": "self-directed-learning",
+   "correct": true,
+   "why": "The design's seven phases follow the pattern's sequence: a readiness probe, written objectives, teaching self-direction tools, scheduled monitoring against the plan, learner output and self-evaluation, feedback, and repeated cycles. It is adapted to a six-week sixth-grade writing unit, so this is use of the pattern and not just a shared topic.",
+   "cost": 0.005356,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "subject-based-differentiation-approach-gifted-math",
+   "target": "project-based-learning",
+   "correct": true,
+   "why": "The design has students choose project topics and complete full project stages (problem definition, method, presentation) as its project-based environment, which matches the pattern's sequence of problem, inquiry, product and presentation, adapted to gifted mathematics.",
+   "cost": 0.005274,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "r-isam-five-phase-spiral-framework",
+   "target": "integrated-spiral-curriculum",
+   "correct": true,
+   "why": "R-ISAM clusters anatomical sciences with clinical disciplines around organ-system themes and runs them as spiral, progressively deepening phases ending in integrated clinical application, which adapts the pattern's theme-based integration and spiral-revisit phases to anatomy education.",
+   "cost": 0.008818,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "semester-project-conference-paper-sequence",
+   "target": "project-based-learning",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's phases: an early application-centered launch, sustained inquiry through topic selection, literature review and implementation, midpoint milestone feedback, and a tangible product (the conference-style paper) presented orally for evaluation, all adapted to a quantum mechanics course.",
+   "cost": 0.00554,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "horn-ashbaugh-speller-weekly-cycle",
+   "target": "frequent-cumulative-testing-cycle",
+   "correct": true,
+   "why": "The Speller runs a weekly cycle of new list, tests and self-testing, then diagnostic tests that retrieve both the current list and the list from a month earlier, with corrective feedback and later review of difficult words, which matches the pattern's phases of teaching, quizzing, cumulative retrieval, feedback and restudy, adapted to spelling.",
+   "cost": 0.005462,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "concept-attainment-model-definition",
+   "target": "concept-attainment",
+   "correct": true,
+   "why": "The design is the concept attainment model itself, and its sequence of presenting examples, hypothesizing and testing attributes, then defining the concept by contrasting essential attributes follows the pattern's core phases, adapted to 8th-grade physics.",
+   "cost": 0.005826,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "interprofessional-simulation-emergency-module",
+   "target": "prebrief-enact-debrief-simulation-session",
+   "correct": true,
+   "why": "The design's sequence runs the pattern's three phases for each case: a prebrief on roles, self-concepts and communication barriers, real-time enactment of the prehospital\u2013handover\u2013ED simulation, and a structured GAS-model debrief, all adapted to the interprofessional emergency setting.",
+   "cost": 0.005202,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "uk-high-school-students-as-researchers-since-1996",
+   "target": "participatory-action-research",
+   "correct": false,
+   "why": "The design's sequence has only two steps (research, then act on findings) and never shows the pattern's phases of developing expertise, defining questions, analyzing data, or sharing findings, so the 'full research cycle with adults as partners' is asserted rather than shown.",
+   "cost": 0.009166,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "ivr-sms-mlearning-system",
+   "target": "spaced-learning",
+   "correct": true,
+   "why": "The design's sequence distributes IVR quiz questions and explanations over time via daily SMS prompts and repeats them until each is retired after two correct answers, which is the spaced-learning pattern's policy of distributing learning opportunities, adapted to a phone-based setting.",
+   "cost": 0.004176,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "blended-spaced-cme-elearning-workshops",
+   "target": "spaced-learning",
+   "correct": false,
+   "why": "The design simply spreads different module blocks and three weekend workshops across six months, with no deliberate re-exposure or retrieval of the same content at planned gaps, and no attention to gap, total practice or assessment horizon, so it shares the topic of spacing without running the Spaced Learning pattern's phases.",
+   "cost": 0.008114,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "scaffolded-computational-final-project-rubric",
+   "target": "student-owned-open-ended-projects",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's phases: students choose their own system, submit a project description for feedback, hand in a status report as a milestone check-in, meet with the instructor for support, and build the model over an extended period. It ends with a rubric-scored report instead of a public defense, and the link states that adaptation.",
+   "cost": 0.005314,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "hungerford-generic-problem-solving-inquiry-model",
+   "target": "staged-problem-solving-heuristic-instruction",
+   "correct": true,
+   "why": "The design adopts Hungerford's named six-stage problem-solving model, with sequential student and teacher behaviors, as the treatment-group lesson structure in place of conventional set-procedure tasks, which is the pattern's core of teaching a named staged heuristic and applying it to problems.",
+   "cost": 0.004796,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "bl-ecg-blended-programme",
+   "target": "blended-learning",
+   "correct": true,
+   "why": "The design splits the course into online self-paced micro-lesson study blocks (instruct) and two offline Q&A sessions (clarify), which is the pattern's core policy of dividing work between online and in-person modes so each does something the other doesn't.",
+   "cost": 0.004192,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "padova-resident-cvc-training-pathway",
+   "target": "staged-skill-training",
+   "correct": true,
+   "why": "The design's four-step sequence (lessons, operating-room observation, simulation-center trainer practice, supervised real procedures) follows the pattern's Learn\u2192See\u2192Practice\u2192Do order adapted to CVC training, and the pattern says its designs vary in step count; the missing Prove and Maintain steps and the weak match of observation to expert demonstration make this a looser fit.",
+   "cost": 0.010082,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "brain-teaser-game-curriculum-schedule",
+   "target": "spaced-learning",
+   "correct": false,
+   "why": "The design simply schedules a game curriculum three times a week for ten weeks, which is ordinary scheduling, not a deliberate spaced-learning design with repeated material, planned gaps, and an assessment horizon, so sharing the distributed schedule does not mean it runs the pattern's phases.",
+   "cost": 0.00827,
+   "rejudged": false
+  },
+  {
+   "kind": "pattern",
+   "design": "juntendo-four-component-laparoscopic-training-system",
+   "target": "staged-skill-training",
+   "correct": true,
+   "why": "The design's sequence follows the pattern's progression of theory and video (Learn/See), simulator and porcine practice (Practice), graduated real-case roles, then supervised real TLDG (Do), even though it has no explicit mastery-standard Prove step or Maintain step.",
+   "cost": 0.008036,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "scientific-thinking-medical-research-cre-course",
+   "target": "mentored-small-group-research-projects",
+   "correct": true,
+   "why": "The design runs stable groups of four to five under a professor-mentor through an authentic research project that ends in a proposal, presentation and report, which matches the pattern's group, guided-investigation and public-report phases adapted to a medical-course setting.",
+   "cost": 0.004196,
+   "rejudged": true
+  },
+  {
+   "kind": "pattern",
+   "design": "hybrid-tbl-sbl-pedagogical-paradigm",
+   "target": "prebrief-enact-debrief-simulation-session",
+   "correct": true,
+   "why": "The design's sequence includes pre-briefing (orient on scenario, roles, expectations), a simulation scenario enactment, and a facilitator-led debriefing, matching the pattern's three phases, with the TBL knowledge-assurance steps preceding them as an adaptation.",
+   "cost": 0.005408,
+   "rejudged": false
+  }
+ ]
+}

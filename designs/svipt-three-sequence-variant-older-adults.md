@@ -39,6 +39,12 @@ A computer-based force pinch task in which participants squeeze a transducer to 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pinch-task practice** (practice): [Practice](../elements/practice.md). Squeeze a transducer to move a cursor to five coloured targets in one of three pseudorandomly shuffled sequences, recalling and planning each order trial by trial.
+2. **Per-block skill feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive skill feedback after each block to encourage improvement on the next block.
+3. **Delayed retention test** (assessment): [Assess performance](../elements/assess-performance.md). Retake the task the same day after a 6-hour delay so retained skill can be scored.
+
 ## Related Designs
 - 
 

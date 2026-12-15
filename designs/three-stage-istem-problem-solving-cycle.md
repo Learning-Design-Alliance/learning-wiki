@@ -43,6 +43,12 @@ The article defines a model of STEM activity, shared across the disciplines' epi
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): its iSTEM sequence runs the heuristic's stages — defining and understanding the problem, generating solution proposals, and evaluating the solution — as a reflective, iterative cycle
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define the problem** (frame): [Question Formulation](../elements/question-formulation.md). Formulate precise questions and gather information about the context, problem, and existing solutions.
+2. **Generate solution proposals** (propose): [Solution Development](../elements/solution-development.md). Propose solutions to the defined problem through reflective, iterative teamwork.
+3. **Evaluate the solution** (evaluate): [Decision-Making](../elements/decision-making.md). Evaluate the proposed solution via decision-making with dialog in teamwork.
+
 ## Related Designs
 - 
 

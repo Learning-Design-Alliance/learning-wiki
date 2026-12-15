@@ -43,6 +43,17 @@ A lesson-level pattern in which student teams collect 8 QR-encoded protein seque
 ### Claims
 - [Qr Gymkhana Bioinformatics High Student Satisfaction](../claims/qr-gymkhana-bioinformatics-high-student-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior lectures** (prepare): no wiki element named. Learn the theoretical content in course lectures before the gymkhana.
+2. **QR gymkhana** (collect material): no wiki element named. Teams hunt the 8 QR-encoded protein sequences scattered around the campus botanical garden.
+3. **Bioinformatics analysis** (investigate): [Data Analysis](../elements/data-analysis.md). Run BLAST identification, ortholog searches, sequence alignments and phylogenetic tree construction on the collected sequences.
+4. **Scientific report** (report findings): no wiki element named. Write an individual scientific report of the bioinformatics study.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

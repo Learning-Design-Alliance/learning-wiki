@@ -41,6 +41,13 @@ A collection of seven dedicated lab sessions (Python/Jupyter warm-up, entangleme
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Python/Jupyter warm-up** (onboard): [Practice](../elements/practice.md). Starts the lab sequence with a dedicated warm-up session practicing Python and Jupyter before quantum content.
+2. **Follow the lab handouts** (guide): [Guided Practice](../elements/guided-practice.md). Works through each Qiskit lab by following the handout procedures step by step.
+3. **Modify program templates** (apply): no wiki element named. Edits the provided program templates to build entanglement, gates, QKD, and the Deutsch-Jozsa, Simon, and Grover algorithms.
+4. **Verify against the textbook** (check): [Self-Assessment](../elements/self-assessment.md). Checks their lab results against the worked examples in the Bernhardt textbook Quantum Computing for Everyone.
+
 ## Related Designs
 - 
 

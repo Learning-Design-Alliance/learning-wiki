@@ -40,6 +40,21 @@ A lesson-level instructional pattern designed according to Merrill's first princ
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its 160-minute nursing skills lab from pre-class video study and group self-directed learning through targeted live demonstration, guided re-practice and evaluated scenario simulation to post-class review, adapting the learn–see–practice–prove arc to an in-class flipped setting
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class distribution** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Videos and materials are distributed to students via Rain Classroom before class.
+2. **Group self-directed learning** (explore): [In-Class Activities](../elements/in-class-activities.md). Small teams of 3–4 students work through the distributed materials in self-directed group study.
+3. **Targeted live demonstration** (model): [Demonstration](../elements/demonstration.md). Instructors deliver live demonstrations of the skill targeted to what the groups need.
+4. **Guided re-practice** (practice): [Guided Practice](../elements/guided-practice.md). Learners re-practice the skill with instructor support.
+5. **Evaluated scenario simulation** (apply): [Simulation](../elements/simulation.md). Teams perform a scenario simulation evaluated by peers and the instructor, followed by guided reflection.
+6. **Post-class review and reports** (consolidate): no wiki element named. Learners consolidate the skill afterward with review materials and experiment reports.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

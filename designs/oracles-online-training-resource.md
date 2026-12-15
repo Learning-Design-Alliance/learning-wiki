@@ -42,6 +42,11 @@ A simple, non-interactive online training resource containing mainly text and di
 - [Oracles Cue Weighting Shifted Toward Experts With Overemphasis](../claims/oracles-cue-weighting-shifted-toward-experts-with-overemphasis.md) [+M]
 - [Oracles Mad Effect Not Maintained Two Weeks](../claims/oracles-mad-effect-not-maintained-two-weeks.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Review training resource** (guides): [Provide guidance](../elements/provide-guidance.md). Reads the simple, non-interactive text-and-diagram resource built from expert palliative care doctors' weightings of prognostic signs/symptoms for recognising dying.
+2. **Complete post-intervention vignettes** (assesses): [Assess performance](../elements/assess-performance.md). Judges artificial patient vignettes, estimating probability of death within 72 hours, while able to re-access the training resource.
+
 ## Related Designs
 - 
 

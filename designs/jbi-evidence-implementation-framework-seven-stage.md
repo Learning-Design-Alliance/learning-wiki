@@ -40,6 +40,17 @@ The project was based on the JBI Evidence Implementation Framework, "which consi
 ### Claims
 - [Psd Followup Compliance Improved All Criteria](../claims/psd-followup-compliance-improved-all-criteria.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify practice area** (focus): no wiki element named. Identify the practice area for change in poststroke depression care.
+2. **Engage change agents** (recruit support): no wiki element named. Engage change agents, with a project team of defined roles and organizational support from nursing leadership.
+3. **Assess readiness** (assess context): no wiki element named. Assess the context and readiness to change before acting.
+4. **Baseline audit** (measure baseline): [Assess performance](../elements/assess-performance.md). Review current practice against evidence-based audit criteria via documentation review, interviews/surveys, and training lists.
+5. **GRiP barrier analysis** (diagnose barriers): no wiki element named. Identify barriers and match strategies, resources, and outcomes using the GRiP matrix.
+6. **Implement changes** (act): [Act](../elements/act.md). Implement the changes to practice matched to the identified barriers.
+7. **Follow-up audit** (remeasure): [Assess performance](../elements/assess-performance.md). Reassess practice in a follow-up audit against the audit criteria.
+8. **Sustainability review** (sustain): no wiki element named. Consider the sustainability of the practice changes.
+
 ## Related Designs
 - 
 

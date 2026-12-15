@@ -149,6 +149,8 @@ This pattern is scoped to structured adversarial argument on a question that adm
 - [Use the Meeting-House Debate strategy to instruct critical thinking skills in EFL reading classes](../strategies/meeting-house-debate-strategy.md)
 - [Combine dialogued expository classes, laboratory practicals, guided discussion groups, seminars and debates in the Statistics discipline](../strategies/statistics-discipline-methodology-mix.md)
 - [Adopt debate as a teaching method alongside other methods for controversial, consensus-lacking topics](../strategies/debate-recommendation-alongside-other-methods.md)
+- [ABSL lesson pattern of group claim generation, public defence, and cross-group negotiation](../designs/absl-group-claim-negotiation-pattern.md)
+- [Debate learning model for yellow book study combining independent guidance, classroom activities, and dormitory activity](../designs/debate-model-yellow-book-framework.md)
 
 ## Related Patterns
 - [Socratic Seminar](../elements/socratic-seminar.md)

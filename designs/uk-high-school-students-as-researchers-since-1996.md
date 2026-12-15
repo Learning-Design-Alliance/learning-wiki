@@ -40,6 +40,14 @@ A long-running joint project in a UK high school in which students act as resear
 ### Claims
 - 
 
+## Patterns Used
+- [Participatory Action Research](../patterns/participatory-action-research.md): students run a full research cycle on their own schooling, with the partnership's adults as partners, and use findings to drive school improvement through student voice
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research own schooling** (investigate): [Research](../elements/research.md). Run a full research cycle on their own schooling, with the partnership's adults as partners.
+2. **Use findings for improvement** (apply): [Act](../elements/act.md). Use findings to drive school improvement through student voice.
+
 ## Related Designs
 
 - [Students as Researchers: a radical approach positioning students as agents of change rather than data sources](students-as-researchers-radical-approach.md)

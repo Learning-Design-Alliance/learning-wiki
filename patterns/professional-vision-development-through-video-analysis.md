@@ -122,7 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a general act–reflect–generalise–try loop; this pattern puts the reflection and generalisation on recorded events and applies them to the learner's own recorded practice.
 
 ## Examples
-- Designs that use this pattern are listed here as they are linked.
+- [1-hour faculty development workshop and six-item utility grading rubric](../designs/one-hour-narrative-evaluation-workshop-rubric.md)
 
 ## Key Sources
 - Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen. (2016). Teacher vision: expert and novice teachers' perception of problematic classroom management scenes. Instr Sci 44:243-265. https://doi.org/10.1007/s11251-016-9367-z

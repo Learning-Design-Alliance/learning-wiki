@@ -41,6 +41,14 @@ A combined laboratory manual and notebook ('logbook') inspired by scaffolded pro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read introductory material** (present method): [Procedural Information](../elements/procedural-information.md). Read the printed introductory section containing derivations and uncertainty formulae so the method can be inferred.
+2. **Preparatory activities** (prepare): [Practice](../elements/practice.md). Complete preparatory activities incorporated into the logbook before the session.
+3. **Whole-group confirmation** (check readiness): [Formative Assessment](../elements/formative-assessment.md). Confirm completion of preparatory activities at the start of the session through whole-group discussion.
+4. **Structured first session** (record experiment): [Journaling](../elements/journaling.md). Keep the experimental record in structured pages with headers and empty tables during the first session.
+5. **Blank-page sessions** (independent record): [Fading](../elements/fading.md). Continue record keeping on blank pages supported only by explanations and reminders as structure is reduced.
+
 ## Related Designs
 - 
 

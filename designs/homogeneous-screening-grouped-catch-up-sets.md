@@ -40,6 +40,13 @@ Fresh Start groups pupils for small-group teaching according to scores on its ow
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening test** (assess): [Assess performance](../elements/assess-performance.md). Takes an individual test of phonics and simple word recognition that measures reading level.
+2. **Ability grouping** (group): no wiki element named. Is placed in a group whose pupils share the same reading age or module.
+3. **Small-group phonics teaching** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Receives level-matched phonics instruction in a homogeneous small group to build reading accuracy and fluency.
+4. **One-to-one sessions** (support): no wiki element named. Optionally receives extra 20-minute one-to-one sessions alongside the small-group teaching.
+
 ## Related Designs
 - Fresh Start Phonics Catch Up Programme
 

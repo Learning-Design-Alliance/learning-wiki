@@ -43,6 +43,16 @@ The HoS program at the University of Texas at Austin is a required four-semester
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its guided-inquiry class sessions as an inquiry cycle in which students pose and investigate scientific questions, collect and analyze data, formulate and evaluate explanations, and share and justify conclusions with peers, within an instructor-structured progression
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take up the question** (launch): [Guided Inquiry](../elements/guided-inquiry.md). Begin each guided-inquiry session from a question posed within the instructor's structured progression.
+2. **Collect and analyze data** (investigate): [Data Analysis](../elements/data-analysis.md). Carry out investigations of the scientific question by gathering and working through data.
+3. **Formulate and evaluate explanations** (explain): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Build explanations for the patterns in their data and test them against the evidence.
+4. **Share and justify with peers** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Defend their conclusions to classmates in small-group and whole-class discussion.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

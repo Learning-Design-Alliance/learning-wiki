@@ -47,6 +47,15 @@ The article implemented flipped learning in a 10-topic theoretical nursing cours
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running each topic as a pre-class assignment whose replies the instructor reviews before class to choose in-class case studies, group projects and discussions targeting the difficulties those replies reveal, with post-class assignments closing the loop
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class assignment** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Study the topic's lectures, videos, or articles before class.
+2. **In-class activity** (apply): [In-Class Activities](../elements/in-class-activities.md). Apply the topic in case studies, group projects, and discussions chosen from the difficulties their pre-class replies reveal.
+3. **Post-class assignment** (assess): no wiki element named. Complete an after-class assignment that assesses their understanding of the topic.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

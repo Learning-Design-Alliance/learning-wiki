@@ -48,6 +48,14 @@ The transformed course redesigned every lab activity and lecture around faculty-
 - [In the transformed course, most students (57%) felt they received the right amount of feedback on their electronic notebooks, but about 40% said they received too little feedback.](../claims/insufficient-ta-feedback-lab-notebooks.md) [~M]
 - [Lab course activities did not necessitate notebook use because of their short, scripted timescale](../claims/lab-course-design-not-necessitating-notebooks.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab preparation** (prepare): no wiki element named. Complete a pre-lab assignment from the activity manual before class.
+2. **Group lab activity** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Do the same weekly activity working in pairs or groups of three.
+3. **Predict and measure unknowns** (experiment): [Experimentation](../elements/experimentation.md). Make preliminary measurements and use them to make predictions or measure unknown quantities, with explicit use of measurement uncertainty concepts.
+4. **Cross-group checking** (verify): [Peer Discussion](../elements/peer-discussion.md). Check with partners or other groups and sometimes combine data with the whole lab section.
+5. **Electronic notebook** (document): no wiki element named. Create an electronic lab notebook during lab instead of writing a report.
+
 ## Related Designs
 
 - [Transformed PHYS-1140 introductory physics lab course with electronic lab notebooks](phys-1140-transformed-lab-course-element.md)

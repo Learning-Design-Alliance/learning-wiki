@@ -45,6 +45,13 @@ The MSA is a newly created variant of the standard 4-step approach for BLS train
 - [Msa Comparable Ecc Performance One Week](../claims/msa-comparable-ecc-performance-one-week.md) [+M]
 - [Msa Comparable Retention Six Months](../claims/msa-comparable-retention-six-months.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Podcast demonstration** (demonstrates): [Demonstration](../elements/demonstration.md). Delivers step 1 (demonstration) through a standardised self-produced podcast with video and audio.
+2. **Podcast deconstruction** (explains): [Procedural Information](../elements/procedural-information.md). Delivers step 2 (deconstruction/explanation) through the podcast covering all key information about the BLS algorithm and procedural resuscitation skills.
+3. **Supervised tutorial** (guides practice): [Guided Practice](../elements/guided-practice.md). Learners perform step 3 as in the standard method in tutorials supervised by certified ERC Advanced Life Support instructors.
+4. **Independent performance** (independent practice): [Practice](../elements/practice.md). Learners perform step 4 as in the standard method, completing the four-step sequence with equal course duration for both groups.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ A reusable activity sequence in which students move through the three stages of 
 - Ld Predicts Amax Calcium Lead [+W]
 - Be Per Nucleon Peaks A 56 62 [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Optimise the model** (model fitting): [Model Revision](../elements/model-revision.md). Students visually optimise a simple formula against real atomic mass data and explain observed trends in nuclear data.
+2. **Validate the fit** (evaluation): [Data Analysis](../elements/data-analysis.md). Students check the optimised model against experimental mass data, accepting discrepancies up to the LD model's typical accuracy.
+3. **Predict stability limits** (extrapolation): [Prediction](../elements/prediction.md). Students extrapolate the validated model to predict the limits of nuclear stability.
+
 ## Related Designs
 - 
 

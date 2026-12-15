@@ -46,6 +46,15 @@ The article operates on the premise that simulation-based training "gives better
 - [Simulation Training Improves Adjunct Device Use](../claims/simulation-training-improves-adjunct-device-use.md) [+M]
 - [Simulation Training Reduces Failure To Call For Help](../claims/simulation-training-reduces-failure-to-call-for-help.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario rehearsal** (rehearse): [Simulation](../elements/simulation.md). Rehearse protocol-driven management of rare critical events on equipment identical to the assessed scenarios.
+2. **Structured debrief** (debrief): [Debrief](../elements/debrief.md). Connect scenario performance to guideline learning through structured debriefing.
+3. **Spaced re-simulation** (maintain): no wiki element named. Repeat full simulations at less frequent intervals because some skill elements are retained longer than others.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

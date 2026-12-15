@@ -41,6 +41,9 @@ sources:
 ### Claims
 - [Project Method Leading Computer Simulation Physics](../claims/project-method-leading-computer-simulation-physics.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the computer-modeling project as a research cycle: students build an explicit model of the original object, run it to generate results, transfer those results to the original, and verify the model's truth against it
+
 ## Related Designs
 - 
 

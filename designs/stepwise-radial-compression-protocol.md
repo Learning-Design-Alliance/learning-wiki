@@ -40,6 +40,14 @@ The CDHT protocol teaches a fixed sequence for radial artery decannulation hemos
 - [Cdht Standardized Compression Technique](../claims/cdht-standardized-compression-technique.md) [+M]
 - [Cdht Reduced Hematoma Bruise Incidence](../claims/cdht-reduced-hematoma-bruise-incidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gauze placement** (position): [Procedural Information](../elements/procedural-information.md). Places rolled gauze 1–2 cm proximal to the entry point, long axis parallel to the artery.
+2. **Full compression** (compress): no wiki element named. Maintains consistent full pressure for at least 5 minutes to achieve primary hemostasis.
+3. **Oozing check** (assess): no wiki element named. Reduces pressure to assess whether oozing has stopped.
+4. **Pulse monitoring** (monitor): no wiki element named. Monitors finger pulse oxygen saturation on the ipsilateral index finger to prevent over-compression.
+5. **In-situ fixation** (secure): no wiki element named. Leaves gauze and tape in place for 6 hours with a removal-time tag.
+
 ## Related Designs
 - 
 

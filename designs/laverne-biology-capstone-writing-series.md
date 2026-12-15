@@ -46,6 +46,15 @@ A curricular intervention for all biology majors: a junior-year two-course serie
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the biology major so juniors build research-methods and biostatistics foundations, then practice research-shaped writing (literature review, grant proposal, thesis-introduction draft), culminating in an authentic research artifact — the senior thesis and oral presentation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research foundations** (build foundations): [Research](../elements/research.md). Complete a junior-year two-course series in research methods and biostatistics tied to thesis topics chosen with faculty mentors.
+2. **Literature review** (synthesize sources): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Write a five-page literature review on the senior thesis topic in fall of junior year.
+3. **Grant proposal** (propose research): [Argument Construction](../elements/argument-construction.md). Write a five-page grant proposal making the case for the thesis project with methods and budget in spring.
+4. **Thesis-introduction draft** (draft): no wiki element named. Draft the thesis introduction as the next staged writing assignment toward the senior thesis.
+5. **Peer-review seminar** (review peers): [Peer Review](../elements/peer-review.md). Train in peer review and critique five-page thesis sections in four sessions per semester, guided by writing goals and a work plan.
+6. **Thesis and oral presentation** (demonstrate mastery): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete the 25- to 30-page senior thesis and defend it in an oral presentation.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The article concludes that "This study provides an example of effective strategi
 - [Psd Followup Compliance Improved All Criteria](../claims/psd-followup-compliance-improved-all-criteria.md) [+M]
 - [Psd Nurse Knowledge Score Increase](../claims/psd-nurse-knowledge-score-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline audit** (assess): [Assess performance](../elements/assess-performance.md). Audits current nursing practice to identify compliance gaps and barriers before any strategies are chosen.
+2. **Tailored training** (instruct): no wiki element named. Nurses receive multifaceted training selected in response to the identified system, nurse, and patient barriers.
+3. **Audit and feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Follow-up audits give nurses feedback on their compliance with evidence-based PSD care.
+4. **Continuous training** (sustain): no wiki element named. Nurses keep receiving ongoing training on compliance with best practice.
+
 ## Related Designs
 - 
 

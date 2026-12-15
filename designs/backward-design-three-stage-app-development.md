@@ -41,6 +41,12 @@ Backward design is a curriculum design methodology in which learning goals and a
 ### Claims
 - Cityhacks Prepost Sleep Knowledge Gain [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify desired results** (define goals): [Learning Goals](../elements/learning-goals.md). Establishes what learners should know or be able to do before anything else is planned.
+2. **Determine acceptable evidence** (design assessment): [Assess performance](../elements/assess-performance.md). Determines the acceptable evidence of understanding before instruction is planned.
+3. **Plan learning experiences and instruction** (plan instruction): no wiki element named. Plans learning experiences and instruction only after goals and evidence are fixed.
+
 ## Related Designs
 - 
 

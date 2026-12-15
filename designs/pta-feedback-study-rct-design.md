@@ -45,6 +45,13 @@ The Patient Teaching Associate (PTA) Feedback Study is "a randomized, controlled
 ### Claims
 - [Miss21 Patient Feedback Consultation Performance Hypothesis](../claims/miss21-patient-feedback-consultation-performance-hypothesis.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enrolment and baseline** (assess baseline): [Assess performance](../elements/assess-performance.md). Complete a baseline assessment battery at enrolment before randomization.
+2. **Consultation sessions** (practice consultations): [Practice](../elements/practice.md). See the same community patients living with chronic illness in groups of three across six consultation sessions.
+3. **Feedback** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). Receive written patient satisfaction feedback plus usual multisource feedback, or usual multisource feedback alone.
+4. **Follow-up assessment** (measure outcomes): [Assess performance](../elements/assess-performance.md). Have outcomes assessed after one semester.
+
 ## Related Designs
 - 
 

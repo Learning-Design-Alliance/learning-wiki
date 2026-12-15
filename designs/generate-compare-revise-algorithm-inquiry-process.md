@@ -46,6 +46,12 @@ The intervention operationalizes algorithm learning as a generate–compare–re
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit to their own sorting procedures before standard algorithms are introduced, compare execution results side-by-side with teacher-provided standard-algorithm programs across input sizes, and critique and refine their procedures using peer feedback and comparative evidence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Generate** (strategy generation): [Invention](../elements/invention.md). Students create their own sorting procedures before the standard algorithms are introduced.
+2. **Compare** (evidence comparison): [Comparing Cases](../elements/comparing-cases.md). Students compare execution results for their procedures and standard algorithms across input sizes using teacher-provided programs.
+3. **Revise** (evidence-based refinement): no wiki element named. Students critique and refine their own procedures using peer feedback and comparative evidence.
+
 ## Related Designs
 - 
 

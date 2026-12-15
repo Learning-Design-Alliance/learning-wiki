@@ -42,6 +42,14 @@ A standardized 35-min VR Basic Life Support course developed in cooperation betw
 - [Vr Bls Higher Csa Learning Gain](../claims/vr-bls-higher-csa-learning-gain.md) [+M]
 - Vr Bls Longer No Flow Time [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR orientation** (prepare): [Provide guidance](../elements/provide-guidance.md). Complete a short teaching module on how to use the VR technology before the course.
+2. **Guided BLS scenario** (model): [Demonstration](../elements/demonstration.md). Watch a correct BLS scenario demonstrated over several steps while being actively involved in the process.
+3. **Taking over the scenario** (fade): [Fading](../elements/fading.md). Progress from passive spectator to independent BLS provider as the scenario steps advance.
+4. **Compression practice with feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Practice chest compressions on the QCPR manikin while visual feedback reports compression quality.
+5. **Bag-mask supplement** (supplement): [Guided Practice](../elements/guided-practice.md). Train bag-mask ventilation in a supervised demonstration and short training session after the VR module.
+
 ## Related Designs
 - [Vr Bls High System Usability](../claims/vr-bls-high-system-usability.md)
 

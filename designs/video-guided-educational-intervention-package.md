@@ -41,6 +41,13 @@ A group-based educational technology intervention in which hearing-impaired part
 - [Video Guided Intervention Improves School Engagement Hearing Impaired](../claims/video-guided-intervention-improves-school-engagement-hearing-impaired.md) [+M]
 - [Engagement Gains Sustained Follow Up](../claims/engagement-gains-sustained-follow-up.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch captioned clip** (present): [Video Prompts](../elements/video-prompts.md). View a 13-minute captioned video clip on school engagement featuring hearing-impaired characters using signed communication.
+2. **Reflect and discuss** (discuss): [Class Discussion](../elements/class-discussion.md). Spend thirty minutes after viewing reflecting, discussing, and asking questions in sign language.
+3. **Receive moderated feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive feedback in sign language from the specialist moderator during the post-viewing session.
+4. **Progress through themes** (sequence): no wiki element named. Move across sessions from understanding school engagement to strategies for maintaining it and engagement after graduation.
+
 ## Related Designs
 - 
 

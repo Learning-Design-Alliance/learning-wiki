@@ -44,6 +44,12 @@ The article uses Wildt's didactic triangle model as a framework for theoreticall
 ## Patterns Used
 - [Peer Teaching](../patterns/peer-teaching.md): structuring the PT-BET exam training so paired medical students alternate teacher and learner roles, with the 'teacher' examining and guiding the partner's answers and the 'learner' reflecting on and deepening their own knowledge
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Alternate roles** (swap roles): [Peer Teaching](../elements/peer-teaching.md). Paired medical students take turns being 'teacher' and 'learner' across the exam training.
+2. **Teacher stint** (guide): no wiki element named. As 'teacher', examine the structure of the partner's answers and provide guidance.
+3. **Learner stint** (deepen): no wiki element named. As 'learner', reflect on and deepen one's own knowledge.
+
 ## Related Designs
 - 
 

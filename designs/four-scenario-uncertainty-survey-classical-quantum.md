@@ -39,6 +39,12 @@ The authors developed a survey presenting four experimental scenarios — projec
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario encounter** (present): [Case Study](../elements/case-study.md). Walks the learner through a described experiment with a diagram and a histogram of fictitious results.
+2. **Uncertainty listing** (elicit): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Prompts the learner to list sources of uncertainty for that scenario.
+3. **Generic uncertainty questions** (generalize): no wiki element named. Asks the learner generic questions about uncertainty in classical and quantum mechanics.
+
 ## Related Designs
 - 
 

@@ -47,6 +47,12 @@ The article proposes that integrating SP and CBL demonstrates synergistic benefi
 - [Sp Cbl Improves Theoretical Knowledge](../claims/sp-cbl-improves-theoretical-knowledge.md) [+M]
 - [Sp Cbl Improves Clinical Practice Performance](../claims/sp-cbl-improves-clinical-practice-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SP interview** (interview): no wiki element named. Conduct a history-taking interview with a trained standardised patient in a small-group session.
+2. **Physical examination** (practise): [Practice](../elements/practice.md). Perform physical examinations on the standardised patient as part of the small-group session.
+3. **Case analysis** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Analyse clinically relevant cases aligned with curricular objectives to apply theoretical concepts.
+
 ## Related Designs
 
 - [The integrated NM-PAL curriculum pattern: five synergistic modules combining narrative cases with small-group peer mentoring](nm-pal-five-module-curriculum-pattern.md)

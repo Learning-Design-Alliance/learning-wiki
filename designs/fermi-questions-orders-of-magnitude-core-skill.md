@@ -41,6 +41,12 @@ The course makes quantitative estimation and elementary modeling through Fermi q
 ### Claims
 - [Exam Pass Rate Fermi Difficulty](../claims/exam-pass-rate-fermi-difficulty.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study worked examples** (scaffold): [Worked Examples](../elements/worked-examples.md). Learners study worked estimation and modeling examples provided in the supplementary material.
+2. **Practice Fermi questions** (practice): [Problem Scenario](../elements/problem-scenario.md). Learners practice orders-of-magnitude estimation and elementary modeling through Fermi questions in tutorials.
+3. **Exam assessment** (assessment): [Summative Assessment](../elements/summative-assessment.md). Learners are assessed on their Fermi-question estimation and modeling skills on the exam.
+
 ## Related Designs
 - 
 

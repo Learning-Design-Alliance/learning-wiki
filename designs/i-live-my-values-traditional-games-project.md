@@ -43,6 +43,13 @@ A district-wide program in Eskil, Aksaray, "conducted in coordination with the T
 ### Claims
 - [Tcg 16 Week Within Group Belonging Sportspersonship Gains](../claims/tcg-16-week-within-group-belonging-sportspersonship-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set-up** (prepare): no wiki element named. Schools are informed about the project and play areas are established before the games are played.
+2. **Learn the games** (teach): no wiki element named. Research teachers create the playgrounds and teach the traditional games to learners.
+3. **Play the games** (play): [Practice](../elements/practice.md). Learners play seven stones, handkerchief grabber, and castled dodgeball during physical education lessons and break time.
+4. **Tournament** (compete): no wiki element named. Learners compete in the games across a six-week tournament period.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The article presents a course design whose goal is to learn collaborative learni
 - [Kbdex Analysis Higher Rubkb Group Work Understanding](../claims/kbdex-analysis-higher-rubkb-group-work-understanding.md) [+M]
 - [Collaborative Learning Preference Increased Kbdex Course](../claims/collaborative-learning-preference-increased-kbdex-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge-building project** (collaborative creation): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Work through a five-week knowledge-building project with peers.
+2. **Reflection workshop** (reflect): [Reflection](../elements/reflection.md). Reflect on the finished project in a workshop after each project cycle.
+3. **KBDeX discourse analysis** (analyze discourse): [Data Analysis](../elements/data-analysis.md). Analyze their own collaborative discourse with KBDeX during reflection to build group-level metacognition.
+
 ## Related Designs
 - 
 

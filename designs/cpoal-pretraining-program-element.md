@@ -43,6 +43,12 @@ The Clinical Pharmacist Occupational Adaptive Learning (CPOAL) program is a thre
 - [Cpoal Pretraining Raises Cooperation Resilience Character](../claims/cpoal-pretraining-raises-cooperation-resilience-character.md) [+M]
 - [Cpoal Raises Expert Rated Soft Skills](../claims/cpoal-raises-expert-rated-soft-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Job awareness training** (orient): no wiki element named. Spends two weeks covering the daily work schedule, personnel management system, basic work content, skill requirements, and assessment criteria.
+2. **Clinical foundations lectures** (instruct): [Direct instruction](../elements/direct-instruction.md). Learns basic clinical diagnosis and treatment processes and common medical software through centralised lectures from pharmacist and clinician instructors.
+3. **On-site ward teaching** (demonstrate): no wiki element named. Is taught ward rounds, history taking, diagnosis, and follow-up by clinician instructors on-site in general medicine wards.
+
 ## Related Designs
 - 
 

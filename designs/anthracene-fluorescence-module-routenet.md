@@ -41,6 +41,11 @@ A downloadable module for 17-year-old secondary students, published for use in R
 ### Claims
 - [Fluorescence Module Engaging But Difficult](../claims/fluorescence-module-engaging-but-difficult.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content sequence** (present): no wiki element named. Works through the module's mix of modern physics and chemistry, from atomic structure and spin up to fluorescence in anthracene.
+2. **Exercises with hints** (practice): [Guided Practice](../elements/guided-practice.md). Solves the module's exercises, supported by the hints collected at the end of the module.
+
 ## Related Designs
 
 - [Escaramujo cosmic ray detector: plastic scintillator plates read out by SiPMs with a QuarkNet DAQ card and Raspberry Pi](escaramujo-cosmic-ray-detector.md)

@@ -45,6 +45,18 @@ The online course is administered asynchronously via Canvas with "daily assignme
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing practice across daily assignments that link content both forward and backward, so earlier material is revisited throughout the online lab course
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Reads the assigned background material for the day's graded assignment.
+2. **Data collection and analysis** (practice): [Data Analysis](../elements/data-analysis.md). Collects data and carries out analysis with uncertainties as a graded daily assignment.
+3. **24-hour grading and feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives graded feedback on the day's work before starting the formal report.
+4. **Amend analysis** (revise): [Reassessment](../elements/reassessment.md). Amends the analysis in light of that feedback before writing the report.
+5. **Formal report** (report): no wiki element named. Prepares the formal report and gets detailed feedback on report format items.
+6. **Electronic lab notebook** (document): no wiki element named. Keeps an Electronic Lab Notebook with an indexed Table of Contents and an Activity Log of hours spent on tasks.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

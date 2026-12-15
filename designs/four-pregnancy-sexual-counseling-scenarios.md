@@ -39,6 +39,11 @@ Four practice scenarios developed by the researchers, covering a 16th-week pregn
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardized patient scenario** (present case): [Problem Scenario](../elements/problem-scenario.md). Engages the learner with a standardized practice scenario of a pregnant woman's sexual concern at 16 or 32 weeks.
+2. **Simulated counseling practice** (practice): [Simulation](../elements/simulation.md). Has the learner practice sexual counseling with the patient portrayed by a trained peer or the virtual patient.
+
 ## Related Designs
 
 - [Vesta LMS e-learning program: ten sessions on clinical management of substance-dependent pregnant women](vesta-lms-ten-session-substance-dependent-care-program.md)

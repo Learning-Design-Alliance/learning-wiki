@@ -40,6 +40,13 @@ Two ingredients introduced by the students in the show's first year structure it
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Produce intro movies** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Students make the short home-made entertaining movies that introduce each topic of the show.
+2. **Topic movie intro** (introduce): [Video Prompts](../elements/video-prompts.md). A short home-made entertaining movie opens each physics topic the show is divided into.
+3. **Live experiments** (demonstrate): [Demonstration](../elements/demonstration.md). Demonstration experiments present the topic's physics to the audience with explanations.
+4. **Musical interludes** (sustain energy): no wiki element named. Up-beat music between experiments keeps an energetic atmosphere for the young audience.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ The thesis organizes instruction into a numbered sequence of applications: a pri
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior-knowledge questionnaire** (diagnose): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Opens the sequence by questionnaire on what learners already think about the topic.
+2. **Mass vs weight conceptions** (confront): no wiki element named. Presents the learners' prior conceptions on mass versus weight for examination.
+3. **Simulator lesson** (explore): [Simulation](../elements/simulation.md). Mediates the third application's lesson through the PHET simulator.
+4. **History-of-physics report** (contextualize): no wiki element named. Has learners work through a history-of-physics report.
+5. **Comic/AR law lessons** (instruct): no wiki element named. Teaches each of Newton's three laws through comic/AR-mediated lessons from the printed magazine plus AR app.
+6. **Force topics and challenge** (apply): [Application](../elements/application.md). Works through moments on resultant, weight, friction and normal forces, closing with a challenge.
+7. **Student-produced videos** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Has students produce their own videos on the laws.
+8. **Final questionnaires** (verify): [Summative Assessment](../elements/summative-assessment.md). Verifies learning with a final questionnaire, then collects interest and suggestions.
+
 ## Related Designs
 - Ar Physics Comic Magazine Element
 

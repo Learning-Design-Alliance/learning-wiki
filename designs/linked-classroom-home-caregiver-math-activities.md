@@ -38,6 +38,14 @@ This instructional pattern pairs weekly teacher-led small-group classroom math a
 ### Claims
 - [Pre K Mathematics Positive Effects Math Achievement](../claims/pre-k-mathematics-positive-effects-math-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom small-group math activity** (instruct): [In-Class Activities](../elements/in-class-activities.md). Join weekly teacher-led small-group math activities built around a core lesson tailored for lower- and higher-performing children.
+2. **Home caregiver-child activity** (extend): no wiki element named. Carry the classroom content home, working through the packet activity and manipulatives with a caregiver guided by the bilingual letter and picture strip.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Pre K Mathematics Program Element](../elements/pre-k-mathematics-program-element.md)

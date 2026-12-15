@@ -44,6 +44,11 @@ LBRWL is a listening practice in which learners "listened to the storytelling of
 - [Lbrwl Outperformed Rwl Specific Listening Test](../claims/lbrwl-outperformed-rwl-specific-listening-test.md) [+M]
 - [Lbrwl Outperformed Rwl Nvlt Specific Vocabulary](../claims/lbrwl-outperformed-rwl-nvlt-specific-vocabulary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Blind first listening** (expose): [Audiobooks](../elements/audiobooks.md). Hear the chapter's storytelling with no text support, noticing difficult sounds.
+2. **Reading-while-listening** (reveal): [Audiobooks](../elements/audiobooks.md). Read the same chapter while listening as the text reveals the language first heard blind.
+
 ## Related Designs
 - 
 

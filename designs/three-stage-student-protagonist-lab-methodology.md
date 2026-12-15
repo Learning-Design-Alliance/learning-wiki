@@ -43,6 +43,13 @@ The article proposes an active teaching-learning methodology for physics laborat
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students choose their own experiment theme and pitch an experimental design at a proposal seminar, then carry out the self-designed experiment and defend it at a final public seminar, with the teacher advising rather than scripting the work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical exposition** (Grounding): [Conceptual Overviews](../elements/conceptual-overviews.md). The teacher delivers the technical-theoretical knowledge students need before designing their own experiments.
+2. **Proposal seminar** (Propose): no wiki element named. Students choose their own experiment theme and pitch an experimental design instead of following a predefined roadmap.
+3. **Carrying out the experiment** (Investigate): [Experimentation](../elements/experimentation.md). Students conduct the self-designed experiment, relating theoretical concepts to practice with the teacher guiding rather than scripting.
+4. **Final seminar** (Defend): no wiki element named. Students publicly present and defend the experiment they carried out.
+
 ## Related Designs
 - 
 

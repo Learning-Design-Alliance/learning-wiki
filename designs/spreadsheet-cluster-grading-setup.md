@@ -40,6 +40,13 @@ A reusable grading workflow in which student answers are clustered (k-means on l
 - [Clustering Plus Score Suggestions Reduce Grading Time](../claims/clustering-plus-score-suggestions-reduce-grading-time.md) [+M]
 - [Cluster Instance Sampling Minimizes Grading Work](../claims/cluster-instance-sampling-minimizes-grading-work.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cluster answers** (group): no wiki element named. Clusters student answers with k-means on lemmatized unigrams.
+2. **Grade a sample** (train): [Assess performance](../elements/assess-performance.md). Manually grades a sampled subset of answers to serve as training data.
+3. **Score the rest** (classify): [Assess performance](../elements/assess-performance.md). Scores the remaining answers with per-question classifiers.
+4. **Review all scores** (review): [Review](../elements/review.md). Reviews all scores in cluster order.
+
 ## Related Designs
 - 
 

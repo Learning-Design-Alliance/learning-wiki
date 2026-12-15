@@ -41,6 +41,12 @@ The article describes Disney's strategy, developed by Robert Dilts from NLP mode
 ### Claims
 - [Disney Nlp Strategy Higher Hots Posttest](../claims/disney-nlp-strategy-higher-hots-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Creative Phase** (generate ideas): [Visual Imagery](../elements/visual-imagery.md). Students visualise past creative success and generate as many solution ideas as possible.
+2. **Realistic Phase** (implement ideas): [Act](../elements/act.md). Students implement and analyse the ideas produced in the Creative Phase.
+3. **Critic Phase** (evaluate solutions): [Review](../elements/review.md). Students evaluate and question the solutions, restarting the cycle if errors appear.
+
 ## Related Designs
 - 
 

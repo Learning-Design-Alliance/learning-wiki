@@ -43,6 +43,14 @@ The report describes the community organizing cycle as the change model embodied
 
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](../claims/enabling-factors-relationship-centered-transformation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build relationships** (connect): no wiki element named. Youth organizers and school/district staff engage ongoingly to build connections and collaborative power.
+2. **Listen and identify issues** (listen): [Consensus Discussion](../elements/consensus-discussion.md). Diverse actors share experiences and concerns to identify actionable issues together.
+3. **Develop leadership and alliances** (develop): no wiki element named. Educational campaigns and training sessions grow youth leadership while expanding reach and building alliances.
+4. **Take co-determined action** (act): no wiki element named. Youth organizers and staff carry out co-determined action steps for equity-oriented change.
+5. **Drive continuous improvement** (improve): no wiki element named. Youth, educators, and leaders keep driving equity-oriented improvement together rather than receiving top-down reform.
+
 ## Related Designs
 - 
 

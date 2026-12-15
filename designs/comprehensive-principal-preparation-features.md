@@ -46,6 +46,16 @@ The report defines "comprehensive principal preparation programs" as those incor
 ### Claims
 - [Principal Learning Programs Positive Outcomes](../claims/principal-learning-programs-positive-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruitment** (Admit): no wiki element named. Proactively recruits aspiring principals and teacher leaders into the program.
+2. **Cohort learning** (Connect): no wiki element named. Learns collegially within well-supported cohorts and networks.
+3. **Coherent curriculum** (Instruct): no wiki element named. Studies a coherent curriculum focused on leading instruction, developing the organization, developing people, and managing change.
+4. **Applied learning** (Apply): [Application](../elements/application.md). Enacts the curriculum through applied learning, including extended internships with mentors, inquiry projects, and field-based projects.
+
+## Principles Applied
+- [Mentoring and Coaching](../principles/mentoring-and-coaching.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ An 8-week Montessori education program delivered to trainable mentally disabled 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (measure baseline): [Assess performance](../elements/assess-performance.md). Administer movement and visual perception skills tests to the students before the program begins.
+2. **Montessori training with mothers** (deliver training): no wiki element named. Deliver the 8-week Montessori education program to experimental-group students with their mothers included in the training.
+3. **Posttest** (measure outcomes): [Summative Assessment](../elements/summative-assessment.md). Readminister the movement and visual perception skills tests at the end of the 8-week program to evaluate the program.
+
 ## Related Designs
 - 
 

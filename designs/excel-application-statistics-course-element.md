@@ -42,6 +42,15 @@ An instructional design in which a whole one-term Basic Statistics course for pr
 - [Excel Feasible Teaching Basic Statistics Course](../claims/excel-feasible-teaching-basic-statistics-course.md) [+M]
 - [Excel Instruction Improves Attitudes Towards Statistics](../claims/excel-instruction-improves-attitudes-towards-statistics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept introduction** (Introduce): no wiki element named. The instructor introduces a statistics concept before students work with it.
+2. **Examine Excel applications** (Study examples): [Worked Examples](../elements/worked-examples.md). Students examine Excel applications on their own notebooks.
+3. **Application task with unique dataset** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students complete application tasks using their own dataset from the Turkish National Statistics Institute.
+4. **Elaborate at home** (Consolidate): no wiki element named. Students elaborate their application tasks at home.
+5. **Present to peers** (Explain): no wiki element named. Students present their elaborated work to their peers.
+6. **Scoring and grading** (Assess): [Summative Assessment](../elements/summative-assessment.md). Task files and presentations are scored and count toward the course grade.
+
 ## Related Designs
 - 
 

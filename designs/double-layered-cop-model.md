@@ -39,6 +39,15 @@ The double-layered CoP model conceptualizes online learning as "interlinked proc
 ### Claims
 - [Double Layered Cop Course External Cop Outcomes](../claims/double-layered-cop-course-external-cop-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a community** (select): no wiki element named. The course explicitly guides students to choose one of their existing communities.
+2. **Develop a supportive CoP** (cultivate): no wiki element named. Students develop the chosen community into a supportive CoP as a student-driven process.
+3. **Participate across layers** (participate): [Social Learning](../elements/social-learning.md). Learning proceeds through participation and socialization in multiple communities across the online and offline layers of learners' lives.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

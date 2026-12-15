@@ -44,6 +44,16 @@ The ATI model in this study proceeds in stages: "the initial treatment stage giv
 - [Ati Outperforms Pbl Math Creative Thinking](../claims/ati-outperforms-pbl-math-creative-thinking.md) [+M]
 - [Descriptive scores for mathematical creative thinking ability were higher in the ATI class (mean 87.07) than in the PBL class (mean 77.18)](../claims/ati-pbl-descriptive-creative-thinking-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial treatment** (engage): no wiki element named. The teacher gives an initial treatment to stimulate students to think creatively.
+2. **Grouping** (group): no wiki element named. The teacher divides students into groups to work on implementing ideas and finding solutions together.
+3. **Intensive group treatment** (instruct): no wiki element named. The teacher gives intensive, aptitude-matched treatment to each group so students can implement new ideas and find various solutions.
+4. **Achievement test** (evaluate): [Summative Assessment](../elements/summative-assessment.md). Students take an achievement test as the evaluation benchmark.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 
 - [Three-stage implementation of the model: propaedeutic, activity-based, and outcome-correction](three-stage-model-implementation-propaedeutic-activity-outcome.md)

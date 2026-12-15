@@ -43,6 +43,18 @@ The upgraded Malmö model retains the original model's pillars while replacing p
 ### Claims
 - [Flipped Seminars Higher Engagement Dental](../claims/flipped-seminars-higher-engagement-dental.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case introduction** (Launch): [Case-Based Learning](../elements/case-based-learning.md). Teachers design cases based on subject-matter expertise and introduce them gradually with study instructions, clear learning goals and literature references.
+2. **Pre-seminar study** (Prepare): no wiki element named. Students review the provided study materials and literature before attending the flipped classroom seminar.
+3. **Flipped seminar** (Discuss): [Flipped Classroom](../elements/flipped-classroom.md). Students engage actively in seminars through discussions, problem-solving, case studies and roleplay, with group work mandatory in the first year.
+4. **Quiz** (Check): [Practice Testing](../elements/practice-testing.md). Students answer quizzes as one of the added learning activities.
+5. **Peer-assessed assignment** (Apply): [Peer Review](../elements/peer-review.md). Students complete assignments that are assessed by peers.
+6. **Teacher-directed delivery** (Instruct): [Direct instruction](../elements/direct-instruction.md). Teachers deliver disciplinary knowledge directly for objectives not studied through cases.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

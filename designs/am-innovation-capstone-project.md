@@ -38,6 +38,16 @@ The course capstone asks student teams to conceptualize, justify, design, and pr
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): the capstone has teams define their own open-ended AM project within instructor-set scope constraints (semester feasibility, $1000 budget, machine shop access) and develop it across the semester with weekly advising and feedback from instructional staff
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team formation** (organize): no wiki element named. Form project teams in week one, free to pick any AM topic within semester feasibility, budget, and machine-shop limits.
+2. **Conceive and justify** (ideate): [Invention](../elements/invention.md). Conceptualize and justify a novel contribution to AM technology of the team's own devising.
+3. **Design and prototype** (build): [Act](../elements/act.md). Design and build the novel AM capability prototype, integrating process fundamentals.
+4. **Weekly progress reviews** (feedback): [Formative Assessment](../elements/formative-assessment.md). Meet instructional staff at least weekly to review progress and receive feedback.
+
 ## Related Designs
 
 - [Capstone engineering design process with free exploration for novice robotics learners](ev3-capstone-design-process-pattern.md)

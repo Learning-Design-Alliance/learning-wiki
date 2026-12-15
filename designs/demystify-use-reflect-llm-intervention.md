@@ -48,6 +48,14 @@ The course design centers on a structured intervention that works by "demystifyi
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): guided LLM use, where students learn prompting strategies and iteratively craft prompts, evaluate AI output reliability, and refine their prompts and products
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demystify LLMs** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Teach students how LLMs work, their capabilities, and their probabilistic nature and limitations before use.
+2. **Guided prompting** (Guide): [Guided Practice](../elements/guided-practice.md). Support students as they learn prompting strategies and begin using LLMs on course tasks.
+3. **Iterative interaction** (Practice): [Resource Evaluation](../elements/resource-evaluation.md). Have students iteratively craft prompts, judge the reliability of AI output, and refine their prompts and products.
+4. **Acknowledge contributions** (Account): no wiki element named. Require students to understand, explain, and acknowledge what the LLM contributed to their work.
+5. **Post-assignment reflection** (Reflect): no wiki element named. Administer a reflection survey right after task completion capturing prompt counts, role conceptualization, and verification strategies.
+
 ## Related Designs
 - 
 

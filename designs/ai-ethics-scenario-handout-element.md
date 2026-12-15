@@ -40,6 +40,13 @@ A supplemental student-facing handout that guides students through each stage of
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided walkthrough** (orients): [Provide guidance](../elements/provide-guidance.md). A student-facing handout walks learners through each stage of the activity.
+2. **Scenario engagement** (presents cases): [Case Study](../elements/case-study.md). Learners work through brief scenarios depicting varied uses of generative AI in a physics course.
+3. **Ethical evaluation** (judges): [Decision-Making](../elements/decision-making.md). Learners evaluate AI uses spanning commendable practices to academic-integrity violations.
+4. **Metacognitive reflection** (reflects): [Self-Assessment](../elements/self-assessment.md). Learners respond to reflection prompts on the learning value of their AI use.
+
 ## Related Designs
 - Five Step Ai Ethics Scenario Activity
 

@@ -38,6 +38,14 @@ Two multimedia English-as-a-foreign-language software packages evaluated in Cost
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Placement** (assess): [Assess performance](../elements/assess-performance.md). DynEd first places each learner at a suitable starting level with a placement test.
+2. **Immersion lessons** (practice): no wiki element named. Learners work through DynEd's non-linear multimedia material, presented only in English.
+3. **Faded first-language support** (scaffold): [Fading](../elements/fading.md). Imagine Learning explains early vocabulary and concepts in Spanish, then fades this support.
+4. **Weekly software practice** (exercise): no wiki element named. Learners spend weekly time on task in the software, averaging 67 or 127 minutes per week.
+5. **Mastery test** (certify): [Assess performance](../elements/assess-performance.md). DynEd learners take mastery tests to demonstrate proficiency before moving on.
+
 ## Related Designs
 - 
 

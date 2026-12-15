@@ -40,6 +40,14 @@ The authors developed a sensitivity framework for assessing transfer on an end-o
 ### Claims
 - [More Transfer Varied By Passage Type](../claims/more-transfer-varied-by-passage-type.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Taught lessons** (instruct): no wiki element named. Children learn the domain-specific vocabulary networks and thematic science content in lessons.
+2. **Transfer measure** (assess): [Transfer Tasks](../elements/transfer-tasks.md). Students read near-, mid-, and far-transfer passages on an end-of-Grade-2 science reading comprehension measure.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - 
 

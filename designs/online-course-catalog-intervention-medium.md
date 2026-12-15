@@ -46,6 +46,12 @@ An online course catalog is a campus-wide platform storing official course infor
 - [Purpose-reflection prompts increase causal thinking in students' search queries](../claims/purpose-prompt-causal-thinking.md) [+W]
 - [Purpose interventions shift new users' interest areas toward creative arts and social change and away from computer and data science, without affecting business interest](../claims/purpose-prompt-interest-area-shift-new-users.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Purpose-reflection prompt** (priming): no wiki element named. Reflect on self-interested or self-transcendent purpose before searching the catalog.
+2. **Open-ended catalog search** (exploration): no wiki element named. Enter open-ended search queries that authentically represent the areas they are interested in.
+3. **Interest-driven course selection** (decision): [Decision-Making](../elements/decision-making.md). Use the official course information surfaced to make interest-driven course selections.
+
 ## Related Designs
 - 
 

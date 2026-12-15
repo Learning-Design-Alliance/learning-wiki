@@ -42,6 +42,15 @@ The studied lab courses were one-credit pass-fail courses with nine two-hour exp
 - [Physics1 Lab No Exam Effect](../claims/physics1-lab-no-exam-effect.md) [+M]
 - [Physics2 Lab No Exam Effect](../claims/physics2-lab-no-exam-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab preparation** (prepare): [Prediction](../elements/prediction.md). Complete pre-lab activities with prediction questions before the experiment.
+2. **Experiment** (experiment): [Experimentation](../elements/experimentation.md). Carry out two-hour experiments on simple apparatus coordinated with the lecture course.
+3. **Data collection** (collect): no wiki element named. Gather data efficiently with Logger Pro during the experiment.
+4. **Compare and explain** (confront): [Conceptual Questioning](../elements/conceptual-questioning.md). Respond to explicit prompts comparing observations to predictions and explaining discrepancies or surprises.
+5. **TA-guided questioning** (probe): no wiki element named. Answer TAs' Socratic questions as they guide the lab.
+6. **Worksheet write-up** (document): no wiki element named. Record the experiment in a worksheet write-up with minimal error analysis.
+
 ## Related Designs
 - 
 

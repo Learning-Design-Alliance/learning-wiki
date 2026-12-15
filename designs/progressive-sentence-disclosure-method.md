@@ -42,6 +42,21 @@ A presentation method grounded in Mayer's Cognitive Theory of Multimedia Learnin
 - [Progressive Presentation Enhances Recall Mobile](../claims/progressive-presentation-enhances-recall-mobile.md) [+M]
 - [Word Gap Improves Recall Walking](../claims/word-gap-improves-recall-walking.md) [+M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): presenting L2 sentences as segmented, progressively revealed text synchronized with images and audio cues to manage load
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Segmented reveal** (present): [Progressive Disclosure](../elements/progressive-disclosure.md). Reveals the sentence's subject, then verb, then object one at a time.
+2. **Signaled highlight** (direct attention): [Attention](../elements/attention.md). Keeps earlier words visible and highlights each newly revealed component with transparency cues.
+3. **Synchronized cues** (support): [Multimedia Learning](../elements/multimedia-learning.md). Pairs each revealed component with time-matched text, image, and audio cues.
+4. **Full sentence** (integrate): no wiki element named. Displays the complete sentence once subject, verb, and object have all been introduced.
+
+## Principles Applied
+- [Segmenting Principle](../principles/segmenting.md)
+- [Signaling Principle](../principles/signaling.md)
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - 
 

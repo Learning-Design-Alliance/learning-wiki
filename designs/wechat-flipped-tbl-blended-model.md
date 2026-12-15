@@ -46,6 +46,12 @@ The article describes and tests a blended model in which a WeChat public platfor
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the biochemistry course as a blend in which the WeChat platform carries pre-class and after-class work online while in-class time is spent on team-based problem solving
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class online study** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Study the biochemistry content delivered online through the WeChat platform before class.
+2. **In-class team problem-solving** (apply): no wiki element named. Cooperate in teams to solve biochemistry problems during class time.
+3. **After-class follow-up** (consolidate): no wiki element named. Complete after-class activities hosted on the WeChat platform.
+
 ## Related Designs
 - 
 

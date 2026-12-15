@@ -43,6 +43,14 @@ The ALIVE seasons instructional module follows the Willard & Roseman learning pr
 ## Patterns Used
 - [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): the lecture cycles learners between Earth-bound views of the sky from different latitudes (embedded observer viewpoint) and orbital views looking back at Earth (external viewpoint), with the instructor explicitly mapping the two frames to explain seasons and apparent solar motion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Earth-frame start** (anchor): no wiki element named. Opens the lecture with diurnal solar motion viewed from different latitudes and times of year.
+2. **Frame cycling** (alternate viewpoints): [Perspective-Taking](../elements/perspective-taking.md). Intersperses Earth-bound sky views with orbital views looking back at Earth.
+3. **Frame mapping** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Has the instructor explicitly map the two reference frames to explain seasons and apparent solar motion.
+4. **Discrepant evidence** (confront): [Cognitive Conflict](../elements/cognitive-conflict.md). Presents discrepant information that counters the distance misconception.
+5. **Visual orientation** (orient): [Provide guidance](../elements/provide-guidance.md). Orients the audience with graphical markers such as cardinal directions and the ecliptic line.
+
 ## Related Designs
 
 - [Seasonal four-part scaffold: structuring a show as one step outward into the cosmos per Earth season](seasonal-four-part-cosmic-scaffold.md)

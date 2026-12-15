@@ -42,6 +42,12 @@ The article recommends that when the task is highly predefined by guidelines (as
 - [Crm Team Leader Training Higher Als Guideline Adherence](../claims/crm-team-leader-training-higher-als-guideline-adherence.md) [+M]
 - [Crm Trained Leaders Higher Coordination Verbalizations](../claims/crm-trained-leaders-higher-coordination-verbalizations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Designate the leader** (differentiate roles): [Differentiated Team Roles](../elements/differentiated-team-roles.md). One member is designated and trained as team leader rather than training leadership content to all team members.
+2. **Separate leader training** (train separately): no wiki element named. The designated leader learns crisis resource management apart from non-leaders, since predefined guidelines leave subtasks undiscussed in the team.
+3. **Lead simulated CPR** (perform): [Simulation](../elements/simulation.md). The trained leader coordinates the team's resuscitation in simulated CPR, exercising leadership and guideline adherence.
+
 ## Related Designs
 - 
 

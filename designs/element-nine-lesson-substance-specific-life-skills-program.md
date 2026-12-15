@@ -41,6 +41,13 @@ A school-based prevention unit of nine lessons fully compliant with the existing
 ### Claims
 - [Life Skills Intervention Increased Adolescent Self Esteem](../claims/life-skills-intervention-increased-adolescent-self-esteem.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cannabis module** (teach knowledge): no wiki element named. Learners work through three lessons of drug-specific instruction on the gateway drug cannabis.
+2. **Trust games** (build trust): no wiki element named. Learners play trust games within the student-centered substance-nonspecific lessons.
+3. **Describing skills and abilities** (build confidence): no wiki element named. Learners describe their own skills and abilities to strengthen self-esteem and resistance self-efficacy.
+4. **Anonymous peer evaluation** (peer evaluation): [Peer Review](../elements/peer-review.md). Learners evaluate one another's work anonymously.
+
 ## Related Designs
 - 
 

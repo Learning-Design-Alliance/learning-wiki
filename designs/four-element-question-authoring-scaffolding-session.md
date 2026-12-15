@@ -42,6 +42,20 @@ Before the first assessed authoring task, the courses ran a 90-minute session of
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): running the pattern's opening phases in its setting: a question-literacy primer quiz, exposure to a high-quality exemplar question, and a first (group) authoring activity that seeds the repository before assessed authoring begins
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **MCQ language quiz** (orient): [Quizzes](../elements/quizzes.md). Teaches MCQ language through a content-neutral quiz.
+2. **Self-diagnosis quiz** (diagnose): [Self-Assessment](../elements/self-assessment.md). Guides students toward a learning orientation through self-diagnosis.
+3. **Question template** (scaffold): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Gives a question template aligned with operating just beyond current understanding.
+4. **Example question** (model): no wiki element named. Presents a high-quality example question before students author their own.
+5. **Group authoring** (practice): [Question Formulation](../elements/question-formulation.md). Has students collectively author a question to seed the repository.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Examples
 -
 

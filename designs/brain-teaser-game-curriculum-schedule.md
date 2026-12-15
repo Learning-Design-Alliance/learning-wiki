@@ -42,6 +42,16 @@ The article's intervention pattern is a structured play-based curriculum: the ex
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): delivers the brain-teaser game curriculum as distributed one-hour sessions three times a week over ten weeks, spreading the learning opportunities across the term rather than massing them
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supervised first session** (launch): no wiki element named. Starts the curriculum with the first activity implemented under researcher supervision.
+2. **Brain teaser game play** (play): [Learning Mechanic](../elements/learning-mechanic.md). Plays named strategy and construction games such as Quoridor, Katamino, Tangram and Kapla in one-hour sessions.
+3. **Reinforcement during activities** (reinforce): [Provide Feedback](../elements/provide-feedback.md). Receives reinforcing statements such as 'good job' from teachers while playing.
+4. **Spaced sessions across ten weeks** (distribute): [Spaced Learning](../elements/spaced-learning.md). Repeats the one-hour sessions three times a week for ten weeks rather than massing them.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

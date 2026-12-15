@@ -40,6 +40,12 @@ In the experimental group each lesson opened with about five minutes of question
 ### Claims
 - [Simulation Method Higher Posttest Human Body Unit](../claims/simulation-method-higher-posttest-human-body-unit.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening review questions** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Opens each lesson with about five minutes of questions reviewing prior content and checking readiness.
+2. **Presentation with simulations** (instruct): [Simulation](../elements/simulation.md). Teaches the subject with the support of relevant presentations and simulations projected in audio-visual quality.
+3. **Closing question round** (clarify): [Formative Assessment](../elements/formative-assessment.md). Devotes the final five minutes to questions and answers so unclear points can be identified and re-explained.
+
 ## Related Designs
 - 
 

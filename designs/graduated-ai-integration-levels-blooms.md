@@ -39,6 +39,14 @@ The course organized AI use into five levels—"No AI", "AI-Assisted Idea Develo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **No AI** (baseline): no wiki element named. Completes assigned tasks with no AI use, at the level requiring no AI mastery.
+2. **AI-Assisted Idea Development** (assist): no wiki element named. Develops ideas with AI assistance on tasks matched to novice-level AI mastery.
+3. **AI Collaboration** (collaborate): no wiki element named. Works collaboratively with AI on tasks mapped to the intermediate Bloom's Taxonomy and AI mastery level.
+4. **Full AI Integration** (integrate): no wiki element named. Integrates AI fully into assigned tasks using the instructor-designed custom AI tools alongside ChatGPT.
+5. **Advanced AI Integration** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). Applies AI at an expert level while critically evaluating AI output and meeting deeper ethical understanding demands.
+
 ## Related Designs
 
 - [Integrated theoretical framework combining UDL, Bloom's Taxonomy, and design thinking for AI-focused faculty development](ubridge-integrated-theoretical-framework-udl-bloom-design-thinking.md)

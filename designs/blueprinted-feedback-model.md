@@ -40,6 +40,14 @@ Blueprinted feedback is a feedback model in which summative assessment items are
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Blueprint mapping** (Anchor): [Learning Objectives](../elements/learning-objectives.md). Maps each summative assessment item to its relevant module learning objective to create the blueprint.
+2. **Summative e-assessment** (Assess): [Summative Assessment](../elements/summative-assessment.md). Learners complete the summative e-assessment whose items feed the blueprint.
+3. **Automated report generation** (Feedback): [Provide Feedback](../elements/provide-feedback.md). On completion, the e-assessment software automatically generates an individualised report ranking the learner's achievement of each objective.
+4. **Report delivery** (Deliver): no wiki element named. The individualised report is delivered to each learner by automated email or online network, immediately or timed to results.
+5. **Self-directed correction** (Revise): no wiki element named. Learners use the objective-ranked report to judge and correct their own knowledge against the module learning objectives.
+
 ## Related Designs
 - 
 

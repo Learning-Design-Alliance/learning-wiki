@@ -40,6 +40,13 @@ The framework's comprehensive-query design produces three types of outputs: GPT-
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose comprehensive query** (elicit): no wiki element named. The learner formulates a comprehensive research or study query for the framework to answer.
+2. **GPT-4 native response** (inform): no wiki element named. The learner receives GPT-4's original answer generated from its training data.
+3. **Google Search response** (ground): no wiki element named. The learner receives a real-time answer drawn from current web sources.
+4. **Hybrid LangChain synthesis** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). The learner reads a hybrid response that synthesizes the GPT-4 and web answers, with relevant links beside an exhaustive summary, into one coherent whole.
+
 ## Related Designs
 - 
 

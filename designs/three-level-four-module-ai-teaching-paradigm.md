@@ -42,6 +42,17 @@ A cognitive informatics–driven teaching paradigm integrating a micro-meso-macr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive diagnosis** (Diagnose): [Assess performance](../elements/assess-performance.md). The system diagnoses the learner's cognitive state, with diagnosis outputs feeding directly into the RL reward function.
+2. **Case generation** (Generate practice): no wiki element named. The system generates imaging cases matched to the diagnosed cognitive state for the learner to work through.
+3. **Explainable guidance** (Guide): [Provide guidance](../elements/provide-guidance.md). The learner receives explainable guidance delivered as task-level real-time feedback while working cases.
+4. **Adaptive scheduling** (Schedule): no wiki element named. Reinforcement learning schedules the learner's next course-level step based on diagnosis and performance.
+5. **Transfer tracking** (Track transfer): no wiki element named. The learner's ability transfer across imaging modalities and disease types is tracked longitudinally.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

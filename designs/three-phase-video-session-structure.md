@@ -42,6 +42,12 @@ Each treatment session followed a three-part structure for exploiting video clip
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each EFL vocabulary session as a three-phase arc around a short video clip: pre-movie questions to activate schemata, watching the clip as shared input with note-taking, and post-movie vocabulary practice and discussion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-movie activities** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). The teacher activates the participants' schemata by asking relevant questions about the movie topic.
+2. **Movie activities** (present input): no wiki element named. The movie is watched while learners take notes.
+3. **Post-movie activities** (practice): [Practice](../elements/practice.md). New vocabulary is introduced and practiced, followed by free discussion.
+
 ## Related Designs
 - 
 

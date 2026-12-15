@@ -45,6 +45,14 @@ Three co-created lesson plans for grades 1–2, 3–4, and 5–6 on the curricul
 
 - [Students most enjoyed creating images with AI, followed by generating text, with video creation least favoured](../claims/students-enjoyed-image-creation-most.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Brainstorm** (generate ideas): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Learners brainstorm ideas on the lesson theme before the hands-on AI tasks.
+2. **AI text comparison** (compare texts): [Comparing Cases](../elements/comparing-cases.md). Learners use ChatGPT to create, edit, and summarise text, then compare it with their own humanised texts to identify language errors.
+3. **Image creation** (visualise texts): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners use image tools to create images based on their texts.
+4. **Collaborative video** (create together): [Multimedia Projects](../elements/multimedia-projects.md). Learners use video tools to create videos collaboratively and discuss them.
+5. **Assessment** (assess learning): [Assess performance](../elements/assess-performance.md). Learners are assessed on the lesson's learning objectives at the end of the plan.
+
 ## Related Designs
 - 
 

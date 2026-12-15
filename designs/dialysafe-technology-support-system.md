@@ -42,6 +42,15 @@ The intervention's technology support comprised "shipping preloaded tablets to m
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive preloaded tablet** (equip): [Technology Integration](../elements/technology-integration.md). Receives a tablet already set up for the mentoring program, shipped directly to them.
+2. **Technology training calls** (train): [Coaching](../elements/coaching.md). Learns to use the device through a set curriculum, with individualized supplemental assistance as needed.
+3. **Join video mentoring sessions** (apply): [Technology Integration](../elements/technology-integration.md). Connects to and completes video-based peer mentoring sessions using the tablet.
+4. **On-demand helpline** (support): [Performance Support](../elements/performance-support.md). Calls a toll-free helpline for help with technology problems as they arise.
+5. **Proactive engagement support** (monitor): no wiki element named. Receives outreach calls and has logins monitored so disengagement is caught and addressed.
+6. **Return tablet** (close out): no wiki element named. Sends the tablet back in prepaid packaging so it can be reused by another mentee.
+
 ## Related Designs
 - 
 

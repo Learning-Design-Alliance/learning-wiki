@@ -40,6 +40,14 @@ The article organizes instruction through what it calls an explicitly traceable 
 
 - [Four recurrent learner difficulties in quantum superposition and measurement are documented in prior work and addressable via a two-level Hamiltonian](../claims/four-quantum-superposition-measurement-difficulties.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Surface the difficulty** (diagnose): no wiki element named. Start from documented learner difficulties in quantum superposition and measurement that everything else will trace back to.
+2. **Set the learning goal** (anchor): [Objective](../elements/objective.md). Derive a learning goal from the targeted difficulty, here coordinating mathematical state representations with measurement outcomes.
+3. **Work the simulator activity** (practice): [Simulation](../elements/simulation.md). Engage with simulator displays and activity prompts derived from the learning goal.
+4. **Produce assessment evidence** (assess): [Assess performance](../elements/assess-performance.md). Generate activity responses that serve as assessment evidence tied to the same difficulty.
+5. **Trace back** (check alignment): no wiki element named. Begin with an assessment response and trace it back through the learning goal and activity to the documented difficulty.
+
 ## Related Designs
 
 - [Barrier-to-design backward mapping from documented PER barriers to learning goals, activity prompts, and rubric evidence](barrier-to-design-backward-mapping-quantum-superposition.md)

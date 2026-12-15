@@ -47,6 +47,16 @@ The article structures its blended teaching as a before/in/after-class sequence 
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): its pre-class link: students study the platform videos and submit a study survey form whose responses the teacher reviews to design the in-class session around the revealed key and difficult points instead of repeating basic knowledge
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video self-study** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students independently study the videos the MOOC platform issues before class.
+2. **Study survey** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Students fill in a survey form the teacher reviews to design the in-class session around the revealed key and difficult points.
+3. **In-class flipped application** (apply): [In-Class Activities](../elements/in-class-activities.md). Flipped forms such as case application, scenario demonstration, and group reports address key and difficult points instead of repeating basic knowledge.
+4. **Post-class group homework** (extend): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Students finish homework in groups, consult literature, and complete a book report while teachers interact via the platform's bulletin board system.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Self-created physiology online course resource on Xueyin Online with Chaoxing Group task lists](physiology-online-course-resources-hmu.md)

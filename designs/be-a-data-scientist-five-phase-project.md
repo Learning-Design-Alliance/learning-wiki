@@ -38,6 +38,13 @@ Be a Data Scientist is a "mini" citizen science project investigating the dynami
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Propose the survey** (design): [Question Formulation](../elements/question-formulation.md). Working groups propose their own survey to investigate the dynamics of information among young people.
+2. **Administer the survey** (collect): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Groups administer the survey to colleagues and parents via a google web app.
+3. **Analyse the data** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyse the collected survey data, coding in python on colab research under supervision.
+4. **Present results** (communicate): no wiki element named. Working groups present their analysis results at the next Researchers' Night.
+
 ## Related Designs
 - 
 

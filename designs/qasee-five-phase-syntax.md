@@ -42,6 +42,14 @@ The QASEE syntax structures a lesson cycle in five phases: questioning, answerin
 ### Claims
 - [Qasee Equalizes Critical Thinking Across Ability Levels](../claims/qasee-equalizes-critical-thinking-across-ability-levels.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Questioning** (provoke): [Structured Questioning](../elements/structured-questioning.md). Students think through questions individually before class to build initial knowledge.
+2. **Answering** (respond): [Individual Response](../elements/individual-response.md). Students answer the questions on their own before class begins.
+3. **Sharing** (tutor peers): [Peer Teaching](../elements/peer-teaching.md). Group discussion proceeds with higher-ability students acting as tutors and giving oral presentations.
+4. **Extending** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students apply their understanding to new real-world contexts.
+5. **Evaluating** (self-reflect): [Individual Reflection](../elements/individual-reflection.md). Students write self-reflections evaluating their own learning.
+
 ## Related Designs
 
 - [Five-phase lesson structure for ILSC mathematics learning](ilsc-five-phase-lesson-structure.md)

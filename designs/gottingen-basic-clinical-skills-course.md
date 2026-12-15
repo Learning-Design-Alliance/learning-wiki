@@ -41,6 +41,12 @@ A compulsory course for third-year medical students at Göttingen Medical School
 ### Claims
 - [Communication Course Improves Medical Student Ccog Scores](../claims/communication-course-improves-medical-student-ccog-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group modules** (instruction): no wiki element named. Work through ten 3-hour modules in small groups of 5 to 6 students supervised by an MD, psychologist, or student tutor.
+2. **Simulated-patient role plays** (practice): [Role-Playing](../elements/role-playing.md). Practice history taking, empathy, active listening, and other communication skills in role plays and group-based consultations with simulated patients.
+3. **Structured simulated-patient feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive structured feedback from the trained simulated patients, delivered with the sandwich technique and spoken in third person.
+
 ## Related Designs
 - 
 

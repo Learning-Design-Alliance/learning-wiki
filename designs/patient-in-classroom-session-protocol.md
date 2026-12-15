@@ -42,6 +42,13 @@ A structured 90-minute session format in which patients with stable chronic cond
 ### Claims
 - [Patient In Classroom Higher Teaching Quality](../claims/patient-in-classroom-higher-teaching-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient narrative** (grounding): no wiki element named. A patient with a stable chronic condition relevant to home nursing care opens the session with a structured 15-minute account of living with their condition.
+2. **Moderated Q&A** (inquiry): no wiki element named. Students question the patient about their experience in a 30-minute Q&A moderated by the instructor.
+3. **Small-group application** (application): [Case-Based Learning](../elements/case-based-learning.md). Small groups spend 30 minutes applying theoretical concepts from the course to the patient's case.
+4. **Debrief and synthesis** (consolidation): no wiki element named. The session closes with 15 minutes of debriefing and synthesis of what was learned from the patient.
+
 ## Related Designs
 - 
 

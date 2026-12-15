@@ -44,6 +44,17 @@ The intervention pattern consisted of three activities introduced in teacher tra
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing brief number-relationship practice across the week—5-10 minute activities Monday through Thursday, with rekenrek twice weekly and software/ten-frame once weekly—rather than massed sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First circle activity** (engage): [Small-Group Instruction](../elements/small-group-instruction.md). Joins a 5-10 minute small-group number-relationships activity during the first circle period.
+2. **Rekenrek sessions** (practice): no wiki element named. Reads and builds quantities on the rekenrek in two of the weekly sessions.
+3. **Software session** (practice): no wiki element named. Practices number relationships in the Building Block software on the single weekly computer day.
+4. **Ten-frame session** (practice): no wiki element named. Explores parts-whole and more-and-less relationships on the ten-frame in its weekly session.
+5. **Extending quantities** (extend): no wiki element named. Works with quantities that grow from 3-5 up to 8 across the activities.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ A digital learning environment for fraction comparison tasks in which fifth grad
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): its five structured fraction-comparison tasks, in which students first commit to a hypothesis in the hypothesis space, then confront it with empirical feedback from manipulating the dynamic fraction bars in the experimental space, and revise their verbal reasoning before moving to the next task
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bar familiarization** (familiarize): [Part-task practice](../elements/part-task-practice.md). Work through six introductory tasks to learn manipulating the dynamic fraction bars.
+2. **Hypothesis commitment** (predict): [Prediction](../elements/prediction.md). Commit to a fraction-comparison hypothesis in the hypothesis space on the right of the task.
+3. **Bar experimentation** (experiment): [Experimentation](../elements/experimentation.md). Manipulate the dynamic fraction bars in the left-side experimental space to confront the hypothesis with empirical feedback.
+4. **Reasoning revision** (revise): no wiki element named. Revise verbal reasoning in light of the empirical feedback before moving to the next of the five tasks.
+
 ## Related Designs
 - 
 

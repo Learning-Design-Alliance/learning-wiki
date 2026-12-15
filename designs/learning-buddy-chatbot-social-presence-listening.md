@@ -39,6 +39,15 @@ A chatbot used in Study 2 to support English-as-Foreign-Language learners comple
 ### Claims
 - [Chatbots Positive Usefulness Ease Of Use Online](../claims/chatbots-positive-usefulness-ease-of-use-online.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Listening practice** (practice): [Practice](../elements/practice.md). Learners complete listening exercises in the fully online course.
+2. **Buddy guidance** (guide): [Provide guidance](../elements/provide-guidance.md). The learning buddy chatbot guides students through the listening exercises.
+3. **Social presence chat** (connect): no wiki element named. The chatbot pairs conversational support with the practice to reduce isolation.
+
+## Principles Applied
+- [Social Presence](../principles/social-presence.md)
+
 ## Related Designs
 
 - [Social presence framework with interpersonal, open, and cohesive communication as a design basis for educational chatbots](social-presence-framework-three-communication-types.md)

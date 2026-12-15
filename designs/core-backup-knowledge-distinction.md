@@ -40,6 +40,12 @@ The article divides the medical curriculum's total body of knowledge into two ca
 - [Open Book Tests Somewhat Higher Core Knowledge](../claims/open-book-tests-somewhat-higher-core-knowledge.md) [+M]
 - [No Curriculum Differences Backup Knowledge](../claims/no-curriculum-differences-backup-knowledge.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Closed-book core test** (assess core): [Retrieval](../elements/retrieval.md). Answers closed-book questions that reproduce core knowledge without references.
+2. **Hand in closed-book answers** (submit): no wiki element named. Hands in the closed-book answers before the open-book part begins.
+3. **Open-book backup test** (assess backup): no wiki element named. Answers open-book questions on backup knowledge, using reference sources if necessary.
+
 ## Related Designs
 - 
 

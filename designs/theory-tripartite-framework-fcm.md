@@ -41,6 +41,15 @@ The article grounds the FCM in three interrelated frameworks, each assigned to o
 - [Cl Fcm Post Cognitive Advantage](../claims/cl-fcm-post-cognitive-advantage.md) [+M]
 - [Cl Fcm Post Skills Advantage](../claims/cl-fcm-post-skills-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-directed study** (Autonomous preparation): no wiki element named. Learners autonomously study pre-class content delivered through the LMS, exercising agency and metacognitive regulation.
+2. **In-class collaborative learning** (Collaborative construction): [Class Discussion](../elements/class-discussion.md). Instructor-facilitated, dialogic peer activities construct music-theoretical understanding during class.
+3. **Post-class feedback** (Aligned feedback): [Provide Feedback](../elements/provide-feedback.md). The LMS delivers post-class feedback as objectives, content, and assessment are aligned across phases.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

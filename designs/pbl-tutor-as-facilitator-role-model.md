@@ -41,6 +41,16 @@ The article frames the PBL tutor's role as a facilitator rather than a frontal t
 ### Claims
 - [Inter Ptt Rated Significantly Better Than Trad Ptt](../claims/inter-ptt-rated-significantly-better-than-trad-ptt.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practise the facilitator role** (rehearse): [Practice](../elements/practice.md). Tutors repeatedly practise the changed facilitator role in training because it was difficult, especially for clinical experts.
+2. **Receive feedback on facilitator behaviours** (correct): [Provide Feedback](../elements/provide-feedback.md). Tutors get feedback on their facilitator behaviours during training.
+3. **Observe own and others' tutoring** (notice): no wiki element named. Tutors notice when they fall back into frontal teaching in cases from their own field through external and self-observation.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

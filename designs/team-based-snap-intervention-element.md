@@ -47,6 +47,14 @@ A multi-component service-level intervention to build generalist community healt
 - [Snap Intervention Increased Nurse Confidence](../claims/snap-intervention-increased-nurse-confidence.md) [+M]
 - [Snap Intervention Referral Rates Largely Unchanged](../claims/snap-intervention-referral-rates-largely-unchanged.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **One-day group training** (build skills): [Role-Playing](../elements/role-playing.md). Attend a one-day group training on the 5As model, motivational interviewing and goal setting, practising through role-plays with simulated clients.
+2. **Routine brief assessment** (apply): no wiki element named. Embed standard assessment tools and prompts into routine initial client visits.
+3. **Client referral** (connect): no wiki element named. Refer clients to local services using a local referral directory.
+4. **Action planning with resources** (support): no wiki element named. Use written action plans, guides and other resources with clients.
+5. **Local implementation support** (sustain): [Provide guidance](../elements/provide-guidance.md). Receive on-the-ground support from a seconded site nurse while implementing the intervention.
+
 ## Related Designs
 - 
 

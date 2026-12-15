@@ -39,6 +39,13 @@ The curriculum's core instructional pattern is a set of three initial cases orde
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case 1: mild fracture** (baseline practice): [Case-Based Learning](../elements/case-based-learning.md). Diagnose and surgically treat a pelvic fracture case at the lowest severity tier.
+2. **Case 2: mild shock** (escalate): [Case-Based Learning](../elements/case-based-learning.md). Manage a case that adds mild hemorrhagic shock requiring antishock therapy plus surgery.
+3. **Case 3: severe shock** (extend): [Case-Based Learning](../elements/case-based-learning.md). Manage the most severe case, adding hemorrhagic shock that requires pelvic and abdominal CT.
+4. **Route evaluation** (assess): [Assess performance](../elements/assess-performance.md). Have the learner's diagnostic-treatment route judged against a guideline-based flowchart of correct and wrong paths.
+
 ## Related Designs
 - 
 

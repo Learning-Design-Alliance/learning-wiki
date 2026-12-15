@@ -42,6 +42,14 @@ The article's organizing framework is the application of the linguistic theory o
 ### Claims
 - [Humour Teaching Improves Grammar Quiz Results](../claims/humour-teaching-improves-grammar-quiz-results.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Humorous instruction** (Capture attention): [Gain attention](../elements/gain-attention.md). Present the grammar topic through the linguistic humour devices of metaphor, pun, and ambiguity.
+2. **Incongruity resolution** (Provoke reasoning): [Cognitive Conflict](../elements/cognitive-conflict.md). Have learners perceive and resolve the incongruity in the humorous instruction.
+3. **Grammar explanation** (Build understanding): no wiki element named. Use the humour devices to explain inherent and non-inherent adjectives.
+4. **Humorous activities** (Apply knowledge): no wiki element named. Engage in funny, incongruous activities that evoke laughter around the content.
+5. **Grammar quiz** (Assess learning): no wiki element named. Check retention and recall of the grammar rules.
+
 ## Related Designs
 - 
 

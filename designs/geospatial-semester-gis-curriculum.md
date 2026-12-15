@@ -43,6 +43,13 @@ The Geospatial Semester is a real-world high school course, first adopted by Vir
 - [Spatial Curriculum Transfers To Verbal Reasoning](../claims/spatial-curriculum-transfers-to-verbal-reasoning.md) [+M]
 - [Spatial Curriculum Near Transfer Scanning Habits](../claims/spatial-curriculum-near-transfer-scanning-habits.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dataset engagement** (Grounding): no wiki element named. Students work with real-world geographical datasets as the material for spatial representation.
+2. **Map construction** (Building): [Creating Visual Representations](../elements/creating-visual-representations.md). Students construct spatial representations (maps) of the datasets using GIS technology.
+3. **Map scanning and comparison** (Evaluating): [Comparing Cases](../elements/comparing-cases.md). Students scan maps to identify key spatial features and determine how features relate across maps.
+4. **Spatial habit formation** (Transferring): no wiki element named. The course fosters more frequent use of spatial thinking strategies as habits of mind.
+
 ## Related Designs
 
 - [Geoinformation (GIS) competence as a learnable learner characteristic](geoinformation-competence-definition.md)

@@ -42,6 +42,16 @@ The article defines spaced education as "an approach to distance learning in whi
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing clinical-knowledge questions across an 8-week schedule, repeating each item over time until answered correctly twice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive spaced questions** (deliver): [Spaced Learning](../elements/spaced-learning.md). Receives clinical-knowledge questions distributed across an 8-week schedule rather than massed together.
+2. **Answer daily questions** (retrieve): [Practice Testing](../elements/practice-testing.md). Answers up to 4 multiple-choice questions per day.
+3. **Read explanations** (feedback): [Provide Feedback](../elements/provide-feedback.md). Reads the detailed explanation that follows each question.
+4. **Repeat until mastered** (repeat): [Continuous Review](../elements/continuous-review.md). Repeats each question until answering it correctly twice, after which it is retired.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

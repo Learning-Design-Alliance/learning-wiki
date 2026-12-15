@@ -40,6 +40,9 @@ The article describes a five-step workflow for building isomorphic problem banks
 ### Claims
 - 
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): the expert problem-bank workflow: experts first set the isomorphism criteria and the AI's restricted role, author and review the seed problem before any AI output, have GPT-3 generate only variation text within those constraints, then critically review and make the final decision on which variations are accepted
+
 ## Related Designs
 - 
 

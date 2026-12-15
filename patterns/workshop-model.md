@@ -167,6 +167,7 @@ This pattern is scoped to building skill in a practice learners can carry out at
 - [30-minute invented spelling session structure: explicit mini-lesson, continuous writing, share, and reflection](../strategies/invented-spelling-session-structure-strategy.md)
 - [Workshop session structure: local data, small-group testing, collective discussion](../designs/local-data-small-group-collective-discussion-sessions.md)
 - [Writing workshop as a student-centered, process-based approach to teaching writing](../designs/writing-workshop-approach-framework.md)
+- [Synectics-based one-day experiential workshop for team creative skills](../designs/synectics-experiential-workshop-pattern.md)
 
 ## Key Sources
 - Atwell, N. (1998). *In the middle: New understandings about writing, reading, and learning* (2nd ed.). Boynton/Cook.

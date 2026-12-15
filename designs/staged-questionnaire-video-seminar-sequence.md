@@ -43,6 +43,16 @@ The article structures its formative actions as a ten-stage sequence (Quadro 3):
 ### Claims
 - [Posttest Gained Understanding African Science](../claims/posttest-gained-understanding-african-science.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial questionnaire** (diagnose): no wiki element named. Students complete a written questionnaire relating the theme to their personal experience, serving as a pre-test of prior conceptions.
+2. **Video openings** (engage): [Gain attention](../elements/gain-attention.md). Lessons open with instructional videos introducing the content.
+3. **Questionnaire discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The class discusses and systematizes the initial questionnaire.
+4. **Support text** (study): [Assigned Readings](../elements/assigned-readings.md). Students study a didactic support text and answer its accompanying questionnaire.
+5. **Seminar preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Seminar themes are distributed in advance so students can prepare.
+6. **Student seminars** (present): no wiki element named. Students lead seminars on themes that must relate to ethnic-racial questions.
+7. **Final questionnaire** (assess): [Assess performance](../elements/assess-performance.md). Students retake the initial questionnaire as a post-test so the teacher can check whether understanding advanced.
+
 ## Related Designs
 - 
 

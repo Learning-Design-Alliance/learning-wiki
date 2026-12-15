@@ -40,6 +40,12 @@ The third of the article's three proposed mechanisms. The article states that "T
 ### Claims
 - [Three Challenges Memorization Management Education](../claims/three-challenges-memorization-management-education.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dynamic scenario** (presents): [Simulation](../elements/simulation.md). Enters a business-simulation scenario that generative AI produces on the fly.
+2. **Decision under uncertainty** (practices): [Decision-Making](../elements/decision-making.md). Makes decisions in contexts that resemble real-world complexity.
+3. **AI response** (responds): no wiki element named. Sees the simulation answer their choices with generated responses rather than scripted outcomes.
+
 ## Related Designs
 - 
 

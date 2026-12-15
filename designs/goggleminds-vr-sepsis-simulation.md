@@ -44,6 +44,13 @@ The VR intervention was a sepsis management simulation developed by Goggleminds,
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each two-hour VR sepsis session as a prebrief/orientation, individually enacted scenarios observed by peers via screencast, and a whole-group debrief after each scenario
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebrief** (prepare): no wiki element named. Briefs the group before the VR sepsis scenarios begin.
+2. **Orientation** (orient): no wiki element named. Familiarizes learners with the virtual environment on the Meta Quest 2 headset.
+3. **Scenario enactment** (practice): [Simulation](../elements/simulation.md). Each learner individually completes 2-3 sepsis management scenarios while peers watch via screencast.
+4. **Debrief** (reflect): [Debrief](../elements/debrief.md). The whole group reviews the scenario together after it ends.
+
 ## Related Designs
 
 - [45-minute immersive VR training based on TeamSTEPPS principles with pre- and postdebriefing](immersive-vr-teamstepps-surgical-training.md)

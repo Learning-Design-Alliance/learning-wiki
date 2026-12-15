@@ -41,6 +41,12 @@ The authors report that their efforts to increase science communication with edu
 - [Three concerns about retrieval practice implementation consistently arise during educators' workshop conversations: workload, perceived restriction to basic knowledge, and test anxiety](../claims/three-recurring-educator-concerns-retrieval-practice.md) [+W]
 - [The three named educator concerns are time or workload of planning, enacting, and evaluating retrieval practice; perceived usefulness limited to basic knowledge; and test anxiety](../claims/retrieval-practice-concerns-workload-scope-anxiety.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workshop conversation** (engage): [Class Discussion](../elements/class-discussion.md). Engage educators in face-to-face conversation about implementing retrieval practice.
+2. **Concerns surface** (elicit): no wiki element named. Let recurring concerns about workload, scope of usefulness, and test anxiety surface so they can be discussed.
+3. **Addressing concerns** (respond): no wiki element named. Address the surfaced concerns by discussing nuances of the retrieval practice literature.
+
 ## Related Designs
 - 
 

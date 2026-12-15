@@ -41,6 +41,15 @@ The intervention combined vocabulary and comprehension instruction with explicit
 - [Supplemental Reading Intervention Sight Word Fluency Gain](../claims/supplemental-reading-intervention-sight-word-fluency-gain.md) [+M]
 - [Students Remain Below Grade Level Posttest](../claims/students-remain-below-grade-level-posttest.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word recognition and fluency** (Build fluency): [Drill & Practice](../elements/drill-practice.md). Emphasizes word recognition and fluency through REWARDS Intermediate lessons plus partner repeated reading.
+2. **Vocabulary and comprehension** (Teach comprehension): no wiki element named. Emphasizes vocabulary and comprehension through REWARDS Plus Social Studies and novel lessons.
+3. **Independent application** (Apply strategies): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Shifts learners to applying strategies on their own to expository and narrative text.
+
+## Principles Applied
+- [Phonics](../principles/phonics.md)
+
 ## Related Designs
 - 
 

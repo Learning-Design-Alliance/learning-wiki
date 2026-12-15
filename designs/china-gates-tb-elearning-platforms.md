@@ -44,6 +44,12 @@ The China-Gates TB project's E-learning subproject (May 2017–June 2019, three 
 - [Synchronous Elearning Raises Clinician Tb Knowledge](../claims/synchronous-elearning-raises-clinician-tb-knowledge.md) [+M]
 - [Asynchronous Elearning Raises Primary Care Tb Knowledge](../claims/asynchronous-elearning-raises-primary-care-tb-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous basics** (build foundations): no wiki element named. Work through recorded video modules on basic theory and routine treatment per the latest national TB guideline.
+2. **Certification** (certify mastery): no wiki element named. Earn qualification through the online training website after completing the modules.
+3. **Synchronous advanced sessions** (advance practice): [Case Study](../elements/case-study.md). Join live lectures, case studies, and online meetings on complex clinical conditions.
+
 ## Related Designs
 - 
 

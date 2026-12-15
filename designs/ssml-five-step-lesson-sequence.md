@@ -41,6 +41,14 @@ The article's SSML approach is enacted as a lesson pattern in which "students fo
 ### Claims
 - [Ssml Higher Mpsa Enhancement Than Conventional](../claims/ssml-higher-mpsa-enhancement-than-conventional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early discussion** (Elicit ideas): no wiki element named. Students open the lesson with early discussion that pairs metacognitive activity with soft-skill values such as confidence.
+2. **Independence** (Independent solving): [Individual Response](../elements/individual-response.md). Students work through problem-solving questions on their own, building independence while the teacher observes each student's condition and creativity.
+3. **Group discussion** (Discuss together): [Peer Discussion](../elements/peer-discussion.md). Students discuss their problem solving in groups, empowering cooperation.
+4. **Group presentation** (Present solutions): no wiki element named. Groups present their problem solving and thinking to their peers.
+5. **Reflection and conclusion** (Reflect, close): no wiki element named. Students evaluate their own thinking in problem solving and draw conclusions to close the lesson.
+
 ## Related Designs
 
 - [Videogame-based lesson plan pattern for early-years mathematics](lemmings-early-years-math-lesson-pattern.md)

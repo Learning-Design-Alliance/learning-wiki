@@ -41,6 +41,15 @@ Dual Empowerment is a developmental instructional design framework in which "Dua
 - [Dual Empowerment Predicts Psychological Mediators](../claims/dual-empowerment-predicts-psychological-mediators.md) [+M]
 - [Lo Str Bidirectional Asymmetrical Coupling](../claims/lo-str-bidirectional-asymmetrical-coupling.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR precision simulation** (simulate): [Simulation](../elements/simulation.md). Learners rehearse precision-oriented skills through VR scenario simulation with data-driven feedback and safe trial-and-error.
+2. **Authentic physical practice** (apply): no wiki element named. Learners carry simulation-informed strategies into real physical practice, recalibrating sensory control under ecological constraints.
+3. **Stabilized competence** (stabilize): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Simulation-informed strategies must withstand authentic constraints so competence stabilizes into durable transfer and retention.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [A three-stage design framework for model-based support in VR simulation-based teacher education](model-based-support-design-framework-vr-teacher-ed.md)

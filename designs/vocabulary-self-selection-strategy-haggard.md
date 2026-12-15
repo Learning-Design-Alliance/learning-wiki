@@ -45,6 +45,17 @@ Vocabulary Self-Selection (Haggard) is an interactive-learning instructional str
 - [Vss Outperforms Input Enhancement Seen Posttest](../claims/vss-outperforms-input-enhancement-seen-posttest.md) [+M]
 - [Vss Outperforms Input Enhancement Unseen Posttest](../claims/vss-outperforms-input-enhancement-unseen-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word self-selection** (choose): [Learner Choice](../elements/learner-choice.md). Students choose the words they want to learn from their own reading.
+2. **Context guessing** (guess): [Peer Discussion](../elements/peer-discussion.md). Groups guess word meanings from context together.
+3. **Definition negotiation** (negotiate): [Consensus Discussion](../elements/consensus-discussion.md). Groups settle on word meanings through negotiation with teacher facilitation.
+4. **Recording words** (record): [Generative Processing](../elements/generative-processing.md). Students record selected words, sentences and guessed meanings on a vocabulary graph and index cards.
+5. **Card games** (practice): no wiki element named. Learners work with their recorded words through card games across 24 sessions.
+
+## Principles Applied
+- [Autonomy](../principles/autonomy.md)
+
 ## Related Designs
 - Collaborative Learning
 

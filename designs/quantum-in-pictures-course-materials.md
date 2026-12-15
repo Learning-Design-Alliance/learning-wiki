@@ -39,6 +39,14 @@ The pilot course's materials consisted of "a course textbook, which was a slight
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch weekly video lecture** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch one pre-recorded blackboard lecture per week before the live tutorial.
+2. **Read the textbook** (study): [Assigned Readings](../elements/assigned-readings.md). Work through the abridged Quantum in Pictures textbook covering states, gates, teleportation and entanglement.
+3. **Attend live tutorials** (practice): no wiki element named. Join the weekly live online tutorial session.
+4. **Do exercises** (apply): [Drill & Practice](../elements/drill-practice.md). Attempt the course exercises.
+5. **Check filmed solutions** (review): [Worked Examples](../elements/worked-examples.md). Watch the filmed solutions to the exercises.
+
 ## Related Designs
 - 
 

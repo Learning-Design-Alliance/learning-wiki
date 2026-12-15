@@ -43,6 +43,16 @@ BE COOL! structures the lesson series as a seven-step learning-by-design cycle: 
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the whole lesson series runs the iterative design cycle — authentic problem statement, gathering information, designing, testing and improving, prototype, reporting — to engage learners in designing a solution
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): step 3 embeds an inquiry cycle (orientation, investigation, drawing conclusions, evaluating, broadening) run by homogeneous expert groups before the design phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior-knowledge phase (problem statement & orientation)** (Frame & orient): [Problem Presentation](../elements/problem-presentation.md). In heterogeneous mixed-ability groups, learners take up the authentic design challenge and orient to what they need to learn.
+2. **Expert phase (gathering information)** (Gather information): [Team-Based Inquiry](../elements/team-based-inquiry.md). In homogeneous groups, learners run the embedded inquiry cycle — orientation, investigation, drawing conclusions, evaluating, broadening — to gather information.
+3. **Design phase (designing → testing and improving → prototype → reporting)** (Design & report): [Solution Development](../elements/solution-development.md). Back in heterogeneous groups, learners design a solution, test and improve it, develop a prototype, and report it.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Flexible Grouping](../principles/flexible-grouping.md)
+
 ## Related Designs
 - Be Cool Learning Environment
 

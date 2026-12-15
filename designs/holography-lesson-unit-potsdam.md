@@ -40,6 +40,14 @@ A lesson unit of 12 school hours developed at the University of Potsdam to exami
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spatial images** (develop imagery): [Visual Imagery](../elements/visual-imagery.md). Develop spatial images of interference optics as the entry point of the unit.
+2. **Interference effects** (explore interference): no wiki element named. Study interference effects at Fresnel zone plates, supported by simulation programs.
+3. **Simulation programs** (model with simulations): [Simulation](../elements/simulation.md). Use simulation programs in ray optics and interference optics as a focal point of the unit.
+4. **Hologram production** (produce holograms): [Practice](../elements/practice.md). Produce transmission holograms as hands-on application work.
+5. **Hologram reconstruction** (reconstruct holograms): no wiki element named. Reconstruct the produced holograms to close the unit.
+
 ## Related Designs
 - 
 

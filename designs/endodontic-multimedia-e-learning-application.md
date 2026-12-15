@@ -40,6 +40,12 @@ A multimedia learning application produced by the Audiovisual Media Centre of RW
 - [E Learning App Improves First Rct Performance](../claims/e-learning-app-improves-first-rct-performance.md) [+M]
 - [E Learning App Reduces Treatment Errors](../claims/e-learning-app-reduces-treatment-errors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the app** (access): no wiki element named. Log in over the internet with password authorization.
+2. **Watch technique videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watch six videos demonstrating root canal treatments on DRSK RCT tooth models with tutor-recorded commentary.
+3. **Watch patient cases** (contextualize): [Case-Based Learning](../elements/case-based-learning.md). Watch three patient-case videos, selecting sections via jump tags.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ A one-credit supplemental instruction course attached to the large-enrollment ST
 ### Claims
 - [Si Positive Average Ite Exam Grade](../claims/si-positive-average-ite-exam-grade.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Algebra screen** (screen): [Assess performance](../elements/assess-performance.md). Learners take the first-week algebra assessment that flags scores below 70% for encouragement to join.
+2. **Enroll in STAT 119A** (attach): no wiki element named. Students voluntarily sign up for the one-credit supplemental course attached to the main STAT 119 course.
+3. **Section meetings** (convene): [Discussion Sections](../elements/discussion-sections.md). Learners meet in a 20–30 student section led by a statistics graduate TA twice weekly.
+4. **Active problem solving** (practice): [Guided Practice](../elements/guided-practice.md). Students work through problems themselves rather than watching solutions in an active problem solving environment.
+5. **Conceptual discussion** (discuss): no wiki element named. The TA facilitates group discussion as students talk through conceptual difficulties together.
+
 ## Related Designs
 - 
 

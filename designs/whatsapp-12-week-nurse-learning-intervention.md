@@ -43,6 +43,14 @@ A 12-week, seven-step intervention delivered to nurses via WhatsApp groups of 16
 - [Whatsapp Intervention Higher Posttest Means All Areas](../claims/whatsapp-intervention-higher-posttest-means-all-areas.md) [+M]
 - [Ancova Significant Two Of Three Domains](../claims/ancova-significant-two-of-three-domains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join moderated WhatsApp group** (connect): no wiki element named. Learners join a WhatsApp group of 16–20 nurses from their hospital, run by a moderator and a team of health experts.
+2. **Introductory Zoom sessions** (orient): no wiki element named. Learners attend introductory Zoom sessions that launch the 12-week program.
+3. **Study the bilingual booklet** (read): [Assigned Readings](../elements/assigned-readings.md). Learners work through a bilingual English–Urdu continued-learning booklet covering the program topics.
+4. **Receive daily support messages** (support): [Provide guidance](../elements/provide-guidance.md). Learners get daily support messages in their WhatsApp group while working through the program.
+5. **Discuss case studies** (apply): [Case Study](../elements/case-study.md). Learners discuss case studies in their moderated WhatsApp group to apply what the tutorials cover.
+
 ## Related Designs
 - 
 

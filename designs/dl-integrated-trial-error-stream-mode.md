@@ -44,6 +44,12 @@ The article proposes a teaching mode that "creatively combines the trial-error t
 - [Dl Trial Error Stream Calc Short Answer Accuracy](../claims/dl-trial-error-stream-calc-short-answer-accuracy.md) [+M]
 - [Per Item Significance Mcq Hyperbola Test](../claims/per-item-significance-mcq-hyperbola-test.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curriculum analysis** (prepare): no wiki element named. The teacher opens the sequence by analyzing the curriculum for its deep connotations.
+2. **Trial-and-error learning** (explore): [Experimentation](../elements/experimentation.md). Students attempt problems on an experimental platform, making mistakes and learning from them with the teacher as organizer and counselor.
+3. **Effect assessment** (assess): [Assess performance](../elements/assess-performance.md). The sequence closes by assessing outcomes at the comprehension level.
+
 ## Related Designs
 - Stream Interdisciplinary Education Framework
 - Errors As Teaching Resource Principle

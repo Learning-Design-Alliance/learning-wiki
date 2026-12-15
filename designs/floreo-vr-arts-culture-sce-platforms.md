@@ -43,6 +43,11 @@ The intervention combined two VR applications across eight sessions. Floreo VR "
 - [In middle school children, VR-assisted SCE produced significantly greater gains than traditional classroom learning in general social competence and nonverbal sending skills (Study 2)](../claims/vr-beats-traditional-classroom-social-competence-middle-school.md) [+W]
 - [Emotion regulation, utilization of social resources and objective social support showed no significant improvement under any pedagogy, and Lego did not differ significantly from other approaches, in middle school children](../claims/sce-interventions-null-domains-and-limits.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Floreo VR simulations** (practice): [Simulation](../elements/simulation.md). Practices social, behavioral, communication, and life skills through simulations of daily life scenarios in Cardboard VR with instructor guidance.
+2. **Google Arts & Culture sessions** (explore): [Digital Tools](../elements/digital-tools.md). Explores 360-degree videos, virtual museum tours, and cooperative games on Meta Quest 2 and Tablet VR.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ A T×T matrix whose element Gij defines the interaction force between particle t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Random matrix exploration** (explore): [Simulation](../elements/simulation.md). Generate random G matrices and observe the diverse emergent behaviors they produce.
+2. **Goal-directed matrix design** (design): [Experimentation](../elements/experimentation.md). Design matrices whose type-pair forces yield desired behaviors such as grouping, segregation or pursuit.
+3. **Structure–pattern analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze how the matrix structure relates to the resulting emergent patterns.
+
 ## Related Designs
 - 
 

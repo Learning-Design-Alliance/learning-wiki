@@ -40,6 +40,16 @@ This principle captures the article's own recommendation that "The combination o
 - [Flipped Pbl Increases Preparation Time Burden](../claims/flipped-pbl-increases-preparation-time-burden.md) [~M]
 - [Flipped Pbl Combination Higher Post Quiz Hyperthyroidism](../claims/flipped-pbl-combination-higher-post-quiz-hyperthyroidism.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (Prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). View pre-class videos and materials on their own time before the internship session.
+2. **In-class PBL session** (Apply): [In-Class Activities](../elements/in-class-activities.md). Work through the combined flipped classroom and PBL teaching approach during the endocrinology internship.
+3. **Post-quiz and skills check** (Assess): no wiki element named. Measure quiz performance and self-perceived clinical skills such as communication, clinical thinking and teamwork.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

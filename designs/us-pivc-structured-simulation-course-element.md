@@ -43,6 +43,21 @@ The course comprised "six sessions over three full days" at a clinical skills te
 - [Us Pivc Course 98 Percent Objective Pass Rate](../claims/us-pivc-course-98-percent-objective-pass-rate.md) [+M]
 - [Us Pivc Training Large Confidence Gains](../claims/us-pivc-training-large-confidence-gains.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the US-PIVC course as pre-session online theory and a demonstration video (Learn–See), closely supervised phantom practice with individual equipment (Practice), and a 1-1 objective assessment against the validated P-UGVA pass threshold (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous theory module** (preparation): [Assigned Readings](../elements/assigned-readings.md). Works through the teaching handbook and step-by-step guide in the online module before the hands-on session.
+2. **Watch the demonstration video** (modeling): [Demonstration](../elements/demonstration.md). Watches the ultrasound-guided cannulation technique demonstrated before attempting it on the phantom.
+3. **Formative SBA questions** (checking): [Formative Assessment](../elements/formative-assessment.md). Answers five single-best-answer questions to check theory understanding before the supervised session.
+4. **Synchronous theory course** (instruction): [Conceptual Overviews](../elements/conceptual-overviews.md). Attends the face-to-face theory course on ultrasound-guided peripheral intravenous cannulation.
+5. **Supervised practice** (coached application): [Guided Practice](../elements/guided-practice.md). Practises US-PIVC on their own probe, iPad and phantom under close supervision of the teaching fellow and facilitators.
+6. **1–1 objective assessment** (mastery check): [Assess performance](../elements/assess-performance.md). Performs ultrasound-guided cannulation alone in a one-to-one assessment scored against the P‐UGVA pass threshold.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ The NZMSJ is a student-run medical journal publishing original contributions (re
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Author original contribution** (produce): [Research](../elements/research.md). Medical students conduct and write original research papers, review articles, or case reports for the journal.
+2. **Double-blind peer review** (assess): [Peer Review](../elements/peer-review.md). The student-authored manuscript is assessed double-blind by a combination of student and expert reviewers.
+3. **Publication** (publish): no wiki element named. The accepted article is published in the student-run journal, giving the author academic publishing experience.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The treatment program consisted of eight reading comprehension passages on diffe
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read passage** (input): [Assigned Readings](../elements/assigned-readings.md). Read one of the eight reading comprehension passages posted on the teacher's blog.
+2. **Answer questions** (comprehension check): [Practice Testing](../elements/practice-testing.md). Answer the multiple choice questions that follow each passage.
+3. **Collaborate and correct** (peer feedback): [Peer Review](../elements/peer-review.md). Work with classmates to answer the questions and correct each other's mistakes.
+4. **Weekly summary** (consolidation): no wiki element named. Write a summary of the week's two passages in their own words.
+
 ## Related Designs
 - 
 

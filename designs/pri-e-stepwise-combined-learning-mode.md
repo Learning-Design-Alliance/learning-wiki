@@ -48,6 +48,12 @@ PRI-E (Passion, Research, Innovation, Education) is a combined learning mode tha
 - [Pri E Student Ability Development Ratings](../claims/pri-e-student-ability-development-ratings.md) [+M]
 - [Pri E Higher Satisfaction Willingness](../claims/pri-e-higher-satisfaction-willingness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PBL presentation** (foundation building): [Problem-Based Learning](../elements/problem-based-learning.md). Students first give a faculty-assigned PBL presentation, which requires little clinical experience and builds confidence.
+2. **CBL presentation** (case application): [Case-Based Learning](../elements/case-based-learning.md). Students deliver a CBL presentation once the PBL content is delivered well.
+3. **EBL task and contest** (evidence application): no wiki element named. Students receive an EBL task and join a higher-level contest.
+
 ## Related Designs
 - 
 

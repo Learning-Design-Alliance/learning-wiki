@@ -41,6 +41,12 @@ The framework organizes evaluation into three sequential phases. The Pass check 
 
 - [Students failing the Pass check phase are excluded from ranking and their peer evaluations removed](../claims/pass-check-exclusion-rule.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pass check** (Screen): [Assessment](../elements/assessment.md). Screens for attendance, task engagement, ethical conduct, and team involvement, excluding students with severe deficiencies from ranking.
+2. **Score determination** (Rank): [Assess performance](../elements/assess-performance.md). Applies Z-MABAC to rank the remaining students across 15 criteria.
+3. **Grading** (Grade): [Summative Assessment](../elements/summative-assessment.md). Assigns grades A through D using percentile thresholds from a predefined distribution vector.
+
 ## Related Designs
 
 - [Human-in-the-Loop AI-assisted evaluation framework for high-stakes writing assessment](hitl-ai-assisted-writing-assessment-framework.md)

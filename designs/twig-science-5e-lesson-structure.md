@@ -43,6 +43,17 @@ Twig Science organizes instruction around the 5E model, which the summary spells
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the K–8 science curriculum's lesson sequences as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle with inquiry at the center
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (hook): [Engage](../elements/engage.md). Opens each lesson sequence as the first phase of the 5E cycle.
+2. **Explore** (investigate): no wiki element named. Has students investigate, with student inquiry placed at the center of the structure.
+3. **Explain** (explain): no wiki element named. Explains the science ideas within the five-phase sequence.
+4. **Elaborate** (extend): no wiki element named. Extends the learning as multimedia-rich investigations and collaborative tasks are sequenced across the phases.
+5. **Evaluate** (assess): no wiki element named. Closes the cycle by evaluating student learning.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [Twig Science Curriculum K 8](../products/twig-science.md)

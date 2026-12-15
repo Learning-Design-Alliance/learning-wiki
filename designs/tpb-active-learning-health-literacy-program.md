@@ -40,6 +40,15 @@ A 12-week community health education program for older adults structured by the 
 - [Active Learning Program Improves Elderly Health Literacy Rct](../claims/active-learning-program-improves-elderly-health-literacy-rct.md) [+M]
 - [Within Group Gains All Dimensions Intentions Largest](../claims/within-group-gains-all-dimensions-intentions-largest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (orient): no wiki element named. Opens the 12-week program as the first of the weekly themes.
+2. **Health lecture** (instruct): no wiki element named. Delivers a 30-minute health talk targeting attitudes.
+3. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Engages learners in 30 minutes of group discussion and collaborative activities targeting subjective norms.
+4. **Daily planning** (plan): no wiki element named. Has each learner spend 20 minutes planning their own daily health behaviour.
+5. **Exploratory homework** (apply): no wiki element named. Assigns 10 minutes of exploratory learning to extend the session's content.
+6. **Summarizing** (consolidate): no wiki element named. Closes the program in the final week by summarizing what was learned.
+
 ## Related Designs
 
 - [Seven-session HAPA-based group teaching program for older adults with hypertension](hapa-seven-session-hypertension-teaching-program.md)

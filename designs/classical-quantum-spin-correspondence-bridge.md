@@ -40,6 +40,12 @@ The article organises its teaching approach around a property-by-property corres
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classical spin anchor** (activate): [Analogies](../elements/analogies.md). Starts from classical spin angular momentum as the familiar term used to introduce quantum spin.
+2. **Property-by-property mapping** (compare): [Comparing Cases](../elements/comparing-cases.md). Learners go through the side-by-side correspondence of shared properties such as adding, cancelling, and precessing.
+3. **Quantum-unique differences** (differentiate): no wiki element named. The analogy is presented with its differences — fixed unique values and particle classification — not only its similarities.
+
 ## Related Designs
 - Classical Spin Scaffolding Introduces Quantum Spin
 

@@ -42,6 +42,14 @@ A structured progression of seven timed exercises moving from basic synthetic-ma
 - [Tes Training Round To Round Time Improvement](../claims/tes-training-round-to-round-time-improvement.md) [+M]
 - [Tes Biological Exercises Difficulty By Experience](../claims/tes-biological-exercises-difficulty-by-experience.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trainer demonstration** (demonstrates): [Demonstration](../elements/demonstration.md). Sees each exercise explained and demonstrated by a trainer before the start.
+2. **Supervised rounds** (guides): [Provide Feedback](../elements/provide-feedback.md). Performs hands-on rounds under supervision, receiving cues, practical tips and feedback during and after each round.
+3. **Synthetic-material exercises** (drills): [Part-task practice](../elements/part-task-practice.md). Repeats timed basic-skill tasks on synthetic materials, one essential skill at a time.
+4. **Biological-material exercises** (transfers): no wiki element named. Applies tissue manipulation, cutting, dissection and suturing to swine-stomach tasks that replicate intraoperative conditions.
+5. **Completion requirements** (assesses): [Assess performance](../elements/assess-performance.md). Meets each exercise's defined completion requirements assuring quality of execution.
+
 ## Related Designs
 - 
 

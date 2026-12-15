@@ -47,6 +47,17 @@ The training program prepared GPs to learn the indications for FLUS, execute the
 - [GPs perceived that FLUS changed tentative diagnosis and/or treatment and/or visitation plans in 32% of patients](../claims/gps-perceived-flus-management-impact-32-percent.md) [+M]
 - [FLUS was feasible in general practice (all but two scans completed, no unexpected events) but time-consuming (median 15 minutes)](../claims/flus-feasibility-general-practice-median-15-min.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing GP FLUS training as cognitive pre-learning (theoretical self-study with MCQ test), feedback-rich hands-on practice, a validated performance assessment (LUS-OSAUS), and supervised real-world scans in the GP's clinic
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical self-study** (study theory): no wiki element named. GPs self-study the theory to learn FLUS indications, the 14-zone protocol, and interpretation of findings.
+2. **Validated MCQ test** (assess mastery): [Assess performance](../elements/assess-performance.md). GPs take a validated multiple-choice test and must pass at a cut-off score of 20 of 0-30.
+3. **One-day hands-on course** (practice skills): [Practice](../elements/practice.md). GPs spend a day in hands-on training executing the 14-zone FLUS protocol.
+4. **LUS-OSAUS assessment** (assess skill): [Performance-Based Assessment](../elements/performance-based-assessment.md). GPs complete a practical LUS-OSAUS assessment under standardised conditions.
+5. **Supervised real-life scans** (supervised application): [Guided Practice](../elements/guided-practice.md). GPs perform five to ten FLUS scans in their own clinic supervised remotely by FLUS specialists.
+
 ## Related Designs
 
 - [Tailored three-month POCUS educational program for office-based GPs](tailored-three-month-gp-pocus-program.md)

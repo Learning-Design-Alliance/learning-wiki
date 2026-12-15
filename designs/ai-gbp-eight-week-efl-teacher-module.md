@@ -43,6 +43,15 @@ An eight-week professional development module, "AI-Integrated Genre-Based Pedago
 - [Aigbp Larger Overall Ai Literacy Gains Ancova](../claims/aigbp-larger-overall-ai-literacy-gains-ancova.md) [+M]
 - [Aigbp Subconstruct Mancova Critical Appraisal Largest](../claims/aigbp-subconstruct-mancova-critical-appraisal-largest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conceptual input** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive expert conceptual input through mini-lectures on generative AI and genre-based pedagogy.
+2. **Collaborative exploration** (practice): [Experimentation](../elements/experimentation.md). Experiment hands-on with generative AI collaboratively using Microsoft Copilot.
+3. **Peer feedback and reflection** (review): [Peer Review](../elements/peer-review.md). Discuss and reflect on their experimentation with peers.
+
+## Principles Applied
+- [Professional development should guide teachers on integrating digital content and tools, not just offer technical know-how](../principles/pd-integration-not-just-technical.md)
+
 ## Related Designs
 - 
 

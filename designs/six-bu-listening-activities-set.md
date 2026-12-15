@@ -45,6 +45,14 @@ The article describes a set of six classroom activities targeting different leve
 - [Bu Instruction Improves Listening Proficiency](../claims/bu-instruction-improves-listening-proficiency.md) [+M]
 - [Positive Learner Perceptions Bu Activities](../claims/positive-learner-perceptions-bu-activities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select source sentences** (prepare): no wiki element named. The teacher picks sentences from textbook audio or authentic video that contain difficult sound combinations.
+2. **Word-level listening tasks** (automate): [Part-task practice](../elements/part-task-practice.md). Learners count words and identify lexical differences in the selected audio to build phoneme recognition and segmentation.
+3. **Predict and chunk connected speech** (chunk): [Part-task practice](../elements/part-task-practice.md). Learners syntactically predict what comes next, hear connected speech highlighted, and complete fill-in-the-blank tasks.
+4. **Short transcription** (produce): no wiki element named. Learners write out short transcriptions of the audio as the most demanding bottom-up task.
+5. **Dictation testing** (assess): no wiki element named. Learners' bottom-up listening gains are measured through dictation scores over the semester.
+
 ## Related Designs
 - 
 

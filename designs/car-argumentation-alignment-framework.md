@@ -41,6 +41,13 @@ The CAR's theoretical grounding integrates key aspects of knowledge building in 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sense-making** (make sense): [Scientific Reasoning](../elements/scientific-reasoning.md). Use scientific evidence and general scientific concepts to make sense of the specific phenomena being studied (CAR 1-2).
+2. **Articulating** (articulate): no wiki element named. Articulate these understandings (CAR 2a).
+3. **Persuading** (persuade): [Justification & Argumentation](../elements/justification-argumentation.md). Persuade others of these explanations by using the ideas of science to explicitly connect the evidence to the knowledge claims (CAR 2b-4).
+4. **Extending** (extend): no wiki element named. Provide logical future studies that advance or confirm current research findings (CAR 5).
+
 ## Related Designs
 - 
 

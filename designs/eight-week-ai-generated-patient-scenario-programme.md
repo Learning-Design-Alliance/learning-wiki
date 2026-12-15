@@ -42,6 +42,11 @@ The article describes an eight-week educational intervention in which second-yea
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](../claims/scenario-simulation-improves-doctor-patient-communication.md) [+W]
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case evaluation** (analyse): [Case-Based Learning](../elements/case-based-learning.md). Analyse an AI-generated patient scenario in the assessment week of each two-week case.
+2. **Treatment planning** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Develop a treatment plan for the evaluated case in the treatment-application week.
+
 ## Related Designs
 
 - [AI-enabled personalized teaching model for cardiovascular surgery trainees (intelligent question bank + staged case-based teaching + AI standardized patients)](ai-enabled-personalized-teaching-model-cardiac-surgery.md)

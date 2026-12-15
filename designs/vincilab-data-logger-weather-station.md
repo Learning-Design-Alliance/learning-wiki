@@ -40,6 +40,13 @@ A weather-station version built with the Coach system for STEM education and a V
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sensor setup** (prepare): no wiki element named. Install pressure, temperature, and humidity sensors in a plastic bottle on a windowsill, keeping the pressure sensor indoors.
+2. **Long-term measurement** (collect): no wiki element named. Run the VinciLab data logger for 72 hours, recording data every minute.
+3. **Data transfer** (transfer): no wiki element named. Move the recorded data off the logger via USB flash drive after the measurement ends.
+4. **Processing and graphing** (analyze): [Data Analysis](../elements/data-analysis.md). Process the measured atmospheric data and graph it in Coach 7 or MS Excel.
+
 ## Related Designs
 - 
 

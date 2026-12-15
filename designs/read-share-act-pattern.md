@@ -44,6 +44,12 @@ RSA is a classroom technique integrating extensive reading into an existing read
 - [Rsa Positive Student Perceptions](../claims/rsa-positive-student-perceptions.md) [+M]
 - [Rsa Reading Habit Increase Perceptions](../claims/rsa-reading-habit-increase-perceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read** (independent reading): no wiki element named. Reads a self-selected graded reader outside class.
+2. **Share** (group sharing): [Peer Discussion](../elements/peer-discussion.md). Retells the story in three rounds of progressively larger groups with note-taking and journals.
+3. **Act** (story performance): [Act It Out](../elements/act-it-out.md). Acts the nominated story as a play.
+
 ## Related Designs
 - 
 

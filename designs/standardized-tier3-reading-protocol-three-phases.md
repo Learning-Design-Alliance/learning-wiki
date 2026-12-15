@@ -39,6 +39,12 @@ A research-based, step-by-step Tier 3 protocol delivered 50 min daily in groups 
 ### Claims
 - [Individualized Versus Standardized Reading Intervention No Difference](../claims/individualized-versus-standardized-reading-intervention-no-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phase I: Word Study and Fluency** (build fluency): [Drill & Practice](../elements/drill-practice.md). Emphasizes word study and fluency, decoding multisyllabic words with REWARDS and partner repeated reading.
+2. **Phase II: Vocabulary and Comprehension** (build comprehension): [Assigned Readings](../elements/assigned-readings.md). Focuses on vocabulary and comprehension work through REWARDS Plus Science texts.
+3. **Phase III: Expository Application** (transfer skills): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Applies the learned skills in expository texts at sentence, paragraph, and multiparagraph levels.
+
 ## Related Designs
 - 
 

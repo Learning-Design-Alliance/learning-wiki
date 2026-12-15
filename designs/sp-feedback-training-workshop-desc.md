@@ -40,6 +40,14 @@ A "one-day workshop was developed and delivered to all twelve individuals by thr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **DESC feedback training** (instruct): [Provide guidance](../elements/provide-guidance.md). Subject experts train participants to give constructive, non-evaluative, descriptive feedback using the DESC technique.
+2. **Therapeutic communication skills** (instruct): [Provide guidance](../elements/provide-guidance.md). Participants learn verbal and nonverbal therapeutic communication skills.
+3. **LCSAS role-plays** (practice): [Role-Playing](../elements/role-playing.md). Participants enact LCSAS role-plays drawn from the OSCE scenarios.
+4. **Inter-rater reliability practice** (calibrate): [Practice](../elements/practice.md). Participants practice rating performances consistently to build inter-rater reliability.
+5. **Follow-up role-play sessions** (reinforce): [Role-Playing](../elements/role-playing.md). Participants continue with individual role-play training after the workshop.
+
 ## Related Designs
 - 
 

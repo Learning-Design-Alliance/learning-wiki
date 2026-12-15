@@ -39,6 +39,12 @@ Because YouTube only permits "simple lecture recordings" without subdividing vid
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch lecture podcast** (deliver content): [Lectures](../elements/lectures.md). Watch the faculty's recorded lecture podcasts in the proprietary player.
+2. **Navigate by chapter** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Move through the recording via chapter subdivision instead of one undivided video.
+3. **Use supplementary materials** (enrich): no wiki element named. Consult the attached pdf files, scripts and learning objectives alongside the recording.
+
 ## Related Designs
 - 
 

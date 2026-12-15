@@ -46,6 +46,13 @@ The POESPBEE application ran 40 lesson hours over ten weeks. In the first five w
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the first part of each weeks 1–5 lesson runs POE cycles on environmental issues (with a prepared POE activity document per issue) to draw attention and build preliminary knowledge, and POE also supports the weeks 6–10 project sharing and discussion
 - [Project-Based Learning](../patterns/project-based-learning.md): the second part of weeks 1–5 lessons runs PBL stages from group formation through project preparation, with guided student groups investigating environmental problems and producing projects that are shared and discussed in class in weeks 6–10
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **POE engagement** (orient): [Prediction](../elements/prediction.md). Works through a POE cycle on an environmental issue to draw attention and build preliminary knowledge.
+2. **Group investigation** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Forms groups and works through PBL stages investigating environmental problems.
+3. **Project preparation** (produce): [Act](../elements/act.md). Prepares and produces the group's project out of school while the teacher guides and monitors.
+4. **Project sharing and discussion** (generalize): [Class Discussion](../elements/class-discussion.md). Shares the completed project and discusses and generalizes it in class with POE support.
+
 ## Related Designs
 - 
 

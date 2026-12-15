@@ -39,6 +39,12 @@ To secure a uniform basis for the examinations, the committee recommends ten tex
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select required texts** (choose texts): no wiki element named. The candidate picks two general and one special text (Elementary) or four general and two special (Advanced) from the committee's list of ten.
+2. **Study the chosen texts** (prepare): no wiki element named. The candidate reads the selected recommended books to prepare for the uniform state psychology examinations.
+3. **State examination** (certify): [Summative Assessment](../elements/summative-assessment.md). The candidate sits the state psychology examination, which is based specifically on the recommended books.
+
 ## Related Designs
 
 - [Twelve-topic grouping organizing the psychology course of study](twelve-topic-psychology-course-grouping.md)

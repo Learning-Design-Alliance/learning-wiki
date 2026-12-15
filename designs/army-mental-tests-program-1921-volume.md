@@ -41,6 +41,11 @@ The review describes the program of psychological examining in the United States
 - [Army mental tests demonstrated their value in selecting men for officers' training schools and other service lines requiring special ability](../claims/army-mental-tests-selection-value.md) [+W]
 - [School and college continuance rise steeply with Army Alpha level among World War recruits](../claims/school-continuance-rises-steeply-with-alpha-level.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mental examination** (measure ability): [Assess performance](../elements/assess-performance.md). Psychologists examine nearly two million army men with mental tests at large scale.
+2. **Selection and placement** (classify men): no wiki element named. Test results select men for officers' training schools and other service lines requiring special ability.
+
 ## Related Designs
 - 
 

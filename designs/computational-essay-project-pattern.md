@@ -39,6 +39,13 @@ The instructional pattern places an open-ended computational research project in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define a question** (framing): [Question Formulation](../elements/question-formulation.md). Individually or in pairs, students define their own open-ended research question for the project.
+2. **Computational investigation** (investigating): [Research](../elements/research.md). Students investigate their question using a computational simulation in the second half of the course.
+3. **Write computational essay** (documenting): [Multi-mode expression](../elements/multi-mode-expression.md). Students write up their investigation as a Jupyter notebook-based computational essay.
+4. **Mock research-group presentation** (communicating): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students present their work orally to peers in a mock research-group meeting and field audience questions.
+
 ## Related Designs
 
 - Computational Essay Genre

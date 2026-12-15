@@ -44,6 +44,16 @@ The in-class flipped classroom is a localized variant of the flipped classroom i
 - [Nursing students reported that the in-class flipped classroom fostered self-directed learning capacity alongside teamwork, clinical thinking, and humanistic care](../claims/developed-abilities-self-directed-teamwork-clinical-thinking.md) [+W]
 - [Nursing students experienced initial confusion followed by progressive exploration and problem-solving in the in-class flipped classroom](../claims/progressive-learning-experience-confusion-to-problem-solving.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-class self-directed learning** (Content exposure): [Independent Study](../elements/independent-study.md). Learners work through the self-directed learning activities that a traditional flipped model would place before class, but inside the classroom.
+2. **Guided problem-solving** (Exploration): [Guided Inquiry](../elements/guided-inquiry.md). Students move from initial confusion through progressive exploration of problems, with instructors guiding their self-directed problem-solving.
+3. **Skills practice** (Application): [Practice](../elements/practice.md). Learners apply what they explored in the pediatric nursing skills lab to build practical nursing skills and clinical competence.
+
+## Principles Applied
+- [Community of Inquiry](../principles/community-of-inquiry.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom model: pre-class preparation, in-class interaction, post-class consolidation](flipped-classroom-model-clinical-practice.md)

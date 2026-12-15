@@ -40,6 +40,18 @@ The article organises the architectural design studio around seven fundamental a
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): organizing the architecture studio's open-ended semester projects, rapid iterations, critiques, and constraint setting as an iterative design cycle of investigating, generating, building, and revising artifacts, structured by the Double Diamond's divergent-convergent phases
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discover** (diverge): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners take on open-ended semester projects and weigh heterogeneous issues.
+2. **Study precedents** (examine examples): no wiki element named. Learners study precedent designs, oscillating between global and detailed views.
+3. **Define** (converge): no wiki element named. Faculty guide the setting of constraints that frame the design problem.
+4. **Develop** (iterate): [Act](../elements/act.md). Learners produce and test design iterations using diverse media.
+5. **Critique** (feedback): [Peer Review](../elements/peer-review.md). Formal and informal critiques from self, peers, and professors run throughout the cycle.
+6. **Deliver** (converge): no wiki element named. The design process culminates in the delivery phase of the Double Diamond.
+
 ## Related Designs
 - 
 

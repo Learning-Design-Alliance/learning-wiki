@@ -44,6 +44,16 @@ The SL program enabled PETE students to achieve curricular contents "while facil
 ### Claims
 - [Sl Global Ep Improvement](../claims/sl-global-ep-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete experience** (Experience): [Practice](../elements/practice.md). Teach inclusive motor game sessions to children with SEN in groups of 2–3 PETE students, accomplishing 20 h of direct contact.
+2. **Reflective observation** (Reflect): no wiki element named. Reflect on the inclusive sessions they taught and the children's responses.
+3. **Abstract conceptualisation** (Conceptualise): no wiki element named. Connect their session experience to curricular knowledge of inclusive physical education.
+4. **Active experimentation** (Experiment): [Act](../elements/act.md). Design and try out new inclusive motor game sessions, adapting practices to functional diversity.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

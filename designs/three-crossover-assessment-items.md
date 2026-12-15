@@ -40,6 +40,12 @@ Three assessment items operationalize the crossover framework: a qualitative jud
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Qualitative judgment item** (Judge conceptually): no wiki element named. Asks students to judge whether mechanical energy increases, decreases, or stays the same during an explosion, embedded in quantitative parts.
+2. **Isomorphic calculation items** (Solve quantitatively): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Has students carry out isomorphic calculations about a block on a ramp held by string, pulley-block, or static friction.
+3. **Cued symbolic evaluation item** (Evaluate symbolically): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Asks students to debunk a proposed angular-speed expression without calculating.
+
 ## Related Designs
 - 
 

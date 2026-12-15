@@ -40,6 +40,15 @@ The article's central design recommendation is that neuromodulation of targets b
 - [Left Pmd Tdcs Sleep Related Offline Gain](../claims/left-pmd-tdcs-sleep-related-offline-gain.md) [+M]
 - [Anodal Tdcs Pmd Improves Online Motor Acquisition](../claims/anodal-tdcs-pmd-improves-online-motor-acquisition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stimulated repetitive practice** (acquire): [Drill & Practice](../elements/drill-practice.md). Practice multiple novel motor sequences repetitively for a 20-min period while anodal tDCS is applied at left PMd.
+2. **Overnight sleep** (consolidate): no wiki element named. Sleep overnight so the simultaneously practiced skill memories consolidate offline.
+3. **Offline gain** (retain): no wiki element named. Show an overnight offline gain in the practiced skills matching interleaved practice.
+
+## Principles Applied
+- [Memory Consolidation](../principles/memory-consolidation.md)
+
 ## Related Designs
 - 
 

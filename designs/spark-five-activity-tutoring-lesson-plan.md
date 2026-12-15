@@ -46,6 +46,15 @@ Each SPARK tutoring session follows a standardized lesson plan template of five 
 ## Patterns Used
 - [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): running its recurring one-to-one 30-minute sessions as the same fixed routine — familiar warm-up, targeted Word Play instruction, tutor-supported reading practice, independent writing — with Running Records and PALS data setting each student's next targets
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiar activity** (warm-up review): [Drill & Practice](../elements/drill-practice.md). Reviews a recently learned skill.
+2. **Word Play** (targeted instruction): [Direct instruction](../elements/direct-instruction.md). Provides targeted, differentiated instruction on foundational reading skills through Word Sorts and Making Words.
+3. **Leveled reading** (supported reading): [Guided Practice](../elements/guided-practice.md). Reads tutor-assisted leveled books at the instructional level with book walks.
+4. **Running Records** (progress tracking): [Formative Assessment](../elements/formative-assessment.md). Tracks the student's progress every second or third lesson, independent of tutor assistance.
+5. **Writing** (encoding practice): [Practice](../elements/practice.md). Encodes words using Elkonin boxes.
+6. **Tutor read-aloud** (fluency modeling): [Modeling](../elements/modeling.md). Hears the tutor read aloud fluently and with expression.
+
 ## Related Designs
 
 - [Fusion Reading Daily Lesson Format: five rotating activities within each class session](fusion-daily-lesson-format-pattern.md)

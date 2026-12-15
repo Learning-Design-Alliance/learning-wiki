@@ -42,6 +42,19 @@ In the last six weeks of the course, students selected a physical system, develo
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): running the six-week final project as an open-ended computational modeling project where students choose their own physical system and are supported through proposal and status-report advising plus instructor meetings, adapted to culminate in a rubric-scored report rather than a public defense
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a system** (frame): no wiki element named. Selects a physical system to model, mostly in groups of no more than three.
+2. **Project description** (propose): [Submission](../elements/submission.md). Submits a project description of the chosen system for instructor feedback.
+3. **Status report** (checkpoint): [Formative Assessment](../elements/formative-assessment.md). Reports project progress and receives instructor feedback on it.
+4. **Instructor meetings** (support): [Provide guidance](../elements/provide-guidance.md). Meets with the instructor when the group is struggling.
+5. **Develop the model** (build): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Develops a computational model of the chosen physical system and writes working code.
+6. **Write the report** (communicate): [Argument Construction](../elements/argument-construction.md). Writes a report reflecting on outcomes and communicating findings.
+7. **Rubric-scored submission** (assess): [Summative Assessment](../elements/summative-assessment.md). Submits report and code that are scored 0-4 on the seven rubric dimensions.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [A set of seven game-like p5.js programming activities for introductory mechanics, released on the PICUP site, with a p5.js-based learning management system](game-centered-p5js-mechanics-exercise-set.md)

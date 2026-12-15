@@ -41,6 +41,12 @@ The article's training sessions follow a recurring design pattern: "All training
 ### Claims
 - [Omnibus Multivariate Change Both Groups](../claims/omnibus-multivariate-change-both-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modified small-sided games** (practice): [Practice](../elements/practice.md). Plays four 15-minute modified games with reduced player numbers and pitch size.
+2. **Graded opposition** (adjust support): no wiki element named. Faces numerical superiority first and equality second, giving more or less decision time.
+3. **Exaggerated rules and rewards** (emphasise objective): no wiki element named. Earns extra rewards for the session's target behaviour, such as passes made while running.
+
 ## Related Designs
 - 
 

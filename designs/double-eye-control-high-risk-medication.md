@@ -41,6 +41,12 @@ The article notes that "establishing a clear policy and standard guidelines for 
 ### Claims
 - [Decp Simulation Reduced Overall Medication Error Rate](../claims/decp-simulation-reduced-overall-medication-error-rate.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guideline-guided administration** (perform): [Procedural Information](../elements/procedural-information.md). The nurse administers high-risk medication with a standard guideline resource at hand for checking.
+2. **Double-eye check** (verify): [Peer Review](../elements/peer-review.md). A second nurse, or a web-based system when staffing is short, double-checks the medication.
+3. **Error interception** (correct): no wiki element named. The double check catches calculation and administration errors before they reach the patient.
+
 ## Related Designs
 - 
 

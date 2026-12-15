@@ -42,6 +42,14 @@ A 20-hour online course on adult basic life support developed on the University 
 - [Online Bls Course Increased Theoretical Test Scores](../claims/online-bls-course-increased-theoretical-test-scores.md) [+M]
 - [Simulated Bls Practical Score After Online Course](../claims/simulated-bls-practical-score-after-online-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (diagnose): [Assess performance](../elements/assess-performance.md). Learners complete a pre-test before the course content.
+2. **Virtual classroom** (instruct): [Provide guidance](../elements/provide-guidance.md). Learners attend virtual classes with interactive exercises, videos, and an infographic, supported by tutor-nurses.
+3. **Post-test** (verify): [Summative Assessment](../elements/summative-assessment.md). Learners complete a post-test on the theoretical content.
+4. **Simulation** (apply): [Simulation](../elements/simulation.md). Learners perform basic life support maneuvers in a simulation.
+5. **Course evaluation** (evaluate): no wiki element named. Learners complete the course evaluation.
+
 ## Related Designs
 - 
 

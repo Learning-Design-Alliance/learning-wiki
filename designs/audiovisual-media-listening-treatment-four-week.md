@@ -46,6 +46,12 @@ The treatment consisted of daily listening activities using online audiovisual m
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each daily listening lesson as pre-listening preparation, the audiovisual excerpt as shared aural input, and post-listening response tasks
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-listening preparation** (prepare): no wiki element named. Readies learners before each daily listening lesson so they can process the excerpt's aural input.
+2. **Audiovisual excerpt listening** (input): [Multimedia Instruction](../elements/multimedia-instruction.md). Presents an online audiovisual media excerpt as shared aural input for about 10 minutes of daily listening.
+3. **Post-listening response tasks** (respond): no wiki element named. Has learners complete response tasks after the excerpt to process its aural input.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,11 @@ A 7-week adapted basketball program for girls with overweight/obesity: two 50-mi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarization** (prepare): no wiki element named. Participants get familiarized with the material and protocol before the sessions begin.
+2. **Adapted sessions** (play): [Physical Education](../elements/physical-education.md). Play two 50-min weekly teaching-learning sessions of basketball under rules modified to favor attack and recovery.
+
 ## Related Designs
 - 
 

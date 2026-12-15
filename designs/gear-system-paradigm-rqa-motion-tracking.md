@@ -40,6 +40,12 @@ An experimental paradigm in which participants predict the turning direction of 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gear prediction** (predict): [Prediction](../elements/prediction.md). Views a static gear-system image and commits to the target gear's turning direction.
+2. **Think-aloud tracing** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Solves the gear problem aloud while finger motion is tracked so strategies can be coded.
+3. **Outcome reveal** (feedback): no wiki element named. After responding, sees only the target gear move, never the interlocking gears.
+
 ## Related Designs
 - 
 

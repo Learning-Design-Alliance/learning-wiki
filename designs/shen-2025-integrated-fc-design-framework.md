@@ -47,6 +47,17 @@ The article proposes a conceptual framework of FC design with three main aspects
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): running an SRL cycle of Proactive Planning, Performance Monitoring, and Learning Reflection in parallel with the flipped classroom's pre-class, in-class, and after-class stages to develop students' self-regulation skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Metacognitive orientation** (Orients): [Metacognition](../elements/metacognition.md). Develops learners' metacognitive knowledge about FC tasks, strategies, and themselves as learners.
+2. **Pre-class: plan and study online** (Prepares): [Flipped Classroom](../elements/flipped-classroom.md). Learners proactively plan and study initial content in the online pre-class stage.
+3. **In-class: apply and monitor** (Applies): [In-Class Activities](../elements/in-class-activities.md). Learners apply knowledge in active in-class activities while performance monitoring keeps learning self-regulated.
+4. **After-class: learning reflection** (Reflects): no wiki element named. Learners consolidate through after-class activities and learning reflection on their performance.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [A design model for flipped learning in higher education that integrates online and face-to-face sessions](flipped-learning-design-model-higher-education.md)

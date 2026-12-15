@@ -41,6 +41,12 @@ The article organizes instruction around two ideas that normally appear after 2D
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame choice** (simplify): no wiki element named. Learners choose a reference frame that simplifies the solution.
+2. **Conserved quantities** (equip): no wiki element named. Learners use conserved quantities as a powerful problem-solving tool.
+3. **Chase-problem playground** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Learners apply both ideas to chase problems without calculus, before energy and momentum conservation are formally introduced.
+
 ## Related Designs
 - 
 

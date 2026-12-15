@@ -43,6 +43,13 @@ A standardized simulation protocol in which subjects performed direct and video-
 ### Claims
 - [Side Of Bed Monitor Faster Hypoxia Recognition](../claims/side-of-bed-monitor-faster-hypoxia-recognition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardized setup** (prepare): no wiki element named. Randomizes the monitor position (head, left, right) and tapes cart wheels so the simulation setup is identical across sites.
+2. **Simulated intubation attempts** (perform): [Simulation](../elements/simulation.md). Performs direct and video-assisted laryngoscopy once each on the difficult airway trainer.
+3. **Desaturation recognition** (recognize): [Simulation](../elements/simulation.md). Detects the SpO2 fall that begins 10 seconds into the attempt, with the pitch tone muted.
+4. **Blinded measurement review** (assess): [Assess performance](../elements/assess-performance.md). Has each attempt captured audiovisually for blinded measurement review.
+
 ## Related Designs
 - 
 

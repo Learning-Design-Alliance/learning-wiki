@@ -39,6 +39,15 @@ The article's theory teaching centres on a single graphics-area example that gro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Public-radius Circle** (motivate encapsulation): no wiki element named. Start with a Circle class whose public radius motivates making radius private and adding setRadius(), introducing encapsulation.
+2. **Constructor derivation** (derive concept): no wiki element named. Let the inconvenience of setting radius after each definition derive the construction method.
+3. **Object counting** (introduce statics): no wiki element named. Introduce static variables by counting objects in the growing example.
+4. **Cylinder inheritance** (introduce inheritance): no wiki element named. Introduce inheritance through the Cylinder class, whose bottom surface is a circle.
+5. **Abstract Graphics superclass** (introduce polymorphism): no wiki element named. Introduce polymorphism with triangles and rectangles sharing a unified getArea() under an abstract Graphics superclass.
+6. **GUI area assignment** (apply concepts): [Application of Knowledge](../elements/application-of-knowledge.md). Ground a GUI assignment calculating all figures' areas in the same example.
+
 ## Related Designs
 - 
 

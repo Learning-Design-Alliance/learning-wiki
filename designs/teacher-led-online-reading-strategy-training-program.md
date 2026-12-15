@@ -39,6 +39,11 @@ A training program implemented and tested as part of a digital literacy course, 
 ### Claims
 - [Analytical Strategy Training Improves Online Reading Performance](../claims/analytical-strategy-training-improves-online-reading-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Strategy training** (instruct): [Direct instruction](../elements/direct-instruction.md). Instructors deliver online reading strategy training within the digital literacy course.
+2. **Skill assessment** (assess): [Assess performance](../elements/assess-performance.md). Students complete search and evaluation tasks that measure the target online reading skills.
+
 ## Related Designs
 
 - [Analytical approach to strategy training: detailed step-by-step strategy presentation combined with integration of strategies across modules and practice tasks](analytical-approach-strategy-training.md)

@@ -43,6 +43,15 @@ A WebQuest site designed and developed by the researchers using Google Sites at 
 ## Patterns Used
 - [WebQuest](../patterns/webquest.md): the site's sequence runs the WebQuest phases as its six pages (Introduction, Task, Process, Resources, Evaluation, Conclusion), guiding 4th-grade cooperative groups through scaffolded inquiry with teacher-curated web resources to enhance spiritual intelligence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): [Hypertext Navigation](../elements/hypertext-navigation.md). Learners enter the site and get oriented to the quest through its WebQuest pages.
+2. **Task** (Set the goal): no wiki element named. Learners read what their cooperative group must accomplish for the session.
+3. **Process** (Guide group work): [Team-Based Inquiry](../elements/team-based-inquiry.md). Cooperative groups work through the session steps using worksheets.
+4. **Resources** (Investigate sources): [Guided Inquiry](../elements/guided-inquiry.md). Groups explore the teacher-curated web resources to pursue the task.
+5. **Evaluation** (Assess and feedback): no wiki element named. Learners' work is evaluated with teacher support across lab and online settings.
+6. **Conclusion** (Consolidate): no wiki element named. Learners wrap up the quest on the site's closing page.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ The laboratory followed a fixed session structure of about one hour. It opened w
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): The session elicits students' explicit expectations about the wave–particle phenomena in the introductory Quizziz game, has them observe those phenomena during the 40-minute experiments, and closes with a recap that discusses the recorded expectations in light of the observed results, reconciling predictions with observations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expectation-probing game** (probes expectations): [Prediction](../elements/prediction.md). Opens with a ten-minute Quizziz game that qualitatively measures students' expectations about the phenomena, with no evaluation intent.
+2. **Experiments** (observe phenomena): [Experimentation](../elements/experimentation.md). Runs forty minutes of experimental activities on the wave and particle phenomena.
+3. **Closing recap** (reconciles predictions): [Class Discussion](../elements/class-discussion.md). Recaps the physics dealt and discusses the introductory game's results in light of the phenomena observed.
+
 ## Related Designs
 - Online Wave Particle Duality Lab High School
 

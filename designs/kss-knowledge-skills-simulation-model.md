@@ -43,6 +43,12 @@ The KSS model is a three-component emergency training framework for pediatric cl
 - [Kss Training Improves Bls Als Scores](../claims/kss-training-improves-bls-als-scores.md) [+M]
 - [Kss Training Improves Team Communication Scores](../claims/kss-training-improves-team-communication-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preliminary knowledge training** (build knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Trainees establish theoretical schemata through preliminary knowledge training in basic and advanced life support before any practice.
+2. **Centralized scenario simulation** (simulate scenarios): [Simulation](../elements/simulation.md). Trainees take part in long-term centralized scenario simulation in a practice-while-watching format.
+3. **Face-to-face skill practice** (consolidate skills): [Guided Practice](../elements/guided-practice.md). Trainees consolidate the effect through face-to-face skill practice supported by one-on-one departmental guidance.
+
 ## Related Designs
 - 
 

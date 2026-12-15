@@ -44,6 +44,12 @@ A weekly first-hour laboratory exercise adapted from a metacognition study, in w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group problem solving** (solve collaboratively): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Lab groups of two or three students work collaboratively on a context-rich problem tailored to the week's lab experiment, with instructor and Learning Assistant support.
+2. **Instructor solution sketch** (demonstrate): [Demonstration](../elements/demonstration.md). Afterwards the instructor sketches the solution to the problem for the groups.
+3. **Rubric reflection** (reflect): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Students write reflections in a rubric, focusing on aspects of the solution upon which they struggled.
+
 ## Related Designs
 
 - [Weekly pre-laboratory cooperative group problem-solving exercise with metacognitive self-monitoring rubric](prelab-group-problem-solving-metacognitive-rubric-exercise.md)

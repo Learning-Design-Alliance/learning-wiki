@@ -40,6 +40,11 @@ Figure 11 of the article plots binding energy divided by the number of nucleons 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interpret the binding-energy graph** (interpret): [Data Analysis](../elements/data-analysis.md). Students read and interpret the plot of binding energy per nucleon across various nuclides.
+2. **Discuss the physics in the curve** (discuss): [Class Discussion](../elements/class-discussion.md). The class discusses saturation of the nuclear force, the 4He maximum, exceptionally stable nuclides, and the iron-56 inflection.
+
 ## Related Designs
 - 
 

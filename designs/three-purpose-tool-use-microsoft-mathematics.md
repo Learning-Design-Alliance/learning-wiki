@@ -40,6 +40,13 @@ The article organizes its lecture activities around three main purposes of using
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Drill and practice** (practice): [Drill & Practice](../elements/drill-practice.md). Learners work through problem solving and calculation tasks with Microsoft Mathematics.
+2. **Multiple approaches** (explore): no wiki element named. Learners try graphical, numerical, or algebraic approaches to Calculus tasks.
+3. **Parameter variation** (visualize): no wiki element named. Learners change parameters of Calculus functions and observe the resulting graphical changes.
+4. **Answer validation** (confirm): [Provide Feedback](../elements/provide-feedback.md). Learners validate their answers in problem solving tasks with direct feedback from the tool.
+
 ## Related Designs
 
 - [Six pedagogical purposes structure technology use during Calculus lectures](six-purposes-tool-use-calculus-lectures.md)

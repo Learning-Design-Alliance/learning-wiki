@@ -42,6 +42,12 @@ A design characteristic of the camp is a suite of drama- and interaction-based t
 ### Claims
 - [Camp Time Group Interaction Life Skills Wellbeing](../claims/camp-time-group-interaction-life-skills-wellbeing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role-playing** (enact): [Role-Playing](../elements/role-playing.md). Learners adopt roles and act through scenarios to build problem-solving and communication.
+2. **Conscience alley and thought tracking** (reflect): no wiki element named. Drama techniques voice characters' inner thoughts to improve emotional regulation, perspective-taking, and self-awareness.
+3. **Organizing meetings with role cards** (coordinate): no wiki element named. Learners run meetings using role cards to practice leadership and team coordination.
+
 ## Related Designs
 - 
 

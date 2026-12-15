@@ -46,6 +46,12 @@ The teachable ChatGPT agent is a prompt-based configuration of gpt-4 that role-p
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): structuring the AI interaction as a teachable-agent tutoring exchange: the agent role-plays a help-seeking tutee following Gall's five-stage model, the human learner does the teaching and reasoning, and an automatic judge evaluates the agent's unaided generated code
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch instruction** (build background): [Demonstration](../elements/demonstration.md). Watch instructional videos covering the backtracking algorithm and the eight queens puzzle before teaching.
+2. **Teach the agent** (teach): [Peer Teaching](../elements/peer-teaching.md). Take an explicit teaching role, guiding the help-seeking ChatGPT tutee only in natural language.
+3. **Judge the code** (assess): [Assess performance](../elements/assess-performance.md). Have the online judging platform automatically evaluate whether the agent's generated code solves the puzzle.
+
 ## Related Designs
 - 
 

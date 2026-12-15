@@ -41,6 +41,14 @@ The article uses Polya's framework, in which problem-solving is "the process use
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): organizing the lesson plans as a sequence of Polya's four heuristic stages — understand the problem, devise a plan, carry out the plan, look back — applied to problems to build secondary students' problem-solving skill
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exposition** (prepare): [Direct instruction](../elements/direct-instruction.md). Teach the facts, rules, formulas and procedures students need before applying the heuristics.
+2. **Understand the problem** (analyze): no wiki element named. Students take in the problem and work out what it asks before planning.
+3. **Devise a plan** (plan): [Solution Development](../elements/solution-development.md). Students propose a route to the solution as the second heuristic step.
+4. **Carry out the plan** (execute): [Problem Solving](../elements/problem-solving.md). Students apply the planned heuristic steps to solve the problem.
+5. **Look back** (reflect): no wiki element named. Students review the solution and their method as the final heuristic step.
+
 ## Related Designs
 - 
 

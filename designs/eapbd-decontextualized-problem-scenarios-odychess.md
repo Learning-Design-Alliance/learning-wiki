@@ -41,6 +41,17 @@ EAPBDs are "situaciones de aprendizaje dise˜nadas en forma de problemas o desaf
 ### Claims
 - [Odychess Greater Chess Knowledge Gains Than Traditional](../claims/odychess-greater-chess-knowledge-gains-than-traditional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Decontextualized problem** (present): [Problem Scenario](../elements/problem-scenario.md). Learners meet a chess problem or challenge built around a specific pattern, deliberately stripped from a full conventional game.
+2. **Pattern-focused solving** (practice): [Practice](../elements/practice.md). Learners work the problem so that acquiring the target tactical or strategic pattern happens inside a meaningful problem context.
+3. **Dialectic with adaptation** (dialogue): no wiki element named. Learners discuss positions through dialectical dialogue while the difficulty of the problems is adapted to them.
+4. **Analyze the essence** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). The variety of decontextualized problems pushes learners to dig out what a position is really about.
+5. **Transfer to new contexts** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Learners carry the principles they have learned over to novel positions beyond the scenarios they practiced.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

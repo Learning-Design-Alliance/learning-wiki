@@ -40,6 +40,11 @@ A 1964 proposal to measure the muon mass from spark-chamber decay tracks was nev
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Capture spark tracks** (acquire data): [Experimentation](../elements/experimentation.md). Run the spark-chamber muon decay experiment with CCD-based image acquisition replacing photographic film.
+2. **Extract the muon mass** (analyze data): [Data Analysis](../elements/data-analysis.md). Use the software simulation to extract the muon mass from the first-hand track data.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ Aspen is a custom AI chatbot built as a prompt-engineered pedagogical agent on a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Peer mentoring** (engage): no wiki element named. Students on middle school agricultural research teams work with Aspen as a peer mentor in the web chat interface.
+2. **Guided support** (guide): [Provide guidance](../elements/provide-guidance.md). Aspen answers the team with questions, hints, feedback, and explanations rather than unrestricted answers.
+3. **Inquiry revision** (revise): no wiki element named. Students revise their research questions and hypotheses against the inquiry criteria.
+
 ## Related Designs
 
 - [Jordan Chatbot: a unit-specific GPT-4o pedagogical support agent grounded in constructivist and socio-cultural learning theory](jordan-chatbot-unit-specific-gpt4o-agent.md)

@@ -42,6 +42,16 @@ A three-module, self-study e-learning course (45 minutes per module) preparing f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study theory** (present): no wiki element named. Work through the module's theoretical content on physician-patient communication.
+2. **Take quizzes** (check): [Practice Testing](../elements/practice-testing.md). Answer quizzes on the theoretical content within each module.
+3. **Watch simulated interactions** (model): [Demonstration](../elements/demonstration.md). Observe videos of simulated physician-patient interactions to see communication skills in action.
+4. **Write guided reflections** (reflect): [Individual Reflection](../elements/individual-reflection.md). Respond to three guided reflection prompts covering awareness, understanding, and transfer, writing at least 500 characters to proceed.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

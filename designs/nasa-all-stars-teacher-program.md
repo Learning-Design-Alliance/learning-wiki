@@ -41,6 +41,12 @@ A 2–3 week summer program in which CPS teachers and some of their students wer
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction & training** (introduce, train): no wiki element named. Introduce CPS teachers and students to the multiwavelength lessons and train them in astronomy at various wavelengths.
+2. **Supervised research** (investigate): [Research](../elements/research.md). Conduct astronomy research under supervision.
+3. **Project presentations** (present): no wiki element named. Present their research projects at the end of the program.
+
 ## Related Designs
 - Multiwavelength Astronomy Website Cps
 

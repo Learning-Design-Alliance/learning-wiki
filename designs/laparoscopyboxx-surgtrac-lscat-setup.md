@@ -41,6 +41,13 @@ The study's training and measurement setup combined three components: the low-bu
 
 - [Novices' visual attention did not differ between pediatric and adult box trainers](../claims/no-visual-attention-difference-pediatric-adult-trainers.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the home trainer** (prepare): no wiki element named. Position a tablet or smartphone camera through the box opening as the laparoscopic screen, with instruments and a suturing pad on the exercise board.
+2. **Practice suturing** (practice): [Practice](../elements/practice.md). Train laparoscopic suturing at home using the needle holder, grasper and scissors on the suturing pad.
+3. **Track performance** (measure): [Assess performance](../elements/assess-performance.md). SurgTrac tracks the red and blue instrument markers and records time, distance, speed, acceleration, smoothness and handedness during the task.
+4. **Self-assess with LS-CAT** (self-assess): [Self-Assessment](../elements/self-assessment.md). Rate the four sub-tasks on the LS-CAT one-to-four scale, where a low total score indicates better performance.
+
 ## Related Designs
 
 - [Progressive five-stage laparoscopic training model moving from knowledge acquisition through box trainer, VR simulation, and ex vivo organ practice to animal-based surgery](progressive-five-stage-laparoscopic-training-model.md)

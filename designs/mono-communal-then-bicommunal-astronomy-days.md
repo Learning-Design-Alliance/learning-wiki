@@ -42,6 +42,11 @@ The project's core enactment pattern separates the design into two phases: mono-
 
 - [Bi-communal astronomy activity days were followed by participant-reported feelings of improved mutual understanding and empathy](../claims/columba-hypatia-reported-empathy-after-bicommunal-days.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mono-communal school visits** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Trainers visit Greek-Cypriot and Turkish-Cypriot schools separately to introduce basic astronomical concepts.
+2. **Bi-communal activity days** (contact): [Peer Interaction](../elements/peer-interaction.md). Children from both communities meet in the buffer zone and do astronomy activities together.
+
 ## Related Designs
 
 - [Columba Hypatia Astronomy For Peace Project](columba-hypatia-astronomy-for-peace-project.md)

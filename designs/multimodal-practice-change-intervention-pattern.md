@@ -41,6 +41,16 @@ The intervention employed "a range of behavioural change techniques as defined b
 ### Claims
 - [Cfh Practitioners Improved Competence Comfort Confidence Adversity](../claims/cfh-practitioners-improved-competence-comfort-confidence-adversity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **One-day training** (Instruct): no wiki element named. Attend an initial training session introducing behavioural change techniques for asking about adversity.
+2. **Technique rehearsal** (Practice): [Role-Playing](../elements/role-playing.md). Rehearse the mapped techniques through role play, homework tasks, goal setting and goal review.
+3. **Ongoing coaching** (Support): [Coaching](../elements/coaching.md). Receive regular coaching and support from peers in a lunchtime learning collaborative.
+4. **Practice prompts** (Prompt): no wiki element named. Use co-designed posters and postcards as prompts when asking about adversity in clinical practice.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

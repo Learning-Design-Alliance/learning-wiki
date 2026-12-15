@@ -43,6 +43,13 @@ The article draws on Guichard's self-construction theory, which "sees individual
 - [Career Self Construction Intervention Managed Transitions](../claims/career-self-construction-intervention-managed-transitions.md) [+M]
 - [Career Adaptability Construct Gains Uneven](../claims/career-adaptability-construct-gains-uneven.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Life-story narration** (narrate): [Open-Ended Discussion](../elements/open-ended-discussion.md). Learners narrate their life stories in group dialogue with supportive audiences under non-judgmental facilitation.
+2. **Self-construction** (author identity): no wiki element named. Participants actively construct themselves through storytelling in social interaction, becoming authors of their life trajectories.
+3. **Career adaptability building** (develop adaptability): no wiki element named. The eight-lesson group intervention builds concern, control, curiosity and confidence.
+4. **Transition management** (manage transitions): no wiki element named. Learners draw on their constructed career self to handle career-related transitions.
+
 ## Related Designs
 - 
 

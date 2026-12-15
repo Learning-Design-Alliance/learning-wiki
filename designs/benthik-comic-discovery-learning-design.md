@@ -42,6 +42,12 @@ A lesson-level design pattern in which a familiar traditional game supplies the 
 - [Kofie Gebol Improves Vector Representation](../claims/kofie-gebol-improves-vector-representation.md) [+M]
 - [Kofie Gebol Improves Critical Thinking](../claims/kofie-gebol-improves-critical-thinking.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Game storyline context** (context): [Problem Scenario](../elements/problem-scenario.md). Learners enter a comic storyline where a familiar traditional game supplies the context and pictured problems for the physics.
+2. **Comic vector depictions** (depict): [Visual Imagery](../elements/visual-imagery.md). Learners read comic images and dialogues in which parabolic-motion vector material is clearly depicted.
+3. **Trajectory analysis** (discover): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Following discovery learning, learners analyse game-stage trajectory pictures for maximum height, range, angles and velocities.
+
 ## Related Designs
 - 
 

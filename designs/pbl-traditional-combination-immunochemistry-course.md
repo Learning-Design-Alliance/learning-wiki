@@ -46,6 +46,16 @@ A course-level instructional design for Immunochemistry in which problem-based l
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): interleaving expository lectures that retain the theoretical backbone with small-group analysis of teacher-designed Immunochemistry cases, so direct teaching precedes and supports application instead of being replaced by problem-solving
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expository lecture** (builds foundation): [Direct instruction](../elements/direct-instruction.md). Delivers the theoretical backbone of Immunochemistry through traditional lecturing that precedes and supports application.
+2. **Group case analysis** (applies theory): no wiki element named. Analyse teacher-designed cases related to the chapter contents in small groups during PBL sessions.
+3. **Self-directed learning** (consolidates knowledge): no wiki element named. Combine self-directed learning with classroom teaching so theoretical knowledge is digested while completing the case analyses.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - Problem Based Learning
 

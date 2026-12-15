@@ -43,6 +43,16 @@ TMTD is one of the team and cooperative teaching methods, resting on two hypothe
 ## Patterns Used
 - [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): delivering self-care education by running its expert-then-jigsaw-teach cycle: each patient becomes expert on one part of the self-care theme, refines it in a same-content expert group, then teaches it to peers in their original team
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team setup & content assignment** (prepare): [Assigned Readings](../elements/assigned-readings.md). Divides patients into small teams and gives each member an equal part of the self-care content to study before the session.
+2. **Expert group discussion** (refine): [Expert Groups](../elements/expert-groups.md). Sends members with identical content to expert groups to discuss and consolidate their shared segment.
+3. **Teach back to original team** (teach): [Peer Teaching](../elements/peer-teaching.md). Returns each member to their original team to teach their topic to teammates.
+4. **Researcher summary & Q&A** (consolidate): [Small-Group Instruction](../elements/small-group-instruction.md). Has a researcher summarize the content and answer the teams' questions.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

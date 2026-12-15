@@ -44,6 +44,15 @@ A multidisciplinary home programme adapted from a hospital outpatient programme 
 - [Online Home Pulm Rehab Acceptable Copd](../claims/online-home-pulm-rehab-acceptable-copd.md) [+M]
 - [High Usability Tv Based Rehab Technology](../claims/high-usability-tv-based-rehab-technology.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Technical onboarding** (onboard): [Procedural Information](../elements/procedural-information.md). Patients get set up on the TV-based videoconferencing system with a technical training session and user manual.
+2. **Preparatory videos** (model): [Demonstration](../elements/demonstration.md). Patients watch preparatory videos before taking part in the programme's sessions.
+3. **Weekly group education** (teach): no wiki element named. Patients join weekly 60-minute group education sessions on self-managing their COPD.
+4. **Weekly group exercise** (practice): [Guided Practice](../elements/guided-practice.md). Patients exercise in a physiotherapist-led weekly group, following along with the exercise video.
+5. **Daily health diary** (monitor): [Self-Assessment](../elements/self-assessment.md). Patients answer daily health-diary questions and enter SpO2 and step counts shown with a traffic-light colour code.
+6. **Individual consultations** (support): [Provide guidance](../elements/provide-guidance.md). Patients receive individual consultations from the specialist, nurse, physiotherapist, nutritionist and social worker.
+
 ## Related Designs
 - 
 

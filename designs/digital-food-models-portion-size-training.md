@@ -48,6 +48,14 @@ The article proposes a pedagogical framework in which standardized 2-D food imag
 - [3D Models Aid Unequal Performers Vegetables Condiments](../claims/3d-models-aid-unequal-performers-vegetables-condiments.md) [+M]
 - [Student Receptiveness Digital Food Models](../claims/student-receptiveness-digital-food-models.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Digital food models** (access models): [Digital Tools](../elements/digital-tools.md). Students view standardized 2-D food images and interactive, zoomable 3-D food models embedded in the online platform.
+2. **Tool-operation training** (scaffold operation): [Provide guidance](../elements/provide-guidance.md). Students are trained to operate the 3-D zoom/rotate functions so portion distortion is prevented.
+3. **Repeated estimation practice** (practice): [Drill & Practice](../elements/drill-practice.md). Students repeatedly estimate food portion sizes using the 2-D and 3-D models inside the formal dietetic practicum.
+4. **Accuracy check** (assess): [Assess performance](../elements/assess-performance.md). Students' portion size quantification accuracy is measured after the repeated training.
+5. **Tailored support** (remediate): no wiki element named. Students who struggle across formats receive a tailored training program to master digital food viewing skills.
+
 ## Related Designs
 - 
 

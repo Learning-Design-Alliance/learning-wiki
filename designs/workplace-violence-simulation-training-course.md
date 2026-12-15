@@ -42,6 +42,14 @@ A 3-h course for nursing staff combining classroom explanation, a simulation vid
 - [Simulation Training Improves Workplace Violence Perception](../claims/simulation-training-improves-workplace-violence-perception.md) [+M]
 - [Simulation Training Increases Confidence Coping Aggression](../claims/simulation-training-increases-confidence-coping-aggression.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom explanation** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Teaches the concepts of workplace violence prevention in the classroom before any practice.
+2. **Violence simulation video** (illustrate): [Case Study](../elements/case-study.md). Presents a teaching video of real verbal and physical violence situations as cases to study.
+3. **Skills demonstration** (model): [Demonstration](../elements/demonstration.md). Shows communication and breakaway skills so learners can observe them before attempting them.
+4. **Group simulation exercises** (practice): [Simulation](../elements/simulation.md). Lets participants practice coping with patient aggression in group simulation exercises.
+5. **Scenario review discussion** (debrief): [Debrief](../elements/debrief.md). Reviews the simulation scenarios in group discussion to examine what happened and why.
+
 ## Related Designs
 - 
 

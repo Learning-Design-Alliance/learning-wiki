@@ -44,6 +44,12 @@ The study used a paradigm in which participants learned nonwords varying in tran
 - [Typically developing children benefit from both handwriting and typing when learning novel words](../claims/td-children-benefit-from-both-writing-modalities.md) [+W]
 - [Readers with developmental dyslexia show better spelling and nonword-image association performance when novel words are learned through typing rather than handwriting](../claims/dyslexia-typing-better-spelling-and-association-than-handwriting.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Nonword learning** (encode): no wiki element named. Learn nonwords varying in transcription regularity, each paired with an image, by typing or handwriting.
+2. **Spelling task** (assess): [Assess performance](../elements/assess-performance.md). Test orthographic learning of the learned nonwords through a spelling task.
+3. **Nonword-image association task** (assess): [Assess performance](../elements/assess-performance.md). Test semantic word-referent learning via a nonword-image mapping task.
+
 ## Related Designs
 - 
 

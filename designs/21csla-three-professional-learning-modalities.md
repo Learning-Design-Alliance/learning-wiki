@@ -41,6 +41,15 @@ sources:
 ### Claims
 - [21Csla Served 8300 Leaders First Cycle](../claims/21csla-served-8300-leaders-first-cycle.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Communities of practice** (collaborative learning): no wiki element named. Leaders participate in collaborative learning within a community of practice.
+2. **Localized professional learning** (problem-based application): no wiki element named. Engage in problem-based, context-specific professional learning experiences.
+3. **Coaching** (individualized support): [Coaching](../elements/coaching.md). Receive individualized, tailored leadership coaching with feedback and reflection.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 21Csla Statewide Leadership Academy
 

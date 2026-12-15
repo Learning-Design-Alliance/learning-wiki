@@ -42,6 +42,16 @@ The MACE pedagogy is an explanatory framework for integrated geometry and visual
 - [Mace Improved Geometrical Aspects Visual Artwork](../claims/mace-improved-geometrical-aspects-visual-artwork.md) [+M]
 - [Mace No Gat Advantage](../claims/mace-no-gat-advantage.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perceive artworks** (Discuss): [Class Discussion](../elements/class-discussion.md). Discuss artworks whole-class using visual thinking strategies to build visual arts perception.
+2. **Open artwork production** (Create): [Creating Visual Representations](../elements/creating-visual-representations.md). Produce artwork at the boundary of geometry and visual arts without predetermined solutions.
+3. **Peer communication** (Exchange): [Peer Discussion](../elements/peer-discussion.md). Talk with peers to support creative thinking and geometrical language.
+4. **Reflection** (Consolidate): [Articulation](../elements/articulation.md). End the lesson by making implicit knowledge explicit through reflection.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 
 - [CREATE: a six-strategy meta-creative pedagogy for fostering creative thinking](create-meta-creative-pedagogy.md)

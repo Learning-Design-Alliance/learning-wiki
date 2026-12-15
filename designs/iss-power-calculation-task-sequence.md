@@ -40,6 +40,14 @@ Die Aktivität gliedert die Arbeit in eine festgelegte Schrittfolge: 'Die Aufgab
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Kollektorfläche berechnen** (anwenden): [Application](../elements/application.md). Die Lernenden berechnen die Kollektorfläche der ISS als geometrischen Ausgangspunkt der Aufgabe.
+2. **Strahlungsleistung berechnen** (anwenden): [Application](../elements/application.md). Die Lernenden berechnen über die Solarkonstante die maximal zur Stromerzeugung vorhandene Strahlungsleistung der Sonne.
+3. **Spannung und Stromstärke ermitteln** (ermitteln): no wiki element named. Die Lernenden ermitteln Spannung und Stromstärke als Zwischengrößen des realen Energiesystems.
+4. **Elektrische Leistung berechnen** (berechnen): [Application](../elements/application.md). Die Lernenden berechnen aus den ermittelten Größen die elektrische Leistung.
+5. **Fragen beantworten** (interpretieren): [Data Analysis](../elements/data-analysis.md). Die Lernenden beantworten Fragen und interpretieren reale Messwerte des Systems.
+
 ## Related Designs
 - 
 

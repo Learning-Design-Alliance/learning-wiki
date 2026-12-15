@@ -43,6 +43,12 @@ The national pre-service nursing and midwifery curricula for Kenya, reviewed and
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory teaching** (build knowledge): no wiki element named. Delivers the updated EmONC-integrated content across 1232 h of theory teaching within the 3-year competency-based programme.
+2. **EmONC skills training** (train skills): [Simulation](../elements/simulation.md). Trains EmONC skills in a dedicated 40-h block using simulation with low-fidelity mannequins, scenarios and role plays.
+3. **Clinical placement** (apply skills): [Practice](../elements/practice.md). Provides practical learning and experience through clinical placements at health facilities providing comprehensive EmONC services.
+
 ## Related Designs
 - 
 

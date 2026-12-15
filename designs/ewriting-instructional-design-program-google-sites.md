@@ -46,6 +46,13 @@ The e-Writing instructional design program is a technology-mediated essay-writin
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running essay writing as repeated cycles in which learners commit to a draft, juxtapose it with peers' shared texts and feedback, and revise before the next assignment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study essay strategies** (Prepare): no wiki element named. Explore the site's extra content on essay writing strategies and the structure of each essay type.
+2. **Draft the assigned essay** (Generate): no wiki element named. Produce a draft essay for one of the four essay-writing assignments.
+3. **Exchange peer feedback** (Compare): [Peer Review](../elements/peer-review.md). Share texts on Google Sites and exchange feedback with peers.
+4. **Revise the essay** (Revise): [Revision](../elements/revision.md). Revise the essay in light of peers' shared texts and feedback before the next assignment.
+
 ## Related Designs
 - 
 

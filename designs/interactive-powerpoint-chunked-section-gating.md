@@ -42,6 +42,13 @@ The module's design pattern chunks each presentation into sections, locks naviga
 ### Claims
 - [Elearning Module Pharmacology Cognitive Gain](../claims/elearning-module-pharmacology-cognitive-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter show mode** (lock navigation): no wiki element named. Opens the PPSX presentation in slide show with kiosk mode so mouse clicks and arrow keys cannot advance slides.
+2. **Work through a section** (present content): [Hypertext Navigation](../elements/hypertext-navigation.md). Moves through the chunked section slides using action buttons and hyperlinks as the learning path.
+3. **Hit learning points** (checkpoint): no wiki element named. Pauses at learning points after every few slides that manage cognitive load and engage learners in problem-solving.
+4. **Pass the gate** (assess mastery): [Mastery Progression](../elements/mastery-progression.md). Answers the multiple-choice question after each section, where only the correct answer takes the student to the next section.
+
 ## Related Designs
 - 
 

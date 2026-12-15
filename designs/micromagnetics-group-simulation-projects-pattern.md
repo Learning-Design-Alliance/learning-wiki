@@ -42,6 +42,13 @@ A course-level design in which five distinct micromagnetic simulation projects a
 ### Claims
 - [Micromagnetics Projects Improve Learning Experience](../claims/micromagnetics-projects-improve-learning-experience.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group project assignment** (assign): no wiki element named. Students are organized into small groups and assigned one of five micromagnetic simulation projects.
+2. **Task selection by difficulty** (differentiate): no wiki element named. Students take on project tasks matched to their background and prior programming exposure.
+3. **Subproject work** (explore): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Groups work through their project's mostly independent but overlapping subprojects alongside lectures.
+4. **Peer discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students interact with peers and discuss solutions to the overlapping subprojects.
+
 ## Related Designs
 - 
 

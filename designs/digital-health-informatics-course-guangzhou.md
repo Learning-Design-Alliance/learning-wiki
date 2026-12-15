@@ -46,6 +46,13 @@ The Digital Health and Informatics course was developed by a multidisciplinary t
 - [Undergraduate nursing students' nursing informatics attitude scores rose from pre-test to post-test in one uncontrolled pre-post study of an online course](../claims/sanics-nursing-informatics-attitudes-improved.md) [+W]
 - [Students reported high satisfaction with the online Digital Health and Informatics course, including increased familiarity with nursing informatics](../claims/high-satisfaction-digital-health-course-evaluation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test baseline** (Measures starting point): [Assess performance](../elements/assess-performance.md). Assess students' nursing informatics competencies, attitudes, and knowledge before the course begins.
+2. **Online content delivery** (Teaches core topics): [Digital Learning](../elements/digital-learning.md). Deliver five key digital health and informatics topics online through lectures, tutorials, and workshops.
+3. **Final group presentation** (Demonstrates learning): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have student groups present their work and critically reflect on it as the course culmination.
+4. **Post-test evaluation** (Measures outcomes): [Assess performance](../elements/assess-performance.md). Re-assess knowledge, competencies, and attitudes after the six-week course to gauge change.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The course reformulates the one-dimensional time-independent Schrödinger equati
 ### Claims
 - [Iqp Tunneling Energy Beats Physics Majors](../claims/iqp-tunneling-energy-beats-physics-majors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Toolbox prerequisites** (Activates prior knowledge): no wiki element named. Ensures students first command energy, probability and curvature before the graphical interpretation.
+2. **Graphical reformulation** (Reframes the equation): [Creating Visual Representations](../elements/creating-visual-representations.md). Presents the Schrödinger equation as curvature set by k times the energy difference.
+3. **Qualitative rule application** (Guides practice): no wiki element named. Students observe and apply the sign rules distinguishing sinusoidal from exponential regions.
+4. **Sewing wavefunction pieces** (Draws representations): [Representational Drawing](../elements/representational-drawing.md). Students construct continuously differentiable wavefunction pieces that start and end at zero.
+5. **Probability interpretation** (Interprets the result): no wiki element named. Students square the wavefunction to obtain probability.
+
 ## Related Designs
 - 
 

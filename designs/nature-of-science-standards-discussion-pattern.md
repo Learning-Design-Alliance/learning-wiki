@@ -43,6 +43,18 @@ A lesson-level discussion pattern in which students first analyze an official de
 - [Id Discussion Most Groups Id Not Science](../claims/id-discussion-most-groups-id-not-science.md) [+M]
 - [Id Discussion Natural Word Objections](../claims/id-discussion-natural-word-objections.md) [+M]
 
+## Patterns Used
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): grounding students in the nature of science (definition analysis, prior terminology instruction) before non-adversarial small-group deliberation of the authentic ID-in-Kansas-standards controversy, ending in a group consensus policy statement
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background instruction** (foundations): no wiki element named. Receive 2-3 days of background instruction defining terms such as theory, fact, hypothesis, model, and law.
+2. **Pre-class reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Read a partial copy of the science standards, including the definition of science, outside of class.
+3. **Analyze the definition (Part 1)** (analyze): no wiki element named. Summarize the official definition of science, identify its key words, write a grade-level definition, and critique it.
+4. **Controversy questions (Part 2)** (apply): [Discussion Prompt](../elements/discussion-prompt.md). Apply the definition to Intelligent Design through two questions: whether ID is science and whether ID viewpoints should be taught.
+5. **Small-group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Discuss the two questions in groups of 3-4 and write their reasoning.
+6. **Consensus policy statement** (decide): [Consensus Discussion](../elements/consensus-discussion.md). End with a group consensus policy statement on the controversy.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ A Case "represents part of a fabula that implicitly reflects an authorial vision
 ### Claims
 - [Cases Enable Drama Manager Intervention](../claims/cases-enable-drama-manager-intervention.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning objective** (anchor): [Objective](../elements/objective.md). The learner's play in the serious game is anchored to a competence objective such as conflict management.
+2. **Case selection** (retrieve): no wiki element named. The design generalises the learner's current fabula to retrieve a case applicable to that objective.
+3. **Narrative inspiration** (inspire): no wiki element named. The retrieved case demonstrates a narrative concept and serves the learner as inspiration for their story.
+
 ## Related Designs
 
 - [Emergent storytelling with competence-linked narrative cases for complex competence development](target-emergent-narrative-competence-approach.md)

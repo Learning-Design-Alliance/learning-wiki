@@ -39,6 +39,14 @@ The study used a series of three interactive workshops, held between 2018 and 20
 ### Claims
 - [Four Themes Leadership Nts Balkan](../claims/four-themes-leadership-nts-balkan.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive workshop** (practice): [Practice](../elements/practice.md). Enter each facilitated, interactive workshop as a forum for practicing leadership behaviors.
+2. **Facilitated learning** (learn): no wiki element named. Engage in facilitated learning within a structured workshop setting.
+3. **Reflection** (reflect): no wiki element named. Reflect on their leadership practices and experiences in the workshop.
+4. **Peer dialogue** (discuss): [Peer Discussion](../elements/peer-discussion.md). Take part in inclusive dialogue with peers across professions to build skills.
+5. **Continued involvement** (continue): no wiki element named. Stay involved as the workshop series proceeds, carrying leadership practice forward over time.
+
 ## Related Designs
 - 
 

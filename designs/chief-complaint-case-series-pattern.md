@@ -42,6 +42,16 @@ The article describes a case-series design that “systematizes clinical data fr
 - [Limited Mouth Opening Cbl Higher Clinical Reasoning](../claims/limited-mouth-opening-cbl-higher-clinical-reasoning.md) [+M]
 - [Limited Mouth Opening Cbl Higher Specialty Practice](../claims/limited-mouth-opening-cbl-higher-specialty-practice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case portfolio work** (analyze case): no wiki element named. Work from an anonymized patient portfolio presenting the shared chief complaint.
+2. **Small-group discussion** (discuss cases): [Class Discussion](../elements/class-discussion.md). Take two cases through weekly discussion in groups of 3–4 residents.
+3. **Etiology traversal** (compare cases): [Comparing Cases](../elements/comparing-cases.md). Traverse the multiple etiologies sharing one presentation to build differential diagnosis.
+4. **Structured debrief** (debrief): no wiki element named. Review the case reasoning with faculty against assessment rubrics.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - Case Based Learning
 

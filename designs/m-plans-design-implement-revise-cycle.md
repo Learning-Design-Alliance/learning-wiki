@@ -39,6 +39,12 @@ M-PLANS development used a co-design process bringing research and practice clos
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Co-design strategies** (design): no wiki element named. The team and science teachers jointly design concrete strategies usable in daily practice.
+2. **Classroom implementation** (implement): [Act](../elements/act.md). Designed program features are enacted in real classrooms and studied as implemented.
+3. **Revise for next cycle** (revise): [Revision](../elements/revision.md). What was learned from each round informs the next design round, refining the resources.
+
 ## Related Designs
 
 - M Plans Program Element

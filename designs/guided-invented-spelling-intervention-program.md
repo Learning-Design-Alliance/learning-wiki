@@ -42,6 +42,13 @@ The intervention consisted of 16 small group sessions delivered over 8 weeks to 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group sessions** (deliver): [Small-Group Instruction](../elements/small-group-instruction.md). Receive the intervention as 16 small group sessions over 8 weeks.
+2. **Letter-knowledge training** (build foundations): no wiki element named. Get letter-knowledge training accompanying the spelling activity.
+3. **Invented spelling** (apply): [Invention](../elements/invention.md). Devise their own spellings for the 40 stimulus words built from 14 letters.
+4. **Rising word difficulty** (progress): no wiki element named. Move from simple words like 'ape' and 'on' to multisyllable words like 'ladder' and 'spider'.
+
 ## Related Designs
 - 
 

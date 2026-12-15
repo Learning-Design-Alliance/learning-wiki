@@ -41,6 +41,14 @@ The researchers created 'A total of 200 questions on excretory activities' using
 ### Claims
 - [Puzzle Teaching Increases Nursing Knowledge](../claims/puzzle-teaching-increases-nursing-knowledge.md) [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic instruction** (teach): no wiki element named. Learners first receive theoretical and laboratory instruction on the same excretory-activities topic.
+2. **Booklet handout** (distribute): no wiki element named. The printed puzzle booklet is handed out at the end of each lesson hour.
+3. **Puzzle solving** (reinforce): [Retrieval](../elements/retrieval.md). Students solve the booklet's roughly 20 puzzles of about 10 questions each on excretory activities.
+4. **Check and discuss** (feedback): [Provide Feedback](../elements/provide-feedback.md). The completed booklet is collected, checked for mistakes, and discussed individually with each student.
+5. **Week of repetition** (retain): [Spaced Repetition](../elements/spaced-repetition.md). Students get the booklet back and repeat the puzzles for one week.
+
 ## Related Designs
 - 
 

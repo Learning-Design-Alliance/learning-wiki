@@ -40,6 +40,13 @@ A programme-level design in which female and male genital examination are taught
 ### Claims
 - Otago Integrated Genital Exam Ta Programme [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online preparation** (prepare): no wiki element named. Learners work through the programme's preparatory online materials.
+2. **Model practice** (practice): [Practice](../elements/practice.md). Learners practise the genital examination on models.
+3. **Teaching associate examination** (simulated practice): [Simulation](../elements/simulation.md). Every student examines a TA of the same and the opposite gender.
+4. **Tutor guidance** (support): [Provide guidance](../elements/provide-guidance.md). Clinical tutors support learners' practice in the learner-centred simulated clinical environment.
+
 ## Related Designs
 - 
 

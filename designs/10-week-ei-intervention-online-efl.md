@@ -40,6 +40,14 @@ A 10-week EI intervention integrated into the regular online EFL syllabus, in wh
 - [Ei Intervention Raises Efl Trait Ei Online](../claims/ei-intervention-raises-efl-trait-ei-online.md) [+M]
 - [Ei Intervention Improves Perceived Flow Online](../claims/ei-intervention-improves-perceived-flow-online.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Regular English instruction** (instruct): no wiki element named. Spend the first hour of the session in the regular online EFL lesson.
+2. **EI intervention session** (intervene): no wiki element named. Move into the second hour devoted to the emotional-intelligence intervention.
+3. **Knowing and managing feelings** (build awareness): no wiki element named. Work on knowing and managing feelings, the first EI component.
+4. **Knowing others and handling relationships** (build skills): [Peer Interaction](../elements/peer-interaction.md). Learn strategies for knowing others and handling relationships.
+5. **Goal-setting tasks** (monitor): no wiki element named. Set goals and monitor progress on the EI characteristics.
+
 ## Related Designs
 - 
 

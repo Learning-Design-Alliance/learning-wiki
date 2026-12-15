@@ -39,6 +39,13 @@ In the conclusion the authors argue for computer models as physics learning envi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role-play as scientists** (frames learners): [Role-Playing](../elements/role-playing.md). Position students to act as scientists interacting with phenomena modeled by physics equations.
+2. **Visualize physics** (makes visible): [Simulation](../elements/simulation.md). Visualize physics through multiple representations, especially for invisible and very large scale concepts.
+3. **Generate theory** (builds theory): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Generate theory from real-life, annoyance-free and accurate simulations of hard-to-study phenomena.
+4. **Analyze and model mathematically** (deepens inquiry): [Data Analysis](../elements/data-analysis.md). Use mathematical analysis and modeling to deepen inquiry into gravitational phenomena.
+
 ## Related Designs
 - 
 

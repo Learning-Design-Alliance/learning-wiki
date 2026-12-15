@@ -40,6 +40,12 @@ The article describes a roughly 3-hour teaching sequence developed in Chile in w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore exoplanet data** (analyze data): [Data Analysis](../elements/data-analysis.md). Work through an Excel spreadsheet of orbital period, semimajor axis and mass for the solar system and 59 extrasolar systems.
+2. **Answer guiding questions** (guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Respond to guiding questions that steer the group's analysis of the planetary systems.
+3. **Plot the data** (visualize patterns): [Creating Visual Representations](../elements/creating-visual-representations.md). Plot the orbital data to apply Kepler's third law and Newton's gravitation without complex equations.
+
 ## Related Designs
 - 
 

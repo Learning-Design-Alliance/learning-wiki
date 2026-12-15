@@ -45,6 +45,14 @@ Biology 10050 is a three-credit, one-semester elective for first-year students w
 - [Create Cornerstone Cat Gains](../claims/create-cornerstone-cat-gains.md) [+M]
 - [Create Cornerstone Edat Gains](../claims/create-cornerstone-edat-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up readings** (prepare): [Assigned Readings](../elements/assigned-readings.md). Read popular press articles and a wider range of scientific literature as warm-ups before the primary papers.
+2. **Primary papers** (read): [Assigned Readings](../elements/assigned-readings.md). Read a pair of primary papers on infant social evaluation as originally published texts, with skepticism.
+3. **Skeptical data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Critically analyze data and generate alternative interpretations.
+4. **Experiment design** (design): [Experimentation](../elements/experimentation.md). Design and evaluate experiments with emphasis on controls.
+5. **Assessments** (assess): no wiki element named. Demonstrate learning through in-class activities, writing assignments, open-book exams, and participation.
+
 ## Related Designs
 - 
 

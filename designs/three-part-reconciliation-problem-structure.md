@@ -43,6 +43,14 @@ In the mathematical sensemaking course, homework problems were structured in thr
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): running students' intuitive conceptual reasoning alongside the formal calculation as two synchronized views of the same problem, with part (c) using the mismatch between them to prompt prediction-translation and revision until the two cohere
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pattern modeled in class** (observe): [Modeling](../elements/modeling.md). Watch the resolution pattern demonstrated in class before attempting it on homework.
+2. **Intuitive reasoning (part a)** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Express their intuitive conceptual reasoning about the problem.
+3. **Formal calculation (part b)** (calculate): no wiki element named. Carry out the formal calculation for the same problem.
+4. **Reconcile disagreement (part c)** (reconcile): [Model Revision](../elements/model-revision.md). Resolve any disagreement between their intuitive reasoning and their calculation until the two cohere.
+5. **Practice with fading support** (consolidate): [Fading](../elements/fading.md). Repeat the three-part sequence as scaffolding fades until seeking resolutions becomes normal.
+
 ## Related Designs
 - 
 

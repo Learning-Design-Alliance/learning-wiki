@@ -43,6 +43,12 @@ The article proposes a two-stage model for forming GIS competence. The first sta
 ## Patterns Used
 - [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): staging GIS competence so learners first use the complete electronic atlas with basic techniques (grades 6-7), then adapt it through layer overlays and data analysis, and finally create their own thematic maps (grades 8-9)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Use the atlas** (orient): [Procedural Information](../elements/procedural-information.md). Learners get initial acquaintance with the electronic atlas and its basic techniques of working with electronic information.
+2. **Modify with layers and data** (adapt): [Data Analysis](../elements/data-analysis.md). Learners adapt the atlas through digital overlay of map layers, territory descriptions, and statistical data analysis.
+3. **Create thematic maps** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners construct their own thematic maps of territory.
+
 ## Related Designs
 
 - [Geoinformation (GIS) competence as a learnable learner characteristic](geoinformation-competence-definition.md)

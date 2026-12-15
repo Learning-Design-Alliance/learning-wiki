@@ -40,6 +40,18 @@ The bPBL e-learning environment was built on the institutional learning manageme
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **LMS entry** (access): [Learning Management Systems](../elements/learning-management-systems.md). Students use the institutional LMS they already know from freshman orientation to reach the bPBL environment.
+2. **Self-study module** (study content): [Independent Study](../elements/independent-study.md). Learners work through a self-study lecture module on their own, each taking 15 to 20 min.
+3. **Embedded quiz** (reinforce & check): [Quizzes](../elements/quizzes.md). After every few pages learners answer short quizzes on the learning content to ensure completion.
+4. **Online support** (support): [Provide Feedback](../elements/provide-feedback.md). Learners use online literature resources and receive tests, feedback and guidance online.
+5. **Progress check** (monitor): no wiki element named. Tutors check login information and progress status on the LMS to track learners' completion.
+6. **Tutorial meeting** (apply): no wiki element named. Learners bring the knowledge gained from the modules to their usual PBL tutorial meetings.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

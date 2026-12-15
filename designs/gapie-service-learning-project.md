@@ -43,6 +43,12 @@ GAPIE is a service learning project implemented in Hong Kong in 2008 in which me
 ### Claims
 - [Service Learning Increases Knowledge Of Aging](../claims/service-learning-increases-knowledge-of-aging.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory workshop** (prepare): [Provide guidance](../elements/provide-guidance.md). Trains both generations in communication skills, roles, and safe joint activities before the pairing begins.
+2. **10-week interaction period** (apply): [Application](../elements/application.md). Each student-mentor pair meets 1-2 h per week and works out its own activities around aging topics.
+3. **Intergenerational sharing session** (share): [Integration](../elements/integration.md). Closes the project with a half-day session where the generations share their experiences.
+
 ## Related Designs
 - 
 

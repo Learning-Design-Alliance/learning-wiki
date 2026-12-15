@@ -39,6 +39,12 @@ The article derives a first-order expression for where an Earth-like planet woul
 ### Claims
 - Simple Hz Distance Near Inner Edge [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First-order formula** (present): no wiki element named. Presents the derivation of the first-order rule that habitable-zone distance equals the square root of the stellar luminosity.
+2. **Kepler-62 estimate** (apply): no wiki element named. Has students estimate the habitable-zone distance of Kepler-62 using the formula and the star's tabulated luminosity.
+3. **Compare with model** (compare): [Comparing Cases](../elements/comparing-cases.md). Has students compare their first-order estimate with a sophisticated model calculation.
+
 ## Related Designs
 - 
 

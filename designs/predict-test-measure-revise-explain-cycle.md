@@ -44,6 +44,14 @@ Each guided investigation follows a recurring cycle in which students commit to 
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each guided simulation investigation as a recurring cycle in which students commit to an ungraded prediction before the simulation reveals the outcome, observe/test the actual result, and explain why it occurred, reconciling their original prediction with the measured evidence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (commit): [Prediction](../elements/prediction.md). Commit to a recorded, ungraded prediction before the simulation reveals the outcome.
+2. **Test** (observe): [Simulation](../elements/simulation.md). Run the simulation scenario to observe and test the actual result against the prediction.
+3. **Measure** (quantify): no wiki element named. Take task-specific measurements that make the conclusion auditable.
+4. **Revise** (reconcile): no wiki element named. Revise their original prediction in light of the measured evidence.
+5. **Explain** (justify): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Explain why the result occurred, grounding the account in the measurement.
+
 ## Related Designs
 - Evidence Notebook Export Assessment
 

@@ -40,6 +40,15 @@ The studied instructional element is a group shelter-building task: students in 
 ### Claims
 - [Pre Activity Instruction Higher Formative Shelter Quality](../claims/pre-activity-instruction-higher-formative-shelter-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students read a 2-page design reading on shelter design, delivered before or after construction.
+2. **Shelter build** (apply): [Application](../elements/application.md). In groups of four or five, students construct a one-person overnight shelter for fall Michigan conditions.
+3. **Rubric rating** (assess): [Assess performance](../elements/assess-performance.md). The instructor rates shelter quality with a rubric covering location, thermal characteristics, and design.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

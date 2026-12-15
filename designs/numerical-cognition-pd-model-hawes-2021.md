@@ -47,6 +47,14 @@ A 16-week (25-hour) in-service PD model for Kindergarten to Grade 3 educators, b
 ## Patterns Used
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): the 16-week teacher course runs as interleaved strands — teachers engage with mathematics themselves, study numerical-cognition research on how young children learn number, and implement and assess classroom activities with their own K-3 students between sessions, with the research serving as a base and point of return tying practice back to theory
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the research** (ground): no wiki element named. Teachers study numerical-cognition research on how young children learn number in sessions facilitated by researchers.
+2. **Assess students** (diagnose): [Assess performance](../elements/assess-performance.md). Teachers assess their own K-3 students using the researcher-provided assessment materials.
+3. **Engage with mathematics** (experience): no wiki element named. Teachers work through mathematics themselves as learners during the full-day sessions.
+4. **Implement between meetings** (apply): no wiki element named. Teachers try classroom activities with their own students in the weeks between full-day sessions.
+5. **Return to research** (consolidate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Teachers come back to the research to interpret children's numerical thinking, tying practice back to theory.
+
 ## Related Designs
 - 
 

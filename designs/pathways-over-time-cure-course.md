@@ -47,6 +47,12 @@ A 3-credit, multisection introductory laboratory course in which students study 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the course sequences students from a boot-camp skills foundation through scaffolded lab modules into running the authentic cross-species complementation experiments that produce real research data on the methionine pathway question
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Boot-camp skills foundation** (skill-building): no wiki element named. Builds core lab skills in an opening boot-camp before module work.
+2. **Scaffolded lab modules** (guided progression): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Students advance through five scaffolded lab modules toward running the experiments independently.
+3. **Authentic complementation experiments** (authentic research): [Experimentation](../elements/experimentation.md). Teams run cross-species complementation of MET genes that produce real research data.
+
 ## Related Designs
 - 
 

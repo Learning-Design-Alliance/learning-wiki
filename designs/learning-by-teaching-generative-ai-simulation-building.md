@@ -46,6 +46,13 @@ The article frames its AI-engagement lab as an instance of learning-by-teaching,
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): students craft prompts for generative AI to build a physics simulation, evaluate its technical and scientific accuracy against criteria, and iteratively refine their prompts until the model is accurate enough to explore electric potential
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompt the AI** (generate): [Generative Processing](../elements/generative-processing.md). Students craft prompts for generative AI to produce a simulation for modeling physics phenomena.
+2. **Validate the output** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Students check the AI's simulation for both interface functionality and physical accuracy.
+3. **Refine the model** (iterate): [Model Revision](../elements/model-revision.md). Students write their own follow-up prompts to push the AI toward a more accurate model.
+4. **Explore the content** (investigate): [Simulation](../elements/simulation.md). Students use the finished simulation to explore electric potential and equipotential lines.
+
 ## Related Designs
 - 
 

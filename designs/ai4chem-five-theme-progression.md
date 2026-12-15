@@ -39,6 +39,14 @@ The curriculum is organized around five themes in AI for experimental chemistry,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Chemical data foundations** (Represent data): [Data Analysis](../elements/data-analysis.md). Learners represent and visualize realistic chemical datasets.
+2. **Machine learning models in chemical context** (Build models): [Guided Practice](../elements/guided-practice.md). Learners build and interpret predictive models through in-class tutorials aligned with chemistry principles.
+3. **Patterns in chemical space** (Reveal patterns): no wiki element named. Learners identify patterns across chemical space.
+4. **Vision and language intelligence** (Multimodal intelligence): no wiki element named. Learners apply vision and language intelligence tools in chemical contexts.
+5. **AI-driven experimentation** (Plan experiments): [Experimentation](../elements/experimentation.md). Learners use AI tools to plan experiments.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ A closed-loop AI teaching system comprising four modules: (1) cognitive diagnosi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive diagnosis** (assesses mastery): [Assess performance](../elements/assess-performance.md). BKT and DKT update the learner's mastery in real time and model systematic misjudgments.
+2. **Graded case work** (practice): no wiki element named. The learner diagnoses image cases drawn from public datasets, with synthetic perturbations creating difficulty gradients and confusion pairs.
+3. **Explainable guidance** (scaffolds): [Provide guidance](../elements/provide-guidance.md). The learner receives Grad-CAM saliency maps and LLM-generated three-level cues on the current case.
+4. **Adaptive scheduling** (personalizes progression): no wiki element named. A PPO scheduler selects the learner's next cases from a 15-feature state space using a custom reward function.
+
 ## Related Designs
 - 
 

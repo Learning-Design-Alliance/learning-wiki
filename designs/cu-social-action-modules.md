@@ -39,6 +39,12 @@ CU has included a set of social action modules promoting volunteering, charitabl
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Social action** (act): [Act](../elements/act.md). Pupils devote 15 of their 30 learning hours to validated social action such as fundraising, community work, and volunteering schemes.
+2. **Guided participation** (guide): [Provide guidance](../elements/provide-guidance.md). Staff supervise and guide pupils as they carry out the activities in out-of-school hours.
+3. **Passport crediting** (credit): no wiki element named. Teachers and CU staff credit pupils' participation in their Passports to Learning.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ The Three-Coordination model is the article's organizing framework for residency
 - [Ai Progressive Training Four Dimension Competency Gains](../claims/ai-progressive-training-four-dimension-competency-gains.md) [+M]
 - [Resident Satisfaction Technology Implementation Predictor](../claims/resident-satisfaction-technology-implementation-predictor.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory** (build knowledge): no wiki element named. Residents build theoretical knowledge that maps bidirectionally onto clinical application.
+2. **Virtual** (simulated application): [Simulation](../elements/simulation.md). Residents rehearse skills in virtual simulation on the digital platform with adaptive algorithms and performance analytics.
+3. **Practice** (real-world application): no wiki element named. Residents apply theory in real clinical practice to develop competency across knowledge, skills, reasoning, and conduct.
+
 ## Related Designs
 - 
 

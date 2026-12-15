@@ -41,6 +41,13 @@ A training paradigm in which transcutaneous auricular vagus nerve stimulation is
 ### Claims
 - [Tvns Easy Pairing Enhances Speech Category Learning](../claims/tvns-easy-pairing-enhances-speech-category-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Threshold calibration** (calibrate): no wiki element named. Individually calibrate each participant's perceptual threshold with a staircase so stimulation stays sub-perceptual and participants can be blinded.
+2. **Paired-stimulation training** (practice): [Drill & Practice](../elements/drill-practice.md). Categorize 80 natural Mandarin speech stimuli trial by trial while sub-perceptual tVNS pulses are timed to each auditory stimulus.
+3. **Corrective feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Give visual corrective feedback on each tone-categorization trial during the training block.
+4. **Generalization block** (assess): [Assess performance](../elements/assess-performance.md). Categorize novel talkers' tones without feedback or stimulation to test generalization.
+
 ## Related Designs
 - 
 

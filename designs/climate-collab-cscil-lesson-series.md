@@ -44,6 +44,19 @@ Climate colLab is a computer-supported collaborative inquiry lesson series consi
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring the four lessons as repeated inquiry cycles moving student pairs from orientation through conceptualization, investigation, and conclusion, with teacher control fading as pairs take on more independent, self-chosen research in the final cycle
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Launch inquiry): no wiki element named. Student pairs get oriented to the climate change topic as the first stage of each inquiry cycle.
+2. **Conceptualization** (Frame the problem): no wiki element named. Pairs conceptualize the climate problem into questions and ideas to guide their inquiry.
+3. **Investigation** (Research together): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Pairs collaboratively investigate their questions, with groups later conducting research on a self-chosen sustainability topic.
+4. **Independent research** (Take over control): [Fading](../elements/fading.md). In the final cycle pairs take on more independent, self-chosen research as teacher control fades.
+5. **Conclusion** (Draw conclusions): no wiki element named. Pairs draw conclusions from their investigation evidence to close each inquiry cycle.
+6. **Peer assessment** (Assess peers): no wiki element named. In the fourth cycle pairs use the Thinq Tank tool to assess other groups' work.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

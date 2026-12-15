@@ -42,6 +42,13 @@ The article concludes that "graded feedback followed by online discussions turne
 - [Graded Feedback Own Solutions Recitations](../claims/graded-feedback-own-solutions-recitations.md) [+M]
 - [Gathering Own Data Labs Higher Effectiveness](../claims/gathering-own-data-labs-higher-effectiveness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Own solutions** (independent solving): [Individual Response](../elements/individual-response.md). Students work out their own solutions to physics problems, making the solution process visible.
+2. **Graded feedback** (corrects): [Feedback](../elements/feedback.md). Students receive graded feedback on their own solutions rather than handed solutions.
+3. **Gather own data** (experiments): [Experimentation](../elements/experimentation.md). Students gather their own measurement data in online laboratories using remote controlled labs, videos, or simulations.
+4. **Analyze own data** (analyzes): [Data Analysis](../elements/data-analysis.md). Students analyze their own measurement data to build experimental skills and reinforce content.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ The article's teaching design for college basketball organizes instruction into 
 - [Mooc Flipped Cooperation Ability](../claims/mooc-flipped-cooperation-ability.md) [+M]
 - [Mooc Flipped Self Regulated Learning](../claims/mooc-flipped-self-regulated-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Before-class knowledge transfer** (initial exposure): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students study fragmented MOOC knowledge points and assigned thinking questions before class.
+2. **In-class knowledge internalization** (internalize knowledge): [In-Class Activities](../elements/in-class-activities.md). Teachers answer questions, correct technique, and organize group practice and competitions.
+3. **After-class knowledge consolidation** (consolidate skills): [Practice](../elements/practice.md). Students consolidate skills through assignments and SPOC interaction.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - Mooc Spoc Basketball Course Platform

@@ -46,6 +46,12 @@ This lesson-level pattern embeds a scripted resident-fall scenario, enacted by a
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structures each on-unit fall simulation as a prebrief establishing psychological safety, a 7–10 minute enacted scenario with a standardized patient actor observed by a lead nurse, and a structured reaction–description–analysis debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebrief** (prepare): no wiki element named. Establish psychological safety before the scenario begins.
+2. **Simulation** (enact): [Simulation](../elements/simulation.md). Respond to a scripted resident-fall scenario enacted by a trained actor while a lead nurse observes.
+3. **Debrief** (reflect): [Debrief](../elements/debrief.md). Work through reaction, description, and analysis phases after the scenario.
+
 ## Related Designs
 - 
 

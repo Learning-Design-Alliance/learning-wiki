@@ -47,6 +47,13 @@ The article's organizing framework holds that connecting quantum information sci
 - [Vision Poster Shifted Premed Perspectives](../claims/vision-poster-shifted-premed-perspectives.md) [+M]
 - [Qise Recruitment Needs Active Outreach](../claims/qise-recruitment-needs-active-outreach.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lead with interests** (engage): [Engage](../elements/engage.md). Enter QISE through connections to interests they already hold, especially medical and biological applications.
+2. **Interest-led project** (apply): [Application](../elements/application.md). Carry out an application project chosen or connected to applications aligned with their own interests.
+3. **Ethical readings** (read): [Assigned Readings](../elements/assigned-readings.md). Access relevant reading material to deepen ethical understanding of quantum technologies.
+4. **Ethical discussion** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Discuss and explore the ethical issues quantum technologies raise for an ethically aware workforce.
+
 ## Related Designs
 - 
 

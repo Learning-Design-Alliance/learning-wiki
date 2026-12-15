@@ -39,6 +39,16 @@ This is the blended learning intervention evaluated in the randomized trial and 
 ### Claims
 - [Bl Ebm 24 Percent More Cost Effective Than F2F](../claims/bl-ebm-24-percent-more-cost-effective-than-f2f.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom lecture/tutorial** (teach): [In-Class Activities](../elements/in-class-activities.md). Students attend the face-to-face lecture/tutorial sessions on evidence-based medicine.
+2. **YouTube lectures** (deliver instruction): no wiki element named. Students watch the channel's 11 online lectures averaging 17 minutes each.
+3. **Library guide** (source evidence): [Hypertext Navigation](../elements/hypertext-navigation.md). Students navigate the guide's databases, textbooks, and guidelines to acquire and appraise evidence.
+4. **Self-directed mobile learning** (apply): no wiki element named. Students direct their own patient interactions on clinical placements, applying evidence to patients.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

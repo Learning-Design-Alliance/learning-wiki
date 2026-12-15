@@ -45,6 +45,11 @@ A soft-tissue simulation task built by modifying a commercially available Versat
 - [Experts and novices did not differ in mean margin distance, but novices took longer deep margins and experts kept more consistent margins around the 10 mm target](../claims/deep-margin-difficulty-novice-over-resection.md) [+W]
 - [The four quantitative measures of the resection task showed good internal consistency (Cronbach's alpha 0.803)](../claims/cronbach-alpha-0803-four-measures.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Resection task** (Perform): [Simulation](../elements/simulation.md). Perform electrosurgical resection of a buried 15 mm phantom tumor, working alone with a monopolar handpiece and DeBakey forceps to achieve a 10 mm safety margin while minimizing carbonization.
+2. **Quantitative assessment** (Assess): [Assess performance](../elements/assess-performance.md). Have the resection measured with a spectral colorimeter and ruler on four quantitative measures including margin error, carbonization, speed, and number of grasps.
+
 ## Related Designs
 - 
 

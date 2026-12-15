@@ -40,6 +40,14 @@ The tutorial consists of three sections. The first section uses a modified versi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Two-piece bar elicit** (elicit): [Misconception Probes](../elements/misconception-probes.md). Answers modified two-piece bar questions that surface their ideas about static equilibrium.
+2. **Manual elicit (second section)** (elicit): [Misconception Probes](../elements/misconception-probes.md). Answers an elicit question about the manual that is analogous to the relevant two-piece bar question.
+3. **Revisit and resolve (second section)** (reconcile): [Model Revision](../elements/model-revision.md). Revisits the two-piece bar questions and resolves inconsistencies between their answers.
+4. **Manual elicit (third section)** (elicit): [Misconception Probes](../elements/misconception-probes.md). Answers the third section's elicit question about the manual, again analogous to the relevant two-piece bar question.
+5. **Revisit and resolve (third section)** (reconcile): [Model Revision](../elements/model-revision.md). Revisits the two-piece bar questions once more and resolves remaining inconsistencies.
+
 ## Related Designs
 - 
 

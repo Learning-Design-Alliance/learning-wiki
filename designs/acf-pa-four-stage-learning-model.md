@@ -43,6 +43,16 @@ The article proposes a four-stage foreign language speech learning model based o
 - [Acf Pa Improves Intrinsic Motivation](../claims/acf-pa-improves-intrinsic-motivation.md) [+M]
 - [Acf Pa Improves Self Regulated Learning Conceptions](../claims/acf-pa-improves-self-regulated-learning-conceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquisition** (instruct): [Provide guidance](../elements/provide-guidance.md). Learners receive lectures on pronunciation rules.
+2. **Correction** (give feedback): [Provide Feedback](../elements/provide-feedback.md). The AI tool French Assistant provides immediate automated corrective feedback on pronunciation using speech recognition.
+3. **Reflection** (peer assess): [Peer Review](../elements/peer-review.md). Peers assess pronunciation after courses using rubrics covering vowel, consonant, stress, intonation, and fluency.
+4. **Application** (practice): [Practice](../elements/practice.md). Learners complete pronunciation exercises and peer assessment across five learning tasks.
+
+## Principles Applied
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

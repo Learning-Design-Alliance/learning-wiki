@@ -40,6 +40,11 @@ In Experiment 2, the video's setting was reinstated during assessment: after wat
 ### Claims
 - [Exp2 Setting Retention Nonreplication No Context Effects](../claims/exp2-setting-retention-nonreplication-no-context-effects.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the video** (present content): no wiki element named. Participants watch the video whose shooting setting will later serve as the contextual cue.
+2. **Test with setting screenshot** (assess): [Assess performance](../elements/assess-performance.md). Participants complete the retention and application test while a screenshot of the video's setting is presented as the background.
+
 ## Related Designs
 - 
 

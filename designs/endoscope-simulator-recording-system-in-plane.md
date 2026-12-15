@@ -40,6 +40,12 @@ The teaching system is a simulator device consisting of an ultrasound probe, a s
 
 - [Puncture accuracy improved for needle tip distance but not for needle shaft distance after training with the modular system](../claims/needle-tip-accuracy-improved-shaft-not.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulator puncture practice** (practice): [Simulation](../elements/simulation.md). Perform in-plane puncture on a simulated vessel using the ultrasound probe, needle, and endoscope.
+2. **Simultaneous recording** (capture): no wiki element named. Have endoscopic and ultrasound views of the puncture recorded and saved on the computer.
+3. **Blinded expert evaluation** (assess): [Assess performance](../elements/assess-performance.md). Have success, puncture accuracy, and needle tip visualization judged by blinded experts.
+
 ## Related Designs
 
 - [Competency-based modular teaching system for the long-axis in-plane technique](competency-based-modular-in-plane-teaching-system.md)

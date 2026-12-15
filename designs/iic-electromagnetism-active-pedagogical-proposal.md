@@ -40,6 +40,20 @@ The article designed a training proposal for a three-week, 45-hour intensive ele
 - Eg Significant Bema Gain Intensive Course [+M]
 - [Individual Gains Higher Eg](../claims/individual-gains-higher-eg.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive lectures** (active engagement): [In-Class Activities](../elements/in-class-activities.md). Learners attend interactive lectures as part of the intensive electromagnetism course.
+2. **Direct teaching** (content delivery): [Direct instruction](../elements/direct-instruction.md). New electromagnetism content is presented through explicit direct teaching.
+3. **Collaborative work** (peer collaboration): no wiki element named. Learners work together on course tasks in small cohorts.
+4. **Problem-based learning** (problem solving): [Problem Scenario](../elements/problem-scenario.md). Learners tackle electromagnetism content through problem-based learning activities.
+5. **Online simulations** (guided exploration): [Simulation](../elements/simulation.md). Learners use online simulation tools to explore electromagnetic concepts.
+6. **Formative assessment** (feedback): [Formative Assessment](../elements/formative-assessment.md). Ongoing formative assessment monitors learning across the three-week intensive course.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Direct Instruction](../principles/direct-instruction.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

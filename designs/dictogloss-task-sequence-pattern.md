@@ -39,6 +39,18 @@ Dictogloss is a form of dictation in which students hear and reconstruct a whole
 ### Claims
 - [Fof Dictogloss Beats Fom And Fofs Esp Vocabulary](../claims/fof-dictogloss-beats-fom-and-fofs-esp-vocabulary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activate background knowledge** (prepare): [Recall prior knowledge](../elements/recall-prior-knowledge.md). The teacher activates background knowledge with questions before the task begins.
+2. **Read a text** (orient): [Assigned Readings](../elements/assigned-readings.md). Students read a text to build context ahead of the dictation.
+3. **Dictogloss dictation** (present): no wiki element named. The teacher reads a short text containing the new words twice at normal speed while students listen.
+4. **Note what they can** (capture): no wiki element named. Students note down what they could catch of the heard text.
+5. **Group reconstruction** (reconstruct): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Small groups of three reconstruct the whole text together from their notes.
+6. **Compare and analyze versions** (analyze): [Comparing Cases](../elements/comparing-cases.md). Groups compare and analyze the different reconstructed versions to focus on form.
+
+## Principles Applied
+- [Note-taking](../principles/note-taking.md)
+
 ## Related Designs
 - 
 

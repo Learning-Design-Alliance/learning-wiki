@@ -39,6 +39,14 @@ The experimental lessons paired the PhET simulation with a structured student wo
 ### Claims
 - [Phet Solar System Higher Understanding Gain](../claims/phet-solar-system-higher-understanding-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group worksheet with simulation** (inquire): [Team-Based Inquiry](../elements/team-based-inquiry.md). Solve the structured worksheet's questions in groups of four or five during the PhET simulation laboratory activity.
+2. **Gravity variable manipulation** (experiment): [Experimentation](../elements/experimentation.md). Change gravity variables in the simulation to see planetary movement.
+3. **Concluding from discussion** (conclude): no wiki element named. Draw conclusions from the group discussion.
+4. **In-class exercises** (practice): [In-Class Activities](../elements/in-class-activities.md). Complete the final Solar System exercises in class without the PhET simulation.
+5. **Teacher-led review** (review): [Provide guidance](../elements/provide-guidance.md). Be guided by the teacher, who reviews material in class using the same simulation.
+
 ## Related Designs
 - 
 

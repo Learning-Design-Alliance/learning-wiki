@@ -47,6 +47,18 @@ HPBL is the article's modified PBL model in which "problem-based learning method
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running the unit as small-group work on real-world trigger problems with a tutor who guides novices explicitly (guided questions, minimal lecturing, corrective feedback), judged on individual posttest and retention outcomes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Induction** (Trigger): [Problem Scenario](../elements/problem-scenario.md). The lesson opens on a real-world trigger problem.
+2. **Acquisition** (Instruct): [Direct instruction](../elements/direct-instruction.md). The tutor delivers a brief mini-lecture with some guided questions.
+3. **Practice** (Apply): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Small groups work the problem on Patient Information Sheets with a floating tutor.
+4. **Closure** (Correct): [Formative Assessment](../elements/formative-assessment.md). The tutor gives end-of-lesson corrective feedback and summarization.
+5. **Assessment** (Measure): [Summative Assessment](../elements/summative-assessment.md). Individual performance is judged on a posttest and retention outcome.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

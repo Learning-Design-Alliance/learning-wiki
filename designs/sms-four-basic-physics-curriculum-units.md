@@ -39,6 +39,12 @@ A set of four basic physics curriculum units—floating and sinking, air and atm
 ### Claims
 - [Content Specific Transfer Topically Related Units](../claims/content-specific-transfer-topically-related-units.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (anticipate): [Prediction](../elements/prediction.md). Children undergo the predict step of structured trials, committing to outcomes before testing.
+2. **Observe** (test): [Experimentation](../elements/experimentation.md). Children observe the outcomes of the trials' experiments on their own and in small groups.
+3. **Explain** (reconcile): no wiki element named. Children undergo the explain step of the structured trials under teacher guidance.
+
 ## Related Designs
 - 
 

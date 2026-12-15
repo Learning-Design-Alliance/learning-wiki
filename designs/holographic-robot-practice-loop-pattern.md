@@ -39,6 +39,17 @@ A reusable lesson-level design in which a holographic virtual teacher models eac
 ### Claims
 - [Holographic App Outperforms Traditional Pronunciation Practice](../claims/holographic-app-outperforms-traditional-pronunciation-practice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pronunciation modeling** (Model): [Demonstration](../elements/demonstration.md). The holographic robot teacher models the pronunciation of each target word for the children.
+2. **Spoken answer** (Practice): [Drill & Practice](../elements/drill-practice.md). Children say the target word aloud in response to the robot's prompt.
+3. **Speech-recognition feedback** (Feedback): [Immediate Feedback](../elements/immediate-feedback.md). The app judges the child's spoken attempt and tells them right away whether it was correct or incorrect.
+4. **Reward animation** (Motivate): no wiki element named. Each mode ends with Arturito singing and dancing to reward the children and keep them attending to the robot.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

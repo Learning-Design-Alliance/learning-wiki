@@ -41,6 +41,14 @@ A seven-week instructional element in a Fundamental English I course in which al
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dictation sessions** (rehearse): [Drill & Practice](../elements/drill-practice.md). Join ten dictation sessions covering the 100 target words.
+2. **Gap-fill exercises** (practice): [Practice](../elements/practice.md). Fill blanks with the target words.
+3. **Story writing** (produce): [Application](../elements/application.md). Write a short story using seven chosen target words.
+4. **SMS submission** (submit): [Submission](../elements/submission.md). Send that week's answers to the teacher from their mobile phones.
+5. **SMS feedback** (refine): [Provide Feedback](../elements/provide-feedback.md). Receive feedback from the teacher via SMS.
+
 ## Related Designs
 - 
 

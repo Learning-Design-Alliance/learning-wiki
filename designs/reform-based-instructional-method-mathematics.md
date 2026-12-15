@@ -42,6 +42,14 @@ The experimental treatment was a reform-based instructional method combining who
 - [Reform Based Method Better Math Achievement](../claims/reform-based-method-better-math-achievement.md) [+M]
 - [Reform Based Method Better Math Retention](../claims/reform-based-method-better-math-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning-style diagnosis** (profile learners): no wiki element named. Completes the Collin Rose questionnaire so teaching can match auditory, visual and tactile learners.
+2. **Adapted strategies** (adapt instruction): no wiki element named. Experiences varied instructional strategies matched to the identified learning styles.
+3. **Whole-class discussion** (talk mathematics): [Class Discussion](../elements/class-discussion.md). Talks mathematics with every student through whole-class discussion.
+4. **Manipulatives** (concretize concepts): [Concrete Modeling](../elements/concrete-modeling.md). Uses manipulatives provided for demonstration of concepts and student interaction.
+5. **Review exercises** (consolidate & check): [Practice Testing](../elements/practice-testing.md). Ends each lesson with supervised short written review exercises.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The course design combined a lecture series on astrophysical dynamics covering g
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multi-disciplinary lectures** (present): [Lectures](../elements/lectures.md). Build understanding of astrophysical dynamics across gas dynamics, stellar dynamics and plasma physics through a lecture series.
+2. **Extended step-by-step problem** (apply): [Problem Scenario](../elements/problem-scenario.md). Work through a single extended step-by-step problem on the birth and life of a galaxy.
+3. **Parallel expert seminars** (extend): [Seminar Format](../elements/seminar-format.md). Attend parallel seminars on hot topics given by experts and open to a wide scientific audience.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,16 @@ The experimental treatment followed a recurring lesson pattern: students worked 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cartoon primer** (prepare): no wiki element named. Before the unit, students are taught two lessons on reading and drawing cartoons so they can use them.
+2. **Read cartoons** (engage with material): [Assigned Readings](../elements/assigned-readings.md). In subgroups of 5-6, students read cartoons presenting the issue.
+3. **Explain understanding** (elicit thinking): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students verbally explain what they understood from the cartoons.
+4. **Debate the issue** (argue): [Argumentation](../elements/argumentation.md). Students express views on the issue and voice agreement or disagreement with the artist.
+5. **Interrogate the framing** (critique): [Conceptual Questioning](../elements/conceptual-questioning.md). Students consider why the issue was presented the way it was.
+6. **Localize the issue** (connect): no wiki element named. Students relate the presented issue to their own local area.
+7. **Draw their own cartoons** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Students produce their own cartoons about the water issue, with an award for the best one.
+
 ## Related Designs
 - 
 

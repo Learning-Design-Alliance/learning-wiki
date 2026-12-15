@@ -41,6 +41,15 @@ Project MSSELL (DRL-0822343) provided treatment teachers ongoing bi-weekly, 90-m
 ## Patterns Used
 - [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): delivering daily science instruction to sixth-grade ELLs through a curriculum that integrates science content with academic-English and literacy objectives — pre-taught vocabulary, expository text features, and decoding scaffolded into each lesson
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-teach vocabulary** (prepare): [Direct instruction](../elements/direct-instruction.md). Pre-teaches each lesson's academic vocabulary before students meet the science content.
+2. **Pronunciation and decoding** (practice): no wiki element named. Has students work pronunciation and decoding of academic terms within the daily literacy-infused science block.
+3. **Read expository science text** (read): no wiki element named. Engages students with expository text features embedded in the highly-structured science curriculum.
+4. **Hands-on 5E activities** (explore): no wiki element named. Carries out hands-on 5E science activities under the structured curriculum.
+5. **Questioning and scaffolding** (support): [Provide guidance](../elements/provide-guidance.md). Supports students through embedded questioning and scaffolding during instruction.
+6. **Cooperative group work** (collaborate): no wiki element named. Works through lesson tasks in cooperative groups with technology integration.
+
 ## Related Designs
 - 
 

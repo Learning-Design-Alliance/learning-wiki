@@ -40,6 +40,13 @@ The AI module combines "a rule-based, explainable interpretation engine with opt
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select findings** (capture observations): no wiki element named. Select predefined device-specific findings and optionally add free-text notes.
+2. **Automated interpretation** (score rules): no wiki element named. The rule engine scores rules against the selections, falling back when no live model is available.
+3. **Structured feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receive a technical summary, possible device-related causes, suggested verification steps and teaching notes as structured JSON.
+4. **Compare hypotheses** (compare hypotheses): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Compare fault hypotheses with the structured feedback.
+
 ## Related Designs
 
 - [ProPACT Hybrid-AI feedback system with five feedback tools and hierarchical trigger policy](propact-hybrid-ai-feedback-system-five-tools.md)

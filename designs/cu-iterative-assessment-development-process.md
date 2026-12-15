@@ -43,6 +43,14 @@ CU's four upper-division assessments were developed through an iterative design 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consensus goals** (anchor): [Learning Goals](../elements/learning-goals.md). Faculty articulate consensus course-scale learning goals with those who taught the course.
+2. **Draft questions** (draft): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Faculty working groups draft free-response questions targeting the consensus goals.
+3. **Expert review** (vet): [Review](../elements/review.md). Experts review the drafted questions before students encounter them.
+4. **Think-aloud interviews** (probe): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). 5-15 student volunteers think aloud on the draft items, exposing their reasoning.
+5. **Classroom testing** (test, revise): [Assess performance](../elements/assess-performance.md). Items are tested in class and revised based on classroom performance, iterating the cycle.
+
 ## Related Designs
 
 - [MCS development pattern: free-response reasoning and interviews guide multiple-choice distracter design with faculty review](mcs-survey-development-pattern.md)

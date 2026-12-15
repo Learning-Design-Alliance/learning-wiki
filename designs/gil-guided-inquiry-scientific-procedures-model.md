@@ -45,6 +45,19 @@ The Guided Inquiry Learning model, as applied in this study, lets students disco
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): discovering respiratory-system concepts by running a facilitated sequence from problem identification and hypothesis formulation through experiments to discussion, conclusions, and peer communication
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification** (pose the problem): [Problem Scenario](../elements/problem-scenario.md). Students cooperatively discuss the problems the teacher conveys to open the inquiry.
+2. **Hypothesis formulation** (predict): [Prediction](../elements/prediction.md). Students formulate hypotheses about the identified problem before testing them.
+3. **Experiments** (test): [Experimentation](../elements/experimentation.md). Students run experiments to discover respiratory-system concepts within the facilitated sequence.
+4. **Discussion** (sensemake): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Students discuss findings together while the teacher responds to their ideas and steers a productive inquiry pathway.
+5. **Conclusions** (conclude): no wiki element named. Students draw conclusions from their experimental evidence as a staged step of the procedure.
+6. **Peer-to-peer communication** (share): no wiki element named. Students communicate their conclusions to one another as the final step of the sequence.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 
 - [Unit-level enactment sequence for Inquiry Collaboration Project Based Learning: from problem formulation to communicating results](icpbl-problem-to-product-enactment-sequence.md)

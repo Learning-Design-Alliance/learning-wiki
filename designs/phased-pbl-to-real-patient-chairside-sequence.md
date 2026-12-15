@@ -41,6 +41,12 @@ The chairside teaching process was divided into three stages with a consistent f
 ### Claims
 - [Pbl Cbl Seminar Blended Chairside Model](pbl-cbl-seminar-blended-chairside-model.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial phase (Weeks 1–2)** (Simulated practice): [Simulation](../elements/simulation.md). Students work through pre-prepared PBL cases and practice procedures on a simulated head model before touching real patients.
+2. **Mid-phase (Weeks 3–4)** (Guided application): [Case-Based Learning](../elements/case-based-learning.md). Students move to real typical cases and discuss them in seminar.
+3. **Later phase (Weeks 5–12)** (Independent practice): [Whole-task performance](../elements/whole-task-performance.md). Students carry out comprehensive examination of all oral conditions and systematic treatment planning on their own.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ To attract students, the program runs Instagram and TikTok channels 'predominant
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Social media channels** (attract): [Gain attention](../elements/gain-attention.md). Watch student-run Instagram and TikTok content reporting on physics and life in academia to become aware of studying physics in Siegen.
+2. **Layman brochure and video** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Engage with the brochure 'Elementarteilchenphysik' and its accompanying video as a layman introduction to elementary particle physics and the Standard Model.
+3. **Podcast listening** (extend): no wiki element named. Listen to podcast contributions on 'Strange & Charming' and the University science podcast 'Spark!' to hear more about physics and academia.
+
 ## Related Designs
 - 
 

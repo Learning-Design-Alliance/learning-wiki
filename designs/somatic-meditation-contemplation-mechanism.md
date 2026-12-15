@@ -41,6 +41,12 @@ The article proposes that a two-part contemplative practice — a guided somatic
 - [Somatic Meditation Em Awareness](../claims/somatic-meditation-em-awareness.md) [+M]
 - [Em Practice Curiosity Motivation](../claims/em-practice-curiosity-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Somatic meditation** (open attention): [Attention](../elements/attention.md). Guides students to direct attention through their bodies and outward into surrounding space, reducing distractions toward mental openness.
+2. **Contemplation of electromagnetic phenomena** (connect): [Integration](../elements/integration.md). Students contemplate electromagnetic phenomena so formal physical principles connect to their personal experience.
+3. **Written reflection** (reflect): [Reflection](../elements/reflection.md). Students submit a written reflection on the completed practice, graded on completion only.
+
 ## Related Designs
 - 
 

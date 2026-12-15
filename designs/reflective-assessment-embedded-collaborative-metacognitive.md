@@ -46,6 +46,14 @@ Reflective assessment is a framework in which students reflect on criteria or le
 - [Low Achievers Collective Responsibility Knowledge Building](../claims/low-achievers-collective-responsibility-knowledge-building.md) [+M]
 - [Discourse Improved During Reflective Assessment](../claims/discourse-improved-during-reflective-assessment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **KCA assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Students answer embedded KCA questions whose data are collected automatically and presented ready-for-use.
+2. **Data sensemaking** (interpret): [Data Analysis](../elements/data-analysis.md). Students use prompt sheets and structured supports to make sense of their assessment data.
+3. **Criteria reflection** (self-judge): [Self-Assessment](../elements/self-assessment.md). Students reflect on criteria or learning goals and generate their own feedback.
+4. **Improve ongoing learning** (improve): no wiki element named. Students direct their own efforts to improve their ongoing learning rather than follow a predetermined step.
+5. **Peer scaffolding** (scaffold): no wiki element named. Students scaffold one another's metacognitive development through social modeling as the community builds knowledge.
+
 ## Related Designs
 
 - [A conceptual design framework for PST collaborative inquiry combining knowledge building principles with collaborative-analytics reflective assessment](collaborative-analytics-reflective-assessment-design-framework.md)

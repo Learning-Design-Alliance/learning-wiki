@@ -43,6 +43,13 @@ A compulsory module in the internship curriculum at a private tertiary care hosp
 - [Qps Module Improves Systems Thinking Sts](../claims/qps-module-improves-systems-thinking-sts.md) [+M]
 - [Qps Module Improves Knowledge Efficacy](../claims/qps-module-improves-knowledge-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-module online assessment** (measure baseline): [Assess performance](../elements/assess-performance.md). Administers a pre-module online assessment through the institutional Virtual Learning Environment before teaching begins.
+2. **Didactic lectures** (build knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Morning lectures during the two in-person teaching days cover quality and patient safety, the science of safety, error disclosure, safety culture, and conflict management.
+3. **Facilitated group-based applied learning** (apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Interns apply the content in facilitated groups through case-based learning on learning from defects, a communication lab, and structured case-based discussions.
+4. **Post-module assessment** (measure mastery): [Summative Assessment](../elements/summative-assessment.md). A post-module assessment concludes the module and captures learning gains.
+
 ## Related Designs
 - 
 

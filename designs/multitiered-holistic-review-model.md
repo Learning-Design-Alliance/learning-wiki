@@ -41,6 +41,15 @@ The article describes a two-tier review model in which all applicants are review
 - [Holistic Review Increased Urm Applicants Reviewed](../claims/holistic-review-increased-urm-applicants-reviewed.md) [+M]
 - [Multitiered Review Uniform Assessments Residual Differences](../claims/multitiered-review-uniform-assessments-residual-differences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Application submission** (submit): no wiki element named. Applicants submit their materials for review at the structured checkpoint of the centralized admissions process.
+2. **Tier triage** (screen): no wiki element named. Applications are sorted into tiers by GPA and GRE thresholds, with Tier I routed straight to formal committee review.
+3. **Internal committee review** (pre-review): [Assess performance](../elements/assess-performance.md). Tier II applicants are scored by an internal committee of three doctoral-degree-holding deans.
+4. **Advancement gate** (filter): no wiki element named. Tier II applicants move forward only when at least two of three internal reviewers judge them potentially acceptable.
+5. **Blind formal committee review** (score): [Assess performance](../elements/assess-performance.md). The formal admissions committee scores all advancing applications without knowing their tier labels, so triage does not bias scoring.
+6. **Admission decision** (decide): no wiki element named. Deans use the averaged committee scores to make final admission decisions.
+
 ## Related Designs
 - 
 

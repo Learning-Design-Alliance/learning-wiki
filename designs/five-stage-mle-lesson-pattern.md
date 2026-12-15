@@ -46,6 +46,17 @@ The article's Table 1 presents a five-stage English lesson enacting MLE: (1) aro
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curiosity arousal** (Hook): [Gain attention](../elements/gain-attention.md). Arouses excitement and curiosity with materials.
+2. **Explicit goals** (Orient): no wiki element named. Announces the lesson's explicit learning goals to students.
+3. **Meaning mediation** (Explain): [Provide guidance](../elements/provide-guidance.md). Mediates meaning through explanation and responsibility questions.
+4. **Critical questioning** (Probe): [Conceptual Questioning](../elements/conceptual-questioning.md). Works on vocabulary with videos and poses critical why and how questions.
+5. **Transfer task** (Apply): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Creates group posters that transfer learning beyond the class.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Examples
 -
 

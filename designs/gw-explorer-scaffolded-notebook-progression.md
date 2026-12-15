@@ -46,6 +46,12 @@ The curriculum is "built as a progressive sequence of computational Jupyter note
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing the notebook series so students first build conceptual footing in gravitational-wave physics, then practice analysis in simplified simulated workflows, and finally run authentic GW data-analysis workflows by the end of the sequence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational GW physics** (build footing): [Guided Practice](../elements/guided-practice.md). Guides students through early notebooks that weave narrative, executable code, and guided exercises to build conceptual and computational footing.
+2. **Simulated analysis practice** (practice): [Simulation](../elements/simulation.md). Has students practice analysis skills in simplified simulated GW workflows.
+3. **Authentic data analysis** (authenticate): [Data Analysis](../elements/data-analysis.md). Has students run authentic GW data-analysis workflows by the end of the sequence.
+
 ## Related Designs
 
 - [Gradual-difficulty Jupyter Notebook curriculum combining in-person introductory sessions with asynchronous application notebooks](gradual-difficulty-jn-lab-curriculum.md)

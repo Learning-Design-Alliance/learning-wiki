@@ -42,6 +42,17 @@ The article proposes a pedagogical framework that connects flipped preparation, 
 - [Rubric Dimension Gains Creativity Design Problem Solving](../claims/rubric-dimension-gains-creativity-design-problem-solving.md) [+M]
 - [Interviews Flipped Readiness Genai Supplementary](../claims/interviews-flipped-readiness-genai-supplementary.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare** (prepare): no wiki element named. Complete structured pre-class videos and readiness checks connected to in-class work.
+2. **Calibrate** (calibrate): no wiki element named. Study feasible exemplars in the gallery to calibrate feasibility judgement.
+3. **Explore** (explore): no wiki element named. Use the GenAI module for early visual exploration and prototyping of knit yarn ideas.
+4. **Make** (make): [Practice](../elements/practice.md). Move into hands-on studio practice for material realization of designs.
+5. **Refine** (refine): [Provide Feedback](../elements/provide-feedback.md). Refine work through instructor feedback on feasibility in the studio.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

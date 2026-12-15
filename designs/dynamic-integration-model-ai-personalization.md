@@ -41,6 +41,18 @@ The Dynamic Integration Model is the article's proposed framework for teacher-le
 - [Enape Relevance Equity Correlation R072](../claims/enape-relevance-equity-correlation-r072.md) [+M]
 - [Enape Access Performance Correlation R091](../claims/enape-access-performance-correlation-r091.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inputs** (Gather inputs): no wiki element named. Collect student diagnostics, instructor-defined pedagogical parameters, and ethical guardrails before any AI processing.
+2. **Orchestration** (Orchestrate): no wiki element named. Teachers interpret diagnostics and design master prompts that steer the AI toolkit.
+3. **Scalability** (Generate content): [Adaptive Learning](../elements/adaptive-learning.md). A toolkit of content variation engine, LLM, RAG safety filter, and teacher dashboard generates differentiated content and subgroup-tailored feedback.
+4. **Implementation** (Deliver instruction): [Technology Integration](../elements/technology-integration.md). AI-augmented instruction reaches students in class without replacing the teacher.
+5. **Feedback** (Close loop): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). A diagnostic and clustering tool feeds performance patterns back into the loop for continuous improvement.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 - 
 

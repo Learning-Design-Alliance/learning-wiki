@@ -43,6 +43,16 @@ A faculty development program of two workshops (total 40 hours of direct contact
 ## Patterns Used
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): participants study critical thinking itself and its pedagogy (Bloom's-taxonomy questioning, active strategies, facilitation) in the workshops, apply them by teaching their own BSN students between sessions, and structured reflections plus course-grid critique tie the learning to that real teaching practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workshop 1: learn critical thinking pedagogy** (introduce): [In-Class Activities](../elements/in-class-activities.md). Study critical thinking itself and its pedagogy through Bloom's-taxonomy questioning and active strategies.
+2. **Apply in own teaching** (apply): [Application](../elements/application.md). Attempt to apply workshop learning in their BSN teaching practice between the two workshops.
+3. **Submit reflections** (reflect): no wiki element named. Submit written reflections connecting the workshop learning to their real teaching practice.
+4. **Workshop 2: critique course grids** (critique): no wiki element named. Have their course grids critiqued for curriculum alignment in the second workshop.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Teacher Training Program for Gifted Education (TTPGE)](ttpge-certificate-program.md)

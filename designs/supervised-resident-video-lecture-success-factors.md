@@ -44,6 +44,15 @@ The article's Table 2 enumerates the design characteristics the authors identify
 ### Claims
 - [Resident Presentation Preparation Benefits](../claims/resident-presentation-preparation-benefits.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Search & prepare** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Resident presenters search the literature and prepare an up-to-date review of their assigned surgical topic.
+2. **Expert supervision** (guide): [Provide guidance](../elements/provide-guidance.md). An established expert supervises preparation and presentation and defines the learning objectives.
+3. **Quality control** (revise): no wiki element named. The prepared material is submitted for strict quality control and professional revision before publication.
+4. **Interactive presentation** (present): [Lectures](../elements/lectures.md). The resident delivers a 15–20 minute video presentation of the topic to the audience.
+5. **Audience questioning** (test): [Practice Testing](../elements/practice-testing.md). The presenter asks the audience 3–5 questions to test their knowledge during the talk.
+6. **Expert-led discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The expert opens a 10-minute additional discussion of the presentation with the residents.
+
 ## Related Designs
 - Usz Surgical Resident Youtube Channel
 

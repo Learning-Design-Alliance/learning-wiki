@@ -40,6 +40,13 @@ A two-and-a-half-hour, three-part face-to-face workshop delivered to memory-clin
 ### Claims
 - [Workshop Improves Clinician Self Efficacy Dementia Diagnosis](../claims/workshop-improves-clinician-self-efficacy-dementia-diagnosis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Goals and challenges** (orient): [Open-Ended Discussion](../elements/open-ended-discussion.md). Opens the workshop by covering its goals and discussing the challenges clinicians face.
+2. **Didactic SPIKES-D content** (instruct): [Direct instruction](../elements/direct-instruction.md). Presents best-practice guidelines for delivering a dementia diagnosis, predominantly the SPIKES-D protocol.
+3. **Video scenarios** (exemplify): [Demonstration](../elements/demonstration.md). Shows three videos of mock diagnostic feedback meetings.
+4. **Rate and discuss** (evaluate): [Comparing Cases](../elements/comparing-cases.md). Participants rate and discuss the scenarios, judging poor and good practice against the SPIKES-D guidelines.
+
 ## Related Designs
 - 
 

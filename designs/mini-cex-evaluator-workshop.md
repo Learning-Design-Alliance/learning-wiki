@@ -39,6 +39,14 @@ To ensure reliability and validity and optimize educational impact, the hospital
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (baseline check): no wiki element named. Gives all selected evaluators a pretest at the start of the workshop.
+2. **Special lecture** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the background, principle, concept, purpose, function, and procedure of the mini-CEX.
+3. **Video** (demonstrate): no wiki element named. Shows a video on the mini-CEX as part of the workshop.
+4. **Group discussion** (discuss): no wiki element named. Has the selected evaluators discuss the mini-CEX together in group discussion.
+5. **Simulation practice** (practice): [Simulation](../elements/simulation.md). Conducts simulation practice of mini-CEX assessment at the end of the workshop.
+
 ## Related Designs
 - 
 

@@ -47,6 +47,13 @@ A free, expert-curated YouTube channel from University Hospital Zurich that rele
 - [Local Audience Positive Learning Experience 94 Percent](../claims/local-audience-positive-learning-experience-94-percent.md) [+M]
 - [Surgical Video Lectures Online User Motivations](../claims/surgical-video-lectures-online-user-motivations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supervised preparation** (prepare): [Provide guidance](../elements/provide-guidance.md). A resident prepares a 20-minute lecture under an expert's close supervision.
+2. **Recorded lecture** (present): [Lectures](../elements/lectures.md). The prepared lecture is professionally recorded, edited, and released as a video presentation.
+3. **Interactive questions** (practice): [Practice Testing](../elements/practice-testing.md). Viewers answer the interactive questions embedded in each video.
+4. **Expert-led discussion** (discuss): [Class Discussion](../elements/class-discussion.md). A final discussion led by the expert closes the presentation.
+
 ## Related Designs
 - 
 

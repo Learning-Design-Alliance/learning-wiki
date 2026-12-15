@@ -38,6 +38,12 @@ At South Fayette Township School District (PA), R&D operates as a culture of exp
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-scale trial** (experiment): [Experimentation](../elements/experimentation.md). Teachers test new tools and ideas on a small scale in low-stakes settings like after-school clubs, summer programs, or elective courses.
+2. **Engagement check** (evaluate): no wiki element named. Judges each trial's success by student interest and engagement rather than standardized metrics.
+3. **Scale into curriculum** (integrate): no wiki element named. Practices that proved successful at small scale are integrated into the broader curriculum.
+
 ## Related Designs
 
 - [Tough as Nails project: a K-8 coding pathway research-practice partnership in Kentucky Appalachia](tough-as-nails-project.md)

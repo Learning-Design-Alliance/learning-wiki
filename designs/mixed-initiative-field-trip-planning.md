@@ -39,6 +39,14 @@ The article's organizing framework applies Horvitz's mixed-initiative interactio
 ### Claims
 - [Fieldtriporganizer Support Autonomy Anxiety Motivation](../claims/fieldtriporganizer-support-autonomy-anxiety-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Filter point-of-interest information** (narrow options): no wiki element named. Information filtering narrows the points of interest and activities the teacher can browse before choosing.
+2. **Select places and activities** (lead design): [Decision-Making](../elements/decision-making.md). The teacher stays in full control of the design process and chooses the places and activities for the trip.
+3. **Delegate consistency checks** (verify plan): no wiki element named. The system takes over the burdensome consistency checks on the teacher's draft itinerary.
+4. **Optimize the itinerary** (compute schedule): no wiki element named. The system computes the schedule taking the shortest time for the chosen places, solved as a Travelling Salesman Problem.
+5. **Read feasibility annotations** (inform adjustment): no wiki element named. Feasibility annotations show the teacher whether the plan fits the time constraints, grounded in the optimized schedule.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ Across the LHC exercises students act as analysts by filtering events rather tha
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take the analyst role** (position): [Agentic Data-Engagement Positions](../elements/agentic-data-engagement-positions.md). Students act as analysts working with real, uncleaned collider event data rather than receiving pre-cleaned data.
+2. **Judge event quality** (evaluate): [Decision-Making](../elements/decision-making.md). Determine which events are worth keeping based on quality criteria such as muon tracks.
+3. **Filter the events** (select): [Data Analysis](../elements/data-analysis.md). Filter the event sample down to the best candidates, e.g. keeping only dilepton Z decays.
+4. **Build the mass plot** (construct): [Creating Visual Representations](../elements/creating-visual-representations.md). Construct a mass plot from the filtered events so the mass peak stands out from noise.
+
 ## Related Designs
 
 - [LHC masterclass data exercises and analysis software for ATLAS, ALICE, and CMS](lhc-masterclass-data-exercises.md)

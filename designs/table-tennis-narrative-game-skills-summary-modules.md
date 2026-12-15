@@ -40,6 +40,13 @@ The article's table tennis course is organized into a narrative module using sto
 - [Table Tennis Improved Male Total Gms](../claims/table-tennis-improved-male-total-gms.md) [+M]
 - [Table Tennis Improved Female Total Gms](../claims/table-tennis-improved-female-total-gms.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrative** (orient): no wiki element named. Opens the session with story-based introductions.
+2. **Game** (energize): [Learning Mechanic](../elements/learning-mechanic.md). Plays games that build enthusiasm through previously imported stories.
+3. **Skills** (practice): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Progresses from ball familiarity through imitation to mastering skills.
+4. **Summary** (consolidate): no wiki element named. Closes the session with relaxing and communicating.
+
 ## Related Designs
 - 
 

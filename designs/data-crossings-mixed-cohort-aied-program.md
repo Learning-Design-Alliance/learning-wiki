@@ -47,6 +47,14 @@ Data Crossings is an NSF-funded (ExLENT initiative) year-long AI education progr
 - [Applicant Motivations Ethics Convergence Data Crossings](../claims/applicant-motivations-ethics-convergence-data-crossings.md) [+M]
 - [Comfort With Ai Rose First Month Data Crossings](../claims/comfort-with-ai-rose-first-month-data-crossings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explorations no-code course** (Foundations): [Data Analysis](../elements/data-analysis.md). Build AI and data literacy by exploring datasets and interpreting model outputs without programming syntax.
+2. **Experiential Learning Studios** (Application): [Application](../elements/application.md). Apply emerging AI and data skills in facilitated, project-based studios alongside the course.
+3. **Team-based capstone projects** (Integration): no wiki element named. Demonstrate socio-technical judgment by producing a team capstone applying AI in policy, organizational, and community contexts.
+4. **In-situ experiential learning** (Immersion): [Application of Knowledge](../elements/application-of-knowledge.md). Carry AI skills into real workplaces through internships or the RAISEuP fellowship.
+5. **Superskills workshops** (Supplement): no wiki element named. Round out the year with workshops on transferable "superskills".
+
 ## Related Designs
 - 
 

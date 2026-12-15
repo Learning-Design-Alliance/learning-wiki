@@ -47,6 +47,12 @@ The RFPETM converts faculty research results into a teaching project library of 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the pharmacology experimental course from self-study foundations (literature, online resources, virtual simulations) through guided research-shaped planning (designing routes and feasibility analyses under teacher review) to students independently executing research-derived experiments as their own small studies
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-study foundations** (prepare): [Research](../elements/research.md). Students search literature and use online resources and virtual simulations to build foundational knowledge.
+2. **Guided planning** (plan): [Guided Inquiry](../elements/guided-inquiry.md). Students design experimental routes and plans and complete feasibility analysis under teacher review.
+3. **Independent experiments** (execute): [Experimentation](../elements/experimentation.md). Students independently carry out the research-derived pharmacology experiments as their own small studies.
+
 ## Related Designs
 - 
 

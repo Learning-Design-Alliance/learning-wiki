@@ -41,6 +41,14 @@ The intervention was a balance circuit training on varying surfaces with eight s
 ### Claims
 - [Balance Training Improves Dynamic Balance Only](../claims/balance-training-improves-dynamic-balance-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group sessions** (attend): no wiki element named. Train twice weekly for 12 weeks in groups of 10–12.
+2. **Circuit rotation** (practice): [Practice](../elements/practice.md). Rotate through eight 5-minute balance stations on varying surfaces.
+3. **Reactive re-stabilization** (challenge): no wiki element named. Respond to perturbations that force permanent re-stabilization.
+4. **Progressive difficulty** (adapt): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Face exercises made harder by strap tension, partner distance or vision removal to match skill level.
+5. **New exercise set** (renew): no wiki element named. Switch to a replaced set of exercises after six weeks to keep training challenging.
+
 ## Related Designs
 
 - [Eight-week progressive plyometric training program of 20 exercises at 80-100% intensity added after warm-up to volleyball sessions](eight-week-plyometric-program-hearing-impaired.md)

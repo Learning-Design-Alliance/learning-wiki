@@ -39,6 +39,16 @@ A four-part instructional pattern built on 4-word semantic word families for 3 k
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-teach key words** (direct teaching): [Direct instruction](../elements/direct-instruction.md). Pre-teaches the 3 key vocabulary words selected for each basal story.
+2. **Substitute similar-meaning words** (guided practice): [Guided Practice](../elements/guided-practice.md). Substitutes similar-meaning target words and queries how the new word changes meaning.
+3. **Infer untaught words** (independent inference): [Practice](../elements/practice.md). Substitutes untaught target words so students infer meaning from the story context.
+4. **Present personal sentences** (personal application): no wiki element named. Has students present sentences about their own experience using the vocabulary.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

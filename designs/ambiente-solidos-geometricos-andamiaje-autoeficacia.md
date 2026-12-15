@@ -40,6 +40,17 @@ Ambiente de aprendizaje computacional para geometría en educación básica prim
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Estudiar contenidos del módulo** (present): no wiki element named. Estudia la información textual y gráfica de cada uno de los tres módulos de aprendizaje.
+2. **Realizar actividades** (practice): no wiki element named. Trabaja las actividades incluidas en cada módulo del ambiente computacional.
+3. **Andamiaje de autoeficacia** (motivate): [Self-Assessment](../elements/self-assessment.md). Elige metas, se autoevalúa y encuentra mensajes motivacionales que promueven experiencias de éxito.
+4. **Evaluación final** (assess): [Summative Assessment](../elements/summative-assessment.md). Responde la evaluación final de diez preguntas al terminar los módulos.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+- [Motivation](../principles/motivation.md)
+
 ## Related Designs
 
 - [Modelo de evaluación formativa para cursos virtuales de matemáticas integrado con analítica de aprendizaje](modelo-evaluacion-formativa-matematicas-virtuales.md)

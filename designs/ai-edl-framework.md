@@ -39,6 +39,9 @@ The AI-Educational Development Loop is a conceptual framework modeling adaptive,
 ### Claims
 - 
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): in its writing-intensive teacher-prep courses, the teacher first sets criteria and the AI's role (materials, answer keys, grading rubric fed to the agent), students produce their own written responses as trials, the AI assesses only within that rubric-constrained role, and human reflection on the AI's assessment drives revision or loop continuation
+
 ## Related Designs
 - 
 

@@ -45,6 +45,16 @@ The POEEd strategy is this study's extension of the Predict-Observe-Explain inqu
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the design's core sequence runs the POE phases—students predict links between the chemistry concept and the SSI, observe/collect data through experiments, observation and literature study, then explain whether their predictions held, with the Extend step added on top
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (elicit predictions): [Prediction](../elements/prediction.md). Taking the SSI as the learning starting point, students analyze the social problem and predict links between the chemistry concept and the issue.
+2. **Observe** (gather evidence): [Experimentation](../elements/experimentation.md). Students collect data through literature study, observation, experimentation and discussion.
+3. **Explain** (evaluate evidence): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Students explain how accurate their predictions were, using the evidence they collected.
+4. **Extend** (deliberation): [Position Development](../elements/position-development.md). Students argue and decide on the SSI's dimensions, discussing the issue related to the chemistry concept in depth.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

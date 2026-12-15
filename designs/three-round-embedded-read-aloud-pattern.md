@@ -45,6 +45,13 @@ This pattern structures an eight-week intervention in which each picture book is
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): running each picture book's three read-aloud rounds as a story cycle — pre-teaching key vocabulary around the first reading, then checking comprehension with text-based questions and extending into inferential why/how inquiry in later rounds
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Round-one read-aloud with vocabulary teaching** (pre-teach vocabulary): [Direct instruction](../elements/direct-instruction.md). Hears the picture book read aloud while receiving vocabulary teaching with picture cards, synonyms and antonyms.
+2. **Morpheme game** (practice): [Practice](../elements/practice.md). Plays a morpheme game applying the newly taught vocabulary.
+3. **Round-two text-based questions** (check comprehension): [Structured Questioning](../elements/structured-questioning.md). Answers text-based questions on the story (Q&A group) or plays a body-movement word game requiring inhibition of learned responses (EF group).
+4. **Round-three inferential inquiry** (extend inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Engages in inferential why and how inquiries (Q&A group) or judges the veracity of active/passive, plausible/implausible sentences (EF group).
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The course organized preventive medicine content into "five distinct case themes
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the course so each case's content is delivered as online video self-study (280 minutes per case plus virtual simulation) while the in-person periods are reserved for interactive case-teaching sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online self-study** (Deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Work through each case's content as online video self-study before the in-person sessions.
+2. **Virtual simulation** (Practice): [Simulation](../elements/simulation.md). Engage with virtual simulation periods alongside the video self-study for each case.
+3. **Lectures** (Instruct): no wiki element named. Attend lecture periods covering the case's preventive-medicine content.
+4. **Case-teaching sessions** (Apply): [Case-Based Learning](../elements/case-based-learning.md). Work through clinically linked cases in interactive in-person case-teaching sessions.
+
 ## Related Designs
 - 
 

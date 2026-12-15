@@ -39,6 +39,17 @@ The article describes a commonly used structured progression for teaching scalpe
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing scalpel skill instruction from theoretical pre-learning and expert demonstration, through feedback-rich part-task practice on inanimate objects and wax simulation, to supervised real performance debriding peers' callus and treating public patients in the clinic
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory & demonstration** (Model): [Demonstration](../elements/demonstration.md). Learners receive theoretical content and observe the scalpel skill demonstrated before attempting it.
+2. **Part-task practice on inanimate objects** (Automate): [Part-task practice](../elements/part-task-practice.md). Learners practice scalpel skills in isolation on inanimate materials such as oranges, soap, cork, potatoes, and wax.
+3. **Low-fidelity wax simulation** (Simulate): [Simulation](../elements/simulation.md). Learners debride wax from wax-impregnated materials attached to a colleague's foot as a low-fidelity simulation.
+4. **Peer callus practice** (Apply): [Practice](../elements/practice.md). Learners debride actual callus from fellow students.
+5. **Real patients in clinic** (Transfer): no wiki element named. Learners treat members of the public in the university clinic.
+
 ## Related Designs
 - 
 

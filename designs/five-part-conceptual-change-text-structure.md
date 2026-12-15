@@ -41,6 +41,17 @@ The conceptual change text designed in this study "is made up of five parts and 
 ### Claims
 - Posner Conceptual Change Four Conditions [+M]
 
+## Patterns Used
+- [Develop Understanding](../patterns/develop-understanding.md): running its conceptual-change sequence as a lesson arc: eliciting existing ideas via a diagnostic problem situation, refuting common wrong answers while explaining the scientific concept, checking revised understanding by having students restate their views, and applying to new problem situations for transfer
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem situation** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Presents a problem situation that surfaces students' misconceptions and creates dissatisfaction.
+2. **Common wrong answers** (confront): no wiki element named. Presents common wrong answers so students meet typical errors before the correct explanation.
+3. **Scientific explanation** (instruct): [Direct instruction](../elements/direct-instruction.md). Explains the scientific concepts, supported by a video.
+4. **Restating views** (revise): [Model Revision](../elements/model-revision.md). Asks students to restate their views after receiving the scientific explanation.
+5. **Transfer problems** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Provides new problem situations to solve with the newly learned concepts.
+
 ## Related Designs
 - 
 

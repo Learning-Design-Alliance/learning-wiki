@@ -48,6 +48,12 @@ The authors propose an MBCL deep learning model in which students' cooperative s
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): the design runs the feedback loop in real time: students' cooperative study progress on shared whiteboards surfaces their thinking, the instructor reviews it instantly to diagnose difficulties and give targeted advice, and students then do additional cooperative study that revisits and applies the ideas
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Visible cooperative study** (surface thinking): [Virtual Whiteboards](../elements/virtual-whiteboards.md). Students study cooperatively with their progress visible in real time on shared LiveBoard electronic whiteboards.
+2. **Instructor advice** (advise instantly): [Provide guidance](../elements/provide-guidance.md). The instructor monitors the shared whiteboards, captures the visible thinking, and gives timely advice without giving expected answers.
+3. **Additional cooperative study** (deepen learning): no wiki element named. Students do further cooperative study that revisits and applies the ideas toward knowledge integration and synthesis.
+
 ## Related Designs
 
 - [MBCL platform: iPad, Apple Pencil, LiveBoard, Google Forms, Google Drive, and Blackboard for in-class cooperative learning](mbcl-platform.md)

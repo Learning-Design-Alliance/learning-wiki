@@ -42,6 +42,11 @@ A five-hour workplace-based BLS certification programme in which the training "w
 ### Claims
 - [Vr Bls Short Term Knowledge Advantage](../claims/vr-bls-short-term-knowledge-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group VR training** (practice): [Simulation](../elements/simulation.md). Trains healthcare professionals in BLS in group format, each student choosing two virtual scenarios with instructor support on a sensorized torso.
+2. **Individual practical test** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Certifies each student through an individual practical test using the VR goggles.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ The article grounds its textbook development in contextual theory, under which "
 - [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+W]
 - [Authors report, without measuring character, that a character-education thematic textbook strengthens students' character](../claims/character-textbook-strengthens-student-character.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily-life illustration** (Contextualize): [Contextualization](../elements/contextualization.md). Encounters theme lessons through illustrations of daily events that carry character education.
+2. **Problem-solving** (Construct): no wiki element named. Actively builds own knowledge by working through problems.
+3. **Drawing conclusions** (Consolidate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Draws conclusions from the problem-solving work.
+4. **Formulating ideas** (Articulate): no wiki element named. Expresses conclusions in the learner's own words.
+
+## Principles Applied
+- [Character Education](../principles/character-education.md)
+
 ## Related Designs
 - 
 

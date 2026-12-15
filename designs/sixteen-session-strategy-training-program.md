@@ -40,6 +40,12 @@ The study's instructional element is a quasi-experimental training program in wh
 ### Claims
 - [Metacognitive Group Highest Reading Scores](../claims/metacognitive-group-highest-reading-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screen and group** (homogenize learners): [Assess performance](../elements/assess-performance.md). Take a proficiency/placement test so learners can be divided into homogeneous intact classes before treatment.
+2. **Strategy training sessions** (teach strategies): [Direct instruction](../elements/direct-instruction.md). Participate in sixteen sessions of training in one strategy from Brown's taxonomy, taught according to Oxford's training model.
+3. **Outcome measure** (assess reading): [Summative Assessment](../elements/summative-assessment.md). Complete three TOEFL reading passages with 50 multiple-choice questions that serve as the outcome measure.
+
 ## Related Designs
 - 
 

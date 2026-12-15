@@ -41,6 +41,13 @@ The instructional intervention comprised "a two-phase description of an imaginar
 - [Nonlinear Achievement Growth Pattern](../claims/nonlinear-achievement-growth-pattern.md) [+M]
 - [Fluid abilities (Gf) significantly predicted the rate of learning, whereas crystallized abilities (Gc) significantly predicted final learning performance in a one-week instructional process](../claims/gf-rate-gc-final-level-learning.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture/discussion** (present): [Direct instruction](../elements/direct-instruction.md). Introduces the imaginary science of Xenograde Systems through lecture and discussion before individual work begins.
+2. **Individual working** (study): [Assigned Readings](../elements/assigned-readings.md). Works alone through booklet units of written prose, diagrams, graphs, and tables.
+3. **Hierarchical unit progression** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Builds from basic terms and graph-reading rules up to the fully operating system.
+4. **Per-unit achievement testing** (assess): [Assess performance](../elements/assess-performance.md). Takes a multiple-choice test after each unit covering knowledge, comprehension, and application.
+
 ## Related Designs
 
 - [Biggs and Moore learning process model as the intervention framework](biggs-moore-learning-process-model-intervention.md)

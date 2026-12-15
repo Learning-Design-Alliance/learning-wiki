@@ -40,6 +40,18 @@ The article defines the module as "a small teaching unit based on strategy of th
 - [Modules Strategy Superior Direct Achievement Science](../claims/modules-strategy-superior-direct-achievement-science.md) [+M]
 - [Modules Strategy Superior Postponed Achievement Science](../claims/modules-strategy-superior-postponed-achievement-science.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives** (orient): no wiki element named. States the module's specific behavioral objectives before learning begins.
+2. **Pre-test** (gate): [Assess performance](../elements/assess-performance.md). Gates entry with a pre-test and key answers.
+3. **Self-paced activities** (practice): [Independent Study](../elements/independent-study.md). Works through varied experiences and activities in logical sequence at a self-set pace.
+4. **Step feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Gives feedback after each small step on the way to mastery.
+5. **Post-test & advance** (certify): [Assess performance](../elements/assess-performance.md). Requires the mastery standard before moving to the next module.
+
+## Principles Applied
+- [Mastery Learning](../principles/mastery-learning.md)
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

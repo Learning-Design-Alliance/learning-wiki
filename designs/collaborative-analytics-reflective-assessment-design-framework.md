@@ -45,6 +45,12 @@ The article proposes a conceptual and design framework in which knowledge buildi
 - [KBDeX visualization and knowledge building rubrics engaged PSTs in continuous monitoring, analysis, negotiation, synthesis, and identification of promising inquiry routes](../claims/kbdex-rubric-reflection-enabled-continuous-monitoring-synthesis-inquiry.md) [+W]
 - [Collaborative analytics-supported reflective assessment helped pre-service teachers develop collaborative inquiry competencies](../claims/collaborative-analytics-reflective-assessment-pst-competencies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Idea-driven inquiry** (Inquire): [Knowledge-Building](../elements/knowledge-building.md). Engage in sustained idea-driven inquiry in Knowledge Forum writing, posing questions, co-constructing explanations, building on peers' ideas, and revising theories.
+2. **Collaborative analytics reflection** (Reflect): [Reflection](../elements/reflection.md). Use KBDeX visualizations, interaction rubrics, and prompt questions to metacognitively reflect on the community's ongoing Knowledge Forum work.
+3. **Deepen and revise** (Improve): [Knowledge-Building](../elements/knowledge-building.md). Act on the reflective assessment to deepen the inquiry and revise ideas for community knowledge advancement.
+
 ## Related Designs
 
 - [Three-phase principle-based pedagogical design scaffolding low-achieving students into Knowledge Building](three-phase-kb-design-low-achievers.md)

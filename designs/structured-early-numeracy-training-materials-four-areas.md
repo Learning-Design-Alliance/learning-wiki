@@ -38,6 +38,12 @@ The training materials were structured learning materials such as short stories,
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly training meeting** (deliver): no wiki element named. Attend one of 12 weekly sessions run alongside the standard kindergarten math curriculum.
+2. **Manipulation or movement game** (engage): [In-Class Activities](../elements/in-class-activities.md). Play a hands-on number game involving manipulation or movement.
+3. **Paper-and-pencil consolidation task** (consolidate): [Practice](../elements/practice.md). Complete a paper-and-pencil task that consolidates the activity's number content.
+
 ## Related Designs
 - 
 

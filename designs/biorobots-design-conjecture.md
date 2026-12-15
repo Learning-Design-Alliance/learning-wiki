@@ -42,6 +42,12 @@ The BioRobots project rests on a design conjecture (Sandoval, 2014) that "studyi
 - [Y3 Deeper Analysis Guided Design](../claims/y3-deeper-analysis-guided-design.md) [+M]
 - [Y2 Narrowed Design Task Supported Discipline Driven Design](../claims/y2-narrowed-design-task-supported-discipline-driven-design.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study organisms** (investigate): [Research](../elements/research.md). Study biological organisms to build understanding of structure–function relationships.
+2. **Model structure–function** (model): [Creating Visual Representations](../elements/creating-visual-representations.md). Create a conceptual model of the animal structure–function relationship by decomposing the animal system and extracting relevant principles.
+3. **Design a robot** (design): [Solution Development](../elements/solution-development.md). Use that structure–function understanding to design a robot, exercising engineering design and computational thinking practices.
+
 ## Related Designs
 - 
 

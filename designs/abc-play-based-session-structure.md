@@ -41,6 +41,14 @@ Each weekly child session opens with 15 minutes of non-competitive physical acti
 ### Claims
 - [Abc Physical Activity Knowledge Gain](../claims/abc-physical-activity-knowledge-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active opening** (Energize): [Exercise Breaks](../elements/exercise-breaks.md). Opens each weekly session with 15 minutes of non-competitive physical activity such as dance, brisk walking and jump rope.
+2. **Play-based instruction** (Teach): [Role-Playing](../elements/role-playing.md). Fills the remaining 30 minutes building nutrition and physical-activity knowledge and reinforcing self-efficacy about food and television choices through play, games and role-playing.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 - 
 

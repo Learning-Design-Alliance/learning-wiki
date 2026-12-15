@@ -40,6 +40,13 @@ The intervention was a program of 32 computer activities (four software packages
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **One more centre** (integrate): [Technology Integration](../elements/technology-integration.md). Use the computer as one more class centre that extends curriculum areas.
+2. **Computer centre sessions** (participate): [Digital Tools](../elements/digital-tools.md). Attend regular computer sessions across the four software packages.
+3. **Close-ended activities** (practice): no wiki element named. Build mouse control and curriculum-linked skills with close-ended programs.
+4. **Open-ended activities** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Explore and create with open-ended drawing programs.
+
 ## Related Designs
 - 
 

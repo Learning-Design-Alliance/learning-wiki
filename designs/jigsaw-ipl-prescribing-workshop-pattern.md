@@ -44,6 +44,18 @@ The workshop used the "Jigsaw" learning technique, a cooperative learning techni
 ## Patterns Used
 - [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): running the prescribing workshop as a jigsaw cycle in which home-team members become experts at stations on parts of the WHO prescribing guide, then reassemble to teach each other and solve cases covering the whole theme
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Technique training** (prepare): no wiki element named. Students are trained in the Jigsaw technique before the workshop cycle begins.
+2. **Home Teams** (group): [Jigsaw](../elements/jigsaw.md). Students first form Home Teams, the Jigsaw groups for the cycle.
+3. **Expert stations** (specialize): [Expert Groups](../elements/expert-groups.md). Mixed teams convene at six stations, each covering steps of the WHO Guide to Good Prescribing.
+4. **Reassemble and teach** (teach): [Peer Teaching](../elements/peer-teaching.md). Students reassemble in their home teams and teach one another their segment.
+5. **Case scenarios** (apply): [Case-Based Learning](../elements/case-based-learning.md). Teams solve six case scenarios together.
+6. **Facilitated feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Facilitators challenge presenters and give prompt feedback as the cases are worked.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ A nonprofit-facilitated mobile learning course (August 11 to December 28, 2022, 
 - [Doer Effect Radio Phone Uganda](../claims/doer-effect-radio-phone-uganda.md) [+M]
 - [Amount of listening time while active was not significantly related to End-of-Unit exam performance](../claims/listening-time-not-significantly-related-to-exam-score.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Radio lecture** (present content): no wiki element named. Listens to live radio broadcasts teaching the science of simple machines.
+2. **USSD quiz** (practice): [Practice Testing](../elements/practice-testing.md). Answers the week's corresponding multiple-choice assessment via the USSD text message protocol.
+3. **Feedback loop** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate feedback and retries until selecting the correct answer.
+4. **Final exam** (certify mastery): [Summative Assessment](../elements/summative-assessment.md). Takes the end-of-course final exam.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

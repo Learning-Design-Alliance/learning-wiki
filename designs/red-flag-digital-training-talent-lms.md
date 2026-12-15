@@ -40,6 +40,20 @@ A digital educational training built on the Talent-LMS platform to improve physi
 ### Claims
 - [Digital Red Flag Training Feasible Physiotherapists](../claims/digital-red-flag-training-feasible-physiotherapists.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Register and access** (onboard): no wiki element named. Register, sign the confidentiality agreement, and enter the Talent-LMS platform through an automated link.
+2. **Introduction videos** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Watch five 5-minute videos introducing red flag screening before the vignette modules.
+3. **Background document** (prepare): [Assigned Readings](../elements/assigned-readings.md). Read the background document that opens each clinical vignette module.
+4. **Clinical vignette** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through a clinical vignette from internal medicine, oncology, or orthopaedics to detect red flags, in randomised module order.
+5. **Quiz** (check): [Practice Testing](../elements/practice-testing.md). Answer the module quiz on the vignette before seeing the solution.
+6. **Material and solution** (confirm): [Provide Feedback](../elements/provide-feedback.md). Review the digital background material and the solution to correct their vignette and quiz answers.
+7. **Forum** (discuss): no wiki element named. Discuss the vignette with peers in the module forum.
+8. **Feedback chapter** (close): no wiki element named. Finish the training through the closing feedback chapter.
+
+## Principles Applied
+- [Digital Learning](../principles/digital-learning.md)
+
 ## Related Designs
 - 
 

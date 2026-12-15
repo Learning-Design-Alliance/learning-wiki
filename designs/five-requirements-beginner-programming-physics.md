@@ -41,6 +41,13 @@ The article argues that classes where most students are absolute beginner progra
 - [Planetoids Exercise Appropriate Difficulty Survey](../claims/planetoids-exercise-appropriate-difficulty-survey.md) [+M]
 - [Planetoids Exercise Enjoyment Survey](../claims/planetoids-exercise-enjoyment-survey.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simple commented program** (orient): no wiki element named. Start from a program of 75 or fewer well-commented lines that requires no calculus knowledge.
+2. **Game-like interaction** (explore): no wiki element named. Run and interact with the program in browser-based tools at a high frame rate for a video-game feel.
+3. **Step-by-step stages** (scaffold): [Guided Practice](../elements/guided-practice.md). Move through the exercise step by step, interacting with intermediate stages of the correct program.
+4. **Physics integration** (connect): no wiki element named. See the exercise tied into the physics curriculum with velocity and acceleration vectors illustrated throughout.
+
 ## Related Designs
 - 
 

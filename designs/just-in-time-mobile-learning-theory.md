@@ -40,6 +40,12 @@ The article applies just-in-time learning to clinical education: learning opport
 ### Claims
 - [First Time Mobile Video Improves Case Presentations](../claims/first-time-mobile-video-improves-case-presentations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Moment of need** (creates need): no wiki element named. An immediate need for encounter-specific clinical knowledge arises just before a patient encounter.
+2. **Mobile video review** (delivers information): [Just-in-Time Learning](../elements/just-in-time-learning.md). The learner reviews short, task-specific video on a handheld device anywhere in the clinical setting immediately before the encounter.
+3. **First-attempt performance** (applies knowledge): no wiki element named. The learner performs the case presentation correctly on the first attempt using the just-reviewed information.
+
 ## Related Designs
 - 
 

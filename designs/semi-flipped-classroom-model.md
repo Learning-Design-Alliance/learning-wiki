@@ -47,6 +47,15 @@ The semi-flipped classroom (SFC) is the article's teaching model, "a combination
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): splits the course by mode: self-paced online video study before class, with in-person time reserved for teacher-guided interaction and explaining difficult points
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Study the online video course and complete its exercises at their own pace before class.
+2. **Taught difficult points** (instruct): [Direct instruction](../elements/direct-instruction.md). Receive teacher explanation of difficult points, since educators still impart some knowledge during class.
+3. **Guided interactive session** (interact): [In-Class Activities](../elements/in-class-activities.md). Join offline sessions where teachers guide interaction around the pre-class materials and students ask questions.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

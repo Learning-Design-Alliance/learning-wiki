@@ -40,6 +40,18 @@ The intervention was "a 90-minute, in-person workshop consisting of six modules 
 - [Rat Workshop Improves Perceived Teaching Quality Anesthesiology](../claims/rat-workshop-improves-perceived-teaching-quality-anesthesiology.md) [+M]
 - [Resident Teaching Concept Knowledge Improved Post Workshop](../claims/resident-teaching-concept-knowledge-improved-post-workshop.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each module's small-group teaching scenarios run the arc: the theoretical component orients residents to the technique before they enact teaching encounters in role-play, and rotating facilitators close with structured debriefing
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical component** (present content): [Direct instruction](../elements/direct-instruction.md). Cover the clerkship curriculum, key teaching behaviors, Kolb's theory and Miller's Pyramid, and the One-Minute Preceptor model.
+2. **Small-group scenarios** (practice): [Practice](../elements/practice.md). Apply the teaching content in small group workshop scenarios.
+3. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Have rotating facilitators prompt real-time reflection and structured debriefing in the small groups.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

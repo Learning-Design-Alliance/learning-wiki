@@ -45,6 +45,15 @@ The ec-CURE is a course-based undergraduate research experience in which student
 - [Ec Cure Edat Experimental Design Gains](../claims/ec-cure-edat-experimental-design-gains.md) [+M]
 - [Ec Cure Course Benefits Higher](../claims/ec-cure-course-benefits-higher.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background reading** (orient): [Assigned Readings](../elements/assigned-readings.md). Students read background literature on malate dehydrogenase to prepare for research.
+2. **Hypothesis development** (generate): [Question Formulation](../elements/question-formulation.md). Teams develop a novel hypothesis about malate dehydrogenase to guide their research.
+3. **Within-course teamwork** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Students work in teams within their course on the novel MDH research hypothesis and prepare slides.
+4. **External expert feedback** (elicit feedback): [Formative Assessment](../elements/formative-assessment.md). Teams meet virtually with an outside faculty expert who gives feedback on the hypothesis.
+5. **Data generation** (investigate): [Experimentation](../elements/experimentation.md). Teams pursue the research, in some cases exchanging materials such as mutant proteins analyzed at partner institutions.
+6. **Evidence evaluation** (conclude): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Teams meet again with the external faculty to discuss whether the data support or refute the hypothesis.
+
 ## Related Designs
 
 - [Malate dehydrogenase CUREs Community (MCC) model of modular and full-semester protein-focused CUREs](mcc-mdh-cure-community-model.md)

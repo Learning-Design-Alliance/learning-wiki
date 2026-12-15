@@ -40,6 +40,12 @@ The Julio Garavito Armero Observatory at Gimnasio Campestre in Bogotá, built in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Solar observation** (observe): [Observation](../elements/observation.md). Children observe the sun through the observatory's instruments, adding to a record kept since 2001.
+2. **Astrophotography** (capture): no wiki element named. The H-alpha solar telescope lets the program acquire images of solar prominences, filaments and flares.
+3. **Publish and share** (communicate): [Public Display](../elements/public-display.md). Teachers and students publish solar-cycle articles in the school journal and share images with Spaceweather.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ Drawing on Kneebone's principles of transformational change and learning, the ar
 - [Osce Formative Procedural Assessment](../claims/osce-formative-procedural-assessment.md) [+M]
 - [Lack Of Expert Staff Feedback](../claims/lack-of-expert-staff-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated deliberate practice** (Build mastery): [Part-task practice](../elements/part-task-practice.md). Practises the procedural aspect in a simulation laboratory with a well-defined goal, direct observation and feedback until mastery.
+2. **Patient-focused simulation** (Whole-skill practice): [Simulation](../elements/simulation.md). Practises the whole scope of the skill, including informed consent, collaboration and communication, in a safe environment where mistakes may benefit deeper learning.
+3. **Supervised integration into patient care** (Supervised integration): [Assess performance](../elements/assess-performance.md). Integrates the procedure into direct patient care with supervision, feedback and assessment using DOPS.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

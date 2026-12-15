@@ -42,6 +42,13 @@ A conversational AI system developed by the research team for elementary book ta
 - [Ai Peer Longer Book Talk Sessions](../claims/ai-peer-longer-book-talk-sessions.md) [+M]
 - [Ai Conversational Dominance Lower Student Contribution](../claims/ai-conversational-dominance-lower-student-contribution.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Speak about the book** (capture): [Speech-to-text](../elements/speech-to-text.md). The student talks aloud about their self-chosen book while Whisper transcribes each utterance.
+2. **AI peer replies** (respond): [Peer Discussion](../elements/peer-discussion.md). The peer-like agent generates a contextually relevant book-talk response delivered as text and synthesized speech.
+3. **Move through the 4F sequence** (structure): [Discussion Prompt](../elements/discussion-prompt.md). The fixed peer-role agent advances the book talk through the 4F framework in order.
+4. **Reflect non-evaluatively** (reflect): no wiki element named. The student responds to reflection prompts that never evaluate their contributions.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ A Unity game-engine prototype in which users explore an architectural precedent 
 - [Abstract Concepts Vr Precedent Faster Assemblage](../claims/abstract-concepts-vr-precedent-faster-assemblage.md) [+M]
 - [Snap Features Improve Assemblage Completion](../claims/snap-features-improve-assemblage-completion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR precedent exploration** (explore): [Simulation](../elements/simulation.md). Explore the Farnsworth House architectural precedent in first-person VR.
+2. **In-game video narration** (present): [Conceptual Overviews](../elements/conceptual-overviews.md). Watch an in-game video narration of the precedent.
+3. **Object interaction practice** (practice): [Part-task practice](../elements/part-task-practice.md). Practice object interaction before moving on to assemblage.
+4. **Assemblage tasks** (apply): [Application](../elements/application.md). Complete assemblage tasks using LOD 200 LEGO components and LOD 300 precise-geometry components.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ The article describes lesson practice in which the form of the leading type of a
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students prepare only the theoretical materials on the topic, without being told the lesson's form.
+2. **Game** (engage): [Learning Mechanic](../elements/learning-mechanic.md). Training opens in the form of a game.
+3. **Organized discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The lesson moves into an organized discussion of the material.
+4. **Group interactive work** (collaborate): [In-Class Activities](../elements/in-class-activities.md). Learners continue with interactive work in groups.
+5. **Creative homework** (create): no wiki element named. The lesson closes with creative individual homework.
+
 ## Related Designs
 - 
 

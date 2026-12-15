@@ -47,6 +47,13 @@ A two-week interdisciplinary mathematics unit (two hours a day, five days a week
 ## Patterns Used
 - [Participatory Action Research](../patterns/participatory-action-research.md): students run a full research cycle on their own playground issue—co-selecting the topic, designing and administering surveys, analyzing data with graphs and measures of centre, and presenting findings to the principal and school council so adults with power can act on them
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Co-select the issue** (frame topic): no wiki element named. Co-select their own playground issue as the topic of a full research cycle.
+2. **Survey the playground** (gather data): [Research](../elements/research.md). Design and administer surveys about playground use.
+3. **Graph and analyze** (analyze data): [Data Analysis](../elements/data-analysis.md). Represent survey results with tally charts, frequency tables, and double bar graphs, and find measures of centre.
+4. **Present to power** (mobilize findings): [Agentic Data-Engagement Positions](../elements/agentic-data-engagement-positions.md). Present findings to the principal and school council so adults with power can act on them.
+
 ## Related Designs
 - 
 

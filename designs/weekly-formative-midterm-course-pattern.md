@@ -41,6 +41,22 @@ This lesson-level course pattern converts two traditional midterms into weekly c
 - [Weekly Formative Midterms Higher Order Gains](../claims/weekly-formative-midterms-higher-order-gains.md) [+M]
 - [Formative Format Favorable Attitudes](../claims/formative-format-favorable-attitudes.md) [+M]
 
+## Patterns Used
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): running the course as a weekly cycle of comprehensive exams that retrieve material from all earlier units, with immediate in-class feedback and grading schemes that let students recover from early low scores
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly comprehensive exam** (assess): [Midterm Exam](../elements/midterm-exam.md). Take a comprehensive exam that feels as important as a graded midterm, not a practice quiz.
+2. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive detailed feedback right after each exam while it can still shape the next attempt.
+3. **Class discussion** (consolidate): [Class Discussion](../elements/class-discussion.md). Discuss the exam and problems in class immediately after receiving feedback.
+4. **Metacognitive pep talk** (motivate): no wiki element named. Hear regular pep talks that build metacognitive emphasis and incentives to improve after early failures.
+5. **Best-result grading** (grade): no wiki element named. Have the highest result across grading schemes automatically awarded, dropping early low scores without penalty.
+6. **Final exam** (transfer): [Summative Assessment](../elements/summative-assessment.md). Sit a final exam closely aligned with the weekly comprehensive exams.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

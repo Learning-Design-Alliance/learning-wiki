@@ -41,6 +41,11 @@ The study's training task is TANDEM, a PC-based radar-tracking simulation requir
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training** (Practice): [Simulation](../elements/simulation.md). Train on the TANDEM radar-tracking simulation, practicing basic skills like hooking contacts and strategic skills like prioritizing contacts.
+2. **Transfer** (Assess): [Transfer Tasks](../elements/transfer-tasks.md). Complete two transfer trials with training manipulations removed, to measure adaptive transfer of the acquired skill.
+
 ## Related Designs
 
 - [cc-self-train adaptive learning system: a three-layer hook-based engagement observation and scaffolding adjustment mechanism](cc-self-train-adaptive-learning-system.md)

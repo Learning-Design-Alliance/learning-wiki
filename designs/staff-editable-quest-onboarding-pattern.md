@@ -39,6 +39,17 @@ A reusable instructional design in which permanent staff autonomously create and
 ### Claims
 - [Quest Editor Autonomous Content Update Accepted](../claims/quest-editor-autonomous-content-update-accepted.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Location discovery** (explore): [Simulation](../elements/simulation.md). New employees navigate the simulated hospital to discover its premises and equipment.
+2. **Agent dialogs** (converse): no wiki element named. Learners hold dialogs with simulated agents to get to know colleagues.
+3. **Object searches** (search): no wiki element named. Learners complete object searches as quest tasks in the virtual hospital.
+4. **Quizzes** (assess): [Quizzes](../elements/quizzes.md). Learners answer quiz questions embedded in the quests to check and reinforce their familiarization.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

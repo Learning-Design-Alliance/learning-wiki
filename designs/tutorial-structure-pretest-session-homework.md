@@ -40,6 +40,13 @@ The tutorial framework supplements lectures and textbook with three components: 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures and readings** (deliver content): no wiki element named. Students encounter the standard course's lectures and textbook before the tutorial.
+2. **Pretest** (diagnose gaps): no wiki element named. Students take a 10-minute ungraded pretest that reveals gaps in understanding.
+3. **Group tutorial session** (guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Groups of three or four work through worksheets on qualitative reasoning as teaching assistants facilitate with questions.
+4. **Tutorial homework** (extend practice): no wiki element named. Students complete a tutorial homework assignment with facilitator support.
+
 ## Related Designs
 - 
 

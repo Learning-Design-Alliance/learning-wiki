@@ -42,6 +42,14 @@ The article's semi-flipped design gives each oral medicine chapter a distinct pr
 ### Claims
 - [Sfc Chapter Ratings Oral Medicine](../claims/sfc-chapter-ratings-oral-medicine.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Receive studying materials such as clinical cases, tasks, video clips and guiding questions at their own pace before class.
+2. **In-class session** (apply): [In-Class Activities](../elements/in-class-activities.md). Spend class time where teachers revolve the teaching content around the pre-class learning materials.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

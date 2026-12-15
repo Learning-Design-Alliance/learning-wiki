@@ -41,6 +41,13 @@ A multi-year component of the Complementi di Astronomia course at the University
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target selection** (select targets): no wiki element named. Choose which nearby spiral galaxies (z<0.2) to observe with the DOLORES instrument.
+2. **Observing at TNG** (hands-on observing): [Guided Practice](../elements/guided-practice.md). Do most of the telescope steps themselves — inputting command lines, checking the source in the field-of-view, selecting filters or slits — guided by a support astronomer and teachers.
+3. **Data reduction** (reduce data): no wiki element named. Reduce their own imaging and spectroscopic data in Matlab or Python over about 20 hours.
+4. **Data analysis** (analyse data): [Data Analysis](../elements/data-analysis.md). Analyse the reduced imaging and spectroscopic data of their nearby spiral galaxies.
+
 ## Related Designs
 - 
 

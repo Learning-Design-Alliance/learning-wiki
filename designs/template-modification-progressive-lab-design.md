@@ -41,6 +41,14 @@ Across the labs, students first load and run a provided template program, then m
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the template** (orient): no wiki element named. Students load and run the provided template program.
+2. **Trace a small run** (trace): no wiki element named. Students run the template with n = 4 so executions can be traced easily.
+3. **Modify the template** (modify): [Guided Practice](../elements/guided-practice.md). Students mark same-basis bit positions and add code to select and compare half of them.
+4. **Scale up and verify** (verify): [Experimentation](../elements/experimentation.md). Students increase n to 1000 to verify the program scales.
+5. **Extend with own code** (extend): [Practice](../elements/practice.md). Students extend the program with their own code, later adding Eve's interception to previously built programs.
+
 ## Related Designs
 - 
 

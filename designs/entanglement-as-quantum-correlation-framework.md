@@ -41,6 +41,12 @@ The demonstration's explanatory framework holds that "entanglement between two q
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite concepts** (introduce concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Instructors present the two-particle quantum state, coherent superposition and projective measurement on a whiteboard or slides before entanglement is defined.
+2. **Operational definition** (define): no wiki element named. Instructors define entanglement operationally as additional correlation between quantum states that classical physics cannot explain.
+3. **Simulated Bell test** (demonstrate): [Simulation](../elements/simulation.md). The class analyzes joint outcomes of independent parties in a simulated Bell test to detect the nonclassical correlation.
+
 ## Related Designs
 - 
 

@@ -52,6 +52,12 @@ The article specifies five key characteristics that defined group processing in 
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enquiry seminar** (inquire together): [Seminar Format](../elements/seminar-format.md). Learners work in enquiry-based seminar groups within a closed-loop reiterative course structure.
+2. **Group processing** (reflect): [Group Processing](../elements/group-processing.md). Every participant gives one unique piece of public verbal feedback to each participant, including themselves.
+3. **Reiterate** (iterate): no wiki element named. The loop closes as the same processing recurs for about a third of every session.
+
 ## Examples
 -
 

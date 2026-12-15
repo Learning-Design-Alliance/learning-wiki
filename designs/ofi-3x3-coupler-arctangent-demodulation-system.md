@@ -43,6 +43,14 @@ The OFI system integrates a narrow-linewidth 1550 nm fiber laser, a 1×2 fiber c
 - Ofi Natural Frequency 855Hz Matches Theory [+M]
 - Ofi Power Spectrum Peak Matches Driving Frequency [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite training** (prepare): no wiki element named. Builds basic skills in optical alignment, data acquisition, and signal analysis before learners run the experiment.
+2. **Beam alignment** (set up): no wiki element named. Learners precisely align the collimated probe beam using a kinematic mount.
+3. **Forced-vibration experiment** (experiment): [Experimentation](../elements/experimentation.md). Learners drive a vibrating object and measure its displacement with the OFI system.
+4. **Signal analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Learners demodulate the three photodetector signals and inspect the power spectrum to find the vibration frequency.
+5. **Compare with theory** (validate): no wiki element named. Learners check the measured natural frequency against the theoretical value.
+
 ## Related Designs
 - 
 

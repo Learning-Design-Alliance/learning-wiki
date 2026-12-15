@@ -42,6 +42,11 @@ A lesson-level sequence in which students first critique problematic inquiry cas
 - [Critique Before Virtual Lab Inquiry Augments Scientific Literacy](../claims/critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) [+M]
 - [Posttest Critique Inquiry Performance Relation](../claims/posttest-critique-inquiry-performance-relation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Critique inquiry cases** (prepare): [Erroneous Examples](../elements/erroneous-examples.md). Critique problematic inquiry cases matched to the virtual lab topic before experimenting.
+2. **Virtual lab inquiry** (inquire): [Inquiry](../elements/inquiry.md). Conduct science inquiries with a virtual lab.
+
 ## Related Designs
 
 - [Harwood model of scientific inquiry: ten activities framing the lab design](harwood-ten-activity-inquiry-model.md)

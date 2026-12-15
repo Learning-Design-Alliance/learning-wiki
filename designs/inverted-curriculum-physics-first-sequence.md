@@ -38,6 +38,15 @@ The inverted curriculum reverses the traditional biology-chemistry-physics seque
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physics first** (groundwork): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts the sequence with physics, laying conceptual groundwork in matter, motion, forces, energy and waves before more advanced material.
+2. **Chemistry** (model building): no wiki element named. Builds on the mastered physics concepts by constructing an explicit particle model.
+3. **Biology** (application): no wiki element named. Applies the previously mastered physical and chemical models to molecular interactions at the cellular level.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

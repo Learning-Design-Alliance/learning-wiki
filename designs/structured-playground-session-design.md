@@ -39,6 +39,12 @@ Each of the ten weekly one-hour sessions split the class (maximum 40 children) i
 ### Claims
 - [Playground Program Improves Four Of Six Gross Motor Tasks](../claims/playground-program-improves-four-of-six-gross-motor-tasks.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structured rotation** (practice): [Small-Group Instruction](../elements/small-group-instruction.md). Rotate in small groups through three dedicated activity areas, ten minutes per area.
+2. **Scaffolded challenge** (support): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Receive instructor scaffolding and encouragement, with new challenges added once a child is self-sufficient.
+3. **Free play** (explore): no wiki element named. Play freely elsewhere in the park at the child's own choice.
+
 ## Related Designs
 - 
 

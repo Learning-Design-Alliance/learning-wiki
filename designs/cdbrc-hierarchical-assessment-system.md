@@ -39,6 +39,11 @@ A two-level assessment component of the CDBRC. At the basic level, "the course g
 ### Claims
 - [Cdbrc No Added Course Pressure](../claims/cdbrc-no-added-course-pressure.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic-level assessment** (grade core mastery): [Assess performance](../elements/assess-performance.md). Grades the course comprehensively through experimental performance, literature review, and final exams so ordinary students can pass without advanced output.
+2. **Optional advanced research** (deepen engagement): [Research](../elements/research.md). Lets top-rated students voluntarily pursue research projects, competitions, and paper publications beyond the compulsory core.
+
 ## Related Designs
 - [Flexible Compulsory Research Course Pattern](flexible-compulsory-research-course-pattern.md)
 

@@ -42,6 +42,15 @@ The marble game is a two-box stochastic model in which marbles jump between boxe
 ### Claims
 - [Osmosis Final Exam Transfer Marble Game](../claims/osmosis-final-exam-transfer-marble-game.md) [+M]
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): students play a physical two-box marble game whose die-rolled jumps are isomorphic to stochastic molecular processes (reversible first-order reaction, diffusion, osmosis), then tabulate the marble counts and compare them against the kinetic model, including re-implementing the same rules in Excel
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physical marble game** (concretize): [Concrete Modeling](../elements/concrete-modeling.md). Roll a ten-sided die so marbles jump between two boxes with rate constant k.
+2. **Excel implementation** (formalize): [Simulation](../elements/simulation.md). Write and implement their own algorithms for the stochastic model in a blank Excel spreadsheet.
+3. **Apply across STEM** (transfer): no wiki element named. Apply the kMC approach to other molecular-level processes such as diffusion, osmosis and ion permeation.
+
 ## Related Designs
 - 
 

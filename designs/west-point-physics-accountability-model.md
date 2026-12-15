@@ -39,6 +39,14 @@ A departmental quality-assurance arrangement described from the second author's 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instructor training** (Prepare instructors): no wiki element named. New instructors complete a training program stressing course objectives, pedagogy, and assessment before teaching the sequence.
+2. **Standardized teaching** (Deliver instruction): no wiki element named. Instructors teach the required two-semester physics sequence using a standardized curriculum.
+3. **Classroom observation** (Monitor instruction): no wiki element named. Senior instructors and peers observe each instructor's classroom teaching repeatedly each semester.
+4. **Objective assessment** (Verify learning): [Assess performance](../elements/assess-performance.md). Cadets' mastery of the physics learning objectives is measured with objective assessment tools.
+5. **Accountability** (Ensure quality): no wiki element named. Documented mutual accountability between department, instructors, and students confirms Army requirements are met.
+
 ## Related Designs
 - 
 

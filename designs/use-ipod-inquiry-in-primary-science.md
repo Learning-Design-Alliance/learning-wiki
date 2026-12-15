@@ -45,6 +45,13 @@ On the basis of the study's results, the article concludes that the iPod inquiry
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running each primary science unit as an inquiry cycle that invites learners to a phenomenon, has them predict, carry out hands-on operations, and discuss results to construct scientific concepts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Invitation** (engage): no wiki element named. Invites learners to a phenomenon to open each unit's inquiry cycle.
+2. **Prediction** (predict): [Prediction](../elements/prediction.md). Has learners predict before they operate on the phenomenon.
+3. **Operation** (explore): no wiki element named. Has learners carry out hands-on operations on the phenomenon.
+4. **Discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Has learners discuss results to construct scientific concepts.
+
 ## Related Designs
 
 - [iPod inquiry teaching method](ipod-inquiry-teaching-method.md)

@@ -40,6 +40,12 @@ The first module is "a hammer and a target"; once the player hits the target, LE
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define force ranges** (calibrate): no wiki element named. Students set the low, medium, and high force thresholds for their own prototype.
+2. **Hit the target** (act): [Learning Mechanic](../elements/learning-mechanic.md). The player strikes the target with the hammer to produce a mechanical force.
+3. **Read the force LEDs** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). The LED color shows whether the hit force was low, medium, or high.
+
 ## Related Designs
 - 
 

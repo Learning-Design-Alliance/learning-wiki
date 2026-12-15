@@ -44,6 +44,16 @@ A simulation case in which a 31-year-old Spanish-speaking postpartum woman prese
 - [Language Barrier Simulation Lowered Resident Scores](../claims/language-barrier-simulation-lowered-resident-scores.md) [+M]
 - [Pgy Subgroup Scores Support Construct Validity](../claims/pgy-subgroup-scores-support-construct-validity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interpreter-embedded seizure case** (Immerses): [Simulation](../elements/simulation.md). Manages a postpartum eclamptic-seizure case in which they must request and properly use a certified medical interpreter to obtain the history and communicate with the Spanish-speaking family member.
+2. **Multisource assessment** (Measures): [Assess performance](../elements/assess-performance.md). Is scored by a faculty observer and the interpreter using checklists as a low-stakes formative assessment of interpreter use and case management.
+3. **Debriefing** (Reflects): [Debrief](../elements/debrief.md). Reviews performance after the simulation using the case's debriefing materials.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

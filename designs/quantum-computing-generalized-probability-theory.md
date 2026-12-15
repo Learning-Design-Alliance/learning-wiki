@@ -44,6 +44,14 @@ The framework presents quantum computing "as a generalization of probabilistic a
 - [Cs Oriented Quantum Workshop Significant Knowledge Gain](../claims/cs-oriented-quantum-workshop-significant-knowledge-gain.md) [+M]
 - [No Background Difference Quantum Gain Scores](../claims/no-background-difference-quantum-gain-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Probabilistic grounding** (anchor): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Presents quantum computing as a generalization of probabilistic and classical computing.
+2. **Linear-algebra abstraction** (abstract): [Direct instruction](../elements/direct-instruction.md). Abstracts physical concepts through linear algebra so that a quantum state is a vector and quantum gates are unitary matrices.
+3. **Superposition reframed** (introduce): [Direct instruction](../elements/direct-instruction.md). Introduces superposition as a property of a unit vector in a Hilbert space rather than via photon polarization or electron spin.
+4. **Measurement as projection** (reconceptualize): [Direct instruction](../elements/direct-instruction.md). Describes measurement as projection onto two orthogonal planes.
+5. **Quantum programming** (apply): no wiki element named. Builds basic quantum programming skills in Python and Qiskit.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,11 @@ A brief pre-conversation warning telling users that LLMs "can be 'prompted' to p
 ### Claims
 - [Ai Literacy Warning Halves Ai Political Persuasion](../claims/ai-literacy-warning-halves-ai-political-persuasion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-conversation warning** (Forewarn): [Provide guidance](../elements/provide-guidance.md). Shows a brief text warning that LLMs can be prompted to persuade or manipulate and may present information selectively, before the user talks to the model.
+2. **Persuasive LLM conversation** (Converse): no wiki element named. Has the user converse with an LLM assigned to persuade for at least three exchanges.
+
 ## Related Designs
 - 
 

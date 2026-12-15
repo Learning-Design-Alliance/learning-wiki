@@ -42,6 +42,18 @@ A guided-inquiry tutorial activity for undergraduate statistical mechanics cours
 - [Boltzmann Tutorial Improves Appropriate Use](../claims/boltzmann-tutorial-improves-appropriate-use.md) [+M]
 - [Tutorial Video Appreciation Of Origin](../claims/tutorial-video-appreciation-of-origin.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group inquiry** (collaborate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Work through the tutorial in small groups, discussing responses and reasoning with group mates.
+2. **Isolated system** (orient): [Guided Inquiry](../elements/guided-inquiry.md). Begin from an isolated ideal gas container.
+3. **System-reservoir split** (stage): [Guided Inquiry](../elements/guided-inquiry.md). Move to a divided system-reservoir scenario.
+4. **Toy model** (simplify): [Guided Inquiry](../elements/guided-inquiry.md). Work a single-particle toy model with discrete energy levels.
+5. **Derivation and normalization** (derive): [Guided Inquiry](../elements/guided-inquiry.md). Carry out the Taylor-series derivation and partition function normalization.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

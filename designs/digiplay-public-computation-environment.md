@@ -45,6 +45,14 @@ DigiPlay is a public learning environment in an indoor walkway at the University
 - [Public code play supports visitors' multi-level explanations of emergent patterns in agent-level terms](../claims/public-code-play-supports-agent-level-explanations.md) [+W]
 - [Agent-based computing enables learners to build multi-level explanations of complex phenomena by connecting agent-level intuitions to emergent aggregate behaviors](../claims/agent-based-computing-connects-agent-intuitions-to-emergent-phenomena.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Walk in** (Orient): no wiki element named. Any member of the public enters the walkway and encounters the touch screens running open-source simulations.
+2. **Play with the simulation** (Engage): [Simulation](../elements/simulation.md). Visitors intervene in the multi-agent flocking simulation by adding boids through touch.
+3. **Read the rules** (Explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Visitors read posters on the glass wall that explain the rules governing the boids.
+4. **Get just-in-time support** (Guide): [Provide guidance](../elements/provide-guidance.md). On-screen instructions appear as needed and the on-site facilitator, a development team member, answers questions.
+5. **Open the code** (Expose): no wiki element named. Visitors press Escape to reveal the live source code behind the simulation in fullscreen visualization mode.
+
 ## Related Designs
 
 - [DigiPlay: a public walk-up installation of open-source, glass-box multi-agent simulations](digiplay-public-computing-space.md)

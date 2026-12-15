@@ -41,6 +41,12 @@ The Eureka Institute, founded in 2007, is a worldwide community of over 200 fell
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expert-led sessions** (expert input): no wiki element named. Attend interactive sessions led by scientific directors, journal editors, industry, and patient organization representatives.
+2. **Collaborative design work** (solve together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work together to design strategies and solutions to real-life issues previously encountered by experienced TMPs.
+3. **Ongoing network** (sustain): no wiki element named. Keep accessing updated knowledge and tools through network meetings, seminars, social-network sharing, and a developing database.
+
 ## Related Designs
 - 
 

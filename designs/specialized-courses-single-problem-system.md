@@ -42,6 +42,16 @@ An organizing framework for engineering curricula in which specialized courses a
 - [Research Competency Higher After Single Problem Course System](../claims/research-competency-higher-after-single-problem-course-system.md) [+W]
 - [Problem Based Teaching Increased Motivation Engineering](../claims/problem-based-teaching-increased-motivation-engineering.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identification** (identify): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Discern the interdisciplinary relationships around the single inter-scientific problem that systematizes the specialized courses.
+2. **Establishment** (establish): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Establish the structural links between disciplines so learning becomes integral and logical.
+3. **Implementation** (implement): [Application of Knowledge](../elements/application-of-knowledge.md). Apply the established interdisciplinary relationships within the Innovation processes in modern knowledge-based industry course system.
+4. **Research stages** (research): [Research](../elements/research.md). Carry out research activity stage by stage, with successive goals, content, methods and modes at each stage.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Nine methodological principles of content selection for problem-based specialized courses](nine-content-selection-principles-specialized-courses.md)

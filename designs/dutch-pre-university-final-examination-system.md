@@ -39,6 +39,14 @@ The Dutch secondary final examination system awards a diploma on the combined re
 ### Claims
 - [Additional Requirements Increase Failing Percentages](../claims/additional-requirements-increase-failing-percentages.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **School-specific examinations** (assess): [Summative Assessment](../elements/summative-assessment.md). Take the school-set examinations in each of their final-year subjects.
+2. **Central examination** (assess): [Final Exam](../elements/final-exam.md). Sit the centrally developed examination for each subject.
+3. **Grade averaging** (aggregate): no wiki element named. Have school and central grades averaged per subject on the 1.0 to 10.0 scale and rounded to integers.
+4. **Pass or fail decision** (decide): no wiki element named. Have the statutory decision rule applied to their list of final grades.
+5. **Diploma award** (certify): no wiki element named. Receive the secondary education diploma that grants admittance to higher education.
+
 ## Related Designs
 - 
 

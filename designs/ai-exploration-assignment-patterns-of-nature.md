@@ -40,6 +40,14 @@ The article describes an implemented assignment in which students in an asynchro
 
 - [AI exploration assignments helped students connect physics content to their personal lives and interests](../claims/ai-exploration-personal-connections.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pick subtopics** (choose): no wiki element named. Select one or two subtopics of the course content to explore.
+2. **Open with context prompt** (initiate): [Discussion Prompt](../elements/discussion-prompt.md). Begin the AI conversation using the instructor-provided context prompt.
+3. **Sustained AI dialogue** (explore): [Open-Ended Discussion](../elements/open-ended-discussion.md). Engage with the AI's responses through multiple meaningful follow-up exchanges.
+4. **Submit transcript** (submit): [Submission](../elements/submission.md). Submit the full conversation transcript for credit.
+5. **Rubric-based credit** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Earn full credit judged by a rubric on prompt quality, engagement, learning depth, and organization.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ An online learning module built on a Moodle e-learning platform for interns and 
 ### Claims
 - [Skin Pathology Module Content Scale](../claims/skin-pathology-module-content-scale.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study module content** (present): no wiki element named. Explore the module's text supported by whole-slide images and clinical photographs on inflammatory skin pathology.
+2. **Work clinical cases** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through the module's interactive clinical cases to apply diagnosis of inflammatory skin pathology.
+3. **Take tests with feedback** (assess): [Formative Assessment](../elements/formative-assessment.md). Answer the module's tests and receive feedback on their answers.
+
 ## Related Designs
 - 
 

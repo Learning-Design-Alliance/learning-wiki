@@ -52,6 +52,12 @@ A course design model restructuring large introductory physics courses into thre
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigns each course component to the mode that serves it — asynchronous e-lectures and note tasks online for working students' flexibility, synchronous sessions for guided problem-solving, and hands-on laboratory work kept in person
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous e-lecturing** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch 55-minute recorded lectures and complete the accompanying lecture-note tasks online, on their own schedule.
+2. **Synchronous problem-solving** (guided practice): [Guided Practice](../elements/guided-practice.md). Attend live sessions to work through physics problems with instructor support.
+3. **In-person laboratory** (hands-on application): [Experimentation](../elements/experimentation.md). Carry out hands-on laboratory work in person, completing at least 80% of labs to pass the course.
+
 ## Related Designs
 - 
 

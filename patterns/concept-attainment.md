@@ -135,6 +135,7 @@ This pattern is scoped to inducing one concept with identifiable attributes from
 - **[Khan Academy](https://www.khanacademy.org) math practice:** Example/non-example sorting tasks in early algebra units let learners induce what makes an expression "like terms" before formal rules are stated.
 - [Short, focused workplace training session combining reception and selection concept-attainment activities](../designs/catm-workplace-training-session-pattern.md)
 - [Concept attainment model as a learning model designed to help students learn concepts more easily](../designs/concept-attainment-model-definition.md)
+- [Concept attainment model: teaching specific concepts by comparing and contrasting positive and negative examples](../designs/concept-attainment-model-bruner.md)
 
 ## Key Sources
 - Bruner, J. S., Goodnow, J. J., & Austin, G. A. (1956). *A study of thinking*. Wiley.

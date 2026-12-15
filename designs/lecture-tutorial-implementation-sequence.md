@@ -41,6 +41,19 @@ The article prescribes a recurring classroom sequence: a tightly focused interac
 - [Implementation Quality Determines Learning Gains](../claims/implementation-quality-determines-learning-gains.md) [+M]
 - [Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
 
+## Patterns Used
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): running the cycle's in-class arc in Astro 101 — a diagnostic readiness check (TPS) replacing the pretest, small-group guided-inquiry worksheet work, and a whole-class debrief acting as the checkout — adapted to follow a targeted lecture
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Targeted interactive lecture** (present): [Lectures](../elements/lectures.md). Delivers a tightly focused interactive lecture that builds foundational knowledge with formative feedback.
+2. **TPS readiness check** (check readiness): [Peer Discussion](../elements/peer-discussion.md). Poses Think-Pair-Share questions that check students' readiness before the tutorial.
+3. **Collaborative Lecture-Tutorial** (apply): [In-Class Activities](../elements/in-class-activities.md). Students complete the Lecture-Tutorial collaboratively in class after the lecture.
+4. **Whole-class debrief** (reflect): [Debrief](../elements/debrief.md). Holds a whole-class debrief that improves attitudes and supports self-efficacy.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - Backward Design Alignment For Lecture Tutorials

@@ -40,6 +40,14 @@ An exploratory assignment in which student groups scrape at least 100 digital im
 ### Claims
 - [Dataset Exercise Scrape Metadata Fake Photo Ai](../claims/dataset-exercise-scrape-metadata-fake-photo-ai.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore and choose tools** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Student groups research scraping approaches and determine their own best tool choices for the assigned theme.
+2. **Scrape images** (collect): no wiki element named. Groups scrape at least 100 digital images on an assigned theme using tools such as BeautifulSoup, Scrapy, or ParseHub.
+3. **Gather metadata** (document): no wiki element named. Students gather source URL, resolution, file size, and licensing metadata, examining copyright and ownership issues.
+4. **Assemble dataset** (organize): no wiki element named. Groups organize the scraped images and metadata into a dataset delivered in CSV or JSON format.
+5. **Report and document code** (report): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students write a 3-5 page report detailing the scraping process, data collection, and issue resolution, with commented Python scripts or Jupyter Notebooks.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,17 @@ The article presents the flipped classroom model as "a new pedagogical approach 
 - Flipped Classroom Higher Posttest Engagement Than Control [+M]
 - [Within the flipped-classroom experimental group, engagement rose significantly from pre-test to post-test on four sub-dimensions and disengagement fell significantly](../claims/experimental-group-prepost-engagement-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the teacher-prepared videos of the subject matter before coming to class.
+2. **Opening questions and answers** (check understanding): [Formative Assessment](../elements/formative-assessment.md). Start the lesson with short questions and answers that surface unclear points.
+3. **Explaining unclear points** (clarify): [Direct instruction](../elements/direct-instruction.md). Have the unclear points from the videos explained.
+4. **In-class active learning** (apply): [In-Class Activities](../elements/in-class-activities.md). Learn by discussing, problem solving and brainstorming while the teacher acts as a guide.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

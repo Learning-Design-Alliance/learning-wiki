@@ -45,6 +45,13 @@ During COVID-19 restrictions the course ran in a hybrid online-lecture plus stat
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running its ECMO simulation sessions in the 4-person subgroups as prepare–enact–debrief arcs, with theoretical preparation before immersion and instructor-led debriefing after each scenario
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical preparation** (prepare): [Small-Group Instruction](../elements/small-group-instruction.md). Receive the theoretical part in rooms of at most four learners with one instructor before immersion.
+2. **ECMO technical skills practice** (practice): [Guided Practice](../elements/guided-practice.md). Practice ECMO technical skills hands-on with two instructors for every two participants.
+3. **Simulation scenario** (enact): [Simulation](../elements/simulation.md). Run ECMO emergency simulations simultaneously in three 4-person subgroups supported by audio-visual solutions.
+4. **Debrief** (reflect): [Debrief](../elements/debrief.md). Take part in instructor-led debriefing after each scenario.
+
 ## Related Designs
 - 
 

@@ -48,6 +48,17 @@ The article proposes an instructional model that integrates "a generative AI-pow
 - [Ai Enhanced Higher Knowledge Retention](../claims/ai-enhanced-higher-knowledge-retention.md) [+M]
 - [Ai Enhanced Higher Case Inference Accuracy](../claims/ai-enhanced-higher-case-inference-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preview** (Prepare): no wiki element named. Completes personalized preview tasks assigned by the digital tutor before instruction.
+2. **Knowledge graph learning** (Explore): no wiki element named. Studies anatomical, histological, embryological and clinical concepts laid out as interconnected nodes and links.
+3. **Real-time questioning** (Ask): [Provide guidance](../elements/provide-guidance.md). Asks the digital tutor questions and gets answers during learning.
+4. **Adaptive feedback** (Correct): [Provide Feedback](../elements/provide-feedback.md). Receives adaptive feedback from the tutor on performance.
+5. **Customized review** (Consolidate): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Follows the tutor's customized review plans to consolidate and retain knowledge.
+
+## Principles Applied
+- [Knowledge Organization](../principles/knowledge-organization.md)
+
 ## Related Designs
 - 
 

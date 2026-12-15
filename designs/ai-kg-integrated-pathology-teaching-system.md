@@ -42,6 +42,14 @@ A teaching system combining a pathology knowledge graph with an AI teaching assi
 - Ai Kg Pathology Final Exam Improvement [+M]
 - [Ai Kg Knowledge Mastery Rate](../claims/ai-kg-knowledge-mastery-rate.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weak-point diagnosis** (diagnose): [Assess performance](../elements/assess-performance.md). The student's daily use begins with the AI diagnosing their weak knowledge points.
+2. **Guided learning path** (guide): no wiki element named. The recommendation and path-planning modules direct the student through the knowledge graph according to their diagnosed state.
+3. **Ask the assistant** (answer): [Provide guidance](../elements/provide-guidance.md). The student queries the pathology-adapted BERT assistant to understand complex pathological mechanisms.
+4. **Associated exercises** (practice): no wiki element named. The student works the exercises attached to their diagnosed weak points each day.
+5. **Closed-loop feedback** (feed back): no wiki element named. The student's high-frequency errors are fed back into the knowledge graph to adjust relation weights for future learning.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The main intervention component is "a two and a half hour-long class, to be held
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Regular school classes** (Initial instruction): no wiki element named. Learners first encounter grade 1–3 literacy and numeracy concepts during their normal school-day lessons.
+2. **After-school class sessions** (Reinforce and remediate): [Small-Group Instruction](../elements/small-group-instruction.md). Learners attend a two-and-a-half-hour class five to six times a week in a group of 20–30 children led by a community para-teacher.
+3. **Multi-year progression to mastery** (Consolidate mastery): no wiki element named. Learners work through the first- to third-grade curricula over three academic years until the concepts from regular classes are mastered.
+
 ## Related Designs
 - Score Tlm Materials Bundle
 - Score Monthly Internal Assessment

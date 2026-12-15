@@ -43,6 +43,14 @@ The program is a two-component implementation strategy targeting the COM-B behav
 - [Acp Workshop Increases Competency Care Home Staff](../claims/acp-workshop-increases-competency-care-home-staff.md) [+M]
 - [Com B Causal Pathway Workshop Coaching](../claims/com-b-causal-pathway-workshop-coaching.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workshop instruction** (teach): no wiki element named. Builds ACP knowledge through group lecture and guided presentations of pictorial ACP tools.
+2. **Simulation role-play** (practice): [Role-Playing](../elements/role-playing.md). Has learners practice the ACP conversation through case scenarios and role-play in an immersive environment.
+3. **Shadowing the facilitator** (model): [Modeling](../elements/modeling.md). Nurses observe a certified ACP facilitator before attempting delivery themselves.
+4. **Coached field delivery** (apply): [Coaching](../elements/coaching.md). Nurses deliver ACP jointly and then independently, supported by telephone follow-up and extra sessions for complicated cases.
+5. **Train-the-trainer cascade** (cascade): [Coaching](../elements/coaching.md). A designated nurse per home subsequently coaches other nurses.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,19 @@ A pattern for designing learning environments that develop digital business inno
 - [Anova Iteration1 Significant Skill Gains Except Cultural](../claims/anova-iteration1-significant-skill-gains-except-cultural.md) [+M]
 - [In iteration 3, when student teams partnered with start-up entrepreneurs, industry partners rated student conduct highest of the three iterations on 7 of 10 items, but innovation usefulness highest on only 3 of 10](../claims/industry-feedback-improved-iteration3.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): students take an authentic digital-innovation challenge from entrepreneur partners, find their own solutions through a design-thinking ethos, build and experiment with a working digital artifact, and culminate in a capstone project
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic challenge** (Launch): no wiki element named. Take an authentic digital-innovation challenge sourced from entrepreneur partners.
+2. **Team collaboration** (Organize): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in teams on the partner's challenge in a blended online and face-to-face environment.
+3. **Own solutions** (Ideate): no wiki element named. Devise their own solutions to the challenge under a design-thinking ethos.
+4. **Build and experiment** (Create): [Experimentation](../elements/experimentation.md). Build and experiment with a working digital artifact.
+5. **Business implementation** (Deploy): [Application](../elements/application.md). Implement the working digital innovation in a real business.
+6. **Formal reflection** (Consolidate): no wiki element named. Reflect through a formal process on the innovation work and skills used.
+7. **Capstone project** (Culminate): [Whole-task performance](../elements/whole-task-performance.md). Bring the tasks together in a capstone project assessed across the whole process.
+
 ## Related Designs
 
 - [Authentic learning environment framework for cultivating digital innovation skills](authentic-learning-digital-innovation-framework.md)

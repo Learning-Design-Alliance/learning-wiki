@@ -41,6 +41,14 @@ The taxonomy is instantiated as four tables (Tables 2-5), one per workflow stage
 ### Claims
 - [Four Stage News Workflow Organisation](../claims/four-stage-news-workflow-organisation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task definition** (orient): no wiki element named. Orients to the LLM-supported task through the definition given in its table row.
+2. **Baseline prompting** (instruct): [Provide guidance](../elements/provide-guidance.md). Translates journalistic intentions into explicit instructions using the simple, model-agnostic baseline prompt.
+3. **Risk identification** (anticipate): no wiki element named. Identifies the task-specific ethical risks, such as missing key elements or introduced inaccuracies.
+4. **Mitigation** (safeguard): [Review](../elements/review.md). Applies human oversight through mitigation strategies such as reading the document and cross-checking consistency using multiple models.
+5. **Stage progression** (recur): no wiki element named. Repeats tasks such as generation across the four workflow stages with different risks per editorial object.
+
 ## Related Designs
 - 
 

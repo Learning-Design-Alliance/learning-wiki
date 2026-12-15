@@ -39,6 +39,16 @@ The article's OLM implementation follows a two-meeting sequence: students first 
 ### Claims
 - [Olm Improves Geometry Achievement](../claims/olm-improves-geometry-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-class concept introduction** (introduce concepts): no wiki element named. Students learn triangle concepts in class with textbooks and whiteboards.
+2. **Outdoor group measurement** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). In groups of 5–6, students apply the concept by measuring a real object in the schoolyard with worksheets and measuring tools.
+3. **Class presentation** (share results): no wiki element named. Group representatives present their measurement results to the class.
+4. **Textbook homework** (practice): no wiki element named. Students consolidate the concept through textbook homework.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

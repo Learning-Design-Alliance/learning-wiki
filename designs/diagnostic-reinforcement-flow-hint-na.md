@@ -43,6 +43,15 @@ The article's core pedagogical pattern is a flow chart in which a first diagnost
 - [POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors](../claims/poed-diagnostic-feedback-drives-supplementary-material-use.md) [+M]
 - [Process mining shows low performers access solutions more and transition to hints after incorrect submissions more than high performers](../claims/process-mining-transitions-differ-by-quartile.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnostic question** (diagnose): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Answer a single diagnostic multiple-choice question that integrates all theories of the concept, with NA and hint options.
+2. **Hint orientation** (orient): [Hints](../elements/hints.md). Request a hint that gives a theoretical orientation without presenting the theory itself.
+3. **Second diagnostic question** (recheck): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Answer a second diagnostic question of similar difficulty after taking the hint.
+4. **Tutoring theory** (reteach): [Provide guidance](../elements/provide-guidance.md). Enter a tutoring process that presents the theory after an incorrect or NA answer.
+5. **Progressive exercises** (practice): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Work through exercises of progressive difficulty until every one is answered correctly.
+6. **Advance to next concept** (advance): no wiki element named. Move on to the next concept once the diagnostic question is answered correctly.
+
 ## Related Designs
 - 
 

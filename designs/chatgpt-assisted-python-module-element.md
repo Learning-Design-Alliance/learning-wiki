@@ -41,6 +41,12 @@ A compressed introductory Python instructional module delivered asynchronously d
 - [Post Intervention Group Differences Nonsignificant](../claims/post-intervention-group-differences-nonsignificant.md) [+M]
 - [Gradual Improvement Stabilized Post Module](../claims/gradual-improvement-stabilized-post-module.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch video lectures** (instruct): no wiki element named. Watch 3.5 hours of pre-recorded Python video lectures.
+2. **ChatGPT-assisted assignments** (practice): [Guided Practice](../elements/guided-practice.md). Complete seven short coding assignments using ChatGPT to generate, interpret, and debug code.
+3. **Proficiency exam** (assess): [Assess performance](../elements/assess-performance.md). Sit a one-hour Python proficiency exam administered via the learning management system.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,15 @@ An instructional implementation in which 117 medical imaging interns at the Firs
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring each lesson for the medical imaging interns as a BOPPPS closed loop, with real cases drawn from the hospital information system feeding the bridge-in and participatory-learning phases to build diagnostic, case-analysis, and clinical-thinking skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-In** (hook): [Case Study](../elements/case-study.md). Opens each lesson with a real case drawn from the hospital information system.
+2. **Objectives** (orient): no wiki element named. Frames the lesson around the skills it is meant to build in the interns.
+3. **Pre-Assessment** (diagnose): no wiki element named. Checks interns' starting point as the third step of the BOPPPS closed loop.
+4. **Participatory Learning** (practice): [Case-Based Learning](../elements/case-based-learning.md). Has interns work through HIS cases to build diagnostic, case-analysis, and clinical-thinking skills.
+5. **Post-Assessment** (check): no wiki element named. Assesses what interns gained before the lesson is closed out.
+6. **Summary** (consolidate): no wiki element named. Closes the BOPPPS loop that structures each lesson.
+
 ## Related Designs
 - 
 

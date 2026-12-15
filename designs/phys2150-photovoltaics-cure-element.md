@@ -46,6 +46,12 @@ PHYS 2150: Experimental Physics 2 is a one-credit, second-year lab course at CU-
 - [Pv Cure Students Report All Five Components](../claims/pv-cure-students-report-all-five-components.md) [+M]
 - [All three lab courses show negative or neutral pre-to-post E-CLASS shifts, with no positive shifts](../claims/negative-neutral-pre-post-eclass-shifts.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research Onboarding** (onboard): [Research](../elements/research.md). Students enter the research through a course-level research question set with a science mentor.
+2. **Data Collection and analysis** (collect & analyze): [Data Analysis](../elements/data-analysis.md). Students collect J-V and EQE measurements with custom-built apparatus and analyze them in weekly Colab notebooks.
+3. **Investigating Team Project Question** (investigate): [Question Formulation](../elements/question-formulation.md). Teams generate their own project questions from the aggregated class dataset and investigate them.
+
 ## Related Designs
 
 - [Split-semester CURE design: traditional instruction first half, authentic research investigation second half](split-semester-cure-lecture-then-research.md)

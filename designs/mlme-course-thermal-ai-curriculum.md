@@ -41,6 +41,12 @@ The Machine Learning for Mechanical Engineers (MLME) course at UARK integrates A
 ### Claims
 - Worked Examples Reduced Grade Variance Mlme [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic instruction** (teach): no wiki element named. Progress through a 39.1-hour timeline covering ML topics from linear regression to time series analysis.
+2. **Core projects** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Complete four assignment projects applying ML methods to thermal engineering problems.
+3. **Final-exam project options** (assess): [Summative Assessment](../elements/summative-assessment.md). Close the course by choosing extra or student-proposed projects as final-exam options.
+
 ## Related Designs
 
 - [Four coordinated disciplinary tracks (ME, Build, EE, CS+AI) with dependency-gated progression](four-track-dependency-gated-robotics-progression.md)

@@ -45,6 +45,12 @@ The PjBeL model is "a learning model that combines PjBL with e-learning strategi
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): The design's enact stage runs the full PjBL syntax—launching students on a real-world topic investigation, sustaining inquiry, and producing a product—adapted to a fully online asynchronous chemistry setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Absorb** (receive content): no wiki element named. Students independently take in digital material delivered in Google Classroom.
+2. **Do** (practice applying): no wiki element named. Students complete worksheets both collaboratively and independently.
+3. **Enact** (investigate, produce): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students run the full PjBL sequence on a real-world topic and produce a product, collaboratively online.
+
 ## Related Designs
 - 
 

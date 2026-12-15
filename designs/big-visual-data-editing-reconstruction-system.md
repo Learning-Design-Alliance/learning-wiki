@@ -42,6 +42,13 @@ The Phase 3 system operates on big visual data, supporting online picture sharin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore core techniques** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Explore core techniques and develop novel solutions instead of only using available software tools.
+2. **Cluster similar images** (analyze): [Data Analysis](../elements/data-analysis.md). Apply image feature descriptors such as SIFT or SURF to identify similar images for clustering.
+3. **Reconstruct scene geometry** (reconstruct): [Data Analysis](../elements/data-analysis.md). Estimate scene geometry from feature correspondences detected across multiple views.
+4. **Walk the virtual world** (experience): [Simulation](../elements/simulation.md). Walk freely through the re-constructed virtual world in an immersive environment.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The Peking University Health Science Center pre-job TA training program is a man
 ### Claims
 - [Ta Training Decline Total Self Efficacy](../claims/ta-training-decline-total-self-efficacy.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training activities** (Build skills): [Demonstration](../elements/demonstration.md). Attend a series of TA workshops, salons, and demonstration lectures covering educational principles, teaching skills, and modern educational technology.
+2. **Accumulate credits** (Track progress): no wiki element named. Earn six credits across the compulsory and elective courses and lectures.
+3. **Training assessment** (Verify mastery): [Summative Assessment](../elements/summative-assessment.md). Pass the TA training assessment.
+4. **Certification** (Credential): no wiki element named. Obtain certification upon completing the credit and assessment requirements.
+
 ## Related Designs
 - 
 

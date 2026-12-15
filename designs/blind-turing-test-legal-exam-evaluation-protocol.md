@@ -45,6 +45,12 @@ An evaluation design in which LLM-generated and human exam papers are formatted 
 
 - [LLM-based rubric scores agreed with expert ratings at the total-score level and on cognitive-process dimensions, but agreement was low for more subjective dimensions](../claims/ai-expert-agreement-cognitive-versus-subjective-dimensions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Benchmark preparation** (prepare): no wiki element named. Digitise the highest-scoring candidate's real exam paper via OCR and manually verify it as the human benchmark.
+2. **Uniform formatting** (anonymise): no wiki element named. Format LLM-generated and human exam papers identically so evaluators get no indication of authorship.
+3. **Blind expert assessment** (assess): [Assess performance](../elements/assess-performance.md). Three national-board-experienced experts each evaluate five papers anonymously using the official Italian Ministry of Justice assessment grids.
+
 ## Related Designs
 - 
 

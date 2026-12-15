@@ -39,6 +39,18 @@ The article's theoretical framework integrates personalized learning theory, cog
 ### Claims
 - [Chatgpt Pal Three Mechanisms Mediation](../claims/chatgpt-pal-three-mechanisms-mediation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs diagnosis** (Diagnose): no wiki element named. ChatGPT diagnoses each learner's needs from their profile and recorded interactions.
+2. **Adaptive resource allocation** (Tailor): [Adaptive Learning](../elements/adaptive-learning.md). ChatGPT delivers content and recommendations matched to each student's progress.
+3. **Instant feedback and explanation** (Respond): [Provide Feedback](../elements/provide-feedback.md). ChatGPT gives instant feedback and interactive explanations based on learner profiles.
+4. **Cognitive reinforcement** (Reinforce): no wiki element named. The loop reinforces learners' cognition to sustain engagement and mastery.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

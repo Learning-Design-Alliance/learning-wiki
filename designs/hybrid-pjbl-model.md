@@ -43,6 +43,12 @@ Hybrid-PjBL combines project-based learning with hybrid (blended) delivery, inte
 - [Hybrid Pjbl Higher Creative Thinking](../claims/hybrid-pjbl-higher-creative-thinking.md) [+M]
 - [Hybrid Pjbl Motivation Null](../claims/hybrid-pjbl-motivation-null.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Blended delivery** (deliver instruction): no wiki element named. Students learn through face-to-face meetings paired with an online learning component.
+2. **Real environmental problem** (anchor): [Problem Scenario](../elements/problem-scenario.md). The project takes up a real environmental problem around students.
+3. **Project creation** (create): no wiki element named. Students carry out a project making innovative products from plastic waste.
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 - Problem Based Learning

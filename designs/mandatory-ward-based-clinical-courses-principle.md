@@ -46,6 +46,17 @@ The article concludes that because pharmacists must be taught clinical skills su
 - [Ward Based Clinical Pharmacy Course Improves Osce Performance](../claims/ward-based-clinical-pharmacy-course-improves-osce-performance.md) [+M]
 - [Ward Based Course Largest Effect Practical Osce Tasks](../claims/ward-based-course-largest-effect-practical-osce-tasks.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Teaching clinical skills (applying clinical knowledge, communication, patient-centred care) by sequencing knowledge acquisition, tutor-practitioner modeling, feedback-rich small-group practice under close supervision, OSCE assessment against a standard, and supervised performance on real wards
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (acquire knowledge): no wiki element named. Acquires the clinical knowledge that the ward-based course then applies.
+2. **See** (modeling): [Modeling](../elements/modeling.md). Observes tutor-practitioner pharmacists model clinical skills on the ward.
+3. **Practice** (guided practice): [Guided Practice](../elements/guided-practice.md). Practises clinical skills in small groups under close supervision with rich feedback.
+4. **Prove** (assess mastery): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrates clinical skills in an OSCE assessed against a standard.
+5. **Do** (real-world performance): [Whole-task performance](../elements/whole-task-performance.md). Performs the clinical skills on real wards under supervision.
+
 ## Related Designs
 - 
 

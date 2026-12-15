@@ -46,6 +46,16 @@ PLAM combines peer learning and peer assessment into one reciprocal process: the
 ## Patterns Used
 - [Collaborative Evaluation](../patterns/collaborative-evaluation.md): its evaluation phase has trained students judge peers' group work against criteria, compare judgments through intra- and inter-group mutual evaluation, and calibrate against the teacher's authoritative comments
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training** (prepare): no wiki element named. Students are first trained on how PLAM works and how to provide evaluations.
+2. **Implementation** (cooperate): [Cooperative Learning](../elements/cooperative-learning.md). Study groups cooperate on tasks outside the classroom without teacher supervision.
+3. **Mutual evaluation** (assess peers): [Peer Assessment](../elements/peer-assessment.md). Groups conduct intra- and inter-group mutual evaluation of peers' work against criteria.
+4. **Teacher correction** (correct): [Feedback](../elements/feedback.md). The teacher provides authoritative comments on final group outcomes to correct errors from group learning.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

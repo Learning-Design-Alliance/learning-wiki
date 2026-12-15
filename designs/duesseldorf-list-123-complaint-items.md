@@ -41,6 +41,12 @@ The Duesseldorf Curriculum is built on learning with patient complaint items: "F
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Complaint item** (present problem): [Problem Scenario](../elements/problem-scenario.md). Start from a patient complaint item linked to diseases from various disciplines.
+2. **Differential diagnosis and therapy** (decide): [Decision-Making](../elements/decision-making.md). Carry out differential diagnostic and therapeutical procedures for the complaint.
+3. **Basic-science integration** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Connect basic-science knowledge into the clinical case.
+
 ## Related Designs
 - Task Based Learning Clinical Practice Blocks
 

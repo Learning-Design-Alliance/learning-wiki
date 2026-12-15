@@ -39,6 +39,12 @@ The clinical curriculum allocates "a total of 24 (20 + 2 + 2) weeks of clinical 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Departmental clinical rotations** (clinical practice): [Practice](../elements/practice.md). Learners spend twenty weeks covering 56 clinical modules across eight departments of the affiliated traditional Korean medicine hospital.
+2. **Medical-herb processing** (hands-on practice): [Practice](../elements/practice.md). Learners complete four medical-herb processing modules in the practice lab for medical herbs.
+3. **Research ethics and design** (study): no wiki element named. Learners take two weeks on research ethics and clinical research design.
+
 ## Related Designs
 - 
 

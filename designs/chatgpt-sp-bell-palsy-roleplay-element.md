@@ -46,6 +46,14 @@ A virtual standardized-patient exercise in which a medical student inputs a facu
 - [Chatgpt Augments Not Replaces Sps](../claims/chatgpt-augments-not-replaces-sps.md) [+M]
 - [Verisimilitude Limits Chatgpt Sp](../claims/verisimilitude-limits-chatgpt-sp.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ethical orientation** (prepare): no wiki element named. Orients students on deidentifying data, AI limitations, and bias before the encounter.
+2. **Prompt the patient** (set up): no wiki element named. Student inputs the faculty-developed prompt directing ChatGPT to present as a Bell palsy patient.
+3. **Voice interview** (practice): [Role-Playing](../elements/role-playing.md). Student takes a history by interviewing the chatbot patient aloud through voice control.
+4. **Differential diagnosis** (reason): [Problem Scenario](../elements/problem-scenario.md). Student works through the simulated case to propose a differential diagnosis.
+5. **Chatbot feedback** (respond): no wiki element named. The model gives feedback on the student's performance once the prompt was revised beyond only positive comments.
+
 ## Related Designs
 - 
 

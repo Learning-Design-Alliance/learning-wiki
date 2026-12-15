@@ -48,6 +48,14 @@ The study's intervention taught the same math and science concepts to two studen
 
 - [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](../claims/mother-tongue-fundamental-years-detrimental-impact.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline assessment): [Assess performance](../elements/assess-performance.md). Learners take a pre-test to assess prior knowledge before instruction in their condition.
+2. **Concept instruction** (teach concepts): no wiki element named. Learners are taught the same math and science concepts in their group's language of instruction, Kreyol or French.
+3. **Post-test** (measure learning): [Assess performance](../elements/assess-performance.md). Learners take a post-test after instruction in their condition.
+4. **Switch replication** (replicate instruction): no wiki element named. French-condition learners also experience the Kreyol condition in a consecutive intervention.
+5. **Second post-test** (re-assess): [Assess performance](../elements/assess-performance.md). Learners take a post-test after instruction in the second condition.
+
 ## Related Designs
 - 
 

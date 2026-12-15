@@ -42,6 +42,13 @@ The UBRIDGE (Universal design, Bloom's taxonomy, Reflection, Integration, Design
 - [Ubridge Confidence Gains Pre Post](../claims/ubridge-confidence-gains-pre-post.md) [+M]
 - [Four Themes Faculty Ai Transformation](../claims/four-themes-faculty-ai-transformation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on AI experimentation** (explore): [Experimentation](../elements/experimentation.md). Experiment directly with AI tools in the weekly two-hour Zoom sessions.
+2. **Design-thinking worksheets** (scaffold redesign): no wiki element named. Work through design-thinking worksheets that scaffold course redesign with AI.
+3. **Discussion boards** (discuss): no wiki element named. Converse with the interdisciplinary faculty cohort on discussion boards.
+4. **Capstone AI-integration plan** (integrate): [Integration](../elements/integration.md). Produce a capstone plan integrating AI into their own course.
+
 ## Related Designs
 - 
 

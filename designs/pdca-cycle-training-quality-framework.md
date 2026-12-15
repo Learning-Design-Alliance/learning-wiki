@@ -46,6 +46,13 @@ The PDCA (Plan-Do-Check-Act) cycle, "also known as the 'quality loop', is a mana
 - [Pdca Reduces Key Etl Complications](../claims/pdca-reduces-key-etl-complications.md) [+M]
 - [Multiple attempts rate decreased significantly after PDCA implementation while overall ETI success rate did not differ significantly](../claims/pdca-multiple-attempts-down-overall-success-unchanged.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan** (goal setting): no wiki element named. Sets goals and key indicators for the ETI training cycle.
+2. **Do** (training delivery): [Procedural Information](../elements/procedural-information.md). Implements tiered training with SOPs and quality control.
+3. **Check** (monitoring): [Assess performance](../elements/assess-performance.md). Monitors real-time procedural compliance and feeds back data weekly.
+4. **Act** (optimisation): [Iterative Learning](../elements/iterative-learning.md). Implements targeted optimisations such as mandatory airway assessment.
+
 ## Related Designs
 
 - [MDT-CDIO integrated teaching model: four-phase closed-loop clinical learning cycle with multidisciplinary role assignment](mdt-cdio-integrated-teaching-model.md)

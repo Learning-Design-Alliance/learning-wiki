@@ -44,6 +44,14 @@ Video modeling, a pedagogical approach by Douglas Brown, couples computer model 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): students construct dynamic particle models of projectile motion, use them to generate predictions, and iteratively compare and revise the model against real video-analysis data until discrepancies (impetus-style misconceptions) are resolved
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video analysis** (grounding): [Data Analysis](../elements/data-analysis.md). Analyze real-life projectile videos to determine the variables that must drive the model.
+2. **Model building** (construction): [Simulation](../elements/simulation.md). Build dynamic particle models of projectile motion driven by the video-analysis data.
+3. **Prediction** (predicting): [Prediction](../elements/prediction.md). Use the constructed models to generate predictions about the motion.
+4. **Juxtaposition with video** (testing): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Juxtapose their mental models against the analysis of the real-life video.
+5. **Iterative model revision** (refinement): [Model Revision](../elements/model-revision.md). Improve the model iteratively until it matches the real video and impetus-style discrepancies are resolved.
+
 ## Related Designs
 - 
 

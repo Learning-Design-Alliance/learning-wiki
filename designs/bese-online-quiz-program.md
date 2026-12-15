@@ -42,6 +42,17 @@ BESE is a series of intermittent online quizzes implemented at three pediatric r
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take the quiz** (assess): [Quizzes](../elements/quizzes.md). Completes 20 multiple-choice questions drawn randomly from the topic bank within 25 minutes.
+2. **Get immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Sees the correct answers with teaching points right after finishing the quiz.
+3. **Review within the hour** (review): no wiki element named. Studies the answers and teaching points during the brief window before access closes.
+4. **Return biweekly** (repeat): no wiki element named. Comes back for the next quiz in the series about every two weeks.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

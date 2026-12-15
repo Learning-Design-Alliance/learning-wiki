@@ -40,6 +40,13 @@ A first-grade intervention for at-risk students targeting "the conceptual and pr
 - [Significant First Grade Math Intervention Immediate Effects](../claims/significant-first-grade-math-intervention-immediate-effects.md) [+M]
 - [Speeded Practice Larger Immediate Effects Than Nonspeeded](../claims/speeded-practice-larger-immediate-effects-than-nonspeeded.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening** (select): [Assess performance](../elements/assess-performance.md). Identifies at-risk first graders scoring below about the 25th percentile on WRAT-Arithmetic before entry.
+2. **Explicit instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Opens each session with explicit instruction on number concepts and arithmetic, identical across variants.
+3. **Speeded flash-card practice** (practice): [Drill & Practice](../elements/drill-practice.md). In the speeded variant, drills flash cards with immediate error correction via counting strategies.
+4. **Non-speeded game practice** (practice): [Practice](../elements/practice.md). In the non-speeded variant, solves arithmetic problems in games with immediate tutor correction.
+
 ## Related Designs
 - 
 

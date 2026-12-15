@@ -44,6 +44,16 @@ The program comprises four modules covering delirium assessment, safety measure 
 - [Svvr Greater Delirium Knowledge Gains Than Video](../claims/svvr-greater-delirium-knowledge-gains-than-video.md) [+M]
 - [Svvr Immediate Confidence Gain Not Sustained](../claims/svvr-immediate-confidence-gain-not-sustained.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vicarious learning** (observe): [Modeling](../elements/modeling.md). Watches a modeled delirium-care performance at the start of each 360° module.
+2. **Simulated mastery experience** (practice): [Simulation](../elements/simulation.md). Performs delirium assessment and care in the immersive scenario, unable to skip or fast-forward.
+3. **Embedded spoken questions** (respond): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Answers the interactive questions embedded in each module aloud, captured by speech recognition.
+4. **Verbal encouragement** (encourage): no wiki element named. Receives verbal encouragement that builds self-efficacy after the mastery attempt.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [45-minute immersive VR training based on TeamSTEPPS principles with pre- and postdebriefing](immersive-vr-teamstepps-surgical-training.md)

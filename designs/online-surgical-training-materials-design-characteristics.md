@@ -40,6 +40,15 @@ The article enumerates four design points for its online materials: "the trainin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch training videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watches training videos of actual surgery from the instructor's viewpoint.
+2. **Practice task elements** (practice): [Part-task practice](../elements/part-task-practice.md). Practices ligation tasks broken down into elements for step-by-step mastery.
+3. **Respond to difficulties alone** (self-correct): [Procedural Information](../elements/procedural-information.md). Uses the failure countermeasures built into the materials to respond on their own when difficulties arise.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

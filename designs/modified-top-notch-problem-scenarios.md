@@ -43,6 +43,15 @@ The experimental treatment material was the Top Notch series by John Saslow and 
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): replacing the coursebook's conversations with problem-scenarios that learners cannot decode from their description and running a piloted tutorial process on them, so the speaking course runs as problem-centred units judged on individual speaking outcomes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-scenario encounter** (present problem): [Problem Scenario](../elements/problem-scenario.md). Tackle an added problem-scenario that replaces the coursebook conversation and cannot be decoded from its description.
+2. **Tutorial process** (drive inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Work through the defined tutorial process, built on Scott's (2004) model, that the problem drives.
+3. **Speaking outcome** (assess performance): no wiki element named. Have individual speaking outcomes judged across pronunciation, fluency and coherence, lexical resources, and grammatical accuracy.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Five-session PBL implementation with ill-structured acid-base problem scenarios](pbl-acid-base-five-session-implementation.md)

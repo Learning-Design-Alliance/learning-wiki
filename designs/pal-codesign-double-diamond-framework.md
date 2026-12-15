@@ -42,6 +42,13 @@ The article positions co-design as the underlying theory guiding its methodology
 - [Pal Content Assessment Math Over French Accessibility](../claims/pal-content-assessment-math-over-french-accessibility.md) [+M]
 - [Pal Codesign Teacher Emotions Pride Stress](../claims/pal-codesign-teacher-emotions-pride-stress.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discover** (explore context): [Collaborative Inquiry](../elements/collaborative-inquiry.md). School practitioners and an interdisciplinary research team collaborate from the start of design to explore the problem space.
+2. **Define** (frame problem): no wiki element named. The interdisciplinary team frames the problem around alignment with the school's curriculum and mission.
+3. **Develop (co-design)** (co-design solutions): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Iterative meetings and a collaborative tool guide prototype iterations co-designed with practitioners.
+4. **Deliver (implementation)** (implement): no wiki element named. The tailored, curriculum-aligned solution is implemented in the school, with teachers' pride supporting sustainability.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,11 @@ The authors designed seven interactive modules for 30–45 minute outreach sessi
 - [Interactivity Predicts Outreach Module Success](../claims/interactivity-predicts-outreach-module-success.md) [+M]
 - [Friendship Paradox Module Failed](../claims/friendship-paradox-module-failed.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory talk** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens with a 20–30 minute talk defining networks and basic jargon before breakout sessions.
+2. **Breakout module session** (explore): no wiki element named. Work through an interactive module in small breakout groups of 3–5 students led by volunteer facilitators.
+
 ## Related Designs
 - 
 

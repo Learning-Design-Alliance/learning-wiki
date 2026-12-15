@@ -41,6 +41,13 @@ This design pattern implements persuasive strategies (social learning, social co
 ### Claims
 - [Persuasive Social Visualizations Increase Lss Engagement](../claims/persuasive-social-visualizations-increase-lss-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assessed online activity** (assess): [Assess performance](../elements/assess-performance.md). Completes online learning activities whose assessment grades populate the visualizations.
+2. **View social visualization** (display): [Public Display](../elements/public-display.md). Sees their own score beside pseudonymized peers' grades and points in the learning support system.
+3. **Social comparison** (persuade): no wiki element named. Compares their score with the group's or with specific peers depending on the persuasive strategy.
+4. **Emoji feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives dynamically updated emoji feedback on their performance.
+
 ## Related Designs
 - 
 

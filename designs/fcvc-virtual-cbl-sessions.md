@@ -41,6 +41,15 @@ The FCVC was an extra-curricular series of webinars in which students in teams o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case discussion** (discuss case): [Case-Based Learning](../elements/case-based-learning.md). Teams of 5–7 with a trained moderator discuss a clinical scenario on Big Blue Button.
+2. **Presentations and peer learning** (present): no wiki element named. Teams present their case work and learn from peers.
+3. **Conclusion and expert summary** (consolidate): no wiki element named. Learners ask questions and an expert closes the case with a summary.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ The CNN client's interactive service combines a guessing game on gamma/hadron se
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guessing game** (Intuitive discrimination): [Prediction](../elements/prediction.md). Plays a guessing game on gamma/hadron separation to build intuitive discrimination before formal instruction.
+2. **Instruction** (Define gamma-events): [Provide guidance](../elements/provide-guidance.md). Follows an instruction for defining gamma-events from telescope images.
+3. **Get datasets** (Provide materials): no wiki element named. Downloads prepared datasets to work with.
+4. **Process own data** (Apply analysis): [Data Analysis](../elements/data-analysis.md). Uses an application to process the learner's own dataset.
+5. **Use tools** (Visualize and convert): [Data Analysis](../elements/data-analysis.md). Uses a data-visualization script and an HDF5-conversion script, each with instructions.
+
 ## Related Designs
 - Astroparticle Cnn Client Gamma Hadron Prototype
 

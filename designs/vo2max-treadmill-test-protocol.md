@@ -42,6 +42,16 @@ The study assessed cardiorespiratory fitness with an incremental treadmill test 
 ### Claims
 - [Vo2Max Associated Faster Rt Invalid Cue](../claims/vo2max-associated-faster-rt-invalid-cue.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Health screening** (screen): no wiki element named. Exclude participants diagnosed with conditions that could affect the cardiorespiratory system.
+2. **Pre-test rest** (prepare): no wiki element named. Refrain from strenuous physical exercise on the day before the test.
+3. **System calibration** (calibrate): no wiki element named. Calibrate the metabolic system fully before each group and regularly check volume with a 3 L syringe.
+4. **Warm-up** (prepare): no wiki element named. Warm up for ten minutes on a motorized treadmill at a 1.7% gradient.
+5. **Incremental test to exhaustion** (assess): [Assess performance](../elements/assess-performance.md). Run with speed raised 1 km/h each minute until volitional exhaustion while oxygen uptake is recorded at 30-s intervals.
+6. **Criterion check** (verify): no wiki element named. Define VO2max only when at least two of the three attainment criteria are satisfied.
+7. **VO2max scoring** (score): no wiki element named. Record the average of the two highest consecutive 30-s VO2 values as the individual's VO2max.
+
 ## Related Designs
 - 
 

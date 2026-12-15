@@ -41,6 +41,13 @@ The article structures the LC's critical-thinking development after cognitive ac
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete preparation** (prepare): no wiki element named. Connects the work to real situations such as the psychic demonstration.
+2. **Cognitive conflict** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). Generates conflict through readings, discussions, and media exposing students to multiple perspectives.
+3. **Metacognition** (reflect): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Has the writing component provide opportunities for metacognition.
+4. **Bridging** (transfer): no wiki element named. Uses parallels among situations and common ways thinking goes wrong as a bridge throughout the course.
+
 ## Related Designs
 
 - [The Four Noble Truths (FNT) method: a four-stage Buddhist-principled instruction method comparable to the scientific method](four-noble-truths-teaching-method.md)

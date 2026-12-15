@@ -39,6 +39,13 @@ An online task (built with PsychoJs, run on Pavlovia) in which participants lear
 ### Claims
 - [Reactivations Induce Numeric Fact Learning Gains](../claims/reactivations-induce-numeric-fact-learning-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the facts** (Encode): no wiki element named. Participants study the results of 8 novel numeric facts presented with the nonexistent operator '&'.
+2. **Recall the results** (Retrieve): [Retrieval Practice](../elements/retrieval-practice.md). Participants recall the learned results, scored digit by digit for correct position and value.
+3. **Forced-choice with confidence** (Recognize): no wiki element named. Participants complete forced-choice tests and rate their confidence in each answer.
+4. **Score performance** (Assess): [Assess performance](../elements/assess-performance.md). Performance is quantified as a recall score scaled 0–100, alongside response times.
+
 ## Related Designs
 - 
 

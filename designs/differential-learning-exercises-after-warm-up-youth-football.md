@@ -40,6 +40,12 @@ The article describes differential learning exercises as activities integrated i
 - [Differential Learning Beats Traditional Training Ill Cst Dt](../claims/differential-learning-beats-traditional-training-ill-cst-dt.md) [+M]
 - [Differential Learning More Effective For Dribbling Skills](../claims/differential-learning-more-effective-for-dribbling-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Completes the regular warm-up that the differential exercises immediately follow.
+2. **Differential exercises** (practice): [Practice](../elements/practice.md). Performs differential learning exercises 3 days per week over 8 weeks with frequent use of the non-dominant leg.
+3. **Game response** (apply): no wiki element named. Applies the trained skills to give more effective responses to tricky positions encountered in football.
+
 ## Related Designs
 - 
 

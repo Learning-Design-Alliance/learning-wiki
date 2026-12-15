@@ -41,6 +41,15 @@ The package organises learning as six free-standing modules sequenced so learnin
 
 - [The package claims minimal technical English limits workplace training through comprehension, confidence and written-form difficulties](../claims/minimal-technical-english-limits-training.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): Structuring each module as a policy that assigns learning to two settings by what each does best — off-the-job classroom time for instruction and on-the-job workplace time for application — adapting the blend's mode-assignment logic by substituting the workplace for the online mode
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Off-the-job instruction** (instruct): no wiki element named. Begin each of the six free-standing modules with three hours of classroom instruction away from the workplace.
+2. **On-the-job application** (apply): [Application](../elements/application.md). Undertake practical workplace activities during two hours on the job.
+3. **Feed into next module** (connect): no wiki element named. Carry the completed workplace tasks forward as input to the next module session.
+
 ## Related Designs
 
 - [CD-based e-learning module on Transistors with six interactive lessons](transistors-elearning-module-cd.md)

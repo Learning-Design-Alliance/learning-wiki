@@ -45,6 +45,19 @@ Each thematic session in both courses follows a repeating cycle that reinforces 
 ## Patterns Used
 - [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): running each thematic session's jigsaw cycle in which students individually read a piece of the shared theme, prepare it in expert groups, and teach it to their base groups, adapted to weekly sessions in undergraduate computing courses
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual reading** (acquire): [Assigned Readings](../elements/assigned-readings.md). Students read a piece of the shared theme on their own.
+2. **Expert group preparation** (deepen): [Expert Groups](../elements/expert-groups.md). Students prepare their assigned piece together in expert groups.
+3. **Base group teaching** (share): [Jigsaw](../elements/jigsaw.md). Students teach their piece to their base groups to assemble the whole theme.
+4. **Individual quiz** (assess): [Quizzes](../elements/quizzes.md). Students complete an individual Socrative quiz to check comprehension.
+5. **Group mind map presentation** (synthesize): [Collective Concept Mapping](../elements/collective-concept-mapping.md). Groups present mental maps they created of the assigned pattern category.
+6. **Reflective evaluation** (reflect): [Group Processing](../elements/group-processing.md). Sessions close with a self- and peer-evaluation form on participation, explanation, and coordination.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

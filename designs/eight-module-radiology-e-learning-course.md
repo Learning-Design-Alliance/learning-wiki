@@ -41,6 +41,16 @@ The TEL condition was an online course on the Virtual University of Bavaria plat
 - [Tel Flexible Attendance Reduces Lecture Attendance](../claims/tel-flexible-attendance-reduces-lecture-attendance.md) [+M]
 - [Tel Exam Results Comparable To Traditional](../claims/tel-exam-results-comparable-to-traditional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform orientation** (onboard): no wiki element named. An optional introductory session familiarizes students with the e-learning platform before they access content.
+2. **Invitation e-mail** (prompt): no wiki element named. An invitation e-mail starts each one-week module, followed by a reminder after three days.
+3. **Learning targets** (orient): no wiki element named. Each module opens by presenting its learning targets.
+4. **Initial self-assessment** (diagnose): [Self-Assessment](../elements/self-assessment.md). Students answer initial multiple-choice self-assessment questions at the module opening.
+5. **Module content** (explore): no wiki element named. Students work through the module's texts, images, graphs, videos, hyperlinks and reference lists.
+6. **Staffed Q&A** (support): [Provide guidance](../elements/provide-guidance.md). Students can post questions on the Medlearn platform, answered by academic staff within 24 hours.
+7. **Closing questions** (consolidate): [Quizzes](../elements/quizzes.md). Each module ends with further questions that deliver automated feedback.
+
 ## Related Designs
 - 
 

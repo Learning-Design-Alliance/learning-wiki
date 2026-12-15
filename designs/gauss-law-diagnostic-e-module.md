@@ -42,6 +42,14 @@ A diagnostic e-module that divides Symmetry and Gauss's Law into concept categor
 - [MCQ format is unsatisfactory for diagnosis because fixed options combine concepts and permit erroneous inferences](../claims/mcq-unsatisfactory-for-diagnosis.md) [+W]
 - [Participants found the true/false quizzes relatively easy but the detailed descriptions difficult because they contained many technical words, and sentences were too long](../claims/ebm-elearning-quizzes-easy-explanations-technical-words-difficult.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Category question set** (test): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Works through randomly drawn True/False questions from one concept category.
+2. **Answer with immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Answers each question as it is presented and receives immediate feedback.
+3. **Mastery diagnosis** (diagnose): [Assess performance](../elements/assess-performance.md). Must answer all seven drawn questions correctly to be diagnosed as understanding the category.
+4. **Fresh-set retake** (retry): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Retakes the category with a newly drawn question set until diagnosed as understanding it.
+5. **Remediation direction** (remediate): no wiki element named. Is directed to remediation for the deficiencies the module diagnosed.
+
 ## Related Designs
 - 
 

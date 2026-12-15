@@ -42,6 +42,13 @@ The article's training design unfolded in two stages. Stage one raised awareness
 ### Claims
 - [Strategy Training Improves Reading Comprehension Non English Majors](../claims/strategy-training-improves-reading-comprehension-non-english-majors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Awareness raising** (Surface current reading behavior): no wiki element named. Raises learners' awareness of their own strategy use through discussion of questionnaire results.
+2. **Strategy explanation and demonstration** (Teach strategies explicitly): [Direct instruction](../elements/direct-instruction.md). Explicitly explains and demonstrates the selected reading strategies with multimedia-computer aids.
+3. **Integration into classroom activities** (Practice strategies socially): [Guided Practice](../elements/guided-practice.md). Integrates the strategies into regular classroom activities through teacher demonstration and group and pair work.
+4. **Summary tasks** (Consolidate through writing): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Has learners complete summary tasks that link their reading to writing.
+
 ## Related Designs
 - 
 

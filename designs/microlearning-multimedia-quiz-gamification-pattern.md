@@ -39,6 +39,17 @@ Each app lesson follows a repeating structure: a short chunked microlecture, tex
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Chunked microlecture** (present): no wiki element named. Delivers the lesson as a short chunked microlecture.
+2. **Text with visuals** (illustrate): [Visual Imagery](../elements/visual-imagery.md). Combines the text-based content with relevant visual elements.
+3. **Closing quiz** (assess): [Quizzes](../elements/quizzes.md). Concludes each lesson with a brief quiz that promotes active recall and lets learners self-monitor progress.
+4. **Gamified app shell** (motivate): no wiki element named. Embeds the repeating lesson cycle in a gamified app shell.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ A university-specific admission procedure at Lübeck medical school combining a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **GPA preselection** (screen): no wiki element named. Applicants are preselected on a bonus-improved pu-GPA score before any interview.
+2. **Structured interview** (assess): no wiki element named. Applicants answer situational and behavioural questions from a standardised guide before a three-member panel.
+3. **Dimension rating** (rate): [Assess performance](../elements/assess-performance.md). Each panel member individually rates the applicant on five primary dimensions.
+4. **Score combination** (score): no wiki element named. Interview scores are z-standardised for panel strictness and summed with the pu-GPA score.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,16 @@ A summative OSCE administered at UNAM Faculty of Medicine as part of the end-of-
 ### Claims
 - [Osce G Coefficient 0 93 Summative](../claims/osce-g-coefficient-0-93-summative.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Site assignment** (Distributes): no wiki element named. Randomly assigns fifth-year internship students across the six simultaneous clinical sites running the exam.
+2. **Station circuit** (Assesses): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students rotate through 18 equivalent stations performing clinical tasks with trained examiners and standardized patients.
+3. **Rest breaks** (Pauses): no wiki element named. Students pass through two rest stations built into the timed station rotation.
+4. **Graduating exam judgment** (Certifies): [Final Exam](../elements/final-exam.md). Station performance counts toward the end-of-career graduating exam determining clinical competence.
+
+## Principles Applied
+- [Summative Assessment](../principles/summative-assessment.md)
+
 ## Related Designs
 - 
 

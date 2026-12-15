@@ -42,6 +42,18 @@ The programme's 36 sessions shared a fixed internal architecture of five timed b
 ## Patterns Used
 - [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): its 36 sessions run the same fixed recurring routine — cumulative recall warm-up on familiar material, explicit teaching of the day's content, guided practice with decreasing support, and independent application — three times weekly, adapting the cycle's phase sequence from one-to-one tutoring to whole-class 45-minute mathematics lessons
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cumulative opening recall** (Retrieve): [Retrieval Practice](../elements/retrieval-practice.md). Learners start each session by recalling material from earlier sessions in a timed warm-up.
+2. **Collective error analysis** (Correct): no wiki element named. The class jointly analyzes errors before new content is presented.
+3. **Multiformat presentation** (Explain): [Direct instruction](../elements/direct-instruction.md). The day's content is explicitly taught across symbolic, graphic, verbal and manipulative registers.
+4. **Guided practice** (Practice): [Guided Practice](../elements/guided-practice.md). Learners attempt tasks with support that is progressively withdrawn.
+5. **Interleaved closing problems** (Apply): [Practice](../elements/practice.md). Learners independently solve mixed problems drawn across topics to close the session.
+
+## Principles Applied
+- [Cognitive Load Management](../principles/cognitive-load-management.md)
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

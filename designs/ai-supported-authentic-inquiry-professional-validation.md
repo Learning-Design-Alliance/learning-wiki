@@ -49,6 +49,15 @@ The article presents an approach where students use AI to design lab manuals for
 - [Ai Lab Manual Design Increased Confidence Experimental Design](../claims/ai-lab-manual-design-increased-confidence-experimental-design.md) [+M]
 - [Six Of Eight Groups Completed Experiments](../claims/six-of-eight-groups-completed-experiments.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AI-assisted topic narrowing** (Focus inquiry): [Question Formulation](../elements/question-formulation.md). Students use AI's rapid responses to narrow broad topics into a workable focus for their lab design.
+2. **AI-supported manual design** (Design solution): [Solution Development](../elements/solution-development.md). Students use AI to design lab manuals for analyzing real-world samples.
+3. **Iterative draft feedback** (Refine design): [Formative Assessment](../elements/formative-assessment.md). Students submit two drafts and revise their manuals based on instructor feedback.
+4. **Instructor consultation** (Guide safety): [Provide guidance](../elements/provide-guidance.md). Students consult with the instructor on safety protocols and practical guidance.
+5. **Professional validation** (Verify feasibility): no wiki element named. An independent professional team checks that the student-designed manuals are safe and feasible.
+6. **Experimental implementation** (Run experiment): [Experimentation](../elements/experimentation.md). Groups carry out their validated manuals experimentally on real-world samples.
+
 ## Related Designs
 - 
 

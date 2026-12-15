@@ -42,6 +42,11 @@ The IQP course teaches mainly through lab-tutorials modeled on the University of
 - [Mpex2 Concepts Cluster Improvement Iqp](../claims/mpex2-concepts-cluster-improvement-iqp.md) [+M]
 - [Iqp Tunneling Energy Beats Physics Majors](../claims/iqp-tunneling-energy-beats-physics-majors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Key-question lecture** (frame): [Direct instruction](../elements/direct-instruction.md). Attends a weekly lecture that emphasizes and discusses the key questions of the topic.
+2. **Lab-tutorial worksheets** (apply): no wiki element named. Works in a small group of 3 to 4 through application-oriented worksheets during the tutorial hours.
+
 ## Related Designs
 - [Iqp Three Part Structure Epistemological Prompts](iqp-three-part-structure-epistemological-prompts.md)
 

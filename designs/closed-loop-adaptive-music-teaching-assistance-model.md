@@ -42,6 +42,16 @@ The article proposes an adaptive teaching assistance model for music education o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perform** (perform): no wiki element named. Plays instrumental pieces while performance audio and multidimensional behavioral data are captured into the big data repository.
+2. **Evaluation** (assess): [Assess performance](../elements/assess-performance.md). Has the performance quantified into reward signals and capability defect matrices.
+3. **Adaptive generation** (adapt): [Adaptive Learning](../elements/adaptive-learning.md). Receives output scores and accompaniments regenerated in real time to match learner progress.
+4. **Feedback intervention** (feedback): [Provide Feedback](../elements/provide-feedback.md). Gets targeted intervention from the closed loop before the next round of performance.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 
 - [AI-integrated LMS for middle school with bounded, policy-gated AI assistance embedded in everyday coursework](ai-integrated-lms-bounded-assistance-middle-school.md)

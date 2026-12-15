@@ -41,6 +41,12 @@ The curriculum's design pattern combines a digital preparation phase (live webin
 - [Paramedics Theoretical Pocus Gains Three Timepoints](../claims/paramedics-theoretical-pocus-gains-three-timepoints.md) [+M]
 - [Pocus Self Assessment Improves Correlation Baseline Only](../claims/pocus-self-assessment-improves-correlation-baseline-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Digital preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Learners prepare through a live webinar plus e-learning with short videos and quizzes.
+2. **On-site hands-on training** (practice): [Practice](../elements/practice.md). Learners train hands-on on site, with sessions kept to an acceptable minimum to permit greater focus on practical training.
+3. **Digital follow-up** (consolidate): no wiki element named. Learners continue with a digital phase after the on-site training.
+
 ## Related Designs
 - [Paramedic Blended Pocus Curriculum Mainz](paramedic-blended-pocus-curriculum-mainz.md)
 

@@ -41,6 +41,11 @@ A teacher-made evaluation sheet analysed the language, functions and cultural di
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Material analysis** (analyse materials): [Resource Evaluation](../elements/resource-evaluation.md). Analyses the language, functions and cultural dimensions of the materials using the teacher-made Likert-scale evaluation sheet.
+2. **SL versus class comparison** (assess): no wiki element named. Scores the phase 2 SL versus class comparison on a 1-10 grading scale rather than with the evaluation sheet.
+
 ## Related Designs
 - 
 

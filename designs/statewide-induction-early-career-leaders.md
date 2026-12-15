@@ -49,6 +49,15 @@ Ten states operate initiatives specifically targeting early-career leaders, six 
 ## Patterns Used
 - [Mentoring and Coaching](../principles/mentoring-and-coaching.md): new principals paired with experienced mentors through regular calls and site visits, alongside cohort seminars and coaching
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mentor pairing** (support): [Coaching](../elements/coaching.md). Pairs each new leader with an experienced mentor for regular coaching calls and site visits.
+2. **Cohort seminars** (instruct): no wiki element named. Convenes early-career leaders in cohort-based seminars and coaching such as Hawaii's multi-year academy.
+3. **Network building** (connect): no wiki element named. Builds professional networks and policy knowledge among early-career leaders.
+
+## Principles Applied
+- [Mentoring and Coaching](../principles/mentoring-and-coaching.md)
+
 ## Related Designs
 - 
 

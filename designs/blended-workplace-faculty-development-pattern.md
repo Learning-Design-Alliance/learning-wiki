@@ -45,6 +45,13 @@ The program pattern combines short online workshops with a month of workplace ap
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning the didactic instruction on observation, feedback and the Proctor model to three days of online sessions while reserving the month of skill application, checklist observation and feedback for the clinical workplace, each mode doing what the other cannot given faculty availability and geographic spread
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online instruction** (teach): no wiki element named. Three days of online sessions cover observation, feedback, reflection, and the Proctor model.
+2. **Workplace application** (apply): [Application](../elements/application.md). Faculty apply the supervision skills in clinical rotations for a month.
+3. **Checklist observation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Trained observers complete checklists on faculty performance during rounds.
+4. **End-of-rounds feedback** (refine): [Feedback](../elements/feedback.md). Faculty receive feedback at the end of rounds.
+
 ## Related Designs
 - 
 

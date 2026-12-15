@@ -42,6 +42,13 @@ An outreach activity held at Praça da Cultura in Imperatriz, Maranhão on Novem
 - [Public Square Explanations High Approval](../claims/public-square-explanations-high-approval.md) [+M]
 - [Public Square Hands On Very Interesting](../claims/public-square-hands-on-very-interesting.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group organization and planning** (organize): no wiki element named. Organize into groups with assigned responsibilities and hold periodic planning meetings.
+2. **Experiment development** (build): [Public Product](../elements/public-product.md). Develop and build didactic experiments from low-cost materials for a lay audience.
+3. **Peer rehearsal** (rehearse): [Peer Teaching](../elements/peer-teaching.md). Rehearse accessible explanations with peers to refine them for the lay audience.
+4. **Public exhibition** (exhibit): [Public Display](../elements/public-display.md). Exhibit the experiments at stations in the public square while visitors circulate freely.
+
 ## Related Designs
 - 
 

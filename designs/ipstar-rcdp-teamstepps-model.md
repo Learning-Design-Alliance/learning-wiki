@@ -45,6 +45,13 @@ IP-STAR combines Rapid Cycle Deliberate Practice, in which learners "repetitious
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running its interprofessional pediatric cardiac arrest simulation as progressively harder scenario rounds with hard-stop interruptions, succinct micro-debriefs, and repeat-until-criterion practice for mixed MBBS-nursing teams
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario round** (perform): [Simulation](../elements/simulation.md). Run the in-situ pediatric cardiac arrest scenario in a mixed MBBS-nursing team.
+2. **Hard stop** (interrupt): no wiki element named. Pause the scenario at the point of missed objective-critical actions or team-dynamics variability.
+3. **Micro-debrief** (debrief): [Debrief](../elements/debrief.md). Faculty give a short, targeted debrief on the round just performed.
+4. **Repeat and advance** (repeat): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Re-run the stage until criterion is met, then take the next, harder stage of the scenario.
+
 ## Related Designs
 - 
 

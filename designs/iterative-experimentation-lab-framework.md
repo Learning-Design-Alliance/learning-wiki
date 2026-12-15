@@ -44,6 +44,15 @@ The redesign was inspired by an introductory lab framework in which students eng
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): structuring its labs as iterative experimentation in which students analyze data, connect it with physical and measurement models, and evaluate and refine those models (including reexamining assumptions) when measurements reveal model limitations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run experiments** (experiment): [Experimentation](../elements/experimentation.md). Students experiment on apparatus chosen so model limitations are observable with the required precision and analysis.
+2. **Analyze data** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyze the data from their measurements.
+3. **Connect data with models** (connect): no wiki element named. Students connect their data with physical and measurement models.
+4. **Evaluate and refine models** (refine): [Model Revision](../elements/model-revision.md). Students evaluate and refine models, reexamining assumptions when measurements reveal model limitations.
+5. **Reflect** (reflect): [Reflection](../elements/reflection.md). Students engage in meaningful reflection on their data and results.
+6. **Iterate** (iterate): [Iterative Learning](../elements/iterative-learning.md). Students use that reflection to iterate and improve their results or knowledge of a system.
+
 ## Related Designs
 - 
 

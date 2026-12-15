@@ -40,6 +40,12 @@ Because nurses who had attended depression lectures in school held more favorabl
 ### Claims
 - [Attitude Interest Experience Correlations](../claims/attitude-interest-experience-correlations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attend depression lectures** (instruct): [Lectures](../elements/lectures.md). Nursing students attend depression lectures or courses that nurse faculty arrange within the curriculum.
+2. **Build depression knowledge** (inform): no wiki element named. The course content increases students' knowledge of depression.
+3. **Cultivate favorable attitudes** (shape attitudes): no wiki element named. The same courses foster positive attitudes toward depression alongside knowledge.
+
 ## Related Designs
 - 
 

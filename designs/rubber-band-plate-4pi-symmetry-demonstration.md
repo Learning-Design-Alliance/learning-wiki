@@ -40,6 +40,12 @@ A reusable classroom demonstration pattern for the quaternion 4π rotational sym
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rig the plate** (prepare): [Concrete Modeling](../elements/concrete-modeling.md). Fasten a square plate to the corners of a box with rubber bands to build the tangible rotation model.
+2. **Single turn** (contrast): [Demonstration](../elements/demonstration.md). Turn the plate once so the bands twist beyond disentangling, anchoring the 2π case.
+3. **Double turn** (reveal): [Demonstration](../elements/demonstration.md). Turn the plate twice so the even more twisted bands can be disentangled, making the 4π symmetry visible.
+
 ## Related Designs
 - 
 

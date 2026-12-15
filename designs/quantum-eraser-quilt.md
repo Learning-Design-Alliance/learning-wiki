@@ -44,6 +44,15 @@ A quantum interactive learning tutorial (QuILT) on a quantum eraser for students
 ### Claims
 - [Quantum Eraser Quilt Normalized Gain 0 72](../claims/quantum-eraser-quilt-normalized-gain-0-72.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Gauges students' incoming understanding before the QuILT begins.
+2. **Warm-up** (prepare): [Advance Organizers](../elements/advance-organizers.md). Provides background information about the MZI setup before the tutorial proper.
+3. **Guided tutorial** (guide): [Guided Inquiry](../elements/guided-inquiry.md). Walks students through quantum eraser ideas using adapted visualization tools to build physical intuition.
+4. **Predict and observe** (explore): [Simulation](../elements/simulation.md). Students manipulate the MZI setup to predict and observe what happens at the detectors for different setups.
+5. **Address difficulties** (remediate): no wiki element named. Confronts known difficulties with single-photon interference, polarizers, and erasure of which-path information.
+6. **Posttest** (measure gain): [Assess performance](../elements/assess-performance.md). Checks what students learned after completing the QuILT.
+
 ## Related Designs
 - 
 

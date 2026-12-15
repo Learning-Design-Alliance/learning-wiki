@@ -45,6 +45,14 @@ A deployment pattern for onboarding many providers to a new protocol when large 
 ### Claims
 - Insitu Covid Airway Simulation Scenario [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-shift in-situ session** (situates): no wiki element named. Gathers only providers working the oncoming shift for a short in-situ session held immediately before that shift.
+2. **Small-group simulation** (practice): [Simulation](../elements/simulation.md). Runs the in-situ Covid airway simulation scenario with at most six participants working in their typical roles to onboard the new protocol.
+3. **Distanced observation** (observe): [Observation Shadowing](../elements/observation-shadowing.md). Has extra providers beyond the six-cap watch the session while maintaining social distancing.
+4. **Teacher preparation** (prepare teachers): [Direct instruction](../elements/direct-instruction.md). Gives volunteer teachers instruction on teaching methods and has them observed for a session before they lead.
+5. **Peer-led expansion** (multiplies): [Peer Teaching](../elements/peer-teaching.md). Has the trained additional faculty and residents teach subsequent sessions to onboard the rest of the cohort.
+
 ## Related Designs
 - 
 

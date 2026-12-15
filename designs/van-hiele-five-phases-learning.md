@@ -48,6 +48,14 @@ Van Hiele's account of geometry lessons as five sequential phases, named in the 
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): sequencing Grade Three tangram lessons so students explore shapes hands-on (inquiry, guided orientation) before terminology is introduced (explication), then apply it to new shapes (free orientation) and consolidate by summarizing and generalizing (integration)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inquiry** (explore): [Inquiry](../elements/inquiry.md). Students explore holistic examples and non-examples.
+2. **Guided orientation** (guided examination): [Guided Inquiry](../elements/guided-inquiry.md). Students examine shape properties with guidance.
+3. **Explication** (introduce terminology): no wiki element named. Terminology is introduced.
+4. **Free orientation** (independent exploration): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students explore new shapes.
+5. **Integration** (consolidate): [Integration](../elements/integration.md). Students summarize and generalize properties.
+
 ## Related Designs
 - 
 

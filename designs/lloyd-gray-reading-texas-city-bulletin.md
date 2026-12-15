@@ -40,6 +40,12 @@ A University of Texas Bulletin (No. 1853) prepared especially for elementary tea
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Testing** (assess): [Assess performance](../elements/assess-performance.md). Administers two reading tests, chosen from the available tests, to measure elementary pupils' reading ability.
+2. **Diagnosis** (diagnose): no wiki element named. Interprets the test results to pinpoint each pupil's reading difficulties.
+3. **Remediation** (remediate): no wiki element named. Carries out the remedial program targeting the diagnosed reading difficulties.
+
 ## Related Designs
 - 
 

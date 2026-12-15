@@ -40,6 +40,17 @@ The simulator was designed "in keeping with best practices for the instructional
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive simulation** (act and decide): [Simulation](../elements/simulation.md). Learners manage cases in the interactive simulator by choosing among preset action categories.
+2. **Ongoing feedback** (correct and guide): [Immediate Feedback](../elements/immediate-feedback.md). Learners receive feedback and Helpful Hints throughout the simulation.
+3. **Repetitive practice** (build fluency): [Practice](../elements/practice.md). Learners repeat clinical management practice at varying levels of difficulty.
+4. **Contrasting cases** (discriminate principles): [Comparing Cases](../elements/comparing-cases.md). Learners encounter contrasting cases to distinguish management approaches.
+5. **Completion report** (assess performance): [Assess performance](../elements/assess-performance.md). Upon completion, learners receive a summary report of performance in each management category.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

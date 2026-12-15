@@ -45,6 +45,17 @@ The article adapts the Scientific Discovery as Dual Search (SDDS) model and Peda
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the lesson sequence as an inquiry cycle — orientation, hypothesis formulation, investigation via fraction-bar experimentation, conclusion and discussion — adapted from Pedaste et al.'s cycle and SDDS to mathematical inquiry
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (orient): no wiki element named. Opens the staged inquiry cycle that runs the lesson sequence for fifth graders working on fractions.
+2. **Conceptualization** (hypothesize): no wiki element named. Has students generate hypotheses in the hypothesis space about fractions as part-whole relations.
+3. **Investigation** (experiment): [Experimentation](../elements/experimentation.md). Tests the hypotheses by constructing and manipulating dynamic fraction bars in the experimental space.
+4. **Conclusion** (revise): no wiki element named. Revises reasoning based on the perceptual evidence the fraction-bar interactions provide.
+5. **Discussion** (discuss): no wiki element named. Closes the cycle by discussing the conclusions reached through fraction-bar experimentation.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

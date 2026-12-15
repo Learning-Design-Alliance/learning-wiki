@@ -42,6 +42,12 @@ The masterclass activity is structured so each student reconstructs an event mea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shower core reconstruction** (reconstruct): [Data Analysis](../elements/data-analysis.md). Students reconstruct the impact point of the shower core with a signal-weighted center-of-mass calculation in a spreadsheet.
+2. **Arrival direction** (evaluate): [Data Analysis](../elements/data-analysis.md). Students evaluate the arrival direction of the air shower from the detector station data.
+3. **Lateral distribution** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyze the lateral distribution of the air shower to complete the event reconstruction.
+
 ## Related Designs
 - 
 

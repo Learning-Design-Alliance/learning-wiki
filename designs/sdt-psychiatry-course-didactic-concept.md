@@ -41,6 +41,17 @@ The evaluated intervention: a five-day practical psychiatry course whose didacti
 - [Sdt Course Reduced Stress](../claims/sdt-course-reduced-stress.md) [+M]
 - [Sdt Course Lower Osce Scores](../claims/sdt-course-lower-osce-scores.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team building** (connect): no wiki element named. Joins team building tasks during breaks to build relatedness with fellow students.
+2. **Case choice** (choose): [Decision-Making](../elements/decision-making.md). Students distribute the psychiatric cases among themselves, each choosing a task.
+3. **Moderated discussions** (discuss): [Class Discussion](../elements/class-discussion.md). Takes part in moderated group discussions twice daily on the course content.
+4. **Strengths-based feedback** (reinforce): [Provide Feedback](../elements/provide-feedback.md). Receives exclusively positive, strengths-based feedback to build competence.
+5. **OSCE assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrates psychiatric history-taking and communication skills in an OSCE.
+
+## Principles Applied
+- [Strengths-based Approach](../principles/strengths-based-approach.md)
+
 ## Related Designs
 - 
 

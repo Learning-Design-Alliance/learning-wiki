@@ -40,6 +40,16 @@ Both scripts begin with the teacher modeling each inquiry skill at the plenary l
 - [Pisg Psgi No Significant Grounding Testing Difference](../claims/pisg-psgi-no-significant-grounding-testing-difference.md) [+M]
 - [Pisg Individual Observations Off Target Then Improved](../claims/pisg-individual-observations-off-target-then-improved.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plenary modeling** (model): [Modeling](../elements/modeling.md). Each phase opens with the teacher modeling the targeted inquiry skill at the plenary level before the script transitions to other social levels.
+2. **Individual work** (practice alone): [Individual Response](../elements/individual-response.md). In the PISG script, students work individually on the inquiry task before joining their small groups.
+3. **Small-group work** (collaborate): [Team-Based Inquiry](../elements/team-based-inquiry.md). In the PSGI script, students work in small groups first and then individually, reversing the PISG order.
+4. **Field trip cycle** (investigate): no wiki element named. The scripted social sequence is carried through a pre-field trip phase, the Botanical Gardens visit, and a post-field trip phase on plant adaptation.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

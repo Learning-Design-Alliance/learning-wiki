@@ -40,6 +40,16 @@ The program designed four course types: a 20–24 h on-site ALS course "combinin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory** (teach): no wiki element named. Present the theory that the ALS course combines with practice.
+2. **Interactive simulation practice** (practice): [Simulation](../elements/simulation.md). Let learners practise paediatric life support through advanced interactive simulation with mannequins.
+3. **Supervised practice** (coach): [Guided Practice](../elements/guided-practice.md). Cap practical groups at six students for individual supervised practice.
+4. **Scenario design** (create): [Problem Scenario](../elements/problem-scenario.md). Have instructor students design scenarios for the simulation cases.
+5. **Run simulation cases** (perform): [Simulation](../elements/simulation.md). Have instructor students run the simulation cases they designed.
+6. **Self-evaluation** (assess): [Self-Assessment](../elements/self-assessment.md). Have instructor students evaluate their own running of the cases.
+7. **Instructor feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Give instructor students instructor evaluation and feedback on their cases.
+
 ## Related Designs
 - 
 

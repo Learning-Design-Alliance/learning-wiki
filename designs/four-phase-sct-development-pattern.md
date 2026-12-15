@@ -39,6 +39,13 @@ The article organizes SCT construction as a four-phase process: (1) test bluepri
 ### Claims
 - [Sct Dpt First Year Cronbach Alpha 074](../claims/sct-dpt-first-year-cronbach-alpha-074.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Blueprint and SCT construction** (construct): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Maps curriculum objectives to accreditation standards and builds the SCT items.
+2. **SCT feedback** (review): no wiki element named. Faculty review item content validity and clarity across two feedback rounds.
+3. **SCT pilot testing** (field-test): no wiki element named. Pilots the test with a reference-panel sample to flag items for revision or discard.
+4. **Administration and data collection** (assess): [Assess performance](../elements/assess-performance.md). Administers and scores the optimized test with the target learners.
+
 ## Related Designs
 - 
 

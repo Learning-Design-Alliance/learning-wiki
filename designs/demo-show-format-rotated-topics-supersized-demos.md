@@ -39,6 +39,12 @@ A reusable event format for physics outreach: a roughly 75-minute show targeted 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rotated topic acts** (Presents rotating content): [Demonstration](../elements/demonstration.md). Runs classic physics demonstrations on topics rotated in and out of the set list on a three-year cycle.
+2. **Super-sized demos** (Scales up spectacle): [Demonstration](../elements/demonstration.md). Stages super-sized demonstrations, including close-up camera views and large student-built projects like a giant pendulum snake.
+3. **Signature finale** (Closes memorably): [Demonstration](../elements/demonstration.md). Ends the show with the signature bed-of-nails demonstration as the closing act.
+
 ## Related Designs
 - 
 

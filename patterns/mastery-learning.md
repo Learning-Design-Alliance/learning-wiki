@@ -161,6 +161,8 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [The mastery method of learning as a cycle of formative assessment and additional learning opportunities](../designs/mastery-method-cycle-bloom.md)
 - [Nine operational criteria defining a classroom mastery learning sequence](../designs/nine-operational-criteria-mastery-learning-sequence.md)
 - [Simulation-based mastery learning: strict competency-based training to a minimum passing standard](../designs/simulation-based-mastery-learning-model.md)
+- [Individualized mastery learning implemented via Bayesian Knowledge Tracing in the Cognitive Tutor](../designs/bkt-individualized-mastery-learning.md)
+- [Keller-type course model: content divided into Nu ordered units with Na assessment opportunities and Nc units required for approval](../designs/keller-type-course-structure-model.md)
 
 ## Key Sources
 - Bloom, B. S. (1971). Mastery learning. In J. H. Block (Ed.), *Mastery learning: Theory and practice*. Holt, Rinehart and Winston.

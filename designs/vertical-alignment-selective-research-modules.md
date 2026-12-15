@@ -43,6 +43,16 @@ The Selective 01–03 modules form a compulsory, community-orientated research s
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the Selective modules so students move from taught research foundations (topic selection and literature review) through guided research practice (protocol, ethics approval, data collection) to producing an authentic research artifact (poster presentation and an intervention study), with each year building on the previous
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research foundations** (foundations): [Research](../elements/research.md). Select a research topic and carry out a literature review as the taught foundations of the strand.
+2. **Protocol and data collection** (guided practice): [Guided Inquiry](../elements/guided-inquiry.md). Develop a protocol, obtain ethics committee approval, and collect data with an allocated supervisor.
+3. **Poster presentation** (assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present the year's research as a poster judged against a structured marking rubric.
+4. **Intervention study** (application): [Research](../elements/research.md). Conduct an intervention study in the final year, building on the previous years' work.
+
+## Principles Applied
+- [Community-Based Learning](../principles/community-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,16 @@ The ANZMSC is a three-day ophthalmic microsurgical skills course conducted throu
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): teaching each ophthalmic microsurgical procedure as a sequence of pre-course online lectures (Learn), live expert demonstrations (See), and feedback-rich hands-on practice on skills boards, pig eyes, model eyes, cadavers and EyeSi simulators (Practice)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course lectures** (prepare): no wiki element named. Work through the pre-course online lectures before arriving at the three-day course.
+2. **Live demonstrations** (model): [Demonstration](../elements/demonstration.md). Watch each surgical technique shown live before attempting it.
+3. **Skills stations** (practice): [Practice](../elements/practice.md). Rotate through the eleven practical skills stations on skills boards, pig eyes, model eyes, cadavers, and simulators.
+4. **Tutor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive maximal feedback from tutors while performing at the stations.
+
 ## Related Designs
 - 
 

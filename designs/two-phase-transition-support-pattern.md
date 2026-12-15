@@ -45,6 +45,12 @@ The intervention pattern provides three foundational supports for returning alte
 - [Transitional Support Intervention Improves School Attitudes](../claims/transitional-support-intervention-improves-school-attitudes.md) [+M]
 - [Transitional Support Intervention No Effect Behavioral Outcomes](../claims/transitional-support-intervention-no-effect-behavioral-outcomes.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study skills group (Phase I)** (instruct): [Provide guidance](../elements/provide-guidance.md). Attend a psychoeducational group covering goal setting, self-regulation, organization, study and note-taking strategies, and test anxiety over eight weeks.
+2. **Empowerment group (Phase II)** (empower): [Peer Discussion](../elements/peer-discussion.md). Choose the weekly discussion topics themselves while leaders facilitate the EGAS group through the school year.
+3. **Mentoring and advocacy** (support): no wiki element named. Are supported throughout by graduate intern mentors and a school counselor advocate.
+
 ## Related Designs
 - 
 

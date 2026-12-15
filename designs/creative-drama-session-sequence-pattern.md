@@ -46,6 +46,13 @@ The article's drama treatment was organised as a sequence of sessions aligned to
 ## Patterns Used
 - [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): structuring each of its 9 sessions as a warm-up game, a central improvisation/role-play phase with a leader in role, an interim assessment, and a closing group activity to enact the social studies unit's learning goals
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up game** (Engage): no wiki element named. Opens each session with a warm-up game before the main drama work.
+2. **Improvisation and role play** (Enact): [Role-Playing](../elements/role-playing.md). Learners improvise and play roles while the leader enters and exits role.
+3. **Interim assessment** (Check): [Formative Assessment](../elements/formative-assessment.md). Assesses learners mid-session after the improvisation phase.
+4. **Closing group activity** (Consolidate): [In-Class Activities](../elements/in-class-activities.md). Closes the session with a group activity tied to the unit's learning goals.
+
 ## Related Designs
 
 - [Drama sessions structured in three stages: warm-up, impersonation, and assessment](drama-three-stage-session-structure.md)

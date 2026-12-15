@@ -41,6 +41,15 @@ The article applies an instructional design model that combines objectivist feat
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the intensive Oriental Music course by assigning teacher-led structured instruction to face-to-face lessons and student-controlled knowledge-construction activities to the Moodle online part, so each mode does what the other cannot within limited lesson time
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Face-to-face structured instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). Receives teacher-led lessons with defined goals, structured plans, and aligned assessment.
+2. **Online knowledge construction** (construct): no wiki element named. Builds knowledge through student-controlled Moodle group activities and new media.
+3. **Self-assessment** (assess): [Self-Assessment](../elements/self-assessment.md). Judges own understanding and progress within the online part.
+
+## Principles Applied
+- [Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale](../principles/harmonize-opposites-in-educational-change.md)
+
 ## Related Designs
 
 - [Tarnopolsky's constructivist blended learning approach to ESP](tarnopolsky-constructivist-blended-learning-esp.md)

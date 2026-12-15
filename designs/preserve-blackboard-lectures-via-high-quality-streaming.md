@@ -43,6 +43,12 @@ The article's central design recommendation is to preserve the quality of tradit
 - [Screen Sharing Full Hd Improves Blackboard Video Quality](../claims/screen-sharing-full-hd-improves-blackboard-video-quality.md) [+M]
 - [Students Preferred Blackboard Lectures Not Online Only As1](../claims/students-preferred-blackboard-lectures-not-online-only-as1.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attend live blackboard lecture** (Deliver content): [Lectures](../elements/lectures.md). Attends the traditional blackboard lecture live on site or via streamed full HD screen sharing from home.
+2. **Interact during lecture** (Enable interaction): [Class Discussion](../elements/class-discussion.md). Asks questions and participates in open discussions with the professor and on-site students.
+3. **Review recorded lecture** (Support review): no wiki element named. Replays particular parts of recorded lectures when studying autonomously.
+
 ## Related Designs
 - 
 

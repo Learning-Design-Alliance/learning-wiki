@@ -43,6 +43,16 @@ In situ simulation runs simulated clinical scenarios in the actual work environm
 - [Insitu Sim Prompts Local Countermeasures](../claims/insitu-sim-prompts-local-countermeasures.md) [+M]
 - [Insitu Sim Reports Frequently Record Lsts](../claims/insitu-sim-reports-frequently-record-lsts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In situ scenario** (simulate): [Simulation](../elements/simulation.md). Run a simulated clinical scenario in the actual work environment using the site's own equipment, drugs, and procedures.
+2. **Structured debrief** (reflect): [Debrief](../elements/debrief.md). Debrief each scenario with generic prompts about opportunities for improvement.
+3. **Postcourse report** (record): no wiki element named. Record identified threats, protective factors, and countermeasures in the postcourse report template.
+4. **Quality improvement follow-up** (improve): no wiki element named. Bring identified issues to local quality groups to prompt improvement initiatives.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ A reusable lesson pattern in which each session opens with discussion of printed
 ## Patterns Used
 - [Narrative-Based Learning](../patterns/narrative-based-learning.md): interpreting exemplar cartoons with prompts that link story events to the target concepts, then progressively constructing their own narrative artifacts (completing partly-finished cartoons, skits applying a concept to a new situation, and a collaborative multi-panel strip)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cartoon discussion** (open): [Class Discussion](../elements/class-discussion.md). Opens each session with discussion of printed cartoons using prompts about what is happening and how the character feels.
+2. **Partly-finished cartoons** (scaffold): no wiki element named. Completes partly-finished cartoons as a step between discussing exemplars and independent creation.
+3. **Concept skits** (apply): [Act It Out](../elements/act-it-out.md). Performs small-group skits applying a cartoon's concept to a new situation.
+4. **Multi-panel strip** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Collaboratively completes a multi-panel strip as the culminating creative artifact.
+
 ## Related Designs
 - 
 

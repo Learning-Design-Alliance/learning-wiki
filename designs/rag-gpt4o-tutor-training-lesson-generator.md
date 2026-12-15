@@ -42,6 +42,14 @@ A two-step system in which a lesson designer first retrieves research articles o
 - [Three Segment Decomposition Highest Rated Llm Lessons](../claims/three-segment-decomposition-highest-rated-llm-lessons.md) [+M]
 - [Rag Does Not Ensure Citation Authenticity](../claims/rag-does-not-ensure-citation-authenticity.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Title Page** (orients): no wiki element named. Opens the five-section tutor training lesson.
+2. **Scenario I** (engages): [Problem Scenario](../elements/problem-scenario.md). Drops the novice tutor into a first scenario-based tutoring situation.
+3. **Instruction** (teaches): no wiki element named. Delivers the lesson's teaching on effective tutoring practices.
+4. **Scenario II** (applies): [Problem Scenario](../elements/problem-scenario.md). Presents the second scenario after the instruction segment.
+5. **Conclusion** (closes): no wiki element named. Wraps up the five-section lesson.
+
 ## Related Designs
 - 
 

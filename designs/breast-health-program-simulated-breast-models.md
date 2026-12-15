@@ -41,6 +41,13 @@ A 90-minute school-based breast health program consisting of a standardized lect
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardized lecture** (inform): [Direct instruction](../elements/direct-instruction.md). Presents breast cancer overview, facts, and American Cancer Society detection recommendations.
+2. **Breast health video** (present): no wiki element named. Shows a video on breast health and breast self-awareness.
+3. **BSE demonstration** (model): [Demonstration](../elements/demonstration.md). Demonstrates breast self-examination technique before learners attempt it.
+4. **Hands-on model practice** (practice): [Practice](../elements/practice.md). Small groups of four practice BSE and identify embedded lumps on simulated breast models.
+
 ## Related Designs
 - 
 

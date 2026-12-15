@@ -44,6 +44,17 @@ A predefined 16-hour curriculum of cognitive learning (CL) and practical trainin
 - [Groups 2 and 3 significantly reduced post-test LCHE performance time while the balanced group was fastest overall](../claims/pt-cl-mixes-operation-time-pattern.md) [~W]
 - [No significant between-group differences in pre-test, post-test, or improvement (delta) performance scores across the three training mixes](../claims/no-between-group-delta-differences-pt-cl-mixes.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **E-learning on LCHE** (build knowledge): no wiki element named. Works through e-learning programs introducing laparoscopic cholecystectomy.
+2. **Tutor-led video analysis** (model expert performance): no wiki element named. Analyzes surgical video with a tutor to see how experts act during procedures.
+3. **Situation awareness training** (retrieve): [Practice Testing](../elements/practice-testing.md). Answers pop quiz questions during situation awareness training.
+4. **Video-frame annotation** (identify structures): no wiki element named. Annotates video frames in LabelMe to learn to recognize anatomical structures.
+5. **Theoretical knowledge test** (assess): [Assess performance](../elements/assess-performance.md). Takes the theoretical knowledge test on cognitive content.
+6. **Touch Surgery serious game** (simulate): [Simulation](../elements/simulation.md). Practices the laparoscopic cholecystectomy procedure in the Touch Surgery mobile serious game.
+7. **Box trainer tasks** (automate skills): [Part-task practice](../elements/part-task-practice.md). Repeats camera guidance, rubber band, cutting, and thread-guiding tasks in the box trainer.
+8. **VR training and tissue dissection** (integrate skills): no wiki element named. Progresses from VR training to tissue dissection on ex-porcine liver tissue.
+
 ## Related Designs
 
 - [Four-hour VR-trainer MIS RYGB training curriculum with e-learning, basic MIS module, and four-step RYGB module](vr-trainer-rygb-training-curriculum-element.md)

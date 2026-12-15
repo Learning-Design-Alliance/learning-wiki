@@ -40,6 +40,12 @@ The study's organizing framework, drawn from Nation and Webb (2011) and the gram
 - [Multimodal Input Beats Unimodal Phrase Learning](../claims/multimodal-input-beats-unimodal-phrase-learning.md) [+M]
 - [Sequenced Multimodal Avoids Cognitive Overload](../claims/sequenced-multimodal-avoids-cognitive-overload.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form** (present): [Multimedia Learning](../elements/multimedia-learning.md). Presents each phrase's form through text with added audio in the multimodal materials.
+2. **Meaning** (illustrate): [Visual Imagery](../elements/visual-imagery.md). Conveys what each phrase means through text supported by pictures.
+3. **Use** (demonstrate): [Multimedia Learning](../elements/multimedia-learning.md). Shows each phrase in use through text supported by video clips.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ To overcome manual report handling that is "not easily reproducible, is still ve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Automated data download** (automate retrieval): no wiki element named. Python Selenium acts as a virtual robotic arm that autonomously opens Perusall and downloads the needed course data in xlsx format, replacing manual report handling.
+2. **Pandas processing** (process data): [Data Analysis](../elements/data-analysis.md). The Python Pandas library processes the downloaded Perusall data, yielding results within milliseconds instead of tedious, error-prone Excel work.
+3. **Visualization** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). The processed results are rendered as boxplots and swarmplots in blue and orange distinguishing comments and questions.
+
 ## Related Designs
 - 
 

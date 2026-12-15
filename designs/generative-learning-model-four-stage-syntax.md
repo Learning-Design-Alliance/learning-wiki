@@ -39,6 +39,13 @@ The Generative Learning model (Wittrock, 1991) is a functional instructional mod
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploration** (build concepts): [Inquiry](../elements/inquiry.md). Students observe phenomena with their senses and read related sources to build concepts from daily-life information.
+2. **Focusing** (run experiments): [Experimentation](../elements/experimentation.md). Students set ideas to solve problems and run experiments.
+3. **Challenges** (compare evidence): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Students compare opinions with scientific evidence.
+4. **Concept application** (apply concepts): [Application of Knowledge](../elements/application-of-knowledge.md). Students solve everyday problems using newly constructed concepts.
+
 ## Related Designs
 - [Generative Learning Based Biology Module](generative-learning-based-biology-module.md)
 

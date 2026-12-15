@@ -42,6 +42,15 @@ The article introduces a competency-based training modality in which each traine
 - [Learning Curve Training Noninferior Fob Intubation](../claims/learning-curve-training-noninferior-fob-intubation.md) [+M]
 - [Individualized Training Shorter Duration Fewer Procedures](../claims/individualized-training-shorter-duration-fewer-procedures.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial simulator practice** (Practice): [Practice](../elements/practice.md). Performs repeated simulator procedures so that enough performance data exists to fit a personal learning curve.
+2. **Learning curve generation** (Assess): [Assess performance](../elements/assess-performance.md). Has an individual learning curve fitted from the recorded procedure times and scores of the first 16 procedures.
+3. **Train to individual end point** (Master): [Competency-Based Learning](../elements/competency-based-learning.md). Continues simulator training until performance reaches the curve's plateau, defined as three consecutive procedures within the asymptote's confidence interval.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

@@ -46,6 +46,11 @@ The reformed section recast lecture time as an "office hours experience" for the
 ## Patterns Used
 - [Think-Pair-Share](../patterns/think-pair-share.md): running the post-problem segment of the lecture as sequences of TPS questions whose answer choices model incorrect mathematical expressions, so that individual think time, paired discussion, and public sharing focus 200+ students on specific steps of the solution pathway
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Office-hours problem attempt** (solve together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Attempt a quantitative problem with neighbors while the instructor roams and answers questions.
+2. **TPS error-choice voting** (vote and discuss): no wiki element named. Vote on a sequence of TPS questions whose answer choices model incorrect mathematical expressions.
+
 ## Related Designs
 
 - Peer Instruction

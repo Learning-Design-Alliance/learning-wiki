@@ -45,6 +45,13 @@ The FNT method, developed by Saroj Boasri, applies Buddhist principles for instr
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): structures its global warming lessons as a named four-stage problem-solving heuristic — set the problem, formulate hypotheses, experiment/collect data, discuss/conclude — that grade 11 students run themselves on non-routine environmental problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set the problem** (frame problem): [Problem Presentation](../elements/problem-presentation.md). The lesson sets grade 11 learners a global warming problem to solve by themselves.
+2. **Formulate hypotheses** (hypothesize): no wiki element named. Learners formulate their own hypotheses for the problem before testing anything.
+3. **Experiment and collect data** (investigate): [Experimentation](../elements/experimentation.md). Learners run experiments and search for data on the problem themselves.
+4. **Discuss and conclude** (draw conclusions): [Data Analysis](../elements/data-analysis.md). Learners process the collected data and draw conclusions through discussion.
+
 ## Related Designs
 
 - [Cognitive acceleration stages (concrete preparation, cognitive conflict, metacognition, bridging) as the LC's structure for developing critical thinking](cognitive-acceleration-stages-lc-structure.md)

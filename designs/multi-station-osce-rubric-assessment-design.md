@@ -41,6 +41,12 @@ The OSCE design used multiple stations combining nursing procedures and written 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Station rotation** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Rotate through the midterm and final OSCE stations completing nursing procedures and written interpretation tasks.
+2. **Dual-rater scoring** (assess): [Assess performance](../elements/assess-performance.md). Are scored at each station by two trained raters using a 4-point Likert-type rubric.
+3. **Grade weighting** (certify): [Summative Assessment](../elements/summative-assessment.md). Have station scores weighted into the midterm and final course grades.
+
 ## Related Designs
 
 - [Multi-station clinical skills competition pattern combining operative-skill stations, a knowledge quiz, expert refereeing, and digital scoring](multi-station-clinical-skills-competition-pattern.md)

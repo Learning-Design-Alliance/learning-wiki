@@ -40,6 +40,12 @@ The flipped or inverted classroom is defined as "the practice of moving the lect
 ### Claims
 - Flipped Courses Higher Engagement Collaborative Items [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class lecture** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Engage with lecture material disseminated before class, often as short video lectures.
+2. **In-class active learning** (apply knowledge): [In-Class Activities](../elements/in-class-activities.md). Spend class time on active, learner-centered activities instead of passive lecture.
+3. **Collaborative problem-solving** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Work through problems and student-centered exercises together during freed-up class time.
+
 ## Related Designs
 
 - [Flipped learning as an instructional approach inverting classroom-based learning](flipped-learning-instructional-approach.md)

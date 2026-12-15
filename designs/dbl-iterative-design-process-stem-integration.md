@@ -45,6 +45,15 @@ The article defines design-based learning (DBL) as "a methodological approach in
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The design's sequence runs the iterative design cycle's phases—clarifying a real-world problem, defining required characteristics, generating ideas from other domains, combining partial solutions into a product, and testing and optimizing it—as lower secondary pupils design solutions to real-world STEM problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clarify the problem area** (orient): no wiki element named. Engage with a real-world problem area that the design will address.
+2. **Define required characteristics** (specify): no wiki element named. Define the required characteristics the designed solution must have.
+3. **Collect ideas from other domains** (diverge): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Collect ideas, including from other STEM domains, to bridge isolated subjects.
+4. **Analyze materials** (examine): no wiki element named. Analyze the available materials that can be used for constructing partial solutions.
+5. **Combine into a product** (construct): [Solution Development](../elements/solution-development.md). Combine partial solutions into a designed product.
+6. **Test and optimize** (refine): [Model Revision](../elements/model-revision.md). Test the product and optimize it, iterating through the design cycle.
+
 ## Related Designs
 - 
 

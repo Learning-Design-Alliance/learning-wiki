@@ -41,6 +41,12 @@ The article designed and implemented a 12-week school-based intervention deliver
 - [Teacher Mental State Talk Posttest Tom Advantage](../claims/teacher-mental-state-talk-posttest-tom-advantage.md) [+M]
 - [Mental State Talk Intervention Gain Scores](../claims/mental-state-talk-intervention-gain-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story activity sessions** (model): no wiki element named. Children attend twice-weekly story sessions in which teachers weave mental state talk into the storytelling.
+2. **Casual conversations** (practice): no wiki element named. Children join teacher–child conversations ten times weekly with mental state talk deliberately incorporated.
+3. **Role-play games** (enact): [Role-Playing](../elements/role-playing.md). Children play role-play games four times weekly that carry the same mental state talk.
+
 ## Related Designs
 - 
 

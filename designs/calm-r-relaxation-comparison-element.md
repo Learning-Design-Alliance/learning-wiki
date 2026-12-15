@@ -39,6 +39,14 @@ CALM-R (Child Anxiety Learning Modules – Relaxation only) is the active compar
 ### Claims
 - [Calm Calm R No Between Group Difference](../claims/calm-calm-r-no-between-group-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Psychoeducation** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Provides psychoeducation about anxiety as a key component of the relaxation-only condition.
+2. **Deep breathing** (regulate arousal): [Emotion Regulation](../elements/emotion-regulation.md). Trains deep breathing as a relaxation-based coping skill for anxiety.
+3. **Progressive muscle relaxation** (release tension): [Emotion Regulation](../elements/emotion-regulation.md). Trains progressive muscle relaxation as a relaxation coping skill.
+4. **Guided imagery** (imagine calm): [Visual Imagery](../elements/visual-imagery.md). Trains guided imagery so the child uses calming mental pictures.
+5. **Relapse prevention** (sustain gains): no wiki element named. Adds relapse prevention to help the child maintain the relaxation coping skills.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The article's central account of Andes' pedagogical power is the grain size of i
 ### Claims
 - [Andes Homework Support Increases Learning](../claims/andes-homework-support-increases-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter derivation** (produce): [Submission](../elements/submission.md). Enters a whole multi-step derivation—drawing vectors, defining variables, writing equations—for the system to assess step by step.
+2. **Step-level feedback** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receives feedback after each step of the derivation rather than only on the final answer.
+3. **Request help** (seek help): [Provide guidance](../elements/provide-guidance.md). Calls up What's Wrong and Next Step Help on request when stuck on a step.
+
 ## Related Designs
 - 
 

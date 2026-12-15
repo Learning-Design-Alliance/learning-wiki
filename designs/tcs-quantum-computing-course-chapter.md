@@ -44,6 +44,12 @@ A self-contained course-chapter on quantum computing embedded in the elective Te
 - [Quantum Chapter Enrollment Increase 24 Percent](../claims/quantum-chapter-enrollment-increase-24-percent.md) [+M]
 - [Quantum Chapter Approval Grades Ratings](../claims/quantum-chapter-approval-grades-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Chapter content** (instruct): no wiki element named. Works through qubits and quantum states, the Bloch sphere, gates, the Deutsch algorithm, QFT, Shor's algorithm, and superconducting qubit technology.
+2. **Projects** (apply): [Performance-Based Assessment](../elements/performance-based-assessment.md). Completes two projects worth 60% of the grade, including a circuit demonstration and group discussion.
+3. **Final exam** (assess): [Final Exam](../elements/final-exam.md). Sits the final written exam worth 40% of the grade.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,11 @@ An interactive module implemented on Aldebaran's Pepper robot explains the inhal
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Step-by-step explanation** (explain): [Procedural Information](../elements/procedural-information.md). The Pepper robot verbally describes the four inhalation steps, supported by music, tablet images, and expressive gestures.
+2. **Chatbot dialogue** (interact): no wiki element named. A chatbot-based dialogue component manages the children's interaction in Italian.
+
 ## Related Designs
 - 
 

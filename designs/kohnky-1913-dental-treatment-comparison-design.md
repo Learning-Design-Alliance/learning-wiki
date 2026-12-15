@@ -43,6 +43,15 @@ This element is the study design of Kohnky's 1913 preliminary study: two fifth-g
 - [Dental Treatment Class Led Nine Of Ten Tests After Treatment](../claims/dental-treatment-class-led-nine-of-ten-tests-after-treatment.md) [+M]
 - [Baseline Equivalence Two Fifth Grade Classes Before Treatment](../claims/baseline-equivalence-two-fifth-grade-classes-before-treatment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Coin-toss assignment** (Assign): no wiki element named. Places children into a treated class and an untreated comparison class matched on grading, neighborhood, and foreign-birth composition, with the experimental class chosen by coin toss.
+2. **October baseline testing** (Measure): [Assess performance](../elements/assess-performance.md). Gives both classes Whipple's tapping, cancellation, memory-span, and substitution tests plus weight and height before treatment.
+3. **Dental treatment** (Treat): no wiki element named. Provides the experimental class full dental care including treatment, tooth-brush drills, and dinners.
+4. **Compliance monitoring** (Monitor): no wiki element named. Has a nurse and social visitor monitor compliance with the ongoing dental work in the experimental class.
+5. **May post-testing** (Measure): [Assess performance](../elements/assess-performance.md). Readministers the same test battery to both classes in May, counting only children present at both testings.
+6. **Median comparison** (Analyze): [Data Analysis](../elements/data-analysis.md). Compares the two classes' results using medians rather than averages to neutralize extremes.
+
 ## Related Designs
 - 
 

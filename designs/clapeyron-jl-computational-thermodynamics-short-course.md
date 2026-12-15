@@ -44,6 +44,12 @@ A three-section short course introducing computational thermodynamics to advance
 - [Progression Principle Well Received](../claims/progression-principle-well-received.md) [+M]
 - [Computational Thermodynamics Course Confidence Increase](../claims/computational-thermodynamics-course-confidence-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fundamentals refresher** (Refresh): [Conceptual Overviews](../elements/conceptual-overviews.md). Reviews thermodynamics fundamentals and known models before new material.
+2. **Implementing models** (Implement): no wiki element named. Studies and implements thermodynamic models in reactive notebooks integrating lecture text and code.
+3. **Deploying models** (Deploy): no wiki element named. Applies implemented models using numerical deployment methods with minimal required coding.
+
 ## Related Designs
 - 
 

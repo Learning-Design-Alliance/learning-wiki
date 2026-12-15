@@ -43,6 +43,17 @@ The article's intervention design rests on a conceptual change model in which in
 - [Pattern Matching Misconception Persists](../claims/pattern-matching-misconception-persists.md) [~M]
 - [Question Four Only Significant Advantage](../claims/question-four-only-significant-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Disequilibrium** (confront): [Cognitive Conflict](../elements/cognitive-conflict.md). Perturbs learners' erroneous schemas through activities designed to create disequilibrium.
+2. **Conceptual pathway** (scaffold): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Provides an appropriate conceptual pathway from naive understandings to scientific ones.
+3. **Familiar scenarios** (activate): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Draws on prior experience via familiar scenarios like bathtubs and bank accounts.
+4. **Thinkspace tasks** (apply): [Problem Scenario](../elements/problem-scenario.md). Works through four Thinkspace tasks in a snow-cone business scenario.
+
+## Principles Applied
+- [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
+- [Cognitive Flexibility](../principles/cognitive-flexibility.md)
+
 ## Related Designs
 - 
 

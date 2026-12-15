@@ -46,6 +46,16 @@ A conversational AI agent built as a measurement instrument rather than a tutor:
 - [Llm Agents Leak Evaluation Correctness](../claims/llm-agents-leak-evaluation-correctness.md) [+W]
 - [In the roller coaster loop dialogue, ChatGPT excelled at providing clear explanations, addressing misconceptions, and promoting active learning through Socratic questioning.](../claims/chatgpt-socratic-roller-coaster-active-learning.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Commit to a prediction** (elicit commitment): [Prediction](../elements/prediction.md). Commits to a prediction about a concrete everyday situation.
+2. **Explain in own words** (surface reasoning): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Explains the prediction in everyday words without physics vocabulary.
+3. **Defend against a changed case** (probe explanation): [Probing](../elements/probing.md). Defends the explanation against a changed case built from the student's own words, under a cap of two probes plus one resolution question.
+4. **End-of-conversation report** (report scores): [Assess performance](../elements/assess-performance.md). Receives per-law scores, a pointer to course notes, and a machine-readable summary only after the conversation ends.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

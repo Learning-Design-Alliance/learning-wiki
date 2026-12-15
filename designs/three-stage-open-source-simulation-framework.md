@@ -39,6 +39,12 @@ The article proposes classifying the use of open source simulation into three st
 ### Claims
 - [Elementary Positive Learning Experience Energy Simulation](../claims/elementary-positive-learning-experience-energy-simulation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design** (specify): no wiki element named. The team decides on features in a paper design exercise and chooses a base simulation close to requirements.
+2. **Customization** (adapt): no wiki element named. Cognitive-load principles are applied to tailor the chosen simulation using EJS.
+3. **Implementation** (teach): [Simulation](../elements/simulation.md). The customized simulation is taught in a 5E enrichment lesson.
+
 ## Related Designs
 - 
 

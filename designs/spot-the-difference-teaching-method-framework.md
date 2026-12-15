@@ -47,6 +47,17 @@ SDTM adapts the childhood "spot the difference" game — "a prototypical change 
 ## Patterns Used
 - [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): Teachers predesign error-prone difference points planted in flawed videos matched to standard videos; trainees inspect the scenario, detect and document the deficiencies on scoring sheets, then debrief by verbally correcting and re-performing the skill correctly — the pattern's plant-errors/hunt-document/debrief-repractice sequence adapted from a physical room to clinical skills videos
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the paired videos** (observe): [Observation](../elements/observation.md). Watch the flawed video alongside its matched standard video to take in the skill as demonstrated.
+2. **Spot and mark the differences** (detect): [Comparing Cases](../elements/comparing-cases.md). Compare the former and later operation videos to spot the planted difference points and record each deficiency on scoring sheets.
+3. **Perform the skill** (practice): [Practice](../elements/practice.md). Perform the clinical skill themselves after the viewing.
+4. **Verbally correct and re-perform** (debrief): [Provide Feedback](../elements/provide-feedback.md). Debrief by verbally correcting the deficiencies and re-performing the skill correctly.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Observation/Shadowing](../principles/observationshadowing.md)
+
 ## Related Designs
 - 
 

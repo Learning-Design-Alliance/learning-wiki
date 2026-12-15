@@ -47,6 +47,15 @@ A five-week classroom writing program combining SRSD instruction of a written pl
 ## Patterns Used
 - [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): teaching third graders a written planning strategy via the SETA self-instruction mnemonic embedding the 2P2EAcaba! planning steps with graphic organizers, so they regulate planning in their own argumentative writing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the planning strategy** (teaches strategy): [Direct instruction](../elements/direct-instruction.md). Receive SRSD instruction in the SETA self-instruction mnemonic embedding the 2P2EAcaba! planning steps.
+2. **Daily transcription copying** (builds fluency): [Part-task practice](../elements/part-task-practice.md). Perform alphabet and quick sentence copying activities in the daily five-minute short sessions.
+3. **Implicit spelling practice** (internalizes spelling): [Drill & Practice](../elements/drill-practice.md). Copy carefully selected inconsistent words with alternations to practice spelling without explicit instruction.
+4. **Plan with graphic organizer** (structures planning): [Graphic Organizers](../elements/graphic-organizers.md). Plan the text in the six text boxes of the graphic organizer following the 2P2EAcaba! steps.
+5. **Write the argumentative text** (composes argument): [Argument Construction](../elements/argument-construction.md). Regulate their own planning while producing an argumentative text.
+6. **Evaluate the text** (self-evaluates): no wiki element named. Evaluate their finished text as the Avaliar step of the SETA mnemonic.
+
 ## Related Designs
 - 
 

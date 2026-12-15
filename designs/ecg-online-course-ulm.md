@@ -39,6 +39,14 @@ ECG Online is the e-learning elective at the University of Ulm covering the basi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Audio-visual lesson** (instruct): no wiki element named. Work through an audio visual lesson of about 1 h duration on the resting ECG.
+2. **Online exercises** (assess): [Assess performance](../elements/assess-performance.md). Complete the lesson's 2 to 4 online exercises, usually ECG interpretations.
+3. **Next lesson released** (progress): no wiki element named. Finish the exercises so the next lesson in the sequence is released.
+4. **Email the instructor** (support): no wiki element named. Contact the instructor by email with questions while taking the course.
+5. **Voluntary final exam** (certify): [Final Exam](../elements/final-exam.md). Sit the voluntary final examination on the course material.
+
 ## Related Designs
 - 
 

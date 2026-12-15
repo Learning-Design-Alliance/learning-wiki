@@ -45,6 +45,12 @@ CRI:SIS (COVID-19 Responsive Intervention: Systems Improvement Simulations) is a
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each of its four virtual COVID-19 scenarios as a prebriefing on guideline changes, real-time scenario enactment, and a structured clinician-led debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebriefing** (Orient): no wiki element named. Prebriefs learners on guideline changes before each scenario.
+2. **Scenario Enactment** (Enact): [Simulation](../elements/simulation.md). Enacts one of four COVID-19 scenarios of varying severity in the virtual simulation.
+3. **Structured Debriefing** (Reflect): [Debrief](../elements/debrief.md). Debriefs each scenario with a clinician trained in debriefing.
+
 ## Related Designs
 - 
 

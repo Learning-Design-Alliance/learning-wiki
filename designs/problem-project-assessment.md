@@ -40,6 +40,13 @@ The Problem Project asked students in introductory Physics 5B (fluids, waves, op
 - [Problem Project Reduces Urg Score Gap](../claims/problem-project-reduces-urg-score-gap.md) [+M]
 - [Problem Project Correlates With Final Exam](../claims/problem-project-correlates-with-final-exam.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Create the problem** (generate): [Question Formulation](../elements/question-formulation.md). Create a problem that would be appropriate as a homework or exam problem in the class.
+2. **Solve it** (solve): no wiki element named. Solve the problem they created, demonstrating conceptual understanding of fluids, waves, and optics.
+3. **Explain its value** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Explain why the problem is interesting and describe its pedagogical value.
+4. **Submit for grading** (submit): [Submission](../elements/submission.md). Submit the four-section project for grading worth 10% of course credit.
+
 ## Related Designs
 - 
 

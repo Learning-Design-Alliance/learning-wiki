@@ -38,6 +38,13 @@ The article describes an approach in which smartphones serve as portable measure
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pocket-lab measurement** (record): [Experimentation](../elements/experimentation.md). Learners investigate everyday phenomena by recording data with smartphone sensors used as portable Mini-Labs.
+2. **Data hand-off** (provide): no wiki element named. Learners provide the recorded sensor data to the MLLM in a usable format.
+3. **MLLM co-analysis** (analyze): [Data Analysis](../elements/data-analysis.md). The multimodal large language model acts as a co-investigator that analyzes the recorded data.
+4. **Critical interpretation** (interpret): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Learners critically interpret the analyzed data and evidence to explain phenomena scientifically.
+
 ## Related Designs
 - 
 

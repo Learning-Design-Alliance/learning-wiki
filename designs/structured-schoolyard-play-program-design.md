@@ -40,6 +40,12 @@ The intervention was a 4-week program of collaborative playful activities in the
 ### Claims
 - [Structured Playfulness Program Improves Kindergarten Social Skills](../claims/structured-playfulness-program-improves-kindergarten-social-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story and rules briefing** (guides): [Provide guidance](../elements/provide-guidance.md). An adult tells motivating stories and walks the children through the rules of each activity.
+2. **Small-group collaborative play** (plays together): [Cooperative Learning](../elements/cooperative-learning.md). Children play traditional games with ground markings and recyclable materials in small groups or pairs.
+3. **Themed social-skills progression** (practices): no wiki element named. Learners move through four themed units that build social skills from individuality toward trust and mutual help.
+
 ## Related Designs
 - 
 

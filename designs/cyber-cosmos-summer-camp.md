@@ -44,6 +44,11 @@ A two-week citizen science summer camp held in Pampilhosa da Serra, Portugal, in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Afternoon preparation** (plan & research): [Research](../elements/research.md). In afternoon sessions, students plan the upcoming observations and collect information about the celestial objects they will study.
+2. **Night observation** (observe): [Act](../elements/act.md). Each night, students carry out 2-3h observing sessions with the eVscope, executing the observations they planned.
+
 ## Related Designs
 - 
 

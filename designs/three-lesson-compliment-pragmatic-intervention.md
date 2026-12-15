@@ -40,6 +40,13 @@ The intervention consisted of three classroom lessons of approximately 15 minute
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit explanation** (present): [Direct instruction](../elements/direct-instruction.md). Gives learners an explicit explanation of compliment sequences in Spanish.
+2. **Practice exercises** (practice): [Practice](../elements/practice.md). Learners apply the explanation through practice exercises.
+3. **Video identification** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Learners identify compliments, responses, speaker relationships, and purposes in video clips from the Spanish-speaking world.
+4. **CARLA-based lesson** (apply): no wiki element named. Learners work through a condensed, video-supported modification of CARLA's lesson on compliment sequences.
+
 ## Related Designs
 
 - [Three-part pragmatic lesson sequence on Spanish request strategies](three-pragmatic-lessons-request-strategies.md)

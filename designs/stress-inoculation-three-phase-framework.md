@@ -44,6 +44,12 @@ Stress inoculation is a multistep, cognitive-behavioral technique the article de
 ## Patterns Used
 - [Stress Inoculation Training](../patterns/stress-inoculation-training.md): The design's entire sequence runs the pattern's three phases in its setting: EM residents first learn a conceptual model of how acute stress affects performance, then acquire and rehearse mental skills and coping strategies, then apply them in real-world high-stress clinical environments
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stress education** (grounding): [Conceptual Overviews](../elements/conceptual-overviews.md). EM residents first learn a conceptual model of how acute stress affects performance.
+2. **Skills acquisition** (rehearsal): no wiki element named. Residents acquire and rehearse mental skills and coping strategies to optimize performance under stress.
+3. **Real-world application** (transfer): [Application](../elements/application.md). Residents apply the rehearsed skills in real-world high-stress clinical environments.
+
 ## Related Designs
 - 
 

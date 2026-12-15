@@ -40,6 +40,14 @@ The article combines the linguistic approach of Clark and Schaefer with the cogn
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contribute unshared knowledge** (initiate): no wiki element named. Grounding starts when team members contribute unshared knowledge to the team.
+2. **Externalise private understanding** (externalise): [Articulation](../elements/articulation.md). Members externalise their private understanding and opinions of contributions so differences become visible and negotiable.
+3. **Negotiate meaning** (verify): [Negotiation](../elements/negotiation.md). Unshared understanding is made public, verified, clarified and re-verified until the grounding criterion is met.
+4. **Negotiate position** (align): [Negotiation](../elements/negotiation.md). Members make their private opinions public and check they are understood.
+5. **Minimise representational differences** (iterate): no wiki element named. Representational differences are minimised iteratively through feedback based on one's own perspective.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ sources:
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the optical bench** (prepare): no wiki element named. Assemble a He-Ne laser, ground glass, calibrated diaphragm and lensless webcam on the bench.
+2. **Record objective speckles** (experiment): [Experimentation](../elements/experimentation.md). Record speckle figures directly on the CCD, lens unscrewed, translating the ground glass with the micrometer screw.
+3. **Process the images** (process): no wiki element named. Treat the recorded images with a Labview program or the free software Iris.
+4. **Measure and transform** (analyze): [Data Analysis](../elements/data-analysis.md). Use the images to measure speckle size and calculate Fourier transforms of superpositions.
+
 ## Related Designs
 - 
 

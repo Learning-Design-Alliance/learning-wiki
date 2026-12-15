@@ -42,6 +42,13 @@ PROBE is the simulation-based team-training program introduced in 2008 at the Li
 - [Probe Training Brachial Plexus Injury Decrease](../claims/probe-training-brachial-plexus-injury-decrease.md) [+M]
 - [Maneuver Shift Internal Rotation Documentation](../claims/maneuver-shift-internal-rotation-documentation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual theoretical study** (prepare): no wiki element named. Completes individual theoretical study before attending the session.
+2. **Team scenario** (apply): [Problem Scenario](../elements/problem-scenario.md). Works simulated emergency scenarios in interprofessional teams led by certified instructors.
+3. **Skills station** (practice): [Part-task practice](../elements/part-task-practice.md). Practices specific clinical skills at a skills station within the 3-hour session.
+4. **Recurring re-training** (reinforce): no wiki element named. Returns for mandatory sessions on a recurring schedule during working hours.
+
 ## Related Designs
 - 
 

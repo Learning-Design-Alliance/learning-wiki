@@ -48,6 +48,16 @@ A redesigned laboratory curriculum in which students generate and analyze their 
 ## Patterns Used
 - [Real-Time Data Representation](../patterns/real-time-data-representation.md): students' own breathing is captured live by the data acquisition device and displayed as a real-time spirometry trace, so they link the respiratory phenomenon to its canonical graphical representation while measuring volumes and disease signatures
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group role assignment** (structure collaboration): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Join a four-student station group and take up an assigned task as reader, operator, housekeeper, or subject.
+2. **Live breathing capture** (generate data): no wiki element named. Breathe into the modified spirometry apparatus while the data acquisition device digitizes the signal into a real-time trace.
+3. **Volume measurement** (analyze): [Data Analysis](../elements/data-analysis.md). Measure respiratory volumes and FEV1 from their own captured traces.
+4. **Disease simulation** (simulate): [Simulation](../elements/simulation.md). Simulate obstructive and restrictive diseases and observe their signatures on the trace.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,14 @@ A desktop VR training module built in Unity using garment simulations exported f
 - [Pbl Vr Improves Spatial Visualization Fit Correction](../claims/pbl-vr-improves-spatial-visualization-fit-correction.md) [+M]
 - [Participants Perceive Pbl Vr As Supplement Not Replacement](../claims/participants-perceive-pbl-vr-as-supplement-not-replacement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to fit cues** (prepare): [Provide guidance](../elements/provide-guidance.md). Builds novice ability to read draglines and folds and to navigate the VR module before any fit task.
+2. **Meet the fit issue** (present problem): [Problem Scenario](../elements/problem-scenario.md). Shows the learner the specific garment fit issue that needs to be rectified.
+3. **Choose a pattern fix** (decide): [Decision-Making](../elements/decision-making.md). Asks the learner to select the pattern modification option that would correct the fit.
+4. **Hear why it worked** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Delivers audio-visual explanation of why the chosen pattern change corrected the fit.
+5. **Repeat across garments** (practice): [Practice](../elements/practice.md). Cycles the problem-choose-feedback loop through five garments from sleeveless top to skirt.
+
 ## Related Designs
 - 
 

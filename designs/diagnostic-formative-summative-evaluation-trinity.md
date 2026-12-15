@@ -39,6 +39,16 @@ Teaching evaluation in this design is a "diagnostic, formative, and summative tr
 ### Claims
 - [Mooc Flipped Basketball Pretest Equivalence](../claims/mooc-flipped-basketball-pretest-equivalence.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnostic testing** (baseline diagnosis): [Assess performance](../elements/assess-performance.md). Takes a diagnostic test before the semester to establish a starting point tied to stage objectives.
+2. **Formative evaluation** (ongoing feedback): [Formative Assessment](../elements/formative-assessment.md). Is evaluated before, during, and after class through tasks, group competitions, and mutual evaluation.
+3. **Summative evaluation** (final judgment): [Summative Assessment](../elements/summative-assessment.md). Tests theory and skills at semester end, combining MOOC platform learning data with stage evaluation results.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Summative Assessment](../principles/summative-assessment.md)
+
 ## Related Designs
 - 
 

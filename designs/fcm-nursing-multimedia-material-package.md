@@ -41,6 +41,12 @@ The researchers built a digital teaching package in which "FCM teaching material
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive pre-class lesson videos** (deliver): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Access the combined lesson videos shared through the Teaching Management System and WhatsApp one week before each lesson.
+2. **Study theory presentations and animations** (explain): no wiki element named. Work through PowerPoint presentations and 2D/3D animations covering vital signs, nutrition, drug management and parenteral drug preparation.
+3. **Watch skill demonstration videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watch 5–15 minute laboratory-shot videos explaining all process steps of basic nursing skills repeatedly before practice.
+
 ## Related Designs
 - 
 

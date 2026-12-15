@@ -46,6 +46,9 @@ The article frames LLM-assisted VR instruction as a mediation process connecting
 - [LLM assistance shifts instructor effort from manual setup toward pedagogical expression](../claims/llm-assistance-shifts-effort-toward-pedagogical-expression.md) [+W]
 - [Representation-alignment tension between expert externalization and novice comprehension](../claims/representation-alignment-tension-expert-novice.md) [~W]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): the instructor first externalizes pedagogical intent, the LLM then generates only within domain-constrained valid operations, and every generated action is inspected and approved by the instructor before it executes in the VR scene
+
 ## Related Designs
 
 - [Three pedagogical expression strategies for VR lighting instruction](three-pedagogical-expression-strategies-vr-lighting.md)

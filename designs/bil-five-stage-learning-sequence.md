@@ -42,6 +42,14 @@ The BIL program sequences each lesson through five recurring stages in which stu
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): sequencing each undergraduate biology lesson as an inquiry cycle: students encounter local-wisdom phenomena, formulate research problems, investigate in groups, communicate results in discussion, and evaluate outcomes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploration** (encounter phenomena): no wiki element named. Students encounter local-wisdom phenomena.
+2. **Orientation** (formulate problems): [Question Formulation](../elements/question-formulation.md). Students formulate research problems.
+3. **Elaboration** (group investigation): [Team-Based Inquiry](../elements/team-based-inquiry.md). Students investigate in groups.
+4. **Articulation** (communicate results): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students communicate results in discussion.
+5. **Confirmation** (evaluate outcomes): no wiki element named. Evaluate the outcomes of the investigation.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,11 @@ A purpose-built two-part e-learning module. Part one contained a review of paran
 - [Close Checklist Elearning Variant Identification Improved](../claims/close-checklist-elearning-variant-identification-improved.md) [+M]
 - [Close Elearning Positive Subjective Evaluation](../claims/close-elearning-positive-subjective-evaluation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anatomy and imaging review** (present content): [Provide guidance](../elements/provide-guidance.md). Reviews paranasal sinus anatomy, imaging basics, sinus CT anatomy, and variant findings through slides with theoretical content and CT examples.
+2. **CLOSE criteria introduction** (teach criteria): [Provide guidance](../elements/provide-guidance.md). Introduces the CLOSE criteria and explains the structures on CT example images and their clinical relevance.
+
 ## Related Designs
 - 
 

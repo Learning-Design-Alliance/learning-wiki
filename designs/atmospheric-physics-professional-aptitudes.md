@@ -40,6 +40,11 @@ The article argues the environmentally empathic engineering professional should 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observed meteorology first** (explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Begins by explaining the observed local and zonal meteorology that pollutant-dispersion problems rely on.
+2. **Pollutant transport and deposition** (evaluate): [Application of Knowledge](../elements/application-of-knowledge.md). Then evaluates transport and deposition of solid and gaseous pollutants using that meteorology.
+
 ## Related Designs
 - 
 

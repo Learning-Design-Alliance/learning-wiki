@@ -41,6 +41,13 @@ This pattern embeds a nap intervention in ordinary schooling: curricular content
 - [Long Naps Vs Specific Interference Retention](../claims/long-naps-vs-specific-interference-retention.md) [+M]
 - [Short Naps No Retention Benefit](../claims/short-naps-no-retention-benefit.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Regular teacher-led lesson** (Teach): no wiki element named. Receive the week's curricular content in Science or History from the regular class teacher.
+2. **Weekly random sorting** (Assign): no wiki element named. Get sorted into a sleep or non-sleep set each week, experiencing all conditions across the study.
+3. **Post-class nap** (Consolidate): no wiki element named. Rest on mats with eye masks in a quiet dark room in the scheduled slot after the morning class.
+4. **Delayed retention test** (Assess): [Assess performance](../elements/assess-performance.md). Take a teacher-normed multiple-choice test on the content several days later.
+
 ## Related Designs
 - 
 

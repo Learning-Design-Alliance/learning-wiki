@@ -43,6 +43,14 @@ An open research activity in which students analyze NASA-recorded Apollo radio c
 ### Claims
 - [Students Earth Moon Distance From Apollo Echo Delays](../claims/students-earth-moon-distance-from-apollo-echo-delays.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Get the recordings** (provide materials): no wiki element named. Obtain the Apollo radio conversation mp3 files from NASA's web site.
+2. **Analyze the conversations** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Take up the open research task of analyzing the recorded Apollo radio traffic in small groups.
+3. **Find an audible echo** (locate): no wiki element named. Listen for a word, such as 'over' in a Houston call, whose echo is clearly audible.
+4. **Time with chronometers** (estimate): no wiki element named. First time the echo delay by hand with chronometers.
+5. **Measure the time of flight** (measure): no wiki element named. Read the precise delay as the time of flight of the Earth-Moon radio signal.
+
 ## Related Designs
 - 
 

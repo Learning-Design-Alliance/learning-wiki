@@ -41,6 +41,15 @@ The card games, slides, and learning sheets (CSLS) teaching model is a gamificat
 ### Claims
 - [Csls Gamified Bingo Improves News English Performance](../claims/csls-gamified-bingo-improves-news-english-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Card games** (motivate & scaffold): [Learning Mechanic](../elements/learning-mechanic.md). Play gamified card games that raise motivation, peer interaction and cognitive scaffolding.
+2. **Slides** (gain attention): [Gain attention](../elements/gain-attention.md). Use slides to gain attention and provide context and essential information.
+3. **Learning sheets** (scaffold & assess): [Formative Assessment](../elements/formative-assessment.md). Complete learning sheets that scaffold the work and serve as formative evaluation criteria.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

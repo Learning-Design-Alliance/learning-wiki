@@ -47,6 +47,17 @@ Bespoke is a directed acyclic pipeline that takes a seed lecture transcript, a l
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): its generation stages pair written narration with informative slides and charts and reveal visual elements as they are spoken, explicitly applying Mayer's multimedia principles to control placement, pacing, and segmentation of the produced lecture video
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives** (orient): no wiki element named. Writes audience-specific learning objectives for the stated professional audience.
+2. **Domain grounding** (plan): no wiki element named. Plans the lecture around a retrieved domain paper.
+3. **Narration** (explain): [Lectures](../elements/lectures.md). Writes the narration that delivers the lecture's content.
+4. **Slides and charts** (illustrate): [Visual Imagery](../elements/visual-imagery.md). Builds informative slides and charts in parallel to pair with the narration.
+5. **Timed reveal** (pace): [Attention](../elements/attention.md). Reveals slide elements as they are spoken.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 
 - [Human-supervised AI video production pipeline for personalized instructional videos](ai-personalized-video-production-pipeline.md)

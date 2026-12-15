@@ -39,6 +39,13 @@ A one-week online course on AIDS developed for the study, consisting of "a self-
 ### Claims
 - [Web Based Equals Face To Face Nurse Aids Knowledge](../claims/web-based-equals-face-to-face-nurse-aids-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation workshop** (prepare): no wiki element named. A 1-day orientation workshop precedes the one-week online course.
+2. **Self-study text** (present content): no wiki element named. Learners work through the self-study text on AIDS at their own pace, at any time.
+3. **Interactive case questions** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). Learners answer interactive multiple choice questions about an HIV-positive case, with wrong answers triggering a warning and correct answers receiving detailed information.
+4. **Tutor-supported chat room** (support discussion): [Peer Discussion](../elements/peer-discussion.md). Learners discuss synchronously and asynchronously with the tutor and peers in the chat room.
+
 ## Related Designs
 - 
 

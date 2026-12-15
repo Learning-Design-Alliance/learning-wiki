@@ -42,6 +42,13 @@ Many Optics/Lasers projects are long-term, spanning many semesters and carried f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inherit prior work** (orientation): no wiki element named. Rely on the previous group's final report or project notebook to take over the ongoing project.
+2. **Consult prior students** (handoff): no wiki element named. Discuss the project with the students who carried it in earlier semesters.
+3. **Advance the apparatus** (iteration): no wiki element named. Take up the challenge of making the existing apparatus more accurate, versatile, or portable than before.
+4. **Document for handoff** (documentation): [Shared Documents](../elements/shared-documents.md). Keep project notebooks detailed and organized enough for future groups to use.
+
 ## Related Designs
 - Optics Lasers Seven Week Final Projects
 

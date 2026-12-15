@@ -40,6 +40,14 @@ The article describes a system architecture comprising four core modules. The LL
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient role-play** (practice): [Role-Playing](../elements/role-playing.md). Converses with an AI standardized patient whose replies stay consistent with the clinical scenario and patient role.
+2. **Emotional attunement** (sense): no wiki element named. Expresses emotion that the system reads from tone, keywords, and empathic expression.
+3. **In-character response** (respond): no wiki element named. Meets a simulated patient whose personality and communication stance follow the Big Five and Satir models.
+4. **Guarded dialogue** (constrain): no wiki element named. Practices within safe bounds, with no inappropriate content and no medical advice beyond the SP role.
+5. **Human oversight** (escalate): no wiki element named. Encounters human-in-the-loop review when the scenario touches patient safety or ethical boundaries.
+
 ## Related Designs
 
 - [On-premise OER-based AI knowledge-base assistant system for computer science education](on-premise-oer-knowledge-base-assistant-system.md)

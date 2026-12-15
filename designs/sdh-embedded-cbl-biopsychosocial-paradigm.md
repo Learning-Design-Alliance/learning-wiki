@@ -40,6 +40,14 @@ The article proposes an integrated teaching model combining SDH content with act
 - [Sdh Integrated Cbl Improves Social Factor Analysis](../claims/sdh-integrated-cbl-improves-social-factor-analysis.md) [+M]
 - [Sdh Cbl Raises Self Assessed Competencies](../claims/sdh-cbl-raises-self-assessed-competencies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Social history-taking** (Immerse): no wiki element named. Takes a social history from a standardized patient to enter the patient's social context.
+2. **Social factor analysis** (Analyze): [Case-Based Learning](../elements/case-based-learning.md). Analyzes the social determinants shaping the patient's condition within the case.
+3. **Support plan development** (Apply): no wiki element named. Develops an individualized support plan to address the patient's social health issues.
+4. **Structured feedback** (Calibrate): [Formative Assessment](../elements/formative-assessment.md). Receives structured feedback on the history, analysis, and support plan.
+5. **Reflective writing** (Reflect): no wiki element named. Writes a reflection on the encounter to strengthen metacognition.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ A 1-h didactic on the fundamentals of motivational interviewing, delivered by th
 - [Brief Mi Didactic Confidence Gains Residents](../claims/brief-mi-didactic-confidence-gains-residents.md) [+M]
 - [Brief Mi Didactic Utilization Total Increase](../claims/brief-mi-didactic-utilization-total-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (measure baseline): [Assess performance](../elements/assess-performance.md). Residents complete a pre-test before the didactic session.
+2. **MI didactic** (teach fundamentals): [Direct instruction](../elements/direct-instruction.md). Residents attend a 1-h didactic on motivational interviewing fundamentals delivered by the staff psychologist and psychology trainees.
+3. **Post-test** (measure gains): [Assess performance](../elements/assess-performance.md). Residents complete a post-test immediately after the session.
+4. **One-month follow-up** (check retention): [Assess performance](../elements/assess-performance.md). Residents complete the same measures approximately 1 month later.
+
 ## Related Designs
 - 
 

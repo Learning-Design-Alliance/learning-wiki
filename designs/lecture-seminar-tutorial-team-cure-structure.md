@@ -44,6 +44,16 @@ This pattern organizes a large-enrollment CURE around four recurring components:
 - [Teams Of Four Reduce Mentoring Load Cure](../claims/teams-of-four-reduce-mentoring-load-cure.md) [+M]
 - [Cure Scales Over 60 Students Semester](../claims/cure-scales-over-60-students-semester.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): organizing its research teams of four: the instructor poses an overarching research question with subprojects drawn from the research program, stable teams of four form each with a dedicated TA, and the teams plan and carry out their part of the investigation with ongoing mentor guidance in weekly tutorials and ~6 hours of team research per week
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared lecture** (common instruction): no wiki element named. All cohorts attend the same 50-minute lecture.
+2. **Cohort seminar** (student-led discussion): [Peer Teaching](../elements/peer-teaching.md). Each research cohort runs its own student-led 50-minute seminar.
+3. **Team tutorial** (guided support): no wiki element named. Each research team meets its TA weekly for a one-hour tutorial.
+4. **Team research** (original research): [Research](../elements/research.md). Teams spend about six hours weekly on research and homework toward the shared question.
+
 ## Related Designs
 
 - [Split-semester CURE design: traditional instruction first half, authentic research investigation second half](split-semester-cure-lecture-then-research.md)

@@ -39,6 +39,11 @@ The article implements and tests an analytical approach to strategy training tha
 ### Claims
 - [Analytical Strategy Training Improves Online Reading Performance](../claims/analytical-strategy-training-improves-online-reading-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Step-by-step strategy presentation** (teach): [Direct instruction](../elements/direct-instruction.md). Each strategy is broken down and taught step by step rather than presented globally.
+2. **Cross-module strategy integration** (practice): [Practice](../elements/practice.md). Learners practice combining multiple strategies across course modules and tasks.
+
 ## Related Designs
 
 - [Teacher-led online reading strategy training program embedded in a digital literacy course](teacher-led-online-reading-strategy-training-program.md)

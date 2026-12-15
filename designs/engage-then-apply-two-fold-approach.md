@@ -43,6 +43,11 @@ A lesson-level design pattern combining an engaging, unconventional narrative co
 - [Teachers Struggled To Enthuse Students Quantum](../claims/teachers-struggled-to-enthuse-students-quantum.md) [+M]
 - [Worksheet Addresses Naive Conceptions Bloom Levels](../claims/worksheet-addresses-naive-conceptions-bloom-levels.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage with narrative context** (engage): no wiki element named. Students first engage with quantum teleportation content through an unconventional popular-culture narrative.
+2. **Apply and discuss** (apply): [Application](../elements/application.md). Students then use the follow-up worksheet to apply and critically discuss the concept immediately.
+
 ## Related Designs
 - 
 

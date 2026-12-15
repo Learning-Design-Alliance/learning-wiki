@@ -40,6 +40,13 @@ Role engineering is the paradigm of customizing a general-purpose LLM by assigni
 ### Claims
 - [Role Engineered Gem Socratic Vs Standard Gemini](../claims/role-engineered-gem-socratic-vs-standard-gemini.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose a physics problem** (engage): no wiki element named. Brings a physics problem to the tutor to work through conceptually.
+2. **Socratic guidance** (guide): [Structured Questioning](../elements/structured-questioning.md). Receives sequenced Socratic questions that walk them through the problem step by step rather than direct answers.
+3. **Collaborative reasoning** (practice): no wiki element named. Articulates their thinking in dialogue with the scripted tutor persona.
+4. **Interpret with caution** (reflect): no wiki element named. Treats the tutor's performance as a simulation of understanding, remaining alert to possible flawed reasoning.
+
 ## Related Designs
 - 
 

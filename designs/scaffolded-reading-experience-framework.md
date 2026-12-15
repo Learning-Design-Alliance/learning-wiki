@@ -38,6 +38,15 @@ The SRE framework is "designed to assist students in comprehending individual te
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading** (prepare): [Pre-Reading Activities](../elements/pre-reading-activities.md). Complete pre-reading activities selected for the text, the reading purpose, and students' strengths and needs.
+2. **During-reading** (comprehend): no wiki element named. Read the individual narrative text with scaffolding that helps them complete the reading task.
+3. **Post-reading** (respond): no wiki element named. Complete post-reading activities that consolidate comprehension of the text and response to literature.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

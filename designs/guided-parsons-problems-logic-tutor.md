@@ -42,6 +42,12 @@ GPPs are a problem type in a propositional logic tutor that augment subgoal-orie
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Partial proof with subgoals** (present): no wiki element named. Receives a partially solved proof, chunked into subgoals, with all statement nodes provided.
+2. **Justify nodes by subgoal** (practice): [Guided Practice](../elements/guided-practice.md). Completes the proof by justifying nodes with rules and parent nodes, working through the subgoal chunks.
+3. **Step-specific hints** (support): [Hints](../elements/hints.md). Gets step-specific hints that clarify how to apply the logic rule at the current node.
+
 ## Related Designs
 - 
 

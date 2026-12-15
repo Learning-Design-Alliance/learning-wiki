@@ -43,6 +43,13 @@ The CIEP is the core full-time proficiency course at ELS Language Centers Malays
 - [Beginning-level Malaysian secondary school students' language proficiency scores were significantly higher at post-test than pre-test after an intensive English program, in a single-group pre-post study with no comparison group](../claims/findings-contradict-brown-elementary-learners-claim.md) [+W]
 - [All 30 students passed their assigned CIEP levels and 17 students moved out of the elementary level by passing level 103](../claims/ciep-level-progression-outcomes-thirty-students.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Placement test** (Place learners): [Assess performance](../elements/assess-performance.md). Take a placement test that assigns each student to one of the nine CIEP levels.
+2. **Full-time lessons** (Instruct skills): [In-Class Activities](../elements/in-class-activities.md). Attend 28 lessons per week across Structure and Speaking Practice, Reading and Writing, Conversation, and E-Learning Language Technology.
+3. **Level progression** (Gate advancement): [Mastery Progression](../elements/mastery-progression.md). Pass the assigned CIEP level to move up through the Beginning, Intermediate, and Advanced bands.
+4. **Post-test** (Measure gains): [Summative Assessment](../elements/summative-assessment.md). Complete the post-test after the 4-week session to show proficiency gains over the pre-test.
+
 ## Related Designs
 - 
 

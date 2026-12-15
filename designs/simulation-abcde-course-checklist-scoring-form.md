@@ -40,6 +40,17 @@ A four-hour simulation-based ABCDE training session within a three-week emergenc
 - [Peer Assessment Observation Improves In Training Performance](../claims/peer-assessment-observation-improves-in-training-performance.md) [+M]
 - [Peer Assessment No Retention Benefit Two Weeks](../claims/peer-assessment-no-retention-benefit-two-weeks.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the four-hour session as cognitive introduction (Learn), video expert demonstration (See), mannequin megacode practice (Practice), and checklist scoring against a fixed acceptability standard with a global-rating threshold (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orient): no wiki element named. Opens the four-hour ABCDE session within the three-week emergency medicine course.
+2. **Video demonstration** (model): [Demonstration](../elements/demonstration.md). Presents a video demonstration of the approach before trainees attempt scenarios.
+3. **Megacode scenarios** (practice): [Simulation](../elements/simulation.md). Runs six intended 12-minute megacode scenarios in groups of six trainees on a Resusci-Anne mannequin.
+4. **Peer observer scoring** (evaluate peers): [Peer Assessment](../elements/peer-assessment.md). Has peer observers score each scenario on the same checklist as the facilitator.
+5. **Global rating** (judge): [Assess performance](../elements/assess-performance.md). Assigns an overall global rating on the scoring form where a score ≥ 3 indicates acceptable overall performance.
+
 ## Related Designs
 - 
 

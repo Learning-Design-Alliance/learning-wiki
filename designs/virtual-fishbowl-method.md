@@ -42,6 +42,14 @@ The virtual fishbowl is a student-centered digital discussion format in which 't
 - [Virtual Fishbowl Higher Quiz Scores Than Seminar](../claims/virtual-fishbowl-higher-quiz-scores-than-seminar.md) [+M]
 - [Fishbowl Rated Better On Five Perception Items](../claims/fishbowl-rated-better-on-five-perception-items.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Method workshop** (prepare): [Demonstration](../elements/demonstration.md). Students are introduced to the fishbowl method through a demonstration on a mock case before sessions begin.
+2. **Inner-circle case discussion** (discuss): [Case-Based Learning](../elements/case-based-learning.md). An inner group of six discussants works together to solve a sports medicine case for 30 minutes.
+3. **Outer-circle observation** (observe): no wiki element named. An outer group of twelve students watches the discussion and takes notes.
+4. **Role switch** (alternate): no wiki element named. The subgroups swap between the discussion and observation circles.
+5. **Observer questioning round** (question): [Peer Discussion](../elements/peer-discussion.md). The new observers question the discussants about the case for 10 minutes.
+
 ## Related Designs
 - 
 

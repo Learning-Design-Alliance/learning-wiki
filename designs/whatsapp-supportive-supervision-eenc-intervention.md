@@ -42,6 +42,13 @@ The intervention pairs a standard one-day refresher EENC coaching with repeated,
 - [Eenc Pilot Total Skill Score 3 67 Points Higher](../claims/eenc-pilot-total-skill-score-3-67-points-higher.md) [+W]
 - [Eenc Digital Training Positive Acceptability Fgd](../claims/eenc-digital-training-positive-acceptability-fgd.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Refresher coaching** (refresh skills): no wiki element named. Attend a standard one-day refresher EENC coaching.
+2. **Self-practise** (apply skills): [Practice](../elements/practice.md). Practise managing breathing and non-breathing babies with simulation equipment once every two weeks.
+3. **Video submission** (submit evidence): [Submission](../elements/submission.md). Send practise videos to a hospital-level WhatsApp group.
+4. **Supportive supervision** (receive feedback): [Provide Feedback](../elements/provide-feedback.md). Have EENC facilitators review the videos and share feedback.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,15 @@ An instructional component in which the experimental group received "explicit in
 - [Structured Ai Workflow Writing Gains Efl](../claims/structured-ai-workflow-writing-gains-efl.md) [+M]
 - [Structured Ai Workflow Dcts Gains Efl](../claims/structured-ai-workflow-dcts-gains-efl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workflow instruction** (orient): [Provide guidance](../elements/provide-guidance.md). Receive explicit instruction in the five-component guided human–AI collaboration workflow.
+2. **Frame & prompt** (frame): [Question Formulation](../elements/question-formulation.md). Frame the writing problem and design prompts for the AI assistant.
+3. **Generate alternatives** (generate): [Argument Construction](../elements/argument-construction.md). Generate alternative outlines, arguments, and claims with the AI assistant.
+4. **Draft & revise** (revise): [Revision](../elements/revision.md). Draft and revise iteratively with AI scaffolding and language feedback.
+5. **Verify & triangulate** (verify): [Resource Evaluation](../elements/resource-evaluation.md). Verify and triangulate claims and citations before accepting them.
+6. **Responsible-use regulation** (regulate): no wiki element named. Log prompts, outputs consulted, and accept/reject decisions with justifications for each major assignment.
+
 ## Related Designs
 - 
 

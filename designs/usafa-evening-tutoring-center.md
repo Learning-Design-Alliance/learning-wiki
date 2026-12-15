@@ -44,6 +44,15 @@ A faculty-staffed after-hours tutoring center at the United States Air Force Aca
 - [Calculus 3 demand is attributed to a larger step up in mathematical maturity than the first-year sequence requires](../claims/calculus-3-demand-step-up-maturity.md) [+W]
 - [Cadets who used the tutoring center had weaker math backgrounds than the cadet wing as a whole](../claims/tutoring-users-weaker-backgrounds-placement.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Book a session** (schedule): no wiki element named. Reserve an individualized tutoring slot on a first-come, first-served basis via the online SharePoint calendar.
+2. **Attend walk-in group session** (practice): no wiki element named. Join a course-specific evening group session in math, physics, chemistry, or engineering mechanics.
+3. **Work with faculty tutor** (guide): [Provide guidance](../elements/provide-guidance.md). Receive extra instruction on quantitative problem solving from experienced faculty instructors.
+
+## Principles Applied
+- [Instructor Accessibility](../principles/instructor-accessibility.md)
+
 ## Related Designs
 - 
 

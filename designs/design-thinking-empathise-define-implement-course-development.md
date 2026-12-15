@@ -39,6 +39,12 @@ Design Thinking is a "creative problem-solving approach used in industry and edu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the students** (Empathise): [Audience Analysis](../elements/audience-analysis.md). Gather learners' needs and experience through an alumni questionnaire before defining problems.
+2. **Define the problem** (Define): [Data Analysis](../elements/data-analysis.md). Affinity-map questionnaire responses into problem themes.
+3. **Implement solutions** (Act): no wiki element named. Trial interventions with the MSc SS&T cohorts in the following academic year.
+
 ## Related Designs
 
 - Six Affinity Mapped Programming Problem Themes

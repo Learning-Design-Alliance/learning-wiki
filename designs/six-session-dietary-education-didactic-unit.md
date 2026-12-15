@@ -41,6 +41,14 @@ A didactic unit of six sessions delivered in the subject of physical education w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content sessions** (teach content): no wiki element named. Work through six sessions covering healthy life, feeding habits, dietary guidelines, and harmful consequences for health.
+2. **Outcome measurement** (assess): [Assess performance](../elements/assess-performance.md). Complete a 35-item, nine-dimension ad hoc Likert questionnaire plus teacher ratings.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ A collaboration script that "provides a format for carrying out a grounding disc
 - [Script Increases Discussion On Differences](../claims/script-increases-discussion-on-differences.md) [+M]
 - [No Script Effect On Summary Quantity Quality](../claims/no-script-effect-on-summary-quantity-quality.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Input** (individual input): [Individual Response](../elements/individual-response.md). Participants individually make their knowledge and objectives explicit.
+2. **Discussion** (surface differences): [Collaborative Discussion](../elements/collaborative-discussion.md). Members discuss the differences and inconsistencies between them.
+3. **Consensus** (reach consensus): [Consensus Discussion](../elements/consensus-discussion.md). The group resolves differences and summarizes shared knowledge.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ The article's survey-development pattern proceeds from a test blueprint tabulati
 
 - [Scores on the multiple-choice CUE do not differ significantly from scores on the free-response version in an upper-division electrostatics course](../claims/mc-cue-scores-match-fr-cue.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Test blueprint** (scope): no wiki element named. Tabulates content scope and cognitive complexity using a simplified Bloom's taxonomy.
+2. **Free-response questions** (elicit reasoning): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Administers free-response questions and gathers student reasoning before multiple-choice design.
+3. **Multiple-choice items** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Writes multiple-choice items whose distracters reflect common difficulties drawn from free-response answers and interviews.
+4. **Faculty review** (refine): no wiki element named. Has faculty review several survey versions for ambiguous wording.
+5. **Student interviews** (verify): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Interviews individual students to detect misinterpretation of the items.
+
 ## Related Designs
 
 - [CU's iterative assessment development process guided by consensus learning goals and free-response format](cu-iterative-assessment-development-process.md)

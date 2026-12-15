@@ -42,6 +42,13 @@ A simple experimental device: a cylindrical weight (mass 213.7 g) hanging from a
 - Euler Spreadsheet Model Matches Nonlinear Oscillator Position Data [+M]
 - Magnetic Force Power Law Fit N 2 53 [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the oscillator** (construct): [Concrete Modeling](../elements/concrete-modeling.md). Build the low-cost magnet-spring oscillator that the article presents as easy to construct for basic physics courses.
+2. **Record the motion** (capture): no wiki element named. Film the oscillating weight with a tripod-mounted video camera under adequate lighting and minimal exposure time.
+3. **Track the video** (analyze): [Data Analysis](../elements/data-analysis.md). Extract the motion with Tracker's autotracker on a three-circle marker, using a ruler as length reference and precautions against parallax, lens distortion and motion blur.
+4. **Relate models to data** (fit models): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Relate force models to the measured motion, fitting a magnetic force power law and checking an Euler spreadsheet model against the position data.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ A reusable unit-level design in which a class blog hosts students' written tasks
 - [Blog Instruction Boosts Ielts Writing Chinese Efl](../claims/blog-instruction-boosts-ielts-writing-chinese-efl.md) [+M]
 - [Blog Instruction Boosts L2 Writing Motivation Chinese Efl](../claims/blog-instruction-boosts-l2-writing-motivation-chinese-efl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Blog onboarding** (familiarize): no wiki element named. Complete a trial session on the class blog to get familiar with posting.
+2. **Assigned writing** (produce): no wiki element named. Write an instructor-assigned task of 350 to 800 words based on the coursebook.
+3. **Blog posting** (submit): [Submission](../elements/submission.md). Post the completed writing tasks on the class blog.
+4. **Peer commenting** (review): [Peer Review](../elements/peer-review.md). Publish at least five comments per week addressing content, organization, and language use of posted tasks.
+5. **Teacher monitoring and feedback** (feedback): [Feedback](../elements/feedback.md). Receive general whole-class feedback while the teacher monitors posts and comments.
+6. **Supplementary materials** (extend): no wiki element named. Follow the blog's hyperlinks to supplementary ESL materials.
+
 ## Related Designs
 
 - [A cyclical integrated reading/writing learning cycle using discussion boards, blogs and wikis](cyclical-integrated-reading-writing-cycle.md)

@@ -41,6 +41,12 @@ An assessment instrument in which students interpret 11 panoramic radiographs of
 ### Claims
 - [Case Difficulty Varies Across Radiographic Lesions](../claims/case-difficulty-varies-across-radiographic-lesions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View projected radiograph** (present case): no wiki element named. Views each panoramic radiograph of a confirmed bone lesion projected on a large screen under adjusted lighting, with no time limit.
+2. **Provide preliminary diagnoses** (diagnose): [Performance-Based Assessment](../elements/performance-based-assessment.md). Interprets each radiograph and provides two preliminary diagnoses for the pathological bone lesion shown.
+3. **Rate confidence per case** (self-assess): [Self-Assessment](../elements/self-assessment.md). Rates their own confidence for each case on the four-point scale from very sure to very unsure.
+
 ## Related Designs
 - 
 

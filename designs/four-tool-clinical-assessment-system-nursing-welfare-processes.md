@@ -40,6 +40,13 @@ The course evaluates second-year Nursing students through four instruments: the 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sequenced clinical activities** (evaluate practice): [Assess performance](../elements/assess-performance.md). Works through 30 sequenced learning activities that Reference Nurses verify at scheduled weeks of clinical practice.
+2. **Public case defense** (demonstrate competence): [Performance-Based Assessment](../elements/performance-based-assessment.md). Defends a clinical case publicly as the second evaluation instrument.
+3. **Portfolio compilation** (compile evidence): no wiki element named. Assembles a portfolio holding the registered case, presentation and reflective diary.
+4. **Electronic record keeping** (record practice): [Assessment](../elements/assessment.md). Fills in the electronic record system on tablets as the fourth evaluation instrument.
+
 ## Related Designs
 - 
 

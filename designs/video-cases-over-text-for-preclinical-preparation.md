@@ -47,6 +47,13 @@ The article recommends video cases portraying clinical encounters as an alternat
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the preparatory clinical-encounter cases as video segments with built-in questions and feedback, followed by instructor-led reflection and discussion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch interactive video case** (present encounter): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch video segments portraying a clinical encounter between a simulated patient and a doctor in preparatory lectures.
+2. **Answer embedded questions** (check and correct): [Provide Feedback](../elements/provide-feedback.md). Respond to built-in questions embedded in the videos and receive feedback.
+3. **Reflect and discuss** (consolidate insight): [Class Discussion](../elements/class-discussion.md). Take part in reflection and discussion of the case led by an instructor.
+4. **Enter clerkship** (apply with patients): no wiki element named. Carry patient-centred communication into real clinical encounters during the psychiatry clerkship.
+
 ## Related Designs
 - 
 

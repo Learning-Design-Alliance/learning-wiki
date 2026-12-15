@@ -42,6 +42,12 @@ A printed resource central to the training intervention: "The prognosis training
 ### Claims
 - [Prognosis Training Improves Surprise Question Accuracy](../claims/prognosis-training-improves-surprise-question-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consult survival data** (reference): [Provide guidance](../elements/provide-guidance.md). Gives physicians clinic-specific epidemiological survival data for the 21 most common oncological diseases.
+2. **Interpret survival curves** (analyze): [Data Analysis](../elements/data-analysis.md). Learners read median survival overall and by subgroup, with Kaplan-Meier curves showing absolute and relative survival.
+3. **Anchor prognostication** (apply): no wiki element named. Learners use the data as numerical anchors when consciously prognosticating.
+
 ## Related Designs
 - 
 

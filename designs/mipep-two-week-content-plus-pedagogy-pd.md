@@ -43,6 +43,12 @@ MIPEP is a two-week intensive summer professional development program for in-ser
 ### Claims
 - [Mipep Knowledge Gains 2014 2018](../claims/mipep-knowledge-gains-2014-2018.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content days** (content instruction): [Lectures](../elements/lectures.md). University faculty deliver day-long, TEKS-aligned physics content sessions totaling 66 contact hours.
+2. **Pedagogy sessions** (develop pedagogy): [Provide guidance](../elements/provide-guidance.md). Master teachers lead late afternoon and evening sessions on pedagogy and pedagogical content knowledge after each content day.
+3. **Labs and community** (apply, connect): [Experimentation](../elements/experimentation.md). Participants take part in laboratory activities, enrichment activities, and community-building alongside the daily sessions.
+
 ## Related Designs
 - 
 

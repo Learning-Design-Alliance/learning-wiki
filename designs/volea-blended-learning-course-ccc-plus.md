@@ -42,6 +42,13 @@ sources:
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): moving basic-knowledge acquisition into a ~45-minute online module with videos and interactive exercises so the scarce in-person time is spent on actor-based role plays with feedback for medical students
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online basic-knowledge module** (imparts foundations): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Work through instructional content online with short illustrative videos and interactive exercises before the attendance part.
+2. **Example-based reflection** (illustrates and prompts reflection): [Comparing Cases](../elements/comparing-cases.md). Watch positive and negative examples of doctor-patient interaction and reflect on them via guiding questions.
+3. **Actor-based role plays** (applies skills): [Role-Playing](../elements/role-playing.md). Practice doctor-patient communication in role plays with trained actors in the attendance-based part.
+4. **Small-group feedback** (provides feedback): [Provide Feedback](../elements/provide-feedback.md). Receive feedback on the role plays in small groups.
+
 ## Related Designs
 - 
 

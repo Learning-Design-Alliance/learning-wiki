@@ -41,6 +41,14 @@ The PPD design model views learning through the lens of performance, cultivated 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play Statecraft X** (experience): [Role-Playing](../elements/role-playing.md). Students play the game, experiencing 'learning to be' in the first person through role taking.
+2. **Classroom dialog** (reflect): [Class Discussion](../elements/class-discussion.md). Teacher-facilitated classroom conversation prompts reflection and sense making on the play experience.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [Performance–Play–Dialog (PPD) model of game-based learning](performance-play-dialog-model.md)

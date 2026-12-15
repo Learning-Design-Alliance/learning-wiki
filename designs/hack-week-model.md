@@ -43,6 +43,12 @@ Hack weeks are week-long events that fill the gap between pedagogically focused 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Methodology tutorials** (instruct): no wiki element named. Participants are taught state-of-the-art statistical and computational techniques in tutorials.
+2. **Peer learning** (exchange): [Peer Interaction](../elements/peer-interaction.md). Participants at various career stages learn from and with one another.
+3. **Collaborative project work** (create): [Collaborative Learning](../elements/collaborative-learning.md). Small teams spend time on hacks and creative projects in a collaborative environment.
+
 ## Related Designs
 - 
 

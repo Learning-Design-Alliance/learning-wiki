@@ -44,6 +44,15 @@ Case-Based Collaborative Learning is described as combining "principles of team-
 - [Cbcl Feasible Accepted Brazilian Radiology Residency](../claims/cbcl-feasible-accepted-brazilian-radiology-residency.md) [+M]
 - Cbcl Three Step Case Sequence Pattern [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structured preparation** (prepare): no wiki element named. Learners complete structured preparation before class so prior preparation coheres with the case work.
+2. **Facilitated case discussion** (discuss): [Case-Based Learning](../elements/case-based-learning.md). Learners collaboratively discuss clinical cases of calibrated complexity with teacher mediation.
+3. **Post-class consolidation** (consolidate): [Integration](../elements/integration.md). Learners consolidate the session by integrating basic and clinical knowledge.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Collaborative Learning
 - Problem Based Learning

@@ -41,6 +41,17 @@ For each pathological case the intervention group received a browser-based colla
 ### Claims
 - [Cd Mnemonic Entries Concentrated Section A](../claims/cd-mnemonic-entries-concentrated-section-a.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open case document** (Distribute): [Shared Documents](../elements/shared-documents.md). Receive a browser-based collaborative document for the current pathological case.
+2. **Macroscopic mnemonics** (Generate): no wiki element named. Write mnemonics in Section A linking the diagnosis to the macroscopic overview.
+3. **Soundalike mnemonics** (Generate): no wiki element named. Add soundalike mnemonics for the histopathologic highlights in Section B.
+4. **Terminology mnemonics** (Generate): no wiki element named. Add mnemonics for other new terms in Section C.
+5. **Confusion-guard mnemonics** (Differentiate): no wiki element named. Add mnemonics in Section D that minimize the risk of confusing similar slides or terms.
+
+## Principles Applied
+- [Mnemonic Device](../principles/mnemonic-device.md)
+
 ## Related Designs
 - 
 

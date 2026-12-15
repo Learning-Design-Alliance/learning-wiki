@@ -40,6 +40,15 @@ The intervention follows a lesson-level design pattern in which "the children wo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Graphic sign decoding** (decode): [In-Class Activities](../elements/in-class-activities.md). Work through five in-class activities interpreting graphic signs.
+2. **Graphic sign coding** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Work through five activities constructing graphic signs.
+3. **Orthographic sign decoding** (decode): [In-Class Activities](../elements/in-class-activities.md). Work through five in-class activities interpreting orthographic signs.
+4. **Orthographic sign coding** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Work through five activities constructing orthographic signs.
+5. **Numeric sign decoding** (decode): [In-Class Activities](../elements/in-class-activities.md). Work through five in-class activities interpreting numeric signs.
+6. **Numeric sign coding** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Work through five activities constructing numeric signs.
+
 ## Related Designs
 - 
 

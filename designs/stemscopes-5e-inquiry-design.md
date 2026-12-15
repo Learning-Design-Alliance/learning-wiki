@@ -42,6 +42,18 @@ The curriculum is organized around the 5E instructional model (Engage, Explore, 
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the Grade 5 science curriculum's sequence as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, with hands-on investigation before formal explanation and application/assessment phases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (sparks interest): [Engage](../elements/engage.md). Opens the cycle by promoting student engagement through interactive investigations.
+2. **Explore** (hands-on inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Has students carry out hands-on, inquiry-based investigations before any formal explanation.
+3. **Explain** (formalizes concepts): no wiki element named. Delivers formal explanation of the concept after the hands-on investigation.
+4. **Elaborate** (applies learning): no wiki element named. Extends the concept into real-world problem solving in the application phase.
+5. **Evaluate** (checks understanding): [Formative Assessment](../elements/formative-assessment.md). Assesses learning through formative assessments embedded across the curriculum.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [5E Learning Cycle](../principles/inquiry-based-learning.md)

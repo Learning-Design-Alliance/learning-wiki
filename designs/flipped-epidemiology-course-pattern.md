@@ -43,6 +43,21 @@ This pattern structures a course so that "traditional lectures are replaced by i
 - [Flipped Course Survey Improvements](../claims/flipped-course-survey-improvements.md) [+M]
 - [Flipped Epidemiology No Score Difference](../claims/flipped-epidemiology-no-score-difference.md) [~M]
 
+## Patterns Used
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): structuring each of the five weekly sessions as a recurring cycle in which students first take a short ungraded readiness pre-test on the pre-class material, then work in small groups through epidemiological case studies with tutors circulating among groups, and finally present group summaries that are checked and returned with same-day feedback
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (Prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students receive online lectures capped at about 30 minutes plus assigned readings before each session.
+2. **Readiness pre-test** (Check readiness): [Formative Assessment](../elements/formative-assessment.md). A 10-minute multiple-choice pre-test at each session's start checks preparedness on the pre-class content rather than grading.
+3. **Case-based group work** (Apply): [Case-Based Learning](../elements/case-based-learning.md). Small groups work through step-by-step epidemiological case studies while tutors rotate among groups.
+4. **Group presentations** (Present): no wiki element named. Each group presents a summary of its case-work findings.
+5. **Report submission** (Submit): [Submission](../elements/submission.md). Each group submits a written report of its case work for evaluation.
+6. **Same-day feedback** (Give feedback): [Immediate Feedback](../elements/immediate-feedback.md). A single tutor evaluates each report and returns it with feedback the same day.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - [Flipped Course Survey Improvements](../claims/flipped-course-survey-improvements.md)
 

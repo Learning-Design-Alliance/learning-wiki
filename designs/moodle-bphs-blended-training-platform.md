@@ -46,6 +46,13 @@ A Web-based training platform built on Moodle delivered three BPHS course module
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning each module's theoretical component to the online Moodle platform (slides with questions, audio, video) and the case-study component to face-to-face delivery, so each mode carries the part it does best
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online theory study** (present theory): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive theoretical knowledge for each module through the Moodle platform's slides, synchronous audio, and video.
+2. **Embedded questions** (check understanding): [Practice Testing](../elements/practice-testing.md). Answer questions inserted into the PowerPoint slides while studying the theoretical material.
+3. **Face-to-face case study** (apply knowledge): [Case Study](../elements/case-study.md). Work through the module's case-study component delivered in person.
+4. **Discussion forums** (discuss content): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Engage with video case sessions and discussion forums as part of the course materials.
+
 ## Related Designs
 
 - [CLINIC E-LEARNING: a Moodle-based learning management system for a 9-hour clinical research module](clinic-elearning-moodle-clinical-research-module.md)

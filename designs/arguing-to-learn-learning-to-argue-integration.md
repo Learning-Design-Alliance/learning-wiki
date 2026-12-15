@@ -40,6 +40,12 @@ The article frames argumentation research in two theoretical perspectives and de
 ### Claims
 - [Socio Scientific Content Knowledge Gains Pre Post](../claims/socio-scientific-content-knowledge-gains-pre-post.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Deliberative dialogues** (acquire knowledge): [Argumentation](../elements/argumentation.md). Engage in dialogical argumentation with peers over socio-scientific issues to build content knowledge.
+2. **Argument skill instruction** (train skills): [Argument Construction](../elements/argument-construction.md). Instructional components train the individual argumentative skills that synthesis writing draws on.
+3. **Argumentative synthesis writing** (integrate learning): no wiki element named. Write an argumentative synthesis that, with the dialogues, serves socio-scientific content learning.
+
 ## Related Designs
 - 
 

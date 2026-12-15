@@ -39,6 +39,12 @@ Alder's curriculum is organized around four Program Learning Outcomes: asset-bas
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PLO-aligned coursework** (align): [Learning Outcomes](../elements/learning-outcomes.md). Take courses whose objectives and content are aligned to the four PLOs across all credential pathways, sequenced across summer, fall, and spring terms.
+2. **Cross-course reinforcement** (reinforce): no wiki element named. See and experience similar concepts across courses, which reinforces learning of the shared PLOs.
+3. **Clinical reflection** (reflect): [Integration](../elements/integration.md). Reflect on their clinical experiences in relation to the PLOs throughout the residency year.
+
 ## Related Designs
 
 - [Sanger STaR integrated two-semester curriculum: eleven courses consolidated into two yearlong integrated courses, saving residents roughly $4,000](sanger-star-integrated-two-semester-curriculum.md)

@@ -42,6 +42,14 @@ This pattern is the article's own enumerated design for implementing the 5E phas
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): structuring each class session as the full five-phase 5E cycle — Engage with novel images and provocative questions, Explore via an ABC-technique learning module, Explain through team presentations, Elaborate via student essays, and Evaluate through reflection, peer feedback and teacher assessment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (Hook): [Gain attention](../elements/gain-attention.md). Organised work teams view novel images and answer provocative questions to surface prior knowledge.
+2. **Explore** (Structured reading): [Assigned Readings](../elements/assigned-readings.md). The teacher delivers a learning module and students apply the ABC technique: read carefully, find main ideas, and draw up conclusions.
+3. **Explain** (Present): [Peer Teaching](../elements/peer-teaching.md). A team member presents the team's summaries and conclusions to the class.
+4. **Elaborate** (Apply): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Each student writes an essay producing an extended answer on the topic.
+5. **Evaluate** (Assess): [Peer Review](../elements/peer-review.md). Students reflect and give constructive peer feedback while the teacher assesses each product.
+
 ## Related Designs
 
 - [Eight-laboratory 5E-informed image-to-evidence sequence for introductory Solar System astronomy](seestar-s50-eight-lab-sequence.md)

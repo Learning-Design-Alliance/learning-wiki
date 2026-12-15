@@ -47,6 +47,12 @@ A CPD package built on dentists' expressed needs and known knowledge gaps in den
 - [Combined Intervention Better Crown Fracture Avulsion Cases](../claims/combined-intervention-better-crown-fracture-avulsion-cases.md) [+M]
 - [No Significant Overall Difference Dental Trauma Cpd Groups](../claims/no-significant-overall-difference-dental-trauma-cpd-groups.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course webinars** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). View nine short pre-recorded webinars on diagnosis, emergency treatment, and prognosis, flexibly on a secured platform before the course.
+2. **In-person lectures** (instruct): no wiki element named. Attend specialist-led lectures on team management, trauma registration, radiography, and photography.
+3. **Interactive case discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). Join a three-hour interactive group discussion of trauma cases with dentists and hygienists.
+
 ## Related Designs
 - 
 

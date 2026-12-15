@@ -39,6 +39,12 @@ Each CCMT session is organized around children's block play across three stages 
 ### Claims
 - [Ccmt Posttest Metacognition Advantage](../claims/ccmt-posttest-metacognition-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-play** (planning): no wiki element named. Children plan their block play before the session's core activity begins.
+2. **In-play** (monitoring): [Provide Feedback](../elements/provide-feedback.md). Children engage in block play while teachers observe and give timely feedback and support.
+3. **Post-play** (evaluation): no wiki element named. Children evaluate their play to complete the metacognitive cycle.
+
 ## Related Designs
 
 - [Cooperative constructive play (CCP): a dual-layer, three-stage session structure of pre-play planning, in-play construction, and post-play drawing and sharing](ccp-dual-layer-three-stage-structure.md)

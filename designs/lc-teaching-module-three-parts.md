@@ -42,6 +42,12 @@ A teaching module about liquid crystals for undergraduate non-physics students, 
 ### Claims
 - [Lc Module Increases Knowledge](../claims/lc-module-increases-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (introduce): no wiki element named. A 90-minute first-week lecture gives undergraduate non-physics students the conceptual basis for liquid crystals before any lab work.
+2. **Chemistry lab: MBBA synthesis** (produce): no wiki element named. In a 90-minute second-week chemistry lab, students synthesize the liquid crystal MBBA themselves, carried out in a fume hood.
+3. **Physics lab experiments** (experiment): [Experimentation](../elements/experimentation.md). In a 90-minute third-week physics lab, students use their own MBBA product in four experiments on phase transitions, polarization, double refraction and colours.
+
 ## Related Designs
 - 
 

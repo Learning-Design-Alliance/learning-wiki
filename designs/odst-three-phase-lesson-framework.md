@@ -43,6 +43,12 @@ Each ODST lesson followed a "structured three-phase framework designed to suppor
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each ODST listening lesson as pre-viewing schema activation and prediction from title and visual cues, guided viewing of the material (global viewing plus segmented replay with comprehension checks), and post-viewing response through retelling, role-play, drawing, and gist/detail follow-up tasks
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-listening** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Activates learners' schemas and previews vocabulary, with prediction from the title and visual cues before viewing.
+2. **While-listening** (guide viewing): [In-process comprehension checks embedded within the text](../elements/in-process-comprehension-checks.md). Learners view the material globally, then replay it in segments with comprehension checks and strategy prompts.
+3. **Post-listening** (respond): [Role-Playing](../elements/role-playing.md). Learners respond to the material through retelling, role-play, drawing, and gist/detail follow-up items.
+
 ## Related Designs
 - 
 

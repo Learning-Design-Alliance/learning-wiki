@@ -39,6 +39,16 @@ The article defines brain based learning as "a learning process that is aligned 
 ### Claims
 - [Bbl Improves Polyhedron Conceptual Understanding](../claims/bbl-improves-polyhedron-conceptual-understanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-explanation** (prime): no wiki element named. Learners get an initial explanation of the polyhedron material before the main lesson.
+2. **Preparation** (prepare): no wiki element named. The class is readied for learning in a conducive, fun atmosphere.
+3. **Initiation and acquisition** (acquire): no wiki element named. Learners encounter the polyhedron concepts as the teacher facilitates the core explanation.
+4. **Elaboration** (deepen): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Learners work through mind mapping and group discussion to build conceptual understanding.
+5. **Incubation** (process): no wiki element named. Learners are given time away from the material for the brain to process it.
+6. **Verification** (verify): no wiki element named. Learners' conceptual understanding of polyhedra is checked.
+7. **Integration** (integrate): no wiki element named. Learning is consolidated and celebrated to close the sequence.
+
 ## Related Designs
 
 - [Five-stage model of brain-based learning instruction](bbl-five-stage-instruction-model.md)

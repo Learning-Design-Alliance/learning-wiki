@@ -41,6 +41,13 @@ The intervention consisted of supplemental tutoring provided by trained project 
 
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](../claims/tier2-dosage-scheduling-mixed-findings.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tier placement** (assign): no wiki element named. Qualifies as a first-grader for Tier 2 or Tier 3 supplemental reading intervention.
+2. **Supplemental tutoring sessions** (tutor): [Small-Group Instruction](../elements/small-group-instruction.md). Attends trained-tutor sessions outside the regular reading classroom at their tier's dosage and group size.
+3. **Rotating skill focus** (emphasize): no wiki element named. Works on the early reading skill emphasized in the current 8-week session.
+4. **Error correction and mastery** (correct): no wiki element named. Receives error correction and mastery checks during sessions under fidelity monitoring.
+
 ## Related Designs
 
 - [Embedded high-dosage tutoring pattern: small ratios, in-schedule sessions, and classroom-aligned sequencing](embedded-high-dosage-tutoring-pattern.md)

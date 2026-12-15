@@ -41,6 +41,12 @@ The article's training program is a street-dance curriculum designed so that mov
 - [Street Dance Training Promotes Working Memory](../claims/street-dance-training-promotes-working-memory.md) [+M]
 - [Street Dance Training Promotes Cognitive Flexibility](../claims/street-dance-training-promotes-cognitive-flexibility.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hip-hop youth stage** (foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Spends weeks 1–4 learning the simple dance 'Hip-hop youth' before any harder material.
+2. **Action-to-music climb** (build fluency): no wiki element named. Progresses from single actions to action combinations to music combinations as the actions increase in difficulty.
+3. **Machine dance stage** (raise complexity): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Spends weeks 5–8 learning the more complex dance 'Machine dance' after the simple dance.
+
 ## Related Designs
 - 
 

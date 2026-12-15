@@ -46,6 +46,17 @@ A course-level instructional design combining project-based learning with the Th
 - [Project-Based Learning](../patterns/project-based-learning.md): the course's five stages run PBL's phases—launching an authentic open-ended task (designing classroom games), sustained cooperative inquiry, building a tangible product, and evaluating/concluding it—in this setting
 - [Think-Pair-Share](../patterns/think-pair-share.md): the Project Pair Cooperation stage runs the think–pair–share policy on the open creative tasks, with deliberately balanced pairs and shared responses
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project Preparation** (Launch): no wiki element named. Launches the authentic, open-ended creative task of designing classroom games for early childhood education.
+2. **Project Pair Cooperation** (Collaborate): [Peer Discussion](../elements/peer-discussion.md). Balanced pairs think through, discuss, and share responses to the open creative tasks.
+3. **Project Production** (Create): no wiki element named. Pairs build and refine a tangible classroom game as their project product.
+4. **Project Evaluation** (Assess): no wiki element named. The finished game designs are evaluated against the creative-thinking goals.
+5. **Project Conclusion** (Consolidate): no wiki element named. The course concludes the project work, wrapping up the creative design experience.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - [Tps Effective Implementation Considerations](../strategies/tps-effective-implementation-considerations.md)
 

@@ -40,6 +40,14 @@ The QuILT development model is a cyclic iterative process in which a preliminary
 ### Claims
 - [Qkd Quilt Pretest Posttest Gains](../claims/qkd-quilt-pretest-posttest-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build preliminary version** (analyze and build): no wiki element named. Builds a preliminary tutorial version from a theoretical cognitive task analysis and research on student difficulties.
+2. **Student think-aloud interviews** (evaluate): [Formative Assessment](../elements/formative-assessment.md). Evaluates each tutorial version through individual think-aloud interviews with students.
+3. **Modify after each interview** (revise): no wiki element named. Modifies the tutorial after every individual interview, with earlier interviews producing larger changes and later ones refinements.
+4. **Faculty expert review** (validate): no wiki element named. Has faculty experts review the tutorial to refine successive versions.
+5. **Assess impact and refine** (assess and revise): [Assess performance](../elements/assess-performance.md). Assesses the tutorial's learning impact via pretest/posttest gains and makes refinements based on that feedback, feeding the next cycle.
+
 ## Related Designs
 - 
 

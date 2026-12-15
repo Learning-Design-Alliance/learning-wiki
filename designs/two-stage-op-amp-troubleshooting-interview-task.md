@@ -40,6 +40,12 @@ The task is a cascading amplifier circuit with a non-inverting stage of gain 2 a
 ### Claims
 - Paired Think Aloud Op Amp Troubleshooting Interviews [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive the faulty circuit** (present problem): [Problem Presentation](../elements/problem-presentation.md). Students receive a schematic with no stages or faults identified and are told the peer-built circuit is malfunctioning.
+2. **Iterative troubleshooting** (diagnose faults): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Working in pairs, students narrow the problem space and isolate each fault through multiple rounds of split-half troubleshooting.
+3. **Repair the circuit** (fix faults): no wiki element named. Students correct the flaws they have diagnosed so the amplifier performs as intended.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The article organizes its case around three educational modalities distinguished
 - [Maes 2019 Meteor Project First Place State Schools](../claims/maes-2019-meteor-project-first-place-state-schools.md) [+M]
 - [Maes 2018 Astrometrica Finalist Three Scholarships](../claims/maes-2018-astrometrica-finalist-three-scholarships.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formal base** (grounding): no wiki element named. The astronomy project is grounded in the students' formal schooling.
+2. **Non-formal research** (investigation): [Research](../elements/research.md). Students move outside school to settings like MAES events to carry out astronomical research.
+3. **Informal discussion** (diffusion): no wiki element named. Talk about the project carries into family, friendship, and media settings as a consequence.
+
 ## Related Designs
 - 
 

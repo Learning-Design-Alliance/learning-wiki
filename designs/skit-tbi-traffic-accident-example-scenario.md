@@ -42,6 +42,14 @@ A worked example scenario in Box 1 that concretizes the SKIT method: an adult ro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario immersion** (situate): [Scenario-Based Learning](../elements/scenario-based-learning.md). Moves through the scripted road-traffic case from ED triage through resuscitation, head CT imaging, and handoff.
+2. **Take a role** (enact): [Role-Playing](../elements/role-playing.md). Adopts a scripted role such as ED attending, ED nurse, or family communicator within the scenario.
+3. **Staged information release** (stage information): [Guided Inquiry](../elements/guided-inquiry.md). Completes targeted actions before receiving key information released by the instructor via cue prompts such as clue cards.
+4. **Timed decision checkpoints** (decide): [Decision-Making](../elements/decision-making.md). Makes clinical and doctor–patient communication decisions at three timed checkpoints in the task flow.
+5. **Documentation and handoff** (perform handoff): no wiki element named. Produces the structured documentation outputs and carries out the structured handoff.
+
 ## Related Designs
 - 
 

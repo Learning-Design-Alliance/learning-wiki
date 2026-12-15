@@ -42,6 +42,19 @@ PD PL is a mechanism that applies the prisoner's dilemma to peer learning: paire
 - [Pd Pl Payoff Structure Matches Prisoners Dilemma](../claims/pd-pl-payoff-structure-matches-prisoners-dilemma.md) [+M]
 - [Pd Pl Free Rider Prevention Via Session Iteration](../claims/pd-pl-free-rider-prevention-via-session-iteration.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training** (prepare): no wiki element named. Students are trained beforehand on the mechanism and how scoring works.
+2. **Write** (produce): no wiki element named. Each student briefly writes about the taught concept on a sheet.
+3. **Swap and read** (exchange): no wiki element named. Partners swap sheets and read each other's writing.
+4. **Assess** (evaluate): [Peer Assessment](../elements/peer-assessment.md). Students complete assessments of themselves and of their pair.
+5. **Pre/post test** (measure): [Assess performance](../elements/assess-performance.md). Students take pre and post tests on the concept.
+6. **Score announcement** (reward): [Provide Feedback](../elements/provide-feedback.md). Payoff scores computed from both sheets are announced on Edmodo and count toward the mid-term score.
+7. **Iterate** (renew): no wiki element named. Across repeated sessions students may renegotiate or change partners.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

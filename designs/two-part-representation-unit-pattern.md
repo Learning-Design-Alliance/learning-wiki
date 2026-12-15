@@ -42,6 +42,13 @@ A curricular pattern for large enrollment courses: a two-part unit (one 75-minut
 - [Representation Unit Positive Reactions](../claims/representation-unit-positive-reactions.md) [+M]
 - [Notecard Activity Representation Themes](../claims/notecard-activity-representation-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part one: nature of science** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the nature of science and who creates models.
+2. **Search famous physicists** (explore): [In-Class Activities](../elements/in-class-activities.md). Google "famous physicists" to see who gets recognized.
+3. **Interpret participation data** (analyze): [Data Analysis](../elements/data-analysis.md). Interpret APS participation data by race, gender, and LGBTQ identification.
+4. **Notecard exchange** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Discuss why representation matters via an anonymous notecard exchange.
+
 ## Related Designs
 - 
 

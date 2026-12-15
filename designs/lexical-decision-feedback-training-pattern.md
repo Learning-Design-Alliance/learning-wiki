@@ -45,6 +45,16 @@ The training pattern comprises three daily sessions of a lexical decision task â
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing the 1600-stimulus lexical decision practice across three daily sessions while preserving total practice, a â‰¥14-day gap between the two randomized training weeks, and the pre-post SLS assessment horizon in its control comparisons
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test SLS assessment** (baseline diagnostic): [Assess performance](../elements/assess-performance.md). Take the standardized SLS reading speed assessment before training begins.
+2. **Lexical decision sessions** (practice): [Part-task practice](../elements/part-task-practice.md). Complete three daily sessions judging 1600 five-letter words, pseudowords, and consonant strings per week.
+3. **Per-response feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). See a green or red square immediately after each lexical decision response.
+4. **Post-test SLS assessment** (measure gains): [Assess performance](../elements/assess-performance.md). Retake the standardized SLS reading speed assessment to capture sentence-level reading speed change.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

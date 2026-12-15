@@ -42,6 +42,17 @@ Authentic Inquiry through Modeling in Biology (AIM-Bio) is an undergraduate mode
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): running its multiweek lab units as an iterative cycle in which students build mechanistic models of a phenomenon, design and run experiments that put model-based predictions at risk, and revise their models with their own and peers' evidence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore the phenomenon** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students explore a phenomenon whose outcomes are unknown to them, prompting collaboration and mentor-seeking.
+2. **Create a mechanistic model** (construct): no wiki element named. Students create a mechanistic model of the phenomenon they explored.
+3. **Design experiments** (test): [Experimentation](../elements/experimentation.md). Students design experiments that put their model-based predictions at risk.
+4. **Revise models with evidence** (revise): [Model Revision](../elements/model-revision.md). Students revise their models in response to their own and peers' experimental evidence.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Modeling](../principles/modeling.md)
+
 ## Related Designs
 - 
 

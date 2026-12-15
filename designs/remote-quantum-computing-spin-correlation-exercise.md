@@ -45,6 +45,15 @@ The article proposes a learning design in which students first derive spin corre
 - Ibm Quantum Processor Spin Correlations Match Theory [+M]
 - W State Correlation Extrema Confirmed Experiment [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): sequencing the unit so students ground in theory by deriving spin correlation functions analytically, practice by building and testing quantum circuits on the IBM platform, then authenticate by running repeated measurements on real remote quantum processors to verify their predicted expectation values
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Derive correlations** (derivation): [Practice](../elements/practice.md). Students first calculate multipartite spin correlation functions analytically for the target states.
+2. **Build circuits** (construction): no wiki element named. Students build quantum circuits that create the states and rotate the measurement bases.
+3. **Run on real processors** (remote measurement): [Experimentation](../elements/experimentation.md). Students estimate expectation values from repeated runs of their circuits on real quantum processors.
+
 ## Related Designs
 - 
 

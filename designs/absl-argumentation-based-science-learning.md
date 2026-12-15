@@ -39,6 +39,14 @@ The ABSL approach, originally named the Science Writing Heuristic, is a construc
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Determine research questions** (frame inquiry): [Question Formulation](../elements/question-formulation.md). Students determine the research questions that drive their inquiry.
+2. **Design inquiry activities** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Students design and carry out guided inquiry activities through interactive group work.
+3. **Develop claims with evidence** (construct arguments): [Argument Construction](../elements/argument-construction.md). Students develop claims and support them with evidence using Toulmin's data-claim-warrant structure.
+4. **Defend results in discussion** (defend): [Justification & Argumentation](../elements/justification-argumentation.md). Students defend their results through negotiated exchange of ideas in small and large groups.
+5. **Reflective writing** (reflect): no wiki element named. Students consolidate meaning from the negotiated exchange through reflective writing.
+
 ## Related Designs
 
 - [iPod inquiry teaching method](ipod-inquiry-teaching-method.md)

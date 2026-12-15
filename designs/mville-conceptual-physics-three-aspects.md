@@ -41,6 +41,12 @@ A conceptual introduction to physics and astronomy 'intended for general liberal
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physics methodology** (introduces methodology): [Scientific Reasoning](../elements/scientific-reasoning.md). Illustrates the scientific approach through the methodology of physics.
+2. **Knowledge body** (builds knowledge): no wiki element named. Covers major developments of mechanics and modern astronomy with emphasis on basic ideas rather than problem-solving techniques.
+3. **Controversy evaluation** (evaluates arguments): [Justification & Argumentation](../elements/justification-argumentation.md). Evaluates merit in arguments in current scientific controversies such as environment, energy, and evolution debates.
+
 ## Related Designs
 - 
 

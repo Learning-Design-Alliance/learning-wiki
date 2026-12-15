@@ -46,6 +46,13 @@ The intervention combined team building, goal setting, relaxation, imagery, self
 - [Pst Increases Self Confidence Youth Basketball](../claims/pst-increases-self-confidence-youth-basketball.md) [+M]
 - [Pst No Anxiety Effect Youth Basketball](../claims/pst-no-anxiety-effect-youth-basketball.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (baseline measurement): [Assess performance](../elements/assess-performance.md). Complete validated baseline measures (GEQ, TSCI, STAI) before the program starts.
+2. **PST sessions** (skills training): no wiki element named. Work through twenty four in-season sessions combining the nine techniques, with each skill's processes lasting two weeks toward the three coach-chosen skills.
+3. **Posttest** (outcome measurement): [Assess performance](../elements/assess-performance.md). Retake the GEQ, TSCI, and STAI at the end of the six-week program.
+4. **Follow-ups** (repeated measurement): [Assess performance](../elements/assess-performance.md). Repeat the same measures at 2, 6, and 20 weeks after the program.
+
 ## Related Designs
 - 
 

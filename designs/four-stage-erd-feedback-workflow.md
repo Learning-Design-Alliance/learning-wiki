@@ -39,6 +39,14 @@ The deployed workflow implements graduated prompting under learner control in an
 ### Claims
 - [Early Stage Exit Incorporation](../claims/early-stage-exit-incorporation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept check** (check understanding): [Conceptual Questioning](../elements/conceptual-questioning.md). Answers a concept question the LLM selects from an educator-authored pool without modifying it.
+2. **Guided application** (scaffold application): [Guided Practice](../elements/guided-practice.md). Fills template slots built from the selected ERD component, evaluated against a reference rubric.
+3. **Guided feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receives concise artifact-grounded feedback that withholds the localized correction.
+4. **Guided Q&A** (clarify requirements): [Question Formulation](../elements/question-formulation.md). Asks multi-turn requirement-grounded clarification questions without the agent generating the complete ERD.
+5. **Revise or advance** (apply feedback): [Model Revision](../elements/model-revision.md). After every interaction, revises the ERD or requests more explicit assistance, making each stage a stopping point.
+
 ## Related Designs
 - 
 

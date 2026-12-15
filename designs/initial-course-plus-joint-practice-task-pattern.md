@@ -45,6 +45,12 @@ Each educational scenario consisted of two learning activities: a semester-long 
 - Similar Bim Test Performance Across Cohorts [+M]
 - [Meta Competences Partly Substitute Domain Competences](../claims/meta-competences-partly-substitute-domain-competences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial competence course** (foster competence): [Practice](../elements/practice.md). Runs a semester-long online course with weekly theory and practice lectures that fosters either domain or meta competences.
+2. **Joint BIM practice task** (authentic application): [Whole-task performance](../elements/whole-task-performance.md). Has students jointly check a given building model with previously unknown BIM validation software and record the issues they find.
+3. **Graded result presentations** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has each student individually present the task results for a grade.
+
 ## Related Designs
 
 - [Split-semester CURE design: traditional instruction first half, authentic research investigation second half](split-semester-cure-lecture-then-research.md)

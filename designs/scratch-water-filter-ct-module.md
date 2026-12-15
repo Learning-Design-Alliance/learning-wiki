@@ -39,6 +39,12 @@ The study's instructional element was a two-week computational thinking module i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn Scratch programming** (skill building): no wiki element named. Participants learn block-based programming in Scratch.
+2. **Build and test a water filter** (build and test): [Solution Development](../elements/solution-development.md). Participants create and test a water filter.
+3. **Code analogous science simulations** (apply skills): [Simulation](../elements/simulation.md). Participants code science simulations analogous to the water filter, with tasks following the computational thinking subskills.
+
 ## Related Designs
 
 - [Two-hour station-based microintervention workshop with Scratch, Makey Makey, and micro:bit–Maqueen including an introductory machine-learning component](two-hour-station-workshop-scratch-makeymakey-microbit.md)

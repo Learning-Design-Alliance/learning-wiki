@@ -53,6 +53,17 @@ Each one-week section follows a fixed structure: Tuesday reading and quiz-led le
 ## Patterns Used
 - [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): running each weekly section as formal concept introduction (reading and lecture), then choreographed whole-body dance enactment, then journaling and data analysis that connect the movement experience back to the physics
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lecture reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Read the assigned text before Tuesday's lecture.
+2. **Quiz-led lecture** (introduce): [Retrieval Practice](../elements/retrieval-practice.md). Meet the week's concepts through a lecture structured around a quiz.
+3. **Dance-studio lab** (embody): [Act It Out](../elements/act-it-out.md). Enact the physics concept through choreographed whole-body movement.
+4. **Journal reflection** (reflect): [Reflection](../elements/reflection.md). Keep an experimental record and an experiential reflection together in the laboratory notebook.
+5. **Data analysis** (connect): [Data Analysis](../elements/data-analysis.md). Analyze the week's data and connect the results to the physics.
+
+## Principles Applied
+- [Journaling](../principles/journaling.md)
+
 ## Examples
 -
 

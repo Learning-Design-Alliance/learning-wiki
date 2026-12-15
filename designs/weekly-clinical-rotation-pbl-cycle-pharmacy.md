@@ -41,6 +41,20 @@ The article's PBL model was implemented in 1-day periods each week over 15 weeks
 ### Claims
 - [Pbl Clinical Model Increased Pharmacy Competencies All Items](../claims/pbl-clinical-model-increased-pharmacy-competencies-all-items.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture-based teaching** (instruct): no wiki element named. Builds didactic knowledge in weekly lecture-based teaching.
+2. **Clinical rotation** (rotate): no wiki element named. Rotates every three weeks through an assigned practice site such as a ward or community pharmacy.
+3. **Pharmaceutical care practice** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Provides pharmaceutical care to real patients at the practice site.
+4. **Evaluating therapeutic regimens** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Evaluates patients' therapeutic regimens to design evidence-based treatment and monitoring plans.
+5. **Developing SOAP notes** (document): no wiki element named. Develops SOAP notes documenting patient care at the site.
+6. **Peer feedback** (review): [Peer Review](../elements/peer-review.md). Gives and receives feedback with peers and the teacher on their work.
+7. **Case wrap-up session** (consolidate): no wiki element named. Reflects on the case in wrap-up sessions to consolidate learning.
+8. **Case presentation at the faculty** (present): no wiki element named. Presents the case at the faculty at the end of each three-week rotation.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [PBL course structure with weekly problem situations, small-group problem-solving plans, and end-of-week solution presentations](pbl-weekly-problem-cycle-small-groups.md)

@@ -38,6 +38,13 @@ The intervention is an e-learning package delivered via Moodle lessons augmentin
 ### Claims
 - [Bce Elearning Positive Effect Achievement Motivation](../claims/bce-elearning-positive-effect-achievement-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Augmented lectures** (anchor): no wiki element named. Attends lectures that the Moodle e-learning package augments rather than replaces.
+2. **Sorting presentation** (demonstrate): [Demonstration](../elements/demonstration.md). Works through an interactive presentation of a sorting algorithm in the Moodle lesson.
+3. **Fizzbuzz question** (elicit): [Formative Assessment](../elements/formative-assessment.md). Answers an interactive question posed while fizzbuzz code executes.
+4. **Immediate feedback** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate interactive feedback while completing the fizzbuzz task.
+
 ## Related Designs
 
 - [iEN lesson pages combining video clips, avatar explanations, knowledge maps, and e-books](ien-lesson-pages-multimedia-resources.md)

@@ -42,6 +42,13 @@ The study structures its learning activity around Oxford's (1990) memory strateg
 - [Gesture Recognition Memory Strategy Better English Learning Performance](../claims/gesture-recognition-memory-strategy-better-english-learning-performance.md) [+M]
 - [Gesture Recognition Memory Strategy Better Working Memory](../claims/gesture-recognition-memory-strategy-better-working-memory.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Creating mental linkages** (Connect): no wiki element named. Creates mental linkages for the themed English vocabulary.
+2. **Applying images and sounds** (Encode): no wiki element named. Applies images and sounds to the vocabulary being learned.
+3. **Reviewing** (Consolidate): no wiki element named. Reviews the vocabulary learned so far.
+4. **Employing actions** (Enact): [Act It Out](../elements/act-it-out.md). Employs body movements and English knowledge to pass the game's levels.
+
 ## Related Designs
 - 
 

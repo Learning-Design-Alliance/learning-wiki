@@ -48,6 +48,15 @@ A blended paediatric teaching mode in which students first discuss lecturer-set 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the teaching mode as online pre-class PBL discussion in Ding Talk combined with in-person lectures and ward case-based learning, assigning each phase to the mode that suits it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online pre-class PBL** (prepare): no wiki element named. Discuss lecturer-set PBL problems in an online Ding Talk group before class.
+2. **LBL lecture** (instruct): no wiki element named. Receive standard lecture-based teaching on paediatric theoretical knowledge.
+3. **Ward CBL** (apply): [Case-Based Learning](../elements/case-based-learning.md). Enter the ward for case-based learning combined with PBL group discussion and CTTM multimedia case presentations.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

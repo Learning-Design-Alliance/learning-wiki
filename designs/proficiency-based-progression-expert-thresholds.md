@@ -44,6 +44,12 @@ This framework, following guidelines outlined by Gallagher et al., defines compe
 ### Claims
 - [Wfwb Competency Threshold 41 47 Points](../claims/wfwb-competency-threshold-41-47-points.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated task performance** (perform): [Simulation](../elements/simulation.md). Perform the procedural task under standardized conditions in the simulation environment.
+2. **Checklist assessment** (assess): [Assess performance](../elements/assess-performance.md). Be scored by trained graders on a validated checklist of performance.
+3. **Proficiency-gated progression** (progress): [Competency-Based Learning](../elements/competency-based-learning.md). Advance only on meeting the expert-defined competency thresholds rather than on time spent.
+
 ## Related Designs
 - 
 

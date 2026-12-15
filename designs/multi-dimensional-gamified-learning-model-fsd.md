@@ -41,6 +41,18 @@ The article's learning model integrates three interlocking game-based components
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Micro-lecture** (Deliver content): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the week's Python concepts in a short lecture before the game cycle begins.
+2. **Kahoot! game** (Assess playfully): [Quizzes](../elements/quizzes.md). Students answer instructor-authored multiple-choice questions in weekly Kahoot! games.
+3. **Discussion** (Consolidate together): no wiki element named. The class discusses the game's questions and answers to close the formative-assessment cycle.
+4. **WWTBAM revision seminar** (Revise collaboratively): [Retrieval Practice](../elements/retrieval-practice.md). Students collaboratively answer a large bank of Python multiple-choice questions in a game-show-style revision seminar.
+5. **Codecademy exercises** (Practice coding): [Gamification](../elements/gamification.md). Students work through interactive Python exercises earning points, badges, and leaderboard standings.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

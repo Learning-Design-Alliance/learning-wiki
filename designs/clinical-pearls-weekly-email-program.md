@@ -39,6 +39,12 @@ Clinical Pearls are weekly key learning points compiled from the residency's maj
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly didactics** (teach): no wiki element named. Attends the residency's weekly lectures and conferences whose key points the Pearls distill.
+2. **Pearls email** (reinforce): [Continuous Review](../elements/continuous-review.md). Reads the weekly one-to-two-page, bullet-point email of key learning points.
+3. **Pearls quizzes** (practice): no wiki element named. Answers the quizzes the compiling resident organizes.
+
 ## Related Designs
 - 
 

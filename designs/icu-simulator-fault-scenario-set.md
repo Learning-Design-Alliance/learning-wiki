@@ -41,6 +41,14 @@ The simulator includes "18 device-related fault patterns organized into scenario
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter fault scenario** (situate): [Scenario-Based Learning](../elements/scenario-based-learning.md). Take up a device fault scenario from one of the four device modules.
+2. **Observe** (notice): [Simulation](../elements/simulation.md). Observe device parameters and fault behavior in the simulator.
+3. **Hypothesize** (propose): no wiki element named. Commit to a suspected fault mechanism, with instructor guiding questions rather than direct answers.
+4. **Verify** (test): no wiki element named. Check the suspected fault against the scenario before concluding.
+5. **Interpret** (conclude): no wiki element named. Interpret the confirmed fault to distinguish mechanisms, localize circuit faults, and read signal quality.
+
 ## Related Designs
 
 - [Hybrid rule-based plus LLM-supported AI interpretation module](hybrid-rule-based-llm-interpretation-module.md)

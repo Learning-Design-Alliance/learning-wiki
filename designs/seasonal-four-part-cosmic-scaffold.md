@@ -43,6 +43,16 @@ The show was divided into four parts aligned to Earth's seasons, each simultaneo
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]
 - [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Summer: celestial sphere and zodiac** (orient): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Opens the story's first step outward from Earth, covering the celestial sphere and zodiac.
+2. **Fall: the Moon** (extend): no wiki element named. Steps the journey outward from the sky's frame to the Moon.
+3. **Winter: stars and planets** (extend): no wiki element named. Carries the outward journey further, to stars and planets.
+4. **Spring: the Milky Way** (culminate): no wiki element named. Completes the step-by-step climb out to the scale of the Milky Way.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Astronomy in Appalachian Culture: a student-built 45-minute planetarium show linking Appalachian folk science to college astronomy](astronomy-in-appalachian-culture-planetarium-show.md)

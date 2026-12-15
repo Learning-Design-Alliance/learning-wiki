@@ -41,6 +41,14 @@ The workshop organizes students into role-based teams that jointly operate and a
 ### Claims
 - [Bb84 Workshop Student Feedback](../claims/bb84-workshop-student-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join a role team** (assign roles): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Students are split into four role teams — Alice, Bob, and two Eves — each with a facilitator, to jointly operate and attack one shared QKD system.
+2. **Build and run the channels** (construct): [In-Class Activities](../elements/in-class-activities.md). Teams complete the channel-building, key-generation, and encryption tasks on the pre-aligned optical and classical setup.
+3. **Eavesdrop on the channels** (attack): no wiki element named. The Eve teams intercept the quantum and classical channels, having first learned what Alice and Bob know.
+4. **Crack the secret message** (solve): [Collaborative Learning](../elements/collaborative-learning.md). Teams work together to break the encryption and reveal the hidden message.
+5. **Exchange across teams** (share): no wiki element named. If time allows, teams explain the tasks they ran to the other role teams at the end.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,17 @@ This pattern organizes a PBL module so each week's case is a branching virtual p
 ### Claims
 - [Dpbl Outperforms Linear Pbl Related Exam Questions](../claims/dpbl-outperforms-linear-pbl-related-exam-questions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case launch** (launch): [Problem Scenario](../elements/problem-scenario.md). The small group meets face-to-face at the start of the week to begin working that week's single branching virtual patient case.
+2. **Independent study** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners pursue their own research and study between the face-to-face sessions, driven by the case's problem triggers.
+3. **Path debate** (debate): [Argument Construction](../elements/argument-construction.md). In the session the group debates alternative paths at the case's decision points.
+4. **Majority decision** (choose): [Decision-Making](../elements/decision-making.md). The group settles each decision point by taking a majority-view choice.
+5. **Consequences** (experience): no wiki element named. The group deals with the unfolding consequences of its choice as the branching case continues.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

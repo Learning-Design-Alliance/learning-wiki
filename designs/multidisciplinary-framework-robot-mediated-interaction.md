@@ -40,6 +40,13 @@ The article synthesizes child development, intercultural communication theory, a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Paired robot setting** (Situate): [Peer Collaboration](../elements/peer-collaboration.md). Children are placed in dyads with one robot so interaction happens peer-to-peer through the technology.
+2. **Personalized invitation** (Invite): no wiki element named. Each child is drawn into the activity through personalized invitations set in familiar contexts.
+3. **Loosely structured fantasy play** (Engage): no wiki element named. Children act out fantasy play with the robot and each other within a loosely structured scenario.
+4. **Bilingual exchange and gradual adaptation** (Integrate): no wiki element named. Children communicate bilingually with the robot and peer, adapting gradually through prolonged, nonjudgmental exposure.
+
 ## Related Designs
 
 - [Collaborative framework for culturally aware AIED across education, technology, and culture dimensions](collaborative-framework-culturally-aware-aied.md)

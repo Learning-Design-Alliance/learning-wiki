@@ -42,6 +42,16 @@ The article describes journal writing as "a learning continuum in which students
 ### Claims
 - [Journal Writing Higher Listening Reading Passing Rates](../claims/journal-writing-higher-listening-reading-passing-rates.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic selection** (frames task): no wiki element named. Students select a journal scenario or topic with instructions and criteria.
+2. **Research** (builds background): no wiki element named. Students research the topic and review relevant vocabulary, grammar or culture.
+3. **Reflection** (deepens thinking): [Reflection](../elements/reflection.md). Students reflect on the topic before forming their view.
+4. **Journal writing** (expresses opinion): [Journaling](../elements/journaling.md). Students express an opinion in writing in their journals.
+5. **Coded feedback** (gives feedback): [Provide Feedback](../elements/provide-feedback.md). Teachers give feedback on the journals via correction codes.
+6. **Self-correction** (improves work): [Revision](../elements/revision.md). Students find and correct their own errors and verify the corrections.
+7. **Peer sharing** (consolidates learning): no wiki element named. Students often share what they learned with fellow students.
+
 ## Related Designs
 - 
 

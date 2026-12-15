@@ -42,6 +42,14 @@ The article describes a course design pattern in which cultural astronomy conten
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Region focus** (frame): no wiki element named. Enter a course whose cultural astronomy content is organized around one broad region, rotating each year.
+2. **Science grounding** (build foundations): no wiki element named. Study the content with enough mathematics and science to count as a general science requirement.
+3. **Course-long preparation** (prepare): no wiki element named. Move through the course, which is designed to prepare students for the final project.
+4. **Original research** (investigate): [Research](../elements/research.md). Carry out original research for the final project.
+5. **Present and write up** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Deliver a presentation and a written document that carry the majority of the grade.
+
 ## Related Designs
 - 
 

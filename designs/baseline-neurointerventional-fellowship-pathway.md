@@ -43,6 +43,13 @@ This element is the consensus baseline training pathway for physicians providing
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Residency** (qualify): no wiki element named. Completes residency training with board eligibility or certification.
+2. **Remedial year** (prepare): no wiki element named. Makes up for inadequate residency training with an extra year of clinical neurosciences and neuroimaging.
+3. **Dedicated fellowship** (specialize): no wiki element named. Trains for a minimum of one year under the direction of a neurointerventionalist at a high-volume center.
+4. **Stroke-specific skills** (train): [Procedural Learning](../elements/procedural-learning.md). Learns stroke-specific skills such as microcatheter navigation and complication avoidance and management.
+
 ## Related Designs
 - 
 

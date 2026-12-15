@@ -47,6 +47,15 @@ SonoGames was a four-hour workshop at the Centre for Innovation in Medical Educa
 ## Patterns Used
 - [Gamified Team Competition](../patterns/gamified-team-competition.md): structuring the four-hour workshop as an inter-team tournament: interactive lectures brief the content, resident teams compete in sequenced timed ultrasound-simulator challenge rounds with medals for the winners, and a grand debriefing closes the event
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-questionnaire** (baseline): no wiki element named. Complete a pre-self-efficacy questionnaire before the workshop.
+2. **Interactive lecture** (brief content): [Conceptual Overviews](../elements/conceptual-overviews.md). Interactive lectures brief the content before the rounds.
+3. **Timed game rounds** (compete & practice): [Simulation](../elements/simulation.md). Teams compete in sequenced timed ultrasound-simulator challenge rounds.
+4. **Post-questionnaire & evaluation** (measure change): no wiki element named. Complete the post-self-efficacy questionnaire and an activity evaluation form.
+5. **Grand debriefing** (reflect): [Debrief](../elements/debrief.md). Close the event with a grand debriefing.
+6. **Medal ceremony** (recognize winners): no wiki element named. Award medals to the winning team.
+
 ## Related Designs
 - 
 

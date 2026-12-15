@@ -45,6 +45,12 @@ The intervention supplements training-as-usual with weekly attendance at real tr
 ### Claims
 - [Apprenticeship Rct Protocol Fis Outcome](../claims/apprenticeship-rct-protocol-fis-outcome.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly clinic session** (observe / co-treat): [Cognitive Apprenticeship](../elements/cognitive-apprenticeship.md). Attend a real treatment session each week with a different licensed therapist and patient, observing passively or acting as co-therapist.
+2. **Reflective conversation** (debrief): [Reflection](../elements/reflection.md). Debrief the session with the therapist in an unstructured 15–20 minute reflective conversation.
+3. **Reflective log entry** (log): [Individual Reflection](../elements/individual-reflection.md). Write a reflective log entry about the session.
+
 ## Related Designs
 - 
 

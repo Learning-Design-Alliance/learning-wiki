@@ -41,6 +41,14 @@ Each TPSR lesson followed a general course flow of five sections: "Relational ti
 ### Claims
 - [Student Interviews Report Leadership Gains](../claims/student-interviews-report-leadership-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relational time** (connect): no wiki element named. Opens each lesson with relational time.
+2. **Awareness talk** (frame): no wiki element named. Raises the day's responsibility level.
+3. **Physical activity plan** (apply): [In-Class Activities](../elements/in-class-activities.md). Embeds the day's responsibility level in cooperative activities.
+4. **Group meeting** (debrief): [Class Discussion](../elements/class-discussion.md). Provides a question-and-answer environment about students' experiences to raise awareness of leadership behaviors.
+5. **Reflection time** (reflect): [Reflection](../elements/reflection.md). Has students share opinions about the leadership behaviors they experienced.
+
 ## Related Designs
 - 
 

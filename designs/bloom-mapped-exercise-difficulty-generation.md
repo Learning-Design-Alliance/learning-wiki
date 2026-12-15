@@ -39,6 +39,12 @@ The exercise-generation tool maps its three difficulty levels directly onto Bloo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Configure parameters** (set up): no wiki element named. The user sets topic, exercise type, and difficulty for the practice exercise.
+2. **Bloom-mapped generation** (generate): no wiki element named. The tool generates an exercise whose difficulty level maps onto the chosen Bloom cognitive levels.
+3. **Practice exercise** (practice): [Practice](../elements/practice.md). The student works the generated exercise to practice at the targeted cognitive level.
+
 ## Related Designs
 
 - [Hybrid micro-level personalization framework combining learner-driven preferences with system-driven Bloom's Taxonomy cognitive assessment](hybrid-micro-personalization-framework.md)

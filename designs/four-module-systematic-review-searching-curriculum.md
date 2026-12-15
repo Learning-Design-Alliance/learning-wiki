@@ -39,6 +39,13 @@ The course is organized into four modules that together cover the systematic rev
 ### Claims
 - [Srss Course Pre Post Knowledge Gains](../claims/srss-course-pre-post-knowledge-gains.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consultation and pre-searching** (Prepare): no wiki element named. Consults and does preliminary searching (reference interviewing, preliminary searching) to scope the review topic.
+2. **Searching** (Build): no wiki element named. Selects databases and builds a comprehensive search strategy.
+3. **Search strategy peer review** (Review): [Peer Review](../elements/peer-review.md). Has the built search strategy examined by peers.
+4. **Search reporting** (Report): no wiki element named. Documents and reports the final search.
+
 ## Related Designs
 
 - [QLP modular curriculum: six core modules with defined competencies and four specialization pathways](qlp-modular-curriculum-modules.md)

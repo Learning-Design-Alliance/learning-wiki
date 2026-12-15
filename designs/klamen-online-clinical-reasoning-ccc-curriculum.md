@@ -39,6 +39,16 @@ The review describes a mediated-experience artifact: an "online video-based crit
 ### Claims
 - 
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students commit to their own differential diagnosis and justifications for each patient case, then compare their reasoning against expert panels and adjudicate the differences before moving on
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video case practice** (practice): [Case-Based Learning](../elements/case-based-learning.md). Learners practice deliberate clinical reasoning with one of 144 distinct video patient cases.
+2. **Stop and think** (reflect): no wiki element named. Learners stop to think through each new piece of patient information.
+3. **Differential diagnosis** (decide): [Decision-Making](../elements/decision-making.md). Learners rule differential diagnoses in and out while explaining justifications.
+4. **Expert panel comparison** (compare): no wiki element named. Learners compare their reasoning with expert panels of different specialties.
+
 ## Related Designs
 - 
 

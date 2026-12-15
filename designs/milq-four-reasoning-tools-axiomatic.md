@@ -40,6 +40,13 @@ The milq approach formulates four qualitative rules — statistical behavior, in
 ### Claims
 - [Milq Students Outperform University Comparison Group Conception Index](../claims/milq-students-outperform-university-comparison-group-conception-index.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Key experiments** (introduce): [Demonstration](../elements/demonstration.md). Encounter the double-slit and Grangier-Roger-Aspect experiments through which the four rules are introduced and become evident.
+2. **Testing the rules** (apply): [Experimentation](../elements/experimentation.md). Test their application of the four rules in real-life experimental situations.
+3. **Qualitative discussion** (discuss): no wiki element named. Use the four rules as support in qualitative discussions about quantum phenomena.
+4. **Predicting quantum behavior** (predict): no wiki element named. Use the rules to predict certain kinds of quantum behavior and avoid learning difficulties.
+
 ## Related Designs
 - 
 

@@ -38,6 +38,15 @@ The keyword strategy is a mnemonic strategy first developed by Atkinson (1975) t
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Saving** (select keyword): no wiki element named. Selects a pronunciation-similar keyword in the learners' language for the target concept.
+2. **Associating** (associate): [Visual Imagery](../elements/visual-imagery.md). Links the target word to the keyword via verbal repetition and an image.
+3. **Retrieval** (recall): [Retrieval](../elements/retrieval.md). Recalls the keyword and image to derive the target word's meaning.
+
+## Principles Applied
+- [Mnemonic Device](../principles/mnemonic-device.md)
+
 ## Related Designs
 - 
 

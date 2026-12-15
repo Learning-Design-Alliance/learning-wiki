@@ -42,6 +42,13 @@ The article describes an integrated program of three internet-based "teaching-wh
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AMES math quizzes** (practice prerequisites): [Quizzes](../elements/quizzes.md). Works AMES math quizzes on prerequisite mathematics before any chapter work.
+2. **CHAGS homework** (graded homework): no wiki element named. Submits chapter homework for CHAGS to grade.
+3. **QUICK chapter quiz** (assess mastery): [Assess performance](../elements/assess-performance.md). Takes the QUICK quiz covering the current chapter's content.
+4. **Perfect-score gate** (gate advancement): [Mastery Progression](../elements/mastery-progression.md). Stays on the chapter until every question is perfect, which forces remediation early.
+
 ## Related Designs
 - 
 

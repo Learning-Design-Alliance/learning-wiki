@@ -44,6 +44,13 @@ The article organizes stochastic-trajectory analysis around Langevin dynamics an
 - Cl Reynolds Number 25 Inertia Non Negligible [+M]
 - Cl Psd Overdamped Agreement Corner Frequencies [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Langevin framing** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Organize stochastic-trajectory analysis around Langevin dynamics and its limiting regimes.
+2. **Overdamped Brownian regime** (test): [Hypothesis Testing](../elements/hypothesis-testing.md). Test each ideal-Brownian-motion hypothesis against their trajectory findings.
+3. **Trajectory data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Carry the movement between regimes through analysis of the stochastic-trajectory data.
+4. **Inertial confined regime** (extend): [Model Revision](../elements/model-revision.md). Extend the Langevin model with a harmonic restoring force to capture confinement.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The ANZMSC combines eleven practical stations using varied materials (skills boa
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course online lectures** (prepare): [Direct instruction](../elements/direct-instruction.md). Work through online lectures before arriving for the three-day course.
+2. **Live didactic lectures** (teach): [Direct instruction](../elements/direct-instruction.md). Attend didactic lectures on ophthalmic microsurgery before hands-on work.
+3. **Skills demonstrations** (model): [Demonstration](../elements/demonstration.md). Watch demonstrators perform the skills before attempting them.
+4. **Practical stations** (apply): [Practice](../elements/practice.md). Rotate through eleven practical stations using varied materials over three days.
+
 ## Related Designs
 
 - [Structured simulation-based surgical curriculum combining self-study, classroom instruction, dry-lab, simulator practice and live surgery](structured-simulation-surgical-curriculum-msics.md)

@@ -40,6 +40,12 @@ An adaptive educational system framework in which eye tracking data collected du
 ### Claims
 - [Gaze Prediction Specific Math Difficulties Multiclass](../claims/gaze-prediction-specific-math-difficulties-multiclass.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem solving** (practice): no wiki element named. Solves graphical differentiation problems while eye tracking captures their gaze during the solution process.
+2. **Gaze-based diagnosis** (diagnose): [Assess performance](../elements/assess-performance.md). Gaze data is used to identify which specific content-related difficulty the learner has, not only that help is needed.
+3. **Misconception-driven feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives feedback targeted to the diagnosed misconception while still working through the problem.
+
 ## Related Designs
 - 
 

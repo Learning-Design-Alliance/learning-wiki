@@ -42,6 +42,16 @@ The intervention organized complex cardiovascular scenarios into sequential lear
 ### Claims
 - [Ai Teaching Ctdi Cv Total Score Higher](../claims/ai-teaching-ctdi-cv-total-score-higher.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory module** (Build foundations): [Problem Scenario](../elements/problem-scenario.md). Works through common cardiovascular scenarios, such as acute chest pain, in a problem-based introductory module.
+2. **Interactive case decisions** (Practice decisions): [Decision-Making](../elements/decision-making.md). Answers embedded interactive questions that steer next-step examination choices, diagnosis identification, and management decisions.
+3. **Advanced module** (Extend complexity): [Case-Based Learning](../elements/case-based-learning.md). Works through complex scenarios containing multiple clinical variables and distracting information.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Cognitive Load Management](../principles/cognitive-load-management.md)
+
 ## Related Designs
 - 
 

@@ -46,6 +46,13 @@ At the while-noticing stage, students work in groups or pairs on two interrelate
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): the while-noticing stage runs the cycle on students' own drafts: pairs juxtapose their original writing with the noticed version, critically adjudicate the gaps (contrastive-critical framing), then transform the negotiated solutions into revised drafts and re-notice them, cycling again (transformed practice)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Juxtapose drafts** (compare): [Comparing Cases](../elements/comparing-cases.md). Pairs place their original writing side by side with the noticed version.
+2. **Contrastive-critical framing** (adjudicate): [Peer Collaboration](../elements/peer-collaboration.md). Collaboratively compare and critically contrast the original and noticed versions to adjudicate the gaps.
+3. **Transformed practice** (revise): [Revision](../elements/revision.md). Transform the negotiated solutions into revised drafts.
+4. **Re-notice and cycle** (iterate): no wiki element named. Re-notice the revised drafts, running the generate-compare-revise cycle again.
+
 ## Related Designs
 
 - [Progressive exchange model: three-stage telecollaborative task sequence](progressive-exchange-model-task-sequence.md)

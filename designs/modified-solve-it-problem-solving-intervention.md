@@ -44,6 +44,16 @@ The intervention aligns with the OECD/PISA problem-solving model, which "identif
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running math word-problem lessons through the heuristic's stages — teacher models the stages aloud, then students restate the problem (Read, Paraphrase, Visualize), plan (Hypothesize, Estimate), execute (Compute), and monitor/look back (Check) — with the seven cognitive strategies serving as the named steps
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore and understand** (Orient): no wiki element named. Read and paraphrase the word problem to grasp what it gives and asks.
+2. **Represent and formulate** (Represent): [Visual Imagery](../elements/visual-imagery.md). Visualize the problem situation to form a representation before planning a solution.
+3. **Plan and execute** (Solve): [Problem Solving](../elements/problem-solving.md). Hypothesize a solution path, estimate, and compute the answer through guided and distributed practice.
+4. **Monitor and reflect** (Regulate): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Check the work and run the say, ask, and check self-regulation processes.
+
+## Principles Applied
+- [Explicit Instruction: Math Strategies](../principles/explicit-instruction-math-strategies.md)
+
 ## Related Designs
 - 
 

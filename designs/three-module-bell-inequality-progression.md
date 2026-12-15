@@ -41,6 +41,12 @@ The material is organized in three modules of increasing difficulty: the Bell-Wi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bell-Wigner inequality module** (introduce): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts the progression with the Bell-Wigner inequality, chosen for its trivial mathematics and simply visualizable assumption, pairing a short theoretical presentation with the quantum circuit and Qibo code.
+2. **Original Bell inequality module** (deepen): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves to the original Bell inequality, shifting from probabilities to correlations, again pairing theory with the quantum circuit and Qibo code.
+3. **CHSH-type inequalities module** (extend): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Completes the increasing-difficulty progression with the CHSH-type inequalities, presented with circuit and Qibo code under the unified notation.
+
 ## Related Designs
 
 - [Four-step Bell-test teaching unit moving from discussion of locality and realism to data-driven violation of the CHSH inequality](four-step-bell-test-unit-sequence.md)

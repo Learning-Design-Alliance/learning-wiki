@@ -39,6 +39,12 @@ A long-term activity in which students create a book representing the entire log
 - [Ten Month Retention Powers Of Ten](../claims/ten-month-retention-powers-of-ten.md) [+M]
 - [Scale Of Universe Broad Range Gain](../claims/scale-of-universe-broad-range-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the power-of-ten book** (structure): [Concrete Modeling](../elements/concrete-modeling.md). Students create a 130-page book in which each page is an increasing power of ten, making the logarithmic scale of the Universe tangible.
+2. **Search for objects across the scale** (inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students search for the sizes of objects ranging from quarks to the observable Universe.
+3. **Fill the book with quantities** (organize): no wiki element named. Students add speeds, masses, times and counts, placing each number on its appropriate power-of-ten page.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The intervention artifact: course materials consisting of videos, manuals and qu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study materials** (present content): no wiki element named. Work through the course videos and manuals on openlearning.com at about 40 minutes per day over 12 days.
+2. **Take quizzes** (check knowledge): [Practice Testing](../elements/practice-testing.md). Complete the quizzes included in the online course materials.
+3. **Discuss online** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Take part in discussions with other participants and instructors through social networking services.
+
 ## Related Designs
 - 
 

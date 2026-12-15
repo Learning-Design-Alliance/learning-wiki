@@ -40,6 +40,16 @@ A nine-step classroom sequence in which students formulate post-solution problem
 - [Edmodo Extends Problem Posing Outside Class](../claims/edmodo-extends-problem-posing-outside-class.md) [+M]
 - [Online Problem Posing Better Than Conventional](../claims/online-problem-posing-better-than-conventional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Solved problem as starting point** (Anchor): no wiki element named. Begin from a problem that has already been solved, which students will then modify.
+2. **Lottery-drawn problem posing** (Generate): [Question Formulation](../elements/question-formulation.md). Formulate a new problem by modifying the solved one according to a lottery-drawn method.
+3. **Group solving** (Solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Solve the newly posed problem together in small groups.
+4. **Problem exchange** (Exchange): no wiki element named. Switch posed problems with other groups to work on each other's problems.
+5. **Presentation** (Share): no wiki element named. Present the posed problems and solutions to the class.
+6. **Individual Edmodo assignment** (Submit): [Submission](../elements/submission.md). Complete an individual assignment collected on Edmodo outside class.
+7. **Teacher feedback** (Respond): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate teacher feedback on the submitted assignment.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The WISE Trial was a randomized controlled trial conducted at seven US medical s
 ### Claims
 - [Steep Milestone Attrition Medical Education Trial](../claims/steep-milestone-attrition-medical-education-trial.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consent & baseline** (enroll): no wiki element named. Consent to the trial and provide baseline data before the clerkship measures begin.
+2. **Module work** (learn): no wiki element named. Work through the computer-based learning modules during the surgical clerkship.
+3. **Module post-tests** (assess mastery): [Assess performance](../elements/assess-performance.md). Complete post-tests on the modules as study measures.
+4. **Mid-rotation evaluation** (checkpoint): no wiki element named. Complete the mid-rotation evaluation measure partway through the clerkship.
+5. **Final evaluation** (evaluate): no wiki element named. Complete the final evaluation measure at the end of the clerkship.
+
 ## Related Designs
 - 
 

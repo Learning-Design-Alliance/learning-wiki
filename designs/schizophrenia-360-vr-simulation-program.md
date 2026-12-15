@@ -43,6 +43,13 @@ A mental health nursing VR simulation delivering "360-degree videos of five diff
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Device orientation** (prepare): [Provide guidance](../elements/provide-guidance.md). Receive phased instructions on HMD and controller use before entering the simulation.
+2. **Scenario immersion** (immerse): [Video Prompts](../elements/video-prompts.md). Watch a 60-90 second 360-degree video clip depicting one of five schizophrenia symptoms in a patient or day room.
+3. **Decision questions** (decide): [Decision-Making](../elements/decision-making.md). Answer the on-screen decision-making questions that follow each clip.
+4. **Communication quizzes** (assess): [Assess performance](../elements/assess-performance.md). Complete scenario-based quizzes with therapeutic-communication tasks.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ A week-by-week module outline for mathematics pedagogy courses: Week 1 covers pr
 
 - [Pre-service teachers choose strategies, methods, and techniques mainly for fit with objective content and for promoting active student participation](../claims/reasons-for-choosing-strategies-methods-techniques.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Week 1: Pre-lesson planning foundations** (Orient): [Concept Map](../elements/concept-map.md). Learners work through pre-lesson activities including learning points, Bloom's taxonomy, instructional objectives, concept maps, content sequencing, and 5E-model lesson planning.
+2. **Week 2: Major teaching skills** (Build core skills): no wiki element named. Learners study major teaching skills such as assessing previous knowledge, probing questioning, and blackboard use.
+3. **Week 3: Essential classroom skills** (Extend skills): no wiki element named. Learners cover essential skills including explanation, TLM preparation, ICT-tool integration, and classroom/time management.
+4. **Week 4: Foundations and learner differences** (Deepen theory): no wiki element named. Learners study the nature of mathematics, learning theories, methods, and addressing individual differences.
+
 ## Related Designs
 
 - [ICT-Integrated Mathematics Pedagogy module: a four-week online course built on Google Classroom with synchronous Google Meet support](ict-integrated-mathematics-pedagogy-module.md)

@@ -44,6 +44,14 @@ A 2-hour online continuing professional development module on oncogenetics for p
 - [Online Genetics Cpd Sustained Knowledge Retention](../claims/online-genetics-cpd-sustained-knowledge-retention.md) [+M]
 - [High Satisfaction Online Genetics Cpd Module](../claims/high-satisfaction-online-genetics-cpd-module.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multimedia presentations** (present): no wiki element named. View multimedia presentations covering the prioritized oncogenetics competencies.
+2. **Interactive cases** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through interactive cases and receive feedback on their choices.
+3. **Enabling tools** (support): [Provide guidance](../elements/provide-guidance.md). Use enabling tools for referral, family history and online information searches.
+4. **Clinical practice guides** (guide): [Procedural Information](../elements/procedural-information.md). Follow the step-by-step clinical practice guides.
+5. **Revisit sections** (review): [Hypertext Navigation](../elements/hypertext-navigation.md). Freely revisit program sections at their own pace.
+
 ## Related Designs
 
 - [Interactive online learning module on obstructive sleep apnoea for general practitioners](osa-online-learning-module-gp.md)

@@ -42,6 +42,16 @@ The article's literature review identifies a set of design characteristics for s
 - [Suturing Workshop Confidence Increase Pilot](../claims/suturing-workshop-confidence-increase-pilot.md) [+W]
 - [Suturing Workshop Osce Competence Advanced Beginner](../claims/suturing-workshop-osce-competence-advanced-beginner.md) [+W]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): running its suturing workshop through the pattern's Learn–See–Practice–Prove arc: online preparatory lectures/videos and knot-tying practice in Canvas, live expert demonstration streamed to iPads, feedback-rich individual foam-model practice with faculty guidance, and OSCE-verified competency at session's end
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online preparation** (Prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Complete preparatory lectures and videos in Canvas and practice knot-tying before attending in person.
+2. **Live demonstration** (Model): [Demonstration](../elements/demonstration.md). Watch a live expert demonstration of laceration repair streamed to iPads.
+3. **Hands-on practice** (Practice): [Guided Practice](../elements/guided-practice.md). Practice suturing on individual foam models with direct faculty guidance.
+4. **Competency evaluation** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate perineal laceration repair skill in an OSCE at the end of the session.
+
 ## Related Designs
 - 
 

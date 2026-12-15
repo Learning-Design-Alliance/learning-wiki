@@ -42,6 +42,12 @@ An 8-hour extracurricular seminar over two consecutive days, held by the Section
 - [Vaccination Seminar Improved Schedule Knowledge Medical Students](../claims/vaccination-seminar-improved-schedule-knowledge-medical-students.md) [+M]
 - [Seminar Increased Pregnancy And Elderly Vaccination Recommendations](../claims/seminar-increased-pregnancy-and-elderly-vaccination-recommendations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-questionnaire** (baseline assessment): [Assess performance](../elements/assess-performance.md). Complete an anonymous pre-questionnaire in Moodle before the seminar teaching begins.
+2. **Blended seminar** (instruct): no wiki element named. Attend frontal lessons alternating with distance activities over two consecutive days, covering the Italian National Vaccination Plan 2017-2019, vaccine safety, and risk communication.
+3. **Post-lecture questionnaire** (measure learning): [Assess performance](../elements/assess-performance.md). Complete the anonymous post-lecture questionnaire in Moodle after attending the lecture.
+
 ## Related Designs
 - 
 

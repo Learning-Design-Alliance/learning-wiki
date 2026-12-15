@@ -39,6 +39,13 @@ The empirical basis of the study is a one-year action and design-based research 
 ### Claims
 - [Four Ai Practices Eleven Subprocesses Upper Secondary](../claims/four-ai-practices-eleven-subprocesses-upper-secondary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initiating workshop** (introduce): no wiki element named. Introduces teachers to cognitive partnership and epistemic practices before any planning begins.
+2. **Action planning** (plan): no wiki element named. Teachers develop their own exploratory action plans for teaching activities using AI, with no prescribed practices.
+3. **Five-month intervention** (implement): [Act](../elements/act.md). Teachers complete five-month interventions carrying out their planned AI teaching activities.
+4. **Revision workshop** (revise): no wiki element named. Teachers revise their action plans in a second workshop cycle.
+
 ## Related Designs
 - 
 

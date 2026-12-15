@@ -45,6 +45,18 @@ A structured training session qualifying standardized patients to conduct abdomi
 - [Sp Dre Training Positive Experience](../claims/sp-dre-training-positive-experience.md) [+M]
 - [Sp Dre Wish For More Repetitions](../claims/sp-dre-wish-for-more-repetitions.md) [~M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): qualifying standardized patients to teach and assess DRE by sequencing pre-session script study, video and trainer demonstration, feedback-rich practice on a part-task trainer, role-play run-through, and a supervised dress rehearsal before live field-testing with students
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Script pre-study** (prepare): [Assigned Readings](../elements/assigned-readings.md). Studies a detailed script in advance covering the program, their role, and the anatomic and technical fundamentals of the DRE.
+2. **Watch demonstrations** (observe): [Demonstration](../elements/demonstration.md). Watches a video demonstration and then the trainer demonstrate the examination on the SP.
+3. **Part-task trainer practice** (practice): [Part-task practice](../elements/part-task-practice.md). Practices the examination skills on a part-task trainer.
+4. **Role-play run-through** (rehearse): [Role-Playing](../elements/role-playing.md). Runs through the role-play of instructing students and giving feedback from the patient perspective.
+5. **Supervised dress rehearsal** (rehearse supported): [Guided Practice](../elements/guided-practice.md). Performs a full dress rehearsal under supervision before teaching real students.
+6. **Field-testing with students** (apply): [Provide Feedback](../elements/provide-feedback.md). Instructs final-year medical students, evaluates their skills performance, and gives appropriate professional feedback.
+
 ## Related Designs
 - 
 

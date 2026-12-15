@@ -43,6 +43,17 @@ The scientific approach in Indonesian Curriculum 2013 organizes learning into se
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running writing lessons as the observing–asking–reasoning–associating–communicating cycle, with students posing questions, processing ideas in groups, and communicating conclusions while the lecturer facilitates rather than lectures
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe** (Stimulate): [Demonstration](../elements/demonstration.md). Students watch a video to open the cycle and encounter the phenomenon before instruction.
+2. **Ask** (Question): [Question Formulation](../elements/question-formulation.md). Students pose their own questions about what they observed to drive the inquiry.
+3. **Reason** (Challenge): no wiki element named. Cognitive conflict is used to confront students' initial ideas and push reasoning through trying and processing activities.
+4. **Associate** (Construct): no wiki element named. Students process ideas in collaborative groups, creating concepts and associating them into conclusions.
+5. **Communicate** (Share): no wiki element named. Students present and communicate their conclusions, writing scientific papers while the lecturer facilitates.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

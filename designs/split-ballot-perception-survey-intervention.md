@@ -38,6 +38,13 @@ A 5–10 minute online Qualtrics survey, open two weeks in June 2015, that rando
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consent** (enroll): no wiki element named. K-12 teachers give consent before any assignment happens.
+2. **Random assignment** (assign): no wiki element named. The Qualtrics platform randomly assigns teachers to treatment or control.
+3. **Student-survey support scale** (measure): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). All participants answer the 5-item support for student perception surveys scale.
+4. **Mirrored teacher scale** (shift): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Treatment participants additionally answer the mirrored 5-item support for teacher perception surveys scale about evaluating administrators.
+
 ## Related Designs
 - 
 

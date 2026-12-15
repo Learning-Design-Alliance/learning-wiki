@@ -44,6 +44,18 @@ A training-structure account in which residents progress through supervised invo
 - [Case Complexity Allocation Resident Vs Consultant](../claims/case-complexity-allocation-resident-vs-consultant.md) [~M]
 - [Intraoperative Escalation Uncommon Autonomous Cases](../claims/intraoperative-escalation-uncommon-autonomous-cases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skills lab foundation** (build basics): [Simulation](../elements/simulation.md). Train in wet lab, dry lab, didactic teaching and high-fidelity simulation before operative involvement.
+2. **Supervised operating** (practice supported): [Guided Practice](../elements/guided-practice.md). Operate under direct consultant supervision as supervised involvement begins.
+3. **Competency assessment** (verify readiness): [Assess performance](../elements/assess-performance.md). Workplace-based assessments across multiple clinical settings establish each resident's capabilities.
+4. **Tailored case progression** (raise difficulty): no wiki element named. Case selection matched to experience gives progressively harder operative challenges.
+5. **Supervision fades** (reduce support): [Fading](../elements/fading.md). Supervision shifts from direct to indirect as consultants confirm each resident operates safely.
+6. **Independent operating** (perform alone): [Whole-task performance](../elements/whole-task-performance.md). In the final months, residents carry full cases without direct supervision.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

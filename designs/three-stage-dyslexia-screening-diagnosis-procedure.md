@@ -40,6 +40,12 @@ A staged assessment procedure for identifying developmental dyslexia in Chinese 
 ### Claims
 - [Shantou Child Dyslexia Prevalence 5 4 Percent](../claims/shantou-child-dyslexia-prevalence-5-4-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **School-based screening** (screen): [Assess performance](../elements/assess-performance.md). Screens grade 2–5 students with the Combined Raven Test and the Chinese Vocabulary Test and Assessment Scale.
+2. **Psychiatrist interviews** (interview): no wiki element named. Has psychiatrists interview Chinese teachers and parents using the Dyslexia Checklist for Chinese Children.
+3. **DSM-5 diagnosis** (diagnose): no wiki element named. Has child psychiatrists reach a final DSM-5 diagnosis of dyslexia.
+
 ## Related Designs
 - 
 

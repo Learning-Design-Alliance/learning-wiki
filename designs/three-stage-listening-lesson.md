@@ -42,6 +42,12 @@ The article describes a lesson-level structure for listening instruction in whic
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): running the same prepare–shared-input–consolidate arc around a recorded audio text instead of video: pre-listening preparation sets context and purpose, while-listening tasks guide engagement with the recording as common input, and post-listening feedback consolidates the listening content
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-listening** (prepare): no wiki element named. Prepares students for what they will hear by establishing context, creating motivation, and pre-teaching only critical vocabulary.
+2. **While-listening** (engage): [Practice](../elements/practice.md). Students listen and complete tasks as the recording is played a few times with a different task each time.
+3. **Post-listening** (consolidate): [Provide Feedback](../elements/provide-feedback.md). Gives feedback on the listening and lets the teacher analyse difficulties.
+
 ## Related Designs
 
 - [Three-stage metacognitive listening instruction model (planning, listening, post-listening)](three-stage-metacognitive-listening-model.md)

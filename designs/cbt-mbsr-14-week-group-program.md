@@ -46,6 +46,16 @@ The intervention is a "structured 14-week guided self-help program" delivered in
 ## Patterns Used
 - [Stress Inoculation Training](../patterns/stress-inoculation-training.md): structuring the 14-week program as anxiety psychoeducation (sessions 1–3), then guided training of coping skills—cognitive restructuring plus mindfulness practices (sessions 4–7)—then deep application of those techniques in students' real anxiety-provoking situations (sessions 8–11) with homework follow-through
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rapport and anxiety psychoeducation** (prepare): no wiki element named. Builds rapport and delivers anxiety psychoeducation in the opening sessions.
+2. **Cognitive restructuring and mindfulness training** (train skills): [Guided Practice](../elements/guided-practice.md). Guides students through cognitive restructuring of anxiety-provoking events plus mindfulness practices.
+3. **Deep application** (apply): [Practice](../elements/practice.md). Has students apply the techniques deeply in their real anxiety-provoking situations.
+4. **Homework reinforcement** (reinforce): [Drill & Practice](../elements/drill-practice.md). Assigns homework between sessions to reinforce the skills.
+
+## Principles Applied
+- [Mindfulness Activities](../principles/mindfulness-activities.md)
+
 ## Related Designs
 
 - [WhatsApp-delivered REE stress management program: 10 weekly 75-minute virtual sessions with homework and the ABCDE model](ree-whatsapp-program-element.md)

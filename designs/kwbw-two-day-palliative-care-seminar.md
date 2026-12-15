@@ -40,6 +40,13 @@ A "tightly scheduled comprehensive course in palliative medicine" delivered as e
 - [Seminar Rated Helpful By Most Attendees](../claims/seminar-rated-helpful-by-most-attendees.md) [+M]
 - [Palliative Seminar Raises Overall Eolc Competency Self Rating](../claims/palliative-seminar-raises-overall-eolc-competency-self-rating.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Day-one interactive seminars** (teach): [Seminar Format](../elements/seminar-format.md). Cover palliative care in the domestic environment, organisation of patient care and symptom control (pain, dyspnoea).
+2. **Case-based discussions** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through lecturers' and trainees' own cases within the seminars.
+3. **Day-two seminars** (extend): [Seminar Format](../elements/seminar-format.md). Cover adjuvant therapeutic strategies and patient decrees.
+4. **Hidden curriculum** (shape attitudes): no wiki element named. Establish an affirmative attitude towards end-of-life care.
+
 ## Related Designs
 - 
 

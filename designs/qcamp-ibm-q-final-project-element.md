@@ -39,6 +39,15 @@ The camp culminated in a hands-on research exercise using IBM's cloud-based quan
 ### Claims
 - [Qcamp Correlation Spreadsheet Most Challenging](../claims/qcamp-correlation-spreadsheet-most-challenging.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Composer introduction** (introduce tool): no wiki element named. Participants are introduced to the drag-and-drop Quantum Composer, which requires no programming experience.
+2. **Group device assignment** (organize teams): [Team-Based Inquiry](../elements/team-based-inquiry.md). Learners are divided into small groups, each assigned one IBM quantum computer to characterize.
+3. **Performance prediction** (predict): [Prediction](../elements/prediction.md). Groups evaluate CNOT and readout error to predict which computer will perform best.
+4. **Circuit experiments** (experiment): [Experimentation](../elements/experimentation.md). Each group runs five experiments for every single- and multi-qubit circuit on its device.
+5. **Outcome recording** (record data): no wiki element named. Groups record experiment outcomes for statistical analysis.
+6. **Cross-group comparison** (compare results): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Groups compare their measured error rates against other groups' results and IBM's specified errors.
+
 ## Related Designs
 - 
 

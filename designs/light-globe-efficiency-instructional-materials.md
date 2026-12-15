@@ -44,6 +44,15 @@ The experiments used problem-solving booklets in which learners compute each glo
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running a problem-first booklet phase in which uninstructed Year 5 learners generate their own (partially incorrect) efficiency solutions from prior knowledge before interactive explicit instruction follows to consolidate them
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-solving booklet** (generate solutions): [Problem Solving](../elements/problem-solving.md). Uninstructed Year 5 learners work out each globe's efficiency from prior knowledge and decide which globe is most 'energy saving', producing their own partially incorrect solutions before teaching.
+2. **Interactive explicit instruction** (consolidate): no wiki element named. PowerPoint slides teach the correct efficiency method and confront the common wrong answer of choosing the globe giving out most light energy.
+
+## Principles Applied
+- [Productive Failure](../principles/productive-failure.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

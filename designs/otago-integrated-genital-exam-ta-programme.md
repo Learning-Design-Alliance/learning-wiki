@@ -45,6 +45,14 @@ A collaborative programme developed by two university departments and a sexual h
 - [Genital Exam Programme Improved Self Assessed Skill Confidence Comfort](../claims/genital-exam-programme-improved-self-assessed-skill-confidence-comfort.md) [+M]
 - [Students' self-rated skill, confidence and comfort for male genital examination were particularly low before the programme and rose more than for female examination, reaching similar levels afterwards, in a single-group pre-post survey](../claims/male-exam-ratings-lowest-pre-improved-more.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Review preparatory online materials and video recordings before attending the practical session.
+2. **Introductory session** (orient): no wiki element named. Attend an introductory session before the practical part of the programme.
+3. **Practice on models** (rehearse): [Practice](../elements/practice.md). Practise genital examination techniques on models during the practical session.
+4. **Examination with teaching associate** (perform): [Role-Playing](../elements/role-playing.md). Undertake a female and a male genital examination with a trained teaching associate acting as a real patient.
+5. **Feedback from tutor and TA** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive constructive feedback from the clinical tutor together with patient feedback from the teaching associate.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ Hypergamification is the authors' proposed concept in which a complete game envi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **LMS content generation** (generates environment): [Learning Management Systems](../elements/learning-management-systems.md). The LMS's learning materials and course structure are used to generate a complete game environment.
+2. **In-game experience** (immerses learner): no wiki element named. Learners experience a virtual in-game environment built from their course's materials and structure.
+3. **Gameplay write-back** (translates back): [Learning Management Systems](../elements/learning-management-systems.md). Gameplay data is sent back to the LMS so it translates into course activities.
+
 ## Related Designs
 
 - [Demo game rendering Blackboard course elements as 3D school environments](unity-blackboard-demo-game-school-environment.md)

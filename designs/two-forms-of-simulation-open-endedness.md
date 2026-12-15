@@ -39,6 +39,13 @@ The article distinguishes two ways a training simulation can be open-ended. The 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the simulation** (situate): [Simulation](../elements/simulation.md). Practice psychomotor manufacturing skills inside a training simulation of machine-shop tasks.
+2. **Take a pathway** (choose): [Learner Choice](../elements/learner-choice.md). Take one of the different pathways through the same tasks, since multiple task orders legitimately complete the same goal.
+3. **Perform the tasks** (practice): no wiki element named. Execute each task the same way, such as installing an edge finder before mounting the chuck or deburring a block.
+4. **Rerun via another order** (vary): no wiki element named. Complete the same goal again through a different valid task order to build flexible execution.
+
 ## Related Designs
 - 
 

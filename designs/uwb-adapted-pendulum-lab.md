@@ -40,6 +40,16 @@ The UWB pendulum lab is a three-session activity, instructed by professors with 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team agreements** (norm-setting): no wiki element named. Generate and revisit team agreements that govern how the team works together.
+2. **Pendulum measurement** (experimenting): [Experimentation](../elements/experimentation.md). Measure a single class pendulum released from 10° and 20° without being told how.
+3. **Shared histograms** (data-pooling): [Data Analysis](../elements/data-analysis.md). Build histograms from the class's shared measurements.
+4. **Uncertainty methods** (designing): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Brainstorm and then implement their own methods for reducing uncertainty.
+5. **t' statistic** (analyzing): [Data Analysis](../elements/data-analysis.md). Apply the t' statistic to the measurements they collected.
+6. **Inter-group discussion** (discussing): [Peer Discussion](../elements/peer-discussion.md). Discuss results and conclusions sparked by the shared data table and communal artifacts.
+7. **Model after submission** (instruction): no wiki element named. Turn in lab notes before the simple harmonic model is introduced.
+
 ## Related Designs
 - 
 

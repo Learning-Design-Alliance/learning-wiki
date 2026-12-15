@@ -40,6 +40,13 @@ In the constructivist-based section, each of three group projects spanned three 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form group and plan** (organize): [Group Work](../elements/group-work.md). Contact their group members and submit a plan in week one.
+2. **Solve the problem** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work as a group to solve and submit the assigned problem in week two.
+3. **Present findings** (present): no wiki element named. Present their project findings electronically in week three.
+4. **Discuss peers' work** (review): no wiki element named. Discuss the work that other groups presented.
+
 ## Related Designs
 
 - [PBL course structure with weekly problem situations, small-group problem-solving plans, and end-of-week solution presentations](pbl-weekly-problem-cycle-small-groups.md)

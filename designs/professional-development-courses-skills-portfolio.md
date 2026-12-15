@@ -41,6 +41,15 @@ Three one-credit courses on personal and professional development were created t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Social-skills course** (develop): no wiki element named. Builds social skills such as communication, kindness, organization and teamwork, plus the place of quantum science in society.
+2. **Internship-readiness course** (prepare): no wiki element named. Covers internship environments and employer-expected skills such as autonomy and ethical responsibility.
+3. **Opportunities course** (orient): no wiki element named. Takes a two-credit Opportunities in Quantum Science and Technology course placed before the internship.
+4. **Eight-month internship** (apply): no wiki element named. Spends eight months in an internship environment using employer-expected skills like autonomy and ethical responsibility.
+5. **Future-pathways course** (plan): [Decision-Making](../elements/decision-making.md). Thinks about future choices, develops creativity and takes their place in the quantum ecosystem.
+6. **Cumulative skills portfolio** (document): [Portfolio](../elements/portfolio.md). Builds, through reflection work spread over three years, a skills portfolio analyzing competencies for self-knowledge and job-market preparation.
+
 ## Related Designs
 - Udes Qis Undergraduate Program
 

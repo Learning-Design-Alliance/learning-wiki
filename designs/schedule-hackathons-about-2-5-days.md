@@ -42,6 +42,12 @@ The authors found that "~2.5 days was optimal to achieve our goals within logist
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Kickoff** (orient): no wiki element named. Defines expectations and goals that serve as a North Star for decision making during the hackathon.
+2. **Hackathon build** (produce): [Act](../elements/act.md). Participants do groundwork and build up to final projects within the roughly 2.5-day window.
+3. **Timed close** (close): no wiki element named. Ends the event by the second full day, before creativity and stamina decline bring diminishing returns.
+
 ## Related Designs
 - 
 

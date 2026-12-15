@@ -43,6 +43,14 @@ CirGI is a unified biology learning model the article describes as "a diffusion 
 ### Claims
 - [Cirgi Raises Metacognitive Skills Versus Conventional](../claims/cirgi-raises-metacognitive-skills-versus-conventional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Heterogeneous grouping** (form teams): no wiki element named. Forms mixed-ability, mixed-gender groups of 3–4 students who work together through the syntax.
+2. **Read and discuss concepts** (build foundations): [Assigned Readings](../elements/assigned-readings.md). Groups read the main concepts of the topic and discuss them together.
+3. **Guided investigation** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). The lecturer facilitates while groups investigate the problem and review the literature.
+4. **Report and present** (share findings): no wiki element named. Groups report their investigation results and present them to the class.
+5. **Conclude and reflect** (consolidate): no wiki element named. Students write conclusions and reflect on their learning, recorded on the worksheet.
+
 ## Related Designs
 - Cirgi Alternative Model Metacognitive Strengthening
 

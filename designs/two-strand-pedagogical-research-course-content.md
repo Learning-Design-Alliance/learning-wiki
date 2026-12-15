@@ -39,6 +39,13 @@ The course content was organised into a Pedagogical strand of four themed weeks 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Themed pedagogical weeks** (Teach reasoning themes): no wiki element named. Work through four themed weeks of mathematics pedagogy content.
+2. **Research summaries and references** (Introduce research findings): [Assigned Readings](../elements/assigned-readings.md). Read deliberately concise research summaries and consult the included references for deeper investigation.
+3. **Online community sharing** (Discuss and collaborate): [Peer Discussion](../elements/peer-discussion.md). Share thoughts with fellow mentors in the OCoMM online space for each activity.
+4. **Apply to practice** (Transfer to mentoring): no wiki element named. Apply research-informed ideas to their own teaching and mentoring practice.
+
 ## Related Designs
 
 - [Five-week modular online course structure following the Architecture of Engagement framework](architecture-of-engagement-modular-mentor-course.md)

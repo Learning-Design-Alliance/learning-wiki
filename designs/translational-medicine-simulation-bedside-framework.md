@@ -45,6 +45,11 @@ The article applies translational medicine (TM), an interdisciplinary "bench to 
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](../claims/integrated-simulation-clinical-practice-no-score-difference.md) [-W]
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation scenario** (safe rehearsal): [Simulation](../elements/simulation.md). Rehearse clinical skills in simulation scenarios at the simulation center, taking the invasive or rejected examinations on simulators.
+2. **Bedside practice** (real-patient application): no wiki element named. Alternate to the bedside to practice less harmful examinations on real patients at the teaching hospital.
+
 ## Related Designs
 - 
 

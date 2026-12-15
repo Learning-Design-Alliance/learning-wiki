@@ -42,6 +42,12 @@ The course is structured into a basic block (setting up and visualizing the simu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic block** (set up): [Simulation](../elements/simulation.md). Students set up and visualize the simulation, completing the basic course.
+2. **Perihelion refinement** (extend): [Data Analysis](../elements/data-analysis.md). More advanced students quantitatively extract the perihelion motion from the simulation.
+3. **Uncertainty refinement** (analyze): [Data Analysis](../elements/data-analysis.md). The most advanced students study the errors and uncertainties of the numerical simulations.
+
 ## Related Designs
 - 
 

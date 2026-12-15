@@ -130,6 +130,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Model of Educational Reconstruction as the framework linking teacher PD to curriculum development](../designs/mer-framework-einstein-first-teacher-pd.md)
 - [Numerical cognition teacher professional development model integrating research and practice](../designs/numerical-cognition-pd-model-hawes-2021.md)
 - [Teaching and Learning Physics course (cross-listed physics/teacher-education course with community fieldwork)](../designs/teaching-and-learning-physics-course.md)
+- [Applied experiential workshop design combining didactic content, skills practice, feedback, coaching, peer collaboration and authentic field experience](../designs/applied-experiential-gp-health-education-workshop-design.md)
+- [Five-component professional learning session structure](../designs/five-component-pd-session-structure.md)
+- [Physics 180: a ten-week course blending physics content, theories of teaching and learning, and practical teaching experience](../designs/physics180-teaching-and-learning-course.md)
 
 ## Key Sources
 - Baier, F., Maurer, C., Dignath, C., & Kunter, M. (2021). Fostering pre-service teachers' theoretical knowledge application: studying with and without text-based cases. Instructional Science. https://doi.org/10.1007/s11251-021-09560-7

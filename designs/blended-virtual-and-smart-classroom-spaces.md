@@ -44,6 +44,13 @@ The blended course design integrated two kinds of learning spaces: a virtual lea
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning theoretical knowledge to online self-learning in the virtual learning space and hands-on practice such as video shooting and software use to the offline smart classroom
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online theory self-study** (learn theory): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Studies theoretical knowledge autonomously from online digital resources and micro-class videos in the virtual learning space.
+2. **Offline hands-on practice** (practice skills): [In-Class Activities](../elements/in-class-activities.md). Practices practical operations such as video shooting and software use in the smart classroom in seminar groups of 5–6.
+3. **Homework tasks** (apply knowledge): [Application](../elements/application.md). Completes homework tasks designed under Outcomes-based Education.
+4. **Mutual peer evaluation** (evaluate peers): [Peer Review](../elements/peer-review.md). Gives and receives mutual peer evaluation of the homework.
+
 ## Related Designs
 - 
 

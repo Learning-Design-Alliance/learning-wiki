@@ -40,6 +40,14 @@ A commercial online SAT preparation course from a well-known test prep company, 
 - [Public Signup Reduces Nonhonors Signup 11 Points](../claims/public-signup-reduces-nonhonors-signup-11-points.md) [+M]
 - [Honors Classes Signup Unaffected By Privacy](../claims/honors-classes-signup-unaffected-by-privacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practice exams** (practice): [Practice Testing](../elements/practice-testing.md). Learners take SAT practice exams.
+2. **Video and content library** (instruct): no wiki element named. Learners work through a library of prerecorded videos and instructional content.
+3. **Live online class sessions** (discuss): [Class Discussion](../elements/class-discussion.md). Learners attend live online class sessions.
+4. **Performance analysis** (assess): [Assess performance](../elements/assess-performance.md). The course analyzes each learner's individual performance.
+5. **Test-taking strategy** (coach): [Provide guidance](../elements/provide-guidance.md). Learners are taught test-taking strategy.
+
 ## Related Designs
 - 
 

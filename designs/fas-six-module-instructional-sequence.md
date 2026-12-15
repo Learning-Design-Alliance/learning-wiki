@@ -40,6 +40,17 @@ Each of the six AI modules follows a common instructional sequence: definitions 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Values definitions** (Introduce values): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners study definitions of academic integrity values linked through interconnection scenarios.
+2. **Student-life scenarios** (Contextualize): no wiki element named. Learners engage with scenarios depicting diverse student life.
+3. **Multimodal tasks** (Practice): [Practice](../elements/practice.md). Learners complete multimodal tasks such as drag and drop, ordering of responses, videos and games.
+4. **Module quizzes** (Check learning): [Quizzes](../elements/quizzes.md). Learners take module quizzes to reinforce learning and check their progress.
+5. **Final integration test** (Certify): [Summative Assessment](../elements/summative-assessment.md). Learners complete a final integration test that awards badges and an e-certificate.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [Blended off-the-job and on-the-job module structure for supervisor training](off-job-on-job-module-blend.md)

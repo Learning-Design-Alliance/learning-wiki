@@ -44,6 +44,13 @@ The article identifies four curriculum-level design characteristics that togethe
 - [Live Real World Datasets Real World Authenticity](../claims/live-real-world-datasets-real-world-authenticity.md) [+M]
 - [Final Project Felt Like Data Scientist](../claims/final-project-felt-like-data-scientist.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interest-aligned exploration** (orients): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Pursue data exploration activities and projects that resonate with their diverse interests.
+2. **Live-data activities** (grounds): no wiki element named. Carry out activities grounded in live real-time datasets.
+3. **Core data science practices** (builds skill): no wiki element named. Move through lessons structured around core data science practices with tools supporting the full data science workflow.
+4. **Culminating project** (assesses): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete an authentic culminating project judged with a rubric aligned to core data science practices.
+
 ## Related Designs
 - 
 

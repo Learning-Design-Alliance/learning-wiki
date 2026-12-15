@@ -38,6 +38,12 @@ Integrative language teaching techniques are an approach in which the four langu
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated skills work** (preparation): no wiki element named. Learners work through listening, reading and writing activities whose material feeds into the speaking task.
+2. **Speaking task** (performance): [Whole-task performance](../elements/whole-task-performance.md). Learners carry out the speaking task, drawing on material that proceeded from the other skills.
+3. **Integrated assessment** (assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners' speaking is assessed in interrelation with the other skills rather than in isolation.
+
 ## Related Designs
 - 
 

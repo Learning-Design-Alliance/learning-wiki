@@ -48,6 +48,12 @@ EOP is a state-sponsored access-and-support program at Stony Brook serving nearl
 - [Summer bridge: orientation, advising, college-success skills and coursework](summer-bridge-four-component-design.md): the five-week summer boot camp
 - [Evidence-based college completion practices](../strategies/evidence-based-college-completion-practices.md): counselling and academic advising at least three times a semester, with an academic success contract
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Summer boot camp** (prepare): no wiki element named. Puts incoming students through a five-week summer bridge of orientation, advising, college-success skills and coursework before the first semester.
+2. **Semester advising** (guide): [Provide guidance](../elements/provide-guidance.md). Provides personal counseling and academic advising at least three times a semester under an academic success contract.
+3. **Study skills workshop** (build skills): no wiki element named. Requires every student to attend a mandatory workshop that builds study skills.
+
 ## Related Designs
 - [VCU University College first-year model](vcu-university-college-first-year-model.md) — another completion case from the same Education Trust series
 - [Intrusive, data-driven advising at USC](../strategies/intrusive-data-driven-advising-usc.md) — a further case from the series

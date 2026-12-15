@@ -41,6 +41,13 @@ Within each laboratory work, creative tasks for mini investigations were develop
 ### Claims
 - Mini Investigations Improve Experimental Research Competencies [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Leveled task** (orient): no wiki element named. Receive an individual creative mini-investigation task at one of three difficulty levels, from problem-only to maximally simplified with tips.
+2. **Assistance card** (support): [Provide guidance](../elements/provide-guidance.md). Consult a pre-arranged question, scheme, pattern or formula that narrows potentialities without giving a direct answer.
+3. **Mini investigation** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate the open-ended creative task and generate a solution within the laboratory work.
+4. **Independent work under control** (independent practice): [Independent Study](../elements/independent-study.md). Carry out the task independently while the work remains under control.
+
 ## Related Designs
 - 
 

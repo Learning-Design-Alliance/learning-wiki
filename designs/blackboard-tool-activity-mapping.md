@@ -42,6 +42,14 @@ The article enumerates a set of Blackboard tools and maps each to the student le
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to the course** (orientation): no wiki element named. Use the Syllabus and Course Content tools that support the module's e-Learning activities.
+2. **Plan deadlines** (planning): no wiki element named. Track assessment deadlines with the Calendar planning tool.
+3. **Module self-test** (practice): no wiki element named. Answer module-level practice questions that test the module's knowledge and learning objectives with immediate feedback.
+4. **Formal quiz** (assessment): [Assess performance](../elements/assess-performance.md). Sit scheduled multiple-choice quizzes that are automatically marked as formal module assessment.
+5. **Submit coursework** (submission): [Submission](../elements/submission.md). Hand in assignments and the final project electronically through the Drop Box.
+
 ## Related Designs
 
 - [Mapping an online tutoring environment onto Bandura's four requirements](esylvan-mapping-to-bandura-requirements.md)

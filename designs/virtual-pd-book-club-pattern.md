@@ -46,6 +46,14 @@ A two-hour virtual session in which learners each read one of five books selecte
 - [Book Club Five Qualitative Themes](../claims/book-club-five-qualitative-themes.md) [+W]
 - [Book Club Survey Pd Importance Reflection](../claims/book-club-survey-pd-importance-reflection.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Book selection** (choose): [Consensus Discussion](../elements/consensus-discussion.md). Select one of five books by group consensus from a suggested list.
+2. **Read chosen book** (prepare): [Assigned Readings](../elements/assigned-readings.md). Each learner reads one of the five selected books.
+3. **Small-group breakout** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Discuss the books in small-group breakouts using open-ended questions written to the session goals.
+4. **Large-group report-out** (share): no wiki element named. Report out from breakouts to the large group so the group learns from each book's discussion.
+5. **Summary and reflection** (consolidate): no wiki element named. Close the session with summary and reflection.
+
 ## Related Designs
 - 
 

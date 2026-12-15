@@ -44,6 +44,16 @@ The study's program design builds on the CCS education framework and aligns its 
 ## Patterns Used
 - [Participatory Action Research](../patterns/participatory-action-research.md): running the project's full youth-led research cycle — building bird-identification expertise, defining research questions in the Ornithology Club, collecting and interpreting observation data, and taking action (Bird Sanctuary decisions, eBird submission, presentations) with adults supporting rather than directing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build bird-ID expertise** (prepare): [Provide guidance](../elements/provide-guidance.md). Develop science expertise through bird-identification lessons.
+2. **Define research questions** (pose questions): [Question Formulation](../elements/question-formulation.md). Define their own research questions in the after-school Ornithology Club.
+3. **Design observation protocol** (plan methods): [Research](../elements/research.md). Design an observation protocol, choosing their own tools for the study.
+4. **Interpret and evaluate data** (analyze): [Data Analysis](../elements/data-analysis.md). Interpret and evaluate the observation data they have collected.
+5. **Decide and act** (decide): [Decision-Making](../elements/decision-making.md). Make decisions and take action, using a school-garden grant to create a Bird Sanctuary.
+6. **Submit and present** (share): [Act](../elements/act.md). Submit their data to eBird and present findings to audiences.
+7. **Evaluate and reassess** (reflect): no wiki element named. Evaluate outcomes and reassess their goals.
+
 ## Related Designs
 - [Data lifecycle framework for community and citizen science](data-lifecycle-framework-ccs.md) — the framework this project's phases follow
 

@@ -39,6 +39,18 @@ A project-level design pattern in which students work through six phases: (1) su
 ### Claims
 - [Categorization Requires Reading Claims](../claims/categorization-requires-reading-claims.md) [+M]
 
+## Patterns Used
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): structuring the project as an arc over an authentic socio-scientific controversy: students first build grounding by researching the issue online, then use their actor maps to explain and discuss it, participate in a debate on the controversy, and close with a reflective seminar on their reasoning
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Surf and scrape** (gather data): [Research](../elements/research.md). Students surf and scrape the internet on a controversial issue while Navicrawler logs visited URLs.
+2. **Select and import** (prepare data): no wiki element named. Students select the scraped data and import it into Gephi.
+3. **Actor mapping** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Students re-present the data as a map of actors.
+4. **Share maps** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students share and discuss their maps with peers.
+5. **Actor debate** (debate): [Role-Playing](../elements/role-playing.md). Students participate in a debate enacting an identified actor.
+6. **Reflective seminar** (reflect): [Class Discussion](../elements/class-discussion.md). Students close the project in a reflective seminar.
+
 ## Related Designs
 
 - [Five-phase online collaborative learning experience with projects and case studies](five-phase-cscl-course-experience.md)

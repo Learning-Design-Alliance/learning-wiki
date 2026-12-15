@@ -42,6 +42,16 @@ The article's simulation sessions followed a fixed structure: "The simulation se
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each simulation session as a fixed three-phase arc — a 5-minute briefing on the scenario, a 10-minute enacted VAP-prevention case, and an extended 30-minute video-based GAS debrief — for undergraduate nursing students
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (prepare): [Problem Scenario](../elements/problem-scenario.md). Briefs students on the VAP-prevention scenario for five minutes before they enact it.
+2. **Simulation** (enact): [Simulation](../elements/simulation.md). Students enact a ten-minute VAP-prevention case in care of mechanically ventilated patients.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Immediately after the simulation, students view performance videos and analyse them with the Gather/Analyse/Summarise technique.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Video Replay Analysis](../principles/video-replay-analysis.md)
+
 ## Related Designs
 
 - [Standardized simulation session structure of pre-briefing, brief simulation, and structured debriefing using the 4Es technique](prebriefing-brief-simulation-debriefing-4es-structure.md)

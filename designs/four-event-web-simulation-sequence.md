@@ -40,6 +40,13 @@ The simulation's content delivery sequence organizes learning into four key even
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivate** (engage): no wiki element named. Arouses motivation through an animation video narrative of a preventable cardiopulmonary arrest.
+2. **Acquire knowledge** (instruct): no wiki element named. Presents the learning content through animation, onscreen text, illustrations, audio lung sounds, and the ABCDE and ISBAR mnemonics.
+3. **Practice with feedback** (practice): [Practice](../elements/practice.md). Has learners work through virtual patient scenarios with immediate feedback.
+4. **Formative assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Scores scenario performance using a validated evaluation tool plus multiple-choice questions.
+
 ## Related Designs
 - 
 

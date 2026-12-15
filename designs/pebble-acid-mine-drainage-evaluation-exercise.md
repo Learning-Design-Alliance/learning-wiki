@@ -41,6 +41,13 @@ A course exercise in which students "conducted calculations to determine the aci
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real-data problem setup** (present): no wiki element named. Introduce a real-world Pebble mine exercise built on the environmental baseline dataset released by Anglo American PLC.
+2. **Geochemical calculations** (analyze): [Data Analysis](../elements/data-analysis.md). Conduct calculations on the drill-hole data to determine the acid-generating and acid-neutralizing potential of the host rocks.
+3. **Risk evaluation** (decide): [Decision-Making](../elements/decision-making.md). Judge the acid mine drainage risk from the calculated results, knowing student conclusions vary with the sample subset chosen.
+4. **Broadening the assessment** (extend): no wiki element named. Propose additional geological, environmental, and social factors that should be considered alongside the geochemical results.
+
 ## Related Designs
 - 
 

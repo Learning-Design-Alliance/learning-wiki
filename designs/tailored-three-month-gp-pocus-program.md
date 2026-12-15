@@ -52,6 +52,13 @@ A longitudinal educational program for office-based general practitioners consis
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences the GP's POCUS learning from pre-seminar webinars and guided self-study (Learn), through expert-led hands-on training on healthy individuals (See/Practice), OSAUS-based assessment against a standard (Prove), to mentor-supervised use of ultrasound in daily clinical practice with follow-up (Do/Maintain)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-seminar learning** (build foundations): [Independent Study](../elements/independent-study.md). Complete pre-seminar webinars and guided self-study on the online learning platform before the seminars.
+2. **Hands-on seminars** (practice skills): [Guided Practice](../elements/guided-practice.md). Attend expert-led hands-on training, released stepwise from image production through scanning healthy individuals to recognizing pathology.
+3. **OSAUS assessment** (prove competence): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate scanning competence across the 10 POCUS applications in an assessment against a standard.
+4. **Supervised implementation** (implement): [Provide guidance](../elements/provide-guidance.md). Implement ultrasound in everyday clinical practice with mentor tutoring and remote supervision through follow-up.
+
 ## Related Designs
 
 - [Tailored three-component FLUS training program for general practitioners (theoretical self-study with validated MCQ test, one-day hands-on course with LUS-OSAUS assessment, and supervised real-life scans)](gp-flus-three-component-training-program.md)

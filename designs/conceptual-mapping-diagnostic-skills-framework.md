@@ -42,6 +42,12 @@ Drawing on Novak's conceptual mapping (based on Ausubel, Piaget, and Vygotsky) a
 - [Concept Map Feedback Type No Effect Diagnostic Accuracy](../claims/concept-map-feedback-type-no-effect-diagnostic-accuracy.md) [~M]
 - [Top Performers High Map Accuracy](../claims/top-performers-high-map-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ill-defined problem diagnosis** (engage): [Problem Solving](../elements/problem-solving.md). Practices diagnosing an ill-defined technical problem as a novice troubleshooter.
+2. **Map the diagnostic reasoning** (externalize): [Concept Mapping](../elements/concept-mapping.md). Constructs a node-and-link concept map of their intentions while carrying out the diagnosis.
+3. **Compare against expert maps** (assess): no wiki element named. Has the map's accuracy judged relative to expert process maps, with feedback on the map.
+
 ## Related Designs
 - 
 

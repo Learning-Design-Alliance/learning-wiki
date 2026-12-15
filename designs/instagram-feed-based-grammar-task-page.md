@@ -39,6 +39,13 @@ A researcher-designed Instagram social page used as the experimental treatment o
 ### Claims
 - [Instagram Feed Based Tasks Improve Efl Grammar](../claims/instagram-feed-based-tasks-improve-efl-grammar.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic posts** (present): no wiki element named. Learners follow the sequenced feed posts that introduce each grammar topic with images, audio, and films.
+2. **Grammar tasks** (practice): [Practice](../elements/practice.md). Learners work step by step through the various posted tasks that teach and practice the syllabus grammar.
+3. **Feed interaction** (interact): no wiki element named. Teachers and learners send images, audios, and videos and ask and answer questions on the feed.
+4. **Receive feedback** (feedback): [Feedback](../elements/feedback.md). Learners receive feedback on their questions and contributions.
+
 ## Related Designs
 - 
 

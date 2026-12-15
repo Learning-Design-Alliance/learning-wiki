@@ -41,6 +41,16 @@ The article identifies a debriefing model it calls "a model of facilitating rela
 ### Claims
 - [Probe Training Brachial Plexus Injury Decrease](../claims/probe-training-brachial-plexus-injury-decrease.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recapitulate actions** (elicit narrative): [Debrief](../elements/debrief.md). Each team member is invited in sequence to describe actions and interactions, building a collective narrative anchored in the instructor's observation notes.
+2. **Acknowledge performance** (build confidence): no wiki element named. The instructor acknowledges what each member did well, building confidence.
+3. **State insights** (transfer to practice): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Members spontaneously state insights for everyday practice, with reflection repeatedly related to clinical practice at the delivery unit.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

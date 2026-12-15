@@ -43,6 +43,14 @@ A hands-on computational classroom experiment in which undergraduates use elemen
 - Rindler Proper Acceleration Invariant Across Inertial Observers [+M]
 - Rindler Time Dilation Factor Equals Lorentz Factor [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on computational experiment** (explore): [Experimentation](../elements/experimentation.md). Use elementary algebra and simple excel and python code to explore the worldline of a Rindler observer.
+2. **Plot spacetime diagrams** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Plot spacetime diagrams of the Rindler observer's worldline.
+3. **Apply Lorentz transformations** (transform): no wiki element named. Apply Lorentz transformations to the Rindler observer's coordinates.
+4. **Numerical differentiation** (differentiate): [Data Analysis](../elements/data-analysis.md). Numerically differentiate positions to obtain velocity and acceleration.
+5. **Graph time dilation** (graph): [Creating Visual Representations](../elements/creating-visual-representations.md). Graph proper time and time dilation for the Rindler observer.
+
 ## Related Designs
 - 
 

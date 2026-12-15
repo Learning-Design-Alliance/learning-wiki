@@ -44,6 +44,18 @@ The course followed a structured weekly sequence: introduction to academic and p
 - [Participants experienced instructional design and materials as supporting engagement with outlining, drafting, editing, and revising persuasive essays](../claims/experienced-materials-support-essay-engagement.md) [+W]
 - [Participants reported movement from fragmented prior understanding toward more organized understanding of essay writing processes](../claims/fragmented-to-organized-understanding-shift.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual orientation** (expose): no wiki element named. Work individually through Arwa platform materials introducing academic and persuasive essay components.
+2. **Live sessions** (clarify): [Provide guidance](../elements/provide-guidance.md). Attend synchronous sessions where instructors clarify ideas and mentor learners.
+3. **Component practice** (practice): [Guided Practice](../elements/guided-practice.md). Build essay pieces week by week, from thesis statements and outlines to body paragraphs and conclusions.
+4. **Collaborative drafting** (co-draft): [Peer Interaction](../elements/peer-interaction.md). Write persuasive essays together in monitored Google Docs.
+5. **Peer feedback** (review peers): [Peer Review](../elements/peer-review.md). Respond to classmates' drafts through structured, rubric-guided peer review.
+6. **Revision** (revise): [Revision](../elements/revision.md). Improve their essays as the final stage of the writing progression.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 
 - [Academic Writing Guide and staged writing worksheets for peer review training](academic-writing-guide-peer-review-element.md)

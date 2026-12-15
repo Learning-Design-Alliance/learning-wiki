@@ -43,6 +43,16 @@ A Portuguese-language asynchronous web course on breast imaging for radiographer
 - [Elearning Breast Imaging Knowledge Gain](../claims/elearning-breast-imaging-knowledge-gain.md) [+M]
 - [High Satisfaction Elearning Course](../claims/high-satisfaction-elearning-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through module content** (Deliver content): no wiki element named. Study the four modules' text, images, videos, and Prezi presentations at their own pace, supported by a glossary and progress status bar.
+2. **Module self-assessment** (Check understanding): [Quizzes](../elements/quizzes.md). Complete a six-question multiple-choice test after finishing each module.
+3. **Check answers** (Give feedback): [Immediate Feedback](../elements/immediate-feedback.md). See the correct answers right away to reinforce or correct learning.
+4. **Final emailed assessment** (Measure completion): [Summative Assessment](../elements/summative-assessment.md). Complete the final emailed assessment within its five-day window to demonstrate course completion.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

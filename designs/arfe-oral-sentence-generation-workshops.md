@@ -39,6 +39,13 @@ A classroom-level oral language intervention of nine 90-min workshops delivered 
 ### Claims
 - [Oral Sentence Generation Training Improves Writing](../claims/oral-sentence-generation-training-improves-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simple sentence games** (construct): [In-Class Activities](../elements/in-class-activities.md). Teams play linguistic games reconstructing, expanding, and combining simple sentences.
+2. **Complex sentence work** (extend): [In-Class Activities](../elements/in-class-activities.md). Teams progress to building complex sentences with connectives and anaphors.
+3. **Discourse-level tasks** (compose): no wiki element named. Teams take on discourse-level narrative and argumentative tasks.
+4. **Team feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Teams receive informative and corrective feedback on their oral sentence work.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,12 @@ The experimental group completed a curated set of free online games and one mark
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play role-playing games** (Practice behaviors): [Role-Playing](../elements/role-playing.md). Play curated role-playing games that reward desired financial behaviors such as budgeted spending and regular saving.
+2. **Play trading simulation** (Explore topics): [Simulation](../elements/simulation.md). Work through the Wall Street Survivor trading simulation covering money management, credit, financial services, and investing.
+3. **Submit assignments** (Assess learning): no wiki element named. Submit assignments by finishing games online or handing in written learning reports.
+
 ## Related Designs
 - 
 

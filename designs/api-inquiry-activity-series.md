@@ -44,6 +44,14 @@ The book's structural design is a two-part pairing: Part I presents conceptual c
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read content chapter** (build background): [Assigned Readings](../elements/assigned-readings.md). Reads the Part I chapter that serves as the conceptual background for the topic.
+2. **API inquiry activity** (investigate): [Inquiry](../elements/inquiry.md). Investigates the chapter topic through the matching Aprendizaje por Indagación activity.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - Cosmoamautas Astronomy Teachers Guide
 

@@ -42,6 +42,12 @@ The article concludes that, despite its limitations, the hybrid sim-lab teaching
 - [High Acceptance Hybrid Sim Lab Course](../claims/high-acceptance-hybrid-sim-lab-course.md) [+M]
 - [Satisfaction Content Correlates Skill Improvement](../claims/satisfaction-content-correlates-skill-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online demonstration** (model): [Demonstration](../elements/demonstration.md). Students watch online demonstrations of the practical dental skills.
+2. **Remote guidance** (guide): [Provide guidance](../elements/provide-guidance.md). Teachers communicate with students and remotely guide them as they learn the skills.
+3. **Sim-lab practice** (practice): [Practice](../elements/practice.md). Students practice practical dental skills such as ultrasonic supragingival scaling in the hybrid sim-lab.
+
 ## Related Designs
 - 
 

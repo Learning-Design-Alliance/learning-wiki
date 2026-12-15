@@ -40,6 +40,16 @@ The article presents mathematical modeling as a flexible, nonlinear, iterative p
 ### Claims
 - [Midterm Modeling Process Criteria Mastery](../claims/midterm-modeling-process-criteria-mastery.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set the objective** (anchor): [Objective](../elements/objective.md). Begin each model with a clear objective or purpose for the target audience.
+2. **Translate the scenario** (formalize): [Problem Scenario](../elements/problem-scenario.md). Translate biological scenarios into equations.
+3. **Define variables and assumptions** (specify): no wiki element named. Define the model's variables and parameters and make its assumptions explicit.
+4. **Test sensitivity** (probe): [Experimentation](../elements/experimentation.md). Test the model's sensitivity to changes in variable and parameter inputs through multiple scenarios.
+5. **Verify the prototype** (check): no wiki element named. Verify each prototype against the model's objectives.
+6. **Keep it transparent** (communicate): no wiki element named. Keep the whole process transparent for modelers and audience alike.
+7. **Assess the process** (assess): no wiki element named. Assess learners' mastery of the taught modeling sequence.
+
 ## Related Designs
 - 
 

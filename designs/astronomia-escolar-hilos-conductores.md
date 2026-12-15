@@ -42,6 +42,11 @@ El artículo propone un marco de análisis curricular según el cual el programa
 ## Patterns Used
 - [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): framing the Uruguayan primary Astronomy program as braiding traditionally separate disciplinary traditions (descriptive-mathematical astronomy, its interface with physics and other sciences, procedural skills, history/NOS of science) into 'hilos conductores'—shared organizing threads that start in a given grade and are revisited spirally, expanding and deepening across all grades
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Thread start** (introduce): [Spiral Curriculum](../elements/spiral-curriculum.md). A disciplinary thread ('hilo conductor') of the Astronomy program begins in a given grade.
+2. **Spiral revisit** (deepen): [Spiral Curriculum](../elements/spiral-curriculum.md). The thread is sustained across the other grades, widening and deepening on each return.
+
 ## Related Designs
 - 
 

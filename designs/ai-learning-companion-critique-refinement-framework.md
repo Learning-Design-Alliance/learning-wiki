@@ -46,6 +46,15 @@ The paper's central framework reframes generative AI errors and hallucinations a
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): structuring learner work with an LLM as a repeating cycle in which students prompt the AI, critique its imperfect outputs against explicit criteria, and refine their prompts or products, driving higher-order evaluation and metacognitive skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompt the AI** (generate): no wiki element named. Students prompt the LLM to produce an initial output for the task.
+2. **Critique the output** (evaluate): [Erroneous Examples](../elements/erroneous-examples.md). Students critique the AI's imperfect output against explicit criteria, treating its errors as a learning resource.
+3. **Refine and repeat** (revise): no wiki element named. Students refine their prompts or products and cycle through generation, evaluation, and revision again.
+
+## Principles Applied
+- [Error Analysis](../principles/error-analysis.md)
+
 ## Related Designs
 
 - [Four pedagogical principles for AI companion design derived from the HELF](four-pedagogical-principles-ai-companion-design.md)

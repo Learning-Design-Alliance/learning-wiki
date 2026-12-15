@@ -39,6 +39,13 @@ The study's central task asks students, "Given a circle O (r) and a line l, draw
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose the construction task** (present problem): [Problem Presentation](../elements/problem-presentation.md). Students are given the task of drawing a point outside circle O at distance h from both the given line and the circle.
+2. **Construct the loci** (draw constructions): [Representational Drawing](../elements/representational-drawing.md). Students draw a parallel line at distance h and a circle of radius r + h.
+3. **Identify intersections** (locate solutions): no wiki element named. Learners find where the constructed loci intersect.
+4. **Analyze solution count** (analyze): [Problem Solving](../elements/problem-solving.md). Students analyze how the line-circle arrangement determines the number of solutions.
+
 ## Related Designs
 
 - [Sector-model workshop pattern: graphic geodesic construction with pencil and ruler teaches general relativity without going beyond elementary mathematics](sector-model-graphic-geodesic-workshop-pattern.md)

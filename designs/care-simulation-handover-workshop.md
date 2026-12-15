@@ -43,6 +43,18 @@ A 4-h offline communication training delivered in hospital seminar rooms across 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the 4-hour workshop as a simulation arc: orienting nurses to the CARE handover scenario, enacting it through structured role-plays, and closing with guided reflective debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebrief** (Orient): no wiki element named. Orients nurses to the CARE handover scenario before enactment.
+2. **Video demonstration** (Model): [Demonstration](../elements/demonstration.md). Shows expert CARE handover performance for nurses to observe.
+3. **Structured role-plays** (Practice): [Role-Playing](../elements/role-playing.md). Enacts the CARE handover scenario through structured role-plays.
+4. **Case-based discussions** (Analyze): [Case-Based Learning](../elements/case-based-learning.md). Discusses cases built around the CARE protocol.
+5. **Guided debrief** (Reflect): [Debrief](../elements/debrief.md). Closes the workshop with guided reflective debrief on the enactment.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

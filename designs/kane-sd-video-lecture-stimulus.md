@@ -40,6 +40,13 @@ The stimulus was a realistic narrated PowerPoint video lecture, recorded via Cam
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the lecture** (Instruct): [Direct instruction](../elements/direct-instruction.md). Watch the 52-minute narrated PowerPoint lecture teaching how to understand and calculate the standard deviation, without pausing or rewinding.
+2. **Follow the example build** (Demonstrate): [Demonstration](../elements/demonstration.md). Follow the build from frequency distributions and central tendency through deviation scores, sum of squares, variance, and standard deviation on the verbal SAT subtest example.
+3. **Take notes** (Record): no wiki element named. Take notes in the provided three-ring notebook with lined loose-leaf paper while the lecture plays.
+4. **Answer thought probes** (Probe thinking): no wiki element named. Answer the thought probes randomly placed between the video's 31 seamlessly joined segments.
+
 ## Related Designs
 - 
 

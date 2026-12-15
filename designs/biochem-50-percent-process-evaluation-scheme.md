@@ -40,6 +40,20 @@ An assessment redesign for the reformed biochemistry course in which, per the ar
 ### Claims
 - [Biochem Reform Higher Exam Scores Three Cohorts](../claims/biochem-reform-higher-exam-scores-three-cohorts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stage tests** (assess progress): [Formative Assessment](../elements/formative-assessment.md). Take staged tests during the course that count toward the process evaluation.
+2. **Chapter tests** (reinforce learning): [Quizzes](../elements/quizzes.md). Complete chapter tests as ongoing checks on biochemistry knowledge.
+3. **Topic reports** (submit work): [Submission](../elements/submission.md). Write topic reports on course topics for the process evaluation.
+4. **Speech competitions** (perform publicly): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present speeches in competitions to demonstrate presentation skills.
+5. **Summaries and notes** (summarize learning): no wiki element named. Produce study summaries and organized notes to show summarization skill.
+6. **Case designs** (apply knowledge): no wiki element named. Design cases applying biochemistry knowledge to scenarios.
+7. **Topic discussions** (discuss together): [Class Discussion](../elements/class-discussion.md). Take part in app-based topic discussions on course topics.
+8. **Final examination** (certify mastery): [Final Exam](../elements/final-exam.md). Sit the cumulative final examination worth half the total grade.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

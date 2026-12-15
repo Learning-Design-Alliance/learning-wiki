@@ -40,6 +40,15 @@ The Big Six approaches, attributed by the article to Eisenberg and Berkowitz, ar
 ### Claims
 - [Facebook Big Six Higher Project Performance](../claims/facebook-big-six-higher-project-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Defining Question** (question framing): [Question Formulation](../elements/question-formulation.md). Learners define the question that frames their project.
+2. **Seeking Strategies** (strategy planning): no wiki element named. Learners determine strategies for seeking the information they need.
+3. **Obtaining Information** (information gathering): [Investigate](../elements/investigate.md). Learners obtain information, with the teacher delivering appropriate keywords.
+4. **Using Information** (information use): no wiki element named. Learners use the information they have obtained.
+5. **Integrating Information** (synthesis): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Learners integrate the information into their project.
+6. **Evaluating the Project** (evaluation): no wiki element named. Learners evaluate the project results, with teacher feedback after the results.
+
 ## Related Designs
 - 
 

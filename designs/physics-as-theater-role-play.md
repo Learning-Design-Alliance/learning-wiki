@@ -41,6 +41,12 @@ In this pattern, a historical scientific text is staged with students playing th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior lectures** (introduce): no wiki element named. Learners meet the names of the historical physicists in earlier lectures before encountering them as a narrative cast.
+2. **Staged performance** (perform): [Role-Playing](../elements/role-playing.md). In reserved class time over Zoom, students don the mantle of the 20th-century physicists and act out selected passages of the parody.
+3. **Recurring lens** (reinforce): no wiki element named. Throughout the rest of the course, the fable returns as an emphasis on the physicists' bargains and a lens on nuclear history in literature.
+
 ## Related Designs
 - 
 

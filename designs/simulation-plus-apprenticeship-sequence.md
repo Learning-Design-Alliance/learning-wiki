@@ -41,6 +41,15 @@ The intervention's teaching process "included classroom scenario simulation and 
 ### Claims
 - [Mini Cex Sbar Integrated Teaching Strategy](../strategies/mini-cex-sbar-integrated-teaching-strategy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Teachers demonstrate the modified Mini-CEX and SBAR so students can observe the tools before using them.
+2. **Group case role-play** (rehearse): [Role-Playing](../elements/role-playing.md). In six-member groups, students complete case studies, adopting roles and reporting with SBAR.
+3. **Faculty assessment and feedback** (assess): [Provide Feedback](../elements/provide-feedback.md). Faculty assess the students' case performance and give them feedback.
+4. **Clinical application** (apply): [Practice](../elements/practice.md). On clinical probation, students proactively apply the SBAR model to communicate with mentors.
+5. **Timely instructor feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Instructors give timely feedback while students communicate in clinical practice.
+6. **Experience sharing** (reflect): no wiki element named. Students share their clinical experiences afterward to consolidate what they learned.
+
 ## Related Designs
 - 
 

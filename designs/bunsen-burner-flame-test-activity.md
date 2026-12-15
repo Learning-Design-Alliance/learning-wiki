@@ -43,6 +43,13 @@ A laboratory activity in which students heat dry samples of chemical compounds i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clean the wire** (prepare): no wiki element named. Clean the platinum wire in hydrochloric acid until the flame is colourless.
+2. **Heat the sample** (experiment): [Experimentation](../elements/experimentation.md). Heat dry samples of chemical compounds in the hottest zone of the Bunsen burner flame.
+3. **Observe the flame** (observe): no wiki element named. Observe the flame colours produced by different chemical elements.
+4. **Identify the element** (identify): no wiki element named. Identify chemical elements by their flame colours.
+
 ## Related Designs
 - 
 

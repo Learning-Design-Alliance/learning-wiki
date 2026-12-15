@@ -42,6 +42,19 @@ CLINIC E-LEARNING is a learning management system developed on "Moodle platform 
 
 - [Blended learning produced higher total knowledge scores than didactic teaching and web-based e-learning in a clinical research module](../claims/bl-higher-knowledge-score-than-dt-wel.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): delivering the 9-hour clinical research module as a blend that pairs in-person didactic teaching with the online Moodle chapters, pre/post tests, case studies and assignments
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Log in** (access): [Learning Management Systems](../elements/learning-management-systems.md). Sign up and log in to the Moodle site to reach the module materials.
+2. **Pre-test** (baseline check): [Assess performance](../elements/assess-performance.md). Take the pre-test that opens each chapter.
+3. **Chapter content** (present): no wiki element named. Study the chapter's audiovisual slides, links and files.
+4. **Case studies** (apply): [Case Study](../elements/case-study.md). Answer the chapter's case study questions and consult the reference cases.
+5. **Simulated forms** (practice): [Simulation](../elements/simulation.md). Complete the chapter's simulated forms.
+6. **Assignments and feedback** (submit): [Submission](../elements/submission.md). Submit assignments and fill in the feedback forms.
+7. **Post-test** (mastery check): [Summative Assessment](../elements/summative-assessment.md). Take the post-test that closes each chapter.
+
 ## Related Designs
 
 - [Two interactive e-learning modules: DPR interpretation and a virtual dental clinic for communication skills](dpr-vdc-interactive-elearning-modules.md)

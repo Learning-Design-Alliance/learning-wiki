@@ -40,6 +40,15 @@ The program's six sessions form a reusable lesson-level sequence: session 1 ("A 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to eHealth care** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces smart health care functions and motivates engagement.
+2. **Monitoring practice** (practice): [Practice](../elements/practice.md). Focuses on regular health monitoring and self-management with practice tools.
+3. **Complications** (deepen): no wiki element named. Addresses complications, particularly chronic kidney disease.
+4. **Independent operation** (apply): [Application](../elements/application.md). Uses competitions and hands-on activities to foster independent operation.
+5. **Daily integration** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Integrates smart health care into daily self-management.
+6. **Synthesis and review** (consolidate): [Practice](../elements/practice.md). Synthesizes and reviews all prior content with comprehensive hands-on practice.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The article describes a hierarchy of vocabulary exercise types developed by Wesc
 - [Hierarchy Exercises Better Delayed Vocabulary Retention](../claims/hierarchy-exercises-better-delayed-vocabulary-retention.md) [+M]
 - [Hierarchy Exercises Improve Reading Comprehension](../claims/hierarchy-exercises-improve-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Selective attention** (Noticing): [Attention](../elements/attention.md). Directs learners to notice the target word list.
+2. **Recognition** (Matching): no wiki element named. Has learners match words with definitions.
+3. **Manipulation** (Constructing): no wiki element named. Has learners construct words using stems and affixes.
+4. **Interpretation** (Inferring): no wiki element named. Has learners guess word meaning from context.
+5. **Production** (Producing): [Generation](../elements/generation.md). Has learners produce the target word in their answers.
+
 ## Related Designs
 - 
 

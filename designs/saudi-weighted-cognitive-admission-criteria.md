@@ -39,6 +39,14 @@ The admission weighting system for Saudi colleges of medicine and allied health 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Application with HSGA** (submit credentials): no wiki element named. Applies with their cumulative high school grade point average recorded at application.
+2. **Aptitude test** (measure aptitude): [Assess performance](../elements/assess-performance.md). Takes the APT's verbal and quantitative sections on analytical and deductive skills.
+3. **Achievement test** (measure achievement): [Assess performance](../elements/assess-performance.md). Takes the ACT covering comprehension, application and inference in biology, chemistry, physics, English and mathematics.
+4. **Weighting and cut-off** (rank applicants): no wiki element named. Has the three scores combined as (HSGA × 0.30) + (APT × 0.30) + (ACT × 0.40) and compared to the yearly cut-off.
+5. **Interview** (final check): no wiki element named. Passes an unweighted face-to-face interview after surpassing the minimum weighting.
+
 ## Related Designs
 - 
 

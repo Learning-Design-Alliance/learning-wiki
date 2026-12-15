@@ -42,6 +42,12 @@ A physics-based analysis of the April 6, 1994 shooting down of the Rwandan presi
 - Interception Position 2970M Estimate [+M]
 - Momentum Transfer Bounded 2 M S [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the crash analysis** (anchor case): [Case Study](../elements/case-study.md). Work through the physics-based analysis of the Falcon 50 shoot-down, from approach trajectory to missile type.
+2. **Per-section exercises** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Tackle the exercise idea attached to each section of the analysis.
+3. **Supplementary studies** (extend): no wiki element named. Go beyond the main analysis into the supplementary material's further studies.
+
 ## Related Designs
 - 
 

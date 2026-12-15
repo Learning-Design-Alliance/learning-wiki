@@ -49,6 +49,14 @@ A module-level design in which small student groups interview a real hospitalize
 - [Learning outcomes did not differ between the two student classes or across demographic subgroups, except that Class 2 students more specifically learned cardiovascular diseases and depression were planetary-health-related](../claims/ph-module-subgroup-analyses-class-and-demographics.md) [~W]
 - [Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real patient interview** (grounding): [Case-Based Learning](../elements/case-based-learning.md). Small student groups interview a real hospitalized patient to anchor their planetary health work in an actual clinical case.
+2. **Portfolio inquiry** (questioning): [Question Formulation](../elements/question-formulation.md). Groups develop a portfolio with questions about their clinical case through the lens of planetary health.
+3. **Network diagram** (mapping): [Concept Map](../elements/concept-map.md). Students culminate the portfolio by drafting a network diagram that places the patient at the center and maps connections between actors.
+4. **Interconnection-within-nature activities** (reflecting): no wiki element named. Students take a reflective trail or share photos of moments of feeling part of the planet.
+5. **Researcher presentation** (presenting): no wiki element named. Groups present their portfolios and discuss them in a session with invited planetary health researchers.
+
 ## Related Designs
 - 
 

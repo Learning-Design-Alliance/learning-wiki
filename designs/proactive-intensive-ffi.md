@@ -41,6 +41,15 @@ Proactive intensive FFI is a type of form-focused instruction in which the teach
 - [Proactive Intensive Ffi Improves Grammar Intermediate Advanced](../claims/proactive-intensive-ffi-improves-grammar-intermediate-advanced.md) [+M]
 - [Ffi Groups Outperform Control Grammar](../claims/ffi-groups-outperform-control-grammar.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): Running explicit teaching of pre-selected verb tenses via metalinguistic explanations followed by repeated form-focused practice tasks with corrective feedback, handing over to free communicative use
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Metalinguistic explanation** (explain): [Direct instruction](../elements/direct-instruction.md). Receives explicit explanations of the target grammar forms.
+2. **Form-focused tasks** (practice): [Practice](../elements/practice.md). Works a limited set of verb tenses intensively across repeated form-focused tasks.
+3. **Corrective feedback on form** (feedback): [Provide Feedback](../elements/provide-feedback.md). Gets explicit corrective feedback on form within the free discussion classes.
+
 ## Related Designs
 - 
 

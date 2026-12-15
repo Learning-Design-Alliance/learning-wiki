@@ -41,6 +41,18 @@ The intervention element is a daily after-school aerobic exercise program delive
 ### Claims
 - [Aerobic Exercise Dose Response Planning Overweight Children](../claims/aerobic-exercise-dose-response-planning-overweight-children.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm up** (prepare): no wiki element named. Starts each session with five minutes of stretching.
+2. **Aerobic bouts** (exercise): [Exercise Breaks](../elements/exercise-breaks.md). Plays running games, jump rope, and modified basketball and soccer in vigorous bouts while heart rate monitors observe the dose.
+3. **Sedentary period** (rest): no wiki element named. Spends the low dose condition's remaining time in sedentary activities with no tutoring, or takes a second bout at high dose.
+4. **Cool down** (recover): no wiki element named. Ends each session with five minutes of stretching.
+5. **Redeem points** (reward): no wiki element named. Earns points for keeping average heart rate above 150 beats per minute and redeems them for weekly prizes.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

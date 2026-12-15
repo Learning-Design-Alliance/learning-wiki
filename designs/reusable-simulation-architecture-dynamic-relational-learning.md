@@ -39,6 +39,13 @@ The article abstracts SupplyNet's pipeline into "a reusable simulation architect
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe the system** (perceive): [Simulation](../elements/simulation.md). Observe the relevant subgraphs of entities, dependencies, and time-varying states in the simulated system.
+2. **Act on the system** (act): [Decision-Making](../elements/decision-making.md). Take domain-specific actions that trigger state transitions in the model.
+3. **Replay and compare** (compare): [Comparing Cases](../elements/comparing-cases.md). Use stored temporal snapshots to replay, branch, and compare alternative runs.
+4. **Diagnose dynamics** (diagnose): no wiki element named. Diagnose delayed propagation of effects and trade-offs in the interconnected system.
+
 ## Related Designs
 
 - Supplynet Visual Simulation System

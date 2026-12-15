@@ -42,6 +42,16 @@ An active-learning pattern in which each student physically embodies one compone
 - [Dramatization Pretest Posttest Gain Both Groups](../claims/dramatization-pretest-posttest-gain-both-groups.md) [+M]
 - [Dramatization Item Gains Neurotransmitter Receptor Questions](../claims/dramatization-item-gains-neurotransmitter-receptor-questions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role assignment** (assign roles): [Role-Playing](../elements/role-playing.md). Each student is assigned a cardiac component with receptors marked by signs on chest or back.
+2. **Form the heart** (set stage): no wiki element named. Students take positions in a figure eight representing the atrium and ventricle.
+3. **Run the cycle** (enact process): [Act It Out](../elements/act-it-out.md). Students act out depolarization, contraction, blood flow, and valve closure, clapping for heart sounds.
+4. **Autonomic scenarios** (stage scenarios): [Role-Playing](../elements/role-playing.md). Staged sympathetic or parasympathetic scenarios demonstrate inotropy and chronotropy, with emphasis on exercise responses.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 

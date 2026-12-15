@@ -43,6 +43,15 @@ A randomized experiment embedded in a working problem-based medical curriculum a
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running the problem-first phase of its sequence: trained tutorial groups discuss a curriculum problem to elicit what they know before instruction (the physiology text) follows
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem discussion** (Elicit knowledge): [Problem-Based Learning](../elements/problem-based-learning.md). Trained tutorial groups discuss the curriculum problem 'Stinging incident' to surface what they know before instruction.
+2. **Text study** (Study): [Assigned Readings](../elements/assigned-readings.md). Study a 10-page, 347-proposition physiology text on blood pressure regulation for 30 minutes.
+3. **Free recall test** (Assess recall): [Retrieval](../elements/retrieval.md). Take an untimed free recall test on the studied text.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

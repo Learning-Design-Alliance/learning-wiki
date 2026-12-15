@@ -39,6 +39,17 @@ The teaching plan "consisted of three stages, with the first stage lasting one w
 ### Claims
 - [Both Groups Improved After Knotting Training](../claims/both-groups-improved-after-knotting-training.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences laparoscopic knotting instruction as cognitive pre-learning with video demonstration of the expert technique, then feedback-rich guided simulator practice, then independent consolidation with pre/post performance assessment, adapted to novice residents in a surgical skills lab
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction with video demonstration** (introduce): [Demonstration](../elements/demonstration.md). Introduces the surgery, suturing technology and the assigned knotting method with video demonstrations.
+2. **Pre-training assessment** (assess baseline): [Assess performance](../elements/assess-performance.md). Closes stage one with a pre-training assessment and NASA-TLX.
+3. **Guided basic skill training** (guide practice): [Guided Practice](../elements/guided-practice.md). Trains basic knotting skills under instructor guidance.
+4. **Independent consolidation practice** (consolidate): [Practice](../elements/practice.md). Consolidates knotting skill through independent practice.
+5. **Post-training assessment** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Closes the program with a post-training assessment.
+
 ## Related Designs
 - 
 

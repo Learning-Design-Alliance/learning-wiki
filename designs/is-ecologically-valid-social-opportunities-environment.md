@@ -41,6 +41,14 @@ This pattern arranges the physical learning environment so that socially synchro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Arranged environment** (arrange): no wiki element named. Fills the classroom with thematically relevant objects, pictures, and events so that opportunities for joint attention recur throughout ecologically valid activities.
+2. **Enticing surprise events** (entice): [Gain attention](../elements/gain-attention.md). Creates socially enticing surprise events that draw toddlers into initiating or responding to joint attention with people and objects.
+3. **Modeling social targets** (model): [Modeling](../elements/modeling.md). Has interventionists and adults model social targets by performing silly, engaging actions with objects for toddlers to observe.
+4. **Child-led activity with prompts** (scaffold): no wiki element named. Lets toddlers lead motivating activities while interventionists prompt as needed to keep social synchrony going.
+5. **Imitation and affect sharing** (practice): [Practice](../elements/practice.md). Has toddlers repeatedly imitate peers and adults performing silly, engaging actions with objects, sharing positive affect as they do.
+
 ## Related Designs
 - [Interpersonal Synchrony Supplementary Social Curriculum](interpersonal-synchrony-supplementary-social-curriculum.md)
 

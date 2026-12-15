@@ -44,6 +44,17 @@ This pattern delivers brief, focused educational content via one text message pe
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing brief teaching messages as one daily SMS over a fixed 13-day series rather than a single massed session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs assessment** (Diagnose gaps): [Formative Assessment](../elements/formative-assessment.md). Run a formative survey of clinicians to identify local knowledge gaps that determine message topics and sequencing.
+2. **Daily teaching message** (Teach concisely): [Provide guidance](../elements/provide-guidance.md). Send one brief SMS per day over 13 days, opening with peer performance data and giving teaching points and management recommendations.
+3. **Curated resources** (Extend reading): no wiki element named. Close each message with live links to reference materials and additional reading learners can pursue.
+4. **Engagement tracking** (Monitor uptake): no wiki element named. Track link engagement and subscription status on the SMS platform to gauge learner response.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

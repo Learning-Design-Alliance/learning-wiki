@@ -40,6 +40,18 @@ The flipped classroom session used an individual readiness assurance test (iRAT)
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (Front-loads content): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students access objectives, readings, a five-minute video, and summary slides uploaded before the session.
+2. **iRAT** (Tests individually): [Individual Response](../elements/individual-response.md). Students take the individual readiness assurance test in Socrative and receive scores without knowing which questions were correct.
+3. **tRAT** (Tests in teams): [Quizzes](../elements/quizzes.md). Teams take the team readiness assurance test together in Socrative after the individual test.
+4. **PowerPoint-based discussion** (Debates and explains): [Class Discussion](../elements/class-discussion.md). Students debate issues and teach concepts to one another in teams.
+5. **Concept recall writing** (Retrieves from memory): [Retrieval](../elements/retrieval.md). Students write out their recall of the lecture content.
+6. **Peer question exchange** (Exchanges questions): no wiki element named. Students exchange questions with one another after the recall writing.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

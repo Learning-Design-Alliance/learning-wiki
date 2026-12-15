@@ -40,6 +40,12 @@ Multimedia Modular Approach is defined as a way or method of teaching a subject 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modular units** (chunk): no wiki element named. Learners take up the selected segment as small units matched to the strength of the portion to be taught.
+2. **Multimedia teaching** (instruct): [Multimedia Instruction](../elements/multimedia-instruction.md). The language part is taught through text, picture, animation, graphics, audio and video.
+3. **Self-assessment** (self-assess): [Self-Assessment](../elements/self-assessment.md). Learners assess their own progress as self-achieving autonomous language learners.
+
 ## Related Designs
 
 - [Integrative-modular technology with concentric modules](integrative-modular-technology-concentric-modules.md)

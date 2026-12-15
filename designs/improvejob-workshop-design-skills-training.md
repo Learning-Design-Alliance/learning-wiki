@@ -41,6 +41,14 @@ The IMPROVEjob workshops combined short theoretical presentations with "interact
 ### Claims
 - [Improvejob Workshops High Acceptance Leaders](../claims/improvejob-workshops-high-acceptance-leaders.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory input** (present): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive short theoretical presentations on leadership topics.
+2. **Self-reflection** (reflect): no wiki element named. Engage with interactive elements and reflect on their own practice.
+3. **Peer exchange** (exchange): [Peer Discussion](../elements/peer-discussion.md). Exchange experiences and ideas with fellow participants.
+4. **Scenario confrontation** (confront): [Problem Scenario](../elements/problem-scenario.md). Face a fictional scenario with situations challenging their individual leadership skills.
+5. **Simulation skills training** (practice): [Simulation](../elements/simulation.md). Train leadership and communication skills in sessions supported by simulation patients.
+
 ## Related Designs
 - Improvejob Multimodal Leadership Intervention
 

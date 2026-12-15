@@ -40,6 +40,16 @@ The article grounds flipped learning in the self-directed learning theory, which
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Out-of-class preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students study learning resources and take notes with self-regulated learning skills before in-class activities.
+2. **In-class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Students discuss the resources they studied out of class.
+3. **Apply to assignments** (apply): [Application](../elements/application.md). Students apply the content to their assignments to demonstrate deeper understanding.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

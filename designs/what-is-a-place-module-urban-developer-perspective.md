@@ -40,6 +40,13 @@ The What Is a Place? module was an introductory module developed by an urban dev
 ### Claims
 - [Ccs Professional Bridge Skill Development](../claims/ccs-professional-bridge-skill-development.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher introduction** (orient): [Provide guidance](../elements/provide-guidance.md). The teacher or urban planning researcher opens the module with an introduction.
+2. **Tivoli video** (present): [Case Study](../elements/case-study.md). Students watch a five-minute video of a familiar Copenhagen place as the object they will analyze.
+3. **Three-questions analysis** (analyze): [Guided Inquiry](../elements/guided-inquiry.md). Students analyze urban spaces through the three professional questions about senses, feelings, and explanation.
+4. **Researcher-led discussion** (discuss): [Class Discussion](../elements/class-discussion.md). An urban development researcher co-teaches throughout and leads the discussion of the students' analyses.
+
 ## Related Designs
 - 
 

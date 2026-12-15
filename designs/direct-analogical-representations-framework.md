@@ -39,6 +39,14 @@ The article classifies its two instructional tools using a two-category represen
 ### Claims
 - [Simulation First Sequence Significant Gain Photoelectric](../claims/simulation-first-sequence-significant-gain-photoelectric.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Direct simulation** (explore): [Simulation](../elements/simulation.md). Learners interact with a direct representation of the photoelectric effect whose elements map onto how the phenomenon happens in real life.
+2. **Analogical game** (map analogies): no wiki element named. Learners play an educational game whose analogical representation maps relationships from a familiar or fictional domain onto the target concept.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

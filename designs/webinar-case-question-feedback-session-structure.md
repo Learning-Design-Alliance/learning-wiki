@@ -41,6 +41,18 @@ The article describes a repeating session structure for its 61 resident webinars
 ### Claims
 - [Webinar Case Question Feedback Active Participation](../claims/webinar-case-question-feedback-active-participation.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running each webinar as a closed-loop session: the expert-presented clinical case bridges in, the individual pre-content questions pre-assess, the objectives-and-content conference with work documents delivers instruction around active question-answer-feedback participation, and the closing questions post-assess before the session ends
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clinical case** (Anchor): [Case-Based Learning](../elements/case-based-learning.md). Opens each webinar with an expert presenting a clinical case on the topic.
+2. **Individual questions** (Elicit): [Individual Response](../elements/individual-response.md). Residents answer open-ended and multiple-choice questions on the case on their own.
+3. **Shared answers with feedback** (Correct): [Provide Feedback](../elements/provide-feedback.md). Residents' answers are shared and followed by feedback on those answers.
+4. **Objectives and content** (Instruct): [Lectures](../elements/lectures.md). An expert gives a brief conference covering the session's learning objectives and content.
+5. **Work documents** (Support): no wiki element named. The lectures are complemented with work documents for the residents.
+6. **Closing questions** (Consolidate): no wiki element named. The class ends with time allotted for residents' questions and answers.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,12 @@ A lesson-level instructional pattern that organizes a computational practice int
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Its three sessions run the pattern's arc—students first ground in diffusion theory via a lecture with a worked example, then generate predicted results (spreadsheet error-function solutions), then run the OpenFOAM simulation and validate it against those predictions, adapting the authentication phase from a physical experiment to code validation against the analytical benchmark
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory grounding** (ground): [Worked Examples](../elements/worked-examples.md). Attend a theoretical lecture with a worked example to ground in diffusion theory.
+2. **Spreadsheet prediction** (predict): [Prediction](../elements/prediction.md). Generate predicted error-function solutions in a spreadsheet while being introduced to the open-source tool.
+3. **Simulation & validation** (simulate & validate): [Simulation](../elements/simulation.md). Run the OpenFOAM simulation and validate the code against the spreadsheet predictions.
+
 ## Related Designs
 - 
 

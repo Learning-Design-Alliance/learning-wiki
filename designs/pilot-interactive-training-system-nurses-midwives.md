@@ -41,6 +41,15 @@ A comprehensive interactive training system implemented over one academic year a
 ### Claims
 - [Innovative Tech Year Significant Injection Skill Gains](../claims/innovative-tech-year-significant-injection-skill-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded lectures** (instruct): no wiki element named. Attend lecture materials and exercises with innovative resources embedded by teachers.
+2. **Technique videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watch the five injection-technique videos modeling the skill.
+3. **VR and game practice** (simulate): [Simulation](../elements/simulation.md). Practice skills through VR training applications, serious educational games, and AI-enhanced computer and distance tools.
+4. **Problem-solving tasks** (apply): no wiki element named. Work through problem-solving tasks to build clinical decision-making.
+5. **Clinical experience** (practice): no wiki element named. Gain real experience through direct contact with patients in hospitals and clinics.
+6. **Kahoot exam prep** (prepare): [Practice Testing](../elements/practice-testing.md). Answer the 26-question Kahoot game to prepare for exams.
+
 ## Related Designs
 - 
 

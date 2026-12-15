@@ -45,6 +45,12 @@ A half-day, four-station high-fidelity simulation course (Status Epilepticus, NS
 - [Pfa Simulation Increases Emergency Confidence](../claims/pfa-simulation-increases-emergency-confidence.md) [+M]
 - [Pfa Simulation Increases Preparedness Fy1](../claims/pfa-simulation-increases-preparedness-fy1.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course handbook study** (prepare): [Assigned Readings](../elements/assigned-readings.md). Work through a pre-course handbook covering presentation, investigation and management plans for 20 common acute conditions before attending.
+2. **Simulated scenario rotation** (practice): [Simulation](../elements/simulation.md). Rotate through four high-fidelity scenarios in groups of five to six with pre-allocated roles, managing each unwell patient through to cardiac arrest and ALS initiation.
+3. **Post-scenario debrief** (reflect): [Debrief](../elements/debrief.md). Join a 15-minute structured debrief after each scenario to examine what happened and why.
+
 ## Related Designs
 - 
 

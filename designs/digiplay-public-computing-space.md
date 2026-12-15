@@ -43,6 +43,13 @@ DigiPlay is a public learning environment in an indoor walkway at the University
 - [Open source code fragments function as boundary objects between designers' and visitors' figured worlds](../claims/code-as-boundary-object-designer-visitor-figured-worlds.md) [+W]
 - [Public code play supports visitors' multi-level explanations of emergent patterns in agent-level terms](../claims/public-code-play-supports-agent-level-explanations.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Walk up to the screens** (orient): [Simulation](../elements/simulation.md). Visitors encounter open-source simulations of complex systems running on public touch screens.
+2. **Read the boid rules** (explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Posters explain the agent-level rules behind the emergent flocking patterns.
+3. **Play by touch** (manipulate): [Simulation](../elements/simulation.md). Visitors modify emergent flocking patterns by adding boids via touch.
+4. **Hack the code** (experiment): [Experimentation](../elements/experimentation.md). Encouraged by the on-site facilitator, visitors hit Escape to reveal the running code and make deeper changes to how boids interact.
+
 ## Related Designs
 
 - [DigiPlay public computation environment with glass-box open-source multi-touch simulations](digiplay-public-computation-environment.md)

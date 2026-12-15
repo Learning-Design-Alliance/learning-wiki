@@ -40,6 +40,14 @@ The authors developed a sequence of two activities, each taking students two to 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare** (Orient): no wiki element named. Complete a short preparation activity that states the explicit learning goals before each notebook activity.
+2. **Run the experiment** (Experiment): [Experimentation](../elements/experimentation.md). Submit runs to Oqtant from the Jupyter notebook to produce ultracold-atom data.
+3. **Analyze Activity 1 data** (Analyze): [Data Analysis](../elements/data-analysis.md). Analyze returned absorption-imaging data to extract atom number and temperature.
+4. **Analyze Activity 2 data** (Analyze): [Data Analysis](../elements/data-analysis.md). Analyze the created condensate via bimodal fits, critical temperature, and aspect-ratio comparisons.
+5. **Reflect** (Reflect): no wiki element named. Answer the reflection questions that close out each notebook activity.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ A two-year diploma program started in 2009 at Asmara College of Health Sciences 
 ### Claims
 - [Eritrea Ot Limited Practice Scope Beyond Refraction](../claims/eritrea-ot-limited-practice-scope-beyond-refraction.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Entry and selection** (admit): no wiki element named. Selects high school graduates with physics, biology and mathematics as core subjects from a national applicant pool.
+2. **Year-one foundation sciences** (ground): no wiki element named. Covers 33 credit hours of basic, biomedical and social science courses.
+3. **Year-two professional courses** (instruct): no wiki element named. Delivers professional courses in ophthalmic optics, dispensing optics, ocular disease and clinical optometry procedure.
+4. **Supervised clinical practice** (practice): [Guided Practice](../elements/guided-practice.md). Exposes students to practical and clinical activities under faculty supervision in affiliated eye care centers.
+5. **Graduation assessment** (certify): no wiki element named. Requires a cumulative grade point average above 2.0 to graduate.
+
 ## Related Designs
 - 
 

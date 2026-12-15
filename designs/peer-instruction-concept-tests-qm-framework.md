@@ -43,6 +43,17 @@ Peer instruction, popularized by Mazur, structures lecture time around multiple-
 ## Patterns Used
 - [Peer Instruction](../patterns/peer-instruction.md): structuring QM lecture time around individual votes on research-based multiple-choice concept tests, peer discussion, revote, and instructor-led explanation guided by the answer distribution
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual vote** (initial commitment): [Individual Response](../elements/individual-response.md). Answers a research-based multiple-choice concept test alone before any discussion.
+2. **Peer discussion** (compare answers): [Peer Discussion](../elements/peer-discussion.md). Discusses the concept test answers with a partner to work through disagreements.
+3. **Revote** (re-poll): [ConcepTest](../elements/conceptest.md). Votes again on the concept test by clickers, cards, or hands.
+4. **Instructor-led discussion** (consolidate): [Class Discussion](../elements/class-discussion.md). Hears the correct answers explained, adapted to the distribution of student answers.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

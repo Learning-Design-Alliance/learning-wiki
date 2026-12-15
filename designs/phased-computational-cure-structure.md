@@ -45,6 +45,14 @@ The article lays out five phases of a computational materials science CURE: "Lec
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequences the CURE from lecture-based foundations through scaffolded discussion-section exercises and homework practice with instructor feedback, culminating in students executing a small original computational study and producing an authentic research artifact (class-dataset analysis with final presentation/paper)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (introduce concept): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the research concept that the CURE is built on through lecture-based foundations.
+2. **Discussion section exercises** (familiarize tools): [Guided Practice](../elements/guided-practice.md). Familiarizes students with the research tools through scaffolded discussion-section exercises with support.
+3. **Homework assignments** (practice, checkpoint): [Practice](../elements/practice.md). Has students practice the calculations in homework so the instructor can catch and correct serious problems early.
+4. **Submission of raw data** (contribute data): [Submission](../elements/submission.md). Students submit their raw calculations to assemble the shared class dataset.
+5. **Final presentation/paper** (analyze, present): [Data Analysis](../elements/data-analysis.md). Students analyze their own and the class data and deliver the results as a final presentation or paper.
+
 ## Related Designs
 - Mit Atomic Scale Modeling Toolkit Nanohub
 

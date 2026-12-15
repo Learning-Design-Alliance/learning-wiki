@@ -42,6 +42,12 @@ LSRC is a digital-physical hybrid education paradigm that combines elements of b
 ### Claims
 - [Lsrc Limited Remote Local Collaboration](../claims/lsrc-limited-remote-local-collaboration.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Synchronous lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Watches the urban teacher's real-time lesson live-streamed into the rural classroom.
+2. **On-site assistance** (support): [Provide guidance](../elements/provide-guidance.md). Gets on-the-spot help from the local teacher while following the streamed lesson.
+3. **Same homework** (practice): no wiki element named. Completes the same homework and uses the same education material as the urban class.
+
 ## Related Designs
 - 
 

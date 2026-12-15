@@ -40,6 +40,21 @@ The instrument's first version comprised five assessment chunks: a header with i
 ### Claims
 - 
 
+## Patterns Used
+- [Authentic Assessment](../patterns/authentic-assessment.md): assessing nursing interns' clinical competency in the real supervised-practice setting, with explicit scored criteria per domain, formative feedback and self-assessment before the summative judgement
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guidelines** (orient): [Provide guidance](../elements/provide-guidance.md). Accompany the instrument with presentation and usage guidelines before it is used.
+2. **Domain items** (measure): [Assess performance](../elements/assess-performance.md). Score the student 0 to 10 on items across the four professional domains.
+3. **Descriptive report** (self-assess): [Self-Assessment](../elements/self-assessment.md). Have the evaluator and the student write a descriptive report below each domain aimed at self-assessment.
+4. **Formative assessment** (score): [Formative Assessment](../elements/formative-assessment.md). Compute the final formative assessment from the domain scores using the instrument's formula.
+5. **Summative grade** (grade): [Summative Assessment](../elements/summative-assessment.md). Average the two formative assessments into the final summative grade.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Summative Assessment](../principles/summative-assessment.md)
+
 ## Related Designs
 - 
 

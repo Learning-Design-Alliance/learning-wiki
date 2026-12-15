@@ -47,6 +47,16 @@ The EMBE-R strategy is an inquiry-based chemistry learning strategy built from t
 ## Patterns Used
 - [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): running its sequence as a pretest-diagnosed cycle — a diagnostic probe of prerequisite misconceptions, then small-group guided-inquiry worksheets that confront those misconceptions through cognitive conflict, then a checking/consolidation evaluation — to eliminate rate-of-reaction misconceptions and build chemical equilibrium understanding
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engagement** (diagnose prerequisites): [Misconception Probes](../elements/misconception-probes.md). Explores prerequisite concepts and identifies misconceptions with a three-tier diagnostic test.
+2. **Modifications** (eliminate misconceptions): [Cognitive Conflict](../elements/cognitive-conflict.md). Creates conflict conditions with experimental results as graphs or tables plus inquiry questions to eliminate misconceptions.
+3. **Building Concepts** (build understanding): [Guided Inquiry](../elements/guided-inquiry.md). Develops new understanding through group inquiry with worksheets and animated videos.
+4. **Evaluation-Reflection** (assess achievement): no wiki element named. Assesses and validates achievement.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

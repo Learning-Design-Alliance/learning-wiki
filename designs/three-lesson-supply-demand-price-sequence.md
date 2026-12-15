@@ -39,6 +39,11 @@ The instructional element is a series of three lessons through which students we
 ### Claims
 - [Variation Theory Teaching Extreme Learning Gain Economics](../claims/variation-theory-teaching-extreme-learning-gain-economics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Variation lessons** (teach): no wiki element named. Move through three lessons planned around the object of learning so the necessary pattern of variation and invariance is brought out in the learning situation.
+2. **Mastery assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Have mastery of how simultaneous supply and demand changes affect market price assessed after the lesson series.
+
 ## Related Designs
 - 
 

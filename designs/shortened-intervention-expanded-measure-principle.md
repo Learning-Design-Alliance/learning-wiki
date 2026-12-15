@@ -41,6 +41,12 @@ The article recommends determining the most efficient intervention design by sho
 - [Edit Strategy Improves Total Editing Errors Posttest](../claims/edit-strategy-improves-total-editing-errors-posttest.md) [+M]
 - [Edit Strategy Error Type Posttest Pattern](../claims/edit-strategy-error-type-posttest-pattern.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expanded pretest** (measure baseline): [Assess performance](../elements/assess-performance.md). Complete expanded editing prompts covering 30 errors before instruction begins.
+2. **Shortened strategy instruction** (teach strategy): [Direct instruction](../elements/direct-instruction.md). Receive explicit edit-strategy instruction across 11 shortened sessions with the mastery criterion maintained.
+3. **Expanded posttest** (measure outcome): [Assess performance](../elements/assess-performance.md). Complete the revised dependent measure to detect improvement on more error types.
+
 ## Related Designs
 - 
 

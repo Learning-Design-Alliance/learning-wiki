@@ -45,6 +45,14 @@ An integrated STEM implementation delivered within the 6th-grade science program
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring each science unit's activities as engineering design cycles in which 6th-graders respond to design challenges (e.g., 'I design a racing car'), propose and design solutions, transform designs into products, and have their engineering processes evaluated
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pilot preparation** (prepare): no wiki element named. A pilot week prepares students for the engineering design cycle and STEM integration before the science units begin.
+2. **Design challenge** (engage): [Problem Scenario](../elements/problem-scenario.md). Within each science unit, 6th-graders take on a design challenge such as 'I design a racing car'.
+3. **Solution proposals** (propose): [Solution Development](../elements/solution-development.md). Students design proposals for solutions of the problem posed by the challenge.
+4. **Design to product** (produce): [Act](../elements/act.md). Students design their proposed solutions and the designs are transformed into products.
+5. **Process evaluation** (evaluate): [Performance-Based Assessment](../elements/performance-based-assessment.md). The engineering processes of the students are evaluated on the work they produced.
+
 ## Related Designs
 
 - [Student-centered STEM learning sequence of four activities integrating science, mathematics, technology, and engineering around electrical circuits](student-centered-stem-learning-sequence-electrical-circuits.md)

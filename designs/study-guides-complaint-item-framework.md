@@ -41,6 +41,19 @@ Study Guides are discipline-specific learning-support documents developed by Due
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access by complaint** (Orient): [Hypertext Navigation](../elements/hypertext-navigation.md). Learner opens the discipline-specific Study Guide for a chosen complaint item on the web platform.
+2. **Objectives** (Frame): [Advance Organizers](../elements/advance-organizers.md). Learner reads the subject's point of view set out as learning objectives.
+3. **Diseases** (Present content): no wiki element named. Learner studies the diseases that match the complaint item.
+4. **Clinical management** (Guide practice): no wiki element named. Learner takes in special features of clinical management that go beyond textbook content.
+5. **Further reading** (Extend): no wiki element named. Learner follows literature recommendations to read further.
+6. **Reflection** (Reflect): [Conceptual Questioning](../elements/conceptual-questioning.md). Learner answers the guide's questions for reflection.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+- [Handouts/Online Guides/Visual Reading Aids](../principles/handoutsonline-guidesvisual-reading-aids.md)
+
 ## Related Designs
 - Task Based Learning Clinical Practice Blocks
 

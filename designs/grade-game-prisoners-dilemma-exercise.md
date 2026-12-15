@@ -40,6 +40,14 @@ The Grade Game is a single play simultaneous move game with a dominant strategy,
 - High Cooperation Grade Game [+M]
 - [Cooperation Predicts 9 Point Lower Overall Score](../claims/cooperation-predicts-9-point-lower-overall-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Game Theory module** (prepare): no wiki element named. Learners first cover dominant strategies and the Nash Equilibrium before the game is played.
+2. **In-class pairing** (set up): [In-Class Activities](../elements/in-class-activities.md). The game runs in class with students randomly paired while the instructor enforces restricted communication and equal participation.
+3. **Choose MORE or LESS** (decide): [Decision-Making](../elements/decision-making.md). Each student makes one simultaneous move by circling MORE or LESS points on the next exam.
+4. **Exam points at stake** (motivate): no wiki element named. Game outcomes are framed as points that can be won or lost on the next in-class exam to make the game realistic.
+5. **End-of-class announcement** (resolve): no wiki element named. The instructor closes the activity by announcing that the bonus or penalty points will not actually be awarded.
+
 ## Related Designs
 - 
 

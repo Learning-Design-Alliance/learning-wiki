@@ -40,6 +40,16 @@ A 4-week reading strategy training in which "Mental simulation was taught in a 4
 - [Mental Simulation Training Improves Grade3 Reading Comprehension](../claims/mental-simulation-training-improves-grade3-reading-comprehension.md) [+M]
 - [Mental Simulation Training Raises Reading Motivation](../claims/mental-simulation-training-raises-reading-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group instruction lesson** (teach): [Direct instruction](../elements/direct-instruction.md). Receive explicit group teaching of mental simulation strategies in a whole-class lesson.
+2. **Modeling and guided practice** (demonstrate and support): [Guided Practice](../elements/guided-practice.md). Watch the strategy modeled and try multisensory, visual, and motor simulation with support.
+3. **Individual computer-based practice** (practice): [Practice](../elements/practice.md). Work individually on the computer to practice the simulation strategies just taught.
+4. **Simulating while reading** (apply): no wiki element named. Connect sensorimotor experiences to text by forming multisensory, visual, and motor simulations during reading.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The chatbot program is organized into three phases: the first two deliver SDL co
 ### Claims
 - [Chatbot Sdl Raises Clinical Reasoning Competency](../claims/chatbot-sdl-raises-clinical-reasoning-competency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SDL content I** (acquire knowledge): no wiki element named. Delivers self-directed learning content for knowledge acquisition through natural conversation.
+2. **SDL content II** (acquire knowledge): no wiki element named. Continues SDL content delivery with greetings, emoticons, support messages, photos, and videos.
+3. **Case-based alarm scenarios** (apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Explores and learns nursing care for situations in which alarms occur during mechanical ventilation across three scenarios, with feedback regardless of response correctness.
+
 ## Related Designs
 - 
 

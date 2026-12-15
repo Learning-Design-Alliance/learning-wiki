@@ -42,6 +42,12 @@ The article's curriculum is a two-stage, project-based learning design centered 
 - [Steam Curriculum Improves Scientific Creativity](../claims/steam-curriculum-improves-scientific-creativity.md) [+M]
 - [Steam Stage Improves Creativity Either Sequence](../claims/steam-stage-improves-creativity-either-sequence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gear wheel concepts** (teach concepts): [Provide guidance](../elements/provide-guidance.md). Teaches the science concepts of gear wheels as the first stage of the curriculum.
+2. **Clock production** (produce): [Act](../elements/act.md). Students assemble, install and paint their own ancient mechanical clock by themselves.
+3. **STEAM integration** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Painting the clock trains arts abilities so interdisciplinary knowledge combines into STEAM.
+
 ## Related Designs
 - 
 

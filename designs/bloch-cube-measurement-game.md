@@ -42,6 +42,16 @@ A reusable lesson-level pattern in which students simulate quantum measurement w
 ### Claims
 - 
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): students play a physical Bloch-cube game whose roll rules reproduce quantum measurement and the Born rule, then tabulate outcomes and compare them against the calculated |⟨□|□⟩|² probability table
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set random state** (Prepare): [Simulation](../elements/simulation.md). Roll the Bloch cube to set a random initial state before any question is asked.
+2. **Answer a basis question** (Ask): [Conceptual Questioning](../elements/conceptual-questioning.md). Answer one of the three measurement questions, asking whether the state is the positive or negative face of the X, Y, or Z basis.
+3. **Resolve by the rule** (Enact): [Learning Mechanic](../elements/learning-mechanic.md). Keep the state if the question matches the face-up state; otherwise roll and change to the positive or negative face of the asked basis.
+4. **Calculate probability table** (Derive): no wiki element named. Calculate the full |⟨□|□⟩|² probability table from the superposition definitions, with matching outcomes 100% and non-matching outcomes 50%.
+
 ## Related Designs
 - 
 

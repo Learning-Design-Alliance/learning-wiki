@@ -44,6 +44,16 @@ A six-step structured workflow introduced in Week 3 to scaffold critical humanâ€
 
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): the design's core sequence runs the cycle in its setting: students craft prompts for the TikTok script task, critically evaluate DeepSeek's output against fact-checking and bias criteria, refine via new prompts, and consolidate through group consensus on the final internalization
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): the workflow gates the AI: students generate their own initial ideas before any AI output (cognitive activation against offloading and anchoring), treat AI output as provisional material subject to human fact/bias gatekeeping, and reserve the final decision for the group consensus rather than the AI
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive activation** (activates prior ideas): [Invention](../elements/invention.md). Students generate their own initial ideas before querying the AI, to mitigate offloading and reduce anchoring.
+2. **Prompt formulation** (crafts prompts): [Question Formulation](../elements/question-formulation.md). Students formulate prompts to query DeepSeek for the TikTok script co-creation task.
+3. **AI output generation** (produces AI material): no wiki element named. The AI generates output that groups treat as provisional material rather than authoritative answers.
+4. **Critical evaluation** (gatekeeps AI output): [Resource Evaluation](../elements/resource-evaluation.md). Students critically evaluate the AI output, fact-checking and checking for bias as gatekeeping.
+5. **Iterative refinement** (refines via new prompts): [Model Revision](../elements/model-revision.md). Students refine the output through new prompts based on their evaluation.
+6. **Group consensus** (consolidates final version): [Consensus Discussion](../elements/consensus-discussion.md). The group reaches consensus on the final internalization of the co-created script.
 
 ## Related Designs
 - 

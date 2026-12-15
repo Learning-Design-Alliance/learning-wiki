@@ -42,6 +42,13 @@ A 16-week practice-oriented course, 'Graphic Design and Production' (Photoshop),
 - [Social Media Course Posttest Self Efficacy Higher](../claims/social-media-course-posttest-self-efficacy-higher.md) [+M]
 - [Experimental Group Paired Self Efficacy Gains](../claims/experimental-group-paired-self-efficacy-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Face-to-face lesson** (instruct): no wiki element named. Attend the Wednesday-morning face-to-face instruction in the Photoshop course.
+2. **Online assignment** (apply): [Practice](../elements/practice.md). Take up the online assignment the teacher sets on social media at the end of the lesson.
+3. **Tutorial posting** (publish): [Multimedia production project](../elements/multimedia-production-project.md). Produce editing-software tutorials and post them on Tik Tok, micro-blog and Xiao hong shu.
+4. **Group collaboration and interaction** (interact): [Peer Interaction](../elements/peer-interaction.md). Collaborate in groups and interact online around the posted tutorials.
+
 ## Related Designs
 
 - [An online flipped classroom clinical reasoning course for emergency medicine clerkship, designed via a modified ADDIE model](ofc-emergency-medicine-clinical-reasoning-course.md)

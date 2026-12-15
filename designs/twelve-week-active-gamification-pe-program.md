@@ -39,6 +39,15 @@ A 12-week active gamification program for primary school physical activity, "div
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (Prepare): no wiki element named. Open each 45-minute session with a 10-minute warm-up before the main activity.
+2. **Main activity** (Challenge): no wiki element named. Take part in team-based physical challenges framed by explorations, heroic missions, and kingdom-protection narratives.
+3. **Closing** (Reward): [Gamification](../elements/gamification.md). Receive points and see team rankings updated at the end of each session.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

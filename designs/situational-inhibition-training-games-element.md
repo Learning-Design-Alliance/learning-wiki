@@ -40,6 +40,12 @@ A series of four digital inhibition training games developed with Construct 3 pe
 ### Claims
 - [Situational Games Within Group Inhibition Gain](../claims/situational-games-within-group-inhibition-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Button-selection games** (drill inhibition): [Drill & Practice](../elements/drill-practice.md). Suppress automatic responses in Simon-task button-selection games across three difficulty stages.
+2. **Voice-recognition games** (drill inhibition): [Drill & Practice](../elements/drill-practice.md). Verbally respond while inhibiting conflicting visual and textual information in Stroop-based games.
+3. **Immediate feedback** (provide feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate feedback while the system records response times accurately.
+
 ## Related Designs
 - 
 

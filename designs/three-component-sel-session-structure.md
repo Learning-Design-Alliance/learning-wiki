@@ -45,6 +45,17 @@ Each intervention session followed a repeating three-part structure: a warm-up a
 ## Patterns Used
 - [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): running each emotional-skills session as a three-part cycle of warm-up check-in, role-play/emotional-training enactment, and closing reflection
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up check-in** (prepare): [Check In](../elements/check-in.md). Opens each 45-minute session with a warm-up and emotional check-in.
+2. **Core activity** (enact): [Role-Playing](../elements/role-playing.md). Runs a core activity such as role-play or emotional training.
+3. **Reflection and feedback** (reflect): [Reflection](../elements/reflection.md). Closes the session with reflection and feedback on emotional experiences and coping strategies.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Check-ins](../principles/check-ins.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - [Pavlodar Seven Week Soft Skills Program](pavlodar-seven-week-soft-skills-program.md)
 

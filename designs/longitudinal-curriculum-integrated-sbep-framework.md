@@ -41,6 +41,15 @@ The article presents a transferable framework for designing, integrating, and it
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated scenario** (immerse): [Simulation](../elements/simulation.md). Acts in CR-focused simulation scenarios embedded across the physiotherapy curriculum.
+2. **Clinical reasoning practice** (practice): no wiki element named. Interprets patient information and makes decisions through subjective interview, examination, and treatment planning.
+3. **Progressive recurrence** (deepen): no wiki element named. Meets progressively designed scenarios again across academic cycles throughout the degree.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [Pedagogical guides for facilitators and students supporting simulation scenario implementation](pedagogical-guides-sbep-facilitators-students.md)

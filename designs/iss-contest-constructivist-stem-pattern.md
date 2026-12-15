@@ -46,6 +46,20 @@ The ISS contest functioned as a STEM educational project implemented through con
 - [Iss Contest 110 Projects 54 Schools](../claims/iss-contest-110-projects-54-schools.md) [+M]
 - [Iss Participants Stem Enrollment](../claims/iss-participants-stem-enrollment.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): student teams launch from the authentic challenge of proposing ISS experiments, sustain inquiry with technical tutors, and produce experimentation proposals as tangible products evaluated through the contest
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic challenge** (engage): [Problem-Based Learning](../elements/problem-based-learning.md). Take up the authentic ISS research challenge as the driver of inquiry and solution development.
+2. **Team up** (organize): no wiki element named. Form small school teams, steered by mentors, to work on the challenge together.
+3. **Tutored proposal design** (create): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). With technical tutorship from research centres, industries, and universities, investigate a thematic area and generate an innovative experimentation proposal.
+4. **Contest** (assess): no wiki element named. Submit and compete with the developed project, with winning projects selected.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 - Mastery Learning

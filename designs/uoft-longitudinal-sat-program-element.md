@@ -42,6 +42,14 @@ A 7-month extracurricular SAT program for second-year medical students consistin
 - [Sat Program Satisfaction Modules Practical Sessions](../claims/sat-program-satisfaction-modules-practical-sessions.md) [+M]
 - [Sat Significant Confidence Teaching Skill Gains](../claims/sat-significant-confidence-teaching-skill-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Educational modules** (instruct): [Provide guidance](../elements/provide-guidance.md). Attend eight 2-h educational modules building pedagogy, communication, and teaching skills.
+2. **Practical teaching sessions** (perform): [Peer Teaching](../elements/peer-teaching.md). Teach in a graded progression from peer-to-peer small groups up to a large-group lecture.
+3. **Videotaped peer feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Review the videotaped teaching sessions with peer feedback to refine teaching skill.
+4. **Independent assignments** (consolidate): no wiki element named. Complete three independent assignments spread across the academic year.
+5. **Certificate completion** (certify): no wiki element named. Meet the mandatory attendance and completion requirements to earn the certificate.
+
 ## Related Designs
 - 
 

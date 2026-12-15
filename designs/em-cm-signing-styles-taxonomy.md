@@ -41,6 +41,12 @@ The article distinguishes two ASL signing styles for STEM vocabulary. English-mo
 - [Cm Sign Production Predicts Post Test Scores](../claims/cm-sign-production-predicts-post-test-scores.md) [+M]
 - [No Signing Style Difference Pre Post Gains](../claims/no-signing-style-difference-pre-post-gains.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Signed video lessons** (present content): [Direct instruction](../elements/direct-instruction.md). Presents STEM content through ASL lesson videos in either the CM visuospatial style or the EM linear, fingerspelled style.
+2. **Sign production** (enact): no wiki element named. Learners produce the STEM signs themselves rather than only observe them.
+3. **Post-test** (assess): [Summative Assessment](../elements/summative-assessment.md). Checks learners' STEM conceptual understanding after the lessons.
+
 ## Related Designs
 - 
 

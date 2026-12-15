@@ -47,6 +47,15 @@ The course was storyboarded by theme and restructured so online pre-class materi
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning first-exposure knowledge delivery to online pre-class podcasts and slides while reserving timetabled face-to-face time for consolidative tutorials, student-led discussion and hands-on practicals
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class podcasts and slides** (First exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). View lecture slides and listen to podcasts online before timetabled face-to-face sessions.
+2. **Consolidative tutorial** (Consolidation): [Class Discussion](../elements/class-discussion.md). Consolidate pre-class content through student-led discussion with sporadic OMBEA quizzes.
+3. **Hands-on practical** (Application): [In-Class Activities](../elements/in-class-activities.md). Progress to application and analysis through hands-on practical work.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Blended Learning](../patterns/blended-learning.md)

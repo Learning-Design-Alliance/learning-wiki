@@ -39,6 +39,12 @@ The article frames simulation-based training as the standard educational approac
 ### Claims
 - [Teamwork Communication Emergency Insecurity Profession Differences](../claims/teamwork-communication-emergency-insecurity-profession-differences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group team training** (grouping): [Small-Group Instruction](../elements/small-group-instruction.md). Interprofessional teams of physicians and nurses train together in small groups in a controlled environment.
+2. **Simulated emergencies** (simulate): [Simulation](../elements/simulation.md). Teams acquire technical and non-technical emergency care skills through simulation-based training.
+3. **Supervised repetitive practice** (refine): [Guided Practice](../elements/guided-practice.md). Learners repeat the emergency-care practice under close supervision.
+
 ## Related Designs
 - 
 

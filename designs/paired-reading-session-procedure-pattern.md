@@ -43,6 +43,16 @@ Each Paired Reading session follows a structured sequence: the tutee chooses a b
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Book choice** (text selection): no wiki element named. The tutee chooses a book above their independent reading ability.
+2. **Read together** (supported practice): [Guided Practice](../elements/guided-practice.md). The pair reads aloud together with the tutor supporting.
+3. **Read alone** (independent practice): [Fading](../elements/fading.md). Support drops away as the tutee reads alone while the tutor monitors.
+4. **Wait-time correction** (error correction): [Provide Feedback](../elements/provide-feedback.md). The tutor waits 4 or 5 seconds for self-correction before supplying the correct pronunciation.
+5. **Praise and resume** (reinforcement): [Provide Feedback](../elements/provide-feedback.md). The tutor praises the tutee and the pair returns to reading together.
+6. **Questioning** (comprehension check): [Structured Questioning](../elements/structured-questioning.md). The pair questions before, during and after reading using level-matched question mats.
+7. **Log progress** (ongoing assessment): [Formative Assessment](../elements/formative-assessment.md). Log books record each pair's progress as ongoing peer assessment through feedback.
+
 ## Related Designs
 
 - Paired Reading Programme Element

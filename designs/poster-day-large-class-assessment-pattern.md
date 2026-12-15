@@ -44,6 +44,14 @@ A lesson/module-level design in which student groups of four design and co-prese
 - [Students Perceive Poster Assessment Efficient Fair](../claims/students-perceive-poster-assessment-efficient-fair.md) [+M]
 - [Staff Perceive Posters Efficient Marking Immediate Feedback](../claims/staff-perceive-posters-efficient-marking-immediate-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Community-service project** (collaborate): no wiki element named. Work in a group of four on a shared community-service project experience.
+2. **Poster design** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Design a poster communicating and synthesizing the group's project learning.
+3. **Poster-day co-presentation** (present): [Whole-Class Sharing](../elements/whole-class-sharing.md). Co-present the poster to faculty assessors and peers in a 10-minute slot.
+4. **Assessor questions** (respond): no wiki element named. Answer questions from assessors and peers for five minutes.
+5. **Rubric-marked assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Receive a group mark from two faculty assessors and peers using a standardized marking rubric.
+
 ## Related Designs
 - 
 

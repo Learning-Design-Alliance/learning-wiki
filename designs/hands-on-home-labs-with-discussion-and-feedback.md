@@ -43,6 +43,17 @@ The article argues that reliable, engaging, inquiry-based hands-on labs can run 
 - Iolab Online Weekly Unit Three Phases [+M]
 - [Iolab Online Mechanics Fci Gain 0 55](../claims/iolab-online-mechanics-fci-gain-0-55.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Home hands-on lab** (experiment): [Experimentation](../elements/experimentation.md). Students run inquiry-based labs on their own equipment at home, tinkering and learning by trial-and-error.
+2. **Individual data and report** (write report): no wiki element named. Each student individually collects all data and writes their own report.
+3. **Discussion boards** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students post their individual work and questions on discussion boards visible to classmates and instructors.
+4. **Peer review** (review): [Peer Review](../elements/peer-review.md). Students review one another's work through the course's peer-review system.
+5. **Targeted feedback** (receive feedback): [Feedback](../elements/feedback.md). TAs and instructors give targeted feedback on students' work throughout the week.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

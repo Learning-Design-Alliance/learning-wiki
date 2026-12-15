@@ -45,6 +45,14 @@ A lesson-level design pattern for the comprehension phase of procedural skills t
 - [Refined Peyton Higher Skill Operation Scores](../claims/refined-peyton-higher-skill-operation-scores.md) [+M]
 - [Refined Peyton Higher Teaching Satisfaction](../claims/refined-peyton-higher-teaching-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form small teams** (organize): [Small-Group Instruction](../elements/small-group-instruction.md). Divides the batch into teams of 3-4 residents with one instructing physician per two groups.
+2. **Recite the steps** (recall): [Retrieval](../elements/retrieval.md). The resident recites the procedural steps for the team.
+3. **Demonstrate the operation** (perform): no wiki element named. The resident demonstrates the operation while teammates observe.
+4. **Observe and score** (assess): [Peer Review](../elements/peer-review.md). The resident observes a teammate with the scoring sheet, providing checks, reminders, and noted issues.
+5. **Receive immediate feedback** (refine): [Immediate Feedback](../elements/immediate-feedback.md). Peers and the supervising physician give immediate feedback on problems or deficiencies at each stage.
+
 ## Related Designs
 - 
 

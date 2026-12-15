@@ -41,6 +41,12 @@ The prototype structures gameplay as sequential assemblage levels whose componen
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Precedent exploration and practice** (prepare): no wiki element named. Explore precedents and practice before attempting the sequenced game levels.
+2. **Level 1: abstract assembly** (introduce): [Concrete Modeling](../elements/concrete-modeling.md). Assemble building components using approximate geometry represented by LEGO at LOD 200.
+3. **Level 2: precise assembly** (refine): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Progress from abstract to precise geometry by assembling with LOD 300 building geometry.
+
 ## Related Designs
 - [Bim Vr Farnsworth Prototype](bim-vr-farnsworth-prototype.md)
 

@@ -42,6 +42,15 @@ The VR package is structured as four distinct activities within the virtual envi
 ### Claims
 - Vr Paediatric Tracheostomy Training Package Vrevo [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Onboarding** (Orient): [Procedural Information](../elements/procedural-information.md). Teaches controller interactions and movement in the virtual environment.
+2. **Avatar history-taking** (Elicit history): [Simulation](../elements/simulation.md). Runs a verbal question-and-response conversation with the AI avatar of the patient's mother to gather tracheostomy-relevant history.
+3. **Algorithm tutorial** (Guide): [Guided Practice](../elements/guided-practice.md). Walks the user through the national algorithm step by step, stress-free, with assistive prompts.
+4. **Algorithm simulation assessment** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Exposes the user to a timed tracheostomy emergency with added triggers to simulate high pressure conditions.
+5. **Detailed feedback** (Feedback): [Provide Feedback](../elements/provide-feedback.md). Reports the number and sequence of steps performed along with the time taken.
+6. **Repetition** (Practice): [Practice](../elements/practice.md). Lets users repeat the tutorial and assessment until they feel competent.
+
 ## Related Designs
 - 
 

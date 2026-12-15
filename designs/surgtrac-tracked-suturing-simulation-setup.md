@@ -39,6 +39,12 @@ A previously validated simulation setup for basic open suturing consisting of a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated suturing practice** (practice): [Simulation](../elements/simulation.md). Practises basic open suturing tasks on the EduStitch pad held at a 45-degree angle.
+2. **Finger-tracking capture** (capture): no wiki element named. Has hand movements recorded and tracked by the tablet camera while performing the tasks.
+3. **Composite outcome score** (assess): [Assess performance](../elements/assess-performance.md). Is scored 0–100 on time and distance as the validated outcome measure of movement efficiency.
+
 ## Related Designs
 - 
 

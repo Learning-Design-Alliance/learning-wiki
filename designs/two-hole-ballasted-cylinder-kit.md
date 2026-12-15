@@ -39,6 +39,11 @@ Because the original Collection cylinder's irregular lead ballast “non si pres
 ### Claims
 - Ballasted Cylinder Equilibrium Maximum Incline [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Normal rolling** (baseline): [Concrete Modeling](../elements/concrete-modeling.md). Inserts the brass piece centrally and the wood piece offset so the cylinder rolls downhill normally.
+2. **Paradoxical equilibrium** (provoke): no wiki element named. Reverses the inserts so the cylinder stays in equilibrium on the incline, showing the paradox.
+
 ## Related Designs
 - 
 

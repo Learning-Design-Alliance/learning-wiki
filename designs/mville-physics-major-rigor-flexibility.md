@@ -43,6 +43,14 @@ The redesigned major requires '54 mandatory credits total, which includes a larg
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the major so students move from taught foundations in the required math/physics core, through research practice in the summer internship, to producing an authentic research artifact in the senior thesis
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (build foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Complete the required mathematics co-requisite and physics core as taught foundations.
+2. **Intermediate core** (deepen fundamentals): [Self-Paced Learning](../elements/self-paced-learning.md). Progress through the four-course 2000-level intermediate core at a student-chosen rate.
+3. **Special-topic electives** (specialize): no wiki element named. Take two 3000-level special-topic electives.
+4. **Summer research internship** (practice research): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Undertake research practice in a summer internship timed at the student's choosing.
+5. **Senior thesis** (produce research): [Performance-Based Assessment](../elements/performance-based-assessment.md). Produce an authentic research artifact in the senior research seminar with thesis.
+
 ## Related Designs
 - 
 

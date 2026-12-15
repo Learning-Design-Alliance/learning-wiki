@@ -39,6 +39,14 @@ A short-term professional development intervention consisting of "an extensive 1
 ### Claims
 - [Pd Training Improved Perceived Teacher Error Support](../claims/pd-training-improved-perceived-teacher-error-support.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory of errors as opportunity** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Cover theory on how and why student errors are a learning opportunity.
+2. **Strategy training** (instruct): [Provide guidance](../elements/provide-guidance.md). Train teachers in the analytic process-oriented cognitive strategy.
+3. **Practicing the steps** (practice): no wiki element named. Practice the four error handling steps.
+4. **Error source discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss potential sources of student errors and the three Brousseau obstacles.
+5. **Feedback sample work** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work with typical samples of written feedback collected during the pre-test.
+
 ## Related Designs
 - 
 

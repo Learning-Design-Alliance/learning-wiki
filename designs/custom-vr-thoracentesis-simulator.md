@@ -40,6 +40,12 @@ A custom-built VR thoracentesis simulator reconstructed a three-dimensional ches
 
 - [Students trained via VR report significantly greater satisfaction than students trained on real patients or a mannequin](../claims/vr-training-greater-satisfaction-ecg-training.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR procedure practice** (simulate): [Simulation](../elements/simulation.md). Practice thoracentesis in a 3D chest model reconstructed from anonymized patient CT and ultrasound images.
+2. **Guided needle insertion** (guide): [Provide guidance](../elements/provide-guidance.md). Insert the needle while following the simulator's visual guidance and anatomical labeling.
+3. **Real-time feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive real-time performance feedback on needle insertion angle, depth, and aspiration success.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,15 @@ The article's combined teaching model builds on CBL by adding IWCL, "emphasizing
 - [Iwcl Cbl Higher Practical Subject Scores](../claims/iwcl-cbl-higher-practical-subject-scores.md) [+M]
 - [Iwcl Cbl No Difference Physical Exam Proficiency](../claims/iwcl-cbl-no-difference-physical-exam-proficiency.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case analysis** (Analyze): [Case-Based Learning](../elements/case-based-learning.md). Analyzes clinical cases with interactive participation as the base of the combined model.
+2. **Theoretical review** (Review): no wiki element named. Reviews theoretical knowledge as part of the integrated clerkship curriculum.
+3. **Specialty physical examination** (Practice): [Practice](../elements/practice.md). Practices specialty physical examination skills matched to the subject's characteristics.
+4. **Outpatient shadowing** (Observe): no wiki element named. Shadows clinicians in outpatient settings for continuous clinical engagement.
+5. **Anatomical study** (Study): no wiki element named. Studies anatomy as one subject integrated into the clerkship curriculum.
+6. **Admission note writing** (Produce): no wiki element named. Writes admission notes as an authentic clinical task connecting theory to practice.
+
 ## Related Designs
 - 
 

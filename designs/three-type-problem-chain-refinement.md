@@ -40,6 +40,12 @@ The article replaces a generic numbered problem-chain output format with three d
 - [Trap Based Problem Chains Score Lower](../claims/trap-based-problem-chains-score-lower.md) [~M]
 - [Llm Simulation Reflection Enhances Teaching Plans](../claims/llm-simulation-reflection-enhances-teaching-plans.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Context-based chain** (introduce): [Problem Scenario](../elements/problem-scenario.md). Introduces new knowledge through scenarios.
+2. **Trap-based chain** (challenge): [Conceptual Questioning](../elements/conceptual-questioning.md). Poses medium- to high-difficulty questions that provoke critical thinking and productive failure.
+3. **Summary-based chain** (consolidate): no wiki element named. Supports review and further interest.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ A science learning intervention combining mobile augmented reality media with ST
 - [Mar Stem Higher Scientific Literacy](../claims/mar-stem-higher-scientific-literacy.md) [+M]
 - [Mar Stem Higher Science Achievement](../claims/mar-stem-higher-science-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **MAR tutorial** (prepare): [Provide guidance](../elements/provide-guidance.md). Learn to develop mobile augmented reality applications on the taught material before learning begins.
+2. **MAR-assisted STEM learning** (learn): no wiki element named. Work through science learning that combines mobile augmented reality media with STEM-based learning across seven meetings.
+3. **Assessment** (measure): [Summative Assessment](../elements/summative-assessment.md). Complete scientific literacy and science achievement measures at the end of the program.
+
 ## Related Designs
 - 
 

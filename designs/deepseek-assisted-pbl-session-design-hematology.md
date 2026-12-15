@@ -45,6 +45,18 @@ An augmented PBL session structure integrating DeepSeek V3, its R1 version and a
 - [Deepseek Pbl Four Of Five Exam Domains](../claims/deepseek-pbl-four-of-five-exam-domains.md) [+M]
 - [Deepseek Pbl No Procedural Skill Gain](../claims/deepseek-pbl-no-procedural-skill-gain.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AI-literacy preparation** (trains querying and appraisal): [Resource Evaluation](../elements/resource-evaluation.md). Residents receive explicit instruction in querying DeepSeek and critically appraising its generated information.
+2. **Case introduction** (launches the case): [Problem Scenario](../elements/problem-scenario.md). DeepSeek generates a case introduction with interactive prompts to open the session.
+3. **Diagnostic feedback** (corrects in real time): [Immediate Feedback](../elements/immediate-feedback.md). Residents propose diagnoses and receive real-time feedback on their diagnostic propositions.
+4. **Guided simulation** (scaffolds and simulates): [Simulation](../elements/simulation.md). DeepSeek offers personalized guidance and simulations of rare conditions.
+5. **Group integration** (synthesizes insights): [Class Discussion](../elements/class-discussion.md). The group integrates AI- and web-derived insights into the case work.
+6. **Collaborative wrap-up** (closes the session): [Class Discussion](../elements/class-discussion.md). The session ends with a collaborative wrap-up.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,17 @@ The article experiments with "four curriculum schedules for incorporating synthe
 ### Claims
 - [Cogcon Best Interleaved Underperforms](../claims/cogcon-best-interleaved-underperforms.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Books stage** (Build foundations): [Assigned Readings](../elements/assigned-readings.md). Reads the synthetic book corpus first, before any question answering, to establish domain knowledge.
+2. **Easy QA stage** (Simple retrieval): [Practice Testing](../elements/practice-testing.md). Answers easy questions on the books' content, with domains and personas mixed randomly within the stage.
+3. **Hard QA stage** (Deepen knowledge): [Practice Testing](../elements/practice-testing.md). Answers hard questions after the easy stage, progressing along cognitive difficulty.
+4. **Level-ordered progression** (Order by audience): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves through content ordered from High school to Researcher level within each stage in the Cognitive+Content variant.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

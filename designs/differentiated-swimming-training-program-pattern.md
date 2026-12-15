@@ -39,6 +39,17 @@ A lesson-level instructional pattern in which swimming instruction is differenti
 
 ### Claims
 
+## Patterns Used
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): organizing swimming lessons as a cycle that first diagnoses athletes' specialization-specific errors and starting abilities, then runs the same swimming-technique goals through varied exercise sets, equipment (fins, belts, partner assistance), and per-group plans with different dosage, intensity, and rest intervals
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Specialization and ability grouping** (differentiate): no wiki element named. Are placed in groups differentiated by long-term sport specialization and initial ability.
+2. **Equipment-assisted practice** (develop technique): [Practice](../elements/practice.md). Develop swimming equipment skills using fins, a net, auxiliary belts and partner assistance.
+3. **Specialization-specific exercises** (isolate parts): [Part-task practice](../elements/part-task-practice.md). Perform foot and hand exercises tailored to their sport specialization.
+4. **High-density training** (build volume): [Drill & Practice](../elements/drill-practice.md). Practice swimming techniques in high-density lessons with optimal rest pauses and increased volume through fins.
+5. **Group-plan progression** (pace dosage): no wiki element named. Work through their group's separate plan with its own exercise volume, intensity, rest intervals and repetitions.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ P3 is a transformed, introductory, calculus-based mechanics course for science a
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](../claims/fci-gain-increased-peer-instruction-harvard.md) [+M]
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](../claims/clasp-fci-normalized-gain.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Complex real-world problem** (anchor problem): [Problem Presentation](../elements/problem-presentation.md). Learners take up one of the semester's complex, real-world problems as the focus of each two-hour class meeting.
+2. **Group negotiation** (negotiate approaches): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students in groups of 4 negotiate approaches to the problem with minimally facilitated discussion.
+3. **Present to tutors** (present solutions): no wiki element named. Groups present their solutions to tutors.
+4. **Tutor probing** (probe reasoning): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Tutors probe the presented solutions with tutoring questions.
+
 ## Related Designs
 
 - [Projects and Practices in Physics (P3): a restructured introductory calculus-based mechanics course with group VPython modeling projects](p3-vpython-modeling-projects-element.md)

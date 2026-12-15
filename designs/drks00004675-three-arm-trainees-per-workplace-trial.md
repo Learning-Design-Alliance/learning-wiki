@@ -43,6 +43,13 @@ A registered prospective, single-center, rater-blinded, three-arm, parallel-grou
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Random assignment** (assign): no wiki element named. Laparoscopically-naive students, stratified by sex, are block-randomized into solo-training, paired-training, or control groups in a 2:2:1 ratio.
+2. **Baseline VR test** (measure baseline): [Assess performance](../elements/assess-performance.md). Students' basic laparoscopic skill on the VR trainer is measured before training so baseline-to-post-test improvement can be scored.
+3. **Training between tests** (train): [Practice](../elements/practice.md). Assigned students train on laparoscopic skills alone or in pairs between the tests, while the control group receives none.
+4. **Operative post-test** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students perform a cadaveric porcine laparoscopic cholecystectomy rated by blinded expert raters with OSATS as the primary outcome.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ A remote interactive STEM course in Lira District, Uganda, delivered to 2,931 le
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Get alerted** (Notify): no wiki element named. Receive Robocall and SMS alerts pointing to the scheduled radio lesson.
+2. **Listen to the radio lesson** (Instruct): no wiki element named. Tune in to the dedicated local radio broadcast at the scheduled time for their chosen language.
+3. **Respond by phone** (Respond): no wiki element named. Answer lesson prompts through USSD menus or by calling in live.
+4. **Build the dehydrator** (Apply): no wiki element named. Work through the 9-step Engineering Design Process to construct a solar-powered food dehydrator.
+5. **Be assessed in own language** (Assess): [Assess performance](../elements/assess-performance.md). Complete instruction and assessments delivered in the learner's chosen language.
+
 ## Related Designs
 - 
 

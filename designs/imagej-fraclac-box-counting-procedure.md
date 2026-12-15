@@ -40,6 +40,11 @@ A computational workflow in which students binarize an image in ImageJ (Process 
 ### Claims
 - Imagej Dimension 1 68 Agrees With Manual 1 69 [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Binarize the image** (prepare): [Procedural Information](../elements/procedural-information.md). Students convert the figure to black and white in ImageJ via Process → Binary → Make Binary before dimension estimation.
+2. **Run FracLac box-counting** (compute): [Data Analysis](../elements/data-analysis.md). Students run the FracLac plugin's box-counting scan to obtain the fractal dimension of the figure.
+
 ## Related Designs
 
 - [Manual grid-counting box-counting activity](manual-grid-counting-activity.md)

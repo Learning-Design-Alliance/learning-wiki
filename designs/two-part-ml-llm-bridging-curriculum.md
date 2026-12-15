@@ -40,6 +40,15 @@ The course is divided into two sequential, complementary components: Part 1 cove
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part 1: Foundations** (build foundations): no wiki element named. Establishes core competencies in data preprocessing, feature engineering, model selection and evaluation before LLM technologies appear.
+2. **Part 2: LLM applications** (extend learning): no wiki element named. Introduces LLM technologies as an extension of traditional machine learning rather than a separate paradigm.
+3. **Tool selection** (choose tools): [Decision-Making](../elements/decision-making.md). Develops tool-selection ability based on problem requirements.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

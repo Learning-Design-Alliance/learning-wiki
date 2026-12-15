@@ -39,6 +39,12 @@ The article specifies a five-part functional charter for a school clinical labor
 ### Claims
 - [Wallin 1911 Retardation Prevalence Ratios](../claims/wallin-1911-retardation-prevalence-ratios.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clinical examination** (diagnose): [Assess performance](../elements/assess-performance.md). Examines the exceptional child with graded serial tests, form-board and sensory-motor tests, standardized intellectual tests, and anthropometric measures.
+2. **Percentile plotting** (benchmark): [Data Analysis](../elements/data-analysis.md). Plots percentile curves for each child against reliable norms for typical normal children.
+3. **Clearing-house placement** (place): no wiki element named. Places the examined child in an appropriate special school or institution through the clearing-house.
+
 ## Related Designs
 
 - [Bureau of school research as a central clearing-house for educational data](wallin-1911-bureau-school-research.md)

@@ -42,6 +42,14 @@ An exhibition of historical instruments from the University of Ferrara's physics
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Painting observation** (orient): no wiki element named. Visitors begin by looking closely at details in the metaphysical paintings.
+2. **Game of correspondences** (introduce): no wiki element named. Correspondences between the paintings and the objects introduce the scientific instruments.
+3. **Five themed sections** (explore): no wiki element named. Visitors move through sections pairing historical instruments with metaphysical paintings and period documents.
+4. **Guided visit deepening** (deepen): [Provide guidance](../elements/provide-guidance.md). School groups are taken through the instruments with technological deepening and the scientists' human stories.
+5. **Interactive physics lab** (experiment): [Experimentation](../elements/experimentation.md). Younger visitors go hands-on with physics in interactive laboratories.
+
 ## Related Designs
 - 
 

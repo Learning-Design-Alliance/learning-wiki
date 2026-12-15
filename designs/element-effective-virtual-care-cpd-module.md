@@ -46,6 +46,13 @@ This is an asynchronous online continuing professional development module launch
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the module** (Access): no wiki element named. Logs into the MDcme.ca platform to work through the asynchronous online module at their own pace.
+2. **Study the content** (Instruct): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watches embedded video content covering virtual visit etiquette, technology troubleshooting, adapted physical examinations, documentation, and remuneration.
+3. **Check and reflect** (Practice): [Practice Testing](../elements/practice-testing.md). Answers embedded knowledge-check quizzes and responds to reflective questions interspersed in the module.
+4. **Earn CPD credit** (Certify): no wiki element named. Completes the module to receive certified Mainpro+ continuing professional development credits.
+
 ## Related Designs
 - 
 

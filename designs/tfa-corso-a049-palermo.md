@@ -38,6 +38,14 @@ Il TFA è un corso di formazione iniziale per il conseguimento del titolo di abi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Entrance selection** (admission): [Assess performance](../elements/assess-performance.md). Candidates must pass the entrance tests — a selection test plus written and oral exams — before entering the course.
+2. **Coursework** (instruction): no wiki element named. Learners earn 60 CFU, split between educational sciences and disciplinary didactics for mathematics and physics.
+3. **Tirocinio** (practice): [Application](../elements/application.md). Learners carry out 475 hours of direct and indirect internship in real school settings.
+4. **Relazione finale** (documentation): no wiki element named. The internship closes with the learner producing a final report on the experience.
+5. **Esame di abilitazione** (certification): [Final Exam](../elements/final-exam.md). Learners sit the final qualification exam that grants the teaching abilitation title.
+
 ## Related Designs
 - 
 

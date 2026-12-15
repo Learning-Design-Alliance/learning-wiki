@@ -40,6 +40,13 @@ A brief training program developed by psychologists and child and family practit
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic presentations** (instruct): [Direct instruction](../elements/direct-instruction.md). Presents the five topics' content, from barriers to father engagement to planning father-inclusive practice.
+2. **Video vignettes** (model): [Demonstration](../elements/demonstration.md). Shows father-engagement situations on video for practitioners to observe.
+3. **Active skills training** (rehearse): [Role-Playing](../elements/role-playing.md). Has practitioners rehearse engagement skills through roleplay with feedback.
+4. **Group activities and discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Has groups work through and discuss the five topics together.
+
 ## Related Designs
 - 
 

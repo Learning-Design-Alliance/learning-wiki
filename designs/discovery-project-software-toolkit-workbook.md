@@ -41,6 +41,15 @@ The pilot used a chain of mostly free tools: Stellarium for basic concepts such 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic concepts** (build foundations): [Digital Tools](../elements/digital-tools.md). Explore co-ordinate systems and magnitudes in the Stellarium planetarium software.
+2. **Asteroid detection** (spot candidates): [Digital Tools](../elements/digital-tools.md). Detect asteroids from images using Astrometrica.
+3. **Image analysis** (analyse data): [Data Analysis](../elements/data-analysis.md). Reduce images and produce light curves with Maxim DL and MuniWin.
+4. **Checking prior discoveries** (verify novelty): [Digital Tools](../elements/digital-tools.md). Check candidate objects against the VSX and Catalina Sky Survey databases.
+5. **Detailed light curve analysis** (characterise variables): [Data Analysis](../elements/data-analysis.md). Carry out detailed light curve analysis of variable stars in WinEffect.
+6. **Workbook recording and exercises** (record progress): [Drill & Practice](../elements/drill-practice.md). Record progress and work through the printed workbook's short exercises alongside the tool chain, including when software fails.
+
 ## Related Designs
 - 
 

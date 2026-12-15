@@ -43,6 +43,18 @@ The paper develops a framework for modeling at the upper-division level, portray
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): structuring upper-division lab investigations as an iterative cycle in which students construct a model of the physical process, derive predictions, collect and analyze measurement data, compare predictions against observations, and refine the model (extended here to also model the measurement tools themselves)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model Construction** (build model): no wiki element named. Construct a model of a real-world physical process being investigated.
+2. **Prediction** (derive predictions): [Prediction](../elements/prediction.md). Make predictions about how the physical system will behave.
+3. **Measurement Modeling** (model tools): no wiki element named. Create a model of the measurement tools themselves.
+4. **Data Interpretation** (interpret data): [Data Analysis](../elements/data-analysis.md). Use the measurement model to interpret data and understand measurement limitations.
+5. **Comparison** (test predictions): no wiki element named. Compare the collected data against the earlier predictions.
+6. **Refinement** (refine model): [Model Revision](../elements/model-revision.md). Refine the model in light of the comparison.
+
+## Principles Applied
+- [Modeling](../principles/modeling.md)
+
 ## Related Designs
 - 
 

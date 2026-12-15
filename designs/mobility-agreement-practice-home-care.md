@@ -48,6 +48,14 @@ The Mobility Agreement is a plan negotiated and prepared jointly by the home car
 - [Home Care Cycle Combination Distribution](../claims/home-care-cycle-combination-distribution.md) [+M]
 - Expansive Learning Cycle Micro Cycles Work Encounters [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Negotiate the Mobility Agreement** (commit): [Learning Contracts](../elements/learning-contracts.md). Jointly negotiate and prepare a plan of daily exercises with the home care worker.
+2. **Study the exercise booklet** (guide): [Provide guidance](../elements/provide-guidance.md). Use the illustrated booklet that graphically describes the typical exercises.
+3. **Record in the care plan** (anchor): no wiki element named. Write the agreed exercises into the client's care plan.
+4. **Re-enact in home care visits** (practice): [Practice](../elements/practice.md). Re-enact the agreement in regular encounters through joint physical actions and verbal and gestural exchanges.
+5. **Embed in daily routines** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Integrate mobility work into daily chores at home to break the fear-of-falling cycle.
+
 ## Related Designs
 - 
 

@@ -47,6 +47,15 @@ DSI lessons follow a six-phase inquiry cycle that runs from "inquisition, beginn
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring DSI lessons as a six-phase inquiry cycle that moves from an initial question through investigation to sharing findings, with teacher facilitation across the phases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inquisition** (launch): [Question Formulation](../elements/question-formulation.md). Opens the lesson cycle from a question to investigate.
+2. **Acquisition** (gather): no wiki element named. Carries the inquiry forward through the cycle's first intermediate phase.
+3. **Supposition** (conjecture): no wiki element named. Continues the cycle through its second intermediate phase.
+4. **Implementation** (investigate): no wiki element named. Carries the inquiry through the cycle's third intermediate phase.
+5. **Summation** (conclude): no wiki element named. Works through the cycle's final intermediate phase.
+6. **Exhibition** (share): no wiki element named. Closes the cycle by communicating the inquiry's findings.
+
 ## Related Designs
 
 - [Guided inquiry learning model via Liewelyin's six-stage inquiry cycle](guided-inquiry-six-stage-cycle-liewelyin.md)

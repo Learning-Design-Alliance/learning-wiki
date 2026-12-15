@@ -42,6 +42,13 @@ The SAFE-OB course embodies a short-course design pattern in which interaction, 
 ### Claims
 - [Safe Ob Knowledge Skill Retention Sustained](../claims/safe-ob-knowledge-skill-retention-sustained.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Minimal lectures** (orient): no wiki element named. Receive only minimal lecturing, since interaction rather than lecturing carries the learning.
+2. **Scenario teaching** (apply): [Problem Scenario](../elements/problem-scenario.md). Work through emergency obstetric scenarios.
+3. **Skills sessions** (practice): [Simulation](../elements/simulation.md). Practice emergency obstetric anesthesia skills with simulation-based assessment tools.
+4. **Small-group discussion** (discuss): [Small-Group Instruction](../elements/small-group-instruction.md). Discuss in small groups within the low faculty-to-participant ratio and share experiences for contextual relevance.
+
 ## Related Designs
 - 
 

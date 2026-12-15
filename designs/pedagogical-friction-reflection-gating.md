@@ -43,6 +43,13 @@ The article introduces pedagogical friction as a first-class architectural primi
 ### Claims
 - [Reflection Gate Distinguishes Low Effort Defenses](../claims/reflection-gate-distinguishes-low-effort-defenses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Written defense** (elicit reasoning): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The /challenge step has the student write a defense of their draft before any revision support.
+2. **Gate check** (assess effort): [Assess performance](../elements/assess-performance.md). The reflection gate scores the defense for length, reasoning markers, and topical relevance.
+3. **Coached attempts** (coach): [Provide guidance](../elements/provide-guidance.md). If the defense is thin, the gate coaches rather than answers, up to two turns per question.
+4. **Unlock** (deliver feedback): [Provide Feedback](../elements/provide-feedback.md). Once the defense shows genuine effort, the revision suggestion is unlocked.
+
 ## Related Designs
 - 
 

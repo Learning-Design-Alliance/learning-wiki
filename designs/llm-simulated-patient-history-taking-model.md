@@ -43,6 +43,11 @@ The article configures a large language model (ChatGPT-5.2, temperature 0.7, top
 - [Ai Simulated Patient Checklist Completion Gynecology](../claims/ai-simulated-patient-checklist-completion-gynecology.md) [+M]
 - [Ai Simulated Patient Osce Scores Gynecology](../claims/ai-simulated-patient-osce-scores-gynecology.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated patient encounter** (simulates patient): [Simulation](../elements/simulation.md). Enters a text-based encounter with an LLM configured to behave as a real gynecological patient drawn from a predefined case script.
+2. **History-taking interview** (practice): [Role-Playing](../elements/role-playing.md). Acts as the interviewer, questioning the patient in lay language and systematically eliciting history and diagnostic clues that are withheld unless asked.
+
 ## Related Designs
 
 - [Three-component prompt construction framework for LLM-driven virtual simulated patients](vsp-prompt-three-component-framework.md)

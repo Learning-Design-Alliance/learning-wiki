@@ -40,6 +40,17 @@ The study's treatment was worked into normal class structure: students could ear
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeled in-class viewing** (models): [Modeling](../elements/modeling.md). The class first watches one story of each type together, modeling note-taking and fostering retention.
+2. **Guided discussion** (discusses): [Class Discussion](../elements/class-discussion.md). Learners are led in a brief discussion of rivalry and the stories they just viewed.
+3. **Assigned comics exposure** (exposes): no wiki element named. Students read or watch the eight pre-selected comic strips or cartoons to earn extra credit.
+4. **Note-taking** (summarizes): no wiki element named. Students take notes describing characters and scenarios and explaining in their own words what the comics meant.
+5. **Turn in notes** (submits): no wiki element named. Students hand in their notes on the assigned comics or cartoons for extra credit.
+
+## Principles Applied
+- [Note-taking](../principles/note-taking.md)
+
 ## Related Designs
 - 
 

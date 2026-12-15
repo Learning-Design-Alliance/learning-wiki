@@ -41,6 +41,13 @@ The article introduces a pictorial framework in which states of multiple quantum
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bracket ground rules** (prerequisite): no wiki element named. Accepts only that the four basic bracket expressions equal 1 or 0.
+2. **Box-grid states** (depiction): [Visual Imagery](../elements/visual-imagery.md). Reads states of multiple quantum coins drawn as box grids showing how much is in each part of the state.
+3. **Measurement action** (rule-learning): no wiki element named. Learns how measurements act on the diagrams by preserving or annihilating rows.
+4. **Teleportation walkthrough** (application): [Worked Examples](../elements/worked-examples.md). Follows the framework applied to teleportation step by step.
+
 ## Related Designs
 
 - [Alluvial and bubble diagram representations of student pathways through a physics major](pathway-alluvial-bubble-diagram-representations.md)

@@ -43,6 +43,12 @@ The article develops an intervention that integrates the two common word problem
 - [Integrated Wm Sketchnote Improves Word Problem Solving Dyscalculia](../claims/integrated-wm-sketchnote-improves-word-problem-solving-dyscalculia.md) [+M]
 - [Wm Training 17 6 Percent Posttest Improvement](../claims/wm-training-17-6-percent-posttest-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Working memory training** (activate): [Visual Imagery](../elements/visual-imagery.md). Trains rehearsal, mental imagery, narrative, visuo-spatial, encoding, and grouping strategies as schematic-based instruction that activates numerical knowledge.
+2. **Sketchnote workshop** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners sketchnote as a cognitive strategy to utilize and manipulate the knowledge activated in training.
+3. **Word problem solving** (apply): no wiki element named. Learners apply the integrated strategies to addition word problems, the unit's target goal.
+
 ## Related Designs
 - 
 

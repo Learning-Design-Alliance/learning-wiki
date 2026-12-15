@@ -38,6 +38,14 @@ Conditioned writing is an approach to teaching Chinese essay writing, developed 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit directions and conditions** (instruct): [Direct instruction](../elements/direct-instruction.md). Receive explicit instructions, framed as directions and conditions, for composing the essay.
+2. **Sample reading** (model): no wiki element named. Study sample texts that are combined with writing practice.
+3. **Guided question sets** (guide): [Structured Questioning](../elements/structured-questioning.md). Respond to question sets in the CWB system whose directions and conditions steer each writing move.
+4. **Progressive writing practice** (practise): [Practice](../elements/practice.md). Build writing ability step by step, from phrases up to the full essay.
+5. **Compose through writing processes** (compose): no wiki element named. Produce the essay while planning, translating, reviewing, and monitoring.
+
 ## Related Designs
 - 
 

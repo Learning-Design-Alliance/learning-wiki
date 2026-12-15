@@ -43,6 +43,15 @@ This element is the early-elementary implementation of the Self-Determined Learn
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): the design's core sequence is the SDLMI's plan–monitor–act cycle, in which young learners set a learning goal, act on a plan toward it, self-monitor progress and adjust, matching the pattern's explicit plan–monitor–act regulation policy adapted to ages 5-6
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set a learning goal** (plan): [Goal Setting](../elements/goal-setting.md). The young learner sets a learning goal to work toward.
+2. **Act on the plan** (act): no wiki element named. The learner acts on a plan toward the goal.
+3. **Monitor and adjust** (monitor): [Self-Monitoring](../elements/self-monitoring.md). The learner self-monitors progress toward the goal and adjusts.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

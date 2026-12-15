@@ -40,6 +40,12 @@ The pilot study involved 36 students, of whom 30 were present at both data colle
 - Pilot Pretest Control Group Significantly Higher Vks [+M]
 - [Pilot Posttest Gap Between Groups Narrowed](../claims/pilot-posttest-gap-between-groups-narrowed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-measures** (measure baseline): [Assess performance](../elements/assess-performance.md). At the beginning, learners complete the written vocabulary-learning-strategy questionnaire and rate 30 Italian words on the VKS.
+2. **Podcast vocabulary learning** (learn vocabulary): no wiki element named. Over the 4-month period, learners study Italian vocabulary — the experimental group with self-made German–Italian audio podcasts, the control group without podcasts.
+3. **Post-measures** (measure outcomes): [Assess performance](../elements/assess-performance.md). At the end, learners retake the VKS and the strategy questionnaire after the 4-month period.
+
 ## Related Designs
 - 
 

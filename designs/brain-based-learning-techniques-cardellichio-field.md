@@ -43,6 +43,13 @@ The article adopts four brain-based learning techniques introduced by Cardellich
 - [Mental Group Postponed Retention Advantage](../claims/mental-group-postponed-retention-advantage.md) [+M]
 - [Technology Brain Based Group Post Test Advantage](../claims/technology-brain-based-group-post-test-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hypothetical thinking** (hypothesize): no wiki element named. Classroom activities prompt students to construct hypotheses about the science content.
+2. **Application of symbol systems** (translate representations): no wiki element named. Students translate between verbal and symbolic representations of the content.
+3. **Analysis of point of view** (analyse viewpoints): [Perspective-Taking](../elements/perspective-taking.md). Students analyse viewpoints to make new associations in the science content.
+4. **Web analysis** (map connections): [Concept Map](../elements/concept-map.md). Students explore relationships between concepts to stimulate connection-making.
+
 ## Related Designs
 - 
 

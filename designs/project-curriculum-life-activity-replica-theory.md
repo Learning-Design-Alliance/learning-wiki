@@ -41,6 +41,12 @@ The organizing theory of Wells' project curriculum holds that "each phase of sch
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Family roles** (organize): [Role-Playing](../elements/role-playing.md). Children are organized as families and take assigned roles that persist across the school year.
+2. **Dramatized year** (dramatize): [Act It Out](../elements/act-it-out.md). The year's work is dramatized so that each phase of school work enacts a replica of a life activity.
+3. **Life-activity school work** (motivate): no wiki element named. Children work on school skills like arithmetic, with doll families providing the motivation within the life activity.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,18 @@ A 90-minute simulation session for internal medicine interns on postarrest care,
 - [A post-ROSC simulation curriculum increased intern knowledge of post-ROSC hemodynamic and respiratory targets](../claims/post-rosc-simulation-increased-knowledge-targets.md) [+W]
 - [Most learners reported the session improved their confidence in caring for post-ROSC patients, communication, and leadership skills](../claims/learners-reported-session-improved-skills.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VT arrest case** (perform): [Simulation](../elements/simulation.md). Interns manage a ventricular tachycardia arrest in the ICU, alternating between participant and observer roles.
+2. **Debrief on case 1** (debrief): [Debrief](../elements/debrief.md). Facilitators lead a structured PEARLS debrief on the ventricular tachycardia case.
+3. **Chalk talk** (teach): [Conceptual Overviews](../elements/conceptual-overviews.md). Faculty give a chalk talk reviewing a post-ROSC framework between the two cases.
+4. **PEA arrest case** (perform): [Simulation](../elements/simulation.md). Interns manage a pulseless electrical activity arrest in an acute care setting, again alternating roles.
+5. **Debrief on case 2** (debrief): [Debrief](../elements/debrief.md). Facilitators lead a structured PEARLS debrief on the pulseless electrical activity case.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

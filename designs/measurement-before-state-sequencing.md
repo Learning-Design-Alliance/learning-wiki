@@ -40,6 +40,17 @@ The course sequences linear polarization, measurement, system quantity, state, v
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Linear polarization** (foundation): no wiki element named. Starts the path with linear polarization before any quantum state notion.
+2. **Measurement without state** (framing): no wiki element named. Treats measurement and system quantity without resorting to the concept of state.
+3. **State as perspective** (reframing): no wiki element named. Introduces the postponed state and vector as a change of perspective on already-discussed phenomena.
+4. **Superposition to entanglement** (extension): [Cognitive Load Management](../elements/cognitive-load-management.md). Builds to superposition, interference, and entanglement while keeping the formalism restricted to manage load.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+- [Cognitive Load Management](../principles/cognitive-load-management.md)
+
 ## Related Designs
 - 
 

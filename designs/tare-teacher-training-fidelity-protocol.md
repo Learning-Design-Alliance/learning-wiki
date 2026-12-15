@@ -39,6 +39,14 @@ The study trained experimental teachers over approximately 30 hours of seminars,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Seminars** (train): [Direct instruction](../elements/direct-instruction.md). Trains teachers in TPSR through approximately 30 hours of seminars.
+2. **Guides and posters** (resource): no wiki element named. Supplies a Quick Guide to Hellison's Methodology and TPSR level posters as teaching aids.
+3. **Ongoing support** (coach): [Coaching](../elements/coaching.md). Supports teachers during implementation with three-weekly meetings plus daily telephone/email availability.
+4. **Fidelity video-recording** (monitor): [Assess performance](../elements/assess-performance.md). Monitors implementation fidelity by video-recording every sixth PE session coded with the TARE instrument's nine categories.
+5. **Self-evaluation** (reflect): [Self-Assessment](../elements/self-assessment.md). Teachers complete self-evaluation questionnaires after their filmed sessions.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,15 @@ A 90-minute interactive workshop for medical residents and fellows (postgraduate
 - [Teaching Procedures Workshop Attitudes Improved](../claims/teaching-procedures-workshop-attitudes-improved.md) [+M]
 - [Workshop Course Evaluations Positive 4 8 To 5 0](../claims/workshop-course-evaluations-positive-4-8-to-5-0.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the teaching models** (teach models): no wiki element named. Residents learn Gagne's instructional design model together with Peyton's four-step model and deliberate practice.
+2. **Role-play curriculum design** (apply): [Role-Playing](../elements/role-playing.md). Small groups role-play applying Gagne's model to create a handwashing curriculum.
+3. **Pre/post evaluation** (evaluate): no wiki element named. Participants complete paired pre and post surveys on the workshop.
+
+## Principles Applied
+- [Evidence-Based Teaching and Scientific Reasoning](../principles/evidence-based-teaching-and-scientific-reasoning.md)
+
 ## Related Designs
 - 
 

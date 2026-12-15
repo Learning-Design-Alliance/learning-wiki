@@ -40,6 +40,13 @@ The paper describes a laboratory session, held before any electromagnetic induct
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Free experimentation** (explore): [Experimentation](../elements/experimentation.md). Students in couples freely experiment with the relative motion of a magnet and a rigid filiform circuit before any induction discourse.
+2. **Formula in the magnet frame** (invent): [Invention](../elements/invention.md). After about an hour, students devise a formula describing what they saw, first spontaneously in the magnet reference frame.
+3. **Formula in the coil frame** (re-represent): no wiki element named. Students then describe the same observed motion with a formula in the frame of the moving coil.
+4. **Locality-principle guess** (guide): [Provide guidance](../elements/provide-guidance.md). The instructor suggests guessing a formula that obeys the locality principle, intervening as little as possible.
+
 ## Related Designs
 - 
 

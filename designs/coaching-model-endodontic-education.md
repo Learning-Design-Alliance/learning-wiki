@@ -42,6 +42,12 @@ The article proposes a model in which a coaching approach enhances endodontic ed
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Coaching relationship** (builds trust): no wiki element named. Establishes absolute trust, clarified roles and expectations, and psychological safety for the coaching conversations.
+2. **Coaching in the moment** (guides performance): [Coaching](../elements/coaching.md). Provides individualized coaching during clinical teaching sessions at the chairside, structured around the GROW model.
+3. **Coaching over time** (reviews development): [Coaching](../elements/coaching.md). Holds periodic development reviews away from the chairside that target Bandura's four sources of self-efficacy.
+
 ## Related Designs
 - 
 

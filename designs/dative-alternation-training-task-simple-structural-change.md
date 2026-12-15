@@ -39,6 +39,12 @@ The learning target and task of the experiment: the English dative alternation, 
 ### Claims
 - [Negative Feedback Types Dative Alternation Experiment](../claims/negative-feedback-types-dative-alternation-experiment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training on the alternation** (teach structure): [Direct instruction](../elements/direct-instruction.md). Trains all subjects on the English dative alternation presented as a simple structural change.
+2. **Error-eliciting task** (elicit errors): [Practice](../elements/practice.md). Learners perform the dative-alternation task, which elicits errors for the feedback manipulation.
+3. **Feedback delivery** (correct): [Provide Feedback](../elements/provide-feedback.md). One of the different feedback types is delivered on the errors learners produced.
+
 ## Related Designs
 - 
 

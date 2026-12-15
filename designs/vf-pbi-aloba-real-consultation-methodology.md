@@ -45,6 +45,14 @@ The article describes a VF methodology grounded in Lesser's problem-based interv
 - [Vf Real Consultations Increases Self Perceived Empathy](../claims/vf-real-consultations-increases-self-perceived-empathy.md) [+M]
 - [Vf Real Consultations Challenges Discomfort Theory Linkage](../claims/vf-real-consultations-challenges-discomfort-theory-linkage.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real consultation** (perform): no wiki element named. Hold a real primary care consultation with a real patient, taped close to the session date.
+2. **Present recording** (present): [Video-Based Reflection](../elements/video-based-reflection.md). Present the pre-recorded interview to a group of peers for joint review.
+3. **Self-assessment** (self-assess): [Self-Assessment](../elements/self-assessment.md). Verbalize their self-image and self-assess with the facilitator's help.
+4. **Facilitated feedback** (receive feedback): [Feedback](../elements/feedback.md). Receive feedback from colleagues and two facilitators, linked to communication theories.
+5. **Microanalysis and alternatives** (refine): [Debrief](../elements/debrief.md). Microanalyze exact words and non-verbal communication and find alternatives to less effective behaviors.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The article's instructional design divides the session into pre-class preparatio
 ### Claims
 - [Student Works Audience Tailored Peer Evaluation](../claims/student-works-audience-tailored-peer-evaluation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (diagnose readiness): [Formative Assessment](../elements/formative-assessment.md). Students complete a pre-class questionnaire assessing their prior knowledge and readiness before the session.
+2. **Anchoring Phase** (engage attention): [Gain attention](../elements/gain-attention.md). Film clips open the ten-minute anchoring phase to capture learner focus.
+3. **Realizing Phase** (create artifact): [In-Class Activities](../elements/in-class-activities.md). Student groups create a precision science communication work (mask design) on 'oral health' for their assigned audience.
+4. **Sharing and evaluation** (share, evaluate): [Peer Review](../elements/peer-review.md). Groups share their works and receive multi-dimensional, multi-source evaluation of the audience-tailored artifacts.
+5. **Post-class extended learning** (extend): no wiki element named. Learning continues beyond the session through post-class extension activities.
+
 ## Related Designs
 - 
 

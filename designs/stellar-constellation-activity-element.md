@@ -47,6 +47,15 @@ A 45-minute outreach activity at the Nottingham Trent University observatory in 
 - [The activity shifted pupils' justifications for why constellation stories change toward cultural change rather than star locations](../claims/constellation-activity-shifts-cultural-justification-q6.md) [+W]
 - [After the activity, a majority of participants would create a constellation to please a king rather than follow scientific precision](../claims/constellation-activity-political-influence-q7.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-activity questionnaire** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Complete a pre-activity questionnaire modelled on the Astronomy Diagnostic Tool.
+2. **Cultural role-play** (perspective-taking): [Role-Playing](../elements/role-playing.md). Join one of two groups role playing Explorers or Natives from a different cultural background.
+3. **Constellation creation** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Develop stellar constellations and stories in the planetarium using artefacts and themed handouts.
+4. **Present and discuss** (share): [Class Discussion](../elements/class-discussion.md). Present and discuss their constellations with the other group.
+5. **Closing stories** (contextualize): no wiki element named. Hear the Greek Orion story and the Plough's use by escaping slaves.
+6. **Post-activity questionnaire** (measure): [Summative Assessment](../elements/summative-assessment.md). Complete a post-activity questionnaire to assess what was learned.
+
 ## Related Designs
 - 
 

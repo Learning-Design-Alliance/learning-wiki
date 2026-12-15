@@ -41,6 +41,14 @@ The professional development pattern proceeds in stages: test the interactive ac
 - [Teachers Positive Reaction Rsa Training](../claims/teachers-positive-reaction-rsa-training.md) [+M]
 - [Manual Reader Questionnaire Ratings](../claims/manual-reader-questionnaire-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activity pilot** (test): [Simulation](../elements/simulation.md). Tests the interactive space-time activity with varied audiences and students.
+2. **Topic selection** (select): [Formative Assessment](../elements/formative-assessment.md). Uses questionnaire results to choose the topics that can be treated effectively with teachers.
+3. **Model definition** (guide): [Provide guidance](../elements/provide-guidance.md). Dedicates part of the work to defining the model, its simplifications and guiding discussion.
+4. **Teacher course trial** (refine): no wiki element named. Tests and finalizes the methodology with another teacher training course.
+5. **Open manual** (package): no wiki element named. Collects all material in an open access manual with guidelines and tricks for autonomous classroom use.
+
 ## Related Designs
 - 
 

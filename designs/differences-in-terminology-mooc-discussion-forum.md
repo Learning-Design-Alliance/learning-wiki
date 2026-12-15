@@ -48,6 +48,13 @@ A Week 1 discussion forum in two FutureLearn MOOCs (SMART-ASD and Good Practice 
 - [Learners saw the diagnostic label as facilitating understanding and access to support, yet autistic self-advocates experienced disclosure as a disability category conflicting with their identity](../claims/diagnostic-label-support-versus-identity-conflict.md) [+W]
 - [The umbrella term 'autism spectrum' received mixed reception: some self-advocates felt it overshadowed their uneven profile of strengths and weaknesses, while others along with families welcomed a single continuum](../claims/autism-spectrum-umbrella-term-mixed-reception.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background input** (orient): no wiki element named. Are given background information and findings from Kenny et al. (2016) to establish a common level of knowledge before discussing.
+2. **Terminology questions** (prompt): [Discussion Prompt](../elements/discussion-prompt.md). Are asked what names and terms they use when talking about autism and how important the issue of different terms is.
+3. **Week 1 forum discussion** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Post comments in the Week 1 forum sharing the terms they use and weighing how much terminology matters.
+4. **Facilitated interaction** (facilitate): no wiki element named. Have their comments monitored and their interaction fostered by a faculty member and a doctoral student.
+
 ## Related Designs
 - 
 

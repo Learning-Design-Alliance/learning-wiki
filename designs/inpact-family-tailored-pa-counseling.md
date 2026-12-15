@@ -40,6 +40,14 @@ A year-long counseling intervention in which parents received "tailored counseli
 - [Family Counseling Decreased Mvpa Children](../claims/family-counseling-decreased-mvpa-children.md) [+M]
 - [Ktk Season Interaction Counseling Effect](../claims/ktk-season-interaction-counseling-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (Orient): no wiki element named. Introduces parents to the nine behavior change techniques for supporting children's physical activity.
+2. **Face-to-face counseling and goal setting** (Coach): [Coaching](../elements/coaching.md). Researchers oriented in behavior change counseling work with each family to write and sign personalized physical activity goals.
+3. **Phone counseling** (Follow up): [Self-Assessment](../elements/self-assessment.md). Sessions at two and five months have parents evaluate their progress and address barriers to their goals.
+4. **Monthly tip e-mails** (Sustain): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Seasonal tips arrive each month to help families keep applying the techniques in changing contexts.
+5. **Independent period** (Fade): [Fading](../elements/fading.md). Support is withdrawn entirely for the last six months so families carry on without researcher contact.
+
 ## Related Designs
 - 
 

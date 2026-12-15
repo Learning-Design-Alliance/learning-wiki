@@ -39,6 +39,17 @@ A reusable instructional-research pattern in which a fixed list of uncommon voca
 ### Claims
 - [Learning Sprint Behavioral Accuracy Gain](../claims/learning-sprint-behavioral-accuracy-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word assignment** (allocate): no wiki element named. The class receives its semi-randomly assigned share of the uncommon vocabulary list to teach.
+2. **Daily sprint lessons** (practice): no wiki element named. Practices its assigned words in short daily sessions focused on phonemic awareness, phonics, and writing.
+3. **Grapheme-phoneme activities** (decode): [Practice](../elements/practice.md). Works through phonics and writing activities that direct attention to grapheme-phoneme relationships instead of rote visual memorization.
+4. **Progress tracking** (engage): no wiki element named. Follows display boards and progress trackers that sustain engagement across the two-week sprint.
+
+## Principles Applied
+- [Skills Sprint](../principles/skills-sprint.md)
+- [Phonics](../principles/phonics.md)
+
 ## Related Designs
 - 
 

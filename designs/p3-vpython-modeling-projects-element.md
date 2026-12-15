@@ -43,6 +43,13 @@ P3 is a newly adopted format of introductory calculus-based mechanics at Michiga
 - [Self Consistency Strategy Physics Debugging](../claims/self-consistency-strategy-physics-debugging.md) [+W]
 - [Play Strategy Haphazard Code Changes](../claims/play-strategy-haphazard-code-changes.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group modeling projects** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Work in groups on short modeling projects that use a novel inquiry-based approach to build physics content and practice.
+2. **Negotiate and align** (negotiate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Negotiate meaning in small groups and develop a shared vision for the group's approach.
+3. **Science practices** (navigate): no wiki element named. Employ science practices to work through complex physics problems.
+4. **Computational modeling** (program): [Simulation](../elements/simulation.md). Generate meaningful direction to the computer, using VPython to model real-world phenomena.
+
 ## Related Designs
 
 - [P3 (Projects and Practices in Physics) introductory mechanics course](p3-projects-and-practices-physics-course.md)

@@ -41,6 +41,16 @@ The article describes a structured seven-phase peer coaching facilitator process
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Start and problem selection** (Launch): no wiki element named. The team starts the process and selects the problem it will work on.
+2. **Problem and situation** (Analyze): no wiki element named. The team works through the problem and its situation together.
+3. **Vision and resource** (Envision): no wiki element named. The team develops a vision and identifies resources for the work.
+4. **Collecting further resources** (Gather): no wiki element named. The team collects further resources beyond those already identified.
+5. **Setting goals** (Commit): no wiki element named. The team sets goals for its collaborative system development.
+6. **Solution and next step** (Solve): no wiki element named. The team develops a solution and determines the next step.
+7. **Feedback** (Refine): [Feedback](../elements/feedback.md). The team gives and receives feedback on the work.
+
 ## Related Designs
 - 
 

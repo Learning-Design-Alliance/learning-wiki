@@ -42,6 +42,12 @@ The article describes HCD as "a participatory approach that values empathy, crea
 ### Claims
 - [Hcd Co Created Mgso4 Solutions](../claims/hcd-co-created-mgso4-solutions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Journey & systems mapping** (Surface experience): [Creating Visual Representations](../elements/creating-visual-representations.md). Providers map their care journeys and systems to externalize how work actually flows.
+2. **Barrier identification** (Name obstacles): [Challenge Identification](../elements/challenge-identification.md). Participants surface hidden barriers to emergency obstetric care from the mapped evidence.
+3. **Co-creation & prototyping** (Build solutions): [Invention](../elements/invention.md). Providers devise and prototype their own contextually appropriate interventions.
+
 ## Related Designs
 - 
 

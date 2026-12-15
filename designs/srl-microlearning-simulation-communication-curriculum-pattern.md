@@ -46,6 +46,17 @@ A first-year communication skills curriculum pattern structured around three ste
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each simulation session as a fixed prepare–enact–debrief arc, with students pre-briefing themselves through advance microlearning materials, enacting communication scenarios with simulated-patient feedback, and closing with a structured reflective debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Study the shared microlearning materials in advance as their own SRL responsibility.
+2. **Simulation encounter** (enact): [Simulation](../elements/simulation.md). Attend the simulation and enact communication scenarios with simulated patients.
+3. **SP feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive feedback from the simulated patients on their communication performance.
+4. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Close the session with a structured reflective debrief on what happened.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

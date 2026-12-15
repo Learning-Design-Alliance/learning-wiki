@@ -41,6 +41,11 @@ The SSDC outreach program is "split into two parts: one theoretical, in which re
 ### Claims
 - [Ssdc Outreach 2017 18 Positive Student Attitudes](../claims/ssdc-outreach-2017-18-positive-student-attitudes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical lectures** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Researchers give short oral presentations, supported by slides, that present and explain the physics and connect it to curricular topics before any hands-on work.
+2. **Hands-on data stage** (apply): [Data Analysis](../elements/data-analysis.md). Weeks later, students return for a two-day stage using professional tools on real data to replicate scientific analysis of real space data.
+
 ## Related Designs
 - 
 

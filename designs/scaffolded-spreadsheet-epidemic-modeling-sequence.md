@@ -45,6 +45,18 @@ The article's curriculum is a guided-inquiry active-learning case study in which
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): students construct increasingly complex epidemiological models in spreadsheets, test each against US cases-per-day data via least-squares fitting, and revise the model by adding parameters only when data discrepancies call for them
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Start simple** (baseline): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Begin from the simplest unlimited growth model.
+2. **Build one parameter at a time** (scaffold): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Modify the model step-by-step, focusing on each new parameter's impact.
+3. **Fit to case data** (fit): [Data Analysis](../elements/data-analysis.md). Fit each model version to US cases-per-day data.
+4. **Test predictions** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Check model predictions against published data using non-linear least-squares.
+5. **Revise only when data demand** (revise): [Model Revision](../elements/model-revision.md). Add a new parameter only when data discrepancies call for it.
+6. **Escalate model complexity** (extend): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Progress into finite population, SIR and SIRV forms.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ Bellas et al. present a European Erasmus+ effort defining an AI curriculum for h
 ### Claims
 - [K12 Learners Capacity Advanced Ai Concepts](../claims/k12-learners-capacity-advanced-ai-concepts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Big Ideas framework** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Organizes the two-year curriculum around an expanded Five Big Ideas framework with 8 key ideas.
+2. **Math prerequisites** (prepare): no wiki element named. Attends to the math prerequisites required by different curriculum components.
+3. **Teaching units** (instruct): no wiki element named. Delivers content through teaching units implemented as needed, using mobile learning to keep costs manageable.
+4. **Integrated AI and Python** (integrate): no wiki element named. Combines AI concepts and Python programming so learners study both subjects simultaneously.
+5. **Initial evaluation** (assess): no wiki element named. Collects teacher feedback and student technical questionnaires to check how the curriculum worked.
+
 ## Related Designs
 - 
 

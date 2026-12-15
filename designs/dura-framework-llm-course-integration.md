@@ -44,6 +44,13 @@ DURA is the article's four-component framework for updating courses to incorpora
 - [Dura Updates Higher Music Caring Perception](../claims/dura-updates-higher-music-caring-perception.md) [+W]
 - [Help Seeking Decline Then Rise Dura Semester](../claims/help-seeking-decline-then-rise-dura-semester.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demystify** (Foundational orientation): [Conceptual Overviews](../elements/conceptual-overviews.md). Build learners' understanding of how LLMs work and how they affect learning before use.
+2. **Use** (Guided practice): [Provide guidance](../elements/provide-guidance.md). Have learners use LLMs in coursework under explicit rules for how to use them and credit them.
+3. **Reflect** (Metacognitive review): no wiki element named. Have learners examine their own LLM use and how it shaped their problem-solving.
+4. **Assess** (Verify mastery): [Summative Assessment](../elements/summative-assessment.md). Verify programming skills without LLM assistance via proctored assessments, with retakes supported by question banks.
+
 ## Related Designs
 - 
 

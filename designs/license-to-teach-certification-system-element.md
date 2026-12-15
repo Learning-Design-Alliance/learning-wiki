@@ -40,6 +40,12 @@ An institutional certification system for lead clinical nursing preceptors devel
 - [License To Teach Pass Rate 78 Point 6 Percent](../claims/license-to-teach-pass-rate-78-point-6-percent.md) [+M]
 - [Preceptor Certification Satisfaction Above 4 7](../claims/preceptor-certification-satisfaction-above-4-7.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet eligibility criteria** (screen): no wiki element named. Candidates must first satisfy degree, specialty-experience, professional-title, and teaching-experience requirements.
+2. **Three-module evaluation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Candidates are evaluated on classroom teaching, skill training, and teaching ward rounds by expert panels using structured scoring sheets.
+3. **Certification decision** (certify): no wiki element named. Candidates earn certification by achieving at least a 'good' rating in all three modules.
+
 ## Related Designs
 - 
 

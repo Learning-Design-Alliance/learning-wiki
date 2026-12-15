@@ -42,6 +42,15 @@ The article proposes that "MOOC and HFS are not isolated educational tools, but 
 - [Mooc Hfs Blended Improves Academic Performance](../claims/mooc-hfs-blended-improves-academic-performance.md) [+M]
 - [Mooc Hfs Larger Effects Practical Refractive Classroom](../claims/mooc-hfs-larger-effects-practical-refractive-classroom.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **MOOC pre-learning** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Learners acquire standardized theoretical knowledge through MOOC study before coming to simulation-based practice.
+2. **Simulated practice** (apply): [Simulation](../elements/simulation.md). Learners train hands-on clinical skills and clinical reasoning in high-fidelity procedural simulation with teacher facilitation.
+3. **Repeat to fluency** (consolidate): no wiki element named. Learners repeat skill training in a low-risk, repeatable environment, reinforcing theory and practice in a closed loop.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Simulation-based mastery learning (SBML) framework integrating constructivist and behavioral learning theories](sbml-constructivist-behavioral-framework-probing.md)

@@ -45,6 +45,12 @@ CCP organizes each session as a dual-layer structure: an inner children's play z
 - [The CCP intervention transfers to role-playing games: adaptive and organized cooperation rise, spontaneous cooperation falls, and intentional cooperation shows no significant interaction](../claims/ccp-transfer-role-playing-cooperation-levels.md) [+W]
 - [After the CCP intervention, children's general and prosocial cooperation strategies in role-playing games increase while mandatory strategies decrease](../claims/ccp-cooperation-strategies-shift.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-play collaborative planning** (plan): [Consensus Discussion](../elements/consensus-discussion.md). Children collaboratively plan their play activities together on white paper before playing.
+2. **In-play construction** (construct): [Cooperative Learning](../elements/cooperative-learning.md). Children constructively engage in building their play together while teachers step back and observe.
+3. **Post-play drawing and sharing** (articulate): [Representational Drawing](../elements/representational-drawing.md). Children draw and narrate the stories of their play in guided drawing-and-sharing sessions.
+
 ## Related Designs
 
 - [CCMT lesson design: block play as core activity with pre-play, in-play, and post-play stages combining playfulness, systematic applicability, and high flexibility](ccmt-three-stage-block-play-lesson-pattern.md)

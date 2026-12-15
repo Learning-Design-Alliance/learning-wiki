@@ -42,6 +42,12 @@ The article describes a reusable three-phase procedure for creating a robot-simu
 ### Claims
 - [Robot Noninferior 20 Percent Deviation Criterion](../claims/robot-noninferior-20-percent-deviation-criterion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical case design** (design): no wiki element named. Design the patient case theoretically, with domain experts selecting and validating the target symptoms.
+2. **Technical implementation** (build): [Simulation](../elements/simulation.md). Transfer actor-patient audio and movement sequences through a graphical user interface to the robot management system.
+3. **Study implementation** (evaluate): [Simulation](../elements/simulation.md). Recombine symptom sequences and evaluate the robot simulation with learners against video simulation.
+
 ## Related Designs
 - 
 

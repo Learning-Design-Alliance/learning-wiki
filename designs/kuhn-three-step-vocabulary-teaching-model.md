@@ -42,6 +42,12 @@ Kühn's (2000) three-step model holds that vocabulary exercises should proceed i
 - [Text Production Improves Medium Term Vocabulary Retention](../claims/text-production-improves-medium-term-vocabulary-retention.md) [+M]
 - [Text Production No Significant Long Term Vocabulary Retention](../claims/text-production-no-significant-long-term-vocabulary-retention.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receptive vocabulary practice** (comprehension): no wiki element named. Understand and explain words with different semantization techniques.
+2. **Reflective practice** (organizing): [Generative Processing](../elements/generative-processing.md). Note, gather, link, and order the words learners have encountered.
+3. **Productive practice** (production): [Practice](../elements/practice.md). Use the vocabulary in learners' own appropriate texts and situations, operationalized as text production.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,16 @@ The article's model treats a rubber polymer as a 1-D chain of fixed-length segme
 - Exponential Cooling Fit Supports Tension Temperature Relation [+M]
 - Adiabatic Tension Extension Nonlinear Deviation [~M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): students build the explicit 1-D segment-chain model, derive the tension-temperature and adiabatic-cooling predictions analytically before the lab, then test them against rubber-tension and cooling measurements and evaluate agreement and the observed nonlinear deviation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build segment-chain model** (model building): [Concrete Modeling](../elements/concrete-modeling.md). Build the explicit 1-D segment-chain model of rubber as fixed-length segments contributing ±a to the total length L.
+2. **Derive predictions** (analytic prediction): no wiki element named. Derive the tension-temperature relation and complete the analytic prediction for the adiabatic temperature change before the lab.
+3. **Lab test** (empirical test): [Experimentation](../elements/experimentation.md). Test the analytic predictions against rubber-tension and cooling measurements in the lab activity.
+4. **Evaluate fit** (evaluate agreement): [Data Analysis](../elements/data-analysis.md). Evaluate agreement between predictions and measurements and the observed nonlinear deviation.
+
 ## Related Designs
 
 - [Adiabatic expansion model of the atmospheric temperature gradient, with stated scope limits](adiabatic-atmosphere-lapse-rate-model.md)

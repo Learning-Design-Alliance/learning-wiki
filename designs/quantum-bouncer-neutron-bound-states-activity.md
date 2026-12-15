@@ -41,6 +41,15 @@ Students studied the quantum bouncer potential (infinite wall plus linear gravit
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Half-oscillator testbed** (calibrate): [Worked Examples](../elements/worked-examples.md). Students use the half-oscillator shooting-method example as a testbed providing estimates of accuracy and precision.
+2. **Shooting-method study** (explore numerically): no wiki element named. Students study the quantum bouncer potential (infinite wall plus linear gravitational potential) via the shooting method in L9.
+3. **Dimensionless rescaling** (reveal scales): no wiki element named. Students change to dimensionless variables for the neutron-bouncer problem, gaining the natural length and energy scales for an early comparison to the experimental values.
+4. **Airy-function revisit** (revisit exactly): no wiki element named. Students revisit the quantum bouncer in L12 with exact Airy function solutions.
+5. **Eigenvalue comparison** (validate): [Comparing Cases](../elements/comparing-cases.md). Students compare numerically obtained eigenvalues to exact values.
+6. **Experimental connection** (connect): no wiki element named. Students compute expectation values with macroscopic magnitudes that play a role in the experimental identification of the quantum bound states.
+
 ## Related Designs
 - 
 

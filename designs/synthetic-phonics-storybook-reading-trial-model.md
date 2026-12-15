@@ -52,6 +52,17 @@ The trial's instructional model teaches the alphabet code directly, systematical
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): delivering the five phonics steps explicitly through the P.P.P. model, with teachers modeling skills and supervising practice before learners read books on their own
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Letter-sound code teaching** (present code): [Explicit Teaching](../elements/explicit-teaching.md). Teaches the alphabet code directly, systematically and discretely before any storybook reading.
+2. **Blending, sounding out and tricky words** (build decoding): no wiki element named. Walks learners through the standard five phonics steps of recognizing letters and sounds, blending, identifying sounds in words, and learning tricky words.
+3. **Supervised storybook reading** (guided application): [Guided Practice](../elements/guided-practice.md). Has teachers model skills and supervise learners applying their decoding to graded storybooks matched to their phonics level.
+4. **Voluntary independent reading** (independent practice): no wiki element named. Lets learners read the graded phonics series on their own to build enjoyment and independent reading.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+- [Phonics](../principles/phonics.md)
+
 ## Related Designs
 - 
 

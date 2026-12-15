@@ -41,6 +41,12 @@ A web-based training delivered through the open-source learning management syste
 - [Blended Learning Raises Communication Knowledge Rct](../claims/blended-learning-raises-communication-knowledge-rct.md) [+M]
 - [Blended Vignette Patient Centered Responses](../claims/blended-vignette-patient-centered-responses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Secure access** (entry): no wiki element named. Learners enter the module through a password-protected OpenOlat link.
+2. **Gated video lectures** (instruction): no wiki element named. Learners watch lecture videos on communication techniques, gated until each video is fully watched.
+3. **Knowledge assessment** (assessment): [Assess performance](../elements/assess-performance.md). Learners complete a knowledge assessment at the end of the module.
+
 ## Related Designs
 
 - [Three-step online module pattern: animated theory videos, interactive video practice, gamified assessment](three-step-video-module-pattern.md)

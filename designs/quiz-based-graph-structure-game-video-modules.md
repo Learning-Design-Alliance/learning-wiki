@@ -41,6 +41,15 @@ The article introduces two graph structure education modules teaching the same c
 - [Gbl Knowledge Gain Higher Not Significant](../claims/gbl-knowledge-gain-higher-not-significant.md) [+W]
 - [Gbl Higher Pfc Hbo Pilot Fnirs](../claims/gbl-higher-pfc-hbo-pilot-fnirs.md) [+W]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): delivering the graph-terminology content in the video condition as narrated animation pairing spoken words with the same figures shown in the game, so both conditions present equivalent words-and-pictures explanations
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quiz trial** (present): [Quizzes](../elements/quizzes.md). Presents a graph figure with answer options for one of seven terminology topics, identical across the game and video modules.
+2. **Interactive answer** (respond): [Learning Mechanic](../elements/learning-mechanic.md). Answers each trial by clicking and drag-and-drop under a timer with sound effects and confetti, or verbally in the video condition.
+3. **Scored feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Delivers a score right after each trial response in the game, while the video group gets no numerical scores.
+
 ## Related Designs
 - 
 

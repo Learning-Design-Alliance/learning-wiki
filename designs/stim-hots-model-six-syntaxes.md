@@ -42,6 +42,18 @@ The Stimulating Higher-Order-Thinking Skills (Stim-HOTs) model is an innovative 
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its 12th-grade cell-metabolism lessons as an inquiry cycle that moves from an orienting phase through student questioning and guided exploration to discussion, explanation and reflection, with student-centred interaction as teacher control fades
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Orient): no wiki element named. Opens the inquiry cycle by orienting learners to the cell-metabolism topic.
+2. **Questioning** (Question): [Question Formulation](../elements/question-formulation.md). Students generate the questions that drive the inquiry.
+3. **Exploration** (Explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners carry out guided exploration of the metabolism material.
+4. **Discussion** (Discuss): [Class Discussion](../elements/class-discussion.md). Students discuss findings through within-group and between-group interaction.
+5. **Explanation** (Explain): no wiki element named. Learners explain and justify the conclusions drawn from exploration.
+6. **Reflection** (Reflect): no wiki element named. Students reflect on their learning and critical-thinking progress.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

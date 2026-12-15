@@ -45,6 +45,17 @@ This pattern organizes a semester of PeerWise-supported activities so that answe
 ## Patterns Used
 - [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): organizing the semester-long PeerWise sequence so students first answer and evaluate existing questions, then author their own MCQs solo and then cooperatively with peer feedback and rating
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reflective questioning tutorial** (prepare): [Provide guidance](../elements/provide-guidance.md). Attend an instructor-led tutorial on Bloom's taxonomy and reflective questioning before working with questions.
+2. **Answer existing questions** (practice): [Practice Testing](../elements/practice-testing.md). Answer existing MCQs assigned to randomly distributed learning outcomes covering exam content.
+3. **Evaluate existing questions** (critique): [Peer Review](../elements/peer-review.md). Rate and comment on existing questions in the PeerWise bank.
+4. **Solo authoring** (generate): [Question Formulation](../elements/question-formulation.md). Author their own MCQs alone, using generative prompts that ask what would happen if a step were inhibited or activated.
+5. **Cooperative authoring** (refine): [Peer Review](../elements/peer-review.md). Author MCQs cooperatively, giving and receiving peer feedback and ratings.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+
 ## Related Designs
 - Peerwise Online Mcq Authoring Platform
 

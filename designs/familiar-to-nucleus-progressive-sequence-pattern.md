@@ -39,6 +39,15 @@ The sequence's design pattern is to begin with content already familiar to stude
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiar entry** (activate): no wiki element named. Begin from the Thomson model and the gold-foil experiment students already know from high school.
+2. **Gradual progression** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move step by step from that familiar base toward the structure and dynamics of the nucleus.
+3. **Debate-prone construction** (construct): no wiki element named. Build the nucleus intuitively and accessibly while keeping it open to debate among students.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

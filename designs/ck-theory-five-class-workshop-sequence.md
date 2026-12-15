@@ -42,6 +42,14 @@ The lesson plans aim to develop learners' creativity through designing projects 
 ### Claims
 - [Ck Theory Lesson Plans Higher Creativity Scores](../claims/ck-theory-lesson-plans-higher-creativity-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Photo design** (Create): no wiki element named. Learners complete a photo design as the first of the five classes.
+2. **Identifying and formulating problems** (Formulate): [Question Formulation](../elements/question-formulation.md). Learners identify and formulate problems in the second class.
+3. **Reviewing problems** (Review): no wiki element named. Learners review the formulated problems in the third class.
+4. **Photo design with C-K theory** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Learners create a photo design based on C-K theory in the fourth class.
+5. **Film poster with C-K theory** (Transfer): no wiki element named. Learners design a film poster based on C-K theory in the fifth class.
+
 ## Related Designs
 - 
 

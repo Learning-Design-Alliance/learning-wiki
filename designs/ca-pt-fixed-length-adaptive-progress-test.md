@@ -42,6 +42,14 @@ A 135-MCQ digital progress test built from a bank of 3400 Rasch-calibrated quest
 - [Ca Pt Strong Correlation Conventional Pt](../claims/ca-pt-strong-correlation-conventional-pt.md) [+M]
 - [Ca Pt Feasible Administration](../claims/ca-pt-feasible-administration.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic exam sitting** (administer test): no wiki element named. Sit the 135-MCQ digital progress test in TestVision under authentic exam conditions.
+2. **Starter questions** (initial estimate): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answer six non-adaptive starter questions that give a first ability estimate.
+3. **Adaptive calibrated testing** (adapt difficulty): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Answer 120 calibrated questions and 15 non-adaptive pretest questions while the algorithm adapts item difficulty to the running estimate.
+4. **Forward-only navigation** (restrict review): no wiki element named. Move unidirectionally through the test without reviewing or changing earlier answers.
+5. **Theta score** (score ability): [Assess performance](../elements/assess-performance.md). Receive the estimated ability level (theta) as the test score.
+
 ## Related Designs
 - 
 

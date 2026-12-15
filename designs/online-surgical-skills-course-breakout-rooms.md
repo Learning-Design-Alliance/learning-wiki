@@ -43,6 +43,12 @@ A fully online Foundation Skills in Surgery Course delivered on a platform "able
 - [Articulation Level Equivalent Online F2F](../claims/articulation-level-equivalent-online-f2f.md) [+M]
 - [Self Rated Competency Improves Online Course](../claims/self-rated-competency-improves-online-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Main-hall demonstration** (demonstrates): [Demonstration](../elements/demonstration.md). Two demonstrators demonstrate each surgical skill to the main virtual lecture hall before delegates attempt it.
+2. **Breakout-room practice** (supervised practice): [Guided Practice](../elements/guided-practice.md). Delegates practise the demonstrated skills on identical commercially available models under remote supervision at a 1:5 demonstrator-to-delegate ratio.
+3. **Assessment with feedback** (assesses): [Assess performance](../elements/assess-performance.md). Delegates are assessed on the skills they practised and receive detailed feedback.
+
 ## Related Designs
 - 
 

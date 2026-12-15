@@ -40,6 +40,11 @@ The intervention artifact was an educational slide presentation for internal med
 - [Email Slide Engagement 69 Percent Opened](../claims/email-slide-engagement-69-percent-opened.md) [+M]
 - [Provider Education No Change Preeclampsia Screening](../claims/provider-education-no-change-preeclampsia-screening.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Slide presentation** (present content): [Direct instruction](../elements/direct-instruction.md). Educates internal medicine physicians on preeclampsia as a CVD risk factor, delivered in person or by email.
+2. **Read-receipt confirmation** (confirm receipt): no wiki element named. Verifies that providers received the emailed slides without confirming they actually reviewed them.
+
 ## Related Designs
 - 
 

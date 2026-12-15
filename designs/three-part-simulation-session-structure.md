@@ -39,6 +39,12 @@ Each simulation session, regardless of modality, followed a fixed three-part str
 ### Claims
 - [Post Test Equivalence Low Vs High Fidelity Simulation](../claims/post-test-equivalence-low-vs-high-fidelity-simulation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial case simulation** (practice): [Simulation](../elements/simulation.md). Learners work through an initial oral board style case simulation.
+2. **Knowledge debrief** (reflect): [Debrief](../elements/debrief.md). The session holds a clinical knowledge debrief discussion on the case.
+3. **Summative simulation** (assess): [Simulation](../elements/simulation.md). Learners complete a summative simulation exercise.
+
 ## Related Designs
 - 
 

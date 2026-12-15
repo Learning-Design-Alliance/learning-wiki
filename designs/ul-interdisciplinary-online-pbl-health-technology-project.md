@@ -47,6 +47,18 @@ A four-stage online PBL task conducted during COVID-19 in which "students to wor
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): structuring the four-stage online task in which interdisciplinary teams launch from the authentic remote height-assessment problem, sustain self-directed inquiry (LabVIEW, nutrition assessment), and produce video proposals, technical reports and presentations evaluated by both module leads
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem launch** (launch): [Problem Scenario](../elements/problem-scenario.md). Interdisciplinary teams take up the authentic problem of assessing height remotely with smartphone sensors and design a solution.
+2. **Interdisciplinary teaming** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Each mixed dietetic–engineering team works together through its MS Teams channel and Miro board.
+3. **Self-directed inquiry** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students build the expertise their role demands — LabVIEW development for engineers, nutrition assessment understanding for dietitians.
+4. **Proposal and design** (propose): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Teams record a 1-minute video proposal and develop their solution together on Miro collaboration boards.
+5. **Submit and joint marking** (assess): [Submission](../elements/submission.md). Teams submit technical reports and reflections with 3-minute prerecorded presentations, marked jointly by both module leads.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Nitobe School trans-graduate-school PBL program with team-based learning across 18 graduate schools](nitobe-school-tbl-pbl-program.md)

@@ -44,6 +44,18 @@ The article presents its curricular redesign as a transferable framework: pharma
 - [Integrated Curriculum Higher Item Difficulty](../claims/integrated-curriculum-higher-item-difficulty.md) [+M]
 - [Gq Pharmacology Satisfaction Upward Trend](../claims/gq-pharmacology-satisfaction-upward-trend.md) [+M]
 
+## Patterns Used
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): Distributing pharmacology content across organ-system courses over 15 months, integrated with other basic and clinical sciences and delivered through collaborative case-based sessions
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated organ-system sequence** (integrate): [Integration](../elements/integration.md). Meets pharmacology distributed across organ-system courses over 15 months rather than as a standalone course.
+2. **Flipped video preparation** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Gets first exposure to pharmacology content through asynchronous videos before class.
+3. **Collaborative case sessions** (apply): [Case-Based Learning](../elements/case-based-learning.md). Practices pharmacology in team-written cases facilitated by dedicated pharmacology faculty.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

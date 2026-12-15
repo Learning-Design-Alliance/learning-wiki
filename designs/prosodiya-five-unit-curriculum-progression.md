@@ -39,6 +39,14 @@ The training's pedagogical structure is a five-unit progression: "The training c
 ### Claims
 - [Prosodiya Sdst Near Transfer Effect](../claims/prosodiya-sdst-near-transfer-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stress awareness** (attend): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Starts the first unit with easy exercises attending to stress patterns, with difficulty adapting individually across levels.
+2. **Syllable structure** (build): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves from easy exercises to increasingly complex work on syllable structure.
+3. **Orthographic markers** (learn rules): [Mastery Progression](../elements/mastery-progression.md). Learns vowel-length marking rules as progressively unlocked content builds on earlier units.
+4. **Spelling** (apply): [Practice](../elements/practice.md). Applies vowel-length marking knowledge combined with stress awareness in spelling exercises.
+5. **Consolidation & automation** (automate): no wiki element named. Repeatedly trains spelling elements through the final levels to consolidate and automate knowledge.
+
 ## Related Designs
 - 
 

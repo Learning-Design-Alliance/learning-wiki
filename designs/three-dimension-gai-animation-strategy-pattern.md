@@ -42,6 +42,15 @@ The article defines innovative strategies for animation teaching in a GAI enviro
 - [Gai Paths Basic Knowledge Test Gain](../claims/gai-paths-basic-knowledge-test-gain.md) [+M]
 - [Gai Animation Efficiency Gain](../claims/gai-animation-efficiency-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Personalized path** (customize): no wiki element named. Intelligent algorithms and big data analysis customize content and progression for each learner.
+2. **GAI-generated resources** (generate): no wiki element named. GAI-based tools autonomously generate animation scenes and character actions as teaching resources.
+3. **Immersive interaction** (practice): [Simulation](../elements/simulation.md). Learners work in VR/AR immersive environments with real-time interaction and feedback.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,15 @@ The study operationalizes the process approach to writing instruction as a six-s
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Strategy demonstration** (modeling): [Demonstration](../elements/demonstration.md). The researcher demonstrates each POWER strategy in specific writing tasks before learners use the strategies themselves.
+2. **POWER writing practice** (practice): [Practice](../elements/practice.md). Participants write according to the planning, organizing, writing, editing, revising and rewriting sequence over eight weeks.
+3. **Facilitated WhatsApp use** (support): [Provide guidance](../elements/provide-guidance.md). The researcher and class teacher observe and facilitate learners' WhatsApp utilization while they write.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 - [Whatsapp Based Efl Writing Treatment](whatsapp-based-efl-writing-treatment.md)
 

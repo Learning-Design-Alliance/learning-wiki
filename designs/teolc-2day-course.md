@@ -40,6 +40,13 @@ The TEoLC course is a free, 2-day course run by an inner-city tertiary hospital 
 - [Teolc Course Improved Self Rated Eolc Confidence](../claims/teolc-course-improved-self-rated-eolc-confidence.md) [+M]
 - [Teolc High Satisfaction Practice Influence](../claims/teolc-high-satisfaction-practice-influence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (present content): [Conceptual Overviews](../elements/conceptual-overviews.md). Delivers expert teaching on topics such as last days of life, symptom management and advance care planning.
+2. **Case-based group work** (apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Has multiprofessional participants analyse clinical scenarios together to apply the taught content.
+3. **Interactive workshops** (practise skills): no wiki element named. Lets participants build skills such as difficult conversations through hands-on structured activities.
+4. **Q&A sessions** (discuss): no wiki element named. Lets participants put questions directly to the palliative care nurses, consultants, social workers and chaplain.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The article's organizing design framework holds that understanding of the FT sho
 ### Claims
 - [Ft Lab Activities Completed Manageable Unknown Identified](../claims/ft-lab-activities-completed-manageable-unknown-identified.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prelab** (prepare): [Provide guidance](../elements/provide-guidance.md). Supplies the math and coding skills the activities need.
+2. **Qualitative** (build intuition): [Visual Imagery](../elements/visual-imagery.md). Learners build graphical/intuitive understanding by visualizing signals, e.g., hearing how frequencies compose a chord.
+3. **Quantitative** (compute): [Application](../elements/application.md). Learners translate the FT integral directly into code and evaluate it at specific frequencies.
+4. **Practical** (apply): [Data Analysis](../elements/data-analysis.md). Learners use the efficient FFT to process experimental data.
+
 ## Related Designs
 
 - [Three Python-based Colab laboratory activities on the Fourier transform: audio signals, FT-NMR FID, and FT-IR interferogram](three-python-ft-lab-activities-colab.md)

@@ -43,6 +43,12 @@ FLEX is a blended learning study format at the Zurich University of Applied Scie
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning roughly half the course to online self-study (Moodle, self-produced videos) and the retained in-person days to reflection and consolidation of that online content, so working students gain flexibility in time, place and pace
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online self-study** (Deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Work through Moodle activities and self-produced learning videos during the self-study phases between classroom days.
+2. **Classroom days** (Meet on site): [In-Class Activities](../elements/in-class-activities.md). Attend on-site classes approximately every three weeks for two days.
+3. **Reflection and consolidation** (Consolidate online content): no wiki element named. Use the retained face-to-face meetings to reflect on and consolidate the content of the online phases.
+
 ## Related Designs
 
 - [Blended learning as a student-centred combination of face-to-face and online instruction](blended-learning-conceptual-framework.md)

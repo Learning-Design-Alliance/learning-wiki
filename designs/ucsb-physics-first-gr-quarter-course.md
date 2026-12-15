@@ -39,6 +39,14 @@ A junior/senior elective at the University of California, Santa Barbara: "A one 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Special relativity review** (review): [Recall prior knowledge](../elements/recall-prior-knowledge.md). The instructor reviews special relativity before new material.
+2. **Gravity as geometry** (motivate): no wiki element named. The instructor motivates gravity as geometry.
+3. **Schwarzschild orbits** (derive): no wiki element named. The instructor derives Schwarzschild orbits.
+4. **Experimental tests** (evidence): no wiki element named. The instructor describes experimental tests.
+5. **Black holes and cosmology** (introduce): no wiki element named. The instructor introduces black holes and Friedman-Robertson-Walker cosmological models.
+
 ## Related Designs
 - 
 

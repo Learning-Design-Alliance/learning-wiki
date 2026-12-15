@@ -43,6 +43,13 @@ The article adopts Rueß et al.'s systematization of research-related teaching (
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): The design sequences its course from receptive foundations in the lecture, through guided application and limited research activity in the interactive units, to students producing a research proposal sketch, matching the pattern's progression from taught foundations through guided research-like tasks to an authentic research artifact
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (receptive learning): no wiki element named. Students receptively learn research results and methods.
+2. **Interactive application** (application): [Application](../elements/application.md). Learners apply the research results and methods in the interactive units.
+3. **Limited research activity** (guided research): [Guided Inquiry](../elements/guided-inquiry.md). Students conduct limited research themselves within the guided interactive units.
+4. **Proposal sketch** (research engagement): [Research](../elements/research.md). Students produce a research proposal sketch, engaging with the research process itself.
+
 ## Related Designs
 - [Element Interactive Research Oriented Package Atomistic Modeling](element-interactive-research-oriented-package-atomistic-modeling.md)
 

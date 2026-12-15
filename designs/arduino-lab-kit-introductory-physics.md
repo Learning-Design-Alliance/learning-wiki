@@ -42,6 +42,14 @@ The element is a roughly $60 student-purchased lab kit consisting of an Arduino 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Get the kit** (provision): no wiki element named. Each student buys the Arduino-and-sensors kit to own as a personal data-acquisition platform for the semester.
+2. **Electronics grounding** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). The curriculum opens with a simple discussion of electronics because most sensors interface via voltage.
+3. **Program the board** (practice): no wiki element named. Students program the microcontroller in C++ in the Arduino IDE or drive it as a Labview slave acquisition device.
+4. **Interface sensors** (build): no wiki element named. Learners wire temperature, humidity, pressure, and distance sensors to the board's analog inputs.
+5. **Collect and calibrate** (apply): no wiki element named. Across the semester students use the kit to build measurement systems, working toward data collection and calibration.
+
 ## Related Designs
 
 - [Low-budget Arduino-based sensor kit with datasheet calibration for CanSat atmospheric measurement](cansat-arduino-low-budget-sensor-kit.md)

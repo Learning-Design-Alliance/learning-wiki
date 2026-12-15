@@ -48,6 +48,16 @@ The HL program was underpinned by Social Cognitive Theory combined with experien
 ## Patterns Used
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): structuring the HL program's activities as a Kolb-style cycle of concrete hands-on experience, reflection, conceptualisation and real-world application, repeated across sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete experience** (experience): no wiki element named. Children take part in hands-on art, storytime, discovery and physical-activity activities.
+2. **Reflective observation** (reflect): [Reflection](../elements/reflection.md). Children reflect on the hands-on experience they have just had.
+3. **Abstract conceptualisation** (conceptualise): no wiki element named. Children draw the healthy-eating and physical-activity concepts out of the reflected-on experience.
+4. **Active experimentation** (apply): [Application](../elements/application.md). Children apply the concepts in real-world settings as the cycle repeats across sessions.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 
 - [Pedagogical framework of Exploring 3D Anatomy: multimodal, experiential, and social learning with art-based cycles](exploring-3d-anatomy-pedagogical-framework.md)

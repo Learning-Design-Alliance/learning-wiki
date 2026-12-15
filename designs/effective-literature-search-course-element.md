@@ -43,6 +43,13 @@ A 4-month course comprising 12 training sessions covering familiarity with medic
 - [Training Improves Search Strategy Design](../claims/training-improves-search-strategy-design.md) [+M]
 - [Training Improves Search Engine Application](../claims/training-improves-search-engine-application.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Database familiarity** (familiarize): [Information Literacy](../elements/information-literacy.md). Training sessions build learners' familiarity with medical resources and databases.
+2. **Search strategy design** (skill-building): [Information Literacy](../elements/information-literacy.md). Sessions cover designing and conducting search strategies.
+3. **Search engine application** (apply): [Information Literacy](../elements/information-literacy.md). Sessions cover applying search and meta search engines.
+4. **Assessment** (assess): [Assess performance](../elements/assess-performance.md). Questionnaires and a practice test evaluate competency in search skills.
+
 ## Related Designs
 - 
 

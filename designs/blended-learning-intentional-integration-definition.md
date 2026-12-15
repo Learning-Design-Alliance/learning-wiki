@@ -44,6 +44,11 @@ The review adopts Garrison and Kanuka's definition of blended learning as "the e
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): The design's whole sequence is organised as an intentional blend: online technology-based activities (videoconferencing, blogs, chat, web resources) are integrated with the face-to-face stroke clinical placement, with placement time carrying practice and interaction and the online part supplementing it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online technology-based activities** (supplement): [Technology Integration](../elements/technology-integration.md). Learners take part in online activities such as videoconferencing, blogging, chat rooms, social media and web-based resources.
+2. **Face-to-face clinical placement** (practice): [Practice](../elements/practice.md). Learners practise and interact face-to-face on a stroke-related clinical placement, building clinical skills for stroke recovery.
+
 ## Related Designs
 - 
 

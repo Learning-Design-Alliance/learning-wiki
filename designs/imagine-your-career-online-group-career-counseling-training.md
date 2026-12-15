@@ -47,6 +47,13 @@ An online group career counseling intervention for university students in which 
 - [Online group career counseling increased subjective risk intelligence in university students](../claims/ogcc-training-increased-risk-intelligence.md) [+W]
 - [Online group career counseling increased self-efficacy in university students](../claims/ogcc-training-increased-self-efficacy.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Synchronous counselor meetings** (guide): [Provide guidance](../elements/provide-guidance.md). Meet synchronously with a career counselor across the 45-day intervention.
+2. **Section 1: working on time** (reflect): [Practice](../elements/practice.md). Complete exercises on change, the time cake, fears, and personal resources across past, present, and future.
+3. **Group feedback meeting** (feedback): [Provide Feedback](../elements/provide-feedback.md). Join a group feedback meeting between the two sections.
+4. **Section 2: optimism and project** (construct): [Practice](../elements/practice.md). Build optimism, a personal resilience model, and a written professional project.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,14 @@ The researchers developed an infection control education program using the "anal
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): The SP group's session runs the pattern's three-phase arc: a simulation orientation prebriefs students on the scenario, teams enact a standardized-patient infection control case in real time, and a structured Description-Analysis-Application debriefing consolidates the experience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standard precautions lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Delivers a 50-minute lecture on standard precautions.
+2. **Skills training** (practice): [Practice](../elements/practice.md). Trains hand hygiene, PPE use, and subcutaneous injection.
+3. **Simulation orientation** (prepare): no wiki element named. Prebriefs students on the infection control scenario.
+4. **Simulation run** (enact): [Simulation](../elements/simulation.md). Runs a 40-minute standardized-patient case in teams of four with half participating and half observing.
+5. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Consolidates the simulation experience through structured Description-Analysis-Application debriefing.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ The Fogg Behavior Model explains behavior change through three factors — motiv
 ### Claims
 - [Fogg Model Conflict Management Attitude Posttest](../claims/fogg-model-conflict-management-attitude-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivation** (Motivate): no wiki element named. Delivers attractive infographics, motivational mini-lectures, and evidence-based statistics to build learners' motivation for conflict management.
+2. **Ability** (Enable): no wiki element named. Provides animated clips and completed negotiation worksheets to make the conflict-management behavior easier to perform.
+3. **Prompts** (Prompt): [Immediate Feedback](../elements/immediate-feedback.md). Sends polling, immediate feedback, and educational SMS on WhatsApp to trigger the conflict-management behavior.
+
 ## Related Designs
 - 
 

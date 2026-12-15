@@ -42,6 +42,17 @@ The intervention combined an online Active Learning Module of approximately 6 h 
 - [Rural Gps Low Uptake Online Diabetes Alm](../claims/rural-gps-low-uptake-online-diabetes-alm.md) [+M]
 - [No Gp Contacts Specialist Advice Service](../claims/no-gp-contacts-specialist-advice-service.md) [-S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guidelines and demonstrations** (present): [Demonstration](../elements/demonstration.md). Work through the evidence-based Australian clinical guidelines and video demonstrations.
+2. **Case studies** (apply): [Case Study](../elements/case-study.md). Analyze case studies applying the guidelines to diabetes care.
+3. **Knowledge quizzes** (check): [Practice Testing](../elements/practice-testing.md). Answer knowledge-based quizzes on diabetes management.
+4. **Clinical audit** (audit): [Data Analysis](../elements/data-analysis.md). Conduct a clinical audit of their own practice.
+5. **Self-reflection** (reflect): [Self-Assessment](../elements/self-assessment.md). Complete self-reflection activities on their learning.
+6. **Peer discussion** (discuss): no wiki element named. Take part in the moderated peer discussion forum.
+7. **Specialist advice** (support): no wiki element named. Request diabetes specialist advice through the online form when needed.
+8. **Performance feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive town-based and comparative performance feedback from de-identified pathology data.
+
 ## Related Designs
 - 
 

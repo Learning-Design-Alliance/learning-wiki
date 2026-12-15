@@ -42,6 +42,19 @@ The study assembled a locally appropriate blended approach to clinical debriefin
 - [Brief Structured Clinical Debriefings Feasible](../claims/brief-structured-clinical-debriefings-feasible.md) [+M]
 - [Clinical Debriefing No Recorded Harm](../claims/clinical-debriefing-no-recorded-harm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Convene after the clinical event** (convene): [Debrief](../elements/debrief.md). Bring the clinical team together for a team debrief shortly after the event.
+2. **Standardised safe opening** (frame): [Debrief](../elements/debrief.md). Open the debrief the same way every time, framing it as not for personal assessment.
+3. **Summarise the case** (recap): [Debrief](../elements/debrief.md). Reconstruct what happened in the clinical event as the first structured step.
+4. **Things that went well** (affirm): [Debrief](../elements/debrief.md). Name the parts of the team's performance that worked.
+5. **Opportunities for improvement** (improve): [Debrief](../elements/debrief.md). Identify improvement opportunities and latent patient safety threats.
+6. **Points of action** (commit): [Debrief](../elements/debrief.md). Agree concrete actions to take away from the debrief.
+7. **Facilitated feedback and questions** (close): [Debrief](../elements/debrief.md). Close with rapid facilitator-led feedback and space for learners' questions.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

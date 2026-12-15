@@ -43,6 +43,14 @@ The Metacognition Design Framework is a learning design framework that scaffolds
 - Metacognition Framework Three Case Studies [+M]
 - [Students in virtual, technology-enhanced environments generally do not deploy effective metacognitive strategies unless guided by appropriate scaffolding](../claims/vle-learners-need-metacognitive-scaffolding.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic project** (apply): no wiki element named. Undertake an authentic, complex project or assignment constructively aligned with the learning outcomes.
+2. **Critical reflection** (reflect): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Carry out a critical reflection on learning to develop metacognitive knowledge and regulation.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,15 @@ A lesson-level instructional pattern in which learners classify physical models 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classify physical models** (concretize): no wiki element named. Learners classify paper-clip arrangements as physical models of matter.
+2. **Draw particulate representations** (represent): [Representational Drawing](../elements/representational-drawing.md). Learners draw particulate representations of solids, liquids, gases, elements, compounds and mixtures.
+3. **View animations** (observe): no wiki element named. Learners view dynamic animations of matter's particulate structure.
+4. **Build play-dough models** (model): [Concrete Modeling](../elements/concrete-modeling.md). Learners build play-dough models of matter.
+5. **Share and discuss representations** (consensus): [Consensus Discussion](../elements/consensus-discussion.md). Learners share and discuss representations in whole-class discussion until consensus views are reached.
+6. **Self-reflection** (reflect): no wiki element named. Learners self-reflect on their representations and conceptions of matter.
+
 ## Related Designs
 - 
 

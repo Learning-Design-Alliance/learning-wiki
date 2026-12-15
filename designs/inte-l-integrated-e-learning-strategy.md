@@ -39,6 +39,14 @@ The Integrated e-Learning (INTe-L) strategy is the article's education strategy 
 ### Claims
 - [Project Ibl Intel Posttest Significant Advantage](../claims/project-ibl-intel-posttest-significant-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scientific discovery steps** (discover): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Acquire knowledge by following the steps of scientific discovery in the temperature project.
+2. **Experiments** (experiment): [Experimentation](../elements/experimentation.md). Carry out real on-site and remote experiments on temperature measurement.
+3. **Interactive simulations** (explore): [Simulation](../elements/simulation.md). Explore temperature behaviour in interactive simulations.
+4. **Electronic study materials** (study): no wiki element named. Study temperature content in electronic materials on a computer or iPad.
+5. **Data processing** (analyze): [Data Analysis](../elements/data-analysis.md). Record and evaluate temperature data with teacher support.
+
 ## Related Designs
 - 
 

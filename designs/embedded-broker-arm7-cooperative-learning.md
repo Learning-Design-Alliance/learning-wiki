@@ -39,6 +39,11 @@ The embedded broker is the backend of the whole system, built on an ARM7 develop
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Connect to broker** (access): no wiki element named. Input the embedded broker's IP and an assigned port to join the system.
+2. **Synchronized group operation** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Operate 3D virtual instruments with status changes shared so all group members see identical displays.
+
 ## Related Designs
 
 - [Circuit-measuring cooperative learning system with 3D virtual instruments](circuit-measuring-3d-virtual-instrument-cooperative-learning-system.md)

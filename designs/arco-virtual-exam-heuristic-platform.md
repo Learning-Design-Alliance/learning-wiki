@@ -41,6 +41,12 @@ A web-based learning resource mounted on the ARCO platform, an online teaching s
 - [Arco Platform Users Higher First Exam Passing](../claims/arco-platform-users-higher-first-exam-passing.md) [+M]
 - [Arco First Exam Average Score Gap](../claims/arco-first-exam-average-score-gap.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-exam practice window** (prepare): no wiki element named. Access the platform within the 10-15 days before each official test for self-directed simulation study.
+2. **Timed exam simulation** (practice): [Practice Testing](../elements/practice-testing.md). Perform timed test simulations comparable to official exams.
+3. **Heuristic solution report** (feedback): [Provide Feedback](../elements/provide-feedback.md). Review the released solution showing correct answers and the professor-entered problem-solving heuristic.
+
 ## Related Designs
 - 
 

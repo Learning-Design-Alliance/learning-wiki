@@ -40,6 +40,16 @@ A prepared instructional packet given to each student peer teacher to standardiz
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): standardizing each peer teacher's delivery of a simulation case as a prebrief on objectives and the encounter, enactment of the case, and a debrief guided by the packet's facilitation questions
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Master the topic** (prepare): [Objective](../elements/objective.md). The student masters their assigned topic using the packet's objectives and resource materials before teaching it.
+2. **Peer-teach the case** (deliver): [Peer Teaching](../elements/peer-teaching.md). The student peer teacher delivers the standardized simulation case to classmates from the prepared packet.
+3. **Run the encounter** (practice): [Simulation](../elements/simulation.md). Peers work through the simulated patient encounter, operating the rhythm generator to manage the acute emergency.
+4. **Debrief the case** (reflect): [Debrief](../elements/debrief.md). The peer teacher uses the packet's questions to facilitate debriefing after the case.
+
 ## Related Designs
 - 
 

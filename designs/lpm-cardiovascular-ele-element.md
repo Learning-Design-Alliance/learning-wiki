@@ -41,6 +41,13 @@ The e-learning environment (ELE) was built in Microsoft Powerpoint, published as
 - [Lpm Ele Improves Cvs Knowledge Questions](../claims/lpm-ele-improves-cvs-knowledge-questions.md) [+M]
 - [Lpm Ele Positive Student Feedback](../claims/lpm-ele-positive-student-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physiology modules** (build foundations): no wiki element named. Navigate the web-based physiology modules at their own pace before moving to pathology.
+2. **Pathology model results** (explore models): no wiki element named. Inspect the pre-computed lumped-parameter model results for each pathology area.
+3. **Virtual clinical cases** (apply in context): [Case-Based Learning](../elements/case-based-learning.md). Work through the virtual cases that map the model information into clinical context.
+4. **Built-in questions** (check understanding): [Assess performance](../elements/assess-performance.md). Answer the built-in questions on diagnosis, treatment, pathophysiology and severity.
+
 ## Related Designs
 - 
 

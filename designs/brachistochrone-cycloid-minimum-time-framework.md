@@ -42,6 +42,13 @@ The article organizes the laboratory around the classical extremal problem in me
 ### Claims
 - [Cycloid P4 Minimum Descent Time Verified](../claims/cycloid-p4-minimum-descent-time-verified.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame the extremal problem** (pose problem): [Problem Scenario](../elements/problem-scenario.md). Students seek the minimum-time path among the infinitely many joining O to A.
+2. **Derive the speed–height relation** (build theory): no wiki element named. Energy conservation supplies the speed–height relation, modified for the rolling ball.
+3. **State the cycloid solution** (present result): no wiki element named. The minimizing curve is given as a cycloid with its parametric form.
+4. **Verify the result empirically** (verify): [Experimentation](../elements/experimentation.md). Students check the extremal result with the experiment instead of variational calculus.
+
 ## Related Designs
 
 - [Cycloid brachistochrone laboratory apparatus: grooved flexible track, billiard ball, digital timer with fork-type light barriers, string and ruler](cycloid-brachistochrone-lab-apparatus.md)

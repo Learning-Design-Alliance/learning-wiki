@@ -44,6 +44,11 @@ The article's research experience is designed in two phases within a regular cou
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the course so students first run a structured, shared research protocol together (guided research practice with the same data and tools) and then move to independently producing their own small original study by choosing their own research problem within that same data and toolset
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared research protocol** (Guides practice): [Guided Inquiry](../elements/guided-inquiry.md). All students in the course work together on the same research, following the same research protocol with the same data.
+2. **Student-owned project** (Enacts ownership): [Question Formulation](../elements/question-formulation.md). Students choose their own research problem and use the same data and same tools to make discoveries.
+
 ## Related Designs
 
 - [Split-semester CURE design: traditional instruction first half, authentic research investigation second half](split-semester-cure-lecture-then-research.md)

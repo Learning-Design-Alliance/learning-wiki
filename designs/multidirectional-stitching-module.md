@@ -42,6 +42,12 @@ A training module in which learners practice laparoscopic needle delivery using 
 - [Multidirectional Stitching Needle Accuracy](../claims/multidirectional-stitching-needle-accuracy.md) [+M]
 - [Multidirectional Stitching Tissue Integrity](../claims/multidirectional-stitching-tissue-integrity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trainer setup** (situate): [Simulation](../elements/simulation.md). Work at a laparoscopic trainer box with camera and video display, using lockable needle holders and a round-bodied needle with thread.
+2. **Instructor-led hands-on courses** (guide): [Provide guidance](../elements/provide-guidance.md). An experienced instructor guides learners through four hands-on courses.
+3. **Multidirectional needle practice** (practice): [Part-task practice](../elements/part-task-practice.md). Practice laparoscopic needle delivery in positive, reverse, oblique, and swivel directions on a circular sponge pad with dots marking needle entry and exit points.
+
 ## Related Designs
 - 
 

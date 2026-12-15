@@ -42,6 +42,19 @@ The Synectics instructional model, adapted for education by William Gordon (1961
 - [Synectics Improves Targeted Vocabulary Retention](../claims/synectics-improves-targeted-vocabulary-retention.md) [+M]
 - [Synectics Increases Indirectly Learned Vocabulary](../claims/synectics-increases-indirectly-learned-vocabulary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Describe the topic** (activate): no wiki element named. Learners describe the topic to surface what they already know of it.
+2. **Direct analogies** (connect): [Analogies](../elements/analogies.md). Learners create direct analogies comparing the topic to familiar things.
+3. **Personal analogies** (personalize): no wiki element named. Learners describe personal analogies, speaking as the topic itself and linking it to their own experience.
+4. **Compressed conflicts** (provoke tension): [Cognitive Conflict](../elements/cognitive-conflict.md). Learners identify compressed conflicts, opposing word pairs that capture the topic's tensions.
+5. **New direct analogy** (generate): [Analogies](../elements/analogies.md). With voting having selected the strongest conflicts, learners create a new direct analogy that carries them back to the topic.
+6. **Reexamine the topic** (revisit): no wiki element named. Learners reexamine the original topic in light of the analogies and conflicts.
+7. **Evaluation** (evaluate): no wiki element named. Learners evaluate the analogies and what they learned about the vocabulary.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,16 @@ SOM-PBL is a dual-pedagogical framework in which PBL anchors authentic clinical 
 - [Som Pbl Clinical Reasoning Gains](../claims/som-pbl-clinical-reasoning-gains.md) [+M]
 - [Som Pbl No Procedural Skills Gain](../claims/som-pbl-no-procedural-skills-gain.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem contextualization** (contextualize): [Problem-Based Learning](../elements/problem-based-learning.md). Engage authentic clinical scenarios in collaborative PBL sessions that drive inquiry.
+2. **Knowledge structuring** (structure): no wiki element named. Deconstruct case complexity into actionable subtasks using pre-designed symptom-centered mind-map templates.
+3. **Formative feedback** (feedback): [Formative Assessment](../elements/formative-assessment.md). Submit completed maps and receive formative feedback on them.
+4. **Practice-based validation** (validate): no wiki element named. Apply and validate structured knowledge in practice, closing the self-reinforcing cycle.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

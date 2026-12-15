@@ -46,6 +46,15 @@ The study implemented five instructional approaches for adults reading at 3.0–
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): running the Corrective Reading decoding and comprehension strands as a graduated, mastery-gated explicit-teaching sequence for struggling adult readers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Corrective Reading lessons** (explicit teaching): [Direct instruction](../elements/direct-instruction.md). Work through the SRA/McGraw-Hill Corrective Reading decoding and comprehension tasks in a graduated, mastery-gated sequence.
+2. **Guided repeated oral reading** (fluency practice): no wiki element named. Reread passages aloud with guidance to raise correct words per minute by 40% over baseline.
+3. **Extensive reading** (engagement): no wiki element named. Read from the high-interest/low-vocabulary library through sustained silent reading, teacher read-aloud, and book discussion.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

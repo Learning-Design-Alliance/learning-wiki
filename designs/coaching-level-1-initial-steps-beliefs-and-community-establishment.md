@@ -48,6 +48,11 @@ At the first level of the trajectory, mentoring work consists of conversations w
 
 - [Level 2 necessary supports: guide implementation of new instructional skills and facilitate learning community dialogue](../patterns/professional-development.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual conferencing** (build trust): [Coaching](../elements/coaching.md). Coach holds one-on-one conversations with individual teachers about literacy instruction to build the trust needed before engaging them in change work.
+2. **Small-group conversations** (gauge readiness): [Peer Discussion](../elements/peer-discussion.md). Coach facilitates small-group conversations in which teachers gauge their willingness to collaborate and brainstorm mutual support.
+
 ## Examples
 
 - [Use the coaching framework as a structured discussion guide with a note-taking grid and study group questions](../strategies/coaching-framework-discussion-guide-grid-questions.md)

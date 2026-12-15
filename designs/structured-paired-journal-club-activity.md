@@ -44,6 +44,14 @@ A structured educational activity in which undergraduate pharmacy students, work
 - [Journal Club Self Reported Knowledge Confidence Gains](../claims/journal-club-self-reported-knowledge-confidence-gains.md) [+M]
 - [Journal Club Gains Vary By Academic Year](../claims/journal-club-gains-vary-by-academic-year.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pairing & setup** (prepare): no wiki element named. Students are paired and given structured, detailed guidelines and rubrics for the activity.
+2. **Article selection** (select): no wiki element named. Each pair chooses a recent research article relevant to the semester's coursework.
+3. **Analysis** (analyze): [Team-Based Inquiry](../elements/team-based-inquiry.md). Pairs analyze the selected article using the shared guidelines and rubrics.
+4. **Presentation** (present): no wiki element named. Pairs present their findings to peers and instructors.
+5. **Discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Each presentation is followed by discussion that engages other students and instructors.
+
 ## Related Designs
 - Peer Teaching
 - Collaborative Learning

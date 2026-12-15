@@ -40,6 +40,12 @@ The knowledge graph is built from domain expertise and educational resources, ca
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Socratic dialogue** (guided inquiry): no wiki element named. The learner works through guided problem solving in LLM-mediated Socratic dialogue.
+2. **Pre-iteration query** (grounding): no wiki element named. Before each dialogue turn, the system queries the knowledge graph for the knowledge points the learner's dialogue content implicates.
+3. **Grounded turn** (informed guidance): [Provide guidance](../elements/provide-guidance.md). The LLM generates its next dialogue turn from the extracted domain-specific information, keeping content relevant and accurate.
+
 ## Related Designs
 - 
 

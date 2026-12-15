@@ -45,6 +45,11 @@ The article applies Sociotechnical Systems (STS) Theory, which "gives a systems 
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): ChatGPT answers students' laboratory questions as a technical support component, alongside rather than in place of human TAs
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tool instruction** (prepare): no wiki element named. Students receive instruction on using ChatGPT based on its functionality, accuracy, reliability, and user interface.
+2. **Supported lab questioning** (engage): [Provide guidance](../elements/provide-guidance.md). During laboratory active learning, students pose questions that ChatGPT answers as a technical support component alongside human TAs.
+
 ## Related Designs
 - [Edit ambiguous student questions into directive prompts](../strategies/edit-ambiguous-student-questions-into-directive-prompts.md) — from the same study
 

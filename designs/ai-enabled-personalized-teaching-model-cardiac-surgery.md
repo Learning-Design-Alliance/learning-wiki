@@ -48,6 +48,13 @@ An integrated teaching model in which ChatGPT-4o generated practice questions, s
 - [Ai Sp Interview Performance Empathy Null](../claims/ai-sp-interview-performance-empathy-null.md) [+M]
 - [High Satisfaction Ai Personalized Teaching](../claims/high-satisfaction-ai-personalized-teaching.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Question-bank practice** (practice): [Practice Testing](../elements/practice-testing.md). Trainees answer ChatGPT-4o-generated practice questions from the intelligent question bank to build theoretical knowledge.
+2. **Staged case teaching** (apply): [Case-Based Learning](../elements/case-based-learning.md). Trainees work through staged case materials to apply cardiovascular surgery concepts.
+3. **AI-SP history-taking** (role-play): [Role-Playing](../elements/role-playing.md). Trainees take histories from the AI standardized patient in weekly sessions to practice doctor-patient communication.
+4. **Instructor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Instructors monitor learning data and correct inaccurate AI-generated responses.
+
 ## Related Designs
 
 - [Eight-week AI-generated patient scenario programme for rehabilitation education](eight-week-ai-generated-patient-scenario-programme.md)

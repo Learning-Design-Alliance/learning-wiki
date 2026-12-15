@@ -40,6 +40,13 @@ The article contrasts the Infusion approach, in which students are explicitly tr
 - [Systematic Design First Principles Higher Domain Specific Ct](../claims/systematic-design-first-principles-higher-domain-specific-ct.md) [+M]
 - [First Principles No Domain General Ct Gain](../claims/first-principles-no-domain-general-ct-gain.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Whole-task problems** (Engage): [Whole-task performance](../elements/whole-task-performance.md). Learners work whole-task problems in which CT skills are embedded in regular domain-specific classroom activities.
+2. **Demonstrations** (Model): [Demonstration](../elements/demonstration.md). Demonstrations show how the embedded CT skills are performed within the subject-matter tasks.
+3. **Coached group application** (Coach): [Guided Practice](../elements/guided-practice.md). Students apply the CT skills in groups on domain tasks while being coached.
+4. **Tutorial defense sessions** (Defend): [Justification & Argumentation](../elements/justification-argumentation.md). In tutorial sessions, students defend their solutions using reasoning and argument analysis.
+
 ## Related Designs
 
 - [Embedding eight research skills into regular subject lessons through subject-specific task lists](subject-embedded-research-skill-tasks.md)

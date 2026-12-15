@@ -39,6 +39,15 @@ Each section of the curriculum follows a repeating four-part flow shown in the a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up Dialog** (elicit ideas): [Misconception Probes](../elements/misconception-probes.md). Students read a fictional exchange between archetypal students, choose the speaker they most agree with, and explain why, surfacing their initial ideas.
+2. **Text** (present content): no wiki element named. Students read the section text with its supporting figures and visualizations.
+3. **Short Interactive Task** (check understanding): [Formative Assessment](../elements/formative-assessment.md). Students complete a short interactive task, with responses recorded and automatic feedback on answer acceptability.
+4. **Activity with Real Data** (analyze data): [Data Analysis](../elements/data-analysis.md). Students work through an activity that uses real data.
+5. **Wrapping It Up** (consolidate): [Data Analysis](../elements/data-analysis.md). Students close the chapter with a Wrapping It Up dataset activity.
+6. **Mission Report** (assess): [Summative Assessment](../elements/summative-assessment.md). Students submit a graded Mission Report as the chapter's closing assessment.
+
 ## Related Designs
 - 
 

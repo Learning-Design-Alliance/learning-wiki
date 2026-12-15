@@ -47,6 +47,14 @@ The Meta-analysis of Diagnostic Accuracy Studies (MADAS) course trained 19 docto
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning the course's parts across synchronous web conferencing, asynchronous Moodle/email and co-located local tutors, with in-person/local time supporting practical tasks like literature searches and data extraction
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live sessions** (deliver instruction): no wiki element named. Attend synchronous web-conferencing and chat sessions that make up half the course.
+2. **Self-directed modules** (self-study): [Independent Study](../elements/independent-study.md). Complete the five modules working through the self-directed materials.
+3. **MetaDisc exercises** (practice): [Data Analysis](../elements/data-analysis.md). Carry out practical exercises with the open-source MetaDisc software, supported by co-located local tutors.
+4. **Protocol drafting** (produce): no wiki element named. Write an individual meta-analysis protocol.
+5. **Exam and assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit the multiple-choice exam and have the draft protocol assessed.
+
 ## Related Designs
 - 
 

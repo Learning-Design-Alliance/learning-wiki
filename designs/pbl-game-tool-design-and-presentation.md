@@ -43,6 +43,13 @@ This pattern combines project-based learning with game techniques: student group
 - [Pbl Game Techniques Higher Physics Posttest](../claims/pbl-game-techniques-higher-physics-posttest.md) [+M]
 - [Pbl Game Student Enjoyment Interviews](../claims/pbl-game-student-enjoyment-interviews.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Groups & topics** (organize): no wiki element named. Students are divided into groups and each group takes on an assigned physics topic.
+2. **Game-tool design** (design): [Application of Knowledge](../elements/application-of-knowledge.md). Each group designs a physical game tool that embodies the physics concept of its assigned topic.
+3. **Build the tool** (construct): [Concrete Modeling](../elements/concrete-modeling.md). Groups build their game tools over the multi-week classroom period.
+4. **Present the physics** (explain): [Peer Teaching](../elements/peer-teaching.md). In the fifth week each group presents its game system and explains the physics of it to classmates.
+
 ## Related Designs
 - Problem Based Learning
 

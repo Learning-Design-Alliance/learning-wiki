@@ -45,6 +45,19 @@ DPC combines 3D printing technology with Problem-Based Learning and Case-Based L
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): pre-class lecture videos, guidelines and papers directly teach the content the case requires, then the real bronchial lung cancer case is presented, small groups analyze it under instructor guidance, and the sequence closes with student presentations and an instructor summary
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **3D model study** (prepare): [Concrete Modeling](../elements/concrete-modeling.md). Examine the 3D printed model of the real bronchial lung cancer case before class.
+2. **Pre-class self-study** (teach): [Direct instruction](../elements/direct-instruction.md). Watch lecture videos and read the diagnosis and treatment guidelines and reference papers provided before class.
+3. **Case presentation** (present): [Case-Based Learning](../elements/case-based-learning.md). Meet the real case that opens the class session.
+4. **Bedside check** (verify): no wiki element named. Check the case at the bedside before group discussion.
+5. **Guided small-group discussion** (analyze): [Guided Inquiry](../elements/guided-inquiry.md). Analyze the case in small groups under instructor guidance.
+6. **Student presentations** (explain): no wiki element named. Present their case analysis to peers.
+7. **Instructor summary** (consolidate): no wiki element named. Close the session with the instructor's summary.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The multi-course project artifact was a mobile application assignment shared by 
 ### Claims
 - [Majority Favor Mpl Extra Work Concern](../claims/majority-favor-mpl-extra-work-concern.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Conceptual phase** (conceive): [Solution Development](../elements/solution-development.md). Teams of three or four capstone teammates begin the shared mobile-application project with a conceptual phase.
+2. **Simulation verification** (verify): [Simulation](../elements/simulation.md). Teams verify the structure of the application in simulation before integration.
+3. **Integrated testing** (test): [Application of Knowledge](../elements/application-of-knowledge.md). Teams test the application integrated with their capstone prototype, applying elective-course concepts.
+
 ## Related Designs
 - 
 

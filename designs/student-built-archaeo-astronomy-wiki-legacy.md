@@ -39,6 +39,13 @@ Follow-up work for more than a year included a web-based environment (WIKI) deve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the WIKI** (construct): no wiki element named. Students develop a web-based WIKI environment as the legacy space for their follow-up work.
+2. **Reflect and report** (reflect, communicate): [Reflection](../elements/reflection.md). Students reflect on their work and use literacy and IT skills to communicate their findings.
+3. **Ongoing contact** (maintain contact): no wiki element named. The WIKI keeps learners in contact with specialist scientists not based at the school while staff monitor progress.
+4. **Scientist dialogue** (discuss): no wiki element named. Students discuss questions with foreign scientists through international links and grow more confident.
+
 ## Related Designs
 
 - [Place-based teaching grounded in 'sense of place' as a framework for archaeo-astronomy in science education](place-based-teaching-sense-of-place.md)

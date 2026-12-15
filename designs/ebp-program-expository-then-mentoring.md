@@ -39,6 +39,12 @@ The tested EBP program alternates instructional formats: early sessions used "ex
 ### Claims
 - [Ebp Program Interaction Ebp Knowledge Skills](../claims/ebp-program-interaction-ebp-knowledge-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expository whole-group sessions** (guided instruction): [Direct instruction](../elements/direct-instruction.md). Learners receive expository EBP teaching with practice tasks in groups of 20–30 students.
+2. **Mentored small-group sessions** (mentored application): [Small-Group Instruction](../elements/small-group-instruction.md). Learners shift to active methods with instructor mentoring in groups of 2–3 students.
+3. **Clinical review project** (apply): [Application](../elements/application.md). Students carry out a review on a clinical question within their mentored group.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,17 @@ FRAC is a four-step feedback literacy script that guides students' processing of
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit their own essay drafts, then juxtapose them with external AI feedback and adjudicate it (Filter identifies the problem type, Reason judges validity/relevance) before revising adopted items (Act) and checking the result, repeated across the T1 and T2 feedback rounds with decision sheets
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Script training** (prepare): [Provide guidance](../elements/provide-guidance.md). Learn the four-step FRAC script in a short training session with brief reviews before each feedback round.
+2. **Commit draft** (produce): [Submission](../elements/submission.md). Commit their own essay draft for the feedback round.
+3. **Receive AI feedback** (expose): [Provide Feedback](../elements/provide-feedback.md). Juxtapose the committed draft with external AI feedback on it.
+4. **Filter** (classify): no wiki element named. Identify the type of problem addressed by each feedback item.
+5. **Reason** (judge): [Resource Evaluation](../elements/resource-evaluation.md). Judge whether each feedback item was valid and relevant to the current task.
+6. **Act** (revise): [Revision](../elements/revision.md). Implement the adopted feedback as a specific revision of the essay.
+7. **Check** (verify): [Review](../elements/review.md). Review whether the revision achieved the intended result.
+8. **Next feedback round** (iterate): no wiki element named. Run the same script again on new AI feedback at T2, recording handling of each item on decision sheets.
+
 ## Related Designs
 - 
 

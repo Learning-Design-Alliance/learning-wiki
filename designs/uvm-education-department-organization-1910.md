@@ -41,6 +41,12 @@ The Department of Education at the University of Vermont was organized around th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Subject-matter foundation** (prerequisite grounding): no wiki element named. Complete the first two years of university study in any department before entering education.
+2. **Education coursework** (strengthening): [Integration](../elements/integration.md). Take education courses that connect educational theory to the subjects they will teach.
+3. **Degree conferral** (credentialing): no wiki element named. Complete two years of required work to receive the Bachelor of Science in Education or the 'in education' degree designation.
+
 ## Related Designs
 
 - [Vermont education program pattern combining education courses, two outside subjects, secondary methods, and an educational thesis](uvm-education-requirements-pattern.md)

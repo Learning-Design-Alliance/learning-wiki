@@ -40,6 +40,13 @@ Two three-module (30 min each) e-learning interventions, both based on the same 
 - [Eei Communication Strategies Valued Tei Lamented](../claims/eei-communication-strategies-valued-tei-lamented.md) [+M]
 - [E Learning Valued As Knowledge Refresher](../claims/e-learning-valued-as-knowledge-refresher.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced module navigation** (Orient): no wiki element named. Moves through the three interactive e-learning modules at a pace the learner controls.
+2. **Guideline content presentation** (Explain): [Demonstration](../elements/demonstration.md). Watches videos and voice-overs showing how to apply the LBP guidelines in practice.
+3. **Simulated clinical situations** (Apply): [Case-Based Learning](../elements/case-based-learning.md). Works through simulated clinical situations applying the guideline content to physiotherapy cases.
+4. **Module quizzes** (Check): [Practice Testing](../elements/practice-testing.md). Answers quizzes included in each module to test recall of the guideline material.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ Tele-instruction is a proposed instructional design for online courses whose "ma
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced online study** (content delivery): no wiki element named. Work through the online course at their own pace and flexibility.
+2. **Book an appointment** (scheduling): no wiki element named. Request an available time slot in the instructor's shared calendar once a need arises.
+3. **Live videoconference meeting** (live interaction): [Feedback](../elements/feedback.md). Meet the instructor or peers face-to-face online to get answers through two-way communication.
+4. **Recorded answers on demand** (reuse): [Just-in-Time Information](../elements/just-in-time-information.md). Get answers to similar future questions from previously recorded meeting responses.
+
 ## Related Designs
 - 
 

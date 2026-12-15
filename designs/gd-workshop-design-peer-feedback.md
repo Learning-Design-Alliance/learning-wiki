@@ -45,6 +45,15 @@ The GD intervention consisted of six two-hour interactive workshop sessions with
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each workshop runs predesigned patient-education scenarios that participants enact in rotating roles, followed by a structured group discussion and instructor feedback against a checklist that consolidates the experience into principles
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experience sharing** (share): [Peer Discussion](../elements/peer-discussion.md). Participants open each session by sharing patient education experiences.
+2. **Skills presentation** (instruct): no wiki element named. The instructor briefly presents essential patient education skills.
+3. **Scenario role-play** (enact): [Role-Playing](../elements/role-playing.md). Participants enact predesigned patient-education scenarios in rotating roles.
+4. **Observer peer feedback** (peer feedback): [Peer Review](../elements/peer-review.md). Observers provide peer feedback on the enacted scenario.
+5. **Group discussion** (debrief): [Debrief](../elements/debrief.md). The group discusses the role-play experience.
+6. **Instructor feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). The instructor gives feedback against the patient-education feedback checklist.
+
 ## Related Designs
 - Vfb Workshop Design Self Review
 

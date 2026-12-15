@@ -42,6 +42,12 @@ The training program consisted of two 1-day courses provided by the manufacturer
 ### Claims
 - Dual Stain Concordance Rises With Slides Reviewed [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interpretation guide lectures** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Teaches novice cytotechnicians the dual stain interpretation guide through expert-led lectures.
+2. **Teaching slide exam** (assess): [Assess performance](../elements/assess-performance.md). Examines the cytotechnicians on 40 manufacturer-provided teaching slides, requiring a 90% passing grade.
+3. **Expert-led case review** (review): no wiki element named. Reviews difficult patient slides and consensus slides jointly with the expert over a multiheaded microscope.
+
 ## Related Designs
 - 
 

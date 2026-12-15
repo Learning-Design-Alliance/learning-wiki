@@ -40,6 +40,13 @@ TAR Points are awarded for in-class game performance, mini-challenges, and early
 ### Claims
 - [Gamified Platform Certification Improves Grades Vs Control](../claims/gamified-platform-certification-improves-grades-vs-control.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Earn TAR Points** (earn): [Gamification](../elements/gamification.md). Earn points through in-class game performance, mini-challenges, and early or high-quality assignments.
+2. **Track standing** (self-monitor): [Gamification](../elements/gamification.md). Check the Moodle leaderboard showing current standing based on accumulated points.
+3. **Buy power-ups** (spend): [Gamification](../elements/gamification.md). Spend accumulated points as printed currency to purchase power-up badges for use during the assessments.
+4. **Return unused points** (close out): no wiki element named. Hand unused points back to the professor at the examination session since they cannot be saved for later.
+
 ## Related Designs
 - 
 

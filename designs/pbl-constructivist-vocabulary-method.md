@@ -41,6 +41,13 @@ The article describes PBL as "a teaching/learning approach which organizes stude
 ### Claims
 - [Pbl Improves Efl Vocabulary Recall](../claims/pbl-improves-efl-vocabulary-recall.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group project work** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Work in a group of 4-5 learners on a project, negotiating and communicating with peers.
+2. **Investigate the topic** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate complex issues relevant to the lesson topic.
+3. **Apply new vocabulary** (apply): [Application](../elements/application.md). Apply each week's six new lexical items within the project.
+4. **Report outcomes** (demonstrate): no wiki element named. Report the week's lexical items orally and in writing.
+
 ## Related Designs
 - 
 

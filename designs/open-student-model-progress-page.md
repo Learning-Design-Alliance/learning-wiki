@@ -41,6 +41,17 @@ The Student Progress Page (SPP) is Wayang's open student model, which "allows st
 ### Claims
 - [Spp Boredom Suggestion Null](../claims/spp-boredom-suggestion-null.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inspect progress** (inform): [Self-Monitoring](../elements/self-monitoring.md). The learner views topic-level effort, the BKT-based mastery bar, and tutor comments on the Student Progress Page.
+2. **Reflect on progress** (reflect): [Reflection](../elements/reflection.md). The learner analyzes their effort and mastery to gain greater control and responsibility over learning.
+3. **Self-assess and set a goal** (judge): [Self-Assessment](../elements/self-assessment.md). The learner judges their own progress against the tutor's assessment and sets a goal, at moments of boredom.
+4. **Choose next step** (decide): no wiki element named. The learner picks whether to continue, review, challenge, or switch topics.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,11 @@ The article's core instructional element is a set of Erzurum folk songs, selecte
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adjusted song material** (provide material): no wiki element named. Works from an Erzurum folk song that was content-analysed and rearranged for viola in individual instrument lessons.
+2. **Week-long practice** (practice): [Practice](../elements/practice.md). Practises the adjusted form of the work for one week rather than a version transposed to Do.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ The IP-STAR scenario was segmented into five structured RCDP rounds, each with p
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running resuscitation training as five escalating rounds where learners restart from Round 1 each iteration, hard stops interrupt errors for directive correction, and progression to the next round is gated on demonstrated proficiency
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Round 1 baseline run** (perform): [Simulation](../elements/simulation.md). Enter the IP-STAR resuscitation scenario to recognize the arrest, call for help, start CPR, allocate roles and attach the monitor.
+2. **Escalating skill rounds** (practice): [Practice](../elements/practice.md). Work through rounds with predetermined objectives of increasing complexity, from ventilation to epinephrine, rhythm checks, airway management and reversible causes.
+3. **Hard-stop correction** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Have the run interrupted at hard stops when an action must be performed in the recommended way, receiving directive correction on the spot.
+4. **Stop-point debrief** (reflect): [Debrief](../elements/debrief.md). Examine performance against debrief guidance pre-decided as hard stops and soft stops, with soft stops allowing performance variability.
+5. **Proficiency gate** (assess): [Assess performance](../elements/assess-performance.md). Demonstrate reasonable proficiency in the current round before being allowed to progress to the next.
+6. **Restart from Round 1** (reinforce): no wiki element named. Recommence each iteration from Round 1, re-performing the foundational sequence to reinforce prior learning.
+
 ## Related Designs
 - 
 

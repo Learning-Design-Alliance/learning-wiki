@@ -47,6 +47,20 @@ A refinement of the Peyton four-step method (demonstration, deconstruction, comp
 - [Refined Peyton Higher Teaching Satisfaction](../claims/refined-peyton-higher-teaching-satisfaction.md) [+M]
 - [Refined Peyton No Theoretical Knowledge Difference](../claims/refined-peyton-no-theoretical-knowledge-difference.md) [~M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): The design runs the staged sequence for teaching OB-GYN procedural skills: pre-course videos as cognitive pre-learning, expert demonstration (live/video), feedback-rich peer practice in simulation, and independent performance assessed against a fixed scoring standard with PEARLS feedback
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course video study** (self-paced preparation): [Demonstration](../elements/demonstration.md). Watch pre-course instructional videos to study the skill at their own pace before the session.
+2. **Demonstration deconstruction** (guided explanation): [Structured Questioning](../elements/structured-questioning.md). Observe the instructor's demonstration while being drawn out through interactive questioning about the steps.
+3. **Peer group practice** (peer rehearsal): [Peer Teaching](../elements/peer-teaching.md). Work in teams of 3–4 residents, rotating the roles of reciting, demonstrating, and scoring the skill for one another.
+4. **Independent performance** (solo application): [Practice](../elements/practice.md). Perform the clinical skill independently without instructor demonstration or peer support.
+5. **PEARLS feedback and mastery** (assessment): [Assess performance](../elements/assess-performance.md). Receive PEARLS-based feedback on the independent performance and are held to a mastery standard.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

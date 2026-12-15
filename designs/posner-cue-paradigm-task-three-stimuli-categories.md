@@ -47,6 +47,12 @@ The study used a pc-based visual cognitive task based on the Posner cue paradigm
 - [Vo2Max Associated Faster Rt Invalid Cue](../claims/vo2max-associated-faster-rt-invalid-cue.md) [+M]
 - [Vo2Max Associated Faster Rt Valid Cue](../claims/vo2max-associated-faster-rt-valid-cue.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quiet setup** (prepare): no wiki element named. Seats the learner in a quiet location without distractions, wearing hearing protectors.
+2. **Instruction and practice run** (orient): [Guided Practice](../elements/guided-practice.md). Gives oral instruction and a small practice run before the actual task.
+3. **Cue-task trials** (assess): [Assess performance](../elements/assess-performance.md). Learner fixates on a crosshair and presses keys to indicate the target rectangle while ignoring the cue.
+
 ## Related Designs
 - 
 

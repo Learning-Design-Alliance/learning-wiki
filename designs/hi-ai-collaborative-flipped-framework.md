@@ -46,6 +46,18 @@ The article proposes a human intelligence (HI)-AI collaborative framework layere
 - [Ai Enhancement Raises Assignment Accuracy](../claims/ai-enhancement-raises-assignment-accuracy.md) [+M]
 - [Ai Flipped Boundary Deep Mastery](../claims/ai-flipped-boundary-deep-mastery.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class first exposure** (prepare): no wiki element named. Meet the initial content before class through the flipped layer of the framework.
+2. **AI-supported resources** (scaffold): [Provide guidance](../elements/provide-guidance.md). Draw on AI's real-time information resources and instructional process analysis as a cognitive scaffold.
+3. **Verify and rewrite AI output** (refine): [Model Revision](../elements/model-revision.md). Verify and rewrite AI outputs under the instructor's guidance rules.
+4. **Higher-order tasks** (apply): [Application](../elements/application.md). Work the higher-order tasks the teacher designs once AI has freed capacity.
+5. **In-depth feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive the teacher's in-depth feedback on that higher-order work.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom as constructivist blended learning that moves lower-order Bloom's levels outside class](flipped-classroom-constructivist-blended-model.md)

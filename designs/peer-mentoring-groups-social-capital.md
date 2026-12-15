@@ -43,6 +43,13 @@ A peer-mentoring intervention for underrepresented protégés grounded in social
 - [Peer Mentoring Topic Breadth](../claims/peer-mentoring-topic-breadth.md) [+M]
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](../claims/coaching-support-not-always-accessible.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group formation** (grouping): no wiki element named. Is placed in a peer group of three to six protégés at a similar career stage within the yearly cohort, based on preferences.
+2. **Opening workshop** (orientation): no wiki element named. Attends a 3-hour introductory workshop that introduces peer mentoring.
+3. **Independent peer group meetings** (peer mentoring): [Peer Discussion](../elements/peer-discussion.md). Meets independently with the peer group once or twice per month for a year, setting their own agendas.
+4. **Cohort workshops** (facilitation): no wiki element named. Attends at least three additional facilitated workshops per year on topics chosen from protégé email evaluation surveys.
+
 ## Related Designs
 - 
 

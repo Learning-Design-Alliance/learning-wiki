@@ -47,6 +47,15 @@ POESPBEE is a learning approach in which students develop a project to solve an 
 - [Project-Based Learning](../patterns/project-based-learning.md): the overall project arc in which eighth-graders launch from an authentic environmental problem, sustain inquiry via the scientific research method, and develop and share a project that addresses it
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the predict–observe–explain cycles run at the beginning, during and after the project process, letting students reconcile predictions with observations of environmental events to reach generalizations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem launch** (present problem): [Problem Presentation](../elements/problem-presentation.md). Eighth-graders launch the project arc from an authentic environmental problem.
+2. **Predict** (elicit predictions): [Prediction](../elements/prediction.md). Students commit to predictions about the environmental issue before project work begins.
+3. **Observe** (provoke contradiction): no wiki element named. Students observe the environmental event, which can contradict their predictions and demand explanation.
+4. **Project inquiry** (sustain inquiry): [Research](../elements/research.md). Students develop a project to solve the environmental problem using the scientific research method while POE cycles continue during the process.
+5. **Explain and generalize** (reconcile ideas): no wiki element named. Students reconcile their predictions with observations of the environmental events to reach generalizations.
+6. **Share and discuss** (share project): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students share and discuss the developed project with others.
+
 ## Related Designs
 - 
 

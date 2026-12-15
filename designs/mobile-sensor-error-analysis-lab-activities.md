@@ -48,6 +48,12 @@ A set of laboratory activities in which students record accelerometer time serie
 - Smartphone Holding Position Stability [+M]
 - Smartphone Accelerometer Road Quality [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Record sensor data** (collect data): [Experimentation](../elements/experimentation.md). Record accelerometer time series with a sensor-reading app, using delayed execution so the device is not touched when recording starts.
+2. **Analyse statistics** (analyse): [Data Analysis](../elements/data-analysis.md). Analyse mean values, standard deviations, histograms and σ intervals from the recordings.
+3. **Varied lab activities** (apply): no wiki element named. Work through activities on fluctuation recording, sensor resolution, noise intensities, interval counts, optimal measurement number, photograph steadiness and road quality.
+
 ## Related Designs
 - 
 

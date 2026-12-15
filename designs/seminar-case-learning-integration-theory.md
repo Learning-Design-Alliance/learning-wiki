@@ -43,6 +43,14 @@ The article defines SCL as "an innovative teaching methodology that effectively 
 ### Claims
 - [Scl Key Factors Facilitation Theory Practice Case Typicality](../claims/scl-key-factors-facilitation-theory-practice-case-typicality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case-based clinical reasoning** (reasoning): [Case-Based Learning](../elements/case-based-learning.md). Analyze typical clinical cases to link theoretical knowledge to practice through inquiry.
+2. **Seminar discussion** (discussion): [Seminar Format](../elements/seminar-format.md). Discuss in small groups under teacher guidance with continuous teacher-student interaction.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

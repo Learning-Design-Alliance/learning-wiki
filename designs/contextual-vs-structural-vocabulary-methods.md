@@ -43,6 +43,11 @@ The article contrasts two vocabulary-teaching frameworks. The contextual approac
 ## Patterns Used
 - [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): its structural-method lesson sequence teaches prefixes, roots and suffixes as a part inventory and has learners repeatedly decompose and generate words from those parts to infer and modify meaning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part inventory** (teach parts): [Direct instruction](../elements/direct-instruction.md). Teaches prefixes, roots and suffixes as a part inventory of word elements.
+2. **Decompose and generate** (repeated practice): [Practice](../elements/practice.md). Learners repeatedly decompose and generate words from those parts to infer and modify meaning.
+
 ## Related Designs
 
 - [Structural method of teaching vocabulary (SMTV)](structural-method-teaching-vocabulary.md)

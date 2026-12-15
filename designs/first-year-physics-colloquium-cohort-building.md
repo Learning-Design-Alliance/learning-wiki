@@ -42,6 +42,13 @@ A weekly, half-credit, pass-fail first-year Physics and Engineering Colloquium e
 - [Women Retained Higher Than Men Physics Major](../claims/women-retained-higher-than-men-physics-major.md) [+W]
 - [Physics Program Graduates Doubled After Innovations](../claims/physics-program-graduates-doubled-after-innovations.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly colloquium themes** (orient): no wiki element named. Attends weekly colloquium sessions organized around overarching themes in the physical sciences.
+2. **Cohort connection** (connect): [Belonging](../elements/belonging.md). Meets upper-level cohorts and faculty to build social capital, cohort-building, and inclusion.
+3. **Hands-on investigations** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carries out hands-on investigations in the discipline that build active-learning self-efficacy.
+4. **Written reflection** (reflect): no wiki element named. Completes written reflections graded for quality along with participation and assignments.
+
 ## Related Designs
 - 
 

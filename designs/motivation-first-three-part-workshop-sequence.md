@@ -40,6 +40,12 @@ The workshop sequences instruction motivation-first: Part 1 grounds computationa
 ### Claims
 - [Intro2Qc Positive Informal Feedback](../claims/intro2qc-positive-informal-feedback.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Everyday analogy** (motivate): no wiki element named. Grounds computational hardness in a morning-routine optimization calculator built from everyday life.
+2. **Quantum demos** (introduce concepts): [Demonstration](../elements/demonstration.md). Introduces quantum concepts through plush-toy demos and discussion.
+3. **Programming** (apply): [Practice](../elements/practice.md). Lets students rediscover quantum physics concepts in practice through programming.
+
 ## Related Designs
 
 - [Intro2QC single-session outreach workshop for high school STEM students](intro2qc-outreach-workshop.md)

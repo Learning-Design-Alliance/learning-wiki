@@ -43,6 +43,17 @@ A self-developed EF training curriculum for 4–5-year-old children built on fou
 ### Claims
 - [Ef Training Improves Preschool Emotional Competence](../claims/ef-training-improves-preschool-emotional-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inhibition control sessions** (train inhibition): [Part-task practice](../elements/part-task-practice.md). Children practice inhibition control in isolation through conflicting gesture-word games in small groups.
+2. **Cognitive flexibility sessions** (train flexibility): no wiki element named. Children shift between emotional scenes to build cognitive flexibility.
+3. **Working memory sessions** (train memory): no wiki element named. Children recite sequences forward and backward to exercise working memory.
+4. **Problem solving sessions** (practice solving): [Role-Playing](../elements/role-playing.md). Children act out stories to practice problem solving.
+5. **Combined review sessions** (consolidate): no wiki element named. The final sessions revisit all four trained EF sub-components together.
+
+## Principles Applied
+- [Cognitive Flexibility](../principles/cognitive-flexibility.md)
+
 ## Related Designs
 - 
 

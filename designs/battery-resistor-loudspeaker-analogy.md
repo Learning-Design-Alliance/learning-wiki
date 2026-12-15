@@ -47,6 +47,17 @@ The article proposes a thought experiment in which measurement noise is modeled 
 ## Patterns Used
 - [Teaching with Analogies](../patterns/teaching-with-analogies.md): mapping the familiar electric-power circuit onto abstract uncertainty concepts (acoustic power↔variance, timbre↔distribution) so students derive variance, quadrature addition, and sqrt-n scaling, while the constraints state where the analogy breaks down
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the circuit analogy** (anchor): [Analogies](../elements/analogies.md). Encounter measurement noise modeled as a random voltage source in series with an ideal battery feeding a resistive loudspeaker.
+2. **Hear the uncertainty** (concretize): no wiki element named. Experience the uncertainty as audible sound, with acoustic power standing for variance and timbre for the noise distribution.
+3. **Derive variance as mean power** (derive): no wiki element named. Derive the variance of the measured quantity as the mean power of the noise using basic electric-power arguments.
+4. **Add uncorrelated uncertainties** (extend): no wiki element named. Derive the quadrature addition rule for uncorrelated uncertainties from the same power argument.
+5. **Scale the uncertainty of the mean** (extend): no wiki element named. Derive the square-root-of-n scaling of the uncertainty of the mean from electric-power reasoning.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

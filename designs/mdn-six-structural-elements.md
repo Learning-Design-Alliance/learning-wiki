@@ -40,6 +40,18 @@ The MDN relies on and promotes six structural elements to advance equity, divers
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Beyond individual accomplishments** (connect): no wiki element named. Gives members of the network an opportunity to go beyond individual accomplishments.
+2. **Organizational structure** (organize): no wiki element named. Provides structure through organizational principles and tools.
+3. **Member training** (train): no wiki element named. Offers training for members of the collaborating teams.
+4. **Mutual support** (support): [Peer Discussion](../elements/peer-discussion.md). Members share experiences and knowledge, learn from others, and seek and provide support.
+5. **Public presence** (publicize): no wiki element named. Maintains a presence at conferences, on websites, and on media outlets.
+6. **Legitimacy** (legitimize): no wiki element named. Lends legitimacy to the often volunteer-based EDI efforts of collaborations.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

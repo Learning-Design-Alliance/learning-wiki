@@ -41,6 +41,19 @@ A demonstration-series design wrapping each of four spectrometry demonstrations 
 ### Claims
 - 
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): wrapping each of the four spectrometry demonstrations in a predict–explain–observe–explain cycle, with pre-, during-, and post-demo questionnaires eliciting predictions, revealing the demonstration, and prompting reconciliation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-series scaffolding** (prepare): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Builds prerequisite ideas like diffraction gratings and the Bohr model before the demonstration series begins.
+2. **Predict and explain (pre-demo)** (predict): [Prediction](../elements/prediction.md). Commits in the pre-demo questionnaire to predictions and explanations of what each spectrometry demonstration will show.
+3. **Observe the demonstration** (observe): [Demonstration](../elements/demonstration.md). Watches the spectrometry demonstration using a DIY spectrometer and smartphone to see the actual outcome.
+4. **Explain and deepen (post-demo)** (consolidate): [Conceptual Questioning](../elements/conceptual-questioning.md). Answers post-demo questionnaire items that revisit the observation and refine explanations of the demonstration.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - [Diy Smartphone Spectrometer Web Platform](diy-smartphone-spectrometer-web-platform.md)
 

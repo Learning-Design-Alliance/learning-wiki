@@ -46,6 +46,14 @@ A service-learning programme embedded in the course on body language and motor g
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): structures the whole course as a community service project cycle — initial motivation, diagnosis, planning, execution, closure — in which student groups design and deliver motor-game sessions for children with functional diversity or social exclusion, linking the service to the course's didactic and social-entrepreneurship learning goals
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial motivation** (Motivate): no wiki element named. Opens the service-learning cycle by motivating students for the community project.
+2. **Diagnosis** (Diagnose): no wiki element named. Surveys the community needs that the service project will address.
+3. **Design and planning** (Plan): no wiki element named. Student groups design the practical body language and motor game sessions they will deliver.
+4. **Execution** (Deliver): [Act](../elements/act.md). Groups deliver their sessions as direct service with the partner organizations.
+5. **Celebration and closure** (Close): no wiki element named. Celebrates the completed service and closes the project cycle.
+
 ## Related Designs
 
 - [Service-learning project on digital music competences in secondary music education](sl-music-ict-secondary-school-project.md)

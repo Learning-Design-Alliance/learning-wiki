@@ -41,6 +41,13 @@ The article proposes that a multiple-choice exam with a scratch notebook reveals
 - Peer Reflection More Diagrams Final Exam [+M]
 - [Diagram Scratchwork Count Correlates With Final Exam Score](../claims/diagram-scratchwork-count-correlates-with-final-exam-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set grading rules** (Frame): no wiki element named. Students are told in advance that only their chosen multiple-choice option counts toward the grade, so scratchwork earns no credit.
+2. **Take the exam** (Assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Students answer an all-multiple-choice final exam in introductory physics.
+3. **Use the scratch notebook** (Reveal): [Representational Drawing](../elements/representational-drawing.md). While solving, students spontaneously draw diagrams and do scratchwork in a provided notebook, writing only what they themselves find helpful.
+4. **Count strategy use** (Measure): [Assess performance](../elements/assess-performance.md). The number of problems with diagrams or scratchworks is counted and correlated with exam score to gauge spontaneous strategy use.
+
 ## Related Designs
 - 
 

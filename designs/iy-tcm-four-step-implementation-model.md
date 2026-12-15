@@ -44,6 +44,13 @@ The article documents a model for implementing the IY-TCM in real-world Portugue
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): scaling the IY-TCM program by first training and certifying group-leaders at level 1 academies, who then deliver the standardized teacher workshops to teachers with ongoing supervision and support to protect fidelity
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Funder–university agreement** (secure agreement): no wiki element named. Establishes the formal funding and task agreement underpinning training, support and evaluation.
+2. **Coordination meeting** (coordinate): no wiki element named. Aligns the initiative's rollout with the local academies.
+3. **Group-leader training** (certify trainers): no wiki element named. Trains and certifies group-leaders at level 1 academies before they deliver teacher workshops.
+4. **Teacher delivery with supervision** (deliver program): [Provide guidance](../elements/provide-guidance.md). Delivers the standardized teacher workshops to teachers with ongoing supervision and support to protect fidelity.
+
 ## Related Designs
 - 
 

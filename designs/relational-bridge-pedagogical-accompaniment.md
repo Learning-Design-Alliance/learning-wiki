@@ -39,6 +39,16 @@ The framework defines AI-enabled pedagogical accompaniment as "a structured proc
 - [Amico Pilot Identity Transparency Accepted](../claims/amico-pilot-identity-transparency-accepted.md) [+W]
 - [Amico Bounded Usage Rare Dependency Signals](../claims/amico-bounded-usage-rare-dependency-signals.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clarify goals** (goal clarification): [Provide guidance](../elements/provide-guidance.md). The accompaniment supports learners in clarifying their goals.
+2. **Articulate questions** (elicitation): [Question Formulation](../elements/question-formulation.md). Learners articulate their own questions to guide the process.
+3. **Identify next steps** (direction): [Decision-Making](../elements/decision-making.md). Learners identify concrete next steps for what to do next.
+4. **Hand-off to humans** (transition): no wiki element named. Interaction is oriented toward teachers, peers, and communities of practice rather than the AI.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 
 - [Instructional governance: the designed allocation of authority, agency, accountability, context, and evaluation visibility in AI-mediated teaching interactions](instructional-governance-design-construct.md)

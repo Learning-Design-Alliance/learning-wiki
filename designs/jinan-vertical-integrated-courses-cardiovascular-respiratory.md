@@ -43,6 +43,19 @@ Two 45-hour elective vertical integrated courses offered to year 1 and year 3 me
 - [Year3 Integrated Course Exam Scores Beat Year1](../claims/year3-integrated-course-exam-scores-beat-year1.md) [+M]
 - [First-year medical students scored higher in conventional courses than in the integrated courses (78.84 vs 72.84, p<0.05)](../claims/year1-conventional-beats-integrated-scores.md) [-W]
 
+## Patterns Used
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): organizing the elective courses around cardiovascular and respiratory organ systems so basic-science and clinical content are woven together and revisited vertically across year 1 and year 3, delivered through PBL cases
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intern** (practice): no wiki element named. Learners gain clinical experience as interns.
+2. **Lectures** (instruct): no wiki element named. Learners receive taught content in lectures.
+3. **Demonstration** (model): [Demonstration](../elements/demonstration.md). Lecturers demonstrate skills or processes for learners to observe.
+4. **PBL** (inquire): [Problem Scenario](../elements/problem-scenario.md). Learners work through clinical problems in problem-based learning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

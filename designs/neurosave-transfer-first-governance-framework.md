@@ -39,6 +39,13 @@ The article proposes a conceptual framework (Table 4) mapping each included path
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to the framework** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Present the mapping of each pathology to its time-criticality level, intended non-neurosurgeon role, minimal prerequisites, and transfer principle before any intervention decision.
+2. **Decide transfer first** (decide): [Decision-Making](../elements/decision-making.md). Check whether transfer is feasible before considering any temporising decompression.
+3. **Execute bounded temporising steps** (perform): [Procedural Information](../elements/procedural-information.md). Carry out the strictly bounded temporising cranial steps using the checklist, defined instrumentation, and supervision plan.
+4. **Bridge to definitive care** (hand over): no wiki element named. Transfer the patient to definitive specialist care within the defined consultation and audit processes.
+
 ## Related Designs
 - 
 

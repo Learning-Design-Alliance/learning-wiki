@@ -41,6 +41,12 @@ The second hourlong workshop, "Taking Control of Your Time Management and Procra
 ### Claims
 - [Minoritized Group Moderation Time Tools](../claims/minoritized-group-moderation-time-tools.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calendars and task lists** (organize work): [Task Management](../elements/task-management.md). Learners use calendars and task lists to organize and track their work.
+2. **Removing distractions** (sustain focus): [Attention](../elements/attention.md). Learners identify and remove distractions that compete for their attention.
+3. **Procrastination management strategies** (overcome procrastination): no wiki element named. Learners implement strategies such as the pomodoro technique and countering rationalizations for procrastination.
+
 ## Related Designs
 - 
 

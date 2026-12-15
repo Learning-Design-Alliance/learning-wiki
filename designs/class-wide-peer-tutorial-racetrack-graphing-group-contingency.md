@@ -41,6 +41,13 @@ A class-wide implementation of racetracks that pairs the board game with a motiv
 - [Peer Tutorial Reading Racetracks Improve Sight Word Fluency](../claims/peer-tutorial-reading-racetracks-improve-sight-word-fluency.md) [+M]
 - [Reading Racetracks Social Validity Teachers Students](../claims/reading-racetracks-social-validity-teachers-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Racetrack tutorial game** (tutor-led practice): [Drill & Practice](../elements/drill-practice.md). Stronger-reader tutors coach their tutees through the racetrack board's 30 flashcards in a 10-min game.
+2. **One-minute read** (assess): [Assess performance](../elements/assess-performance.md). After the game, the tutee reads as many words as possible within 1 min.
+3. **Self-graphing** (record): no wiki element named. The tutee graphs the total on the self-graphing sheet.
+4. **Group-contingency points** (reward): no wiki element named. Pairs earn points for matching or improving on the previous session and pool them toward a class-wide improvement goal.
+
 ## Related Designs
 - 
 

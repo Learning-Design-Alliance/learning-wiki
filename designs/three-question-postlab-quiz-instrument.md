@@ -44,6 +44,13 @@ The assessment instrument used after each of the five lab activities: each quiz 
 - [Both the experimental and control groups improved on the series-circuit drawing question, with the control group reaching 100.00%](../claims/series-circuit-drawing-improvement-both-groups.md) [+M]
 - [High school students using the Every Circuit virtual module scored higher on the post-quiz than the paper-based control group after starting with nearly identical pre-quiz scores](../claims/every-circuit-post-quiz-outperformed-control.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Post-lab quiz** (assess): [Quizzes](../elements/quizzes.md). Completes the same three-question quiz after each of the five lab activities.
+2. **Check-all-that-apply answers** (retrieve): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Selects answers to questions targeting circuit recall and procedural recall.
+3. **Explain the choice** (justify): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Explains why the first part's answer was chosen so correct guesses can be differentiated from correct reasoning.
+4. **Altered circuit question** (apply): no wiki element named. Determines the function of a slightly different circuit.
+
 ## Related Designs
 - 
 

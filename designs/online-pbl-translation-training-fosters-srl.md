@@ -46,6 +46,20 @@ In this approach, translation students organise a whole translation project from
 - [Srl Constructs Higher After Covid Ztest](../claims/srl-constructs-higher-after-covid-ztest.md) [+M]
 - [Pbl Increased Self Confidence Autonomous Learning](../claims/pbl-increased-self-confidence-autonomous-learning.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the translation commission as an authentic team project, from receiving the client's brief through inquiry and role-structured teamwork to delivering the final translated document
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive the project brief** (launches): no wiki element named. Take on a translation project as it is handed over by the client.
+2. **Organise the team** (structures): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Form teams in which each member takes on specific roles and tasks.
+3. **Carry out the translation work** (performs): [Simulation](../elements/simulation.md). Do the project work on the institutional online platform set up like a real translation workplace.
+4. **Work with facilitation** (supports): no wiki element named. Rely on the teacher, who guides the team and stands in as the client during the projects.
+5. **Deliver the final document** (completes): [Submission](../elements/submission.md). Hand in the finished translated document to close out the project.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - Srpbl Survey Instrument
 

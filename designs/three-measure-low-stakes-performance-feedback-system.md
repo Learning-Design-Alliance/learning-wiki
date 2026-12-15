@@ -45,6 +45,14 @@ The study provided eight districts resources and support to implement three perf
 - [Treatment Educators Received More Frequent Feedback](../claims/treatment-educators-received-more-frequent-feedback.md) [+M]
 - [Feedback Intervention Improved Practice One Rubric Only](../claims/feedback-intervention-improved-practice-one-rubric-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom observation** (Assess practice): [Assess performance](../elements/assess-performance.md). Trained observers rate the educator's classroom practice against a district-chosen rubric (CLASS or FFT).
+2. **Observation feedback sessions** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). Educators and supervisors meet in feedback sessions four times per year to review the observation results.
+3. **Value-added growth report** (Report growth): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Teachers receive value-added scores computed from student growth data once per year as performance information.
+4. **Leadership feedback sessions** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). Principals receive VAL-ED leadership measure results in feedback sessions twice per year.
+5. **Low-stakes information use** (Inform, not evaluate): no wiki element named. Measures are used purely informationally, with no formal stakes attached to staffing decisions.
+
 ## Related Designs
 - 
 

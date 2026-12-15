@@ -43,6 +43,18 @@ The article organizes model-based science education around Gilbert's (2005) cate
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): running the classroom process in which 7th-graders form and share models, choose a consensus model, assess it for predictive power and testability, and experimentally test it to accept, revise or reject it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Encounter a problem** (Situate): [Problem Scenario](../elements/problem-scenario.md). Meet curriculum problem situations about electrification and electrical current.
+2. **Form mental models** (Express): [Mental Models](../elements/mental-models.md). Form and share their own temporary mental models of the phenomenon.
+3. **Choose a consensus model** (Negotiate): [Consensus Building](../elements/consensus-building.md). Share models and agree on one consensus model for the class.
+4. **Assess the model** (Evaluate): no wiki element named. Weigh the consensus model for usefulness, predictive power, coherence and testability.
+5. **Test experimentally** (Verify): [Experimentation](../elements/experimentation.md). Empirically test the consensus model using attainable experimental materials.
+6. **Accept, revise or reject** (Revise): [Model Revision](../elements/model-revision.md). Decide the model's fate based on the experimental evidence.
+
+## Principles Applied
+- [Modeling](../principles/modeling.md)
+
 ## Related Designs
 
 - [Modeling Based Science Education Program (MBSEP), a 16-hour electricity unit for 7th grade](mbsep-16-hour-electricity-program.md)

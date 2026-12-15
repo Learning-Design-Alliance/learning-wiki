@@ -43,6 +43,18 @@ A lesson-level instructional pattern in which a complex clinical case is taught 
 ### Claims
 - [Scaffolded Cbd Week8 Retention](../claims/scaffolded-cbd-week8-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations & problem identification** (Build base): [Case-Based Learning](../elements/case-based-learning.md). Learners acquire foundational knowledge and identify the problem in the anchor case.
+2. **Collaborative planning** (Plan management): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Learners work together to build an evidence-based management plan for the case.
+3. **Scenario simulation** (Practice in context): [Role-Playing](../elements/role-playing.md). Learners run the case through scenario-based simulation with structured role-play.
+4. **Analysis & evaluation** (Evaluate performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners critically analyze and evaluate performance and receive structured feedback.
+5. **Autonomous decision-making** (Release support): [Fading Scaffolding](../elements/fading-scaffolding.md). Support is reduced as learners show competency until they decide independently.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 
 - [CBE-MDT rotation model combining weekly multidisciplinary sessions, simulation modules, and continuous formative assessment](cbe-mdt-radiation-oncology-rotation-pattern.md)

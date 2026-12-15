@@ -43,6 +43,12 @@ A design framework the article proposes and empirically validates, combining thr
 ### Claims
 - [Structured Ai Training Intelligent Tpack Gains](../claims/structured-ai-training-intelligent-tpack-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational knowledge** (builds foundations): no wiki element named. Learners build the I-TK and I-TCK knowledge domains for AI-integrated teaching.
+2. **Pedagogical deepening** (deepens pedagogy): no wiki element named. Learners deepen pedagogical knowledge in the I-TPK domain.
+3. **Integrated synthesis** (integrates knowledge): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Learners synthesize technological, pedagogical, and content knowledge into full I-TPACK.
+
 ## Related Designs
 - 
 

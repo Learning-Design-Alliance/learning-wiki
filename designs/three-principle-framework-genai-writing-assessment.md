@@ -41,6 +41,16 @@ The paper proposes "a three-principle framework (transparency, human mediation, 
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): running GenAI-generated feedback and scores within a rubric-constrained role while the instructor mediates every AI judgment and makes the final grading decision
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **GenAI evaluation** (evaluates): [Provide Feedback](../elements/provide-feedback.md). Generates feedback and a score for the student's writing under a rubric-based prompt tied to task objectives.
+2. **Transparency disclosure** (discloses): no wiki element named. Explicitly tells students that an AI generated the feedback and score, surfacing their assumptions and values about GenAI.
+3. **Instructor mediation** (mediates): [Assess performance](../elements/assess-performance.md). Has the instructor mediate every AI judgment and make the final grading decision as a safeguard against AI error.
+4. **Post-assessment reflection** (reflects): [Review](../elements/review.md). Has students examine the evaluation itself after the assessment, critically engaging with the AI-mediated feedback.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Aligned Generative AI Course Policy framework for deciding allowed and unallowed GenAI use per task](aligned-generative-ai-course-policy-framework.md)

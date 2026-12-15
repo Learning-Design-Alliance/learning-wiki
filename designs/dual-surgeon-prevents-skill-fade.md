@@ -41,6 +41,14 @@ The article argues that in rural centres lower case volumes contribute to "skill
 ### Claims
 - [Dual Surgeon Reduced Complications Blood Loss Stay](../claims/dual-surgeon-reduced-complications-blood-loss-stay.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dual surgeon operating** (Partnering): [Cooperative Learning](../elements/cooperative-learning.md). Operate together with a second surgeon so each doubles their exposure and shares decisions.
+2. **Regular complex surgery** (Performing): no wiki element named. Take part regularly in complex operations as authentic whole-task performance in a low-volume setting.
+3. **Shared decision-making** (Collaborating): no wiki element named. Make operative decisions jointly with the co-surgeon in the cooperative environment.
+4. **Skill and confidence maintenance** (Sustaining): [Practice](../elements/practice.md). Maintain technical precision and confidence through continued exposure instead of deteriorating between cases.
+5. **Rural retention** (Retaining): no wiki element named. Find the rural post rewarding enough to stay in practice and keep operating.
+
 ## Related Designs
 - 
 

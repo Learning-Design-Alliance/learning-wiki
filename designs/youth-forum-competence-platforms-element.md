@@ -39,6 +39,16 @@ A high school Forum organized at the Taganrog institute of A. Chekhov during the
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mass-media platform** (produce): [Act](../elements/act.md). Produce the youth newspaper «Grazhdanin» to build communication competence.
+2. **Debate platform** (argue): [Argumentation](../elements/argumentation.md). Debate to develop oratorical competence.
+3. **«My Choice» course** (choose): no wiki element named. Work through the training course «My Choice».
+4. **Propaganda-team competition** (compete): no wiki element named. Compete in propaganda teams for the health saving competence.
+5. **Discussion platform** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Discuss youth policy to build political competence.
+6. **Intellectual game platform** (play): no wiki element named. Play an intellectual game for the linguistic competence.
+7. **Trust training course** (trust): no wiki element named. Take part in a trust training course for the tolerant competence.
+
 ## Related Designs
 
 - [School of the day off thematic immersion program in the historical-patriotic direction](school-of-the-day-off-patriotic-program.md)

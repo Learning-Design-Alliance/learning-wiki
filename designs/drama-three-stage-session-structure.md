@@ -43,6 +43,12 @@ The article describes drama activities as organized in a recurring three-stage s
 ## Patterns Used
 - [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): The design runs each drama session through the pattern's three-part cycle — a physical/rhythm warm-up to ready students, a central impersonation phase enacting the selected activity, and a closing assessment stage where students reflect on their feelings — across its 8-week Turkish-language program
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (Prepare): no wiki element named. Students do physical and rhythm activities to get ready to express themselves and socialize.
+2. **Impersonation** (Perform): [Role-Playing](../elements/role-playing.md). The selected activity is performed by the students.
+3. **Assessment** (Reflect): no wiki element named. Students reflect on their feelings to build awareness and empathy.
+
 ## Related Designs
 
 - [Creative drama unit plan structured as sequenced sessions with warm-up, improvisation, interim assessment and closing activities](creative-drama-session-sequence-pattern.md)

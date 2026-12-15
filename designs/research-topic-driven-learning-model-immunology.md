@@ -46,6 +46,16 @@ The article proposes and implements a "research topic–driven learning" model i
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the course sequences graduate students from foundational training (orientation in literature-search and data-extraction skills, core immunological theory) through mentor-guided, topic-driven inquiry to producing and defending an authentic research artifact—their research topic proposal
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation training** (prepare): no wiki element named. Trains students in literature searching, data extraction and reference management before the course starts.
+2. **Topic selection** (frame inquiry): no wiki element named. With one-on-one faculty mentorship, students choose research topics aligned with immunological frontiers.
+3. **Mentor-guided inquiry** (construct knowledge): [Guided Inquiry](../elements/guided-inquiry.md). Under iterative faculty feedback, students build their knowledge base around their topic by formulating questions, analyzing evidence and synthesizing conclusions.
+4. **Proposal and defense** (produce artifact): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students produce and defend their research topic proposal as the course's authentic research artifact.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

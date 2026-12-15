@@ -42,6 +42,13 @@ McLane High School transformed its homeroom structure as a core RCS effort to bu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scheduled homeroom time** (embed): no wiki element named. Relationship-building is built into the regular biweekly schedule rather than added on.
+2. **Student leaders prepared** (prepare): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Select students are trained to lead their homeroom's community-building efforts.
+3. **Biweekly small-community gathering** (gather): no wiki element named. Students meet in small homeroom communities that give a large school a sense of smallness and warmth.
+4. **Multiyear connection** (sustain): [Belonging](../elements/belonging.md). The same homeroom community maintains consistent connections with adults and peers across years.
+
 ## Related Designs
 
 - [Youth-led professional development trainings on racial justice and relationship-centered practices](youth-led-pd-racial-justice-trainings.md)

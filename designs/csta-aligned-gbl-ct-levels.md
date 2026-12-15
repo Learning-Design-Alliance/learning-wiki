@@ -40,6 +40,12 @@ Each Factory Craft game level was designed by aligning game objectives, learning
 - [Gbl No Overall Ct Competency Gain](../claims/gbl-no-overall-ct-competency-gain.md) [+M]
 - Gbl Increased Ct Self Efficacy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build contraption models** (construct): [Creating Visual Representations](../elements/creating-visual-representations.md). Drag and drop inputs and outputs in the MFP to construct contraption models used in Minecraft.
+2. **Collect and analyze data** (analyze): [Data Analysis](../elements/data-analysis.md). Collect and analyze data from their contraptions, recognizing patterns that reflect abstraction.
+3. **Explore efficient builds** (refine): no wiki element named. Explore ways to build objects more efficiently with minimal waste.
+
 ## Related Designs
 - 
 

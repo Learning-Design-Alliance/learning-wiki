@@ -42,6 +42,16 @@ A framework for personalizing LLM/RAG teaching assistants at the level of indivi
 - [Prompt Personalization Measurable Response Variation](../claims/prompt-personalization-measurable-response-variation.md) [+M]
 - [Abstraction Processing Significant Self Assessment Not](../claims/abstraction-processing-significant-self-assessment-not.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set preferences** (self-assess): [Self-Assessment](../elements/self-assessment.md). Students explicitly select their own learning preferences (abstraction, verbosity, perception, processing, understanding) rather than being psychometrically classified.
+2. **Ask a question** (inquire): no wiki element named. The student poses an individual question to the LLM/RAG teaching assistant, whose cognitive complexity is classified against Bloom's Taxonomy.
+3. **Receive tailored response** (adapt): [Adaptive Learning](../elements/adaptive-learning.md). An engineered prompt encoding learner attributes conditions the LLM so the response's form and presentation match the learner profile while staying grounded in retrieved course content.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 
 - [Bloom-level mapping of exercise difficulty levels in AI exercise generation](bloom-mapped-exercise-difficulty-generation.md)

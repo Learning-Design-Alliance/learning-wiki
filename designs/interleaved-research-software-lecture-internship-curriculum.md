@@ -42,6 +42,13 @@ The program's curriculum interleaves three components across ten weeks: an initi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Software training** (build fluency): no wiki element named. Devote the first three weeks to the software skills needed for the projects.
+2. **Project research** (apply): [Research](../elements/research.md). Carry out ongoing hands-on physics project work across the ten weeks.
+3. **Weekly lectures** (teach domain): no wiki element named. Attend three lectures per week spanning particle-physics basics to computing platforms.
+4. **Networking** (connect): no wiki element named. Network with scientists at multiple career stages throughout the program.
+
 ## Related Designs
 - 
 

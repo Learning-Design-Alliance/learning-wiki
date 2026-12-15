@@ -41,6 +41,17 @@ An early elementary lesson example, inspired by a lesson taught by Olivia Lozano
 - Temporary Contingent Scaffolding Principle [+M]
 - [Experts employed productive interpretive strategies in making poems coherent — using structure, binary oppositions, wordplay, rhythm and rhyme as cues, and scanning to contextualize — which novices used minimally.](../claims/expert-poetry-interpretive-strategies.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Differentiated poem sets** (differentiate materials): [Assigned Readings](../elements/assigned-readings.md). Students receive sets of poems of varying complexity to work on.
+2. **Guided sample poem** (guided practice): [Guided Practice](../elements/guided-practice.md). The class first works through a sample poem together with the teacher.
+3. **Independent analysis** (independent practice): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Students then analyze poems from their differentiated sets on their own.
+4. **Teacher conferences** (scaffold): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). The teacher confers with students during independent work, supporting them at the edge of their competencies.
+5. **Peer feedback** (peer feedback): [Peer Review](../elements/peer-review.md). Classmates give one another feedback on their poem analyses.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

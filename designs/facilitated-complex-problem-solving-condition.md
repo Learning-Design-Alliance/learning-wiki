@@ -40,6 +40,11 @@ FCPS is the comparison condition in this study: it is "the same as the PF condit
 ### Claims
 - [Fcps Lp Difference Not Significant](../claims/fcps-lp-difference-not-significant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Complex group problem solving** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work on complex problems in small groups.
+2. **Instructional facilitation** (support): [Provide guidance](../elements/provide-guidance.md). Receive facilitation throughout the lessons, with no initial unguided period.
+
 ## Related Designs
 - 
 

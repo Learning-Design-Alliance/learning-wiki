@@ -42,6 +42,14 @@ The article invokes Issenberg and co-workers' account of the features needed for
 - [Simulation Improves Coronary Anastomosis Skill Score](../claims/simulation-improves-coronary-anastomosis-skill-score.md) [+M]
 - [Simulation Improves Coronary Anastomosis Time](../claims/simulation-improves-coronary-anastomosis-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated practice** (practice): [Simulation](../elements/simulation.md). Learners perform coronary anastomosis in a high-fidelity simulator that captures clinical variation within a controlled environment.
+2. **Feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). The programme provides feedback on learners' anastomosis performance.
+3. **Repetitive practice** (drill): no wiki element named. Learners repeat the anastomosis task to build fluency and time efficiency.
+4. **Graded difficulty** (adapt): no wiki element named. Tasks span an appropriate range of difficulty levels, individualized to each learner.
+5. **Defined outcomes** (assess): no wiki element named. Learners' skill scores and completion times are measured against defined outcomes.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ The article proposes combining three teaching approaches across the programming 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Language features** (translate): [Procedural Information](../elements/procedural-information.md). Learners use comment-first coding to transfer step-by-step solutions from natural language into code.
+2. **General concepts** (construct): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Learners build new programming concepts from familiar ones through analogies.
+3. **Program design** (design): no wiki element named. Learners design programs using expert templates as reusable units of programming knowledge.
+4. **Problem solving** (apply): no wiki element named. Learners tackle programming problems by combining analogies with templates.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

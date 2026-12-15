@@ -41,6 +41,16 @@ The SUN model-building sequence induces understanding of biological energy trans
 ### Claims
 - [Sun Workshop Teacher Knowledge Gains Sustained](../claims/sun-workshop-teacher-knowledge-gains-sustained.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explosion video source** (anchor): [Demonstration](../elements/demonstration.md). Watches the hydrogen-plus-oxygen explosion video as the source experience for the analogy.
+2. **Fuel cell lab** (bridge): [Experimentation](../elements/experimentation.md). Carries out the hydrogen fuel cell lab as the next abiotic experience in the sequence.
+3. **Enacted biology models** (target): [Role-Playing](../elements/role-playing.md). Enacts models of cellular respiration and photosynthesis as the biological target experiences.
+4. **Structural alignment** (align): no wiki element named. Maps the common electron donor, acceptor, and work-done relations across the experiences using the heuristic.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,11 @@ Context variation is the training principle that exposure to varied practice exa
 ### Claims
 - [No Training Approach Advantage Cvs Transfer](../claims/no-training-approach-advantage-cvs-transfer.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Varied-context practice** (Varies practice): [Practice](../elements/practice.md). Alternates the learner through six different practice contexts at 10-min intervals, mixing needle-guided, partially guided, and freehand techniques with varying visual constraints.
+2. **Transfer assessment** (Assesses transfer): no wiki element named. Tests whether varied-context training produces superior skill acquisition and transfer to CVS compared with single-technique training.
+
 ## Related Designs
 - 
 

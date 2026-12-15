@@ -41,6 +41,14 @@ The article describes a five-stage instructional sequence attributed to Alsati (
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (Briefing): [Activation](../elements/activation.md). Briefs the topic and forms neural relations before new learning begins.
+2. **Acquisition and directed/indirect learning** (Presenting): [Direct instruction](../elements/direct-instruction.md). Delivers new content through lecture and visual tools.
+3. **Elaboration** (Deepening): [Elaboration](../elements/elaboration.md). Integrates the learner in class activities aimed at deep comprehension.
+4. **Memory formation** (Encoding): no wiki element named. Encodes what was learned, supported by nutrition, rest, and links to prior learning.
+5. **Functional integration** (Applying): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Uses learning for enhancement and expansion through questioning.
+
 ## Related Designs
 
 - [Brain Based Learning as a staged learning model aligned with how the brain naturally learns](brain-based-learning-staged-model.md)

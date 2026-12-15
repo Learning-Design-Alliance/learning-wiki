@@ -42,6 +42,17 @@ The seminar's structure paired each expert telelecture with a discussion session
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): the design runs a lecture-centered sequence in which each expert telelecture delivers content and is followed by a discussion session on it, with assigned pre-lecture literature as the study component, adapting the lecture-study-discussion cycle to a teledelivery setting
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lecture reading** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Peruses the literature each telelecturer sends in advance of the telelecture.
+2. **Tuesday literature discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discusses the pre-lecture literature in the Tuesday session before the Thursday telelecture.
+3. **Thursday telelecture** (instruct): [Lectures](../elements/lectures.md). Attends the expert telelecture in its dedicated class session.
+4. **Site visit** (experience): no wiki element named. Joins a site visit scheduled among the course's twenty class sessions.
+5. **Examinations** (assess): [Summative Assessment](../elements/summative-assessment.md). Sits the examinations that close out the course sessions.
+
 ## Examples
 
 - [Schedule telediscussion courses weekly in two-and-one-half-hour sections with discussion before and after each telelecture](../strategies/weekly-two-and-half-hour-telediscussion-sections.md)

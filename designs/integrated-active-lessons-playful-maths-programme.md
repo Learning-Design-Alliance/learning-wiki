@@ -44,6 +44,16 @@ A 10-week classroom programme in which preschool children learn numbers and geom
 - [Playful Maths Games Self Concept Improvement](../claims/playful-maths-games-self-concept-improvement.md) [+M]
 - [Social Skills Within Group Gain Only](../claims/social-skills-within-group-gain-only.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening introduction** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). The teacher opens each session with a five-minute introduction to the day's contents.
+2. **Movement games** (play): [Learning Mechanic](../elements/learning-mechanic.md). Children learn numbers and geometric figures by playing dynamic, participatory motor games for thirty minutes.
+3. **Calm closing** (celebrate): no wiki element named. Children end the session with a five-minute calm closing and receive stickers and diplomas.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 - 
 

@@ -45,6 +45,16 @@ A concrete classroom task in which a smartphone recorded vertical acceleration d
 - [Cognitive Activation](../principles/cognitive-activation.md): the prediction and interpretation steps keep the reasoning with the students while AI does the routine computation
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): students first commit to their own predictions of the elevator motion, the AI is confined to a routine role (visualisation and numerical integration of the acceleration data, not interpretation), and students then critically interpret and reflect on the AI output against their predictions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict the ride** (commit): [Prediction](../elements/prediction.md). Students first commit to their own predictions of the elevator's motion before any data is analysed.
+2. **Delegate to AI** (offload): no wiki element named. Students hand the routine visualisation and numerical integration of the acceleration data to the AI, which is barred from interpreting it.
+3. **Interpret the output** (interpret): no wiki element named. Students critically interpret the AI-produced graphs and integrated quantities, keeping the reasoning with themselves.
+4. **Reflect against predictions** (evaluate): no wiki element named. Students reflect on the AI output against the predictions they committed to at the start.
+
+## Principles Applied
+- [Cognitive Activation](../principles/cognitive-activation.md)
+
 ## Related Designs
 - [Teacher as guardian of the AI task structure](../strategies/teacher-guardian-of-ai-task-structure.md)
 

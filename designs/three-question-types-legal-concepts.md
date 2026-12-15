@@ -42,6 +42,13 @@ Inspired by pedagogical research on cognitive learning aspects, the authors crea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept question** (assess definitions): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Learners answer a generated multiple-choice concept question checking their understanding of the legal concept's definition.
+2. **Prediction question** (apply concept): [Application of Knowledge](../elements/application-of-knowledge.md). Learners answer a multiple-choice prediction question that applies the concept to a scenario.
+3. **Limitation question** (evaluate limitations): [Assess performance](../elements/assess-performance.md). Learners answer a multiple-choice limitation question evaluating and analyzing the concept's shortcomings.
+4. **Answer and explanation** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). After answering, learners receive the suggested answer with an explanation for the question.
+
 ## Related Designs
 - 
 

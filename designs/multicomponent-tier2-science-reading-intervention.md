@@ -43,6 +43,13 @@ A scripted Tier 2 intervention for fourth graders at high probability of reading
 - [Tier2 Intervention Improves Askit Comprehension](../claims/tier2-intervention-improves-askit-comprehension.md) [+M]
 - [Tier2 Intervention Increases Science Knowledge](../claims/tier2-intervention-increases-science-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Repeated reading with partner feedback** (build fluency): [Drill & Practice](../elements/drill-practice.md). Read passages repeatedly while partners give feedback to build reading fluency.
+2. **Comprehension strategy instruction** (teach strategies): [Direct instruction](../elements/direct-instruction.md). Receive explicit instruction in previewing, monitoring, decoding unfamiliar words, paragraph shrinking, and QAR.
+3. **Vocabulary and science text reading** (read texts): [Assigned Readings](../elements/assigned-readings.md). Read authentic science texts, learning vocabulary in context.
+4. **Hands-on science activities** (motivate): no wiki element named. Make choices and take part in hands-on science activities as motivational elements.
+
 ## Related Designs
 - 
 

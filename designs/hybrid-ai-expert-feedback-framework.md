@@ -45,6 +45,16 @@ The article proposes a hybrid educational model in which AI-generated feedback i
 - [Ai Expert Icc Poor Moderate Endodontic](../claims/ai-expert-icc-poor-moderate-endodontic.md) [~M]
 - [Students Rate Expert Feedback Higher Not Significant](../claims/students-rate-expert-feedback-higher-not-significant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perform procedure** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learner performs a psychomotor endodontic procedure such as root canal shaping that will be assessed.
+2. **AI assessment** (assess): [Assess performance](../elements/assess-performance.md). AI generates an auxiliary automated assessment of the performed procedure.
+3. **Expert review** (moderate): no wiki element named. Educators review or modify the AI outputs and contribute expert judgment before feedback reaches the learner.
+4. **Dual feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Learner receives combined AI and expert feedback on the procedure.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

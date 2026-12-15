@@ -44,6 +44,12 @@ A project-based curriculum pattern of two stages and four steps: a Lock Science 
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): teaching science principles in a separate focused stage (Lock Science Courses) and then having students integrate the disciplines in one shared build project (the house-shaped money-saving tube), with the reverse stage order tested as a counterbalance
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **STEAM-based courses** (Integrate disciplines): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students learn interdisciplinary expertise and integrate it around one shared project.
+2. **Build the tube** (Produce artifact): [Act](../elements/act.md). Students mount, install, and paint their own house-shaped money-saving tube.
+3. **Investigate outcomes** (Test conditions): [Experimentation](../elements/experimentation.md). Students use their tubes to investigate outcomes under varied condition settings.
+
 ## Related Designs
 - 
 

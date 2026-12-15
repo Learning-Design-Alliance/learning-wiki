@@ -48,6 +48,14 @@ A structured teaching experience in which 21 prospective physics teachers in fou
 - [Group-level assessment figures showed variation between reports within the connectivist sequence, including a decline in Group 3's seventh report](../claims/group-3-report-variation-decline-seventh.md) [~W]
 - [Students valued combining digital and conventional resources, with 19 of 21 strongly agreeing the combination enriched their learning experience](../claims/digital-conventional-resource-combination-valued.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select digital resources** (gather): no wiki element named. Working groups identify digital materials on physical phenomena each week.
+2. **WhatsApp discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Groups exchange interpretations of the selected materials and their practical applications in WhatsApp.
+3. **Relate concepts** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Groups relate course concepts to classmates' contributions and external resources.
+4. **Group reports** (produce): no wiki element named. Groups prepare reports recording topics, resources selected and conclusions.
+5. **Assess the work** (assess): no wiki element named. The group reports produced are assessed.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ A Web-based computer-tailored (CT) nutrition education intervention for adults d
 - [Ct Nutrition Basic Vegetable Intake Low Educated](../claims/ct-nutrition-basic-vegetable-intake-low-educated.md) [+M]
 - [Ct Nutrition No Longterm Fruit Snack Fat Effects](../claims/ct-nutrition-no-longterm-fruit-snack-fat-effects.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module sessions** (deliver content): no wiki element named. Works through four modules — fruit, vegetables, high-energy snacks and fat — each of three sessions over six consecutive weeks.
+2. **Tailored feedback** (personalize): [Adaptive Learning](../elements/adaptive-learning.md). Receives computer-tailored feedback on their fruit, vegetable, high-energy snack and saturated fat intake.
+3. **Goal setting and planning** (build skills): no wiki element named. Sets goals and forms action and coping plans for dietary change.
+4. **Environmental-level feedback** (extend feedback): [Provide Feedback](../elements/provide-feedback.md). In the plus version, additionally gets feedback on home food availability and storage and on supermarket availability and prices.
+5. **E-mail reminders** (sustain progress): no wiki element named. Gets e-mail reminders between sessions to keep working through the six weeks.
+
 ## Related Designs
 - 
 

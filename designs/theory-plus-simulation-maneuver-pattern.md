@@ -40,6 +40,13 @@ A course-level design that pairs theoretical sessions with staged practical mane
 ### Claims
 - [Earthquake Simulation Crisis Training Raises Crisis Management Scores](../claims/earthquake-simulation-crisis-training-raises-crisis-management-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory workshop** (instruct): no wiki element named. Learners work through a training workshop built on the crisis management model.
+2. **Staged simulation** (practice): [Simulation](../elements/simulation.md). Learners run realistic earthquake maneuvers with mannequins and actors, with each stage more complex than the last.
+3. **Video debrief** (reflect): [Debrief](../elements/debrief.md). Learners review standard educational films and debrief their performance on video.
+4. **Team exercise** (integrate): no wiki element named. Personnel coordinate with one another in crisis situations.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,12 @@ A low-cost diffractive spectrometer with a diffraction grating in a 3D printed h
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calibrate** (prepare): no wiki element named. Wavelength-calibrate the spectrometer against a fluorescent light source before any use, then keep the phone-spectrometer positioning fixed.
+2. **Capture spectra** (measure): no wiki element named. Record a light source's first-order diffracted light through the grating held over the smartphone camera.
+3. **Analyze spectra** (analyze): [Data Analysis](../elements/data-analysis.md). The free website instantly converts the captured light into calibrated line spectra for qualitative inspection of peaks.
+
 ## Related Designs
 - Peoe Scaffolded Spectrometry Demonstration Series
 

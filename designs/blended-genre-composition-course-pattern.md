@@ -43,6 +43,14 @@ This course-level pattern splits a genre-based first-year composition course so 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): splitting the first-year composition course so recorded lectures, electronic readings, and online writing exercises carry content delivery and practice, while the weekly face-to-face sessions are reserved for discussion, workshop, and formative feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online recorded lectures** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). View short recorded lectures online that carry core content delivery.
+2. **Electronic readings** (build background): [Assigned Readings](../elements/assigned-readings.md). Read electronic readings hosted on the LMS alongside the textbook.
+3. **Online writing exercises** (practice & submit): [Submission](../elements/submission.md). Complete online writing and editing exercises and submit them through the online dropbox.
+4. **Weekly F2F session** (discuss & workshop): [Class Discussion](../elements/class-discussion.md). Join the weekly face-to-face session reserved for discussion and workshop.
+5. **Formative feedback** (provide feedback): [Feedback](../elements/feedback.md). Receive formative feedback on their writing during weekly student-instructor interaction time.
+
 ## Related Designs
 - 
 

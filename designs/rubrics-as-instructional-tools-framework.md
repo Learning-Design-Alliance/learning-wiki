@@ -39,6 +39,14 @@ A rubric is defined in the article as "a descriptive list of the criteria which 
 ### Claims
 - [Rubric Instruction Improves Efl Writing Performance](../claims/rubric-instruction-improves-efl-writing-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rubric orientation** (expose criteria): [Rubrics](../elements/rubrics.md). The adapted ESL Composition Profile makes the criteria for content, organization, vocabulary, language use and mechanics visible to learners.
+2. **Guided sample work** (guided practice): [Guided Practice](../elements/guided-practice.md). Learners work with real samples of writing over several opportunities, guided by an expert teacher, to internalize each trait.
+
+## Principles Applied
+- [Guided Practice](../principles/guided-practice.md)
+
 ## Related Designs
 - 
 

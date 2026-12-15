@@ -42,6 +42,13 @@ The 17 simulations use interface-design principles from previous studies, with c
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Startup screen** (orients): [Simulation](../elements/simulation.md). Opens the simulation with a simple startup screen that encourages exploration.
+2. **Step-by-step exploration** (guides): [Provide guidance](../elements/provide-guidance.md). Explains key points with text and animated highlighting in a step-by-step view.
+3. **Initial free exploration** (elicits exploration): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Poses an initial question asking students to freely explore the simulation and note what they found.
+4. **Guided sense-making** (scaffolds): [Guided Inquiry](../elements/guided-inquiry.md). Promotes guided exploration and sense-making with scaffolding from simpler to more complex situations.
+
 ## Related Designs
 - 
 

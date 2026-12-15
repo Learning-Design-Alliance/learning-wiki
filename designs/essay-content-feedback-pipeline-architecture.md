@@ -40,6 +40,16 @@ A general architecture coupling automated essay-content assessment with feedback
 - German Essay Corpus High Interrater Agreement [+M]
 - Somajo Gender Sensitive German Tokenisation [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Essay submission** (Submit work): no wiki element named. Learners upload their PDF essay from the educational psychology lecture task for automated assessment.
+2. **Segmentation** (Structure the essay): no wiki element named. The system tokenises sentences and segments the essay into sections per learning tip.
+3. **Analytic scoring** (Assess performance): [Assess performance](../elements/assess-performance.md). Each content area is scored against an instructor ground truth table of correct concept assignments.
+4. **Feedback generation** (Deliver feedback): [Provide Feedback](../elements/provide-feedback.md). Predicted scores trigger feedback rules that are displayed to the learner in a custom Moodle plugin.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

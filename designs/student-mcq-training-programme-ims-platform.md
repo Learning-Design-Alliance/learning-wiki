@@ -40,6 +40,17 @@ To enable students to develop the progress test, the project ran an intensive tr
 ### Claims
 - [Student Generated Mcq High Quality Post Review](../claims/student-generated-mcq-high-quality-post-review.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training workshops** (prepare): no wiki element named. Students attend five 2-day workshops covering competency-based assessment, CanMEDS roles, the progress test concept, the blueprint, MCQ quality criteria, group review and working with the IMS.
+2. **Item drafting** (generate): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Students draft progress-test MCQs in workshop and self-organized small-group phases using the dedicated IMS platform.
+3. **Group review** (quality assurance): [Peer Review](../elements/peer-review.md). Small groups review each other's drafted MCQs together with trainers as a quality assurance measure.
+4. **Revision** (improve): [Revision](../elements/revision.md). Students revise their drafted MCQs based on the group review.
+5. **Re-review** (re-check): [Review](../elements/review.md). Revised MCQs are reviewed a second time in workshop and self-organized small-group phases.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

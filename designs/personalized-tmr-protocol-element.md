@@ -43,6 +43,18 @@ A sleep-based intervention in which auditory cues for 104 semantically related w
 - [Personalized Tmr L3 Accuracy Improvement](../claims/personalized-tmr-l3-accuracy-improvement.md) [+M]
 - [Personalized Tmr Error Correction Transitions](../claims/personalized-tmr-error-correction-transitions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study word pairs** (encode): no wiki element named. Learn the 104 semantically related word pairs before the sleep interval.
+2. **Pre-sleep retrieval trials** (elicit recall): [Retrieval Practice](../elements/retrieval-practice.md). Actively recall each word pair pre-sleep, with accuracy recorded per pair.
+3. **Difficulty self-ratings** (self-assess): [Self-Assessment](../elements/self-assessment.md). After each retrieval trial, rate each pair's difficulty as L1–L3 to drive the cue schedule.
+4. **Sleep cue replay** (reinforce): no wiki element named. Hear each pair's auditory cue replayed 1, 2, or 4 times during stable NREM sleep — none for L1 items.
+5. **Delayed retention test** (assess): no wiki element named. Retest recall after the 12-hour sleep interval to measure long-term retention and error correction.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+- [Memory Consolidation](../principles/memory-consolidation.md)
+
 ## Related Designs
 - 
 

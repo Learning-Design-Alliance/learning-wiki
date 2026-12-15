@@ -43,6 +43,15 @@ An online module hosted on Moodle designed to complement didactic teaching in th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory session** (orient): no wiki element named. Attend a face-to-face introductory session that sets out the expectation to complete all online components.
+2. **Explore reference content** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Browse the alphabetical glossary and the hyper-linked pathogen index at their own pace.
+3. **Core concept questions** (practice): [Practice Testing](../elements/practice-testing.md). Answer question/answer-type activities on core concepts.
+4. **Podcasts and quizzes** (self-test): [Quizzes](../elements/quizzes.md). Listen to podcasts and complete the MCQ-style quizzes and antibiotic activities.
+5. **Clinical case scenarios** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through clinical case scenarios for each important genus or family, with feedback and unlimited attempts.
+6. **Progress tracking** (monitor): [Assess performance](../elements/assess-performance.md). Track their own progress and compare it to the class.
+
 ## Related Designs
 - 
 

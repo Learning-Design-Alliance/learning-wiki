@@ -43,6 +43,11 @@ The article adopts the educause conceptual framework of the flipped classroom as
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning first exposure to content to pre-recorded online videos before class and reserving the face-to-face meeting for active-learning practice and interaction, with the online part left to learners' self-paced study
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video lecture** (first exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch instructor-provided pre-recorded lectures before the face-to-face meeting.
+2. **In-class active learning** (application): [In-Class Activities](../elements/in-class-activities.md). Perform active learning activities such as exercises, projects, or discussions during the face-to-face class meeting.
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 

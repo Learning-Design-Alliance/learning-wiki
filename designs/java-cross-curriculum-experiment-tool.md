@@ -39,6 +39,12 @@ The revised plan offers object-oriented programming in the third semester "ahead
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Third-semester OOP with Java** (foundation): [Practice](../elements/practice.md). Takes the object-oriented programming course in the third semester, using Java with 36 theory and 36 experiment hours.
+2. **Java across later courses** (transfer): [Application of Knowledge](../elements/application-of-knowledge.md). Uses Java APIs such as ArrayList/LinkedList, Thread/Runnable, JDBC and TCP Socket as the experiment tool in data structures, operating systems, databases and computer networks.
+3. **Programming every semester** (reinforcement): [Spaced Repetition](../elements/spaced-repetition.md). Continues with at least one programming-related course in every semester of the four years.
+
 ## Related Designs
 - 
 

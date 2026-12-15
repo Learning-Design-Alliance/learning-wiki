@@ -44,6 +44,13 @@ A weekly one-hour online reading group in which the discussion-leader role rotat
 - [Phasrs Hour Talks Skill Development](../claims/phasrs-hour-talks-skill-development.md) [+M]
 - [Phasrs Interviews Preparedness Closeness](../claims/phasrs-interviews-preparedness-closeness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Faculty-led start** (model): [Modeling](../elements/modeling.md). Faculty lead the first meetings to set templates before students take over.
+2. **Presenter prep** (prepare): [Assigned Readings](../elements/assigned-readings.md). The rotating leader assembles slides on the assigned reading.
+3. **Mentored presentation** (present): [Peer Teaching](../elements/peer-teaching.md). The student presenter delivers the session with a faculty mentor.
+4. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The session devotes its other half to discussion of the reading.
+
 ## Related Designs
 - 
 

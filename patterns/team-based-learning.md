@@ -260,6 +260,7 @@ The retrieval evidence supports the readiness tests as retrieval with feedback; 
 - [Team-based learning (TBL) as a structured, facilitator-guided alternative to PBL using individual and team readiness assurance tests.](../designs/tbl-structured-alternative-to-pbl.md)
 - [TBL as a three-phase structured active-learning method: preparation, readiness assurance (iRAT/tRAT), and application exercises](../designs/tbl-three-phase-structure-theory.md)
 - [Virtual TBL delivery structure: three phases using Zoom breakout rooms with remotely administered readiness assurance and proctored summative assessments](../designs/virtual-tbl-three-phase-zoom-structure.md)
+- [M-TBL: modified team-based learning delivered in a digitally powered flipped classroom without peer evaluation](../designs/mtbl-flipped-classroom-intervention-element.md)
 
 ## Key Sources
 - Michaelsen, L. K., & Sweet, M. (2008). The essential elements of team-based learning. *New Directions for Teaching and Learning, 2008*(116), 7–27. [doi:10.1002/tl.330](https://doi.org/10.1002/tl.330)

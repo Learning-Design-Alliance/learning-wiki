@@ -40,6 +40,13 @@ The Portfolio System is Manhattanville's college-wide advising framework in whic
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preceptorial** (Orient): no wiki element named. Begin college in a one-year general liberal arts course introducing college learning and life.
+2. **Plan with advisor** (Plan): [Decision-Making](../elements/decision-making.md). Set out a plan for the college education together with an advisor from the beginning.
+3. **Continuous checks** (Adjust): [Formative Assessment](../elements/formative-assessment.md). Receive ongoing checks and adjustments on the plan throughout the course of study.
+4. **Carry to graduation** (Sustain): no wiki element named. Continue the advisor-partnered planning and checking framework until graduation.
+
 ## Related Designs
 - 
 

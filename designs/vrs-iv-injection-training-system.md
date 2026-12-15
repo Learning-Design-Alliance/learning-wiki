@@ -43,6 +43,18 @@ A web-accessible virtual reality simulation developed by NEWBASE Inc. following 
 - [Vrs Iv Injection Higher Clinical Competency](../claims/vrs-iv-injection-higher-clinical-competency.md) [+M]
 - [Vrs Iv Injection No Confidence Difference](../claims/vrs-iv-injection-no-confidence-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter nursing case** (Situate): [Scenario-Based Learning](../elements/scenario-based-learning.md). Learners enter one of ten scenarios drawn from actual nursing cases covering IV catheter insertion, catheter management, and drug injection.
+2. **Practice in VR** (Practice): [Simulation](../elements/simulation.md). Learners perform IV injection procedures and make decisions inside the web-accessible virtual-reality spaces.
+3. **Judgment-point alarm** (Focus): [Attention](../elements/attention.md). An alarm fires at decision points during the scenario to direct the learner's attention to critical judgments.
+4. **Scored evaluation** (Assess): [Assess performance](../elements/assess-performance.md). The program scores learner performance against a target of 60 points so outcomes reach intermediate or higher levels.
+5. **Stepped debriefing** (Debrief): [Provide Feedback](../elements/provide-feedback.md). The evaluation system supports debriefing that moves through situation description, analysis, and application.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,11 @@ A curated set of nine clinical cases used as the CBL material in the neuroscienc
 ### Claims
 - Cbl Ttm Hybrid High Student Perception Physiotherapy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Receive case-related materials and reading resources in advance on Microsoft Teams before the session.
+2. **Case analysis** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Work through the published clinical cases to relate neurophysiology concepts to clinical manifestations.
+
 ## Related Designs
 - 
 

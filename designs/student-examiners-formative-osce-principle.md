@@ -42,6 +42,15 @@ The article recommends that medical faculties use students in higher semesters a
 - [Student Examiner Assessments Match Expert Supervisors](../claims/student-examiner-assessments-match-expert-supervisors.md) [+M]
 - [Formative Osce Station Difficulty Comparable Summative](../claims/formative-osce-station-difficulty-comparable-summative.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Train student examiners** (prepare): no wiki element named. Senior students in higher semesters complete precisely defined tutor training courses with checklists and basic didactic training before serving as examiners.
+2. **Formative OSCE** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Pre-clinical medical students are examined on practical clinical and communication skills, scored by the trained student examiners.
+3. **Supervisory second assessment** (quality assurance): no wiki element named. Supervisors conduct second assessments of the examined performances to check that student examiner scoring matches expert standards.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

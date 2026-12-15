@@ -45,6 +45,13 @@ The QEL is a one-semester, project-based course whose structure "follows a struc
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): The design runs the pattern's phases in its setting: it launches teams with an authentic, industry-sourced project topic, sustains inquiry through an ideation phase with progress-report milestones, develops tangible deliverables (technical report, business white paper), and presents the product publicly at a Demo Day pitch
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Kick-off** (Launch): [Problem Presentation](../elements/problem-presentation.md). Teams launch with an authentic, industry-sourced project topic.
+2. **Ideation** (Explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Teams sustain inquiry on their project topic with progress-report milestones.
+3. **Development** (Build): [Solution Development](../elements/solution-development.md). Combined technical-business teams develop deliverables while exploring commercialization.
+4. **Delivery** (Present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams present their product publicly through deliverables and a startup pitch.
+
 ## Related Designs
 - 
 

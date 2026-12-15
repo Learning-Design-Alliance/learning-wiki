@@ -44,6 +44,16 @@ The RPS course is a highly interactive introductory calculus-based physics forma
 - [Rps Higher Final Grades Controlling Prediagnostic](../claims/rps-higher-final-grades-controlling-prediagnostic.md) [+M]
 - [Rps Higher Postdiagnostic Learning Gains](../claims/rps-higher-postdiagnostic-learning-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group worksheet problem-solving** (Solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work through scaffolded worksheets on real-world physics problems in groups during most of class time.
+2. **Learning-assistant feedback** (Support): [Immediate Feedback](../elements/immediate-feedback.md). Receive feedback from learning assistants while working on group problems.
+3. **Peer-instruction clicker questions** (Probe): [ConcepTest](../elements/conceptest.md). Answer peer-instruction clicker questions interspersed throughout class.
+4. **Recitation review and practice** (Practice): [Practice](../elements/practice.md). Attend recitation sessions structured by trained teaching assistants for review and practice.
+5. **Two-stage quizzes** (Assess): [Practice Testing](../elements/practice-testing.md). Take quizzes individually first, then again in groups.
+6. **Quiz reflections** (Reflect): [Self-Assessment](../elements/self-assessment.md). Reflect on quiz errors to recover half of the missed points.
+7. **Mixed homework** (Extend): [Real-World Problems](../elements/real-world-problems.md). Complete homework combining conceptual questions with scaffolded real-world problems.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ A lecture assignment in which learners first watch a video in which "a German hi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the tips video** (input): no wiki element named. Watch a video in which a German high school student presents ten learning tips.
+2. **Write argumentative essays** (evaluate): [Argumentation](../elements/argumentation.md). Write short argumentative essays judging each tip's usefulness and its connection to lecture content such as working memory, metacognition and motivation.
+3. **Submit on Moodle** (submit): [Submission](../elements/submission.md). Submit the essays as PDFs on Moodle by the submission deadline.
+4. **Receive feedback texts** (feedback): [Provide Feedback](../elements/provide-feedback.md). Are shown feedback texts indicating essay quality and which lecture content they likely need to revisit.
+
 ## Related Designs
 - 
 

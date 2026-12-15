@@ -45,6 +45,14 @@ The CA Mapping Model operationalises Biggs' Constructive Alignment inside SPPA: 
 ## Patterns Used
 - [Constructive Alignment](../patterns/constructive-alignment.md): the design operationalises constructive alignment by having instructors map course learning outcomes to assessment tasks and teaching–learning activities, so that knowledge-gap identification, personalised revision plans, and course evaluation are all judged against the aligned outcome–activity–assessment structure
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Specify outcomes** (define): [Learning Goals](../elements/learning-goals.md). Instructors specify the course's CLOs that anchor the mapping.
+2. **Map to tasks and activities** (align): no wiki element named. Instructors map the CLOs to assessment tasks and teaching-learning activities at coarse or fine granularity.
+3. **Identify knowledge gaps** (diagnose): no wiki element named. The mapping is used to identify students' knowledge gaps.
+4. **Generate revision plans** (personalise): no wiki element named. The system auto-generates personalised study/revision plans for interventions.
+5. **Evaluate course** (improve): no wiki element named. The mapping locates course areas for improvement during course evaluation.
+
 ## Related Designs
 
 - Sppa Framework

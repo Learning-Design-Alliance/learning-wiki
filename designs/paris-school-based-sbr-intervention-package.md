@@ -45,6 +45,12 @@ A four-month intervention for 4-year-olds in Paris priority-education pre-primar
 - [Ppvt C Vocabulary Gains Persistent Follow Up](../claims/ppvt-c-vocabulary-gains-persistent-follow-up.md) [+M]
 - [Rct Sbr Frequency Increase 8 Percentage Points](../claims/rct-sbr-frequency-increase-8-percentage-points.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly book choice and loan** (provide): [Assigned Readings](../elements/assigned-readings.md). Each week the child picks a book and the teacher loans it home for family reading.
+2. **Multi-channel parent information** (guide): [Provide guidance](../elements/provide-guidance.md). Families receive the benefits of SBR and tips for effective reading via flyers, texts and a phone call, with phone support in four languages.
+3. **Parent-child shared reading** (practice): no wiki element named. Parents read the loaned book with their child, applying the interactive-reading tips.
+
 ## Related Designs
 - 
 

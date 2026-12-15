@@ -39,6 +39,15 @@ A semester-long activity in which each student selects a peer-reviewed journal a
 - [Story Writing High Effort Em](../claims/story-writing-high-effort-em.md) [+M]
 - [Story Writing Negative Feedback](../claims/story-writing-negative-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select an article** (Choose source): no wiki element named. Each student picks a peer-reviewed journal article connected to the course's topics.
+2. **Write the story** (Produce work): [Performance-Based Assessment](../elements/performance-based-assessment.md). The student writes a science-fiction story built on the science of the chosen article.
+3. **Checkpoint discussions** (Submit progress): [Submission](../elements/submission.md). The student brings work to four scheduled discussion-group meetings where missing work costs points.
+4. **Peer critique** (Exchange feedback): [Peer Review](../elements/peer-review.md). Anonymized drafts from other groups are critiqued on two occasions.
+5. **Final draft** (Revise work): no wiki element named. The student completes and submits a final draft of the story after the critiques.
+6. **Rubric grading** (Assess mastery): [Summative Assessment](../elements/summative-assessment.md). The final story is graded on a five-criterion rubric ordered by importance.
+
 ## Related Designs
 - 
 

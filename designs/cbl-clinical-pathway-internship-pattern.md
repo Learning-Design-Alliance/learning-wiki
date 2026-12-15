@@ -44,6 +44,15 @@ The article prescribes a sequenced internship pattern: determine teaching diseas
 ### Claims
 - [Cbl Clinical Pathway Higher Postinternship Scores Gynecology](../claims/cbl-clinical-pathway-higher-postinternship-scores-gynecology.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (baseline): [Assess performance](../elements/assess-performance.md). Takes pretests and questionnaires on the chosen teaching diseases.
+2. **Advance independent learning** (prepare): [Independent Study](../elements/independent-study.md). Works through representative cases and questions sent in advance for independent learning.
+3. **Pathway instruction** (orient): [Direct instruction](../elements/direct-instruction.md). Is taught the clinical pathway forms on day one.
+4. **Patient follow-through** (observe): no wiki element named. Follows patients from the teaching clinic through the ward, outpatient to inpatient, across the 4-week internship.
+5. **Supervised clinical work** (practice): [Guided Practice](../elements/guided-practice.md). Completes history-taking, examination, records, orders, and simulated 3D-laparoscope surgery under supervision.
+6. **Weekly case presentation** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Presents cases weekly and receives teacher scoring and feedback.
+
 ## Related Designs
 - 
 

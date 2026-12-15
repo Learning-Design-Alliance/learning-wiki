@@ -39,6 +39,14 @@ The model's learning process is a five-step activity sequence: "1) engagement an
 ### Claims
 - [Math Creative Thinking Learning Management Model](math-creative-thinking-learning-management-model.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage and connect** (activates prior knowledge): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Students connect prior knowledge to the new lesson.
+2. **Encounter the problem** (presents an open problem): [Problem Presentation](../elements/problem-presentation.md). Students confront open-ended problems with incubation time.
+3. **Investigate alternatives** (explores solutions): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students analyze alternatives and investigate solutions to the open-ended problem.
+4. **Modify thinking** (revises thinking patterns): [Model Revision](../elements/model-revision.md). Students apply and modify their thinking patterns based on their investigations.
+5. **Conclude and evaluate** (evaluates creative thinking): no wiki element named. Students conclude the lesson and evaluate their own creative thinking.
+
 ## Related Designs
 - 
 

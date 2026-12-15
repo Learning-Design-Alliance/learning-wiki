@@ -44,6 +44,13 @@ The article recommends that training programs for radical prostatectomy use stru
 - [Fewer Complications Advanced Learning Curve](../claims/fewer-complications-advanced-learning-curve.md) [+M]
 - Initial Learning Curve No Bcr Difference Radical Prostatectomy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation-based training** (build technique): [Simulation](../elements/simulation.md). Lets trainees practice radical prostatectomy skills in simulation to overcome early technical challenges.
+2. **Structured mentorship** (guide practice): [Provide guidance](../elements/provide-guidance.md). Pairs trainees with standardized mentors in supervised learning environments.
+3. **Case-volume progression** (accumulate experience): [Practice](../elements/practice.md). Moves trainees through increasing operative case volume beyond the initial learning curve.
+4. **100-case benchmark** (consolidate proficiency): no wiki element named. Brings trainees to the case threshold at which functional and perioperative outcomes consistently optimize.
+
 ## Related Designs
 - 
 

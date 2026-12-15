@@ -41,6 +41,17 @@ The article presents writing as "a non-linear, recursive and generative process"
 - [Process Approach Better Essay Performance Esl](../claims/process-approach-better-essay-performance-esl.md) [+M]
 - [Process Approach Pre Post Gains Experimental](../claims/process-approach-pre-post-gains-experimental.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-writing** (generate): [Generative Processing](../elements/generative-processing.md). Learners generate material for the essay by reminiscing, brainstorming, researching, observing and imagining.
+2. **Composing** (draft): no wiki element named. Students write the essay around audience, intention and time-and-tense relations.
+3. **Recursive editing** (revise): [Revision](../elements/revision.md). Editing at the end of each stage terminates errors recursively instead of preventing them in advance.
+4. **Procedural briefing** (instruct): [Procedural Information](../elements/procedural-information.md). The teacher gives students procedural information before the final writing is done.
+5. **Final writing** (polish): [Peer Review](../elements/peer-review.md). Students proofread, polish and peer-edit the essay into its final form.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 - 
 

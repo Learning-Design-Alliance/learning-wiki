@@ -40,6 +40,14 @@ The workshop follows a timed sequence: introduction and objectives (10 minutes),
 ### Claims
 - [Breakout Groups Developed Unique Teaching Plans](../claims/breakout-groups-developed-unique-teaching-plans.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction and objectives** (orient): no wiki element named. Open the workshop with a timed introduction and statement of objectives.
+2. **Tool demonstration** (model): [Demonstration](../elements/demonstration.md). Participants experience the interactive teaching tools as learners during the demonstration.
+3. **Small-group planning** (apply): [Peer Discussion](../elements/peer-discussion.md). Small groups apply the tools by planning a virtual case-based session.
+4. **Large-group discussion** (share): [Class Discussion](../elements/class-discussion.md). Groups share planning rationales and learn from each other's stories in facilitated discussion.
+5. **Summary and evaluation** (consolidate): no wiki element named. Close the workshop with a summary and evaluation.
+
 ## Related Designs
 - 
 

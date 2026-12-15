@@ -43,6 +43,13 @@ The handout guides students through the sessions in the spirit of training manua
 - [Physics graduate students developed documentation skills primarily through informal hands-on practice in authentic research settings](../claims/hands-on-authentic-practice-develops-documentation.md) [+W]
 - [Reading prior researchers' notebooks and experiencing negative consequences of missing records shaped documentation practice](../claims/old-notebooks-and-negative-experiences-shape-practice.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided sessions** (guides): [Provide guidance](../elements/provide-guidance.md). Follows the handout's session-by-session guidance in the spirit of a training manual.
+2. **Notebook recording** (records): [Journaling](../elements/journaling.md). Records observations, schematics and measurement tables in the experimental notebook during sessions.
+3. **Summary-box synthesis** (synthesizes): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Synthesizes measurements of the same quantity taken with different methods in special summary boxes.
+4. **Further reading** (extends): no wiki element named. Reads the inserted further-reading boxes on topics such as optical fibers and lasers.
+
 ## Related Designs
 - 
 

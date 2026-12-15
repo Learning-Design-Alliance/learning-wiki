@@ -40,6 +40,16 @@ SSCS is described as "one of the cooperative learning models based on problem so
 ### Claims
 - [Sscs Ms Creative Thinking Low Academic 36 Percent](../claims/sscs-ms-creative-thinking-low-academic-36-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Search** (gather information): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Search the problem while underlining key information.
+2. **Solve** (solve together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Solve the problem cooperatively in groups.
+3. **Create** (create solutions): no wiki element named. Create a solution or product from their search and solving.
+4. **Share** (present results): no wiki element named. Share their results with peers, then self-assess at the end of the phase.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - 
 

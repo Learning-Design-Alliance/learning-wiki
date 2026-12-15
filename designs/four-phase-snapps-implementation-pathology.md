@@ -42,6 +42,13 @@ The article structures its intervention as "four structured phases": sensitising
 ### Claims
 - [Snapps Checklist Scores Improved All Components](../claims/snapps-checklist-scores-improved-all-components.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preceptor sensitisation** (prepare): no wiki element named. Sensitises the two trained preceptors with calibration exercises before the resident phases begin.
+2. **Traditional baseline** (measure baseline): [Assess performance](../elements/assess-performance.md). Has residents write baseline cases by the traditional method and sit an MCQ pretest.
+3. **Resident sensitisation** (sensitise): [Conceptual Overviews](../elements/conceptual-overviews.md). Sensitises residents to the six SNAPPS components before they present.
+4. **SNAPPS-guided presentation** (apply): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has residents present cases guided by SNAPPS with checklist scoring, a post-test MCQ and a feedback survey.
+
 ## Related Designs
 - 
 

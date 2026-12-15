@@ -44,6 +44,15 @@ The article treats AI-supported inquiry-based learning as an instructional appro
 - [Ai Ibi Improves Attitudes Toward Mathematics](../claims/ai-ibi-improves-attitudes-toward-mathematics.md) [+M]
 - [Ai Ibi No Significant Gain Critical Problem Solving](../claims/ai-ibi-no-significant-gain-critical-problem-solving.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided exploration** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Learners investigate mathematics within inquiry-based activities supported by AI-provided guided exploration.
+2. **Adaptive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). AI tools give learners adaptive feedback as they work, with cognitive load reduced.
+3. **Outcome assessment** (assess): no wiki element named. Validated tests and questionnaires measure creative mathematical performance, critical problem-solving skills, and attitudes toward mathematics.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

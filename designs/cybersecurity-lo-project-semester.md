@@ -41,6 +41,13 @@ The project is a 19-week, 24-ECTS second-semester BSc Cybersecurity unit. Week o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Week-one launch** (orient): [Learning Goals](../elements/learning-goals.md). Form teams, choose subjects, and receive a study manual with LOs, deadlines and rules.
+2. **Formal product production** (produce): [Learning Tasks](../elements/learning-tasks.md). Produce nine formal products — five essays, two solution-oriented and two customer-oriented team products, and a reflection.
+3. **Formative feedback** (feedback): [Formative Assessment](../elements/formative-assessment.md). Turn in informal products along the way to receive formative feedback.
+4. **Portfolio assessment** (assess): [Portfolio](../elements/portfolio.md). Close the semester with a portfolio-based assessment that determines the final grade.
+
 ## Related Designs
 - 
 

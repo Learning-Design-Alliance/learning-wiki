@@ -43,6 +43,14 @@ A computerized Brown-Peterson task in which 4- and 5-year-olds memorized series 
 - [Cue type, tracking mode, and age produced a significant three-way interaction on preschoolers' recall performance](../claims/three-way-interaction-age-cue-tracking-recall.md) [+W]
 - [In 5-year-olds the transparent-cue benefit appears only with finger tracking, producing a significant Cue × Tracking interaction](../claims/cue-tracking-interaction-5yo-recall.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training trials** (Familiarize): no wiki element named. Children run practice trials before each session to learn the task.
+2. **Encoding** (Memorize): no wiki element named. Children memorize series of one to three colored drawings presented visually together with their spoken names.
+3. **Retention-interval tracking** (Sustain attention): [Attention](../elements/attention.md). During the retention interval children track an animated shape moving across the screen, visually or with a finger.
+4. **Recall** (Retrieve): no wiki element named. After the retention interval children recall the memorized item names from memory.
+5. **Performance measurement** (Assess): [Assess performance](../elements/assess-performance.md). Recall performance is scored as the number of words correctly recalled against a control baseline.
+
 ## Related Designs
 - 
 

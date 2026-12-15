@@ -46,6 +46,21 @@ The DSE QuILT is a Quantum Interactive Learning Tutorial built from a cognitive 
 - [Quilt Dse Wavelength Pair Q2 Q3](../claims/quilt-dse-wavelength-pair-q2-q3.md) [+M]
 - [Quilt Dse Intensity Difficulty Q3 Q5](../claims/quilt-dse-intensity-difficulty-q3-q5.md) [+M]
 
+## Patterns Used
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): structuring the QuILT as a pre-test followed by small-group guided-inquiry work through a tutorial built from common student difficulties, with homework extending the same reasoning and a reconciliation step (predict, check, reconcile) in place of the whole-class checkout
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (diagnose): no wiki element named. Surfaces students' initial difficulties with the double-slit concepts before instruction, having been built from common student difficulties.
+2. **Warm-up** (review): no wiki element named. Reviews the de Broglie relation and the wave nature of particles to prepare students for the tutorial.
+3. **Main tutorial** (explore): [Simulation](../elements/simulation.md). Students work through a guided-inquiry tutorial in small groups, manipulating the DSE setup in an interactive computer simulation and observing the resulting pattern.
+4. **Predict-check-reconcile** (reconcile): [Prediction](../elements/prediction.md). Students commit to a predicted on-screen pattern, check it against the simulation, and reconcile any differences before moving on.
+5. **Homework** (extend): no wiki element named. Students individually extend the tutorial's reasoning at home, connecting conceptual and mathematical aspects of the double-slit experiment.
+6. **Post-test** (measure): [Summative Assessment](../elements/summative-assessment.md). Students take an identical test after all components to measure learning gains.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

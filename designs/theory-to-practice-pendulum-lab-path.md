@@ -40,6 +40,12 @@ The article's central design principle is that first-year laboratory work should
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Confront the idealization gap** (Expose): [Discrepant Events](../elements/discrepant-events.md). Performs pendulum variations in which the idealized point-mass model visibly fails against the real apparatus.
+2. **Hypothesize an alternative model** (Hypothesize): [Hypothesis Testing](../elements/hypothesis-testing.md). Proposes an alternative physical model that accounts for the real, non-idealized experimental asset.
+3. **Check it experimentally** (Test): [Experimentation](../elements/experimentation.md). Checks the hypothesized model against measurements precise enough to reveal the systematic effects.
+
 ## Related Designs
 - 
 

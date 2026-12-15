@@ -41,6 +41,13 @@ The article describes a two-phase instructional pattern. Phase 1 directs the rea
 ### Claims
 - [Dr Ta Predicting Reading Proving Cycle](dr-ta-predicting-reading-proving-cycle.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (Activate): [Prediction](../elements/prediction.md). Students study the title or pictures and commit to predictions before reading each segment.
+2. **Read** (Engage): [Assigned Readings](../elements/assigned-readings.md). Students read each new segment of the text.
+3. **Prove** (Verify): [In-process comprehension checks embedded within the text](../elements/in-process-comprehension-checks.md). Students close their books and answer comprehension-check questions that test their predictions.
+4. **Fundamental skill training** (Strengthen): no wiki element named. Students reexamine story elements to develop word attack, semantic analysis, and reflective abilities.
+
 ## Related Designs
 - 
 

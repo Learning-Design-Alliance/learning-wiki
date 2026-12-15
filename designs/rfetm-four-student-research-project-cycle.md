@@ -41,6 +41,16 @@ The RFETM implementation cycle organizes each project so that 'The students were
 ### Claims
 - [Rfetm Bmesa Scores Significantly Higher](../claims/rfetm-bmesa-scores-significantly-higher.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form teams** (organize): [Team-Based Inquiry](../elements/team-based-inquiry.md). Divide the students into groups of four to carry out the project together.
+2. **Study background** (prepare): [Research](../elements/research.md). Consult literature on the research background before designing the experiment.
+3. **Design the experiment** (design): [Provide guidance](../elements/provide-guidance.md). Design technical routes, implementation plans, feasibility assessments, and specific experimental steps under the guidance teachers.
+4. **Teacher design review** (evaluate): [Provide Feedback](../elements/provide-feedback.md). Guidance teachers review and evaluate the rationality and safety of the experimental design.
+5. **Run experiments** (investigate): [Experimentation](../elements/experimentation.md). Conduct the exploratory experiments once the design passes review.
+6. **Analyze results** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze the experimental results and the problems that arose.
+7. **Write reports** (report): [Provide guidance](../elements/provide-guidance.md). Write experimental reports with teacher inspiration and guidance.
+
 ## Related Designs
 - 
 

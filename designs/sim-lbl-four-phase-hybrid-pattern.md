@@ -49,6 +49,13 @@ A lesson-level instructional pattern combining scenario-based simulation with le
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the lesson's simulation core as a prepare (case-script rehearsal and concept preview) → enact (timed outpatient role-play) → debrief (instructor-facilitated structured feedback with peer assessment) arc, extended with a closing test
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (Preview and rehearse): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students preview core concepts before class and collaboratively develop and rehearse case scripts.
+2. **Scenario simulation** (Enact): [Role-Playing](../elements/role-playing.md). Students perform a timed simulated outpatient consultation in structured role-play while instructors observe.
+3. **Structured feedback** (Debrief): [Debrief](../elements/debrief.md). Students receive instructor-facilitated structured feedback combined with peer assessment of the performance.
+4. **Post-session assessment** (Assess): [Summative Assessment](../elements/summative-assessment.md). Students complete a closed-book test and a questionnaire at the end of the session.
+
 ## Related Designs
 
 - [Four-week progressive scaffolded case-based curriculum: foundations, planning, simulation, then evaluation](four-week-scaffolded-cbd-curriculum.md)

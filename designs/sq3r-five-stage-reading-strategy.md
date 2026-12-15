@@ -43,6 +43,14 @@ SQ3R is a reading comprehension strategy with five stages: Survey, Question, Rea
 - [Sq3R Program Increased Comprehension Scores Action Research](../claims/sq3r-program-increased-comprehension-scores-action-research.md) [+W]
 - [Sq3R Stage Level Implementation Difficulties](../claims/sq3r-stage-level-implementation-difficulties.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Survey** (preview): no wiki element named. Skim the main titles, subtitles, abstract and visuals of the text.
+2. **Question** (generate questions): [Question Formulation](../elements/question-formulation.md). Transform titles into questions to guide reading.
+3. **Read** (active reading): no wiki element named. Read the text actively, attempting to answer those questions.
+4. **Recite** (retrieval): [Retrieval Practice](../elements/retrieval-practice.md). Answer the questions in their own words.
+5. **Review** (consolidate): no wiki element named. Revisit notes and re-read if necessary.
+
 ## Related Designs
 - 
 

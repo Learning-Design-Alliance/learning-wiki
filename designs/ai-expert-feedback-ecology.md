@@ -40,6 +40,13 @@ The article defines the AI Expert Feedback Ecology as "a closed-loop educational
 
 - [AI Tutors are positioned as cognition interpretation agents that read behavioural signals as indicators of underlying cognition structures over time](../claims/ai-tutor-cognition-interpretation-layer.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adaptive task engagement** (interact): [Adaptive Learning](../elements/adaptive-learning.md). The learner works on adaptive tasks that AI Twins generate.
+2. **Cognition interpretation** (interpret): no wiki element named. AI Tutors read the learner's behaviours as indicators of underlying cognition structures.
+3. **Dashboard aggregation** (aggregate): no wiki element named. The ECD aggregates the cognition reports to sustain the feedback loop.
+4. **Intervention and new cycle** (intervene): [Provide Feedback](../elements/provide-feedback.md). AI Twins reason through the aggregated structures to generate interventions that start a new cycle.
+
 ## Related Designs
 
 - [AI teaching technology stack: dashboard, reinforcement-learning feedback, and LLM-based semantic assessment](ai-teaching-tech-stack-dash-pytorch-qwen.md)

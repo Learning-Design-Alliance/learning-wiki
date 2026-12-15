@@ -44,6 +44,12 @@ Following Arlego and Otero, the article lays out a sample didactic sequence: fir
 - [Sr Conceptual Breakpoints Visualization Targets](../claims/sr-conceptual-breakpoints-visualization-targets.md) [+M]
 - [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Galilean grounding** (activate): no wiki element named. Analyzes Galilean reference frames and relative velocity without a preferential frame, leaning on everyday experience and physical demonstrations.
+2. **Light postulate bridge** (scaffold): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Introduces the light postulate using Galilean situations as a scaffold and transitions to SR by replacing moving objects with light beams.
+3. **Relativistic kinematics** (present): [Visual Imagery](../elements/visual-imagery.md). Presents relativistic kinematic results such as length contraction, time dilation, and loss of simultaneity, with computer-generated animation where conceptual breakpoints concentrate.
+
 ## Related Designs
 - 
 

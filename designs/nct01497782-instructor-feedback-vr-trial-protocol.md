@@ -41,6 +41,14 @@ The trial is a CONSORT-following randomized educational trial registered as NCT0
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll and consent** (screening): no wiki element named. Recruit medical students who give informed consent, excluding those with prior VR simulation or laparoscopic experience.
+2. **Randomize** (assignment): no wiki element named. Allocate participants to an intervention or control group via central concealed computerized randomization.
+3. **Train on VR simulator** (practice): [Simulation](../elements/simulation.md). Practice complex laparoscopic operational tasks on the VR simulator, repeating attempts toward proficiency.
+4. **Receive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Get corrective feedback during training from an instructor in the intervention arm or automated feedback only in control.
+5. **Assess proficiency** (assessment): [Assess performance](../elements/assess-performance.md). Measure time and repetitions each participant needs to reach the predefined proficiency level.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ A pool of photographs of body-donor dissections of the head, neck, and thorax, e
 - [Students with access to online cadaveric image repositories achieve significantly higher practical exam scores than controls in the image-covered regions](../claims/online-cadaveric-images-improve-practical-exam-performance.md) [+W]
 - [Medical students prefer viewing anatomy on pinned cadavers over digital images during practical exams](../claims/students-prefer-pinned-cadavers-over-digital-images-practical-exams.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the image repository** (access): no wiki element named. Opens the two files of dissection photographs hosted on the course virtual platform for self-directed study.
+2. **Study annotated dissections** (study): [Visual Imagery](../elements/visual-imagery.md). Studies photographs of body-donor dissections with arrows and numbers overlaid pointing toward structures.
+3. **Self-assess structure identification** (self-assess): [Self-Assessment](../elements/self-assessment.md). Identifies anatomical structures on the annotation-free file to judge their own learning.
+
 ## Related Designs
 
 - [Hybrid multimodal anatomy instruction framework combining VDTs with cadaveric dissection](hybrid-vdt-cadaver-multimodal-framework.md)

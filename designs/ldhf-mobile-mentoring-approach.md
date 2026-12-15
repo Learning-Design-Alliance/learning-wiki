@@ -44,6 +44,18 @@ The LDHF/m-mentoring approach is a training model in which, per the article, "Th
 - [Ldhf Better Per Skill Scores 12 Months](../claims/ldhf-better-per-skill-scores-12-months.md) [+M]
 - [No Knowledge Difference 3 12 Months](../claims/no-knowledge-difference-3-12-months.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spaced simulation sessions** (learn): [Simulation](../elements/simulation.md). Learn BEmONC skills through onsite, team-oriented simulation education in brief, appropriately spaced sessions.
+2. **Deliberate model practice** (practice): [Drill & Practice](../elements/drill-practice.md). Repeatedly practice clinical skills such as newborn resuscitation on anatomical models.
+3. **Peer-led practice** (sustain): [Guided Practice](../elements/guided-practice.md). Keep practicing as facility teams in sessions led and logged by Peer Practice Coordinators.
+4. **Weekly SMS quizzes** (reinforce): [Retrieval Practice](../elements/retrieval-practice.md). Answer weekly SMS reminder messages and quiz questions between sessions.
+5. **Monthly mentoring calls** (mentor): [Coaching](../elements/coaching.md). Review and strengthen skills in structured monthly calls with a master mentor.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

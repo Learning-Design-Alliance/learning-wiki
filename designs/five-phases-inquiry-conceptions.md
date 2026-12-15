@@ -38,6 +38,14 @@ The article proposes a five-phase model describing how participating teachers' c
 ### Claims
 - [Teacher Coconstructed Inquiry Definition](../claims/teacher-coconstructed-inquiry-definition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ambiguous talk** (explore): no wiki element named. Teachers begin by talking about inquiry ambiguously, without settled shared meanings.
+2. **Realizing unclear ideas** (surface gaps): [Collaborative Discussion](../elements/collaborative-discussion.md). Through common activities and talk, teachers come to see that their own ideas about inquiry are unclear.
+3. **Shared definition** (build consensus): [Consensus Discussion](../elements/consensus-discussion.md). The professional community collectively develops a shared definition of inquiry.
+4. **Coherent dialogue** (deepen discourse): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Teachers sustain coherent and consistent dialogue about inquiry, with conference presentations treated as evidence.
+5. **Coherent implementation** (enact): [Act](../elements/act.md). Teachers implement inquiry coherently and consistently in practice, a goal the research team envisions but that is as yet empirically unverified.
+
 ## Related Designs
 - 
 

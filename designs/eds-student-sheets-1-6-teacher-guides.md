@@ -40,6 +40,12 @@ The research team produced six student worksheets with teacher's guides for the 
 ### Claims
 - [Design Before Experiment Improves Eds Grade7](../claims/design-before-experiment-improves-eds-grade7.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Let's think!** (contextualize): no wiki element named. Work through the contextual "Let's think!" section that frames the worksheet's topic.
+2. **Design the experiment** (design): [Invention](../elements/invention.md). Design parts of the experiment themselves before carrying it out.
+3. **Carry out the experiment** (experiment): [Experimentation](../elements/experimentation.md). Perform the short, simple student experiment using household or easily obtained materials.
+
 ## Related Designs
 - 
 

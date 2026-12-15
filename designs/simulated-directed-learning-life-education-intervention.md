@@ -44,6 +44,13 @@ A life-education intervention delivered within a health education course for thi
 - [Simulated Directed Learning Improves Positive Beliefs](../claims/simulated-directed-learning-improves-positive-beliefs.md) [+M]
 - [Simulated Directed Learning Improves Well Being](../claims/simulated-directed-learning-improves-well-being.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meaning-of-life lecture** (present): [Direct instruction](../elements/direct-instruction.md). Attends the first weekly 100-minute lecture, on the meaning of life, designed and delivered by a nursing educator.
+2. **Positive-beliefs lecture** (present): [Direct instruction](../elements/direct-instruction.md). Attends the second weekly lecture, on positive beliefs, with teaching contents linked to videos and e-books.
+3. **Well-being lecture** (present): [Direct instruction](../elements/direct-instruction.md). Attends the third weekly lecture, on well-being, closing the three-topic life-education sequence.
+4. **Platform download** (revisit): no wiki element named. Downloads the topic contents from an e-learning platform to access again at a future time.
+
 ## Related Designs
 - 
 

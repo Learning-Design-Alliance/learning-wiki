@@ -42,6 +42,12 @@ The Reciprocal Teaching Procedure (RTP), designed by Palincsar and Brown (1984),
 ### Claims
 - [Rtp Improves Reading Comprehension Iranian Efl](../claims/rtp-improves-reading-comprehension-iranian-efl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher modeling** (models strategies): [Modeling](../elements/modeling.md). The instructor explicitly models the four comprehension strategies in the early stages.
+2. **Student-led dialogue** (leads dialogue): [Reciprocal Teaching](../elements/reciprocal-teaching.md). Students take turns leading a dialogue about the text while applying questioning, summarizing, clarifying, and predicting.
+3. **Fading support** (transfers responsibility): [Fading](../elements/fading.md). The teacher gradually reduces involvement as learners take over as dialogue leaders.
+
 ## Related Designs
 - Peer Teaching
 

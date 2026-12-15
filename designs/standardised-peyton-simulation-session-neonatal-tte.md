@@ -44,6 +44,9 @@ A reusable session design for introducing a procedural skill: each session invol
 - [Simulation Training Higher Tte Scores 3 Months](../claims/simulation-training-higher-tte-scores-3-months.md) [+M]
 - [Simulation Training Tte Skill Retention 6 Months](../claims/simulation-training-tte-skill-retention-6-months.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing the neonatal TTE introduction as cognitive pre-learning via pre-recorded videos, expert demonstration through Peyton's first two steps, feedback-rich simulator practice, and performance assessment against a fixed 12/14 mastery standard with repeat sessions until met, before learners move on to supervised bedside practice
+
 ## Related Designs
 - 
 

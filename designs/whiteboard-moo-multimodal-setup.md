@@ -42,6 +42,12 @@ The studied environment combines two media for computer-mediated collaborative p
 - [More persistent information is exchanged through the more persistent medium: the whiteboard acts as a shared memory rather than a grounding tool](../claims/persistence-more-persistent-info-more-persistent-medium.md) [+W]
 - [The acknowledgment rate — how often partners give feedback of having perceived, understood, and accepted contributions — varies according to the medium and the content of interactions](../claims/acknowledgment-rate-varies-media-and-content.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Joint problem solving** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Partners produce and perceive contributions in both media during computer-mediated joint problem solving.
+2. **Represent problem state** (externalize): [Virtual Whiteboards](../elements/virtual-whiteboards.md). Partners create contributions on a persistent shared workspace that represents the state of problem solving.
+3. **Ground via chat** (ground): [Communication Channels](../elements/communication-channels.md). Partners carry grounding exchanges in the text chat about information created on the whiteboard.
+
 ## Related Designs
 - 
 

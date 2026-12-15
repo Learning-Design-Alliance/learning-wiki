@@ -44,6 +44,16 @@ TAIA is the framing model of this study: a classroom orchestration system that i
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its rural eighth-grade science lessons as a scaffolded inquiry cycle — orienting problem, hypothesis formulation, controlled experimentation, and evidence-based argumentation — with the WeInquiry platform decomposing and externalizing each phase for teacher orchestration
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orienting problem** (orient): [Problem Scenario](../elements/problem-scenario.md). Start the scaffolded inquiry cycle from an orienting problem that the WeInquiry platform frames and decomposes.
+2. **Hypothesis formulation** (hypothesize): [Prediction](../elements/prediction.md). Commit to a testable hypothesis that the platform turns into an inspectable artifact for the teacher.
+3. **Controlled experimentation** (experiment): [Experimentation](../elements/experimentation.md). Run a controlled experiment to test the formulated hypothesis against observed outcomes.
+4. **Evidence-based argumentation** (argue): [Argument Construction](../elements/argument-construction.md). Build an evidence-based argument from the experiment's results, externalized for teacher orchestration.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [Stripling's social inquiry model as the pedagogic framework for the app's scaffolds](stripling-social-inquiry-model-framework.md)

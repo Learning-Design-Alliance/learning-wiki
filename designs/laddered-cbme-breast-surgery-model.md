@@ -48,6 +48,17 @@ The article introduces a stepwise, competency-based training model that categori
 - [Stepwise Cbme Improves Port Catheterization Success](../claims/stepwise-cbme-improves-port-catheterization-success.md) [+M]
 - [Stepwise Cbme Shortens Bcs Operative Time](../claims/stepwise-cbme-shortens-bcs-operative-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **L1 basic skills** (build basics): [Practice](../elements/practice.md). Trains ultrasound-guided biopsy for one month as the basic-skills tier.
+2. **L1 competency gate** (gate progression): [Mastery Progression](../elements/mastery-progression.md). Completes L1's predefined objectives and competency requirements before advancing.
+3. **L2 minor procedures** (practice procedures): [Practice](../elements/practice.md). Trains venous access port implantation for two months as the minor-procedures tier.
+4. **L2 competency gate** (gate progression): [Mastery Progression](../elements/mastery-progression.md). Completes L2's predefined objectives and competency requirements before advancing.
+5. **L3 advanced surgery** (advanced practice): [Practice](../elements/practice.md). Trains breast-conserving surgery for three months as the advanced-surgery tier.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [Competency-based medical education (CBME) frames training as progressive acquisition of observable and assessable outcomes.](cbme-competency-based-medical-education-framework.md)

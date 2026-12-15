@@ -41,6 +41,17 @@ A self-contained learning cart deployed in each ICU that let nurses learn ultras
 - [Asynchronous Cart Training Feasible Us Piv Nurses](../claims/asynchronous-cart-training-feasible-us-piv-nurses.md) [+M]
 - [Us Guided Piv Higher Success Than Anatomy](../claims/us-guided-piv-higher-success-than-anatomy.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing nurses through didactic video pre-learning, recorded simulator practice with expert feedback, competence judged against a global-rating standard, then real PIV placement in the unit
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch didactic video** (instruct): no wiki element named. The nurse independently watches the recorded 17 min 23 s didactic video on the cart's laptop.
+2. **Practice on simulator** (practice): [Simulation](../elements/simulation.md). The nurse practices ultrasound-guided PIV placement on the CAE Blue Phantom simulation limb.
+3. **Recorded performance review** (submit): no wiki element named. The nurse's recorded practice is reviewed asynchronously by a subject matter expert.
+4. **Formative feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). The nurse receives in-person formative feedback from the subject matter expert.
+5. **Competence judgment** (judge competence): [Assess performance](../elements/assess-performance.md). The nurse is judged competent via a global rating assessment of probe selection, vessel identification, probe orientation, image optimization, and needle-tip tracking.
+
 ## Related Designs
 
 - [Endoscope-equipped simulator with simultaneous endoscopic and ultrasound recording](endoscope-simulator-recording-system-in-plane.md)

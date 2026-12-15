@@ -44,6 +44,15 @@ A full-day training session at a university simulation center featuring two imme
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each immersive VA-ECMO scenario as a briefing, real-time enactment of refractory cardiac arrest on a high-fidelity simulator, and structured debriefing, with procedural stations between scenarios
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session e-learning** (prepare): no wiki element named. Complete an e-learning module on VA-ECMO cannulation before attending the full-day session.
+2. **Briefing** (orient): no wiki element named. Brief participants before each immersive scenario.
+3. **Immersive arrest scenario 1** (enact): [Simulation](../elements/simulation.md). Manage refractory cardiac arrest in real time on the high-fidelity patient simulator.
+4. **Procedural stations** (practice): [Part-task practice](../elements/part-task-practice.md). Rotate through hands-on stations for ultrasound-guided cannulation, TEE, and ECMO console management.
+5. **Immersive arrest scenario 2** (apply): [Simulation](../elements/simulation.md). Run a second immersive refractory cardiac arrest scenario integrating the station skills.
+6. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Close the scenarios with a structured debrief.
+
 ## Related Designs
 - 
 

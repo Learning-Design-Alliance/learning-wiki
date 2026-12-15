@@ -39,6 +39,13 @@ Concept cartoons© present an everyday situation visually with dialog bubbles fr
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View the cartoon** (present): [Problem Scenario](../elements/problem-scenario.md). Learners are shown an everyday situation depicted visually, with dialog bubbles from 3–5 fictional characters offering differing views.
+2. **Experience the conflict** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). The characters' statements clash with learners' current expectations, inducing cognitive conflict.
+3. **Argue over the views** (argue): [Argumentation](../elements/argumentation.md). The induced conflict leads discussants to argue over the naïve-but-logical views and the scientifically acceptable one.
+4. **Conceptual change** (revise): no wiki element named. Disturbed expectations drive learners to revise their naïve conceptions toward scientifically acceptable explanations.
+
 ## Related Designs
 
 - [Dortmund approach to physics teacher education emphasizing preconceptions and cognitive conflict](dortmund-approach-preconceptions-cognitive-conflict.md)

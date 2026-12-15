@@ -40,6 +40,12 @@ The treatment element is a sequence of four group-based vocabulary games adopted
 ### Claims
 - [Game Based Tasks Improve Young Learner Vocabulary Achievement](../claims/game-based-tasks-improve-young-learner-vocabulary-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teach new vocabulary** (teach): no wiki element named. New vocabulary items from the Happy Earth 1 course book are taught as the target content.
+2. **Group game play** (practice): [Practice](../elements/practice.md). Learners in small groups play one of the four vocabulary games in the last 20 minutes of the session.
+3. **Elicitation debrief** (debrief): [Class Discussion](../elements/class-discussion.md). The instructor monitors the groups and elicits their answers and reasons after game play.
+
 ## Related Designs
 - 
 

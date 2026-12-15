@@ -42,6 +42,12 @@ The article proposes a framework for automatic exam evaluation in which the syst
 - Bci Mcq Exam System 91 Percent Accuracy [+M]
 - [Bci Accuracy Degrades To Zero At 98 Percent Noise](../claims/bci-accuracy-degrades-to-zero-at-98-percent-noise.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll and record brain signals** (onboard): no wiki element named. Enroll into the system and record the brain signals that the classification pipeline will use.
+2. **Take the BCI multiple-choice exam** (respond): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answer teacher-made multiple-choice questions by selecting among the letter answers A to D via the P300 speller.
+3. **Automatic exam evaluation** (assess): [Assess performance](../elements/assess-performance.md). Have filtered, subsampled, and segmented signal features classified by LDA yield an automatic evaluation of learning outcomes.
+
 ## Related Designs
 - 
 

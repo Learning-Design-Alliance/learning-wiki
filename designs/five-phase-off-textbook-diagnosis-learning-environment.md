@@ -41,6 +41,14 @@ A 2.5-hour online unit extending an existing intervention on textbook conception
 - [Ck Pck Interconnection Barrier Off Textbook Diagnosis](../claims/ck-pck-interconnection-barrier-off-textbook-diagnosis.md) [+M]
 - [Heterogeneous Perceived Difficulty Off Textbook Diagnosis Environment](../claims/heterogeneous-perceived-difficulty-off-textbook-diagnosis-environment.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Autonomous homework** (elicit): no wiki element named. Compares one's own explanation of a spoon sinking in honey with scientific literature.
+2. **Small-group discussion** (clarify): [Peer Discussion](../elements/peer-discussion.md). Discusses the homework in small groups and resolves open points in plenary.
+3. **Activation task** (activate): no wiki element named. Answers a multiple-choice activation task followed by an impulse talk on diagnosis strategies.
+4. **Vignette diagnosis exercise** (apply): [Case-Based Learning](../elements/case-based-learning.md). Diagnoses the conceptions of two students, Jonas and Tim, from video vignettes in a 45-minute group exercise.
+5. **Collaborative reflection** (reflect): [Class Discussion](../elements/class-discussion.md). Reflects on the exercise collaboratively in plenary, scripted in a shared document.
+
 ## Related Designs
 - 
 

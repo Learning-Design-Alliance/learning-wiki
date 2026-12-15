@@ -39,6 +39,13 @@ Two problem-solving tasks were implemented in Moodle, an open-source platform th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Polemic report debate** (provoke debate): [Open-Ended Discussion](../elements/open-ended-discussion.md). Discuss one newspaper report favouring and one opposing digital technologies in class on the web forum.
+2. **Perspective-shift questions** (shift viewpoints): [Perspective-Taking](../elements/perspective-taking.md). Answer three questions that prompt shifts of perspective on the controversy.
+3. **Future-school decision** (decide): no wiki element named. Imagine school 20 years in the future and decide who should be responsible for it.
+4. **Web-resource enrichment** (enrich posts): no wiki element named. Freely pick images, videos, texts, emoticons and links from the Web for their forum contributions.
+
 ## Related Designs
 
 - [OTIL lessons delivered through Moodle modules (Forum, Glossary, Chat, Wiki, Quiz)](otil-moodle-lessons-element.md)

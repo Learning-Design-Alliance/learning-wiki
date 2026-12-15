@@ -45,6 +45,15 @@ Each clinical scenario followed the same three-session structure: pre-briefing (
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each clinical scenario as a fixed three-phase arc of 10-minute pre-briefing, short simulation, and 20-minute structured 4Es debriefing for final-year midwifery students
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-briefing** (prepare): no wiki element named. Orients each pair before the standardized clinical scenario in a fixed 10-minute pre-briefing.
+2. **Simulation** (enact): [Simulation](../elements/simulation.md). Students run the clinical scenario in pairs, one as midwife and one as pregnant woman, capped at eight minutes to avoid cognitive overload.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). A 20-minute structured debriefing using the 4Es technique (events, emotions, empathy, explanations) to promote reflective thinking.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 
 - [Scenario-based simulation session structure: briefing, short simulation, and extended video-based debriefing using the GAS technique](briefing-simulation-gas-debriefing-structure.md)

@@ -46,6 +46,12 @@ The article recommends introducing peer-evaluated group work in the first year a
 - [Prior Learning Peer Evaluation Correlates Across Years](../claims/prior-learning-peer-evaluation-correlates-across-years.md) [+M]
 - [Prior Learning Pbl Strongest Correlation Achievement](../claims/prior-learning-pbl-strongest-correlation-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First-year group work** (introduce): [Group Work](../elements/group-work.md). Begin peer-evaluated group work in the first year of medical school.
+2. **Three-domain peer evaluation** (assess): [Peer Assessment](../elements/peer-assessment.md). Evaluate each member on degree of prior learning, contribution to group discussion, and cooperative attitude.
+3. **Continuity into professional education** (continue): [Peer Assessment](../elements/peer-assessment.md). Keep the same evaluation system in use across subsequent years.
+
 ## Related Designs
 - 
 

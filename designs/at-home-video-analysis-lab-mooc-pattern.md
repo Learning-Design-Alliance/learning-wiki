@@ -42,6 +42,15 @@ YWYL implements a laboratory component in a MOOC without special equipment: ever
 ### Claims
 - [Ywyl Participation Attenuation Labs](../claims/ywyl-participation-attenuation-labs.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Software onboarding** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch instructional videos introducing installation and use of the required motion-tracking and VPython software.
+2. **Capture motion video** (collect): [Experimentation](../elements/experimentation.md). Capture smartphone video of real-world objects as the empirical data for the at-home lab.
+3. **Track the motion** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze the captured motion with open-source tracking software.
+4. **Build a VPython model** (model): [Simulation](../elements/simulation.md). Build VPython computational models to compare with their observations.
+5. **Video lab report** (submit): [Submission](../elements/submission.md). Submit an approximately 5-minute video lab report at the biweekly lab checkpoint.
+6. **Peer evaluation** (review): [Peer Review](../elements/peer-review.md). Evaluate five randomly assigned peers' reports with an instructor-developed rubric the following week.
+
 ## Related Designs
 - Peer Teaching
 

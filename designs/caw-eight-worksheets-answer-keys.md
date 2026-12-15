@@ -40,6 +40,16 @@ The article describes "These eight worksheets" adapted from Center for Evidence-
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preselected article reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students read a preselected health science research article tied to the weekly PBL learning objectives before appraising it.
+2. **Complete appraisal worksheet** (appraise): [Resource Evaluation](../elements/resource-evaluation.md). Students work through six to eight worksheet questions judging the study's purpose, validity, importance, and applicability, with guidance passages under each question.
+3. **Facilitated group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Faculty facilitators use their answer keys to support group discussion of the appraisal.
+4. **Answer keys released** (feedback): [Provide Feedback](../elements/provide-feedback.md). After the session, students gain access to the answer keys to check their appraisal work.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

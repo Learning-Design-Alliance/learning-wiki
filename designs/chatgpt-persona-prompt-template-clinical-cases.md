@@ -41,6 +41,12 @@ A three-step prompting template (Table 1) for generating clinical cases with MCQ
 ### Claims
 - [Chatgpt Cases Mean Quality Score 52 33](../claims/chatgpt-cases-mean-quality-score-52-33.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set the persona** (framing): no wiki element named. Sets the generator's role as an ophthalmology teacher via a persona pattern.
+2. **Specify case and MCQs** (generation): [Case-Based Learning](../elements/case-based-learning.md). Specifies output as a clinical case with the selected disease and MCQs on diagnosis and differential diagnosis for undergraduates.
+3. **Request imaging** (enrichment): [Visual Imagery](../elements/visual-imagery.md). Requests supplementary imaging data for the case if applicable.
+
 ## Related Designs
 - 
 

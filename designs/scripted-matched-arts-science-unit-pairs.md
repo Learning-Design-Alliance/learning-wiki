@@ -39,6 +39,13 @@ The research team developed four pairs of matched science units (Astronomy, Life
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-assessment** (baseline check): [Assess performance](../elements/assess-performance.md). Complete a 30-item multiple-choice curriculum-based assessment before the unit begins.
+2. **Scripted unit instruction** (deliver content): [Structured pedagogy package: student books, teachers' guides, and teacher professional development](../elements/el-structured-pedagogy-package.md). Work through 15 days of 5E Learning Cycle science lessons using scripted presentations, workbooks, and PowerPoints.
+3. **Post-assessment** (measure learning): [Assess performance](../elements/assess-performance.md). Take the 30-item multiple-choice curriculum-based assessment at the end of the 15-day unit.
+4. **Delayed assessment** (check retention): [Assess performance](../elements/assess-performance.md). Retake the curriculum-based assessment after a delay to measure long-term retention of science content.
+
 ## Related Designs
 
 - [Matched-pairs crossover design pattern: equal content, dosage, order, and activity type across treatment and control units](matched-unit-pairs-crossover-design-pattern.md)

@@ -43,6 +43,14 @@ The flipped classroom moves direct instruction outside class, usually via electr
 - [Flipped Instruction Improves Efl Reading Comprehension](../claims/flipped-instruction-improves-efl-reading-comprehension.md) [+M]
 - [Positive Efl Attitudes Toward Flipped Instruction](../claims/positive-efl-attitudes-toward-flipped-instruction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch instructor-made reading videos at home before class.
+2. **In-class application** (apply learning): [In-Class Activities](../elements/in-class-activities.md). Reflect on, discuss, and practice the video content under teacher supervision.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

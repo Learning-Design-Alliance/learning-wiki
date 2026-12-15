@@ -45,6 +45,14 @@ A reusable lesson-sequence pattern in which learners complete narrative question
 - [Career Self Construction Intervention Managed Transitions](../claims/career-self-construction-intervention-managed-transitions.md) [+M]
 - [Intervention Negative Experiences Penryn](../claims/intervention-negative-experiences-penryn.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Career Interest Profile** (elicit narrative): [Individual Reflection](../elements/individual-reflection.md). Learners complete the narrative questions in the Career Interest Profile.
+2. **Self-collage** (visualize self): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners make collages depicting how they see themselves.
+3. **Lifeline** (chart events): [Representational Drawing](../elements/representational-drawing.md). Learners draw lifelines noting significant life events.
+4. **Group sharing** (share meaning): [Peer Discussion](../elements/peer-discussion.md). Learners share their responses and the meaning of their artefacts with fellow learners in group discussion.
+5. **Journal entry** (reflect): [Reflection Activities](../elements/reflection-activities.md). Learners write reflective journal entries after each activity.
+
 ## Related Designs
 - 
 

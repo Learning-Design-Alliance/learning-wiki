@@ -41,6 +41,11 @@ The article's intervention design combines short lectures with experiential lear
 - [Food Models Intervention Improves Adolescent Sugar Knowledge](../claims/food-models-intervention-improves-adolescent-sugar-knowledge.md) [+M]
 - [Food Models Label Confidence Intention Effects](../claims/food-models-label-confidence-intention-effects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Brief lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Opens each session with short didactic teaching on diet quality, then sugar content and label reading.
+2. **Hands-on model activities** (apply): [Concrete Modeling](../elements/concrete-modeling.md). Students work in groups manipulating food models and real nutrition fact labels to visualize diets and sugar content.
+
 ## Related Designs
 - 
 

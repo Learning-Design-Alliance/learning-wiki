@@ -41,6 +41,11 @@ An e-learning module developed for this study covering the same patient safety t
 - [Game And E Module Equal Knowledge Gains Patient Safety](../claims/game-and-e-module-equal-knowledge-gains-patient-safety.md) [+M]
 - [Game More Engaging Emodule Easier To Use](../claims/game-more-engaging-emodule-easier-to-use.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient safety reading** (instruct): [Assigned Readings](../elements/assigned-readings.md). Work through structured written text covering communication, focus under stress, and teamwork.
+2. **Stress management** (practice): no wiki element named. Do text-based breathing exercises to manage stress.
+
 ## Related Designs
 - 
 

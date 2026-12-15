@@ -42,6 +42,13 @@ This pattern organizes an advanced undergraduate atomic-physics laboratory aroun
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Doppler-broadened absorption** (baseline spectroscopy): [Experimentation](../elements/experimentation.md). Measure Doppler-broadened rubidium absorption with the shared grating-feedback laser diode setup.
+2. **Saturated absorption** (high-resolution probe): [Experimentation](../elements/experimentation.md). Perform saturated absorption spectroscopy on the same setup to resolve features beyond the Doppler limit.
+3. **Two-photon spectroscopy** (non-linear extension): [Experimentation](../elements/experimentation.md). Run two-photon spectroscopy of rubidium, managing vapor-cell temperature to obtain fluorescence.
+4. **Compare methods** (cross-method comparison): [Comparing Cases](../elements/comparing-cases.md). Compare the different high-resolution spectroscopy methods made possible by reusing one experimental setup.
+
 ## Related Designs
 
 - [Detector-as-common-thread course design: students progress through all stages of a real particle physics experiment](detector-common-thread-experiment-stages.md)

@@ -40,6 +40,13 @@ Ten daily computer-assisted reading lessons delivered the treatments to all thre
 ### Claims
 - [Attention To Form Rule Vs Highlighting Comprehension](../claims/attention-to-form-rule-vs-highlighting-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skimming pass** (orient): [Assigned Readings](../elements/assigned-readings.md). Reads the on-screen story in a skimming format as the first of three reading-skills passes.
+2. **In-depth reading with treatment** (deliver treatment): [Provide guidance](../elements/provide-guidance.md). Reads in depth while the group's manipulation is delivered—lexical rephrasings and sentence clarification, Animated Grammar decomposition and recombination, or text only.
+3. **Scanning pass** (practice): [Assigned Readings](../elements/assigned-readings.md). Reads the same story in a scanning format as the third reading-skills pass.
+4. **Comprehension measures** (assess): [Assess performance](../elements/assess-performance.md). Completes the two built-in measures of comprehension, including daily comprehension tests and L1 recall summaries.
+
 ## Related Designs
 - 
 

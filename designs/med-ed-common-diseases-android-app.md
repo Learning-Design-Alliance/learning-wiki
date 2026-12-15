@@ -40,6 +40,12 @@ The article describes an Android application developed in Java within Android St
 - [Mobile App Interns Higher Exam Scores Three Topics](../claims/mobile-app-interns-higher-exam-scores-three-topics.md) [+M]
 - [Positive Student Evaluation Med App Five Domains](../claims/positive-student-evaluation-med-app-five-domains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study chapter content** (instruct): no wiki element named. Study text and video lessons organized into eight disease-topic chapters in the app's education section.
+2. **Take multiple-choice exams** (assess): [Quizzes](../elements/quizzes.md). Answer multiple-choice exam questions that are scored on the spot.
+3. **Review results history** (track progress): no wiki element named. Check their historical exam results in the Report section to monitor progress over time.
+
 ## Related Designs
 - 
 

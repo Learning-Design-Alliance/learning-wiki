@@ -41,6 +41,13 @@ CST is a teaching method for pharmaceutical analysis that centers learning on th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe structures** (anchor): no wiki element named. Learners start from the chemical structures of the medicines being studied.
+2. **Speculate properties** (predict): [Prediction](../elements/prediction.md). Learners speculate what properties a drug should have, based on its structure.
+3. **Determine methods** (deduce): [Application of Knowledge](../elements/application-of-knowledge.md). Learners deduce the identification tests, impurity tests and assays for the drug from its functional groups.
+4. **Verify with textbook and ChP** (verify): no wiki element named. Learners check their deduced properties and methods against the textbook and the ChP.
+
 ## Related Designs
 - 
 

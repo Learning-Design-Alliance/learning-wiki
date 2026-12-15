@@ -45,6 +45,19 @@ The article designs and implements an educational intervention based on Mok and 
 ## Patterns Used
 - [Self-Directed Learning](../patterns/self-directed-learning.md): structuring the six-week writing unit as a staged hand-over of goal-setting, resource use and self-assessment to sixth-graders — readiness assessment, written objectives, resources and goal-setting worksheets, weekly SAGS monitoring, and feedback-driven repeats of the learn–monitor–outcome cycle
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Priority** (assess readiness): [Assess performance](../elements/assess-performance.md). Assesses sixth-graders' readiness and administers the pretest.
+2. **Plan** (set objectives): no wiki element named. Students set objectives for their writing.
+3. **Learn** (support learning): [Graphic Organizers](../elements/graphic-organizers.md). Students work with the flowchart, fishbone diagram, resources worksheet, quality criteria, and goal-setting chart.
+4. **Monitor** (track progress): [Self-Assessment](../elements/self-assessment.md). Students monitor their progress on the SAGS worksheet with guiding questions and a weekly questionnaire.
+5. **Outcome** (produce text): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students present their written text.
+6. **First Order Feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Peers and the teacher give feedback in goal-setting meetings, after which phases 3–5 repeat.
+7. **Second Order Feedback** (measure gains): [Assess performance](../elements/assess-performance.md). Administers the posttest to measure writing achievement.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

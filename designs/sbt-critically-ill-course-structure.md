@@ -46,6 +46,16 @@ The mandatory course runs 4 days across the first two months of clinical practic
 - [Sbt Increases Preparedness First Year Doctors](../claims/sbt-increases-preparedness-first-year-doctors.md) [+M]
 - [Algorithms Transferred To Clinical Praxis](../claims/algorithms-transferred-to-clinical-praxis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures & workshops** (instruct): no wiki element named. Build the theoretical knowledge (algorithms, non-technical skills) that is balanced against praxis across the 4 days.
+2. **SBT scenario** (apply): [Simulation](../elements/simulation.md). Teams of five role-play first-year doctor, senior doctor and nurses managing a critically ill patient in a realistic, complexity-limited scenario.
+3. **Debrief** (reflect): [Debrief](../elements/debrief.md). Examine the scenario through the three phases of description, analysis and application, with feedback as the alternative.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

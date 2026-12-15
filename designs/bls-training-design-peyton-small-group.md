@@ -42,6 +42,15 @@ The article's BLS training combines Peyton's four-step approach, pair practice w
 - [Residents in the modified Peyton group report higher teaching satisfaction across all surveyed dimensions](../claims/modified-peyton-higher-satisfaction.md) [+W]
 - [Modified Peyton’s four-step approach yields higher immediate post-training OSCE scores than traditional Peyton in resident clinical skills training](../claims/modified-peyton-higher-immediate-osce.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Peyton four-step skill teaching** (model & guide): [Demonstration](../elements/demonstration.md). The instructor teaches basic life support skills through Peyton's four-step method before learners perform.
+2. **Small-group pair practice** (practice): [Small-Group Instruction](../elements/small-group-instruction.md). Learners practice skills in pairs within groups of six students per instructor.
+3. **Scenario solving** (apply): [Problem Scenario](../elements/problem-scenario.md). Learners work through BLS scenarios together during practice.
+4. **Error correction** (feedback): [Provide Feedback](../elements/provide-feedback.md). Instructors correct learners' errors during the practice sessions.
+5. **Key-message emphasis** (consolidate): no wiki element named. The practice is unified around key messages throughout the training.
+6. **Examination on manikins** (assess): [Assess performance](../elements/assess-performance.md). Learners are examined and assessed on manikins.
+
 ## Related Designs
 - 
 

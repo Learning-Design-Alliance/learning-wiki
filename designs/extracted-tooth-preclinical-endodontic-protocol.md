@@ -40,6 +40,13 @@ A preclinical course element in which third-year students perform complete root 
 - [Preclinical Root Canal Filling Adequacy 65 9 Percent](../claims/preclinical-root-canal-filling-adequacy-65-9-percent.md) [+M]
 - Kappa 0 797 Radiographic Scoring Agreement [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anatomical training** (prepare): no wiki element named. Receive anatomical training before each laboratory session.
+2. **Supervised root canal treatment** (practice): [Guided Practice](../elements/guided-practice.md). Perform complete root canal treatment on extracted teeth with instructor and assistant guidance through each stage.
+3. **Standardized radiography** (submit): no wiki element named. Radiograph the completed sample under standardized conditions.
+4. **Radiographic quality scoring** (assess): [Assess performance](../elements/assess-performance.md). Have the radiograph scored 0–2 on length, taper, and homogeneity criteria by calibrated blinded examiners.
+
 ## Related Designs
 - 
 

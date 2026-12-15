@@ -41,6 +41,12 @@ The intervention's instructional pattern is a graded sequence of Jupyter Noteboo
 - [Python Jn Group Adoption First Semester](../claims/python-jn-group-adoption-first-semester.md) [+M]
 - [Second Semester Python Skill Retention](../claims/second-semester-python-skill-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-person introductory labs** (teach basics): [Guided Practice](../elements/guided-practice.md). Teach four introductory Jupyter Notebooks across two three-hour lab sessions, moving from programming basics through scientific libraries, linear fits, χ², r² and histograms.
+2. **Asynchronous application notebooks** (apply independently): [Data Analysis](../elements/data-analysis.md). Have students independently analyze real datasets in five application notebooks, e.g. sunspot moving averages, pendulum histograms and atmospheric CO2 data.
+3. **Data-import technique notebooks** (extend techniques): [Practice](../elements/practice.md). Have students work on their own through two notebooks on data-import techniques.
+
 ## Related Designs
 
 - [Computational thinking tasks using Jupyter Notebooks in the physics laboratory](ct-jupyter-notebook-physics-lab-element.md)

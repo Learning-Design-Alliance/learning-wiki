@@ -41,6 +41,12 @@ The article recommends introducing project-based teaching via INTe-L into primar
 - [Intel Project Posttest Significantly Higher](../claims/intel-project-posttest-significantly-higher.md) [+M]
 - [Intel Eg Increased Interest Physics](../claims/intel-eg-increased-interest-physics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project assignment** (launch): no wiki element named. Receive a teacher-prepared project assignment built on INTe-L elements.
+2. **Project work** (inquire): no wiki element named. Carry out project-based work on the topic via INTe-L.
+3. **Presentation and assessment** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present the project and be assessed against criteria given beforehand.
+
 ## Related Designs
 - 
 

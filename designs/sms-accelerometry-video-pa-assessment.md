@@ -40,6 +40,13 @@ A multi-method measurement element for physical activity in large school cohorts
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline monitoring** (Measure): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Children wear ActiGraph accelerometers for eight days to record total physical activity at baseline.
+2. **Ongoing SMS tracking** (Survey): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Teachers report monthly and parents report weekly by SMS on activity, sport, and cycling.
+3. **Classroom video capture** (Observe): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Math lessons scheduled via Propero are video-filmed with a hidden camera.
+4. **Follow-up monitoring** (Re-measure): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Accelerometry is worn again at follow-up, meeting the four-day, 10-hour validity threshold.
+
 ## Related Designs
 - 
 

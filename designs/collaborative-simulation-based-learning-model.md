@@ -45,6 +45,13 @@ Collaborative simulation-based learning is "a structured learning model for the 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each peer-designed clinical simulation as a preparation/design phase that sets objectives and roles, real-time team enactment of the scenario, and an instructor-led reflective debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design the scenario** (prepare): [Collaborative Learning](../elements/collaborative-learning.md). Small teams collaborate to design a clinical simulation scenario, setting objectives and roles with instructor facilitation.
+2. **Enact the scenario** (perform): [Simulation](../elements/simulation.md). The team performs its peer-designed clinical scenario in real time, alternating roles as physical therapist, observer, and standardized patient.
+3. **Assess performance** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Student teams assess the performed clinical simulation scenario as evidence of clinical competence.
+4. **Debrief** (reflect): [Debrief](../elements/debrief.md). The instructor leads a reflective debrief on the scenario and the team's performance.
+
 ## Related Designs
 - 
 

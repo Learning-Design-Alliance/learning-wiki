@@ -39,6 +39,14 @@ The course is organized in four sequential parts — simulation, controls, state
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation** (simulate): [Simulation](../elements/simulation.md). Start the robotics pipeline in simulation, learning the mathematical foundations and implementing flight-stack parts.
+2. **Controls** (control): [Application of Knowledge](../elements/application-of-knowledge.md). Learn nonlinear control foundations and implement the controller as their own part of the flight stack.
+3. **State estimation** (estimate): [Application of Knowledge](../elements/application-of-knowledge.md). Learn state estimation foundations and implement estimators that compute state estimates in real time.
+4. **Motion planning** (plan): [Application of Knowledge](../elements/application-of-knowledge.md). Learn motion planning foundations and implement the planner for real-time flight.
+5. **Deploy and defend** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Deploy embedded Rust code on the STM32 and defend it orally, graded on functionality and code quality.
+
 ## Related Designs
 - 
 

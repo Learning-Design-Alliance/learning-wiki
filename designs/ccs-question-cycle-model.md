@@ -42,6 +42,14 @@ The question cycle is the bulletin's model for organizing in-class CCS teaching:
 - [Ccs Answer Commitment Boosts Attention](../claims/ccs-answer-commitment-boosts-attention.md) [+M]
 - Ccs Small Group Primes Whole Class Speaking [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose question** (pose): no wiki element named. The instructor poses a question answerable through a few minutes of small-group discussion.
+2. **Small-group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students discuss the question in small groups and enter answers that aggregate into a class-wide histogram.
+3. **Histogram reveal** (reveal): no wiki element named. The class-wide histogram of entered answers is displayed without revealing which answer is correct.
+4. **Reasoning discussion** (moderate): [Class Discussion](../elements/class-discussion.md). The instructor moderates whole-class discussion while volunteers explain the reasoning behind each answer.
+5. **Adjust lesson** (adjust): no wiki element named. The instructor adjusts or abandons the existing lesson plan and extemporizes based on what the discussion reveals.
+
 ## Related Designs
 - 
 

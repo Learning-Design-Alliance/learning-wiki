@@ -47,6 +47,14 @@ The article's CBL/FC intervention is a lesson-level design in which students rec
 - [Cbl Fc Superior Clinical Case Scenario Nephrology](../claims/cbl-fc-superior-clinical-case-scenario-nephrology.md) [+M]
 - [Cbl Fc Satisfaction Without Extra Burden](../claims/cbl-fc-satisfaction-without-extra-burden.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class materials** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Receive topic-related cases, slides and handouts one week before class.
+2. **Small-group case presentation** (present): no wiki element named. Present a prepared case within a small group of four or five.
+3. **Decision-role analysis** (decide): [Role-Playing](../elements/role-playing.md). Work through diagnosis, differential diagnosis, further examination and therapeutic regimen as decision-makers.
+4. **Teacher summary** (summarize): [Provide guidance](../elements/provide-guidance.md). Teachers answer questions and summarize pitfalls and pearls.
+5. **After-school questions** (reinforce): [Practice Testing](../elements/practice-testing.md). Answer after-school thinking questions and prepare for the exam.
+
 ## Related Designs
 - Case Based Learning
 

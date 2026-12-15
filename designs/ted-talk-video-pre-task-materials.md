@@ -40,6 +40,13 @@ The experimental group's main materials were "some supplementary video files ext
 ### Claims
 - [Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress](../claims/task-cycle-activities-reported-benefits.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-task video input** (input): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students are exposed to TED videos selected for their level and each task's genre before doing the task.
+2. **Talk analysis** (awareness): [Data Analysis](../elements/data-analysis.md). Students analyse the authentic talks to raise awareness of spoken discourse features.
+3. **Recorded speaking task** (production): no wiki element named. Students perform the video-recorded speaking task each genre-matched video prepares.
+4. **Self/peer evaluation** (evaluation): [Self-Assessment](../elements/self-assessment.md). Students evaluate their own and peers' recorded tasks to overcome anxiety and track progress.
+
 ## Related Designs
 - 
 

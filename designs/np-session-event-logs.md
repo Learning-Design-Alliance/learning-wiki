@@ -38,6 +38,13 @@ Newton's Playground automatically records detailed gameplay telemetry for assess
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gameplay session** (elicit): [Assessment Mechanic](../elements/assessment-mechanic.md). Logs in and plays Newton's Playground puzzles, where persistence shows up as restarts, nudges, erases, and trophy pursuit.
+2. **Telemetry capture** (record): no wiki element named. Each puzzle visit is automatically written to an event log of times, counts, trajectories, and trophy status.
+3. **Session upload** (collect): no wiki element named. When the session ends at logout, its log files upload automatically to a server.
+4. **Persistence assessment** (infer): [Assessment](../elements/assessment.md). The uploaded logs supply the raw data from which persistence is assessed.
+
 ## Related Designs
 - 
 

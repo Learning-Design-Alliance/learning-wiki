@@ -41,6 +41,16 @@ A remote lab structured as "a three-week long, student-deﬁned project" offerin
 ### Claims
 - [Claim Project Lab Learned Most Interviews](../claims/claim-project-lab-learned-most-interviews.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose project format** (choose): [Decision-Making](../elements/decision-making.md). Pick one of the three project options so they can participate regardless of circumstances or tool access.
+2. **Study examples and rubrics** (orient): [Provide guidance](../elements/provide-guidance.md). Review example projects and detailed rubrics describing exactly how projects would be graded.
+3. **Define the project** (define): [Question Formulation](../elements/question-formulation.md). Frame their own project and question within the topics covered that semester.
+4. **Weekly guided meetings** (support): [Provide guidance](../elements/provide-guidance.md). Meet as a lab group each week with AI guidance in a scheduled virtual meeting.
+5. **Design and run the experiment** (investigate): [Experimentation](../elements/experimentation.md). Design and execute the experiment for their chosen project.
+6. **Analyze data** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze their data to answer the question they defined.
+7. **Graded project** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have the finished project graded against detailed rubrics expanded to include creativity.
+
 ## Related Designs
 - 
 

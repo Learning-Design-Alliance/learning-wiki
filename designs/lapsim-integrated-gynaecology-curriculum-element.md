@@ -39,6 +39,14 @@ A structured laparoscopic training curriculum piloted at an Australian tertiary 
 ### Claims
 - [Trainee Support Standardised Curriculum](../claims/trainee-support-standardised-curriculum.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic teaching** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive didactic teaching on anatomy and safe laparoscopy before hands-on work.
+2. **Workshops** (Practice): [Guided Practice](../elements/guided-practice.md). Attend two three-hour workshops applying laparoscopic skills with investigators available for supervision.
+3. **Box trainer and VRS access** (Simulate): [Simulation](../elements/simulation.md). Practise laparoscopic psychomotor skills with 24-hour access to box trainers and the LapSim VRS.
+4. **Graded modules** (Progress): no wiki element named. Work through four modules of exercises of graded complexity, from basic skills to procedure simulation.
+5. **In-built metrics** (Assess): [Assess performance](../elements/assess-performance.md). Have each exercise marked by the VRS's in-built metrics.
+
 ## Related Designs
 - 
 

@@ -49,6 +49,19 @@ The course is designed on a constructivist view of learning as "an active proces
 - [Malnutrition Elearning Knowledge Gain](../claims/malnutrition-elearning-knowledge-gain.md) [+M]
 - [Malnutrition Elearning Clinical Practice Application](../claims/malnutrition-elearning-clinical-practice-application.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic scenarios** (Situate): [Scenario-Based Learning](../elements/scenario-based-learning.md). Work through scenario- and task-based activities built on authentic cases.
+2. **Acquire** (Acquire): no wiki element named. Acquire knowledge and skills by actively constructing them in the interactive modules.
+3. **Link** (Connect): no wiki element named. Link newly acquired knowledge and skills to what they already know.
+4. **Integrate** (Integrate): [Integration](../elements/integration.md). Integrate knowledge and skills into a coherent whole through the module activities.
+5. **Apply** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Apply knowledge and skills to authentic tasks such as managing malnourished children using WHO Ten Steps.
+6. **Reflect** (Reflect): no wiki element named. Answer and revise reflective questions embedded in the content in a conversational style.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - Problem Based Learning
 - Cognitive Load Theory

@@ -40,6 +40,13 @@ The activity is a simplified role-playing game in which students join a mission 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the mission** (immerse): [Role-Playing](../elements/role-playing.md). Students enter the story as crew aboard the spacecraft under their Captain-teacher.
+2. **Work the ship's rooms** (perform tasks): no wiki element named. Each desk becomes a spaceship room where a specific task of the mission is carried out.
+3. **Gather data** (investigate): [Research](../elements/research.md). Students collect data on the chosen topic to answer the questions posed within the narrative.
+4. **Pursue the mission goal** (apply): no wiki element named. The data collected serves the mission's aim of opening contact with the aliens.
+
 ## Related Designs
 - 
 

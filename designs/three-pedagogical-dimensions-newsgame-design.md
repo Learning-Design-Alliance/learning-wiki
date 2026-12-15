@@ -41,6 +41,15 @@ From their observations the authors identified three dimensions that seem intere
 ### Claims
 - 
 
+## Patterns Used
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): Students frame authentic current-event issues, build grounding by documenting subjects from journalistic web sources, then construct, exchange and defend evidence-based points of view in newsgame-mediated discussion and debates on video games' validity as a news medium
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Document the subject** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Document their subject using journalistic resources available on the web to develop a point of view on a current event.
+2. **Exchange viewpoints in the game** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Exchange points of view with others, using the video game as the medium for discussion.
+3. **Debate the medium** (defend): [Debate](../elements/debate.md). Take part in student debates on the validity of video games as media for discussing current events, defending their view against others.
+
 ## Related Designs
 - 
 

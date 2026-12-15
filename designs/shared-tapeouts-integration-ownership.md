@@ -39,6 +39,13 @@ The article's project-organization lesson states that shared tapeouts need expli
 ### Claims
 - [Dtu Intro Chip Design Student Tapeout](../claims/dtu-intro-chip-design-student-tapeout.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Coordination role** (own): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Take on a dedicated integration and tapeout coordination role holding centralized ownership beyond subsystem contributors.
+2. **Top-level integration** (maintain): no wiki element named. Maintain the top-level design and the shared repository that the distributed subsystem groups build on.
+3. **Verification and freeze** (track): no wiki element named. Track verification and dependencies across groups, then manage the design freeze.
+4. **MPW submission** (submit): no wiki element named. Coordinate the multi-project-wafer submission that realizes the shared fabricated chip.
+
 ## Related Designs
 - 
 

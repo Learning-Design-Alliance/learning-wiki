@@ -40,6 +40,12 @@ The Saga approach instantiates a high-dosage tutoring design in which tutoring i
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tier 1 math class** (anchor): no wiki element named. Receives regular classroom math instruction that the tutoring follows rather than displaces.
+2. **Embedded tutoring sessions** (reinforce): [Small-Group Instruction](../elements/small-group-instruction.md). Attends at least three 90-minute sessions weekly inside the school day in small tutor-to-student groups (3-8 students, up to 1:8 blended with ALEKS).
+3. **Progress-monitored adjustment** (adjust): [Formative Assessment](../elements/formative-assessment.md). Has tutoring strategies tweaked between sessions based on assessment data, observations, survey feedback, and progress monitoring.
+
 ## Related Designs
 
 - [Saga Math Tutoring Program](../products/saga-math.md)

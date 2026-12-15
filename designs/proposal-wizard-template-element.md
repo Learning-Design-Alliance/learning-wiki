@@ -40,6 +40,11 @@ Proposal Wizard is a standard protocol template developed by the ophthalmology d
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Literature orientation** (orient & gather): [Research](../elements/research.md). Take an orientation on literature search and retrieve at least five references before writing.
+2. **Wizard-guided protocol writing** (scaffold writing): [Provide guidance](../elements/provide-guidance.md). Draft the research proposal under the wizard's five headings — title, rationale, objectives, study design, references — during the clinical posting.
+
 ## Related Designs
 - 
 

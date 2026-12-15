@@ -43,6 +43,18 @@ The experimental curriculum is a structured, reproducible training program for s
 - [The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent](../claims/guided-deliberate-practice-explanation-error-reduction.md) [+W]
 - [Dry-lab training promotes technical skill development more than VR training](../claims/dry-lab-training-exceeds-vr-robotic-skills.md) [+W]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing eBook self-study and classroom instruction, then coached dry-lab/simulator practice with competence assessment before progression, then observer-supervised live surgery to train novices in scleral tunnel construction
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-study** (prepare): [Assigned Readings](../elements/assigned-readings.md). Studies scleral tunnel construction through self-study using an eBook.
+2. **Classroom instruction** (instruct): no wiki element named. Attends instructor-led classroom instruction.
+3. **Dry-lab practice** (practice): [Practice](../elements/practice.md). Applies the procedure through hands-on dry-lab activities.
+4. **Simulator training** (drill): [Simulation](../elements/simulation.md). Trains hands-on with the HelpMeSee Eye Surgery Simulator.
+5. **Competence assessment** (assess): [Assess performance](../elements/assess-performance.md). Earns instructor assessment of competence in individual tasks before progression.
+6. **Live surgery** (perform): [Whole-task performance](../elements/whole-task-performance.md). Performs live surgery with a surgeon observing the first 20 procedures.
+
 ## Related Designs
 
 - [Multi-station surgical skills course combining cadaveric, animal tissue, simulator, and dry lab practice with pre-course online lectures and live demonstrations.](anzmsc-multi-station-course-pattern.md)

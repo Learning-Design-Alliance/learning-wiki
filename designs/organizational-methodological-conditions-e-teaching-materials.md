@@ -37,6 +37,12 @@ The article grounds organizational and methodological conditions for the effecti
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study topic material** (study): no wiki element named. Learners study each topic through the e-teaching materials.
+2. **Post-topic electronic test** (assess): [Assess performance](../elements/assess-performance.md). Electronic tests after each topic control assimilation of knowledge and skills.
+3. **Integrative tasks** (apply): [Application](../elements/application.md). Multi-level integrative tasks have learners independently fulfill operations with the materials.
+
 ## Related Designs
 
 - [Six requirements for designing e-teaching materials for humanities disciplines in future teachers' training](e-teaching-materials-design-requirements-humanities.md)

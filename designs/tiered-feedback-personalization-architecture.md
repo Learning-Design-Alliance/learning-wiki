@@ -40,6 +40,15 @@ The article organizes feedback selection as three increasingly personalized Rand
 - [Discourse Personalization Hint Selection Best Cv](../claims/discourse-personalization-hint-selection-best-cv.md) [+M]
 - [Personalized Hints Improve Success Rate Pilot](../claims/personalized-hints-improve-success-rate-pilot.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attempt exercise** (practice): no wiki element named. Works through problem-solving exercises in data science and machine learning.
+2. **Receive selected hint** (feedback): [Hints](../elements/hints.md). Gets a hint the personalized model picks for their situation instead of a rule-based choice.
+3. **Next attempt** (retry): no wiki element named. Tries the exercise again while the model predicts whether they will solve it.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

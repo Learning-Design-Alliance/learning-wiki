@@ -44,6 +44,19 @@ The course framework centers on two complementary iteration cycles. The first is
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): running its two iteration cycles as repeated produce–feedback–revise loops in which students reflect on progress, solicit feedback, and revise their models, experiment procedures, and study habits
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model the system** (modeling): no wiki element named. Students begin each experimental cycle by modeling systems.
+2. **Design the experiment** (designing): [Experimentation](../elements/experimentation.md). Students design experiments to test their system models.
+3. **Analyze the data** (analyzing): [Data Analysis](../elements/data-analysis.md). Students analyze the data their experiments produce.
+4. **Refine models and designs** (revising): [Model Revision](../elements/model-revision.md). Students refine their models, apparatus, and procedures based on evidence.
+5. **Reflect on progress** (reflecting): [Reflection Activities](../elements/reflection-activities.md). Students reflect on their progress in the self-improvement cycle.
+6. **Solicit feedback** (gathering feedback): [Feedback](../elements/feedback.md). Students solicit feedback on their progress and habits.
+7. **Revise study habits** (adjusting): [Revision](../elements/revision.md). Students implement changes to study habits and habits of mind.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

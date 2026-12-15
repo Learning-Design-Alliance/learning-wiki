@@ -40,6 +40,15 @@ A microsite is defined as "the intersection of the groups' interactions, the dig
 ### Claims
 - [Gps Wayfinding Actional Immersion Accessible](../claims/gps-wayfinding-actional-immersion-accessible.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take up the time-travel frame** (frame): no wiki element named. Adopt the guiding time-travel narrative that will pull the group from site to site.
+2. **Arrive at a microsite** (trigger): no wiki element named. Reach a physical location whose GPS coordinates trigger the app's content.
+3. **Engage the site's story and prompts** (guide): [Provide guidance](../elements/provide-guidance.md). Work through the narrative MAR elements and prompts paired with that location.
+4. **Photo sense-making** (express): [Creating Visual Representations](../elements/creating-visual-representations.md). Take a photo as the activity that makes the group's sense-making visible.
+5. **Travel onward in geologic time** (wayfind): no wiki element named. Move to the next linked microsite as the app walks the sequence from Ordovician to present.
+6. **Celebratory selfie finale** (celebrate): no wiki element named. Close the journey with a celebratory AR-filter selfie.
+
 ## Related Designs
 - 
 

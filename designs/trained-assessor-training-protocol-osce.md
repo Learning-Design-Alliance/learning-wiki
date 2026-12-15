@@ -40,6 +40,14 @@ A recruitment and training protocol in which health care workers, most with prio
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruit assessors** (select): no wiki element named. Recruit health care workers whose degree and professional background support acting as examiners.
+2. **General training session** (orient): [Assigned Readings](../elements/assigned-readings.md). Provide a self-study booklet within a two-hour general training session.
+3. **Dry runs** (rehearse): [Guided Practice](../elements/guided-practice.md). Complete a checklist alongside a physician examiner while standardized patients portray the case.
+4. **Case-specific training** (deepen): no wiki element named. Train for three or more hours on medical history taking and the specific case being observed.
+5. **Score the case** (apply): [Assess performance](../elements/assess-performance.md). Have each trained assessor score only one case.
+
 ## Related Designs
 - Trained Assessors Checklist Scoring Osce
 

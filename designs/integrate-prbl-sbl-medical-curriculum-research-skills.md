@@ -49,6 +49,15 @@ The article recommends embedding research-oriented PrBL and simulation technolog
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the medical curriculum so students move from foundational knowledge through faculty-mentored, research-oriented project work to producing original academic writing (papers checked for originality), building research competence and science communication
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational knowledge** (grounds): no wiki element named. Move through the medical curriculum starting from foundational knowledge before project work.
+2. **Anatomage case analysis** (simulates): [Simulation](../elements/simulation.md). Analyze medical problems on the Anatomage table to build understanding.
+3. **Question formulation** (frames inquiry): [Question Formulation](../elements/question-formulation.md). Formulate research questions emerging from the case analysis.
+4. **Mentored research project** (drives inquiry): [Research](../elements/research.md). Conduct faculty-mentored, research-oriented project work investigating the chosen question.
+5. **Original academic writing** (communicates): no wiki element named. Produce original academic papers that communicate the project's findings.
+6. **Rubric and originality check** (assesses): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have the written papers scored with common rubrics and checked for Turnitin originality.
+
 ## Related Designs
 - [Prbl Structured Research Project Sequence](../strategies/prbl-structured-research-project-sequence.md)
 - [Anatomage Table Virtual Case Analysis](anatomage-table-virtual-case-analysis.md)

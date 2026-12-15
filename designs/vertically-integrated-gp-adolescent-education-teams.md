@@ -43,6 +43,12 @@ The intervention took a vertically integrated (VI) approach, forming teaching te
 ### Claims
 - [Gp Adolescent Health Workshop Confidence Teaching Increase](../claims/gp-adolescent-health-workshop-confidence-teaching-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form vertically integrated team** (Assemble team): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Form teaching teams pairing a GP with a registrar and/or medical students so each level contributes what it does best.
+2. **Co-facilitate school sessions** (Co-facilitate): no wiki element named. Co-facilitate 90-minute health education sessions at secondary schools.
+3. **Deliver to small groups** (Small-group delivery): [Small-Group Instruction](../elements/small-group-instruction.md). Take the session to the six or seven small groups at each secondary school.
+
 ## Related Designs
 - 
 

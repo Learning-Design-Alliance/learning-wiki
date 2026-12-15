@@ -42,6 +42,14 @@ The model, proposed by Lim and Park (2023) and extended here to high school stud
 - [Substantive Comments Mediate Immediate Learning](../claims/substantive-comments-mediate-immediate-learning.md) [+M]
 - [Self Study Discussion Long Term Retention Transfer](../claims/self-study-discussion-long-term-retention-transfer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory self-study** (individual construction): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Learners study the material on their own before any discussion, a constructive activity that activates and reorganizes prior knowledge into stable representations.
+2. **Peer discussion** (social construction): [Peer Discussion](../elements/peer-discussion.md). Learners discuss with peers, and the prior self-study transforms the interaction into substantive, co-constructive dialogue that builds knowledge socially.
+
+## Principles Applied
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

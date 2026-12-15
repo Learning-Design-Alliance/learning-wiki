@@ -45,6 +45,17 @@ The article frames adult literacy instruction as divided between two approaches.
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): its explicit-skills arm runs the Direct Instruction Corrective Reading program's graduated scripted sequence with modeling, massed guided practice, immediate feedback, and unison responding to teach decoding and comprehension to adult literacy learners
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Placement** (assess): [Assess performance](../elements/assess-performance.md). Places adult learners at the right level of the Corrective Reading program using placement tests.
+2. **Scripted lesson** (teach): [Direct instruction](../elements/direct-instruction.md). Directly teaches adults decoding and comprehension through a graduated scripted sequence.
+3. **Massed practice** (practice): [Drill & Practice](../elements/drill-practice.md). Responds in unison through massed practice with immediate specific feedback.
+4. **Self-selected reading** (read): no wiki element named. Chooses high-interest/low-vocabulary books of personal interest for Extensive Reading.
+5. **Silent reading and discussion** (read and discuss): [Practice](../elements/practice.md). Reads independently during sustained silent reading, supported by teacher read-alouds and book discussion.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

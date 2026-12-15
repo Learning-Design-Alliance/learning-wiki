@@ -43,6 +43,16 @@ A course design in which students "learn basic content on their own prior to cla
 - [Exp3 Dfw Rates Drop 48 To 25](../claims/exp3-dfw-rates-drop-48-to-25.md) [+M]
 - [Exp2 Full High Structure No Change](../claims/exp2-full-high-structure-no-change.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students learn basic content on their own prior to class via quiz-incentivized readings or videos.
+2. **Preparation quiz** (incentivize): [Quizzes](../elements/quizzes.md). Students take a quiz on the assigned readings or videos that incentivizes their preparation.
+3. **In-class active learning** (apply): [In-Class Activities](../elements/in-class-activities.md). Students apply content to higher-order problems through peer-based active-learning exercises with instructor feedback.
+4. **Postclass self-testing** (self-test): [Self-Testing](../elements/self-testing.md). Students test their understanding after class with a low-stakes quiz or practice exam before high-stakes exams.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

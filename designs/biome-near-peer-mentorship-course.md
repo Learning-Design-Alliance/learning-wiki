@@ -41,6 +41,12 @@ BIOME is a co-taught, one-unit, pass/no pass weekly 50-minute Fall seminar restr
 - [Biome Increases Academic Habit Complexity](../claims/biome-increases-academic-habit-complexity.md) [+M]
 - [Biome Improves On Time Chem 1B Enrollment](../claims/biome-improves-on-time-chem-1b-enrollment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare** (prime): [Assigned Readings](../elements/assigned-readings.md). Complete a short reading and reflection assignment that builds each weekly meeting.
+2. **Frame** (orient): no wiki element named. Instructors run class-wide framing of the topic for the whole cohort.
+3. **Discuss** (explore): [Peer Discussion](../elements/peer-discussion.md). Meet in a small group where an upper-division mentor directs table discussion.
+
 ## Related Designs
 
 - [Blended peer-mentoring program structure: academically homogeneous peer groups of five to eight students with mentors acting as tutors and coaches](peer-mentoring-homogeneous-groups-tutor-coach.md)

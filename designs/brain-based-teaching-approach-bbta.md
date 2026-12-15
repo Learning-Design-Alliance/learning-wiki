@@ -40,6 +40,12 @@ The Brain Based Teaching Approach is grounded in Caine and Caine's Brain Based L
 ### Claims
 - [Brain Based Teaching Improves Young Efl Self Efficacy](../claims/brain-based-teaching-improves-young-efl-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relaxed alertness** (sets climate): [Create a Relaxed Learning Environment](../elements/create-a-relaxed-learning-environment.md). Removes fear in learners while preserving a highly stimulating setting.
+2. **Orchestrated immersion** (immerses): no wiki element named. Makes the learning setting fully engage students in many learning skills.
+3. **Active processing** (active practice): [Practice](../elements/practice.md). Lets learners combine and assume material by actively practicing it.
+
 ## Related Designs
 - 
 

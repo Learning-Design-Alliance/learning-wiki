@@ -42,6 +42,17 @@ A 40-hour evidence-based practice training program for clinical nurses delivered
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structuring the 40-hour program around the five EBP steps, where nurses turn real clinical problems into PICO questions, search for evidence, appraise it, and apply it to practice with facilitator support
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Learn the five EBP steps and PICO format through face-to-face lectures.
+2. **Debrief** (consolidate): no wiki element named. Debrief each class in meetings held after the session.
+3. **Ask** (question): [Question Formulation](../elements/question-formulation.md). Turn a real clinical problem into an answerable PICO question.
+4. **Acquire** (search): [Inquiry and Research](../elements/inquiry-and-research.md). Search for evidence to answer the PICO question, with facilitators guiding article searches.
+5. **Appraise** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Appraise the research evidence acquired for the clinical question.
+6. **Consult** (mentor): [Team-Based Inquiry](../elements/team-based-inquiry.md). Work through the steps in a mentored team, with group and individual consulting by appointment.
+7. **Apply** (apply): [Guided Practice](../elements/guided-practice.md). Apply the appraised evidence to practice with facilitator support.
+8. **Hands-on and campaigns** (extend): [Practice](../elements/practice.md). Consolidate skills through hands-on training and participation in evidence-based campaigns and nursing conferences.
+
 ## Related Designs
 - 
 

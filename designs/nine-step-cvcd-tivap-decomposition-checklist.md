@@ -39,6 +39,13 @@ A panel of 10 board-certified general surgeons distilled the TIVAP-by-CVCD proce
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardized nine-step procedure** (structure): [Procedural Information](../elements/procedural-information.md). Works through the TIVAP-by-CVCD procedure as nine distilled steps, from identifying surface anatomy through wound closure.
+2. **Simulator practice** (practice): [Simulation](../elements/simulation.md). Practices the techniques in the correct sequence on the simulator.
+3. **Checklist scoring** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Is graded on each of the 25 checklist items, covering technical and decision-making performance, as pass or fail.
+4. **Competency gate** (certify): no wiki element named. Must correctly perform all 21 technical items in the correct sequence to reach technical competency.
+
 ## Related Designs
 - 
 

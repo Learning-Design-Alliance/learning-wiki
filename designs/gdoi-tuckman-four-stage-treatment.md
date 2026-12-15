@@ -40,6 +40,13 @@ The treatment followed Tuckman's (1965) four stages of group development: Formin
 ### Claims
 - [Gdoi Improves Speaking Ability Iranian Efl](../claims/gdoi-improves-speaking-ability-iranian-efl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Forming** (group formation): no wiki element named. The group forms as the first stage of the treatment.
+2. **Storming** (conflict negotiation): no wiki element named. The group works through the storming stage of group development.
+3. **Norming** (norm setting): no wiki element named. The group settles into norms as the third stage.
+4. **Performing** (collaborative performance): [Peer Interaction](../elements/peer-interaction.md). The group works on discussion topics with as much pair and group interaction as possible.
+
 ## Related Designs
 - 
 

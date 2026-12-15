@@ -39,6 +39,13 @@ The Web-based course was "developed over four iterations": an alpha version info
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Alpha version** (pilot): no wiki element named. Deliver a first version, informed by research scoping, to volunteer representative consumers.
+2. **Beta version** (test): [Assess performance](../elements/assess-performance.md). Deliver the course to degree-qualified practitioners as the RCT phase, collecting learning-outcome and willingness-to-pay data.
+3. **Gamma version** (validate): no wiki element named. Deliver a fee-paying version to postgraduate clinicians, validating the willingness-to-pay data.
+4. **Delta version** (scale): no wiki element named. Base a final version on modeled data simulating a realistic ongoing short-course program.
+
 ## Related Designs
 - 
 

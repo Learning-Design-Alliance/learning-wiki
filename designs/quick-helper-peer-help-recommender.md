@@ -39,6 +39,16 @@ The Quick Helper is a discussion-focused intervention integrated with DALMOOC to
 ### Claims
 - Confusion And Unanswered Help Requests Elevate Attrition [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Request help** (initiate): [Question Formulation](../elements/question-formulation.md). Clicks the Quick Helper button and is guided to formulate a help request for the MOOC discussion board.
+2. **Match helpers** (match): no wiki element named. A context-aware matrix factorization model picks three potential help providers from the student peer pool for the request.
+3. **Invite helpers** (recruit): no wiki element named. Selected helpers automatically receive an email invitation to join the help-request thread.
+4. **Peer exchange** (respond): no wiki element named. Selected peers reply in the discussion thread so the help request receives a satisfactory response.
+
+## Principles Applied
+- [Help Seeking](../principles/help-seeking.md)
+
 ## Related Designs
 - 
 

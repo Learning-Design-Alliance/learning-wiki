@@ -39,6 +39,12 @@ Each intervention activity followed a recurring lesson-level structure: the clas
 ### Claims
 - [Theme Based Block Play Improves Language Ancova](../claims/theme-based-block-play-improves-language-ancova.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theme introduction** (introduce): [Discussion Prompt](../elements/discussion-prompt.md). The class teacher introduces the theme and relevant block activities in whole-class mode, guided by a leading question.
+2. **Project discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Children are grouped to discuss possible building projects for the theme.
+3. **Guided construction** (construct): [Guided Practice](../elements/guided-practice.md). Children build their chosen projects in groups with guidance from the class teacher and assistant teachers.
+
 ## Related Designs
 - 
 

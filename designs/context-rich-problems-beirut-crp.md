@@ -44,6 +44,17 @@ Context-Rich Problems (CRPs) are problems "designed to be solved by more than on
 - Video Analysis Energy Estimate Beirut [+W]
 - Wavefront Arrival Time Linear Fit [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story problem** (present scenario): [Problem Scenario](../elements/problem-scenario.md). Meet the problem as a story about a real situation that must be solved.
+2. **Data acquisition** (gather data): no wiki element named. Obtain the necessary data as part of the resolution when the teacher does not deliver it.
+3. **Group solution** (solve together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work out the solution with more than one person working on it.
+4. **Predict and verify** (check results): [Prediction](../elements/prediction.md). Predict the results of the solution and then verify them.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

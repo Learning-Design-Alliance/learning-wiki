@@ -40,6 +40,12 @@ The article enumerates a system of priority and effective forms of work of a mod
 ### Claims
 - [Three Stage Civil Activity Formation Model](three-stage-civil-activity-formation-model.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Search** (Engage): [Role-Playing](../elements/role-playing.md). Students encounter civil questions through interviews, civil dialogue situations, business and role-playing games, and debate.
+2. **Converting and reflexive** (Transform): no wiki element named. Students work through structured programs such as the academy of the young citizen, personal growth trainings, and project work.
+3. **Practice-oriented** (Act): [Act](../elements/act.md). Students carry civil activity into the real world through patriotic propaganda teams and volunteering.
+
 ## Related Designs
 
 - [School of the day off thematic immersion program in the historical-patriotic direction](school-of-the-day-off-patriotic-program.md)

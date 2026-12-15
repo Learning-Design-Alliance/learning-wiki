@@ -46,6 +46,15 @@ A reformed version of the third course in Maryland's introductory biology sequen
 - [Students in a reformed biology course report that math and physics are not necessary for understanding biology, and this expectation shapes their participation in physics-based activities and exam approaches](../claims/biology-students-math-physics-unnecessary-expectation.md) [-W]
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reading assignments** (prepare): [Assigned Readings](../elements/assigned-readings.md). Work through the course's reading assignments.
+2. **Conventional lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Receive the reformed content through the two-thirds of class time kept as conventional lecture.
+3. **Clicker questions** (probe): no wiki element named. Answer clicker questions posed during class sessions.
+4. **Group active engagement (GAE)** (active practice): [In-Class Activities](../elements/in-class-activities.md). Work in groups during the one-third of periods devoted to group active engagement.
+5. **Homework** (practice): no wiki element named. Complete homework assignments outside of class.
+6. **Exams** (assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Sit exams composed primarily of short written responses.
+
 ## Related Designs
 
 - [Reformed University of Maryland Organismal Biology (Org Bio) course](umd-reformed-organismal-biology-course.md)

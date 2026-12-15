@@ -42,6 +42,13 @@ The article organizes problem-solving instruction into three pedagogies with dis
 - [Prediction Activities Largest Learning Gains Genetics](../claims/prediction-activities-largest-learning-gains-genetics.md) [+M]
 - [Worked Examples Rated Most Helpful Mastery Genetics](../claims/worked-examples-rated-most-helpful-mastery-genetics.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict before instruction** (guided prediction): [Prediction](../elements/prediction.md). Learners commit to answers through guided inquiry with contrasting cases before teaching.
+2. **Study faded worked examples** (scaffolded study): [Worked Examples](../elements/worked-examples.md). Learners study step-by-step expert solutions whose support is progressively removed after instruction.
+3. **Tell-then-practice case studies** (application): [Case-Based Learning](../elements/case-based-learning.md). Learners apply recently learned concepts to real-world scenarios.
+4. **Repeated practice with feedback** (practice): [Practice](../elements/practice.md). Learners get repeated practice and feedback across the flipped, high-structure course.
+
 ## Related Designs
 - 
 

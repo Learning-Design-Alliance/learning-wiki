@@ -40,6 +40,11 @@ The thesis's central pedagogical approach to quantum physics is a "polite inform
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Qubit phenomenology** (analyze): [Inquiry](../elements/inquiry.md). Learners phenomenologically analyse the behaviour of qubit-like quantum objects such as electron spins and photon polarisation states.
+2. **Axiom emergence** (construct): no wiki element named. The axioms of quantum theory are built out of that analysis rather than presented as given.
+
 ## Related Designs
 
 - [The two-state (qubit-first) approach as the framework for a pedagogical reconstruction of QM at high-school level](qubit-first-pedagogical-reconstruction-qm.md)

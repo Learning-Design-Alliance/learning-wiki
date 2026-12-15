@@ -41,6 +41,12 @@ The virtual exchange model used in EVALUATE was based on the Progressive Exchang
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Information exchange** (exchange): [Peer Interaction](../elements/peer-interaction.md). Partner classes exchange information with one another as the first interrelated task.
+2. **Comparing cultural practices** (compare): [Comparing Cases](../elements/comparing-cases.md). Learners compare and analyse cultural practices across the partner classes.
+3. **Collaborative product** (produce): [Peer Collaboration](../elements/peer-collaboration.md). Partner classes work together on a joint collaborative product.
+
 ## Related Designs
 
 - [While-noticing stage pairs contrastive-critical framing with transformed practice as interrelated tasks](cft-while-noticing-tasks-pattern.md)

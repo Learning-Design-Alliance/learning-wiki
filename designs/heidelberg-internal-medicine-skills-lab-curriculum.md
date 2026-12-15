@@ -39,6 +39,12 @@ The interdisciplinary longitudinal skills-lab curriculum at Heidelberg embeds in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Four-stage skills training** (model & guide): [Demonstration](../elements/demonstration.md). The trainer demonstrates and progressively hands over internal medicine skills using Peyton's Four-Stage Approach.
+2. **Scenario role-play** (practice): [Role-Playing](../elements/role-playing.md). Learners rehearse the skills through role-play with context-relevant scenarios.
+3. **Peer and faculty feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Peers and faculty give feedback on the learners' performance.
+
 ## Related Designs
 
 - [Allocate skills-lab staff and material capacity to OSCE-relevant sessions at the end of term and reduce advanced-session offerings late in the term](end-of-term-capacity-osce-relevant-sessions.md)

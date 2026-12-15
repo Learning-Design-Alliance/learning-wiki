@@ -42,6 +42,9 @@ The article frames project-based learning as an instructional approach originati
 
 ### Claims
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the magazine and wall newspaper projects for intermediate EFL learners as team work over an extended period on a driving question or real-life problem, with students gathering and evaluating information and producing a collective final product
+
 ## Related Designs
 - Cooperative Learning
 - Problem Based Learning

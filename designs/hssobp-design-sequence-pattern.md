@@ -40,6 +40,14 @@ This is the design sequence the article's intervention followed under the HSSOBP
 ### Claims
 - [Inacsl Simulation Improves Design Perceptions](../claims/inacsl-simulation-improves-design-perceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs assessment** (Diagnose needs): no wiki element named. Assess needs aligned to training goals and clinical requirements before designing the simulation.
+2. **SMART objectives** (Set objectives): [Learning Objectives](../elements/learning-objectives.md). Construct objectives that integrate the needs assessment with learners' competence levels.
+3. **Scenario development** (Build scenarios): [Problem Scenario](../elements/problem-scenario.md). Develop scenarios from real clinical cases that replicate authentic clinical workflows.
+4. **Standardized pre-briefing** (Prepare learners): no wiki element named. Deliver a standardized pre-briefing before the simulation activities.
+5. **Simulation run** (Practice in simulation): no wiki element named. Run the simulation in a high-fidelity environment replicating an authentic delivery room.
+
 ## Related Designs
 - 
 

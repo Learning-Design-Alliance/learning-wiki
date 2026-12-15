@@ -49,6 +49,14 @@ The framework couples educational workshops with a national electricity system m
 - [Feedback Session Deepens Understanding Trade Offs](../claims/feedback-session-deepens-understanding-trade-offs.md) [+M]
 - Costly Designs Do Not Guarantee Equity [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive workshop** (orient): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students discuss the green energy transition, conflicts of building more RETs, and climate justice through interactive activities and games.
+2. **Perspective questionnaire** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Questionnaires capture students' perspectives on power-system aspects.
+3. **Preference integration** (encode): no wiki element named. Preference coefficients derived from responses are integrated into the modified model to drive scenario design and optimization.
+4. **Results discussion** (dialogue): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students discuss the modelled outcomes in a fact-based dialogue on possible future electricity system designs.
+5. **Feedback session** (reflect): no wiki element named. A follow-up session lets participants reflect on the outcomes of their choices.
+
 ## Related Designs
 - 
 

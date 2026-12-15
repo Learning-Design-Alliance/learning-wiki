@@ -40,6 +40,18 @@ The learning engineer collaborators are developing a framework for intelligent d
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read page** (present content): no wiki element named. The learner reads a page of the intelligent digital textbook.
+2. **Write summary** (prompt synthesis): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). The learner writes a summary of the page in their own words.
+3. **Score summary** (assess mastery): [Assess performance](../elements/assess-performance.md). A finetuned ModernBERT model scores the summary against a passing threshold.
+4. **Re-read passage** (re-engage): no wiki element named. Having fallen below threshold, the learner re-reads a selected passage from the page.
+5. **Self-explanation question** (scaffold explanation): [Structured Questioning](../elements/structured-questioning.md). The LLM agent Llama3 generates a self-explanation reading training question for the learner.
+6. **Follow-up and revision advice** (advise revision): [Provide Feedback](../elements/provide-feedback.md). The learner receives a follow-up question and summary revision advice grounded in the passage and dialogue.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+
 ## Related Designs
 
 - [GraphRAG textbook knowledge retrieval for grounded tutoring](graphrag-textbook-retrieval-math-tutor.md)

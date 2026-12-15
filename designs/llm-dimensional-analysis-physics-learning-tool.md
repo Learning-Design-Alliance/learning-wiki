@@ -42,6 +42,11 @@ The article introduces a personalised learning tool built on a Large Language Mo
 - [Two Stage Rayleigh Highest Success Rate](../claims/two-stage-rayleigh-highest-success-rate.md) [+M]
 - Llm Methods Faster Than Ai Feynman [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interleaved homework problems** (practice): no wiki element named. Complete homework problems interleaved from undergraduate physics courses with the tool's support.
+2. **Infer relationships from data** (discovery): [Data Analysis](../elements/data-analysis.md). Use the LLM with dimensional-analysis prompting to infer relationships between physics variables from data rather than only applying established equations.
+
 ## Related Designs
 - 
 

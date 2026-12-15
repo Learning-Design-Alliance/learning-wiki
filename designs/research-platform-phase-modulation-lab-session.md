@@ -49,6 +49,14 @@ A half-day (3-hour) lab session, run 2012–2016 with about forty students, stag
 - Offset Bandpass Filtering Pulse Train Dissipative [+M]
 - Osa Resolution Linewidth Measurement Limits [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory lecture** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend an 8-hour lecture detailing temporal, spectral and spatial properties of light before the lab.
+2. **Advance handout** (familiarize): [Assigned Readings](../elements/assigned-readings.md). Study a detailed advance handout with technical data sheets of all devices.
+3. **Continuous-wave spectral analysis** (explore): no wiki element named. Analyze the spectrum of a continuous wave as the simplest first stage, with a teacher or researcher permanently present.
+4. **Phase-modulated light analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze spectra of phase-modulated light in RF and optical domains to distinguish optical from electrical spectra.
+5. **Spectral modification** (experiment): [Experimentation](../elements/experimentation.md). Modify spectral properties via fiber and shapers and directly monitor the consequences on the research platform.
+
 ## Related Designs
 - [Practice With Simulated People](../patterns/practice-with-simulated-people.md)
 

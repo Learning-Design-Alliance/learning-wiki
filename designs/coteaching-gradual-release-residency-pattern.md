@@ -39,6 +39,16 @@ Alder's clinical model places residents 4 days per week in selected school sites
 ### Claims
 - [Alder Graduates Hiring Effectiveness Ratings](../claims/alder-graduates-hiring-effectiveness-ratings.md) [+M]
 
+## Patterns Used
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): moving residents from coteaching beside expert mentors (modeling and coaching via coplanning, debriefing, and weekly documented observation) through scaffolded monthly takeover days to faded support and full instructional responsibility by spring
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Coteach from day one** (coteach): no wiki element named. Coteach four days per week beside a mentor teacher, leading at least one component of the school day from the first day of school.
+2. **Coplan and debrief weekly** (coach): [Coaching](../elements/coaching.md). Share all lesson plans with mentors before leading instruction and use weekly Sacred Meeting Time for coplanning and debriefing.
+3. **Monthly takeover days** (scaffold): [Gradual Release](../elements/gradual-release.md). Take over more of the school day on monthly takeover days in fall, paced by gradual release documents for each month.
+4. **Full takeover weeks** (release): [Fading](../elements/fading.md). Move to full takeover weeks in spring as mentor support fades and residents assume full instructional responsibility.
+
 ## Related Designs
 - 
 

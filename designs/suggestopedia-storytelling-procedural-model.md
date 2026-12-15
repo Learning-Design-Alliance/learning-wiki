@@ -38,6 +38,16 @@ The article develops a procedural teaching model — a systematic procedure to o
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group work** (collaborate): no wiki element named. Learners begin the suggestopedia-based lesson by working in groups.
+2. **Socio-drama play** (enact): [Role-Playing](../elements/role-playing.md). Learners adopt roles and act through a socio-drama play before composing.
+3. **Discussion to compose stories** (compose): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Learners discuss together to compose their story.
+4. **Performance** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners perform the composed story, which the teacher grades with an assessment rubric.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ The curriculum is organized as five sequential units of roughly two to six hours
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Get a Clear Picture** (introduce): no wiki element named. Helps youth get a clear picture of the ecosystem and builds the skills and curiosity they need before the field trip.
+2. **Solve the Puzzle** (practice): [In-Class Activities](../elements/in-class-activities.md). Puts youth through four science stations that build investigation skills.
+3. **Get into the Zone** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Takes youth to a local stream or river site to investigate the ecosystem firsthand.
+4. **Putting the Pieces Together** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Has youth put the pieces together by synthesizing data from multiple specialist roles.
+5. **Tell the News** (communicate): no wiki element named. Has youth tell the news by presenting findings to natural resource professionals and community members.
+
 ## Related Designs
 
 - [Five-day summer-school structure: two skill-building school days, a monument field day, a university analysis day, and a student-run presentation day](five-day-archaeo-astronomy-summer-school-structure.md)

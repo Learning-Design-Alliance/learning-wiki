@@ -39,6 +39,11 @@ The dynamic model of educational effectiveness defines quality of teaching throu
 ### Claims
 - [Teacher Stage Predicts Achievement](../claims/teacher-stage-predicts-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stage classification** (diagnose): [Assess performance](../elements/assess-performance.md). Classify each teacher into a developmental stage through observation and Rasch analysis before any training is delivered.
+2. **Stage-matched training** (train): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Deliver training whose content and sequence follow the five stages, ordered from basic direct-teaching routines up to differentiation and the new teaching approach.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ The article recommends shifting ERP selection from grades alone toward motivatio
 - [Lower Gpa Higher Erp Dropout Odds](../claims/lower-gpa-higher-erp-dropout-odds.md) [~M]
 - [No Gpa Group Difference In Time Bachelor Completion](../claims/no-gpa-group-difference-in-time-bachelor-completion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivation insight** (screen applicants): [Submission](../elements/submission.md). Applicants give insight into their motivation for research through questionnaires or motivation letters.
+2. **Motivation-based selection** (select): no wiki element named. Students are selected for the ERP on motivation, with GPA serving not as a threshold for entry.
+3. **ERP participation** (research): [Research](../elements/research.md). Admitted students, including those with a GPA lower than seven, take part in the extracurricular research programme to develop an academic mindset as future physician-scientists.
+
+## Principles Applied
+- [Motivation](../principles/motivation.md)
+
 ## Related Designs
 - 
 

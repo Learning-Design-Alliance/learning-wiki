@@ -40,6 +40,12 @@ A course-design pattern in which each Theory of Planned Behavior component is ta
 - [Attitude And Subjective Norm Predict Scaffold Intention](../claims/attitude-and-subjective-norm-predict-scaffold-intention.md) [+M]
 - [Online Training Raises Pst Attitude And Intention Digital Scaffolds](../claims/online-training-raises-pst-attitude-and-intention-digital-scaffolds.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shape attitudes** (persuade): no wiki element named. Shape attitudes toward using digital scaffolds through instructional scenarios, teacher testimonials, and hands-on activities.
+2. **Address subjective norm** (socialize): no wiki element named. Address subjective norm through asynchronous forums and optional workshops that foster peer exchange.
+3. **Boost perceived control** (build confidence): [Provide guidance](../elements/provide-guidance.md). Boost perceived behavioral control with screencasts, templates, and structured feedback to strengthen intention to use digital incremental scaffolds.
+
 ## Related Designs
 - 
 

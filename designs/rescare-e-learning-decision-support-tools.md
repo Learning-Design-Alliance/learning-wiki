@@ -42,6 +42,13 @@ The ResCare intervention is an online individualised intervention for care home 
 - [E Learning Exceeded Staff Expectations](../claims/e-learning-exceeded-staff-expectations.md) [+M]
 - [Staff Uncertainty Intervention Purpose Coherence](../claims/staff-uncertainty-intervention-purpose-coherence.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive e-learning modules** (instruct): [Provide Feedback](../elements/provide-feedback.md). Complete three interactive multimedia modules that introduce observational skills and a formulaic approach for individualising care planning.
+2. **Enter resident information** (input): no wiki element named. Enter a resident's health and abilities, life history, communication style and others' responses into the e-tool.
+3. **Generate action plans** (generate): no wiki element named. Logic-based algorithms produce bio-psychosocial action plans from the entered information.
+4. **Champion-led cascade** (spread): no wiki element named. Champions spread the approach to colleagues.
+
 ## Related Designs
 - 
 

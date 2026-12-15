@@ -43,6 +43,15 @@ The article applies co-design, defined as "a collaborative process of joint inqu
 ### Claims
 - [Codesign 89 Stakeholders Produced Irish Qps Framework](../claims/codesign-89-stakeholders-produced-irish-qps-framework.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stakeholder recruitment** (recruit): no wiki element named. Maps and recruits patients, healthcare staff and the public so every relevant stakeholder category is represented.
+2. **Agree ways of working** (align): no wiki element named. Establishes an agreed shared goal, objectives and ways of working with the panel.
+3. **Evidence and survey input** (inform): no wiki element named. Combines Delphi survey responses with scoping review evidence as input to the co-design.
+4. **Iterative co-design meetings** (inquire together): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Meets iteratively so diverse stakeholders collectively explore problems and develop solutions.
+5. **Generating shared values** (negotiate): no wiki element named. Negotiates across patients, staff and public perspectives to generate shared values.
+6. **Framework development** (decide): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Turns shared values into agreed context-specific QPS domains and competencies.
+
 ## Related Designs
 
 - [Design-based thinking operationalized through Capobianco et al.'s iterative phases](design-based-thinking-phases-element.md)

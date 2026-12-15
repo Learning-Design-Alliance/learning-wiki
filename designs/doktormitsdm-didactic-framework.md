@@ -43,6 +43,16 @@ The training rests on a didactic concept addressing feasibility, clinician barri
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Deliver own work samples** (relinquish control): [Submission](../elements/submission.md). Voluntarily hand over their own consultation work samples for review.
+2. **In-situ ultrashort feedback** (refine performance): [Provide Feedback](../elements/provide-feedback.md). Receive a 15-minute, explicitly qualitative, non-judgemental feedback unit at their own ward.
+3. **Control re-transferal** (model dialogue): [Modeling](../elements/modeling.md). Regain control as the trainer works transparently, modeling a good doctor–patient dialogue.
+4. **Continuous self-observation** (sustain reflection): [Individual Reflection](../elements/individual-reflection.md). Keep observing and reflecting on their own consultation behaviour without the trainer present.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - [Doktormitsdm Training Module](doktormitsdm-training-module.md)
 

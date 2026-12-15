@@ -43,6 +43,16 @@ A home-based exercise programme delivered to first-year dental students over eig
 - [Home Training Improves Tactile Sensitivity Dental Students](../claims/home-training-improves-tactile-sensitivity-dental-students.md) [+W]
 - [Grip Strength Decreases After Dexterity Training](../claims/grip-strength-decreases-after-dexterity-training.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Therapist instruction** (instruct): [Provide guidance](../elements/provide-guidance.md). First-year dental students are introduced to the eight-week programme by occupational therapists and receive a booklet with pictures or videos to guide home practice.
+2. **Daily home practice** (practice): no wiki element named. Students perform daily, weekly and monthly psychomotor tasks with both hands to build dexterity, tactile sensitivity and strength.
+3. **Record and send** (submit): [Submission](../elements/submission.md). Students document their practice activities by video or photograph and send them via WhatsApp.
+4. **Biweekly check-in** (monitor): no wiki element named. Students receive a researcher check-in message every two weeks while adherence is monitored through their sent records.
+
+## Principles Applied
+- [Check-ins](../principles/check-ins.md)
+
 ## Related Designs
 - 
 

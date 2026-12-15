@@ -42,6 +42,12 @@ A modified director task measuring adaptation to addressees' world knowledge rat
 - [Audience Design Improves Ages 11 12 To 15 16](../claims/audience-design-improves-ages-11-12-to-15-16.md) [+M]
 - [Ef Does Not Explain Audience Design Development](../claims/ef-does-not-explain-audience-design-development.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See the addressee** (orients): no wiki element named. Views the pictured addressee (a child or an elderly woman) shown on each trial.
+2. **Record the message** (production): [Perspective-Taking](../elements/perspective-taking.md). Records a message about the target referent, assuming the addressee either does not know its name (unknown test condition) or does know it (known control condition).
+3. **Post-test survey** (assesses): [Assess performance](../elements/assess-performance.md). Completes a survey verifying condition-matching assumptions, yielding a knowledge attribution score.
+
 ## Related Designs
 - 
 

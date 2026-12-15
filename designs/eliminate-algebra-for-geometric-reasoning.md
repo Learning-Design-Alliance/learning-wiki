@@ -39,6 +39,12 @@ The article recommends structuring lab activities so that calculation is removed
 ### Claims
 - Centrally Pointing Vector Only Method [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calculation-free lab** (remove calculation): no wiki element named. Work with an apparatus and procedure arranged so that no numeric calculation is needed.
+2. **Discover procedures** (discover): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Discover the lab's procedural steps themselves.
+3. **Geometrical reasoning** (reason): no wiki element named. Focus exclusively on geometrical reasoning about centripetal acceleration as a centrally-pointing vector.
+
 ## Related Designs
 - 
 

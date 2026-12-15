@@ -39,6 +39,13 @@ PBPT is a training approach for high-volume, high-risk technical and non-technic
 ### Claims
 - [Antt Wound Dressing Metric 31 Steps Delphi Validated](../claims/antt-wound-dressing-metric-31-steps-delphi-validated.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantitative benchmark** (set criterion): no wiki element named. Trainees are given a quantitative performance benchmark to work towards, drawn from the metric's operationally defined steps and errors.
+2. **Practice** (rehearse): [Practice](../elements/practice.md). Trainees practice the acute surgical wound-dressing procedure, relying on the comprehensive quantitative characterisation of the skill.
+3. **Metric-based feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Trainees receive precise feedback proximate to performance that delineates deviation from optimal performance.
+4. **Benchmark demonstration** (verify mastery): [Assess performance](../elements/assess-performance.md). Performance is measured with the valid observational metric until the quantitative benchmark is unambiguously demonstrated.
+
 ## Related Designs
 
 - [Proficiency-based progression (PBP) training methodology](pbp-training-methodology.md)

@@ -40,6 +40,12 @@ The RIDE framework groups literature-derived characteristics of effective collab
 - [Ride Instruction Increases Deciding Together Encouraging Activities](../claims/ride-instruction-increases-deciding-together-encouraging-activities.md) [+M]
 - [Ride Communication Correlates With Discovery Activities](../claims/ride-communication-correlates-with-discovery-activities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **RIDE instruction** (instruct): [Provide guidance](../elements/provide-guidance.md). Teach the four RIDE communication rules before learners begin collaborating.
+2. **Prompted reminders** (remind): no wiki element named. Cue the RIDE rules as assignments open so learners keep applying them while working.
+3. **Collaborative discovery** (practice): [Collaborative Discussion](../elements/collaborative-discussion.md). Communicate according to the RIDE rules while carrying out discovery learning in physics.
+
 ## Related Designs
 - 
 

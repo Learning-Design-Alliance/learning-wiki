@@ -49,6 +49,13 @@ The programme's reusable course pattern runs scenarios "in a usual format (brief
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each stroke-team simulation round as a briefing–simulation–debriefing arc, with the briefing orienting trainees to roles and objectives, real-case enactment (including a trainee-played patient), and observer-checklist-fed debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (orient): [State objectives](../elements/state-objectives.md). Orients trainees to roles and objectives before each simulation round.
+2. **Simulation** (enact): [Simulation](../elements/simulation.md). Trainees enact real-case stroke scenarios across the full clinical workflow, with roles including a trainee-played patient, in at least two rounds per course.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Observer checklists from the auditorium feed a three-phase debriefing of the round.
+4. **Conclusion** (close): no wiki element named. Concludes the course after the briefing–simulation–debriefing rounds.
+
 ## Related Designs
 - 
 

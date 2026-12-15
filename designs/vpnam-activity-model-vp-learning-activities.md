@@ -42,6 +42,16 @@ The vpNAM is an activity model that combines the vpNDM with a specific education
 ### Claims
 - [Nursing Students Perceive Global Linear Vps Relevant Theory Practice](../claims/nursing-students-perceive-global-linear-vps-relevant-theory-practice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the patient** (orient): no wiki element named. The student is introduced to the virtual patient and the aims of the activity.
+2. **Collect data** (investigate): no wiki element named. The student collects relevant data to frame the patient's story and needs.
+3. **Receive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The student receives formative feedback formulated in advance by the case author.
+4. **Reflect on needs** (reflect): no wiki element named. The student uses the feedback to reflect and identify further learning needs.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

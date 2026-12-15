@@ -43,6 +43,14 @@ A curricular pattern in which weekly homework includes short reflection essays o
 - [Reflection Essays Broaden Physics Identity](../claims/reflection-essays-broaden-physics-identity.md) [+M]
 - [Reflection Essays No Decline Majors](../claims/reflection-essays-no-decline-majors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First-day APS News activity** (motivate): [In-Class Activities](../elements/in-class-activities.md). Start the term with an APS News activity that motivates the non-technical topics the weekly essays will take up.
+2. **Pre-essay engagement** (prepare): [Assigned Readings](../elements/assigned-readings.md). Work through pre-essay readings and guiding questions that anchor each week's prompt.
+3. **Weekly reflection essay** (reflect): [Reflection](../elements/reflection.md). Write a short homework essay responding to EDI-related issues of interest to professional physicists.
+4. **Pass/fail submission** (assess): no wiki element named. Submit the essay for pass/fail grading on engagement with the pre-essay content, counting toward the course grade.
+5. **Instructor feedback** (feedback): [Feedback](../elements/feedback.md). Receive instructor reading and comments on each weekly essay.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ Four DOE-funded traineeship programs support AS&E graduate students at universit
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Field start** (entry): no wiki element named. Begins university graduate study in the field with two years of capped funding eligibility.
+2. **Specialized training** (train): no wiki element named. Takes specialized training funded by USPAS scholarships during the university phase.
+3. **Lab transition** (transition): no wiki element named. Moves to national laboratory programs that host students after initial university training.
+4. **Thesis research** (research): [Research](../elements/research.md). Completes MS or PhD thesis research at the national laboratory.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,12 @@ The ACP-SCT program is a three-week, twelve-hour training program for hemodialys
 - [Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions](../claims/acp-sct-self-reported-communication-gains.md) [+W]
 - [Expert validation rated the ACP-SCT program content with an average Content Validity Index of 0.89](../claims/acp-sct-cvi-0-89-expert-validity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **ACP knowledge** (build knowledge): no wiki element named. Nurses gain professional knowledge of ACP legislation and advance directives.
+2. **Scenario role play** (practice): [Role-Playing](../elements/role-playing.md). Nurses practice ACP communication skills through scenario simulation and role play guided by the PREPARED model.
+3. **Debrief and journal** (reflect): [Debrief](../elements/debrief.md). Nurses debrief the simulated conversations and consolidate experience through weekly reflective journals.
+
 ## Related Designs
 - 
 

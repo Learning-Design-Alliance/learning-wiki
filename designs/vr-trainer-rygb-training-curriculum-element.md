@@ -47,6 +47,16 @@ A structured simulation curriculum the study developed for medical students: a 2
 - [Pair-trained students achieved higher BOSATS scores than solo-trained students after the second, fourth, and fifth MIS RYGB repetitions](../claims/pair-training-higher-bosats-scores.md) [+W]
 - [Within pairs, the second-performing participant outperformed their partner and solo-trained participants on some BOSATS comparisons](../claims/second-participant-bosats-advantage.md) [+W]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing the MIS RYGB curriculum as cognitive pre-learning (2-h e-learning on anatomy, illustrations and videos), then feedback-rich practice on a VR trainer under trained tutors, then performance assessment against a fixed proficiency standard (BOSATS ≥ 105/110)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anatomy e-learning** (teach): [Conceptual Overviews](../elements/conceptual-overviews.md). Delivers a 2-h e-learning session on MIS RYGB anatomy with illustrations and videos.
+2. **Basic MIS skill module** (drill): [Part-task practice](../elements/part-task-practice.md). Exercises basic MIS skills on the Simbionix LAP Mentor VR trainer.
+3. **Four-step RYGB module** (simulate): [Simulation](../elements/simulation.md). Has students run the four MIS RYGB steps on the VR trainer under trained tutors.
+4. **BOSATS assessment** (assess): [Assess performance](../elements/assess-performance.md). Scores performance with the BOSATS against the 105/110 proficiency bar.
+
 ## Related Designs
 
 - [16-hour combined CL and PT laparoscopic training curriculum with six cognitive and seven practical modules](16h-cl-pt-laparoscopic-curriculum-element.md)

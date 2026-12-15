@@ -41,6 +41,11 @@ An 11-day early clinical experience program, dispersed over a five-week period, 
 ### Claims
 - [Ece Phc Better Prepared First Clerkships](../claims/ece-phc-better-prepared-first-clerkships.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Puskesmas placement** (situate): no wiki element named. Fourth-year preclinical students go out in duos or trios to host health centers for eleven days dispersed over five weeks.
+2. **Supervised practice** (apply): [Practice](../elements/practice.md). Students provide health services, patient management, and health promotion in communities under GP supervision.
+
 ## Related Designs
 - 
 

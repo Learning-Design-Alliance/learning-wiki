@@ -38,6 +38,13 @@ The curriculum is a SCORM-compatible content package delivered through Moodle, c
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Course access** (deliver): [Learning Management Systems](../elements/learning-management-systems.md). Reach the SCORM package through Moodle from any internet-capable device.
+2. **Study the material** (present): no wiki element named. Move through topics from the human visual model to image formats in the text, images and animations.
+3. **Watch demonstrations** (demonstrate): [Demonstration](../elements/demonstration.md). Observe the demonstration programs for the image processing topics.
+4. **Evaluation system** (assess): [Assess performance](../elements/assess-performance.md). Go through the evaluation system of the package.
+
 ## Related Designs
 - 
 

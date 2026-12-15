@@ -41,6 +41,15 @@ During the last two weeks, student groups completed largely student-driven proje
 ### Claims
 - 
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): Student groups carry out largely student-driven open-ended quantum research projects (e.g., QKD kits, quantum sensing, VQE) under near-daily mentor guidance, culminating in publicly communicated scientific-style posters
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Student-driven project** (investigate): no wiki element named. Student groups complete largely student-driven quantum projects with mentor guidance and daily check-ins.
+2. **Experiment and troubleshoot** (practice): [Experimentation](../elements/experimentation.md). Design and run their experiments, building collaboration and troubleshooting skills as the project progresses.
+3. **Scientific poster** (communicate): [Creating Visual Representations](../elements/creating-visual-representations.md). Synthesize their results to be communicated clearly through a scientific-style poster.
+
 ## Related Designs
 - 
 

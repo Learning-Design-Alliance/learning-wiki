@@ -47,6 +47,15 @@ The program follows a two-phase, five-step structure for procedural skill traini
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences emergency procedural skill training for ICU fellows as cognitive pre-learning (readings, videos, SOPs), expert video demonstration, feedback-rich cadaver-lab practice with formative assessment, a summative supervision-level performance assessment, and subsequent performance on real patients, with periodic repetition to maintain the skill
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-training preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Fellows individually study literature, videos, and departmental SOPs before training.
+2. **Viewing demonstrations** (demonstrate): [Demonstration](../elements/demonstration.md). Learners view expert demonstrations of the emergency procedures.
+3. **Cadaver-lab practice** (practice): [Formative Assessment](../elements/formative-assessment.md). Small groups practice the emergency skills on cadavers with formative assessment during training.
+4. **Summative assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Fellows complete a post-training supervision-level assessment of each skill.
+5. **Performance on patients** (perform): [Whole-task performance](../elements/whole-task-performance.md). Fellows perform the procedures on real patients.
+6. **Maintenance repetition** (maintain): [Spaced Repetition](../elements/spaced-repetition.md). Skills are repeated periodically, about every six months, to sustain performance.
+
 ## Related Designs
 - 
 

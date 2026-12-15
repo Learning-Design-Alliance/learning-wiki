@@ -40,6 +40,13 @@ A multi-week intervention for high school students built around the Abbreviated 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill assessment** (measure): [Assess performance](../elements/assess-performance.md). Students complete the Abbreviated Time Management Index, which assesses six time-management facets.
+2. **Tailored feedback** (inform): [Provide Feedback](../elements/provide-feedback.md). Students receive feedback on three facets matched to their self-reported skill level.
+3. **Counselor discussion** (guide): no wiki element named. Students discuss their assessment and feedback results with a school counselor.
+4. **Weekly homework** (practice): [Practice](../elements/practice.md). Students complete identical weekly homework assignments across the multi-week intervention.
+
 ## Related Designs
 - 
 

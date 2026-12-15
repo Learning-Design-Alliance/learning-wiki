@@ -41,6 +41,16 @@ Error analysis-based learning is an instructional environment in which students 
 - [Error Analysis Proportional Reasoning Gain](../claims/error-analysis-proportional-reasoning-gain.md) [+M]
 - [Error Analysis Reduced Error Fear](../claims/error-analysis-reduced-error-fear.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Encounter erroneous example** (present): [Erroneous Examples](../elements/erroneous-examples.md). Work through an activity pairing an erroneous example with its correct solution.
+2. **Locate errors** (identify): [Erroneous Examples](../elements/erroneous-examples.md). Search the erroneous example to find the mistakes it contains.
+3. **Explain causes** (reason): [Erroneous Examples](../elements/erroneous-examples.md). Reason about why the located errors occurred.
+4. **Remedy errors** (correct): [Erroneous Examples](../elements/erroneous-examples.md). Address and fix the errors they have found and explained.
+
+## Principles Applied
+- [Error Analysis](../principles/error-analysis.md)
+
 ## Related Designs
 - 
 

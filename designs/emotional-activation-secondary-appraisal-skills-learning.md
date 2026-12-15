@@ -41,6 +41,13 @@ The article draws on neuroscientific and psychological research holding that emo
 - [Emotional Stimulus Video Comparable To Announced Assessment Bls](../claims/emotional-stimulus-video-comparable-to-announced-assessment-bls.md) [+M]
 - [Six Month Retention Comparable Between Groups](../claims/six-month-retention-comparable-between-groups.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Threatening scenario** (Stimulates emotion): no wiki element named. Confronts learners with a threatening, socially important scenario delivered through standardised media.
+2. **Secondary appraisal** (Focuses attention): [Attention](../elements/attention.md). Heightens emotional activation so learners appraise the threat and attend to learnable features.
+3. **Rehearsal and coping acquisition** (Builds skill): no wiki element named. Prompts rehearsal in working memory and motivates acquiring coping strategies such as BLS skills.
+4. **Retention check** (Assesses learning): no wiki element named. Measures acquisition and retention of practical CPR skills over time.
+
 ## Related Designs
 - 
 

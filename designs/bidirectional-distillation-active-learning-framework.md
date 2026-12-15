@@ -40,6 +40,16 @@ A machine training framework in which two small student models are trained on da
 - Machine Active Distillation Beats Passive [+M]
 - Passive Distillation Par With Conventional [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Train student models** (initial training): no wiki element named. Two small student models are first trained on the data.
+2. **Bidirectional distillation** (knowledge exchange): [Peer Discussion](../elements/peer-discussion.md). The two models exchange knowledge bidirectionally via distillation between their prediction scores, implementing discussion.
+3. **Evaluation** (assessment): no wiki element named. The trained models are evaluated against a passive teacher-to-student distillation framework on five text-classification datasets.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

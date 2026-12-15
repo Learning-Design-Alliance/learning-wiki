@@ -42,6 +42,14 @@ A two-hour teaching seminar at a Barcelona university hospital in which 131 phys
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the seminar as a simulation session in which a pre-session written case summary orients students to the delirium scenario, the case is enacted in real time by actors (or on video), and the open-question group discussion with teacher feedback serves as the interactive debrief that consolidates principles — adapted so students observe the enactment rather than perform it themselves
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebrief** (orients): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students receive a written case summary before the session to orient them to the delirium scenario.
+2. **Watch the enacted case** (demonstrates): [Demonstration](../elements/demonstration.md). Students observe a simulated delirium case performed live by actors or shown as a pre-recorded video.
+3. **Group discussion** (debriefs): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students discuss open questions about the case in groups as the interactive debrief.
+4. **Teacher feedback** (consolidates): [Provide Feedback](../elements/provide-feedback.md). The teacher gives feedback on the discussion through a powerpoint presentation.
+5. **Pre/post questionnaires** (assesses): no wiki element named. Students complete pre and post questionnaires on theoretical knowledge and subjective learning perception, corrected by blinded experts.
+
 ## Related Designs
 - 
 

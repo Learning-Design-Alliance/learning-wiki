@@ -39,6 +39,18 @@ The hospital's clinical champions pathway: 'The clinical champions programme pro
 ### Claims
 - [Fsa Champions Most Detailed Best Practice Responses](../claims/fsa-champions-most-detailed-best-practice-responses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Internal seminar** (Train): no wiki element named. Starts the staged pathway with a 3-h internal seminar on best-practice responding to family violence.
+2. **External CRAF3 training** (Deepen): no wiki element named. Builds risk assessment and management skills through 6.5 hours of external CRAF3 training.
+3. **Self-paced online module** (Orient): no wiki element named. From 2020, opens the staged pathway with a 1-h self-paced online module.
+4. **Live online seminar** (Train): no wiki element named. Continues the 2020 pathway with an 8-h live online seminar on responding to disclosures.
+5. **Clinical supervision** (Support): [Provide guidance](../elements/provide-guidance.md). Sustains trained champions through monthly clinical supervision as they respond to family violence.
+6. **Network meetings** (Connect): no wiki element named. Gathers the champions quarterly as a community of practice around safer family violence practice.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

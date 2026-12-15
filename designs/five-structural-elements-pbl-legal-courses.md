@@ -41,6 +41,17 @@ The review identifies five structural components of PBL courses in law, adapted 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning objectives** (orient): [Learning Objectives](../elements/learning-objectives.md). Start from clear objectives that combine professional demands with student characteristics.
+2. **Problem design** (drive inquiry): no wiki element named. Engage with problems that stem from real legal incidents.
+3. **Learning resources** (support): no wiki element named. Draw on resources such as digital databases and virtual simulations.
+4. **Teaching activities** (collaborate): no wiki element named. Work through group collaboration such as moot courts.
+5. **Assessment** (assess): no wiki element named. Have learning outcomes assessed at the end.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

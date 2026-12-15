@@ -41,6 +41,14 @@ The article supports a planned pedagogical intervention on medical professionali
 - [Professionalism Conference Higher Reflection Levels](../claims/professionalism-conference-higher-reflection-levels.md) [+M]
 - [Professionalism Conference First Day More Values Cited](../claims/professionalism-conference-first-day-more-values-cited.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Competence lecture** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a structured lecture presenting the CanMeds framework plus 21st-century general competences.
+2. **Reflective narrative** (reflect): [Individual Reflection](../elements/individual-reflection.md). Write a first-day reflective narrative on professional values and competences.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

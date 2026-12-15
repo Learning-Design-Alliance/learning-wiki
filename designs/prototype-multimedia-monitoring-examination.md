@@ -39,6 +39,12 @@ The article presents a prototype monitoring examination illustrated in Figure 3,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Secure login** (authenticate): no wiki element named. Logs in with unique credentials before starting the examination.
+2. **Multiple-choice questions** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answers typical multiple-choice questions presented in traditional and computer format together.
+3. **Feedback for learning** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives feedback on answers used for assessment for learning.
+
 ## Related Designs
 - 
 

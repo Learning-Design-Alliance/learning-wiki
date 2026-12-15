@@ -45,6 +45,12 @@ A four-week program embedded in regular soccer training in which coaches modifie
 - [Stressful Constraints Reduce Worry](../claims/stressful-constraints-reduce-worry.md) [+M]
 - [Stressful Constraints Reduce Concentration Disruption](../claims/stressful-constraints-reduce-concentration-disruption.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Regular soccer training** (Perform whole tasks): no wiki element named. Trains in authentic soccer tasks embedded in the team's regular sessions.
+2. **Constrained task play** (Raise mental demands): no wiki element named. Plays soccer tasks whose rules have been modified to add pressure and goal constraints.
+3. **Repeated pressured sessions** (Practice under stress): [Practice](../elements/practice.md). Repeats the constrained tasks across a four-week schedule of sessions.
+
 ## Related Designs
 - 
 

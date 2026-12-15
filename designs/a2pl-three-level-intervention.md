@@ -41,6 +41,16 @@ The A2PL intervention operates at three levels. At the Person level, learners re
 
 - [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](../claims/whole-person-initiatives-fragmented-siloes-fail.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Person level** (Envision aspirations): [Individual Reflection](../elements/individual-reflection.md). Learners reflect on their aspirations and long-term vision of societal achievement and professional growth.
+2. **Task level** (Co-create tasks): no wiki element named. Learners and GAI co-create complex thinking tasks within real world scenarios aligned with learners' aspirations.
+3. **Person x Task level** (Build framework): [Criteria Development](../elements/criteria-development.md). Learners construct a summative self-assessment framework aligning identified ability, skill, and strategy gaps with task-aligned personal aims.
+4. **New SDL cycle** (Adjust alignment): [Reflection](../elements/reflection.md). From the second round on, reflective practices adjust alignment and start a new SDL cycle.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

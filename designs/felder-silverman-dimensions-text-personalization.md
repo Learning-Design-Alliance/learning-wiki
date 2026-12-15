@@ -40,6 +40,13 @@ The study operationalizes learning preferences along the Felder-Silverman model,
 - [Gpt4 Aligned Texts Preferred Over Generic](../claims/gpt4-aligned-texts-preferred-over-generic.md) [+M]
 - [Profile Recognition At Chance Group Difference](../claims/profile-recognition-at-chance-group-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preference training session** (elicit preferences): [Decision-Making](../elements/decision-making.md). The student selects preferred paragraphs from pairs targeting the extremes of each Felder-Silverman dimension.
+2. **Profile generation** (build profile): no wiki element named. GPT-4 turns the training-session choices into a short profile description along the four dimensions.
+3. **Text alignment** (align texts): no wiki element named. The rewrite model aligns the educational science texts to the learner's profile.
+4. **Tailored reading** (personalized reading): no wiki element named. Students read science texts tailored to their individual learning-preference profile.
+
 ## Related Designs
 - 
 

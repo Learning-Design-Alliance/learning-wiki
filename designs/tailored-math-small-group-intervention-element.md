@@ -39,6 +39,13 @@ A 12-week small-group mathematics instruction intervention for the 20% lowest ac
 ### Claims
 - [Tailored Small Group Math Instruction Improves Low Achievers](../claims/tailored-small-group-math-instruction-improves-low-achievers.md) [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening** (diagnose): [Assess performance](../elements/assess-performance.md). Begins with an investigative screening test and conversation mapping each pupil's understanding, math holes and emotional perception of mathematics.
+2. **Adaptive path** (tailor): [Adaptive Learning](../elements/adaptive-learning.md). Follows an adaptive learning path set for each pupil rather than a fixed sequence.
+3. **Dialog-based small-group sessions** (teach): [Small-Group Instruction](../elements/small-group-instruction.md). Teaches in dialog-based 25–35 minute sessions four times per week using specially developed materials.
+4. **Filling math holes** (remediate): no wiki element named. Teachers work to fill individual math holes and improve vocabulary, motivation and desire for learning.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,15 @@ The structured inquiry model is a constructivist-based instructional model that 
 ### Claims
 - [Structured Inquiry Higher Geometry Concept Understanding](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formulate hypotheses** (frame inquiry): [Prediction](../elements/prediction.md). Students formulate hypotheses about the geometry concepts they will go on to test.
+2. **Perform experiments** (test hypotheses): [Experimentation](../elements/experimentation.md). Students perform experiments related to the geometry material to test their hypotheses.
+3. **Draw conclusions** (answer hypotheses): [Generative Processing](../elements/generative-processing.md). Students draw conclusions that answer their hypotheses, rediscovering the geometry concepts under teacher guidance.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

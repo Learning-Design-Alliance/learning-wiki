@@ -40,6 +40,12 @@ The BPP teaches that "Bullying is often a group process which can involve variou
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the roles** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners are introduced to the participant player roles of the adapted Bullying Circle.
+2. **Relate to own experience** (connect): [Reflection](../elements/reflection.md). Learners relate the roles to their own experiences, naming the types of players in school incidents without naming or blaming any peer.
+3. **Role-play incidents** (enact): [Role-Playing](../elements/role-playing.md). Learners role-play incidents from the fluid participant player positions.
+
 ## Related Designs
 - 
 

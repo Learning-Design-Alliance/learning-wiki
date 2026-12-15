@@ -43,6 +43,12 @@ A live LLM chat interface in which "Users can choose among multiple eco modes, e
 - [Eco Mode Selection Declines With Latency](../claims/eco-mode-selection-declines-with-latency.md) [+M]
 - [Eco Feedback Interface Supports Sustainability Learning](../claims/eco-feedback-interface-supports-sustainability-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose an eco mode** (decide): [Decision-Making](../elements/decision-making.md). Select among five eco modes that trade response latency for lower carbon emissions.
+2. **Watch live eco metrics** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). See real-time latency and GHG metrics update in the chat interface.
+3. **Interpret sustainability visualizations** (interpret): no wiki element named. Read cumulative carbon savings and the latency–emissions trade-off graph to grasp latency–carbon trade-offs.
+
 ## Related Designs
 - 
 

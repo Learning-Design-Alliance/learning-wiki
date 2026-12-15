@@ -45,6 +45,14 @@ A curriculum for primary care physicians in a rural, medically underserved regio
 - [Pcp Lus Comfort And Understanding Gain](../claims/pcp-lus-comfort-and-understanding-gain.md) [+M]
 - [Pcp Lus Usage Increase Ten Weeks](../claims/pcp-lus-usage-increase-ten-weeks.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course recorded lectures** (build foundations): no wiki element named. PCPs study lung POCUS through recorded lectures remotely before the in-person days.
+2. **Pre-course assessment** (measure baseline): [Assess performance](../elements/assess-performance.md). PCPs complete assessments before the course to establish their starting point.
+3. **Hands-on workshops** (develop skill): [Guided Practice](../elements/guided-practice.md). PCPs practice in small groups of up to five on a simulator and live patients, led by an intensive care physician.
+4. **Individual practice** (apply independently): [Practice](../elements/practice.md). PCPs practice on their own in the interval between the two workshops.
+5. **Post-workshop lectures** (consolidate learning): no wiki element named. PCPs attend lectures after the hands-on workshops.
+
 ## Related Designs
 - 
 

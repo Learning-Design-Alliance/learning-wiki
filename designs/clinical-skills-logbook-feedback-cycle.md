@@ -41,6 +41,17 @@ The clinical skills laboratory operates an experiential learning cycle in which 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete experience** (experience): [Practice](../elements/practice.md). Students perform clinical examination skills on standardized patients.
+2. **Structured feedback** (feedback): [Feedback](../elements/feedback.md). Tutors and peers give structured feedback that is recorded in a logbook.
+3. **Global ratings** (assessment): [Assess performance](../elements/assess-performance.md). Performances are evaluated with global ratings instead of numerical marks to foster mastery orientation.
+4. **Tutor debriefing** (reflection): [Debrief](../elements/debrief.md). Tutors debrief students after each logbook assessment.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

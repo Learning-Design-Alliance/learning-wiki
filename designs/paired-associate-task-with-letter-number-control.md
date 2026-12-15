@@ -41,6 +41,14 @@ The study's measurement package: a paired-associate test of semantically related
 - [Sleep Improves Declarative Memory Adolescents](../claims/sleep-improves-declarative-memory-adolescents.md) [+M]
 - [Working Memory Unaffected By Sleep Or Time Of Day](../claims/working-memory-unaffected-by-sleep-or-time-of-day.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline working-memory control** (control measure): no wiki element named. Administer the letter-number sequencing subtest before learning to control for circadian confounds.
+2. **Paired-associate presentation** (encode material): no wiki element named. Present semantically related and unrelated word pairs aloud three times for learning.
+3. **Retention interval** (consolidation window): no wiki element named. Hold a 12-hour interval between learning and testing at matched morning or evening times.
+4. **Cued recall test** (measure memory): [Assess performance](../elements/assess-performance.md). Test recall of the word pairs and score by number correct.
+5. **Post-test working-memory control** (control measure): no wiki element named. Readminister the letter-number task before testing to isolate the sleep effect from time-of-day effects.
+
 ## Related Designs
 - 
 

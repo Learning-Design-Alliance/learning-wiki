@@ -44,6 +44,12 @@ A suite of computational homework activities in which students in the Matter & I
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](../claims/computational-evaluation-majority-success-intro-mechanics.md) [+M]
 - [Traditional curriculum students significantly outperform Matter & Interactions students on the FCI post-test in introductory mechanics.](../claims/traditional-curriculum-higher-fci-posttest-than-mi.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **TA-guided first program** (scaffold): [Guided Practice](../elements/guided-practice.md). Build a first VPython program modeling a craft orbiting the Earth over one virtual year, with TA guidance in laboratory sessions.
+2. **Semester computational homework** (practice): [Practice](../elements/practice.md). Write several VPython programs focused on translating the physical model to code and updating the object's momentum and position.
+3. **Proctored central-force assignment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete a proctored modeling assignment on a novel central force problem.
+
 ## Related Designs
 
 - [VPython-based computational homework suite in introductory mechanics, deployed with randomized initial conditions via WebAssign](vpython-computational-homework-webassign-suite.md)

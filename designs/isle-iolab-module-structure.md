@@ -43,6 +43,14 @@ The modules, "of 4 to 10 hours", begin with an introduction to the iOLab instrum
 ### Claims
 - [Final Test Proficiency Isle Iolab Modules](../claims/final-test-proficiency-isle-iolab-modules.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instrument introduction** (familiarize): no wiki element named. Introduces learners to the iOLab instrument through basic measurement tasks.
+2. **ISLE activities** (inquire): no wiki element named. Progresses learners into ISLE-based activities combining the device with basic lab materials.
+3. **Experiment cycle** (investigate): [Experimentation](../elements/experimentation.md). Has learners work through the observational-testing-application experiment cycle each module.
+4. **Group review** (consolidate): no wiki element named. Solves review questions in groups to consolidate the concepts and skills acquired.
+5. **Deliberate practice** (refine): [Immediate Feedback](../elements/immediate-feedback.md). Builds growth mindset through deliberate practice with immediate feedback and explicit goals.
+
 ## Related Designs
 - 
 

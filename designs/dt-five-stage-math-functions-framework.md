@@ -45,6 +45,14 @@ The article uses design thinking as a creative problem-solving framework through
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): Multidisciplinary student teams run an iterative design cycle on real local/national problems: they investigate via bibliographic review, generate solutions by applying mathematical functions, build tangible prototypes, and test-and-revise them through feedback from teachers and domain experts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Empathize** (Investigate context): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Conduct a bibliographic review of a real local or national problem.
+2. **Define** (Frame problem): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Define the problem collaboratively as a multidisciplinary team.
+3. **Ideate** (Generate solutions): [Solution Development](../elements/solution-development.md). Generate candidate solutions by applying mathematical functions to the problem.
+4. **Prototype** (Build): [Concrete Modeling](../elements/concrete-modeling.md). Build tangible prototypes of the proposed solutions.
+5. **Test** (Refine iteratively): [Model Revision](../elements/model-revision.md). Refine the prototypes iteratively with feedback from teachers and domain experts.
+
 ## Related Designs
 - 
 

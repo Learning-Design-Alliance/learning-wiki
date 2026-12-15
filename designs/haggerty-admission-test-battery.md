@@ -40,6 +40,12 @@ The battery used for 1916 medical school applicants comprised an omnibus test "f
 - [Combined Omnibus Reading Predict Medical Marks](../claims/combined-omnibus-reading-predict-medical-marks.md) [+M]
 - [Tests Beat Academic Records Prognosis](../claims/tests-beat-academic-records-prognosis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Entrance screening** (filter): no wiki element named. Only applicants who already meet the Medical School's academic entrance requirements are examined.
+2. **Two-test sitting** (testing): [Assess performance](../elements/assess-performance.md). Applicants take the omnibus association test and the Thorndike reading scale together at one sitting.
+3. **Weighted scoring** (scoring): no wiki element named. Examiners score rate and quality, adding ten seconds to raw time for each omnibus error.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ A two-day laparoscopic suture training course built around the Romeo Gladiator R
 - [Dominant Hand Faster Ten Consecutive Knots](../claims/dominant-hand-faster-ten-consecutive-knots.md) [+M]
 - [Simulation Training Halves Knot Tying Time](../claims/simulation-training-halves-knot-tying-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory sessions** (instruct): no wiki element named. Teach ergonomics, energy use, and suturing before any hands-on work.
+2. **Pelvic trainer practice** (practice): [Simulation](../elements/simulation.md). Practice laparoscopic suturing and knot tying in a pelvic trainer simulator.
+3. **Supervised knot tying** (guide): [Guided Practice](../elements/guided-practice.md). Tie knots three residents to a workstation under a tutor, using the home base and thread horizon landmarks.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ In the Design & Develop phase, advisors "voted to select four solution concepts 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select solution concepts** (select): no wiki element named. Advisors vote to select four STEM pathway solution concepts.
+2. **Form interest subgroups** (organize): no wiki element named. Members self-select into subgroups based on their interest areas and expertise.
+3. **Develop concepts in subgroups** (develop): [Solution Development](../elements/solution-development.md). Subgroups follow the Design-to-Action Plan to generate ideas and identify existing community resources.
+4. **Test concepts** (test): no wiki element named. Members move to testing the not-yet-tested concepts throughout the year.
+
 ## Related Designs
 
 - [San Diego STEM Pathways Community Advisory Committee (CAC)](san-diego-stem-community-advisory-committee.md)

@@ -42,6 +42,16 @@ An AI teaching assistant built on the Shanghai Jiao Tong University online learn
 - [Deepseek Assistant Satisfaction Engagement Higher Interest Not](../claims/deepseek-assistant-satisfaction-engagement-higher-interest-not.md) [+M]
 - [Deepseek Assistant No Retention Advantage One Month](../claims/deepseek-assistant-no-retention-advantage-one-month.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Personalized study plan** (plan): no wiki element named. Follows a personalized study plan for foundational anesthesiology knowledge.
+2. **24/7 Q&A support** (support): [Provide guidance](../elements/provide-guidance.md). Asks questions anytime and gets answers that draw on course content rather than generic public knowledge.
+3. **Targeted practice** (practice): [Practice Testing](../elements/practice-testing.md). Answers targeted practice questions drawn from the course test bank.
+4. **Real-time performance report** (monitor): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Checks real-time performance reports while class-wide knowledge gaps are flagged to the teacher.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

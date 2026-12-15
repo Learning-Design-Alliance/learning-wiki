@@ -49,6 +49,13 @@ The article combines a sequential escape-room structure, in which mandatory phys
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): The design's core sequence is a time-boxed, team-based escape room in which a narrative-framed chain of mandatory physics puzzles must be solved in order, with knowledge-transfer documents supporting the content puzzles and assessment of physics learning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mandatory physics puzzle chain** (Solve in order): no wiki element named. Works through the escape room's narrative-framed physics puzzles, each of which must be solved before the next.
+2. **Knowledge-transfer support** (Build background): no wiki element named. Reads the knowledge-transfer documents provided per physics puzzle to answer the questionnaire questions.
+3. **Optional Eurogame puzzle choice** (Choose challenges): [Decision-Making](../elements/decision-making.md). Gauges and selects optional Eurogame puzzles in any sequence, adjusting their own challenge level.
+4. **Victory point scoring** (Score performance): [Assess performance](../elements/assess-performance.md). Earns victory points for puzzles, with group scores compared on a semester-long list and physics puzzle points as a fallback.
+
 ## Related Designs
 - 
 

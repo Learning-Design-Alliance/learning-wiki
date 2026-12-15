@@ -45,6 +45,15 @@ sources:
 - [P4C Increased Reflective Skepticism](../claims/p4c-increased-reflective-skepticism.md) [+M]
 - [P4C Increased Self Efficacy](../claims/p4c-increased-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story reading** (stimulus): [Assigned Readings](../elements/assigned-readings.md). Read philosophical storybooks that serve as the stimulus for each session.
+2. **Question asking** (inquire): [Question Formulation](../elements/question-formulation.md). Ask questions about the stories they have read.
+3. **Community-of-inquiry dialogue** (reason): no wiki element named. Give meanings to abstract concepts by reasoning together in classes managed through the community of inquiry.
+
+## Principles Applied
+- [Community of Inquiry](../principles/community-of-inquiry.md)
+
 ## Related Designs
 - 
 

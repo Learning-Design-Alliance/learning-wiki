@@ -39,6 +39,12 @@ The guide describes an interactive multimedia computer program, provided as the 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Condition code entry** (setup): no wiki element named. Opens the protocol on a code entry screen that sets one of the four animation treatment conditions.
+2. **Narrated protocol** (presents): [Multimedia Learning](../elements/multimedia-learning.md). The participant learns from the narrated multimedia protocol under their assigned animation condition.
+3. **Response capture** (assesses): no wiki element named. The program records every response the participant gives as the experiment runs.
+
 ## Related Designs
 
 - [Design characteristics of the effective eCME multimedia program](ecme-multimedia-design-characteristics.md)

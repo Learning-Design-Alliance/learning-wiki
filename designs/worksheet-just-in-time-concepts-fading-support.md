@@ -42,6 +42,15 @@ This instructional pattern sequences learning as worksheets, each describing a s
 ## Patterns Used
 - [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): organizing the Alice programming sequence as simple-to-complex whole-problem worksheets with just-in-time concept introduction and teacher support that fades to an unaided challenge task
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Worksheet problem** (Engage): [Problem Scenario](../elements/problem-scenario.md). Tackle a worksheet describing a simulated problem to solve in Alice.
+2. **Just-in-time concepts** (Introduce): [Just-in-Time Information](../elements/just-in-time-information.md). Meet each concept only at the moment it is necessary to resolve the problem.
+3. **Tutored resolution** (Coach): [Provide Feedback](../elements/provide-feedback.md). Work through the worksheet with individualized cognitive and corrective feedback from the same teacher.
+4. **Fading-support problems** (Fade support): [Fading](../elements/fading.md). Solve new problems reusing the previous concepts while relying on less support by the teacher.
+5. **Unaided challenge** (Consolidate): [Practice](../elements/practice.md). Complete the culminating challenge task without any help.
+6. **Branch by autonomy** (Differentiate): no wiki element named. Explore other approaches once demonstrating autonomy, while others continue with heavy teacher support until prepared.
+
 ## Related Designs
 - 
 

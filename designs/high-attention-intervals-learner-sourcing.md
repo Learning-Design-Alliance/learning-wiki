@@ -39,6 +39,12 @@ High attention intervals are a learner-sourcing mechanism that aggregates commen
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Signposted viewing** (signpost attention): [Attention](../elements/attention.md). Watches the video in AVW-Space while visualisations such as heat maps mark the stretches past learners commented on.
+2. **Prompted at high-attention points** (nudge): [Prompts](../elements/prompts.md). Receives interactive, personalised prompts triggered when playback reaches an interval aggregated from past learners' comments.
+3. **Notice and comment** (elicit comments): no wiki element named. Notices important segments in the video and makes comments at the high-attention points.
+
 ## Related Designs
 - 
 

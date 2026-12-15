@@ -39,6 +39,16 @@ The article proposes a logic model structuring how technology may reduce anxiety
 ### Claims
 - [Aivaluate Lower Anxiety Than Face To Face Viva](../claims/aivaluate-lower-anxiety-than-face-to-face-viva.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mediated assessment environment** (situate): [Create a Low-Stress Environment](../elements/create-a-low-stress-environment.md). Places the viva in a technology-mediated setting that cuts direct exposure to examiners.
+2. **Pacing and safety** (empower): no wiki element named. Lets the learner pace, pause or reflect before responding, lowering perceived social threat.
+3. **Anxiety drops** (free cognition): no wiki element named. State anxiety falls so extraneous load shrinks and cognitive capacity becomes available.
+4. **Viva demonstration** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). The learner completes the oral assessment, demonstrating competence with anxiety no longer in the way.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+
 ## Related Designs
 - 
 

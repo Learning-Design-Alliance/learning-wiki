@@ -43,6 +43,16 @@ The article frames game jams as constructivist learning environments that emulat
 ## Patterns Used
 - [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): structuring the game jam as a short, time-bounded event in which adolescent teams form around a game-making challenge, receive brief skill-leveling support, intensively co-build a playable game under flat hierarchy, and demo it, so the sequence runs the sprint's phases to develop 4C skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team formation** (form teams): no wiki element named. Adolescent teams form around a game-making challenge.
+2. **Skill-leveling support** (level skills): no wiki element named. Teams receive brief skill-leveling support before building independently.
+3. **Intensive co-build** (co-build): [Collaborative Learning](../elements/collaborative-learning.md). Teams intensively co-build a playable game under flat hierarchy.
+4. **Demo** (demo): no wiki element named. Teams demo the playable game they co-built.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Game jam resource kit: non-digital and digital materials, software, venue and devices for 4C-focused jams](game-jam-resource-kit.md)

@@ -42,6 +42,13 @@ The study is grounded in an RTI approach in which schools provide "universal scr
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): structures secondary reading remediation as universal screening, Tier 1 research-based core instruction, ongoing progress monitoring, and escalating tiers of increasingly intensive intervention for middle school non-responders
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Universal screening** (screen): [Assess performance](../elements/assess-performance.md). Screen all students to identify those with persistent reading problems.
+2. **Tier 1 core instruction** (instruct): no wiki element named. Students receive research-based classroom instruction targeting word reading fluency, decoding, and reading comprehension.
+3. **Progress monitoring** (monitor): [Formative Assessment](../elements/formative-assessment.md). Ongoing progress monitoring and curriculum-based measurements track each student's response to instruction.
+4. **Escalating intervention tiers** (intensify): no wiki element named. Non-responders are moved into increasingly intensive secondary and tertiary levels of support.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ An intelligent tutoring system for fractions served as the core learning environ
 - [The combined condition had higher learning gains than individual-only and collaborative-only conditions, but only among 4th grade students](../claims/combined-condition-higher-gains-grade-four-restricted.md) [+W]
 - [Students who collaborated (in collaborative and combined conditions) reported higher situational interest in the fractions activity](../claims/collaborating-students-higher-situational-interest.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **ITS fraction practice** (practice): no wiki element named. Solve fraction problems in the intelligent tutoring system serving as the core learning environment.
+2. **Hint and error loop** (feedback): no wiki element named. Request hints from the tutor while it logs students' errors over time.
+3. **Peer collaboration** (collaboration): [Collaborative Learning](../elements/collaborative-learning.md). Work on the same fractions content with peers in the collaborative and combined conditions.
+
 ## Related Designs
 
 - [A co-orchestration technology ecosystem combining intelligent tutoring systems, peer tutoring, and a teacher-facing orchestration tool.](element-dynamic-pairing-co-orchestration-ecosystem.md)

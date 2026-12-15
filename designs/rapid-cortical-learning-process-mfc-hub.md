@@ -48,6 +48,11 @@ The article proposes that within the limited time period of real classroom teach
 - [The two teaching phases mutually facilitate each other, and MFC knowledge construction correlates with understanding-level outcomes and with individually distinct construction](../claims/mutual-facilitation-and-outcome-correlations.md) [+W]
 - [MFC under blended teaching decodes to the original global knowledge structure but with larger individual variance than TPJ under lecturing alone](../claims/mfc-decoding-individual-variance.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior recalling** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Students recall with low structure, beginning knowledge construction in MFC with global attributes prioritized.
+2. **Teacher lecturing** (shift processing): [Direct instruction](../elements/direct-instruction.md). High-structured teacher lecturing facilitates a shift to local-attribute processing.
+
 ## Related Designs
 - 
 

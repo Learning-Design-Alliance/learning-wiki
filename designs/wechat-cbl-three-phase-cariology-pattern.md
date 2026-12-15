@@ -44,6 +44,14 @@ A three-phase instructional pattern for cariology that delivers faculty-prepared
 - [Students Endorse Wechat Cbl Cariology Survey](../claims/students-endorse-wechat-cbl-cariology-survey.md) [+M]
 - [Cpses Dimension Improvements Wechat Cbl](../claims/cpses-dimension-improvements-wechat-cbl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass social media activity** (Deliver cases): [Case-Based Learning](../elements/case-based-learning.md). Receive faculty-prepared clinical caries cases, pictures, short videos, slides, and thinking questions posted on WeChat before class.
+2. **In-class discussion** (Discuss cases): [Class Discussion](../elements/class-discussion.md). Discuss the preclass cases and problems together in class.
+3. **In-class practice** (Apply skills): [Practice](../elements/practice.md). Practice dental cavity preparation while an assistant teacher records the work and typical errors.
+4. **After-class sharing and peer evaluation** (Share and evaluate): [Peer Review](../elements/peer-review.md). View the recorded practice and typical errors shared on the platform and evaluate peers' work.
+5. **After-class platform Q&A** (Answer questions): no wiki element named. Ask and answer questions on the platform after class.
+
 ## Related Designs
 - Cpses 3D Cavity Evaluation System
 

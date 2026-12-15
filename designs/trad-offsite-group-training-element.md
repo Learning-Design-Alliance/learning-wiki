@@ -39,6 +39,12 @@ The control arm is the traditional in-service training approach common in Nigeri
 ### Claims
 - [Ldhf Vs Trad Cluster Rct Protocol](../claims/ldhf-vs-trad-cluster-rct-protocol.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Offsite travel** (relocate): no wiki element named. Travels away from the workplace to a hotel for the 8-day course, leaving clinical practice.
+2. **Lectures** (present content): [Lectures](../elements/lectures.md). Attends 8 days of lectures covering the BEmONC clinical topics.
+3. **Simulator practice** (build skill): [Simulation](../elements/simulation.md). Practices day-of-birth skills on MamaNatalie/NeoNatalie manikin simulators using clinical observation checklists.
+
 ## Related Designs
 - 
 

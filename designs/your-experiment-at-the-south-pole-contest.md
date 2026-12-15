@@ -39,6 +39,14 @@ A contest for primary and high school students (aged 10-14), open to science and
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curiosity hook** (spark curiosity): [Gain attention](../elements/gain-attention.md). A researcher visit or South Pole trip hooks students before the contest begins.
+2. **Experiment design** (design): [Experimentation](../elements/experimentation.md). Students design their own experiment answering the contest question.
+3. **Jury selection** (judge): [Summative Assessment](../elements/summative-assessment.md). An international jury judges the proposed experiments and selects three to be carried out.
+4. **Report writing** (write up): no wiki element named. Students learn scientific report writing using a template based on researchers' reports.
+5. **Science fair** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students present their experiment results at a science fair.
+
 ## Related Designs
 - 
 

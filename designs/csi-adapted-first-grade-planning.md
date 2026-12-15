@@ -41,6 +41,15 @@ The intervention was based on Cognitive Self-Regulation Instruction, "a strategy
 - [Planning Strategy Instruction First Grade Holistic Gains](../claims/planning-strategy-instruction-first-grade-holistic-gains.md) [+M]
 - [Planning Instruction Gains Sustained Follow Up](../claims/planning-instruction-gains-sustained-follow-up.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Direct strategy teaching** (explains): [Direct instruction](../elements/direct-instruction.md). Explicitly teaches the incremental planning–transcription strategy for narrative writing.
+2. **Modelling with think-alouds** (demonstrates): [Modeling](../elements/modeling.md). Models the writing strategy aloud, supported by the puppet Pensarín and a mountain picture instead of acronym mnemonics.
+3. **Individual practice** (practises): no wiki element named. First-graders practise self-regulated narrative writing on their own across the twice-weekly sessions.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

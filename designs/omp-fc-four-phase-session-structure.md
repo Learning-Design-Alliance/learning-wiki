@@ -44,6 +44,17 @@ A lesson-level pattern combining the One-Minute Preceptor and Flipped Classroom 
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): structuring the session as a feedback loop in which pre-class targeted questions surface residents' knowledge gaps, the instructor tailors the in-class flipped case discussion to those gaps, and post-class individualized feedback closes the loop
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class gap identification** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Residents answer concise targeted questions before class so the instructor can identify their knowledge gaps.
+2. **Pre-class case preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Residents work through real cases, lecture notes and video resources before the live session.
+3. **Opening overview** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Instructors open the session with a brief overview of the teaching topic, objectives, and course structure.
+4. **In-class FC interactive discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). Instructors guide interactive discussion around real cases and atypical presentations to foster clinical reasoning.
+5. **Post-class personalized feedback** (evaluate): [Provide Feedback](../elements/provide-feedback.md). Residents are evaluated after class and receive individualized feedback on their performance.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

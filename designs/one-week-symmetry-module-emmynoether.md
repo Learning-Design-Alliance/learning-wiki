@@ -42,6 +42,14 @@ The module is a proposed curriculum insertion of a week's length that introduces
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduce symmetry** (Orients): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the central idea of symmetry as invariance under transformations before deeper material.
+2. **Space and time symmetries** (Builds foundations): no wiki element named. Establishes the basic symmetries of space and time as foundational knowledge before advanced material.
+3. **Noether and conservation** (Connects): no wiki element named. Links Noether's theorem to the conservation laws that result from symmetry principles.
+4. **Gauge and relativity** (Extends): no wiki element named. Carries the symmetry idea forward to more advanced topics of gauge symmetry and relativity.
+5. **Website exploration** (Deepens): no wiki element named. Lets learners pursue expanded, continually updated materials beyond the brief module at their own pace.
+
 ## Related Designs
 - 
 

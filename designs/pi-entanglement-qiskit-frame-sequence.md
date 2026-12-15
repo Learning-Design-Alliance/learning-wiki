@@ -40,6 +40,17 @@ The article provides a toy-sized example PI sequence of 30 frames (Figs. 1-30) d
 ### Claims
 - 
 
+## Patterns Used
+- [Programmed Instruction](../patterns/programmed-instruction.md): structuring the Qiskit entanglement-coding lesson as a 30-frame sequence with active responses per frame and annexed solutions for immediate confirmation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discriminate entangling gates** (discriminate): [Practice](../elements/practice.md). Learners discriminate gate families that allow entanglement from non-entangling ones.
+2. **Identify entangleable systems** (identify): [Practice](../elements/practice.md). Learners identify which systems can be entangled.
+3. **Translate diagrams and code** (translate): [Practice](../elements/practice.md). Learners translate between circuit diagrams and Qiskit code.
+4. **Write circuits to requirements** (construct): [Practice](../elements/practice.md). Learners write circuits meeting given requirements.
+5. **Check annex solutions** (verify): no wiki element named. Learners check their frame responses against the provided solutions.
+
 ## Related Designs
 - Pi Four Component Frame Pattern
 

@@ -43,6 +43,15 @@ A five-module e-learning curriculum for teaching basic evidence-based medicine t
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): its five modules run the ask–acquire–appraise–apply cycle on real clinical questions — formulating answerable questions, searching for evidence, appraising systematic reviews, and applying findings to practice — with facilitator-checked assignments, to build basic EBM skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask** (question): [Question Formulation](../elements/question-formulation.md). Formulate answerable clinical questions from real practice.
+2. **Acquire** (search): [Inquiry and Research](../elements/inquiry-and-research.md). Search for evidence to answer the clinical question.
+3. **Appraise** (appraise): [Resource Evaluation](../elements/resource-evaluation.md). Critically appraise systematic reviews for validity.
+4. **Apply** (contextualize): [Application of Knowledge](../elements/application-of-knowledge.md). Judge the applicability of the appraised evidence to their own patients.
+5. **Implement** (implement): [Application](../elements/application.md). Carry the evidence into implementation in clinical practice.
+6. **Facilitator check** (feedback): no wiki element named. Discuss each module's practical assignment with a facilitator before moving to the next module.
+
 ## Related Designs
 - 
 

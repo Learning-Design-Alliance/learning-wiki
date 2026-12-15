@@ -40,6 +40,15 @@ The article's explanatory account holds that brief curriculum components (script
 - [Redi Increases Teacher Talk Quality](../claims/redi-increases-teacher-talk-quality.md) [+M]
 - [Redi Improves Positive Emotional Climate](../claims/redi-improves-positive-emotional-climate.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scripted curriculum components** (Concrete model): no wiki element named. Teachers enact brief scripted lessons that serve as the first step and scaffold for trying out new teaching strategies.
+2. **Individual mentoring** (Deepen understanding): [Provide guidance](../elements/provide-guidance.md). Mentors deepen teachers' understanding of the strategies so they can use the formats flexibly.
+3. **Generalize across the day** (Extend strategies): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Teachers extend the strategies beyond the scripted lessons into everyday teaching across the day.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

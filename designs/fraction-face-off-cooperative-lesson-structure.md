@@ -39,6 +39,14 @@ Each lesson follows a sequence in which tutors introduce "concepts, skills, prob
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutor introduction** (introduce): [Direct instruction](../elements/direct-instruction.md). The tutor introduces the lesson's concepts, skills, problem-solving strategies, and procedures.
+2. **Cooperative group work** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Students work in groups, sharing solutions and helping others, within the sports-themed lesson.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - [Theme-of-the-week character lesson structure with story introduction and varied activities](theme-of-the-week-story-activity-lesson-structure.md)

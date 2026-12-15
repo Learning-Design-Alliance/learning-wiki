@@ -40,6 +40,11 @@ A recurring journal section that helps South African family-medicine registrars 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attempt the questions** (practice): [Practice Testing](../elements/practice-testing.md). Work through the exam-format questions (MCQ, SAQ, critical reading, OSCE) on their own or with peers and supervisors before looking at any answers.
+2. **Consult model answers** (exemplify): [Worked Examples](../elements/worked-examples.md). Find the model answers online and study the worked examples provided for every written and clinical question format.
+
 ## Related Designs
 - 
 

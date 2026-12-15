@@ -39,6 +39,11 @@ Each curriculum simulation has two tabs toggling between views: "The Simulation 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation view** (explore): [Simulation](../elements/simulation.md). Explores freely using introductory text and interactive controls.
+2. **Step-by-step Exploration view** (scaffold): [Provide guidance](../elements/provide-guidance.md). Steps through detailed text explanations with animated highlighting for stepwise scaffolding.
+
 ## Related Designs
 - 
 

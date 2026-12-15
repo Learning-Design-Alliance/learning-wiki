@@ -44,6 +44,15 @@ A standardised intensive simulation-rich training pattern in which novice surgic
 - [Ent Boot Camp Self Assessed Competence Gains](../claims/ent-boot-camp-self-assessed-competence-gains.md) [+M]
 - [Ent Boot Camp Perceived Knowledge Skills Confidence](../claims/ent-boot-camp-perceived-knowledge-skills-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading** (Prepare): [Assigned Readings](../elements/assigned-readings.md). Read provided literature on the covered emergency scenarios before attending.
+2. **Interactive didactic teaching** (Instruct): no wiki element named. Receive interactive teaching on the three life-threatening scenarios from senior ENT experts.
+3. **Skills stations with simulation** (Practice): [Simulation](../elements/simulation.md). Practise protocol-based management of the named emergencies at practical skills stations.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

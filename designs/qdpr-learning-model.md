@@ -48,6 +48,16 @@ QDPR is a four-step pronunciation instruction model: Quiz (diagnosing difficulti
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): running its four steps as an explicit-teaching sequence for target phonemes — quiz to elicit difficulties, demonstration to explain and model production in the L1, small-group guided practice, and revision/remediation until learners succeed
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quiz** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Diagnoses learners' pronunciation difficulties using flashcards of the target phonemes.
+2. **Demonstration** (model): [Demonstration](../elements/demonstration.md). Explains phoneme production in the students' L1 (Bahasa Indonesia) while demonstrating it.
+3. **Practice** (apply): [Guided Practice](../elements/guided-practice.md). Analyzes sound-spelling in small groups and practices the target phonemes orally.
+4. **Revision** (remediate): no wiki element named. Remediates remaining difficulties individually, in groups, or with the whole class.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

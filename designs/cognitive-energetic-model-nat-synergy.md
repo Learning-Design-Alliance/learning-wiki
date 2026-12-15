@@ -41,6 +41,15 @@ The article grounds NAT in the cognitive-energetic model, which "posits that ADH
 - [Nat Working Memory Main Effects Only](../claims/nat-working-memory-main-effects-only.md) [~M]
 - [Nat Chinese Handwriting Construction Accuracy Gains](../claims/nat-chinese-handwriting-construction-accuracy-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive training** (Efficiency training): no wiki element named. Trains core cognitive efficiency through NCT as the base that alone is insufficient for far-transfer.
+2. **Structured handwriting tasks** (Scaffolded practice): [Whole-task performance](../elements/whole-task-performance.md). Deploys trained efficiency in progressively structured, ecologically valid handwriting tasks that challenge and regulate the child's arousal, activation, and effort pools.
+3. **Teacher feedback** (Motivational feedback): [Provide Feedback](../elements/provide-feedback.md). Modulates the effort pool via reward sensitivity through phased teacher positive feedback.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

@@ -46,6 +46,13 @@ The concept attainment model is described as "a model of achievement of learning
 ## Patterns Used
 - [Concept Attainment](../patterns/concept-attainment.md): The design's treatment sequence runs the concept-attainment phases in an 8th-grade physics setting: students are given specific examples with direct involvement, generate and test hypotheses about defining attributes under supportive teacher guidance and argumentation, thereby identifying and defining the concept by contrasting its essential attributes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Focus on specific examples** (present examples): no wiki element named. Delivers samples of the concept to students with direct involvement.
+2. **Generate hypotheses** (hypothesize): [Hypothesis Testing](../elements/hypothesis-testing.md). Students propose hypotheses about the concept's defining attributes with teacher support.
+3. **Test hypotheses through argumentation** (test arguments): [Argument Construction](../elements/argument-construction.md). Students provide arguments in testing their hypotheses under teacher direction.
+4. **Attain the concept** (define concept): no wiki element named. Students identify and define the concept by contrasting its essential attributes.
+
 ## Related Designs
 - 
 

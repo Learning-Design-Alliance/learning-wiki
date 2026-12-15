@@ -41,6 +41,13 @@ The Uganda Ministry of Health trained community health extension workers to inse
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom-based learning** (build knowledge): no wiki element named. Spend 4 days in classroom-based learning on Implanon NXT insertion, counseling, and recording, taught by national-level trainers using the Ministry-developed manual.
+2. **Facility-based practicum** (supervised practice): [Practice](../elements/practice.md). Spend 4 days in a facility-based practicum applying implant insertion and referral skills with real clients.
+3. **Accreditation** (certify competence): no wiki element named. CHEWs who complete the training successfully are accredited for implant insertion service.
+4. **Deployment** (enter service): no wiki element named. CHEWs are deployed at their supervising health facility and later work independently.
+
 ## Related Designs
 - 
 

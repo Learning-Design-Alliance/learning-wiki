@@ -43,6 +43,14 @@ A structured teaching framework that deconstructs tooth extraction into nine seq
 - [Microskill Stepwise Progression Improves Tooth Extraction Competence](../claims/microskill-stepwise-progression-improves-tooth-extraction-competence.md) [+M]
 - [Microskill Stepwise Progression Reduces Score Variability](../claims/microskill-stepwise-progression-reduces-score-variability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stage entry** (orient): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Enters the nine-stage sequence at the current stage of increasing procedural complexity.
+2. **Targeted observation** (observe): no wiki element named. Completes five targeted observations of the current stage's skill before performing it.
+3. **Supervised performance** (practice): [Guided Practice](../elements/guided-practice.md). Performs the stage's skill hands-on under instructor supervision, repeating toward five successes.
+4. **Pass/Fail rating** (assess): [Assess performance](../elements/assess-performance.md). Has each clinical attempt observed and recorded as Pass or Fail against predefined criteria.
+5. **Stage gate** (gate): [Mastery Progression](../elements/mastery-progression.md). Advances to the next stage only once the threshold is met, with failed attempts not counting.
+
 ## Related Designs
 - 
 

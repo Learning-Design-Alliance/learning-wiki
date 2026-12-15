@@ -41,6 +41,10 @@ The treatment material was a caption-free video of a lecture from an introductor
 - [Lecture Viewing Single Word Meaning Recall Gains](../claims/lecture-viewing-single-word-meaning-recall-gains.md) [+M]
 - [Lecture Viewing Collocation Form Recognition Gains](../claims/lecture-viewing-collocation-form-recognition-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture viewing** (deliver content): [Lectures](../elements/lectures.md). Watch the unmodified, caption-free 50-minute video of an MIT algorithms lecture as the treatment material.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,14 @@ IWCL is described as "a comprehensive, practice-oriented educational approach de
 - [Iwcl Cbl Higher Anatomical Proficiency](../claims/iwcl-cbl-higher-anatomical-proficiency.md) [+M]
 - [Iwcl Cbl Higher Teaching Satisfaction](../claims/iwcl-cbl-higher-teaching-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient selection** (Prepares): no wiki element named. Supervising physicians screen suitable surgical patients and commit to guiding the student through the whole care process.
+2. **Case-based learning** (Grounds): [Case-Based Learning](../elements/case-based-learning.md). Students work through case-based learning as part of the otolaryngology clerkship.
+3. **Outpatient consultation** (Introduces): no wiki element named. Students begin following their selected patient at the outpatient consultation stage.
+4. **Inpatient to surgical follow-through** (Connects): no wiki element named. Students track the same patient through inpatient management to the surgical stage, linking each stage of care.
+5. **Reflective integration** (Consolidates): [Integration](../elements/integration.md). Students reflect on the full care trajectory to move from fragmented observation to holistic competence.
+
 ## Related Designs
 - 
 

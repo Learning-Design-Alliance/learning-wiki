@@ -49,6 +49,14 @@ NAT is a school-deliverable multicomponent intervention for children with ADHD t
 - Nat On Task Behavior Improvement [+M]
 - [Nat Chinese Handwriting Construction Accuracy Gains](../claims/nat-chinese-handwriting-construction-accuracy-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (Prepare attention): no wiki element named. Open each 45-minute session with a short warm-up that readies the child for training.
+2. **Neurocognitive training** (Train executive function): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Run 25-30 minutes of NCT on the Focus Pocus platform with EEG monitoring while teachers deliver standardized positive feedback.
+3. **Break** (Restore attention): no wiki element named. Insert a short break between the NCT block and the academic task.
+4. **Handwriting module** (Practice component skill): no wiki element named. Practice scaffolded, curriculum-aligned Chinese character handwriting for a few minutes.
+5. **Phase progression** (Advance on mastery): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Move the child through three progressive phases over the 10 weeks once mastery criteria are met.
+
 ## Related Designs
 - 
 

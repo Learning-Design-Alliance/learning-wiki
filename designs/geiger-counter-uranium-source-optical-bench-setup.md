@@ -41,6 +41,12 @@ The path uses a commercial Geiger counter usually used for dosimetry that can de
 
 - [Measuring background and very weak radioactive sources over extended periods creates the need for many measurements and uncertainty evaluation, prompting students to recall their statistics knowledge](../claims/weak-source-measurements-motivate-statistics.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Setup and alignment** (prepare): no wiki element named. Align the Geiger counter and uranium sources using supports on an optical bench.
+2. **Extended measurement** (collect): [Experimentation](../elements/experimentation.md). Measure background and very weak radioactive sources over extended periods, recording counts.
+3. **Data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Download count data into a computer and evaluate uncertainty, recalling statistics knowledge.
+
 ## Related Designs
 - 
 

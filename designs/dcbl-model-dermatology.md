@@ -43,6 +43,13 @@ The DCBL model embeds the temporal dimension of disease progression into case-ba
 - [Dcbl Student Perceptions Positive](../claims/dcbl-student-perceptions-positive.md) [+M]
 - [Dcbl Teacher Acceptance Expectations](../claims/dcbl-teacher-acceptance-expectations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dynamic case encounter** (engage): [Case-Based Learning](../elements/case-based-learning.md). Work through dermatology cases organized around the temporal progression of disease.
+2. **Dynamic observation** (analyze): [Data Analysis](../elements/data-analysis.md). Use lesion images and disease records to observe and analyze the patient's changing condition.
+3. **Real-time refinement** (revise): no wiki element named. Refine diagnoses and treatment plans in real time as the clinical database is updated.
+4. **Co-construction** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Co-construct understanding with others through interaction in authentic context-rich experiences.
+
 ## Related Designs
 - 
 

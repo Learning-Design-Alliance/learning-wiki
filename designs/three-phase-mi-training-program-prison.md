@@ -45,6 +45,13 @@ A 25-hour training program delivered at Topas Prison in three consecutive phases
 ## Patterns Used
 - [Stress Inoculation Training](../patterns/stress-inoculation-training.md): structuring the 25-hour MI program as three consecutive phases that mirror the pattern's arc: Phase 1 builds a shared conceptual model (MI theory, intrinsic motivation, ambivalence), Phase 2 trains and rehearses specific MI techniques through simulation of complex cases, and Phase 3 has learners apply the skills in real prison work with constructive feedback and self-assessment, with an evaluation checkpoint after each phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory basics** (ground): [Conceptual Overviews](../elements/conceptual-overviews.md). Covers the theoretical basics of MI, intrinsic motivation and resolving ambivalence.
+2. **Technique simulation** (rehearse): [Simulation](../elements/simulation.md). Trains and rehearses specific MI techniques through simulation of complex cases.
+3. **Applied practice** (apply): [Self-Assessment](../elements/self-assessment.md). Applies the skills in real prison work with constructive feedback and self-assessment.
+4. **Phase evaluation** (evaluate): [Assess performance](../elements/assess-performance.md). Evaluates learning in an evaluation moment after each phase.
+
 ## Related Designs
 - 
 

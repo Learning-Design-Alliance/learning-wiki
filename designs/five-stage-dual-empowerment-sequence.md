@@ -39,6 +39,17 @@ The instructional sequence is a staged progression in which "The instructional s
 ### Claims
 - [Lo Str Bidirectional Asymmetrical Coupling](../claims/lo-str-bidirectional-asymmetrical-coupling.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concepts and safety** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces welding concepts and safety before any practice begins.
+2. **Basic flat-welding familiarization** (familiarize): [Guided Practice](../elements/guided-practice.md). Familiarizes learners with basic flat-welding skills supported by real-time parameter display and short hands-on sessions.
+3. **Horizontal welding application** (apply): [Application](../elements/application.md). Has learners apply horizontal welding and inspect seams against VR metrics.
+4. **High-difficulty vertical tasks** (challenge): [Whole-task performance](../elements/whole-task-performance.md). Adds high-difficulty vertical welding tasks performed under authentic constraints.
+5. **Review and transfer test** (assess transfer): [Transfer Tasks](../elements/transfer-tasks.md). Reviews longitudinal skill charts and conducts final real-condition performance tests operationalizing the transfer criterion.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

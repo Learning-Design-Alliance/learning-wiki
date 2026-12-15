@@ -44,6 +44,16 @@ The study is informed by two theoretical models. The Online Research and Compreh
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structuring the online inquiry so sourcing instruction is attached to each phase — students specify their information need, locate candidate web sources, critically evaluate them for credibility, and synthesize and communicate findings in a written product
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Specify information need** (Ask): no wiki element named. Students specify their information need to frame the online inquiry.
+2. **Locate web sources** (Acquire): [Investigate](../elements/investigate.md). Students locate candidate web sources bearing on their information need.
+3. **Evaluate credibility** (Appraise): [Resource Evaluation](../elements/resource-evaluation.md). Students critically evaluate the located web sources for credibility, attending to source information.
+4. **Synthesize and communicate** (Apply): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students synthesize findings across sources and communicate them in a written product.
+
+## Principles Applied
+- [Evaluating Sources](../principles/evaluating-sources.md)
+
 ## Related Designs
 - 
 

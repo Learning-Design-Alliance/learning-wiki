@@ -49,6 +49,17 @@ The intervention replaced 24 h (10.7%) of the 224-hour, seven-week nursing-home 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each simulation day runs the pattern's three-phase arc in its nursing-home setting: an initial briefing orients students to the scenario, they enact the case in real time on full-body mannequins, and a structured PEARLS debrief consolidates the experience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual preparation** (prepare): no wiki element named. Students spend an hour preparing on their own before the day's scenario.
+2. **Initial briefing** (orient): no wiki element named. Facilitators orient the group of eight to ten to the scenario before enactment.
+3. **Active simulation** (enact): [Simulation](../elements/simulation.md). Students enact the nursing-home case in real time on full-body mannequins.
+4. **Debriefing** (consolidate): [Debrief](../elements/debrief.md). A structured PEARLS debrief consolidates the simulated experience.
+5. **Reflection notes** (reflect): no wiki element named. Students close the day by writing individual reflection notes.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

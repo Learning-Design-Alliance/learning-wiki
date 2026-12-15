@@ -42,6 +42,17 @@ The European Workshop of Advanced Plastic Surgery (EWAPS), established in 1986, 
 - [Short Presentation Long Discussion Cme Format](../claims/short-presentation-long-discussion-cme-format.md) [+M]
 - [Skills Workshops Experiential Peer Learning Cme](../claims/skills-workshops-experiential-peer-learning-cme.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Closed membership** (belong): no wiki element named. Enters by invitation into the restricted community of plastic surgeons.
+2. **Thematic case presentation** (share): [Peer Teaching](../elements/peer-teaching.md). Presents their own technique, problem, or experience under a problem-based thematic axis.
+3. **Extended discussion** (deliberate): [Peer Discussion](../elements/peer-discussion.md). Joins twelve minutes of peer discussion of each three-minute presentation.
+4. **Hands-on skills workshop** (practice): [Practice](../elements/practice.md). Practises techniques hands-on with live models.
+5. **Social activities** (connect): no wiki element named. Builds community through social activities including participants' families.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

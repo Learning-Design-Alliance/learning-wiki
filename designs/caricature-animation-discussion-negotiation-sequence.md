@@ -40,6 +40,15 @@ A lesson-level design pattern in which each subject's activities culminate in a 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory animation** (Hook): [Gain attention](../elements/gain-attention.md). Watch an introductory animation at the start of each unit designed to spark interest.
+2. **Caricature animation** (Present stimulus): no wiki element named. View the humorous caricature animation that each subject's activities culminate in.
+3. **First opinions** (Individual response): [Individual Response](../elements/individual-response.md). Write first opinions about the caricature activity before joining the discussion.
+4. **Discussion** (Exchange views): [Discussion](../elements/discussion.md). Enter an environment where opinions conflict and are discussed.
+5. **Negotiation** (Combine views): [Negotiation](../elements/negotiation.md). Enter an environment where opinions are combined through negotiation.
+6. **Administrator close** (Move process along): no wiki element named. Receive administrator messages that close each discussion stage and keep the process moving.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,17 @@ A hybrid learning platform that integrates a real-time conversational AI tutor a
 - [Ai Augmented Video Higher Immediate Post Test Pilot](../claims/ai-augmented-video-higher-immediate-post-test-pilot.md) [+M]
 - [Ai Tutor Increased Engagement Duration 71 Percent](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch video lecture** (Deliver content): no wiki element named. Watches the lecture video in the platform's video player while a real-time conversational AI tutor runs alongside it.
+2. **Proactive tutor intervention** (Intervene): [Provide guidance](../elements/provide-guidance.md). Receives unprompted tutor interjections triggered at pre-programmed timestamps during the video.
+3. **Adaptive formative assessment** (Assess): [Formative Assessment](../elements/formative-assessment.md). Answers tutor assessment questions whose difficulty adjusts to the learner's responses.
+4. **Socratic dialogue** (Scaffold): [Structured Questioning](../elements/structured-questioning.md). Converses with the tutor, which supports understanding through purposeful Socratic questioning.
+5. **Misconception detection** (Diagnose errors): no wiki element named. Has anticipated common NLP misconceptions detected in conversation and treated with targeted tutor responses.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

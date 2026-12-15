@@ -41,6 +41,14 @@ The students built the measurement payload around three sensors on Arduino analo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build sensor payload** (construct): no wiki element named. Students build the measurement payload around three sensors on Arduino analog inputs.
+2. **Datasheet calibration** (calibrate): no wiki element named. Use datasheet conversion tables and reference values as a preliminary calibration to obtain more precise measures.
+3. **Log data in real time** (acquire): no wiki element named. Log sensor data in real time as a text file via the Cool Term serial terminal.
+4. **Plot calibration** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Produce a calibration plot for each of the three sensors.
+5. **Curve-fit formulas** (analyze): [Data Analysis](../elements/data-analysis.md). Derive conversion formulas with Logger Pro curve fitting, including a degree-four polynomial for the nonlinear NTC temperature sensor.
+
 ## Related Designs
 
 - [Adiabatic expansion model of the atmospheric temperature gradient, with stated scope limits](adiabatic-atmosphere-lapse-rate-model.md)

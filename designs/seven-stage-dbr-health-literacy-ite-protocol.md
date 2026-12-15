@@ -40,6 +40,16 @@ The article structures its whole research program around a 7-stage design-based 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs analysis** (diagnose): [Audience Analysis](../elements/audience-analysis.md). Conduct a systematic review plus stakeholder interviews to establish needs before any design work.
+2. **Initial design principles** (specify): no wiki element named. Derive initial design principles from the needs analysis to guide the unit design.
+3. **Co-design** (build): no wiki element named. Co-design the initial teacher education health literacy unit with stakeholders.
+4. **Pilot testing** (trial): [Formative Assessment](../elements/formative-assessment.md). Run a pilot study whose data feeds back into revised design principles.
+5. **Revision** (revise): no wiki element named. Revise and modify the intervention and its design principles based on pilot findings.
+6. **Controlled-trial evaluation** (evaluate): no wiki element named. Evaluate the intervention in a controlled trial extending to additional Australian universities.
+7. **Final refinement** (refine): no wiki element named. Refine the design principles in light of the trial results.
+
 ## Related Designs
 - 
 

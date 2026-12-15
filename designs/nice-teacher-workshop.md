@@ -46,6 +46,16 @@ The Networks in Classroom Education (NiCE) workshop was a four-day professional 
 - [Nice Workshop Produced 13 Resources](../claims/nice-workshop-produced-13-resources.md) [+M]
 - [Participants overwhelmingly described the NiCE workshop experience positively, with \"informative\" the most common descriptor](../claims/nice-workshop-positive-teacher-experience.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-workshop videos** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Review three short online videos introducing network science before arriving at the workshop.
+2. **Partnered focus-area groups** (support): [Provide guidance](../elements/provide-guidance.md). Work within a grade-band focus-area group backed by a partnered network scientist.
+3. **Lectures** (instruct): no wiki element named. Learn network science concepts through lectures blended into the four-day schedule.
+4. **Hands-on activities** (practice): [In-Class Activities](../elements/in-class-activities.md). Take part in active, structured tasks blended into the workshop schedule.
+5. **Discussion groups** (discuss): [Peer Discussion](../elements/peer-discussion.md). Explore ideas with fellow teachers in discussion groups blended into the schedule.
+6. **Group speed rounds and feedback** (refine): [Feedback](../elements/feedback.md). Present lesson-plan progress in repeated speed rounds and receive feedback from scientists and peers.
+7. **Post-workshop project completion** (apply): [Application](../elements/application.md). Complete their network-science lesson projects for review within two weeks of departure.
+
 ## Related Designs
 - 
 

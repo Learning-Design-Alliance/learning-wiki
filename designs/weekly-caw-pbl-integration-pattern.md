@@ -40,6 +40,13 @@ Each week for 8 weeks, one worksheet was shared in advance of a PBL session; stu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students read the preselected article in advance of the weekly PBL session.
+2. **Worksheet completion** (respond): [Individual Response](../elements/individual-response.md). Each student completes the worksheet independently before attending the PBL session.
+3. **Brief group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). A short reserved slice of group time is used to discuss the study and resolve worksheet answers.
+4. **Answer key release** (feedback): no wiki element named. The answer key is released after the session so students can settle their worksheet answers.
+
 ## Related Designs
 - 
 

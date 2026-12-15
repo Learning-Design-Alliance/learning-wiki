@@ -40,6 +40,16 @@ An intervention in which nurses provide holistic assessment, individualised pati
 - [Nurse Education Knowledge Fostered Ult Engagement](../claims/nurse-education-knowledge-fostered-ult-engagement.md) [+M]
 - [Shared Decision Making Informed Ult Decisions](../claims/shared-decision-making-informed-ult-decisions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Holistic assessment** (Assess needs): no wiki element named. The nurse assesses the patient holistically to establish their situation and needs before education begins.
+2. **Individualised patient education** (Teach): [Provide guidance](../elements/provide-guidance.md). The nurse delivers education and engagement tailored to the individual patient, building knowledge of gout and confidence in ULT.
+3. **Shared decision-making** (Choose): [Decision-Making](../elements/decision-making.md). Patient and nurse jointly decide on urate-lowering therapy, informing the ULT decision.
+4. **Treat-to-target ULT** (Sustain): no wiki element named. The nurse monitors serum urate against a target and up-titrates ULT over time to sustain adherence and reduce flares.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

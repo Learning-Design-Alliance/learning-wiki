@@ -39,6 +39,17 @@ This 16-week mandatory course for fifth-year pharmacy students pairs pharmaceuti
 ### Claims
 - [Active Learning Pharmaceutical Care Competency Gains](../claims/active-learning-pharmaceutical-care-competency-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dialogic expository lessons** (construct knowledge): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Construct pharmaceutical care knowledge through exchange, questions and discussion in dialogic classroom lessons.
+2. **Role play** (practice roles): [Role-Playing](../elements/role-playing.md). Alternate patient and pharmacist roles in role play.
+3. **Simulated patient** (simulate encounter): [Simulation](../elements/simulation.md). Practice encounters with a trained postgraduate simulated patient presenting a standardized scenario.
+4. **Case-study discussions** (discuss cases): [Case Study](../elements/case-study.md). Discuss case studies as one of the course's varied active learning strategies.
+5. **Virtual patient cases** (document care): no wiki element named. Work through virtual patient clinical cases from patient assessment to care plan documentation.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

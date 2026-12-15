@@ -41,6 +41,14 @@ The O&M curriculum is a planned teaching system, part of the Expanded Core Curri
 
 - [O&M training is positively and strongly correlated with Pro-Social Behavior of visually impaired children toward their families](../claims/om-training-correlates-pro-social-behavior.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **O&M assessment** (assess needs): [Assess performance](../elements/assess-performance.md). Qualified O&M specialists evaluate each visually impaired student's mobility skills and training needs early.
+2. **Foundational training** (build foundations): no wiki element named. Training develops perceptual skills, environmental knowledge, and sensory and motor development.
+3. **Mobility techniques** (practice techniques): [Practice](../elements/practice.md). Learners train in guiding technique, long cane technique and traveling tactics.
+4. **Device-supported travel** (use equipment): no wiki element named. Learners travel with optical devices, electronic travel aids and global positioning systems.
+5. **Independent travel** (apply skills): no wiki element named. Learners search for destinations and use public transport on their own.
+
 ## Related Designs
 - 
 

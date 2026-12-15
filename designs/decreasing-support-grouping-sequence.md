@@ -40,6 +40,13 @@ The study's tasks were administered with the level of student support decreasing
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Total class participation (TL)** (guided start): no wiki element named. The whole class works the non-routine task together on the day with the most student support.
+2. **Small group (SG)** (shared practice): [Group Work](../elements/group-work.md). Support drops a level as the task moves to heterogeneous groups of four working it together.
+3. **Partners (P)** (paired practice): no wiki element named. Support thins further as pairs take on the non-routine task with the graphic organizer.
+4. **Individual (I)** (independent application): [Individual Response](../elements/individual-response.md). Each student works the task alone at the week's lowest level of support.
+
 ## Related Designs
 - 
 

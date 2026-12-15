@@ -39,6 +39,11 @@ The I-Change Model (ICM) organizes potential behavioral predictors of guideline 
 ### Claims
 - [Step Based Adherence Moderated By Behavioral Predictors](../claims/step-based-adherence-moderated-by-behavioral-predictors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline predictor questionnaire** (assess): no wiki element named. Practice nurses complete a questionnaire measuring their behavioral predictors so advice can be tailored.
+2. **Tailored advice modules** (tailor): [Adaptive Learning](../elements/adaptive-learning.md). E-learning advice modules deliver content matched to each nurse's individual predictors.
+
 ## Related Designs
 - 
 

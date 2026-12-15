@@ -44,6 +44,15 @@ The PERCS-ICU course structure combines multiple learning methods in a fixed seq
 ### Claims
 - [Percs Icu Improves Empathy And Self Reported Skills](../claims/percs-icu-improves-empathy-and-self-reported-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Brainstorming** (activate ideas): [Open-Ended Discussion](../elements/open-ended-discussion.md). Residents open the workshop by generating ideas on the topic before instruction.
+2. **Lecture** (deliver content): [Conceptual Overviews](../elements/conceptual-overviews.md). A lecture presents the course content on difficult conversations.
+3. **Photolanguage session** (stimulate reflection): [Visual Imagery](../elements/visual-imagery.md). Black and white photographs stimulate communication on the topic before the organ-donation simulation.
+4. **Simulated conversations** (practice skills): [Role-Playing](../elements/role-playing.md). Residents enact three difficult conversations with trained actors.
+5. **Group debriefing** (reflect and correct): [Debrief](../elements/debrief.md). Learner-centered group debriefings examine the simulations with video review and actors' feedback.
+6. **Follow-up session** (transfer to practice): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Residents recount what they applied in practice fifteen days after the workshop.
+
 ## Related Designs
 - [Percs Icu Course Element](percs-icu-course-element.md)
 

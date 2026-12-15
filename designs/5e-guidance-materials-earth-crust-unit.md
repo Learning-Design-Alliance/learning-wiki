@@ -44,6 +44,14 @@ A set of guidance materials developed on the 5E model (Engage, Explore, Explain,
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): structures the whole 8-hour Earth's-crust unit as the five 5E phases — Engage with a 'Mines' case study, Explore with a make-a-fossil worksheet, Explain with a 'Fossils' conceptual change text, Elaborate with a Pamukkale case study, and Evaluate with a concept map
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (hook): [Case Study](../elements/case-study.md). Opens the topic with the 'Mines' case study.
+2. **Explore** (hands-on exploration): no wiki element named. Has students work through a worksheet with a make-a-fossil activity.
+3. **Explain** (concept development): no wiki element named. Teaches the target concepts through the 'Fossils' conceptual change text.
+4. **Elaborate** (apply): [Case Study](../elements/case-study.md). Extends learning to a new context with the 'Travertines of Pamukkale are in Danger' case study.
+5. **Evaluate** (assess): [Concept Map](../elements/concept-map.md). Checks students' conceptual understanding with a concept map.
+
 ## Related Designs
 
 - [5E-based inquiry curriculum design with embedded formative assessment](stemscopes-5e-inquiry-design.md)

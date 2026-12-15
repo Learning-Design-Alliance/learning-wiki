@@ -42,6 +42,13 @@ The SBL session studied: a 105-minute format with introduction, simulation, and 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the 105-minute PCI session as a fixed three-phase arc — introduction with case discussion prebriefing the trainees, 70 minutes of hands-on scenario enactment as first operator, and a closing structured debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): no wiki element named. Open the session with a short introduction setting up the PCI simulation for the trainees.
+2. **Interactive case discussion** (Prebrief): no wiki element named. Prebrief the trainees through an interactive discussion of the case before hands-on work.
+3. **Hands-on simulation** (Enact): [Simulation](../elements/simulation.md). Rotate trainees as first operator at the same station through pre-assigned PCI scenarios.
+4. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Close the session with a structured debrief led by senior interventional cardiologists.
+
 ## Related Designs
 - 
 

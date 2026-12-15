@@ -41,6 +41,17 @@ The study used five computer games provided on Taiwan's health e-learning websit
 ### Claims
 - [Game Based Nutrition Knowledge Better Than Powerpoint](../claims/game-based-nutrition-knowledge-better-than-powerpoint.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic-paired game play** (play): [Learning Mechanic](../elements/learning-mechanic.md). Play the health e-learning game that is paired with the nutrition topic being taught.
+2. **Classify the six food types** (practice): [Drill & Practice](../elements/drill-practice.md). In 'Little Dietician' and 'Gifts from Heaven,' sort foods into the six types for a balanced diet.
+3. **Answer game questions** (question): [Quizzes](../elements/quizzes.md). Tackle questions on snack reduction, one-day diet observation, and nutrient deficiency diseases.
+4. **Take hints** (guide): [Provide guidance](../elements/provide-guidance.md). Draw on the games' hints when working through the nutrition questions.
+5. **Check answers** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive the answers to the game questions to confirm correct nutrition knowledge.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

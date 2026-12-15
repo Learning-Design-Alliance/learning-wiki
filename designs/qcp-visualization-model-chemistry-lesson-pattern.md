@@ -40,6 +40,12 @@ The QCP lessons follow a reusable instructional pattern: students first visualiz
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to the lesson** (guide): [Provide guidance](../elements/provide-guidance.md). Work from learning objectives and pre-written code with a narrative that guides the student.
+2. **Visualize the concept** (visualize): no wiki element named. Visualize an abstract quantum concept with simple commands.
+3. **Explore model chemistry** (explore): no wiki element named. Explore how the model chemistry shapes resulting energies and molecular properties.
+
 ## Related Designs
 - 
 

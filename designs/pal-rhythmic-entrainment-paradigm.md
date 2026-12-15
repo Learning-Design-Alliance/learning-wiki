@@ -40,6 +40,12 @@ A novel PAL paradigm in which each trial begins with 16 transient task-irrelevan
 
 - [Alpha-rate (10 Hz) but not theta-rate (5 Hz) sensory stimulation improves accuracy of speech-print associative learning compared to a null-stimulation control](../claims/alpha-stim-improves-speech-print-associative-learning.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarization** (Prepare recognition): no wiki element named. Complete a unimodal familiarization phase to reach successful recognition of the learning materials before associative learning.
+2. **Rhythmic entrainment** (Prime perception): no wiki element named. Receive 16 transient task-irrelevant tone-flash stimuli at 5 Hz or 10 Hz at the start of each trial.
+3. **Associative learning** (Learn pairs): [Provide Feedback](../elements/provide-feedback.md). Learn novel speech-print pairs through feedback across 10 blocks of 80 trials.
+
 ## Related Designs
 - 
 

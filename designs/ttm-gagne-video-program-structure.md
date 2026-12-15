@@ -39,6 +39,15 @@ The program's content structure combined the Transtheoretical Model of health be
 ### Claims
 - [E Learning Program Effects Over Time Teachers](../claims/e-learning-program-effects-over-time-teachers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gain attention** (engage): [Gain attention](../elements/gain-attention.md). Open the video by capturing the teachers' focus.
+2. **State goals** (orient): [State objectives](../elements/state-objectives.md). Tell participants what the program aims to change.
+3. **Consciousness-raising** (sensitize): no wiki element named. Raise low awareness of children of parents with mental illness through consciousness-raising, emotional arousal, and self-re-evaluation.
+4. **New knowledge** (teach): no wiki element named. Deliver the new content on supporting the children.
+5. **Narrative feedback story** (feedback): [Provide Feedback](../elements/provide-feedback.md). Give participants feedback through a narrative story.
+6. **Reflect and apply** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Ask participants what they learned and how they would apply it.
+
 ## Related Designs
 - 
 

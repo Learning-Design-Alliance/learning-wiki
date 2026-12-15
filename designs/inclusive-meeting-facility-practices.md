@@ -39,6 +39,12 @@ A bundle of facility and technology practices the section layered onto its meeti
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Register for the meeting** (solicit needs): no wiki element named. Collects each attendee's accessibility needs through an ADA comment box in online registration.
+2. **Use the host-site facilities** (remove barriers): [Accommodations](../elements/accommodations.md). Gives nursing parents and attendees a lactation room and gender-neutral bathrooms at the venue.
+3. **Attend presentations** (enable access): [Accommodations](../elements/accommodations.md). Levels access to talks through required microphone use, auto captioning, linked slides, and supplied connectors.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,19 @@ Digital storytelling (DS) is defined as "the newest version of the ancient story
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic selection** (choose): no wiki element named. Selects a story topic rooted in their own experiences as the basis for meaning-making.
+2. **Storyboarding** (plan): no wiki element named. Storyboards the narrative visually during the preparation stage.
+3. **Script writing** (write): no wiki element named. Writes the script, treated as the most essential part of the digital story.
+4. **Process writing** (revise): no wiki element named. Drafts, edits, and revises the script following the traditional writing process.
+5. **Production** (produce): [Multimedia Projects](../elements/multimedia-projects.md). Chooses the non-verbal elements — images, music, narrated voice — to combine with the script.
+6. **Presentation** (share): no wiki element named. Presents the finished digital story, telling it through the combined multimedia elements.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - 
 

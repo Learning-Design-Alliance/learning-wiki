@@ -46,6 +46,16 @@ A 4-year Bachelor of Pharmacy program that ordinarily uses a primarily flipped c
 - [Prolonged remote flipped learning produced initial disorientation, then fatigue, isolation, and a desire to return to campus](../claims/prolonged-remote-learning-fatigue-isolation.md) [~W]
 - [Internet connectivity problems hindered remote learning and compounded student anxiety during high-stakes assessments](../claims/connectivity-problems-assessment-anxiety-remote.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Engage with the unchanged pre-class materials before remote class sessions.
+2. **Remote lectures** (explain): no wiki element named. Receive lecture content as a mixture of asynchronous and synchronous delivery depending on the unit.
+3. **Breakout-room sessions** (apply): [In-Class Activities](../elements/in-class-activities.md). Take part in workshops and interactive activities in Zoom breakout rooms with facilitators.
+4. **Remote skills performance** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform OSCEs, compounding labs, and device teaching remotely with examiners or demonstrators.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

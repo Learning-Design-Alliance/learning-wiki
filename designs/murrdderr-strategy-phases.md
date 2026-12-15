@@ -40,6 +40,19 @@ MURRDERR (Metaphor, Understand, Recall, Recognize, Detect, Elaborate, Review, Re
 - [Murrdderr Ddr Higher Posttest Creative Character](../claims/murrdderr-ddr-higher-posttest-creative-character.md) [+M]
 - [Murrdderr Gain Creative Character Kruskal Wallis](../claims/murrdderr-gain-creative-character-kruskal-wallis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Metaphor** (motivate): no wiki element named. Presents self-development concepts and success figures to set mood and motivation.
+2. **Understand** (comprehend): [Generative Processing](../elements/generative-processing.md). Learners make sense of the material without memorizing it.
+3. **Recall and Recognize** (present): [Peer Teaching](../elements/peer-teaching.md). Learners present their understanding orally to the group.
+4. **Detect** (critique): [Peer Review](../elements/peer-review.md). Learners detect errors in the presentations.
+5. **Elaborate** (deepen): [Peer Discussion](../elements/peer-discussion.md). Learners elaborate on the ideas with their partners.
+6. **Review** (consolidate): [Peer Teaching](../elements/peer-teaching.md). Pairs review and transmit their results to other pairs.
+7. **Respect** (value): no wiki element named. Learners respect each other's contributions.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

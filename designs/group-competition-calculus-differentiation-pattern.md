@@ -46,6 +46,14 @@ The experimental treatment organized the differentiated calculus course around r
 - [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](../claims/group-competition-raises-interest-motivation.md) [+W]
 - [Small-group learning improves undergraduate STEM achievement](../claims/small-group-learning-improves-stem-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group formation** (grouping): no wiki element named. Students are classified into six small groups of five for the recurring competitions.
+2. **Draw for order** (sequencing): no wiki element named. Teachers draw random numbers to set the order in which groups compete.
+3. **Blackboard team problem-solving** (problem-solving): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Teams solve calculus problems at the blackboard within time limits.
+4. **Teacher scoring** (evaluation): no wiki element named. The teacher awards points, 100 for the winning group and 90 for the loser.
+5. **Round advancement** (advancement): no wiki element named. Winning groups advance to later rounds as the competitions recur.
+
 ## Related Designs
 
 - [Differentiated instruction as a pedagogical approach modifying content, process, products, and environment](differentiated-instruction-approach-tomlinson.md)

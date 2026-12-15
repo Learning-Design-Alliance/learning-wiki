@@ -43,6 +43,13 @@ The investigation is structured as a tiered laboratory in which a foundational "
 - Bhv Four Probe Mass Triangulation Consistent [+M]
 - Bhv Shadow Circularity No Hair Consistent [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Short Lab** (Foundational measurement): [Experimentation](../elements/experimentation.md). Conduct the foundational lab measuring black hole mass via triangulation under spherical symmetry constraints.
+2. **Data validation** (Separating signal from noise): [Data Analysis](../elements/data-analysis.md). Inspect measurement data to distinguish physical metric signatures from instrumental noise.
+3. **Spacetime Deep Dive** (Advanced extension): [Experimentation](../elements/experimentation.md). Extend the same investigation to lensing Jacobian effects and orbital instabilities at graduate rigor.
+4. **High-rigor statistics** (Metrology probe): [Data Analysis](../elements/data-analysis.md). Analyze data with graduate-level statistical methods such as inverse-variance weighting and matched-pairs t-analysis.
+
 ## Related Designs
 - 
 

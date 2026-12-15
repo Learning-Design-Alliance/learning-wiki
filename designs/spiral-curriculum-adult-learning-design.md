@@ -41,6 +41,21 @@ The article's Spiral Curriculum is a curricular framework in which review questi
 ### Claims
 - [Receptivity Neutral After Spiral Implementation](../claims/receptivity-neutral-after-spiral-implementation.md) [~M]
 
+## Patterns Used
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): Its pre-clerkship sequence runs the cycle's phases: each organ-system block teaches new content, then periodic low-stakes test sessions embed cumulative retrieval questions covering all previous blocks that become gradually more difficult and comprehensive, with immediate feedback (scores and explanations) instead of re-reading or lecture review
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **New block instruction** (teach): no wiki element named. Learners are taught new content in each organ-system block.
+2. **Cumulative test sessions** (retrieve): [Practice Testing](../elements/practice-testing.md). Learners answer low-stakes cumulative retrieval questions covering all previous blocks.
+3. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Learners receive scores and explanations instead of re-reading or lecture review.
+4. **Spaced return** (retain): [Spaced Repetition](../elements/spaced-repetition.md). Learners periodically revisit previous block content across the pre-clerkship phase.
+5. **Vertical deepening** (deepen): [Spiral Curriculum](../elements/spiral-curriculum.md). Learners face questions that grow more difficult and comprehensive on each return.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+- [Retrieval Practice](../principles/retrieval-practice.md)
+
 ## Related Designs
 - 
 

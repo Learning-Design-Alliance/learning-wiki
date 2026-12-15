@@ -43,6 +43,15 @@ A psycho-educational group program of eight 90-minute sessions designed by the r
 - [Cbt Skill Training Reduces Trait Anxiety](../claims/cbt-skill-training-reduces-trait-anxiety.md) [+M]
 - [Cbt Skill Training Reduces Anxiety Of Making Mistakes](../claims/cbt-skill-training-reduces-anxiety-of-making-mistakes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **ABC model** (understand): no wiki element named. Learn the ABC model of anxiety.
+2. **Anxiety cycle** (map): no wiki element named. Examine an FA-specific anxiety cycle.
+3. **Functional vs. dysfunctional anxiety** (distinguish): no wiki element named. Compare functional versus dysfunctional anxiety.
+4. **Acceptance of uncertainty** (tolerate): no wiki element named. Practice accepting uncertainty about the future.
+5. **Relaxation experiment** (regulate): [Emotion Regulation](../elements/emotion-regulation.md). Carry out a relaxation experiment to manage anxious arousal.
+6. **Personal goal review** (review): no wiki element named. Review personal goals set during the program.
+
 ## Related Designs
 - 
 

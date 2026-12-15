@@ -42,6 +42,15 @@ A 60-minute assisted discovery sequence in which student teams explore a simulat
 - [Assisted Active Learning Higher Normalized Change Electric Force](../claims/assisted-active-learning-higher-normalized-change-electric-force.md) [+M]
 - [Newtons Third Law Nonintuitive Simulation Gains](../claims/newtons-third-law-nonintuitive-simulation-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Qualitative exploration** (explore qualitatively): [Experimentation](../elements/experimentation.md). Teams predict and test force behavior qualitatively in the simulation.
+2. **Quantitative exploration** (explore quantitatively): [Structured Questioning](../elements/structured-questioning.md). Teams explore the simulation quantitatively, driven by trigger questions.
+3. **Synthesis** (synthesize): [Data Analysis](../elements/data-analysis.md). Teams synthesize their findings by fitting an inverse-square curve to data.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - Newtondreams Web Simulation Repository
 

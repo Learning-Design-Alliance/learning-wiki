@@ -40,6 +40,11 @@ In the experimental group, the authentic tasks fulfilled by prospective teachers
 ### Claims
 - [Authentic Assessment Improved Problem Solving Self Perception](../claims/authentic-assessment-improved-problem-solving-self-perception.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic group research** (carry out): [Whole-task performance](../elements/whole-task-performance.md). Produce ongoing authentic tasks as group research work in the Scientific Research Methods course across the 13-week application.
+2. **Suite-based evaluation** (assess): [Assess performance](../elements/assess-performance.md). Have those fulfilled tasks evaluated week by week with the six-tool authentic assessment suite.
+
 ## Related Designs
 - 
 

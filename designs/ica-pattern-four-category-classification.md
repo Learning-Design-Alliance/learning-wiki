@@ -39,6 +39,11 @@ The article classifies the anatomical geometric patterns of the cervical segment
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training scenarios** (apply): [Case-Based Learning](../elements/case-based-learning.md). Classify cervical ICA patterns (straight, tortuosity, kinking, coiling) in training scenarios using CT angiography and angle-based criteria.
+2. **Expert question-and-answer** (clarify): [Provide guidance](../elements/provide-guidance.md). Deepen understanding of the patterns' hemodynamic and surgical implications through expert answers within the question-and-answer framework.
+
 ## Related Designs
 - 
 

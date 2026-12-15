@@ -47,6 +47,14 @@ The article frames situational simulation teaching as an immersive approach that
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its SST session as a prepare–enact–debrief arc: pre-class preparation and quizzes ready second-year emergency medicine residents, they enact a timed deteriorating hypovolemic shock scenario on high-fidelity mannequins, and instructor debriefing with post-class personalized feedback consolidates the experience into transferable clinical thinking
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (readiness): [Practice Testing](../elements/practice-testing.md). Structured pre-class materials and quizzes ready the residents before the session.
+2. **Scenario experience** (immersion): [Simulation](../elements/simulation.md). The session replicates a highly realistic clinical environment with high-fidelity mannequins and assistant-played family members and nurses.
+3. **Practical operation** (enactment): [Decision-Making](../elements/decision-making.md). Residents enact a timed deteriorating hypovolemic shock scenario, making emergency decisions under pressure.
+4. **Instructor debriefing** (reflection): [Debrief](../elements/debrief.md). Instructors lead a debriefing conversation on the enacted scenario.
+5. **Optimization** (feedback): [Formative Assessment](../elements/formative-assessment.md). Residents receive post-class evaluation and personalized feedback to optimize their clinical thinking.
+
 ## Related Designs
 - 
 

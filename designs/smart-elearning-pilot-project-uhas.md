@@ -39,6 +39,14 @@ The SMART e-Learning pilot was inaugurated on 24 May 2018 at the University of H
 ### Claims
 - [Ghana Elearning Pilot Ia Most Used Live Chats Least](../claims/ghana-elearning-pilot-ia-most-used-live-chats-least.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access learning content** (provides materials): [Hypertext Navigation](../elements/hypertext-navigation.md). Explore e-books, database article links, and course updates distributed on the Moodle platform.
+2. **Receive lectures and announcements** (delivers instruction): [Communication Channels](../elements/communication-channels.md). Receive shared lecture materials, resources, and academic announcements from lecturers.
+3. **Take interim assessments** (checks progress): [Assess performance](../elements/assess-performance.md). Complete timed, secure quizzes, case scenarios, case studies, and self-tests with a scoring component.
+4. **Submit assignments** (submits work): [Submission](../elements/submission.md). Submit assignments through the platform as part of interim assessment.
+5. **Discuss with peers and lecturers** (builds discourse): [Class Discussion](../elements/class-discussion.md). Communicate with lecturers and peers, interacting as a class or in groups in discussion forums.
+
 ## Related Designs
 - 
 

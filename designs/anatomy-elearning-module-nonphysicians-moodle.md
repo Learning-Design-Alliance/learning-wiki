@@ -40,6 +40,12 @@ The article describes educational materials developed for training healthcare wo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task practice** (practice): [Practice Testing](../elements/practice-testing.md). Work through anatomy question sets on the gastrointestinal tract, spinal cord, and cardiovascular system by labelling arrows and images and completing gaps in texts.
+2. **Solution handling** (apply): no wiki element named. Work out solutions in the interactive version or use the solutions given in the reproductive version of the same tasks.
+3. **Evaluation form** (reflect): no wiki element named. Rate the materials on a short evaluation form.
+
 ## Related Designs
 - 
 

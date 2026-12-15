@@ -42,6 +42,14 @@ A bespoke generative-AI image workflow implemented as a localised ComfyUI enviro
 
 - [Multi-step AI operations, not AI use alone, are positively associated with creativity of final design work](../claims/multi-step-ai-operations-creativity-association.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitator demonstration** (Model the workflow): [Demonstration](../elements/demonstration.md). Runs within scaffolded studio sessions where the facilitator demonstrates the ComfyUI workflow before students attempt it.
+2. **Structured design task** (Frame the work): [Guided Practice](../elements/guided-practice.md). Students take on structured design tasks within the scaffolded studio setting.
+3. **Describe the change** (Express design intent): [Generative Processing](../elements/generative-processing.md). Students upload or select an image and describe the desired changes in natural language.
+4. **Receive alternatives** (Generate options): no wiki element named. The workflow returns multiple visual alternatives for the student to inspect and compare.
+5. **Refine the design** (Iterate thinking): no wiki element named. Students revise their design ideas using the AI output as support, keeping their own design thinking central.
+
 ## Related Designs
 - 
 

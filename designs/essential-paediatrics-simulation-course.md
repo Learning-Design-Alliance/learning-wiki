@@ -44,6 +44,12 @@ The simulation-based intervention studied: “Essential Paediatrics is a half-da
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each session runs the full three-phase arc: a pre-simulation briefing introducing staff and equipment, paired enactment of simulated paediatric emergencies (sepsis, arrhythmia, seizures), and a group debrief covering technical skills, non-technical skills and emotive aspects
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Human factors session and prebrief** (prepare): [Provide guidance](../elements/provide-guidance.md). Run an interactive human factors session and pre-simulation briefing introducing staff and equipment before each scenario.
+2. **Simulated emergencies** (enact): [Simulation](../elements/simulation.md). Manage simulated paediatric emergencies such as sepsis, arrythmia or seizures in pairs.
+3. **Group debrief** (reflect): [Debrief](../elements/debrief.md). Hold a group debrief covering technical skills, non-technical skills and emotive aspects.
+
 ## Related Designs
 - 
 

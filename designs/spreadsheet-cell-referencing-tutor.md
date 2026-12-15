@@ -39,6 +39,11 @@ An intelligent tutoring system for spreadsheet cell referencing, built in an exp
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Traced task performance** (assess): [Assess performance](../elements/assess-performance.md). Works cell-referencing tasks while the tutor assesses each action against the underlying cognitive model.
+2. **Immediate feedback** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receives feedback right after each action so it can shape the next step of the task.
+
 ## Related Designs
 - 
 

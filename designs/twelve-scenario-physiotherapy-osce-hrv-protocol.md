@@ -43,6 +43,14 @@ An OSCE composed of 12 scenarios assessing physiotherapy competences (musculoske
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **HR monitor fitting** (instrument): no wiki element named. Wears a validated Polar V800 heart rate monitor so R-R intervals can be recorded across the OSCE.
+2. **Pre-scenario briefing** (brief): no wiki element named. Reads the same standardised written information for 2 minutes before each scenario.
+3. **Unknown scenario station** (assesses): [Performance-Based Assessment](../elements/performance-based-assessment.md). Solves an unknown physiotherapy situation in the simulated hospital within a 10-minute limit.
+4. **Between-scenario interval** (transitions): no wiki element named. Pauses for the 2-minute break that separates one scenario from the next.
+5. **Circuit of 12 stations** (cycles): no wiki element named. Repeats the briefing–scenario–break cycle across 12 scenarios covering musculoskeletal, respiratory, neuromuscular and obstetrics competences in randomly assigned order.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ A web-delivered multimedia module authored in Adobe Captivate v5.5, structured i
 - [Leukaemia Elearning Module Outperformed Existing Online Resources](../claims/leukaemia-elearning-module-outperformed-existing-online-resources.md) [+M]
 - [Elearning Module Rated Higher Than Existing Resources](../claims/elearning-module-rated-higher-than-existing-resources.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concepts and causes** (teach concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Works through the 'concepts and causes' section covering ALL, AML, CLL and CML.
+2. **Case studies** (apply): [Case Study](../elements/case-study.md). Analyses four authentic case studies to link the clinical approach with the basic sciences.
+3. **Formative questions** (check understanding): [Formative Assessment](../elements/formative-assessment.md). Answers formative questions and receives immediate feedback.
+
 ## Related Designs
 - 
 

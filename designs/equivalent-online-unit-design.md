@@ -40,6 +40,15 @@ This pattern describes how the online unit was designed for equivalence to its f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fortnightly module** (pacing): no wiki element named. Works through the unit as six modules released on the same fortnightly schedule as the face-to-face counterpart.
+2. **Sequenced pages** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Progresses through the module's sequenced pages, which mirror the face-to-face content ordering.
+3. **Lecture segments** (instruct): [Lectures](../elements/lectures.md). Watches brief recorded lecture segments covering the same content as the face-to-face lectures.
+4. **Interaction activities** (discuss): [Peer Discussion](../elements/peer-discussion.md). Engages with blogs and discussion boards in place of face-to-face tutorial interaction.
+5. **Assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Completes assessments identical to the face-to-face unit's wherever possible.
+6. **Presentation submission** (submit): [Submission](../elements/submission.md). Submits the group presentation as a PowerPoint with speaker notes rather than presenting orally to peers.
+
 ## Related Designs
 - 
 

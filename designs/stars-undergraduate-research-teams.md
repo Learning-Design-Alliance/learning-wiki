@@ -43,6 +43,14 @@ The STARS program engages undergraduate students at NANOGrav institutions as a p
 ### Claims
 - [Stars Undergrad Research Gains](../claims/stars-undergrad-research-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join weekly telecons** (orient): no wiki element named. Attend the program's standing weekly videoconferences with faculty and postdocs as the team's ongoing meeting.
+2. **Give short talks** (present): no wiki element named. Present short talks in the weekly videoconferences to build speaking and presenting skills.
+3. **Inspect candidates** (analyze): [Data Analysis](../elements/data-analysis.md). Use the CyberSKA online software to inspect pulsar candidate observations.
+4. **Run timing observations** (observe): [Research](../elements/research.md). Conduct a sizable fraction of routine pulsar timing observations at Arecibo and the GBT, remotely or on site.
+5. **Contribute to core science** (contribute): no wiki element named. Make tangible contributions to core NANOGrav science, including co-authorship on publications.
+
 ## Related Designs
 - 
 

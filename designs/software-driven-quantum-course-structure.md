@@ -40,6 +40,13 @@ The course pattern teaches quantum computing through a practical, software-drive
 ### Claims
 - [Shared Testing Harnesses Higher Assignment Success](../claims/shared-testing-harnesses-higher-assignment-success.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisites module** (prepare): no wiki element named. Complete an introductory module covering software setup and math prerequisites.
+2. **Weekly lectures** (instruct): no wiki element named. Attend ten week-long modules, each built around a 3-hour lecture on quantum computing.
+3. **Programming assignments** (practice): [Practice](../elements/practice.md). Complete weekly programming assignments that count for 60% of the grade.
+4. **Capstone final project** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Produce a final project in place of a final exam, worth 40% of the grade.
+
 ## Related Designs
 - 
 

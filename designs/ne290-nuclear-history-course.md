@@ -42,6 +42,14 @@ NE290 is a special-topics course at UC Berkeley spanning over a century of nucle
 - Ne290 Bloom Outcome Self Rated Gains [+M]
 - [Ne290 Nuclear History Understanding Jump](../claims/ne290-nuclear-history-understanding-jump.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Chronological units** (sequence content): no wiki element named. Move through four units covering a century of nuclear history.
+2. **Weekly readings** (build foundation): no wiki element named. Respond in writing to assigned readings each week.
+3. **Class participation** (discuss): no wiki element named. Contribute to live class discussion during remote sessions.
+4. **Guest lectures** (expert input): no wiki element named. Hear invited guest lecturers speak over videoconference.
+5. **Term paper** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Write a term paper synthesizing historical precedents into current nuclear policy analysis.
+
 ## Related Designs
 - 
 

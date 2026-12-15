@@ -39,6 +39,17 @@ A snapshot vignette of a middle school science lesson in which English learners 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research community drinks** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Research fermented drinks made by family members and neighbors.
+2. **Guest fermentation expertise** (guidance): [Provide guidance](../elements/provide-guidance.md). Learn from a student's aunt as she shares her fermentation expertise with the class.
+3. **Recreate a family recipe** (apply): [Application](../elements/application.md). Create a fermented drink from an existing family recipe.
+4. **Design an original drink** (create): [Invention](../elements/invention.md). Develop an original fermented drink for a local target audience.
+5. **Teacher check-ins** (feedback): [Provide Feedback](../elements/provide-feedback.md). Meet with the teacher, who asks open-ended questions and provides feedback as groups work.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [Middle school transition-words writing lesson integrating self-assessment, peer feedback, and personal learning goals](middle-school-transition-words-self-assessment-lesson.md)

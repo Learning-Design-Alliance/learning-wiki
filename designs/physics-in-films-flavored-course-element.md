@@ -42,6 +42,14 @@ Physics in Films is a general-education Physical Science course built around pop
 - [Pseudoscience Flavor Topics Interesting 84 Percent](../claims/pseudoscience-flavor-topics-interesting-84-percent.md) [+M]
 - [Physics In Films Learned Something 92 Percent](../claims/physics-in-films-learned-something-92-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily film clips** (engage): no wiki element named. Watches one or two brief film clips matched to the physical science concepts being taught.
+2. **Live demonstrations** (illustrate): [Demonstration](../elements/demonstration.md). Observes live demonstrations that augment the day's clips.
+3. **Response-system questions** (respond): [Conceptual Questioning](../elements/conceptual-questioning.md). Answers the instructor's questions recorded by the electronic personal response system.
+4. **Quizzes with feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Takes quizzes on the response system that give immediate feedback.
+5. **Full film homework** (extend): no wiki element named. Views the complete film for the flavor's theme at home as homework.
+
 ## Related Designs
 - 
 

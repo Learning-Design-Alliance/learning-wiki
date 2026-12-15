@@ -43,6 +43,14 @@ The article recommends an early instructional focus on variation and distributio
 - [Hand Drawn Representations Value Frequency Solo](../claims/hand-drawn-representations-value-frequency-solo.md) [+M]
 - [Delayed Assessment Variation Transfer](../claims/delayed-assessment-variation-transfer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meaningful measurement** (collecting): no wiki element named. Students conduct measurements within meaningful activities aligned with the school curriculum.
+2. **Observe variation** (noticing): [Data Analysis](../elements/data-analysis.md). Students observe the spread of values across their measurements.
+3. **Hand-drawn representation** (representing): [Representational Drawing](../elements/representational-drawing.md). Students create representations of their own choosing by hand to show the variation.
+4. **Software representation** (externalizing): [Creating Visual Representations](../elements/creating-visual-representations.md). Students create software representations to relate their experiences of the variation.
+5. **Contrast scenarios** (comparing): [Comparing Cases](../elements/comparing-cases.md). Students contrast two scenarios that embody different sources of variation.
+
 ## Related Designs
 - 
 

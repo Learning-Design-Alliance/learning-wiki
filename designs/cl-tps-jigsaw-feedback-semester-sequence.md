@@ -43,6 +43,20 @@ The article's cooperative learning intervention organised students into heteroge
 ## Patterns Used
 - [Think-Pair-Share](../patterns/think-pair-share.md): running explicit Think-Pair-Share episodes within its heterogeneous cooperative groups to analyse pedagogical scenarios
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cooperative grouping** (organise): [Cooperative Learning](../elements/cooperative-learning.md). Work in heterogeneous groups of four to five with roles that rotate among members.
+2. **Think-Pair-Share** (analyse): [Peer Discussion](../elements/peer-discussion.md). Use Think-Pair-Share within the cooperative groups to analyse pedagogical scenarios.
+3. **Jigsaw reading and analysis** (analyse): [Assigned Readings](../elements/assigned-readings.md). Read and analyse articles through Jigsaw, answering questions that promote CCT skills intentionally and explicitly.
+4. **Peer feedback** (review): [Peer Review](../elements/peer-review.md). Exchange works between groups and respond to each other's work with peer feedback.
+5. **Teacher feedback** (feedback): [Feedback](../elements/feedback.md). Receive teacher feedback on the exchanged work.
+6. **Revision** (refine): no wiki element named. Revise their work in response to the peer and teacher feedback.
+7. **Final oral presentation** (present): no wiki element named. Present their revised work to the class in a final oral presentation.
+8. **Group-process reflection** (reflect): [Group Processing](../elements/group-processing.md). Periodically reflect on how well the group is functioning.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

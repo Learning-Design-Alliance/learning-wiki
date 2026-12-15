@@ -41,6 +41,15 @@ A research-based 15-week large-lecture modern physics curriculum for engineering
 - [Explicit Interpretation Instruction Shifts Localized Electron Views](../claims/explicit-interpretation-instruction-shifts-localized-electron-views.md) [+M]
 - [Interpretation Curriculum Promotes Quantum Interest](../claims/interpretation-curriculum-promotes-quantum-interest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clicker-lecture topics** (Introduce): [ConcepTest](../elements/conceptest.md). Intersperses interpretation-themed clicker questions with lectures on new experimental topics.
+2. **Quantum experiments** (Explore): [Experimentation](../elements/experimentation.md). Runs single-photon and Mach-Zehnder experiments as part of the spins-first sequence.
+3. **Interpretive discussions** (Discuss): no wiki element named. Augments standard topics with interpretive discussions on quantum phenomena.
+4. **Problem-solving sessions** (Practice): [Guided Practice](../elements/guided-practice.md). Attends twice-weekly problem-solving sessions facilitated by Learning Assistants.
+5. **Online discussion board** (Converse): [Class Discussion](../elements/class-discussion.md). Continues interpretive conversation on an anonymous online discussion board.
+6. **Reflective essay** (Reflect): no wiki element named. Writes an end-of-semester reflective essay integrating views of quantum interpretation.
+
 ## Related Designs
 - 
 

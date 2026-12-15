@@ -40,6 +40,13 @@ The avatar software has three essential parts: "The brain of the avatar is the e
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter case simulation** (situate): [Simulation](../elements/simulation.md). Works through a clinical case whose progress the avatar's decision tree maps.
+2. **Respond to the avatar** (decide): [Decision-Making](../elements/decision-making.md). Submits free-text or multiple-choice responses that determine animation and case progression.
+3. **See the avatar react** (respond): no wiki element named. Watches the 3D character react immediately as the link carries information from brain to body.
+4. **Receive end-of-case feedback** (feedback): no wiki element named. Gets the positive and negative feedback collated from their monitored path through the case.
+
 ## Related Designs
 
 - [Photorealistic 3D avatar lecture videos for controlled gender-bias experiments](3d-avatar-lecture-videos-gender-bias-experiment.md)

@@ -42,6 +42,14 @@ The article describes three developed modules. A math or environmental science m
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real data** (grounding): no wiki element named. Start a forecast model from real National Weather Service data on precipitation, wind speed, humidity, and UV index.
+2. **Modeling choices** (deciding): [Decision-Making](../elements/decision-making.md). Choose the variables and algorithms that fit their prediction target.
+3. **Build or train the model** (constructing): [Application of Knowledge](../elements/application-of-knowledge.md). Build the forecast model or train an AI on genomic data to predict gene function, applying science content like the central dogma.
+4. **Analyze the results** (interpreting): [Case-Based Learning](../elements/case-based-learning.md). Read Supreme Court cases and analyze how the AI clusters them by topic against historical events.
+5. **Host the webapp** (sharing): no wiki element named. Optionally publish the finished forecast model as a webapp in HTML and Python.
+
 ## Related Designs
 - 
 

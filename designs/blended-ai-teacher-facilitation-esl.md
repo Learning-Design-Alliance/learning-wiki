@@ -45,6 +45,16 @@ The article's explanatory framework positions AI tools as complements to, rather
 - [Self Paced Ai Reduces Peer Interaction Esl](../claims/self-paced-ai-reduces-peer-interaction-esl.md) [+M]
 - [Ai Flags Pakistani English As Errors](../claims/ai-flags-pakistani-english-as-errors.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AI-personalized practice** (practice): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Works through adaptive platform practice with automated feedback in vocabulary and academic writing.
+2. **Teacher scaffolding** (scaffolding): [Provide guidance](../elements/provide-guidance.md). Receives contextualized scaffolding, cultural interpretation, and motivation from the teacher.
+3. **Guided practice** (guided practice): [Guided Practice](../elements/guided-practice.md). Attempts communicative tasks with teacher-led support alongside AI tool use.
+4. **Retention and integration** (integration): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Integrates vocabulary and writing gains into communicative abilities for long-term retention.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 - 
 

@@ -45,6 +45,15 @@ A repeatable lesson-level sequence the authors operationalize across two 50-minu
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): structuring its two-session group sequence so undergraduate engineering groups reason and analyze unaided first, then consult AI only within specific roles (surfacing perspectives, critiquing analyses, generating alternatives), and critically evaluate every AI output against their own collective reasoning before producing artifacts and reflecting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual thinking** (activate reasoning): [Individual Response](../elements/individual-response.md). Learners begin with individual thinking using thinking routines before any group work.
+2. **Group reasoning** (establish foundation): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Pairs and groups collaborate to reason and analyze unaided, building the collective foundation.
+3. **Strategic AI consultation** (consult AI): no wiki element named. Groups consult AI for specific purposes such as surfacing perspectives, critiquing analyses, and generating alternatives.
+4. **Critical evaluation** (interrogate outputs): no wiki element named. Groups interrogate AI outputs against their own collective reasoning.
+5. **Artifact creation** (create artifacts): [Collective Concept Mapping](../elements/collective-concept-mapping.md). Groups produce tangible artifacts such as concept maps and layered diagrams.
+6. **Metacognitive reflection** (reflect metacognitively): no wiki element named. The sequence closes with explicit reflection on what humans contribute that AI cannot.
+
 ## Related Designs
 - 
 

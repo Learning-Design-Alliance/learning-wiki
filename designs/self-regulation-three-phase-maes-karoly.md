@@ -39,6 +39,12 @@ The intervention uses self-regulation theory, citing Maes and Karoly, as one of 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-action** (Goal setting): no wiki element named. The learner recognizes the dietary problem, forms an intention to change, and sets a goal and action plan.
+2. **Action** (Execution): [Act](../elements/act.md). The learner executes their plans for dietary behavior change.
+3. **Evaluation** (Evaluate change): [Self-Assessment](../elements/self-assessment.md). The learner evaluates their behavior change.
+
 ## Related Designs
 - 
 

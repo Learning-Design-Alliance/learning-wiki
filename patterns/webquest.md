@@ -123,6 +123,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Five-cycle WebQuest intervention pattern: surf, teamwork, information exchange, teaching and feedback](../designs/five-cycle-webquest-peer-teaching-pattern.md)
 - ['Flu' medicine education study module with Google Sites scaffolded environment](../designs/flu-medicine-education-module-google-sites-scaffolding.md)
 - [Islamic 4th-grade WebQuest site built on Google Sites](../designs/islamic-4th-grade-webquest-google-site.md)
+- [Four short-term WebQuest activities for ninth-grade data analysis and probability](../designs/four-ninth-grade-math-webquests.md)
 
 ## Key Sources
 - Annelies Raes, Tammy Schellens, and Bram De Wever. (2013). Web-based Collaborative Inquiry to Bridge Gaps in Secondary Science Education. Journal of the Learning Sciences. https://doi.org/10.1080/10508406.2013.836656

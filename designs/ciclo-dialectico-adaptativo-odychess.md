@@ -45,6 +45,18 @@ The article's core process model: learning proceeds through an iterative "Ciclo 
 ## Patterns Used
 - [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): its thesis–antithesis–synthesis sequence runs the pattern's phases in its chess setting: the facilitator (teacher or IA tutor) poses a problem scenario withholding the solution, elicits and probes the learner's ideas with questions and counterexamples rather than corrections to generate cognitive conflict, has the learner build and justify the solution, and adapts/fades support by adjusting the next challenge's difficulty
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Thesis** (pose problem): [Problem Scenario](../elements/problem-scenario.md). The facilitator poses a problem scenario for the learner to engage with.
+2. **Antithesis** (provoke conflict): [Cognitive Conflict](../elements/cognitive-conflict.md). The facilitator confronts the learner's ideas with questions and counterexamples to generate cognitive conflict.
+3. **Synthesis** (build solution): [Guided Inquiry](../elements/guided-inquiry.md). The learner builds a solution integrating what was learned, with facilitator probing rather than corrections.
+4. **Reflection** (abstract principle): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). The learner reflects and abstracts a transferable principle from the problem experience.
+5. **Adaptation** (adjust challenge): no wiki element named. Instruction is adapted by adjusting the difficulty of the next challenge based on observed performance.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

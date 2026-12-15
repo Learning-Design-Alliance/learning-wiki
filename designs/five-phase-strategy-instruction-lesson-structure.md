@@ -40,6 +40,17 @@ The intervention lesson followed a structured sequence of five phases: (1) orien
 ### Claims
 - [Strategy Instruction Improves Divergent Thinking](../claims/strategy-instruction-improves-divergent-thinking.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Orients learners on metacognitive knowledge by activating their prior conceptions of creativity.
+2. **Exemplification** (exemplify): [Worked Examples](../elements/worked-examples.md). Instructs metacognitive strategies by exemplifying divergent thinking with visual examples.
+3. **Strategy instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). Explains and exercises the twelve divergent thinking strategies with explicit instruction and teacher modeling.
+4. **Application** (apply): [Practice](../elements/practice.md). Has learners use the strategies independently on their own work.
+5. **Evaluation** (evaluate): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Evaluates learning through reflection and prediction, with whole-class discussion and peer feedback.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 
 - [Writing Lab six-lesson lesson-series pattern alternating divergent and convergent thinking with a fixed compare-contrast, generate, select, apply, evaluate activity cycle](writing-lab-alternating-divergent-convergent-lesson-pattern.md)

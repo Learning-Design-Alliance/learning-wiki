@@ -43,6 +43,13 @@ The article proposes a framework that integrates advanced LLMs (GPT-4o) as dynam
 - [Llm Moderator Persona Behavior Management Simulated](../claims/llm-moderator-persona-behavior-management-simulated.md) [+W]
 - [Llm Moderator Mean Latency 1 84 Seconds Simulated](../claims/llm-moderator-mean-latency-1-84-seconds-simulated.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group discussion** (discuss): [Collaborative Discussion](../elements/collaborative-discussion.md). Learners build understanding together in collaborative group discussions around dataset passages and Q&A.
+2. **Real-time moderation** (facilitate): [Moderation](../elements/moderation.md). A GPT-4o moderator facilitates the group's discussion as it happens.
+3. **Adaptive prompting** (steer): [Discussion Prompt](../elements/discussion-prompt.md). The moderator adjusts its prompts to the group's changing dynamics.
+4. **Adaptive feedback** (refine): no wiki element named. A multi-level feedback architecture refines the moderation to fit learners' evolving needs.
+
 ## Related Designs
 - 
 

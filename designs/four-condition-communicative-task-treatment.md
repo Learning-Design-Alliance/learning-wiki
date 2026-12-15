@@ -39,6 +39,13 @@ The treatment consisted of a series of communicative tasks carried out with nati
 ### Claims
 - [Modified Output Advanced Forms Predicts Question Development](../claims/modified-output-advanced-forms-predicts-question-development.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Communicative tasks** (Interact): [Peer Interaction](../elements/peer-interaction.md). Carry out a series of communicative tasks with native English speakers.
+2. **Negative feedback** (Correct): [Provide Feedback](../elements/provide-feedback.md). Receive negative feedback on their production under the conditions that provide it.
+3. **Modified output** (Revise): no wiki element named. Produce modified output in response to the feedback received.
+4. **Oral production tests** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete four oral production tests across the 8-week period to measure change.
+
 ## Related Designs
 - 
 

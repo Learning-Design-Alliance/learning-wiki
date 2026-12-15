@@ -43,6 +43,13 @@ The article describes a reproducible pattern for developing OSCE stations: an in
 ### Claims
 - [Large Scale Summative Pj Osce Feasible German Model Curriculum](../claims/large-scale-summative-pj-osce-feasible-german-model-curriculum.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **EPA-based station drafting** (frame): no wiki element named. An interdisciplinary team develops OSCE stations anchored in Entrustable Professional Activities, each built around a practical clinical skill with a communication subtask.
+2. **Structured workshop refinement** (refine): no wiki element named. Station developers, students, team members, and standardised patient programme representatives work together in structured workshops to refine the drafted stations.
+3. **Modified Angoff standard setting** (calibrate): [Criteria Development](../elements/criteria-development.md). The team sets the pass–fail cut scores for the stations using the modified Angoff method.
+4. **Large-scale summative OSCE** (assess): [Summative Assessment](../elements/summative-assessment.md). Final-year students take the large-scale summative PJ-OSCE made up of the 34 developed stations.
+
 ## Related Designs
 - 
 

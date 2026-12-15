@@ -39,6 +39,13 @@ The article proposes a prescriptive instructional design model for the Product D
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clarify the task** (frame): no wiki element named. Learners collect data to clarify the design task before concepting.
+2. **Conceptual design** (generate): [Representational Drawing](../elements/representational-drawing.md). Learners sketch early product concepts.
+3. **Design embodiment** (develop): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners develop the concept through CAD modelling.
+4. **Detailed design & final product** (produce): no wiki element named. Learners manufacture and validate a prototype as the final product.
+
 ## Related Designs
 - 
 

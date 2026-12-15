@@ -41,6 +41,16 @@ Within the 7E lessons, students were challenged to design practicums appropriate
 ### Claims
 - [Culture Based 7E Higher Critical Thinking Overall](../claims/culture-based-7e-higher-critical-thinking-overall.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cultural problem framing** (situates): no wiki element named. Presents local cultural phenomena and the discussed concepts as the setting the practicum must fit.
+2. **Worksheet-guided design** (guides): [Guided Inquiry](../elements/guided-inquiry.md). Structures the practicum-design task with a local culture-based worksheet.
+3. **Practicum design** (invents): [Invention](../elements/invention.md). Has students devise their own practicum, thinking critically about how to solve their problems.
+4. **Inquiry practice** (develops): [Inquiry](../elements/inquiry.md). Works the design task as an inquiry activity that practices metacognitive and wider learning skills.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

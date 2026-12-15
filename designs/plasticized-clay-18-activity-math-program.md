@@ -40,6 +40,14 @@ A structured art-activity program in which preschool children work with plastici
 - [Clay Activities Significant Pre Post Gain Overall](../claims/clay-activities-significant-pre-post-gain-overall.md) [+M]
 - [Plasticized Clay Art High Development Math Skills](../claims/plasticized-clay-art-high-development-math-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill screening** (identify): [Assess performance](../elements/assess-performance.md). Children take a researcher-made 30-point basic mathematics assessment to identify low basic mathematical skill before participation.
+2. **Clay activity practice** (practice): [Practice](../elements/practice.md). Children work with plasticized clay through structured art activities practicing the six basic mathematics skills.
+3. **Skill-by-skill activity cycle** (progress): no wiki element named. Move through three clay activities for each of the six skills, eighteen activities in all.
+4. **Scheduled short sessions** (pace): no wiki element named. Attend 30-minute clay sessions three mornings a week across the six-week program.
+5. **Post assessment** (measure): [Assess performance](../elements/assess-performance.md). Overall gain from before to after the clay activities is measured.
+
 ## Related Designs
 - 
 

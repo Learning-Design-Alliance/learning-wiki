@@ -43,6 +43,13 @@ A Data Retrieval Test is an open-book assessment in which "the notebook is taken
 - [Moodle Drt Reduced Marking Load](../claims/moodle-drt-reduced-marking-load.md) [+M]
 - [Drt Bootstrapping Peer Groups](../claims/drt-bootstrapping-peer-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Notebook training** (train): [Guided Practice](../elements/guided-practice.md). Learn laboratory notebook practice through a practice experiment with a guide-document at the start of first term.
+2. **Oral notebook checks** (correct): [Formative Assessment](../elements/formative-assessment.md). Attend twice-per-term one-to-one oral assessments of the notebook that give in-flight corrections.
+3. **Data Retrieval Test** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit an open-book Moodle quiz of questions on the notebook's contents under conditions where only the notebook may be used.
+4. **Page-referenced written answers** (cite): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Produce written answers that give page numbers so markers can cross-reference the notebook.
+
 ## Related Designs
 - 
 

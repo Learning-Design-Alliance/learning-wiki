@@ -41,6 +41,12 @@ An educational program combining an ambulatory clerkship, where each student int
 ### Claims
 - [Outpatient Narrative Irreproducibility](../claims/outpatient-narrative-irreproducibility.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real outpatient interview** (practice): [Practice](../elements/practice.md). Each student interviews a real outpatient for 30 minutes during the ambulatory clerkship.
+2. **Peer role-play as patient** (embody): [Role-Playing](../elements/role-playing.md). Students take the real outpatient's narrative as a scenario and act as the outpatient.
+3. **Videoed group debrief** (reflect): [Debrief](../elements/debrief.md). The videoed role-play is examined in structured group discussion with a supervising teacher.
+
 ## Related Designs
 - Four Quadrant Two Axis Patient Narrative Framework
 

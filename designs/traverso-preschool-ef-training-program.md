@@ -41,6 +41,14 @@ A short-term executive function training for 5-year-olds delivered in small grou
 - [Teacher Delivered Ef Training Improves Interference Suppression](../claims/teacher-delivered-ef-training-improves-interference-suppression.md) [+M]
 - [Ef Training Far Transfer Literacy](../claims/ef-training-far-transfer-literacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group session** (deliver): [Small-Group Instruction](../elements/small-group-instruction.md). Meets in a group of 5–8 children for ~30-minute sessions three times a week within the preschool curriculum.
+2. **Narrative frame** (frame): [Mission-Based Learning](../elements/mission-based-learning.md). Enters a story about helping two goblin friends that gives the games their goal.
+3. **Escalating game play** (practice): [Practice](../elements/practice.md). Plays games that demand progressively higher levels of inhibitory control and working memory.
+4. **Rotating roles** (enact): [Role-Playing](../elements/role-playing.md). Takes turns serving as director, referee, and player across the games.
+5. **Strategy debrief** (reflect): no wiki element named. Closes each session with a metacognitive discussion of the strategies used.
+
 ## Related Designs
 - 
 

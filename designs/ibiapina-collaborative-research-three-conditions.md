@@ -41,6 +41,15 @@ The intervention was designed under Ibiapina's collaborative research model, def
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Joint reflection** (reflect): [Reflection](../elements/reflection.md). Researcher and professor reflect together in reflective circles that link theory and practice.
+2. **Joint planning** (plan): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Researcher and professor jointly plan self-regulation actions through democratic decisions.
+3. **Developing self-regulation actions** (develop): [Collaboration](../elements/collaboration.md). Professor and researcher act as co-producers developing self-regulation actions for the classroom.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

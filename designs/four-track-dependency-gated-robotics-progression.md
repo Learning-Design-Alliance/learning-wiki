@@ -43,6 +43,16 @@ The curriculum organizes content into four coordinated tracks connecting discipl
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): running the four discipline tracks (ME, Build, EE, CS+AI) as separate focused instruction that converges on one shared robot artifact, with dependency gates like the power-on check and standing test serving as the points where the disciplines combine
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mechanical concepts** (introduce): [Prediction](../elements/prediction.md). Connect geometry, balance, and motion to predictions about robot behavior.
+2. **Assembly practice** (practice): [Practice](../elements/practice.md). Turn assembly into practice in interpreting instructions and diagnosing faults.
+3. **Electrical safety** (prepare): no wiki element named. Develop safe working practices before any power-on of the robot.
+4. **Dependency gate** (gate): [Mastery Progression](../elements/mastery-progression.md). Pass the electrical power-on gate and standing test before advancing to hardware control.
+5. **Simulation work** (explore): [Simulation](../elements/simulation.md). Begin simulation independently for early conceptual progress.
+6. **On-robot integration** (combine): no wiki element named. Bring the four disciplines together on the shared robot at the dependency gates.
+7. **Debrief** (consolidate): no wiki element named. Revisit concepts introduced immediately before their application in debriefs.
+
 ## Related Designs
 
 - [MLME: an open-access, project-based AI curriculum for thermal engineering totaling 39.1 hours with four core projects and three optional projects](mlme-course-thermal-ai-curriculum.md)

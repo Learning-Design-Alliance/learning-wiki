@@ -41,6 +41,13 @@ sources:
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](../claims/sage-worksheet-theory-plus-interactive-examples.md) [+W]
 - [Використання розроблених моделей підвищує ефективність засвоєння математичних понять і активізує пізнавальну та дослідницьку діяльність студентів (авторська оцінка)](../claims/sage-models-increase-effectiveness-cognitive-activity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Графічна інтерпретація** (Візуалізувати): [Creating Visual Representations](../elements/creating-visual-representations.md). Студенти інтерпретують математичні моделі та теоретичні поняття графічно за допомогою Sage.
+2. **Автоматизація обчислень** (Розвантажити рутину): [Automaticity](../elements/automaticity.md). Sage бере на себе рутинні обчислення, звільняючи студентів для осмислення понять.
+3. **Самостійна робота** (Підтримати практику): no wiki element named. Студенти працюють самостійно з Sage-матеріалами поза аудиторією, з підтримкою ресурсів.
+4. **Математичні дослідження** (Дослідити): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Студенти виконують математичні дослідження, застосовуючи розвинені дослідницькі вміння.
+
 ## Related Designs
 
 - [Cloud-oriented program-methodical complex as a structured set of Sage worksheets, Jupyter notebooks and tex documents](cloud-oriented-program-methodical-complex.md)

@@ -40,6 +40,18 @@ A course at Chalmers University of Technology, developed from the study's result
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group meetings** (articulate): no wiki element named. Meet in groups of 6 to 8 students with a supervisor to articulate their learning.
+2. **Observe study situation** (ground): no wiki element named. Take the starting point of assignments in observations of their own study situations.
+3. **Study diary** (document): [Reflection](../elements/reflection.md). Keep a study diary on their learning during the semester.
+4. **Teacher interview** (inquire): no wiki element named. Interview a teacher as one of the course assignments.
+5. **Reflective essay** (argue): [Argument Construction](../elements/argument-construction.md). Write reflective essays using academic argumentation from observation through reasoning to conclusion.
+6. **Supervisor feedback** (refine): [Feedback](../elements/feedback.md). Receive supervisor feedback on their reflective essays, similar to peer review.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

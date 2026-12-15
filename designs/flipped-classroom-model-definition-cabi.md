@@ -45,6 +45,13 @@ The article defines the FC Model as "a new pedagogical model where the instructo
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning content delivery to out-of-class online videos (Khan Academy) and reserving in-person time for interactive practice and feedback (Kahoot quizzes, group presentations)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Out-of-class video learning** (content delivery): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watches predetermined Khan Academy videos the instructor shares asynchronously on an outside platform.
+2. **In-class Kahoot quizzes** (retrieval practice): [Practice Testing](../elements/practice-testing.md). Answers Kahoot quizzes in class as an interactive learning activity.
+3. **Group presentations** (application): no wiki element named. Presents in groups, explaining content to peers during active, collaborative class sessions.
+4. **Monitoring and feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate feedback while the instructor monitors progress and assesses outputs.
+
 ## Related Designs
 - 
 

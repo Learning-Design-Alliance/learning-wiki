@@ -43,6 +43,13 @@ The Quantum Technologies Education for Everyone (QuTE4E) project developed a res
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Creative engagement** (spark ideas): no wiki element named. Learners creatively generate their own questions and ideas about quantum technology.
+2. **Experimentation** (investigate): [Experimentation](../elements/experimentation.md). Learners test their ideas through hands-on experimentation with toolbox resources.
+3. **Formalisation** (consolidate): no wiki element named. Learners formalise their experimental findings into disciplined scientific accounts.
+4. **Public outreach** (share publicly): no wiki element named. Learners share their culturo-scientific stories with real public audiences at outreach events.
+
 ## Related Designs
 - 
 

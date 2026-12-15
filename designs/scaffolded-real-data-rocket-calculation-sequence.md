@@ -41,6 +41,18 @@ The unit's task set is ordered from simple to complex: an astronaut 'shot-put' i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weightless shot-put analogy** (analogize): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Applies the rocket equation to a 10 kg mass thrown at 10 m/s in weightlessness.
+2. **Apollo 11 flight profile** (plot data): [Data Analysis](../elements/data-analysis.md). Plot the Apollo 11 flight profile from a printed telemetry table.
+3. **First-stage calculations** (compute): [Application](../elements/application.md). Compute first-stage propellant mass flow, end-of-burn velocity and thrust.
+4. **Second-stage tank heights** (compute): [Application](../elements/application.md). Determine second-stage tank heights from propellant masses and densities.
+5. **Earth-rotation velocity** (estimate): [Application](../elements/application.md). Add Earth-rotation velocity at Cape Canaveral to orbital speed.
+6. **Trans-lunar injection burn** (evaluate): [Application](../elements/application.md). Assess the gentleness of the trans-lunar injection burn.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

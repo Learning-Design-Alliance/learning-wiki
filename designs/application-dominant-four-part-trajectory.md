@@ -40,6 +40,17 @@ The redesigned course is organised into four parts - Foundation, Understanding P
 ### Claims
 - [Section Counts Show Interleaved Checkpoints](../claims/section-counts-show-interleaved-checkpoints.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundation** (establish basics): no wiki element named. Opens the four-part trajectory with foundational content before any Python work.
+2. **Understanding Python** (teach concepts): no wiki element named. Builds conceptual understanding of Python through the course's lectures.
+3. **Applying Python** (practice application): [Application](../elements/application.md). Takes most of the term as the application-heavy main part where learners develop, assess, and extend programs.
+4. **Interleaved checkpoints** (support application): [Procedural Information](../elements/procedural-information.md). Interleaves concise Structure and Procedure units with the application work to prevent rote pattern copying.
+5. **Case study** (integrate skills): [Case Study](../elements/case-study.md). Closes the trajectory with a case study applying the course's skills.
+
+## Principles Applied
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ In this lab pattern, students must determine the magnetopause location in simula
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physical-process background** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Lab materials explain the magnetopause and pressure balance so students know what signals to look for.
+2. **Open boundary-location task** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Determine where the magnetopause lies in simulation plots with no method prescribed to them.
+3. **Close graph examination** (analyze): [Data Analysis](../elements/data-analysis.md). Inspect the simulation plots of multiple plasma parameters closely to judge where the boundary sits.
+4. **Owning the interpretive decision** (decide): [Decision-Making](../elements/decision-making.md). Apply self-defined standards to fix the boundary location, with instructor help available but the choice still theirs.
+
 ## Examples
 -
 

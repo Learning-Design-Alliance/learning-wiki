@@ -44,6 +44,12 @@ The article's design guidance is that a single open-ended affective question, an
 - [Brief Concern Text Associates Within Person Wearable Outcomes](../claims/brief-concern-text-associates-within-person-wearable-outcomes.md) [+W]
 - [Topic Classification Null Affective More Signal](../claims/topic-classification-null-affective-more-signal.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Passive sensing** (Monitors physiology): no wiki element named. Wear the study wearable so physiological outcome data accrue passively over each two-week window.
+2. **Affective check-in** (Surfaces affect): [Check In](../elements/check-in.md). Answer a single open-ended concern question in their own words every two months via the study mobile application.
+3. **Contextualize & detect** (Interprets signals): no wiki element named. Have their few-word worry answers paired with wearable outcomes so the sensor data gain psychological context and distress can be caught early for outreach.
+
 ## Related Designs
 
 - [Wearable GSR and heart rate physiological collection system on Raspberry Pi](raspberry-pi-gsr-hr-physiological-collection-system.md)

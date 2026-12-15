@@ -45,6 +45,18 @@ Each section of the FEA-based learning module followed a fixed internal structur
 - [Performance-objective-driven curriculum pattern pairing each stated objective with matched student activities](objective-activity-matched-curriculum-guide-pattern.md)
 - [Blended off-the-job and on-the-job module structure for supervisor training](off-job-on-job-module-blend.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Educational objective** (orients): no wiki element named. States the educational objective the section targets.
+2. **Problem description** (poses problem): [Problem Presentation](../elements/problem-presentation.md). Describes the heat transfer problem and analyses its objective.
+3. **Mathematical equation** (formulates): no wiki element named. Presents the mathematical equation governing the problem.
+4. **FE analysis steps** (guides procedure): [Procedural Information](../elements/procedural-information.md). Walks learners through the general steps of the FE analysis in the commercial FEA package.
+5. **Comparison** (verifies): [Comparing Cases](../elements/comparing-cases.md). Compares the analytical and numerical analyses to verify the FEA result.
+6. **Summary and discussion** (consolidates): no wiki element named. Closes the section with a summary and discussion of the findings.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Examples
 
 - [Predictability: Environment & Structure](../strategies/predictability-environment-structure.md)

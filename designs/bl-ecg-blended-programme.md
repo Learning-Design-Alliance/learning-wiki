@@ -46,6 +46,12 @@ The programme rebuilt ECG content into a three-level knowledge system of typical
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning ECG content delivery to online self-paced micro-lesson study blocks on Tencent Classroom while reserving the two offline sessions for interactive Question-and-Answer work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study outline** (orient): [Advance Organizers](../elements/advance-organizers.md). Work from the study outline that structures each self-study block.
+2. **Micro-lesson viewing** (instruct): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch two to four micro-lesson videos per block on Tencent Classroom.
+3. **Offline Q&A session** (clarify): [Class Discussion](../elements/class-discussion.md). Attend the two offline sessions to raise and resolve questions on the self-studied ECG content.
+
 ## Related Designs
 - 
 

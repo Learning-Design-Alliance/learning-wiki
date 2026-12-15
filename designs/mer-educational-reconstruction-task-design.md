@@ -39,6 +39,12 @@ The article adopts the Model of Educational Reconstruction, whose "core idea is 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clarify the science content** (analyze): no wiki element named. Clarifies and analyzes the science content before designing.
+2. **Investigate student perspectives** (investigate): [Audience Analysis](../elements/audience-analysis.md). Investigates students' perspectives such as interests and preconceptions.
+3. **Integrate and design iteratively** (design): no wiki element named. Iteratively integrates content analysis and student perspectives to design and evaluate the learning environment.
+
 ## Related Designs
 - 
 

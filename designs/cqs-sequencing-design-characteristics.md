@@ -39,6 +39,17 @@ The article's own design characteristics for sequencing clicker questions: quest
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiar starting point** (Anchor): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Begin with a familiar two spin-1/2 system and one representation at a time before anything new.
+2. **Stable adjacent questions** (Stabilize): no wiki element named. Sequence questions so that neither concept nor context changes between neighbors, to prevent overload.
+3. **Extension to higher dimensions** (Extend): no wiki element named. Move learners from the familiar two spin-1/2 system into higher-dimensional product spaces.
+4. **Abstract-concrete mix** (Deepen): [Conceptual Questioning](../elements/conceptual-questioning.md). Interleave abstract and concrete questions so students build a good grasp of the concepts.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+- [Cognitive Load Management](../principles/cognitive-load-management.md)
+
 ## Related Designs
 - Addition Angular Momentum Cqs Element
 

@@ -40,6 +40,13 @@ ISU developed a regular course 'Introduction to experimental astroparticle physi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (present theory): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend about ten lectures building the theoretical part on ultra-high-energy cosmic rays, detection methods, and gamma- and neutrino astronomy.
+2. **Seminars** (introduce tools): no wiki element named. Get introduced to C/C++ and Python and the analysis frameworks ROOT, numpy, scipy and matplotlib.
+3. **Laboratory measurements** (hands-on measurement): [Experimentation](../elements/experimentation.md). Work with the three laboratory setups to become familiar with astrophysics detectors and perform measurements on them.
+4. **Data analysis** (analyze and interpret): [Data Analysis](../elements/data-analysis.md). Analyze and interpret the data taken from the laboratory measurements.
+
 ## Related Designs
 - 
 

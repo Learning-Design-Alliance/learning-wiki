@@ -41,6 +41,13 @@ The article constructs a poster-design model from Claude Bremond's logic of narr
 ### Claims
 - [Narrative Theory Instruction Improved Total Poster Design Score](../claims/narrative-theory-instruction-improved-total-poster-design-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select source story** (anchor): no wiki element named. Students select an authentic news item or story as the inspiration for the poster topic.
+2. **Extract keywords** (distill): no wiki element named. Learners extract keywords from the story's language to form the narrative statement.
+3. **Symbolic instantiation** (translate): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners transform the keywords into feasible symbols to draft the poster.
+4. **Technique application** (craft): no wiki element named. Learners choose design techniques by their own judgment to complete the poster.
+
 ## Related Designs
 - 
 

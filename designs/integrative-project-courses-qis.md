@@ -41,6 +41,14 @@ The program includes five integrative project (IP) courses spanning from three-w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **IP in Quantum Programming** (acclimate): no wiki element named. Begin with smaller integrative projects that acclimate students to the format.
+2. **Quantum Solutions** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Apply disciplinary knowledge to real-world problems in student teams.
+3. **Science Popularization** (communicate): no wiki element named. Develop communication through a science popularization project.
+4. **Entrepreneurial Project** (venture): no wiki element named. Take on an entrepreneurial team project.
+5. **Specialty Project** (specialize): no wiki element named. Complete a personalized project aligned with career plans.
+
 ## Related Designs
 - Udes Qis Undergraduate Program
 

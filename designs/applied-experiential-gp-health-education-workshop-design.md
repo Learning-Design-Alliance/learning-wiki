@@ -47,6 +47,21 @@ The workshop combined short didactic presentations on adolescent health topics w
 - [Gp Adolescent Health Workshop Knowledge Increase](../claims/gp-adolescent-health-workshop-knowledge-increase.md) [+M]
 - [Gp Adolescent Health Workshop Confidence Teaching Increase](../claims/gp-adolescent-health-workshop-confidence-teaching-increase.md) [+M]
 
+## Patterns Used
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): interleaving didactic study of adolescent health content, training in research-informed experiential teaching strategies, and collaborative planning and delivery of real health education sessions in schools as its content, pedagogy, and authentic-practice strands
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic presentations** (present content): [Direct instruction](../elements/direct-instruction.md). Deliver short didactic presentations on adolescent health topics.
+2. **Skills practice** (build skill): [Practice](../elements/practice.md). Train participants in experiential, learner-centred teaching strategies through practicing skills.
+3. **Direct feedback** (correct performance): [Provide Feedback](../elements/provide-feedback.md). Give participants direct feedback on their practice.
+4. **Coaching** (guide practice): [Provide guidance](../elements/provide-guidance.md). Coach participants as they develop learner-centred teaching strategies.
+5. **Peer collaboration** (discuss together): [Peer Discussion](../elements/peer-discussion.md). Collaborate with peers and explore topics in small group discussions.
+6. **Authentic field experience** (apply learning): [Application](../elements/application.md). Apply workshop learning by collaboratively planning and delivering health education sessions in schools.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,15 @@ Page design B is the article's more informative and explainable diagnostic inter
 ### Claims
 - [Page Design B Outperforms A Engagement](../claims/page-design-b-outperforms-a-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take the diagnostic test** (diagnose): [Assess performance](../elements/assess-performance.md). Take the Santa mobile ITS diagnostic test as a new incoming user.
+2. **See estimated results** (report): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). View the Estimated Score and the Analysis of Problem-Solving Process computed by the back-end AI models.
+3. **Read the skill profile** (profile): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Read the five-skill radar chart to understand strengths and weaknesses.
+4. **Compare with similar users** (benchmark): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Check the Analysis of Users Similar to You via peer comparison curves for users at a similar level.
+5. **Follow the personalized plan** (recommend): no wiki element named. Study the Recommended Lectures and Adaptively Offered Curriculum computed from similar users' progress.
+6. **Study toward the target** (continue): no wiki element named. Keep studying with the adaptively offered curriculum toward the target score.
+
 ## Related Designs
 - Santa Mobile Its Toeic
 

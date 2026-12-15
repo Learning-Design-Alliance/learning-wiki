@@ -39,6 +39,16 @@ A non-guided learning program in which an experienced endoscopist reviewed the N
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classification review** (study): [Assigned Readings](../elements/assigned-readings.md). The endoscopist reviews the NICE classification to build foundational knowledge of polyp optical characteristics.
+2. **Still-picture study** (example study): no wiki element named. Uses a validated published set of still pictures to identify the main optical characteristics of hyperplastic and adenomatous polyps under narrow band imaging.
+3. **In-vivo application** (practice): [Practice](../elements/practice.md). Applies the NICE classification to 50 consecutive colorectal lesions from CRC screening colonoscopies.
+4. **Pathology self-feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Self-administers corrective feedback by checking each in-vivo diagnosis against the pathology result.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

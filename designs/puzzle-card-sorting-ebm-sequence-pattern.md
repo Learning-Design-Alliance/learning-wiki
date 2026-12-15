@@ -44,6 +44,15 @@ The intervention used puzzle materials designed as "card-sorting and sequencing 
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): sequencing its card-sorting puzzles through the full EBM pathway — clinical scenario trigger, PICO question formulation, search strategies, critical appraisal, and evidence-informed decision — as the cycle's phases adapted to clerkship card-sort activities
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario encounter** (Presents the case): [Problem Scenario](../elements/problem-scenario.md). Meets a simulated clinical scenario whose shuffled component cards must be organized.
+2. **Question formulation** (Frames the question): [Question Formulation](../elements/question-formulation.md). Builds the PICO question from the patient history elements in the cards.
+3. **Search strategy** (Plans evidence seeking): no wiki element named. Sequences the evidence-searching strategy cards for the scenario.
+4. **Critical appraisal** (Judges the evidence): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Matches critical appraisal indicators and evaluates the selected studies.
+5. **Clinical decision** (Commits to action): [Decision-Making](../elements/decision-making.md). Completes the pathway with the final evidence-informed clinical decision.
+6. **Facilitator feedback** (Corrects and consolidates): [Formative Assessment](../elements/formative-assessment.md). Receives structured feedback from an EBM-expert facilitator during small-group work.
+
 ## Related Designs
 - 
 

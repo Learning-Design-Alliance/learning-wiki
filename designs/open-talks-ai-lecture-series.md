@@ -43,6 +43,13 @@ The Open Talks are an annual cycle of lectures open to students, researchers, in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Organize the event** (organize): no wiki element named. Students run the whole series themselves, handling themes, speaker invitations, scheduling, publicity, moderation, and documentation.
+2. **Present research** (present): [Public Speaking](../elements/public-speaking.md). Students deliver talks on their own research outcomes to the open audience, building scientific communication experience.
+3. **Publish recordings** (share): [Public Display](../elements/public-display.md). Every talk is recorded and released publicly so anyone beyond the event can watch it.
+4. **Integrate into courses** (reinforce): [Lectures](../elements/lectures.md). Talks that match course topics are folded into undergraduate and graduate courses as complementary learning resources.
+
 ## Related Designs
 
 - [Bespoke: a five-stage pipeline that regenerates a complete industry-personalized lecture video from a seed transcript](bespoke-lecture-video-generation-pipeline.md)

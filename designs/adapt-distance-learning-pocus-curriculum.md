@@ -42,6 +42,14 @@ The ADAPT curriculum is a multi-institutional online POCUS program described in 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-learning** (prepare): [Assigned Readings](../elements/assigned-readings.md). Complete pre-learning via educational blogs, videos and journal articles before instruction.
+2. **Online lectures** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend online lectures delivering the program's core POCUS content.
+3. **Image review QA** (assess): [Formative Assessment](../elements/formative-assessment.md). Take part in weekly image review quality assurance of scans.
+4. **Gamified quizzes** (practice): [Practice Testing](../elements/practice-testing.md). Answer POCUS questions on gamified quiz platforms.
+5. **Teleguided self-scanning** (guided practice): [Guided Practice](../elements/guided-practice.md). Self-scan with handheld ultrasound while receiving remote teleguidance.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ An active, participatory learning workshop prepared with a clinical psychologist
 - [Discussion Group Workshop Higher Osce Breaking Bad News](../claims/discussion-group-workshop-higher-osce-breaking-bad-news.md) [+M]
 - [Blinded Evaluator Detects Additional Training](../claims/blinded-evaluator-detects-additional-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video viewing** (observe models): no wiki element named. Students view three videos about breaking bad news.
+2. **Group dialogue** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). The multidisciplinary group holds discussion and dialogue after the videos.
+3. **Collective guide development** (co-construct): no wiki element named. The group develops a guide on good practice in breaking bad news through collective intelligence.
+4. **Guideline distribution** (distribute resource): [Provide guidance](../elements/provide-guidance.md). Copies of the S-P-w-ICE-S guidelines are given to the students.
+
 ## Related Designs
 - 
 

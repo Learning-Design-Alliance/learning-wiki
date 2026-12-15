@@ -41,6 +41,12 @@ The Quantum Entrepreneurship Lab is "a multi-disciplinary, one semester course a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team research projects** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Technical students work in teams on industry-relevant quantum research topics under academic supervision.
+2. **Commercialization study** (study): no wiki element named. Business students study commercialization in parallel with the technical team projects.
+3. **Midway integration** (integrate, assess): [Application of Knowledge](../elements/application-of-knowledge.md). Selected business students join the technical teams to assess turning scientific concepts into viable business solutions.
+
 ## Related Designs
 - [Qel Startup Journey Course Structure](qel-startup-journey-course-structure.md)
 

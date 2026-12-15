@@ -42,6 +42,13 @@ D-UDA (unità didattica di apprendimento digitale) is a website-based digital le
 
 - [Children navigating D-UDA alone at home reported lower ease for distance learning than for solo usability](../claims/duda-flipped-survey-factors.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual classroom** (Practice): no wiki element named. Works through logic puzzles aligned with INVALSI national test frameworks.
+2. **Multisensory Scratch games** (Play): [Digital Tools](../elements/digital-tools.md). Plays multisensory mathematics games built in Scratch.
+3. **Domus escape room** (Challenge): no wiki element named. Solves the escape room's goal-oriented puzzle challenge in the virtual archeological site.
+4. **Robot programming** (Program): no wiki element named. Programs a robot in OpenRoberta and tests how it behaves.
+
 ## Related Designs
 
 - [Sequential educational escape room structure for a digital learning unit](sequential-educational-escape-room-dlu.md)

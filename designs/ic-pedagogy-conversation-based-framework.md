@@ -43,6 +43,13 @@ The Instructional Conversation pedagogy centers on educational discussion in whi
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set conversational goals** (prepare): no wiki element named. Each student determines their individual goals for the conversation before the activity begins.
+2. **Joint productive activity** (create): [Peer Collaboration](../elements/peer-collaboration.md). Students complete a content-related task together through collaboration, producing a tangible product such as a t-chart.
+3. **Student-led conversation** (lead): [Peer Discussion](../elements/peer-discussion.md). Students run the talk themselves, asking one another questions about the topic while the teacher stays out of the conversation.
+4. **Instructional conversation** (co-construct): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The teacher adjusts their side of the talk toward the student's intended meaning so teacher and student form an authentic idea or conclusion together.
+
 ## Related Designs
 - 
 

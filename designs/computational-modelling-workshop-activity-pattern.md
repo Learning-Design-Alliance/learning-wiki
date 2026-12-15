@@ -42,6 +42,13 @@ The course component consisted of interactive and exploratory workshop activitie
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](../claims/modellus-activities-identify-resolve-student-difficulties.md) [+W]
 - [Pairs managed mutual awareness through spatial and temporal affordances and developed attention-getting protocols finer-grained than turn-taking](../claims/awareness-attention-management-shared-workspaces.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided pair protocols** (explore): [Guided Inquiry](../elements/guided-inquiry.md). Work in pairs, one per computer, through exploratory workshop protocols with embedded video support.
+2. **Pair problem analysis** (analyse): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Analyse and discuss problems on their own using guidelines from lectures and protocols.
+3. **Teacher accompaniment** (support): [Provide guidance](../elements/provide-guidance.md). Receive continuous accompaniment and help from teachers while working through the activities.
+4. **Whole-class discussion** (clarify): [Class Discussion](../elements/class-discussion.md). Join global class discussions held to keep pace and clarify doubts.
+
 ## Related Designs
 
 - [Small-group session structure pairing a computer simulation with a manual of guided physiologic experiments](simulation-manual-small-group-experiment-pattern.md)

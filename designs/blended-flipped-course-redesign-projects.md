@@ -41,6 +41,19 @@ In a 2019 action-research innovation of the course Methods of Physical Problems 
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): running the Methods of Physical Problems Solving course as an extensive blend of online and in-person work (with flipped learning), shifting in-person time to practice while assessment draws on ongoing independent online work
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior-knowledge base** (activate): no wiki element named. Draws on prior knowledge from general and theoretical STEM courses as the foundation for the new course.
+2. **Flipped preparation** (prepare): no wiki element named. Studies course content independently before class within the blended and flipped format.
+3. **Modeling and visualization** (model): [Creating Visual Representations](../elements/creating-visual-representations.md). Builds physical models and visualizations of problems with strong support from digital technologies.
+4. **Ongoing project assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Carries out ongoing independent work on assignments and projects whose outcomes replace traditional credit tests.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

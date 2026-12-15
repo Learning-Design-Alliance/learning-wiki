@@ -41,6 +41,17 @@ The authors argue that nutrition and lifestyle-management teaching should promot
 ### Claims
 - [Ebm Obesity Session Positive Perception](../claims/ebm-obesity-session-positive-perception.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): running its single collaborative session as an EBM inquiry cycle: the obesity clinical scenario serves as the authentic trigger, students formulate the question, search and interpret/appraise a recent EBM article, and apply the findings to justify personalized lifestyle-management recommendations
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **EBM article resource** (prepare): no wiki element named. Work from a relevant, recently published EBM article as the resource for the active session.
+2. **Clinical scenario anchor** (anchor): [Problem Scenario](../elements/problem-scenario.md). Anchor the group work in a clinical scenario frequently encountered in practice.
+3. **Active collaborative session** (collaborate): [In-Class Activities](../elements/in-class-activities.md). Integrate EBM, clinical decision-making, nutrition, exercise, and personalized patient care in one active session.
+4. **Peer education** (exchange): [Peer Teaching](../elements/peer-teaching.md). Instruct one another across multiple topics through collaborative peer education.
+5. **Lifestyle recommendations** (decide): no wiki element named. Make lifestyle-management recommendations together to build confidence.
+
 ## Related Designs
 - 
 

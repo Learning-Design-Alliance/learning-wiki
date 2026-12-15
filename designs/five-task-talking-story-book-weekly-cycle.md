@@ -48,6 +48,15 @@ The article describes a weekly instructional cycle built around one talking stor
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing each week's instruction around one talking story book: learners listen to the read-aloud story, then retell it, answer comprehension questions, and complete follow-up tasks (phonics word completion, written story ending) that extend the story into target skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Listen to the story** (input): [Audiobooks](../elements/audiobooks.md). Listen to the week's talking story book read aloud once or twice.
+2. **Memory-based understanding** (recall): [Retrieval](../elements/retrieval.md). Complete Task One, answering from memory of the heard story to show auditory memory.
+3. **Retell the story** (retell): no wiki element named. Retell the narrative in their own words to show sequencing.
+4. **True-false questions** (check): [Assess performance](../elements/assess-performance.md). Answer true-false questions checking comprehension of the story.
+5. **Phonics word completion** (practice): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Complete words phonically to show phonics discrimination.
+6. **Write the ending** (produce): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Write a conclusion or completion of 3-5 lines finishing the story.
+
 ## Related Designs
 
 - [Minimal-integration illustrated hero's-journey story woven through an existing lecture sequence](illustrated-heros-journey-story-pattern.md)

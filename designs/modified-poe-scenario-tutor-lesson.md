@@ -57,6 +57,17 @@ A lesson-level design in which tutors work through authentic scenarios following
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each scenario-based tutor lesson so tutors predict the best tutoring response, explain their prediction, then observe the research-recommended approach with feedback before a transfer scenario
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest scenario** (assess baseline): [Scenario-Based Learning](../elements/scenario-based-learning.md). Tutors work through an analogous tutoring scenario as a pretest before instruction.
+2. **Predict** (elicit prediction): [Prediction](../elements/prediction.md). Tutors predict the best tutoring response via an open-ended question and an MCQ.
+3. **Explain** (justify prediction): [Justification & Argumentation](../elements/justification-argumentation.md). Tutors explain the reasoning behind their prediction using open-ended and multiple-choice items.
+4. **Observe** (model approach): [Modeling](../elements/modeling.md). Tutors observe the research-recommended tutoring approach and receive feedback on their prediction.
+5. **Posttest transfer** (assess transfer): [Transfer Tasks](../elements/transfer-tasks.md). Tutors complete an analogous transfer scenario as a posttest, following the same pattern.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Modified predict-observe-explain (POE) instructional design for scenario-based tutor lessons](modified-poe-scenario-tutor-lessons.md)

@@ -41,6 +41,14 @@ The article's instructional pattern organizes each weekly reading lesson into a 
 ### Claims
 - [Learning Style Activities Improve Efl Reading Comprehension](../claims/learning-style-activities-improve-efl-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Open each weekly reading lesson with a short warm-up period.
+2. **Pre-reading** (activate): [Pre-Reading Activities](../elements/pre-reading-activities.md). Activate background knowledge before the text is read.
+3. **While-reading** (guide): [Provide guidance](../elements/provide-guidance.md). Guide strategic reading of the text.
+4. **Post-reading** (extend): no wiki element named. Extend the content through other skills.
+5. **Evaluation** (assess): [Assess performance](../elements/assess-performance.md). Evaluate learners on a similar text.
+
 ## Related Designs
 
 - [Ten-phase JiTT lesson sequence for English reading and writing with vocational students](jitt-ten-phase-english-lesson-pattern.md)

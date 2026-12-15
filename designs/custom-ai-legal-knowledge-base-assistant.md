@@ -39,6 +39,12 @@ The method's operational key tool in both units was a custom AI built on free-ti
 ### Claims
 - No Ai Incidents Under Human In The Loop Policy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Load the curated base** (setup): no wiki element named. Load the unit's normative base and pertinent documents into the custom AI before use.
+2. **De-identify the case** (safeguard): no wiki element named. Strip names, case numbers, and identifiable data from the concrete case before it enters the tool.
+3. **Query the assistant** (support): [Provide guidance](../elements/provide-guidance.md). Put normative questions and drafting requests to the assistant and get answers anchored in the loaded base.
+
 ## Related Designs
 
 - [Seven unit-specific custom GPT chatbots for pharmaceutical science units](seven-co-created-cgpt-chatbots-pharmaceutical-science.md)

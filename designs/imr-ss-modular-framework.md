@@ -40,6 +40,15 @@ The authors propose a modular curriculum framework for immersive mixed reality s
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (Orient): no wiki element named. Prepares learners with the surgical procedure broken down through expert-led cognitive task analysis.
+2. **Exploration** (Explore): no wiki element named. Guides learners through the teaching module's structured exploration of the procedure.
+3. **Exercise** (Rehearse): [Practice](../elements/practice.md). Has learners rehearse the procedure in immersive mixed reality as part of the teaching cycle.
+4. **Reflection** (Reflect): no wiki element named. Closes the teaching cycle by having learners reflect on their exercise performance.
+5. **Hands-on practice** (Transfer): [Simulation](../elements/simulation.md). Lets learners practice on patient-specific physical models synchronized with holographic digital twins.
+6. **Assessment and feedback** (Assess): [Assess performance](../elements/assess-performance.md). Tracks process errors and safety breaches against expert thresholds and closes the loop with real-time multimodal feedback.
+
 ## Related Designs
 
 - Imr Ss System Element

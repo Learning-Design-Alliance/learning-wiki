@@ -39,6 +39,12 @@ The study's vocabulary tests were extracted from an ESP textbook of "twenty shor
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (assess baseline): [Assess performance](../elements/assess-performance.md). Take the test of incidental vocabularies drawn from the SAMT textbook before the DA sessions.
+2. **DA sessions** (read passages): [Assigned Readings](../elements/assigned-readings.md). Work through two textbook passages matched for readability and vocabulary profile.
+3. **Post-test** (assess gains): [Assess performance](../elements/assess-performance.md). Retake the incidental-vocabulary test to measure learning gains.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ Think-Pair-Share is a cooperative discussion technique, initially proposed by Ly
 ## Patterns Used
 - [Think-Pair-Share](../patterns/think-pair-share.md): structuring EFL speaking practice as the pattern's three phases — individual reflection on a prompt, partner rehearsal with peer support, then public oral sharing — across four sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Think** (independent reflection): [Individual Response](../elements/individual-response.md). Learners reflect independently on a speaking prompt related to the lesson topic.
+2. **Pair** (peer rehearsal): [Peer Discussion](../elements/peer-discussion.md). Learners exchange ideas with a partner, rehearsing expressions and receiving peer support.
+3. **Share** (public sharing): [Whole-Class Sharing](../elements/whole-class-sharing.md). Learners present the outcome of their pair discussion to the whole class orally.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

@@ -38,6 +38,16 @@ A speculative clip-on augmentation positioned between the bridge and fingerboard
 ### Claims
 - [Blv Bow Drift Late Detection Over Gripping](../claims/blv-bow-drift-late-detection-over-gripping.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practice with the augmentation** (repeated practice): [Drill & Practice](../elements/drill-practice.md). Repeat bow strokes with the clip-on track as a learning companion to build muscle memory.
+2. **Sense drift through friction** (feedback): [Provide Feedback](../elements/provide-feedback.md). Perceive bow deviation and contact-point change non-visually as graded friction increases.
+3. **Correct mid-stroke** (correction): [Immediate Feedback](../elements/immediate-feedback.md). Adjust the bow during the stroke using continuous low-attention feedback.
+4. **Review post-practice summary** (reflection): no wiki element named. Consolidate bow-lane control using post-practice summaries as scaffolding.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 
 - [Augmented bow hold aid with finger pressure force mapping](augmented-bow-hold-aid-force-mapping.md)

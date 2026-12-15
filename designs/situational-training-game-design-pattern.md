@@ -43,6 +43,14 @@ A reusable lesson/game-level design pattern for cognitive training games: embed 
 - Situational Games Higher Confidence Motivation [+M]
 - No Game Experience Difference Training Vs Casual [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter authentic scenario** (situates): [Problem Scenario](../elements/problem-scenario.md). Embeds the cognitive task in a real-life setting such as a restaurant or apartment.
+2. **Select difficulty** (calibrates): no wiki element named. Learner picks a difficulty level within the staged progression.
+3. **Perform EF task** (trains): [Learning Mechanic](../elements/learning-mechanic.md). Repeats a classic cognitive task targeting one EF sub-skill under a time limit.
+4. **Immediate feedback** (reinforces): [Immediate Feedback](../elements/immediate-feedback.md). Sound effects and animations respond to each attempt.
+5. **Score and advance** (motivates): [Gamification](../elements/gamification.md). Timers and scoring across progressive stages serve achievement-oriented motives.
+
 ## Related Designs
 
 - [Situational cognitive training game framework](situational-cognitive-training-game-framework.md)

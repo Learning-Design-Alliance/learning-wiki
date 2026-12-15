@@ -42,6 +42,15 @@ Two 75-hour professional development micro-credential courses, "Einsteinian phys
 - [Mc1 Relevance Gap Drove Curriculum Refinement](../claims/mc1-relevance-gap-drove-curriculum-refinement.md) [+M]
 - [Mc2 Online Course High Confidence](../claims/mc2-online-course-high-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-recorded videos** (deliver content): no wiki element named. Watch pre-recorded videos of course content as part of the online MC2 delivery.
+2. **Presentations** (instruct): [Lectures](../elements/lectures.md). Receive presentations on Einsteinian physics topics such as photons, curved space and gravitational waves.
+3. **Activities** (practice): [Concrete Modeling](../elements/concrete-modeling.md). Take part in activity-based learning using models and toys to make Einsteinian physics tangible.
+4. **Self-study** (study): [Assigned Readings](../elements/assigned-readings.md). Work through reading and homework outside the contact hours.
+5. **Prepare presentation** (prepare): no wiki element named. Prepare a presentation of what they have learned for live delivery.
+6. **Assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete questionnaires and give a live PPT presentation evaluated by two external markers.
+
 ## Related Designs
 - 
 

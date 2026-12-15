@@ -44,6 +44,16 @@ A free 2-hour eLearning course with five modules delivered via the Australian Co
 - [Cmv Elearning Increases Knowledge Scores](../claims/cmv-elearning-increases-knowledge-scores.md) [+M]
 - [Cmv Elearning Increases Confidence](../claims/cmv-elearning-increases-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enrol via LMS** (onboard): no wiki element named. Voluntarily self-initiates participation in the free course through the Australian College of Midwives Learning Management System.
+2. **Self-paced study** (navigate): no wiki element named. Works through the five modules at their own pace as an adult learner.
+3. **Learn CMV fundamentals** (present content): no wiki element named. Studies what CMV is, how it spreads, and its effects on babies.
+4. **Learn testing and prevention** (present content): no wiki element named. Studies serological testing recommendations and prevention strategies aligned with clinical practice guidelines.
+5. **Reflect on cases** (prompt reflection): [Case-Based Learning](../elements/case-based-learning.md). Engages with case examples that prompt reflection on the material.
+6. **Practise counselling role** (apply): no wiki element named. Learns the midwife's counselling role to build confidence giving CMV prevention advice to pregnant women.
+7. **Complete for CPD** (certify): no wiki element named. Completes the 2-hour course and claims two CPD hours.
+
 ## Related Designs
 - Adult Learning Principles
 

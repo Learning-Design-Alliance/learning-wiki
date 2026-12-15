@@ -40,6 +40,20 @@ A workshop design in which participants take roles in a fictitious company that 
 ### Claims
 - [Quantum Workshop Self Reported Learning Progress](../claims/quantum-workshop-self-reported-learning-progress.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take roles** (immerse): [Role-Playing](../elements/role-playing.md). Adopt a role in a fictitious company being made quantum-ready.
+2. **Select a problem scenario** (frame): [Problem Scenario](../elements/problem-scenario.md). Choose a problem scenario such as quantum-based optimization or quantum-secure encryption.
+3. **Play the analog simulation** (simulate): [Simulation](../elements/simulation.md). Carry out the business simulation game without computer support.
+4. **Optional programming projects** (apply): [Application](../elements/application.md). Optionally extend the game work into programming projects.
+5. **Adapted keynotes** (instruct): no wiki element named. Receive keynotes spontaneously adapted to the participants' interests.
+6. **Group solution work** (collaborate): no wiki element named. Develop solutions in working groups of typically 5 to 8 members.
+7. **Present solutions** (demonstrate): no wiki element named. Present the group's solutions at the end of the workshop.
+
+## Principles Applied
+- [User-Centered Design for Learning](../principles/user-centered-design-for-learning.md)
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

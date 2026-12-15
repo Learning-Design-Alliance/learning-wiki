@@ -41,6 +41,11 @@ The article recommends sequencing a minimally intrusive environmental scan befor
 ### Claims
 - [Cta Pilot Uncovered Unanticipated Stakeholders](../claims/cta-pilot-uncovered-unanticipated-stakeholders.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Environmental scan** (observe): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Runs a minimally intrusive environmental analysis that identifies actors, barriers, facilitators, and policies.
+2. **Knowledge elicitation** (elicit): no wiki element named. Conducts the more intrusive knowledge elicitation using interview guides and sampling refined from the scan findings.
+
 ## Related Designs
 - 
 

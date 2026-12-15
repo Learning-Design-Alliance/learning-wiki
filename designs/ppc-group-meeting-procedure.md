@@ -45,6 +45,17 @@ Each PPC meeting follows a defined eight-phase procedure: problem appointment, p
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): each meeting runs a fixed staged problem-solving heuristic on a real, non-routine career problem — identify and describe the problem, question the situation, explore alternative behaviors, design solutions, carry them out as homework, and look back in a feedback round — so adolescents repeatedly practice problem solving as a transferable procedure
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem appointment** (selecting): [Consensus Discussion](../elements/consensus-discussion.md). The group unanimously agrees on whose problem the meeting will address.
+2. **Problem identification** (identifying): [Problem Presentation](../elements/problem-presentation.md). Each young person names a current problem to open the meeting.
+3. **Problem description** (describing): no wiki element named. The chosen problem is described in full to the group.
+4. **Questions about the situation** (questioning): [Question Formulation](../elements/question-formulation.md). Group members ask questions to clarify the situation.
+5. **Feelings and alternative behaviors** (exploring): no wiki element named. The group inquires into feelings and possible alternative behaviors.
+6. **Designing solutions** (designing): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). The group works intensively on the problem and designs solutions together.
+7. **Homework** (applying): no wiki element named. The designed solution is carried out as homework before the next meeting.
+8. **Feedback round** (reflecting): [Group Processing](../elements/group-processing.md). The group leader summarizes the session and the group process.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ Based on correspondence with the former program director, the authors constructe
 
 - [In a worked example from real Erasmus+ decisions, some of CourseGraph's nearest-neighbor course mappings matched the program director's and others did not, one plausibly because it ignores differences in learning methods](../claims/coursegraph-mappings-align-with-program-director.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scope decision** (Classify): [Decision-Making](../elements/decision-making.md). Decide whether the external course falls within the C program's scope or counts as external.
+2. **Equivalence matching** (Match): no wiki element named. Match in-scope courses to corresponding Lund University course equivalents.
+3. **Level assignment** (Place): no wiki element named. Assign the course a level within the program's G1/G2/A scheme.
+4. **Track counting** (Credit): no wiki element named. Possibly count the course toward one of the program's five specialization tracks.
+5. **Overlap crediting** (Quantify): no wiki element named. Credit partial content overlap proportionally, from disregard below 20% to full equivalence above 66.7%.
+
 ## Related Designs
 - 
 

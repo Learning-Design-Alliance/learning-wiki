@@ -39,6 +39,13 @@ The article opens with an informal chapter introducing Mathematica terms and def
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intro chapter reading** (introduce): [Assigned Readings](../elements/assigned-readings.md). Reads an informal chapter that introduces Mathematica terms and definitions.
+2. **Code examples** (exemplify): no wiki element named. Studies the short code example given for each term.
+3. **Group-theory content** (apply): no wiki element named. Carries the basic syntax into the book's group-theory demonstrations.
+4. **Deeper study** (extend): no wiki element named. Turns to the official and online resources the chapter points to for deeper study.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,16 @@ The intervention comprised three activities over 12 weeks. Project work had stud
 
 - [The authors report that fourteen weeks of contract-required work improves writing quality enough to warrant a B](../claims/fourteen-weeks-contract-work-warrants-b.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-training** (prepare): [Provide guidance](../elements/provide-guidance.md). Complete pre-training on review procedures, dictionary consultation, and comment-writing before the lesson starts officially.
+2. **Project work** (perform): no wiki element named. Work in groups of 5 to prepare a 10-minute oral presentation on "A Person of Integrity".
+3. **Learning contract** (practice): [Learning Contracts](../elements/learning-contracts.md). Choose reading passages of interest from ten passages on the teacher's website, summarize them, respond personally, and answer comprehension questions.
+4. **Peer review** (review): [Peer Review](../elements/peer-review.md). Review a partner's writing in pairs using the principles of peer correction, covering topic sentence, coverage, coherence, misspellings, and grammatical points.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

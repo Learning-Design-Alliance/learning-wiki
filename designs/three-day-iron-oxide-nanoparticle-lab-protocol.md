@@ -46,6 +46,12 @@ A three-day advanced undergraduate laboratory in which Day 1 is nanoparticle syn
 ### Claims
 - [Student Nanoparticle Results Match Assistant Robust Synthesis](../claims/student-nanoparticle-results-match-assistant-robust-synthesis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Nanoparticle synthesis** (synthesize): [Guided Practice](../elements/guided-practice.md). On Day 1, students use air-free chemistry (glove box, Schlenk line) to synthesize and separate iron oxide magnetic nanoparticles following the published one-pot protocol with a trained assistant present.
+2. **Surface stripping** (modify): [Guided Practice](../elements/guided-practice.md). On Day 2, students prepare samples and modify the nanoparticle surface using the stripping agent iodomethane.
+3. **Characterization** (characterize): [Data Analysis](../elements/data-analysis.md). On Day 3, students characterize size, morphology, and magnetic response of their particles and analyze the resulting data.
+
 ## Related Designs
 - 
 

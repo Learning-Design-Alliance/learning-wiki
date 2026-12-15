@@ -40,6 +40,17 @@ The teaching–learning intervention layered multiple modalities around a 2-hour
 - [Sbe Low Scorers Greater Gain](../claims/sbe-low-scorers-greater-gain.md) [+M]
 - [Positive Student Feedback Simulation Session](../claims/positive-student-feedback-simulation-session.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-briefing** (Orient): [Advance Organizers](../elements/advance-organizers.md). Outlines the session's learning outcomes with a video recap before instruction begins.
+2. **Didactic lecture** (Instruct): [Direct instruction](../elements/direct-instruction.md). Delivers two hours of explicit teaching on respiratory physiology as the core of the session.
+3. **Set induction** (Engage): [Gain attention](../elements/gain-attention.md). Captures focus with a physical demonstration of surfactant using water and floating objects.
+4. **Lung-model demonstration** (Model): [Demonstration](../elements/demonstration.md). Shows altered pathology hands-on with lung models so learners can observe physiological changes.
+5. **Case-based discussion** (Apply): [Case Study](../elements/case-study.md). Discusses clinical cases with pulmonary function tests to apply concepts to obstructive and restrictive disorders.
+
+## Principles Applied
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - 
 

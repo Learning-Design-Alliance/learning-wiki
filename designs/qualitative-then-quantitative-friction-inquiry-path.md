@@ -49,6 +49,17 @@ A laboratory learning path that begins with an inquiry-based exploratory phase i
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the qualitative exploration runs prediction–test–re-prediction cycles in which students commit to predictions about materials' sliding behaviour, test them with the low-cost apparatus, and reconcile their reasoning, before the quantitative verification lab
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (commit): [Prediction](../elements/prediction.md). Students commit to predictions about the sliding behaviour of common materials.
+2. **Test** (test): [Hypothesis Testing](../elements/hypothesis-testing.md). Students test their predictions with the low-cost apparatus.
+3. **Re-predict** (reconcile): [Model Revision](../elements/model-revision.md). Students re-predict and reconcile their reasoning after the tests.
+4. **Quantitative verification** (verify): [Experimentation](../elements/experimentation.md). Students run quantitative experiments verifying Leonardo's laws with the same materials.
+5. **Individual report** (report): no wiki element named. Each student produces a report determining static friction coefficients.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 

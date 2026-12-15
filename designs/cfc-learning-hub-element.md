@@ -39,6 +39,12 @@ The CFC Learning Hub is a secure, adaptable web-based platform for case-based, i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case engagement** (apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Works through osteoporosis management cases in small groups of 12 to 16 PCPs.
+2. **Forum exchange** (peer exchange): [Peer Discussion](../elements/peer-discussion.md). Comments and asks questions on course material in the interactive Discussion Forum.
+3. **Moderated guidance** (guide discussion): [Moderation](../elements/moderation.md). Has discussions guided by experienced PCP moderators supported by specialist moderators.
+
 ## Related Designs
 - 
 

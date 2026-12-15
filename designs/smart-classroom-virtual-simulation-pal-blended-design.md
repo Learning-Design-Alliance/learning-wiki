@@ -47,6 +47,14 @@ An instructional design for basic nursing courses that, in the article's words, 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning preclass theory to online microclasses and task sheets on the platform while reserving in-person time for Rain Classroom interaction, virtual-simulation lab practice, and paired PAL with scoring
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass microclasses** (preparation): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Study recorded microclasses and complete task sheets on the online platform before class.
+2. **Rain Classroom quizzes** (engagement): [Practice Testing](../elements/practice-testing.md). Answer Rain Classroom quizzes and join interactions during in-person theory class.
+3. **Virtual simulation practice** (practice): [Simulation](../elements/simulation.md). Practice nursing skills in the virtual simulation laboratory after theory.
+4. **Paired PAL scoring** (peer assessment): [Peer Review](../elements/peer-review.md). Score each other's operation exercises in pairs via QR-coded electronic score sheets.
+5. **Summary feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Close the sequence with summary feedback on performance.
+
 ## Related Designs
 - 
 

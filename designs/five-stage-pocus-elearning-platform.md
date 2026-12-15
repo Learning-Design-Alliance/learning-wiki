@@ -43,6 +43,15 @@ An interactive e-learning platform for PGY-1 PoCUS training structured in five i
 - [Elearning Better Fast Image Quality](../claims/elearning-better-fast-image-quality.md) [+M]
 - [Elearning Before Curriculum Better Osce](../claims/elearning-before-curriculum-better-osce.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Answer multiple-choice questions to establish a baseline before teaching.
+2. **Teaching** (instruct): no wiki element named. Work through the Teaching Stage covering core knowledge.
+3. **Self-learning** (practice interpretation): [Practice](../elements/practice.md). Recognize at least 20 US images with interactive interpretation.
+4. **Self-testing** (self-check): [Practice Testing](../elements/practice-testing.md). Test their own learning in the Self-Testing Stage.
+5. **Case-simulation** (apply judgment): [Simulation](../elements/simulation.md). Exercise clinical judgments on simulated cases.
+6. **Satisfaction survey** (gauge satisfaction): no wiki element named. Rate the platform in a survey before logout.
+
 ## Related Designs
 - 
 

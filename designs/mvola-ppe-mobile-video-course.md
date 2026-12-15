@@ -44,6 +44,12 @@ A 20-minute digital course implementing the mobile video online learning approac
 - [Mvola Improves Critical Thinking](../claims/mvola-improves-critical-thinking.md) [+M]
 - [Mvola Improves Learning Self Efficacy](../claims/mvola-improves-learning-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open the mobile course** (access): no wiki element named. Take the 20-minute MVOLA course on an e-learning platform using a smartphone or mobile device.
+2. **Watch the teaching videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watch videos that demonstrate the proper techniques and sequence for donning and doffing PPE.
+3. **Repeat the modules** (revisit): no wiki element named. Repeat the learning modules at any time or location using their smartphones.
+
 ## Related Designs
 - 
 

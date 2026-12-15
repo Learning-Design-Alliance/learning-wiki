@@ -44,6 +44,15 @@ The review presents a framework building on the Maastricht PBL framework and the
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): Structuring the technology-supported delivery around the PBL cycle itself — the framework maps digital tools to activities within the Maastricht PBL components (first meeting, self-directed learning, second meeting), so courses adopting it run a problem-first PBL sequence adapted to digital/blended delivery
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First meeting** (Engage problem): [Problem-Based Learning](../elements/problem-based-learning.md). Learners meet in the tutorial group where the problem drives initial analysis and inquiry questions.
+2. **Self-directed learning** (Independent study): no wiki element named. Learners study on their own using digital tools mapped to acquisition and inquiry activities.
+3. **Second meeting** (Synthesize findings): no wiki element named. Learners reconvene to share self-study results and collaborate on the problem with digital support.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Seven-step Maastricht PBL tutorial cycle with progressive case disclosure and group presentation](maastricht-seven-step-pbl-tutorial-cycle.md)

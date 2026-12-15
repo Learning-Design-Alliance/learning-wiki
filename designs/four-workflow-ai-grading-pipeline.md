@@ -43,6 +43,14 @@ A pipeline for AI-assisted grading of handwritten exam solutions, starting with 
 - [Rubric Granularity Affects Ai Grading Reliability](../claims/rubric-granularity-affects-ai-grading-reliability.md) [+M]
 - [Wf1 Wf2 Outperform Wf3 Grading](../claims/wf1-wf2-outperform-wf3-grading.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exam scanning** (capture): no wiki element named. Collect handwritten exam sheets as the pipeline's entry point for assessment.
+2. **Manual fixes** (repair): no wiki element named. Redact, rotate pages, and add problem-separation markers to prepare sheets for OCR.
+3. **OCR conversion** (convert): no wiki element named. Turn handwritten solutions into machine-readable LaTeX using MathPix and GPT-4V.
+4. **AI grading** (grade): [Assess performance](../elements/assess-performance.md). Grade solutions with GPT-4-32k at rubric-item, problem-part, or whole-problem granularity, regrading failed attempts.
+5. **Confidence scoring** (aggregate): no wiki element named. Run multiple grading cycles to compute mean scores with standard deviations as confidence measures.
+
 ## Related Designs
 
 - [LLM-assisted partial-credit grading and feedback workflow with grading confidence index](llm-partial-credit-grading-confidence-workflow.md)

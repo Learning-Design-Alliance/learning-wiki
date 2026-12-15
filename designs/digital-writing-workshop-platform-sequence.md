@@ -43,6 +43,15 @@ The experimental implementation carried out "each stage of the writing process (
 - [Digital Writing Workshop Improves Story Writing](../claims/digital-writing-workshop-improves-story-writing.md) [+M]
 - [Digital Writing Workshop Decreases Writing Motivation](../claims/digital-writing-workshop-decreases-writing-motivation.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (Generate ideas): [Concept Map](../elements/concept-map.md). Learners prepare for the story by building mind maps on Spider Scribe.
+2. **Planning** (Plan the story): no wiki element named. Learners plan their story as one stage of the writing process.
+3. **Drafting** (Write and share): [Digital Tools](../elements/digital-tools.md). Learners create a draft and share it with others on Edmodo.
+4. **Review** (Exchange feedback): [Peer Review](../elements/peer-review.md). Learners use a group hour to exchange ideas and feedback on drafts.
+5. **Redaction** (Revise the text): [Revision](../elements/revision.md). Learners revise after feedback in Story Jumper and make final revisions in Wikispaces.
+6. **Publication** (Present finished work): [Digital Tools](../elements/digital-tools.md). Learners publish their finished story as presentations on Emaze.
+
 ## Related Designs
 - 
 

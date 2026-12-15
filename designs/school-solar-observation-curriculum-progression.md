@@ -44,6 +44,13 @@ At Gimnasio Campestre in Bogotá, astronomy teaching is organized as a progressi
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing grades 4-11 from foundational observation and content basics through the Jóvenes Investigadores unit into independent student research and astrophotography artifacts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation & observation basics** (foundations): [Spiral Curriculum](../elements/spiral-curriculum.md). Younger children learn basics of orientation and observation as the first pass of the Sun-anchored spiral.
+2. **Subject blocks** (content deepening): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Older grades take subject blocks on the origin of matter and the universe, the light and the Sun, and gravity and asteroid impacts.
+3. **Jóvenes Investigadores** (guided research): no wiki element named. From seventh to eleventh grade students deepen into the young researchers curricular unit.
+4. **Independent research & astrophotography** (culmination): [Research](../elements/research.md). Students carry out independent research and produce astrophotography.
+
 ## Related Designs
 - 
 

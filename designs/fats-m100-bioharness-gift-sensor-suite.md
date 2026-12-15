@@ -43,6 +43,12 @@ The data-collection apparatus combines Meggitt's FATS M100 Advanced Reality Simu
 
 - [GIFT serves as a testbed for developing and validating expert models for psychomotor tasks such as rifle marksmanship](../claims/gift-testbed-psychomotor-expert-models.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weapon zeroing** (calibrate): no wiki element named. Mechanically and digitally zeroes the weapon before any data collection begins.
+2. **Instrumented shooting** (perform): [Simulation](../elements/simulation.md). Fires the simulated M4 carbine while its embedded sensors capture point of aim, trigger displacement, butt-stock pressure, and cant angle.
+3. **Time-synced logging** (log): no wiki element named. Streams simulator and BioHarness breathing data through GIFT on a synced timestamp for post-hoc merging.
+
 ## Related Designs
 - 
 

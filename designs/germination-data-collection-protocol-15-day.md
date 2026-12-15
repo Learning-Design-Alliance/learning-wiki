@@ -40,6 +40,12 @@ Uma ferramenta de registro impressa no artigo: tabelas separadas para o Grupo A 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Montagem do experimento** (setup): no wiki element named. Planta os 10 feijões em copos, definindo e registrando as condições de cada um (cor do feijão, copo, água, luminosidade).
+2. **Coleta diária em tabelas** (data collection): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Preenche as tabelas descritivas — uma por feijão no Grupo B — observando e registrando sistematicamente ao longo dos dias.
+3. **Registro da germinação** (milestone tracking): no wiki element named. Anota o dia em que a primeira folha aparece para cada feijão, marcando o desfecho da observação.
+
 ## Related Designs
 - 
 

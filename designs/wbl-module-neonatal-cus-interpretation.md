@@ -44,6 +44,13 @@ A password-protected web-based learning module hosted on the CHEO intranet teach
 - [Wbl Module Knowledge Gain Neonatal Cus](../claims/wbl-module-knowledge-gain-neonatal-cus.md) [+M]
 - [Wbl Module Performance Improvement Cus Interpretation](../claims/wbl-module-performance-improvement-cus-interpretation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter and navigate** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Moves through the seven chapters via a menu bar or forward button.
+2. **Study chapter content** (present content): [Visual Imagery](../elements/visual-imagery.md). Studies neonatal CUS interpretation through images, graphics, and text.
+3. **Chapter quiz** (practice): [Practice Testing](../elements/practice-testing.md). Completes each chapter's end-of-chapter quiz and reveals the answers on demand.
+4. **Module quiz** (assess): [Assess performance](../elements/assess-performance.md). Takes the end-of-module quiz after progressing through the chapters.
+
 ## Related Designs
 - 
 

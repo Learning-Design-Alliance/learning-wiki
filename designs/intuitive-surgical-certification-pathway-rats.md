@@ -44,6 +44,12 @@ Before performing robot-assisted surgeries, all four surgeons in the study "rece
 - [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](../claims/culligan-simulator-training-outperformed-controls-time-ebl.md) [+W]
 - [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](../claims/rcts-no-significant-difference-vr-trained-versus-controls.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online technology modules** (didactic foundation): [Conceptual Overviews](../elements/conceptual-overviews.md). Studies Da Vinci technology through didactic online modules before any hands-on work.
+2. **Simulator practice** (simulated rehearsal): [Simulation](../elements/simulation.md). Rehearses console skills on the simulator for more than 20 hours.
+3. **Console surgeon course** (supervised practice): no wiki element named. Completes a 1-day console surgeon course with hands-on practice.
+
 ## Related Designs
 
 - [Five-step sequential robotic training pathway with benchmark-gated progression](five-step-benchmark-gated-robotic-training-pathway.md)

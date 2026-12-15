@@ -44,6 +44,14 @@ An original 8-week program of eight modules covering stress information, learnin
 - [Online Self Help Program Reduces Student Anxiety Covid](../claims/online-self-help-program-reduces-student-anxiety-covid.md) [+M]
 - [Online Program Reduces Learned Helplessness](../claims/online-program-reduces-learned-helplessness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the private group** (Access): no wiki element named. Gain access to the private Facebook group where the weekly modules are delivered.
+2. **Watch the weekly videos** (Inform): no wiki element named. Watch two 10-minute videos presenting stress-management and learning-strategy information, tools, and student experiences.
+3. **Answer the embedded quizzes** (Check): [Practice Testing](../elements/practice-testing.md). Respond to the quizzes built into each module's videos.
+4. **Validate the module** (Confirm): no wiki element named. Validate the module after watching its videos to mark it complete.
+5. **Progress through the eight modules** (Synthesize): no wiki element named. Move week by week through the eight modules, from stress and learning information to the final synthesis.
+
 ## Related Designs
 - 
 

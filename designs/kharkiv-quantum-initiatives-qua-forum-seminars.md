@@ -39,6 +39,12 @@ Three linked initiatives emerged in 2023 to sustain and internationalize quantum
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **qUA workgroup** (connect): no wiki element named. Forms a voluntary Ukrainian Physical Society workgroup to promote Ukrainian quantum scientists within the EU Quantum Flagship landscape.
+2. **US-Ukraine Quantum Forum** (convene): no wiki element named. Brings Ukrainian and international quantum researchers and students together over four days of talks.
+3. **Kharkiv Quantum Seminar series** (sustain): [Seminar Format](../elements/seminar-format.md). Runs regular virtual seminars featuring mid-career, diaspora, and world-leading invited speakers.
+
 ## Related Designs
 - 
 

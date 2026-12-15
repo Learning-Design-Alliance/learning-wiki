@@ -41,6 +41,12 @@ The course gives students access to the university's HPC infrastructure and sele
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn with Qiskit resources** (instruct): no wiki element named. Students build quantum programming foundations from Qiskit's online textbook and tutorial series.
+2. **Practice on simulators** (practice): [Simulation](../elements/simulation.md). Students run circuit exercises on the laboratory simulator and their personal RasQberry device.
+3. **Execute on real hardware** (apply): no wiki element named. Students run quantum algorithms on real machines through providers' open plans.
+
 ## Related Designs
 - 
 

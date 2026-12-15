@@ -41,6 +41,12 @@ A home-lab experimental activity in which students use the built-in sensors of t
 - Optimal Number Of Measurements Matches Digital Resolution [+M]
 - [Didactic Advantages Smartphone Uncertainty Home Lab](../claims/didactic-advantages-smartphone-uncertainty-home-lab.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Record measurements** (collect data): [Experimentation](../elements/experimentation.md). Use the built-in sensors of their own smartphones through Phyphox to record hundreds or thousands of repeated measurements in seconds.
+2. **Analyse fluctuations** (analyse data): [Data Analysis](../elements/data-analysis.md). Analyse fluctuations, histograms and Gaussian fits of the recorded measurements to learn the statistical treatment of errors and uncertainties.
+3. **Discuss results** (discuss): no wiki element named. Use the time freed by the agile, wait-free measurements for discussion of the error analysis.
+
 ## Related Designs
 - 
 

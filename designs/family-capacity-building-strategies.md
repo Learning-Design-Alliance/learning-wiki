@@ -41,6 +41,14 @@ The article organizes its parent education approach around four global strategie
 - Focused Playtime Intervention Fpi [+M]
 - [Insightfulness Moderates Fpi Effect On Maternal Synchronization](../claims/insightfulness-moderates-fpi-effect-on-maternal-synchronization.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Informational support** (inform): [Supportive information](../elements/supportive-information.md). Addresses the families' informational needs as the first global strategy of the parent education approach.
+2. **Home-based play sessions** (situate practice): [Guided Practice](../elements/guided-practice.md). Has parents practice with their child at home while the interventionist observes, guides, models and provides feedback.
+3. **Advocacy coaching** (coach): [Provide guidance](../elements/provide-guidance.md). Coaches parents in advocacy so they become active participants in the intervention process.
+4. **Video feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Uses video feedback on parent-child play sessions to improve responsive parental communication.
+5. **Play journal reflection** (reflect): [Self-Assessment](../elements/self-assessment.md). Has caregivers use play journals for reflection and self-evaluation of their interaction with the child.
+
 ## Related Designs
 - 
 

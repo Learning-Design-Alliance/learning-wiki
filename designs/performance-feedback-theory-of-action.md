@@ -42,6 +42,13 @@ The report's theory of action holds that performance measures provide informatio
 - [Feedback Intervention Improved Principal Leadership](../claims/feedback-intervention-improved-principal-leadership.md) [+M]
 - [Feedback Intervention Year1 Math Achievement Gain](../claims/feedback-intervention-year1-math-achievement-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Performance measurement** (assess): [Assessment](../elements/assessment.md). Collects reliable evidence of educator performance from value-added and leadership measures.
+2. **Specific feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Gives educators frequent, specific feedback with ratings and written narratives.
+3. **Self-comparison** (compare): no wiki element named. Shows educators their own performance on value-added and leadership measures.
+4. **Improved practice** (improve): no wiki element named. Educators act on the indicated areas for improvement to strengthen classroom practice and leadership.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The game's level structure increases difficulty by layering molecular-science-re
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial docking** (onboard): [Guided Practice](../elements/guided-practice.md). Works through tutorial-based docking rounds with one protein while charges stay hidden.
+2. **Visible charges** (raise challenge): [Simulation](../elements/simulation.md). Docks proteins as charges become visible and the pool of candidates grows.
+3. **Moving proteins** (add motion): [Simulation](../elements/simulation.md). Docks proteins that now move on their own.
+4. **Gravity effect** (add stochasticity): [Simulation](../elements/simulation.md). Docks under a gravity effect pushing candidates toward the bottom.
+5. **Final candidates** (culminate): [Simulation](../elements/simulation.md). Picks the correct partner among 4 possible candidates in the last level.
+
 ## Related Designs
 - [3D To 2D Protein Slice Puzzle Pattern](3d-to-2d-protein-slice-puzzle-pattern.md)
 

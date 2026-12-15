@@ -43,6 +43,17 @@ The article describes a two-stage production process for building data comics wi
 ### Claims
 - [Data Comics Higher Correct Rate Than Conventional Visualisations](../claims/data-comics-higher-correct-rate-than-conventional-visualisations.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): sequencing comic production so humans first fix the narrative—extracting insights, classifying them into Bach et al. categories, and mapping panel layouts with reviewer validation—before any AI output, then letting DALL-E 3 generate only visual elements within those pre-defined layouts, with humans integrating and assembling the final comic
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Extract insights** (analyze): [Data Analysis](../elements/data-analysis.md). The researcher extracts key insights from the data.
+2. **Map to panel layouts** (structure): [Graphic Organizers](../elements/graphic-organizers.md). Insights are classified into Bach et al.'s content relation categories and mapped onto panel layouts.
+3. **Validate choices** (review): [Peer Review](../elements/peer-review.md). Reviewers validate the classification and layout choices.
+4. **Generate visuals** (co-create): [Creating Visual Representations](../elements/creating-visual-representations.md). Image elements for the comic are generated with DALL-E 3 via ChatGPT-4.
+5. **Assemble comic** (assemble): [Multi-mode expression](../elements/multi-mode-expression.md). Generated images are integrated into the pre-defined panel layouts and assembled with storytelling elements in Canva.
+
 ## Related Designs
 - 
 

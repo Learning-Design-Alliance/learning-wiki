@@ -39,6 +39,12 @@ A learning environment developed by Hußmann and Schindler (2014a, b) in the KOS
 ### Claims
 - [Post Lesson Flexible Perspective Switching](../claims/post-lesson-flexible-perspective-switching.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Account bar board game** (situated play): [Role-Playing](../elements/role-playing.md). Play a group board game in which each student is an indebted person moving a piece along the 'account bar' number line as account balances change.
+2. **Reflection problems** (reflect): [Conceptual Questioning](../elements/conceptual-questioning.md). Work later problems that invite reflection on positions on the account bar and the role of the minus sign.
+3. **Further contexts** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Apply the account-bar understanding to further contexts such as temperatures and altitudes.
+
 ## Related Designs
 - 
 

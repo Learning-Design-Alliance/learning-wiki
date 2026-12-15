@@ -44,6 +44,12 @@ CONSULT-BP is a multi-component educational intervention for internal medicine, 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge acquisition** (builds knowledge): no wiki element named. Trainees complete online e-learning modules on health disparities, implicit bias, and patient-centered communication.
+2. **Bias awareness** (builds awareness): [Self-Assessment](../elements/self-assessment.md). Trainees take Implicit Association Tests with results feedback to become aware of their personal bias.
+3. **Standardized patient practice** (builds skill): [Simulation](../elements/simulation.md). Trainees complete four standardized patient encounters focused on hypertension management with patients from vulnerable populations.
+
 ## Related Designs
 - 
 

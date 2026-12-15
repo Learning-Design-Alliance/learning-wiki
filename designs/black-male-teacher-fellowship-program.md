@@ -38,6 +38,12 @@ One LEA created a fellowship for all of its Black male teachers, administrators,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial meetings** (build trust): [Belonging](../elements/belonging.md). Open the fellowship with personal-vulnerability exercises that create an authentic safe space among Black male educators.
+2. **Brotherhood meetings** (retain): no wiki element named. Meet four times during the school year for two hours each during the workday to sustain the brotherhood that keeps Black males in the profession.
+3. **Recruitment outreach** (recruit): no wiki element named. Double as a recruitment vehicle through tailgates, elementary classroom appearances, and connections with Black Student Unions and educator preparation programs.
+
 ## Related Designs
 
 - [Event design details—offsite venues, elevated BIPOC vendors, compelling speakers, and intentional branding—foster pride and engagement](event-design-details-foster-pride-and-engagement.md)

@@ -41,6 +41,17 @@ A general activity structure (Table 2) comprising pre-assessment, variable ident
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-assessment** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Assess learners' understanding of the target phenomenon before the activity begins.
+2. **Variable identification** (orient): no wiki element named. Have learners identify the variables involved in the target phenomenon.
+3. **Pattern identification with the simulation** (explore): [Simulation](../elements/simulation.md). Have learners identify qualitative and quantitative patterns using the simulation.
+4. **Mid-assessment** (check): [Formative Assessment](../elements/formative-assessment.md). Check learners' understanding partway through the activity.
+5. **Post-assessment with justification** (assess): [Justification & Argumentation](../elements/justification-argumentation.md). Assess learners after instruction and have them justify their answers.
+6. **Constant calculation and meaning explanation** (quantify): [Data Analysis](../elements/data-analysis.md). Have learners calculate the relevant constant and explain what it means.
+7. **Causal mechanism description** (explain): no wiki element named. Have learners describe the causal mechanism behind the observed patterns.
+8. **Application questions for transfer** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Pose questions that ask learners to apply their understanding to new situations for transfer.
+
 ## Related Designs
 - 
 

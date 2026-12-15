@@ -45,6 +45,16 @@ The review describes team-based learning as a structured pedagogical method that
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): structuring the sequence as individual pre-class preparation, an iRAT/tRAT readiness-assurance step with immediate feedback, and team application exercises in undergraduate clinical education
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (pre-class study): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students study assigned preparatory materials individually before class.
+2. **Readiness assurance (iRAT)** (assess readiness): [Individual Response](../elements/individual-response.md). Students first take an individual multiple-choice quiz to assure readiness.
+3. **Team readiness (tRAT)** (team discussion): [Peer Discussion](../elements/peer-discussion.md). Teams retake the same quiz with discussion and immediate feedback.
+4. **Application** (apply): [In-Class Activities](../elements/in-class-activities.md). Teams tackle real-life exercises applying concepts to concrete medical contexts.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

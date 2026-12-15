@@ -44,6 +44,16 @@ The authors summarize design guidelines in Table I that they "empir ically found
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivation** (motivates): no wiki element named. Opens each activity with motivation delivered verbally by the instructor or in the written preamble.
+2. **Introductory questions** (engages): [In-Class Activities](../elements/in-class-activities.md). Starts the activity with simple introductory questions to maintain engagement across a range of prior knowledge.
+3. **Challenging work** (stretches): [In-Class Activities](../elements/in-class-activities.md). Progresses into more complex questions and work judged just beyond what students can currently do.
+4. **Feedback period** (gives feedback): no wiki element named. Follows the challenging work with a feedback period.
+
+## Principles Applied
+- [Engagement](../principles/engagement.md)
+
 ## Related Designs
 - 
 

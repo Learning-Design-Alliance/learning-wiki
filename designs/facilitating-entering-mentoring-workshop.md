@@ -39,6 +39,11 @@ The facilitating Entering Mentoring (FT) workshop is an extensive, interactive, 
 ### Claims
 - [Train The Trainer Confidence Gains Rmt](../claims/train-the-trainer-confidence-gains-rmt.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitator-role practice** (practice): [Role-Playing](../elements/role-playing.md). Attendees practice facilitating core curricular activities while rotating in the facilitator role.
+2. **Peer feedback** (feedback): [Peer Review](../elements/peer-review.md). Attendees give and receive peer feedback on their facilitation during the workshop.
+
 ## Related Designs
 - 
 

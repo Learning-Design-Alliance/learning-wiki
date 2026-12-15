@@ -44,6 +44,12 @@ The article presents the genre-based approach as derived from systemic functiona
 ## Patterns Used
 - [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): structuring grade-7 EFL reading instruction as the genre-based cycle of modeling genre/linguistic features, jointly negotiating a text with teacher guidance, and independent construction of learners' own texts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeling** (explicit teaching): [Modeling](../elements/modeling.md). Explicitly teaches the lexico-grammatical and rhetorical patterns of the genre.
+2. **Joint negotiation of text** (guided co-construction): [Guided Practice](../elements/guided-practice.md). Learners compose a new text with teacher guidance, combining background knowledge with genre structure.
+3. **Independent construction** (independent writing): [Generation](../elements/generation.md). Learners draw on the learnt structures to write their own text.
+
 ## Related Designs
 - 
 

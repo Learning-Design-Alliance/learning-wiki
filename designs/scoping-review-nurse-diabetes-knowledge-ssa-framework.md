@@ -45,6 +45,14 @@ The review organises the literature around three review questions: nurses' knowl
 - [Facilitators of nurses' diabetes knowledge acquisition include experience, refresher nutrition courses and NCD training](../claims/facilitators-nurse-diabetes-knowledge-ssa.md) [+W]
 - [Nurses begin with low baseline knowledge of diabetic foot care, and educational qualifications may moderate post-training knowledge gains](../claims/low-baseline-nurse-knowledge-moderated-by-qualification.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame review questions** (frame): [Question Formulation](../elements/question-formulation.md). Organises the literature around three review questions on nurses' diabetes knowledge, care knowledge, and knowledge acquisition.
+2. **Search studies** (gather): [Literature Review](../elements/literature-review.md). Searches for relevant studies of nurses caring for adults with diabetes in SSA hospital settings.
+3. **Select studies** (screen): no wiki element named. Applies the inclusion requirements — adult-care hospital nurses in SSA, English language, 2000 to 2024 — to choose studies.
+4. **Chart data** (organize): no wiki element named. Charts study data on diabetes knowledge outcomes and on personal, organisational and support-system barriers and facilitators.
+5. **Collate and report** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Collates and summarises the charted findings and reports the results across the three review questions.
+
 ## Related Designs
 - 
 

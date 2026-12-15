@@ -43,6 +43,16 @@ The article's pedagogical framework integrates computer-supported collaborative 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative project work** (build together): [Collaborative Learning](../elements/collaborative-learning.md). Work in teams on a project-based STEM task using shared cloud coding and experiment tracking.
+2. **Submission** (hand in work): no wiki element named. Submit project work for evaluation at structured checkpoints.
+3. **Peer review** (assess peers): [Peer Review](../elements/peer-review.md). Evaluate one another's contributions against rubrics shared in advance.
+4. **Instructor evaluation** (judge performance): no wiki element named. Instructor judges the final project to ensure fair evaluation.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

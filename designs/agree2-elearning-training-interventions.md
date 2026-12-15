@@ -39,6 +39,15 @@ Two internet-based training platforms for learning to appraise practice guidelin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual-coach tutorial** (instruct): [Provide guidance](../elements/provide-guidance.md). Watch a seven-minute multimedia presentation with a virtual coach introducing AGREE II appraisal.
+2. **User's Manual reading** (reference): [Assigned Readings](../elements/assigned-readings.md). Read the PDF User's Manual that follows the tutorial.
+3. **Practice appraisal** (apply): [Practice](../elements/practice.md). Appraise a practice guideline using the AGREE II.
+4. **Expert-score comparison** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). See how their score compares to the mean of four experts.
+5. **Two-stage formative feedback** (remediate): [Formative Assessment](../elements/formative-assessment.md). Receive two-stage formative feedback when their score falls outside the predefined range.
+6. **Performance summary** (assess): [Assess performance](../elements/assess-performance.md). Review a performance summary of their appraisal.
+
 ## Related Designs
 
 - [CMS hands-on tutorial program on common physics analysis tools (CMSSW/Python, PAT, RooStats/RooFit, CRAB, Fireworks) with feedback forms](cms-hands-on-tutorial-program.md)

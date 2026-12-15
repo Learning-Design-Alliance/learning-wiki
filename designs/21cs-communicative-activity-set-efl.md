@@ -43,6 +43,13 @@ The treatment consisted of activities integrated into regular high school conten
 - [In one Iranian study of two high-school EFL classes, the class taught with 21st century skills scored significantly higher in listening than the class taught traditionally](../claims/21st-century-skills-improve-listening-efl.md) [+W]
 - [In one Iranian study of two high-school EFL classes, the class taught with 21st century skills scored significantly higher in speaking than the class taught traditionally](../claims/21st-century-skills-improve-speaking-efl.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Speak about a favorite book** (express ideas): no wiki element named. Learners criticize, imagine, and speak about their favorite book.
+2. **Design questions** (formulate questions): [Question Formulation](../elements/question-formulation.md). Learners design questions for school managers about problems.
+3. **Group solutions** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Learners give group solutions to the problems.
+4. **Imagine the future** (envision): [Visual Imagery](../elements/visual-imagery.md). Learners imagine future life and jobs.
+
 ## Related Designs
 - 
 

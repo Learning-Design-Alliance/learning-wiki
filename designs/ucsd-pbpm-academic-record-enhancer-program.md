@@ -39,6 +39,14 @@ The UCSD Extension PBPM program, launched in 2013 in partnership with the School
 ### Claims
 - [Ucsd Pbpm Preclerkship Performance Not Different](../claims/ucsd-pbpm-preclerkship-performance-not-different.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Biomedical science coursework** (build foundation): no wiki element named. Take upper-division biomedical science courses to build a strong biomedical science foundation.
+2. **Advanced cohort courses** (test & feedback): [Formative Assessment](../elements/formative-assessment.md). Take cohort-only advanced courses with frequent testing and feedback.
+3. **MCAT preparation** (prepare): no wiki element named. Receive MCAT preparation support.
+4. **Faculty advising** (guide): no wiki element named. Receive faculty advising.
+5. **Mock multiple mini interview** (rehearse): no wiki element named. Complete a mock multiple mini interview.
+
 ## Related Designs
 - 
 

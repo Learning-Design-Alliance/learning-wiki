@@ -48,6 +48,17 @@ The article proposes "a novel blended teaching model for chairside teaching of d
 ## Patterns Used
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): sequencing the chairside internship from literature-prepared case work (PBL/CBL) through standardized-patient simulation on head models to supervised real-patient treatment and general-practice-oriented planning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early PBL case work** (drive inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Students prepare and work through early PBL cases using literature review.
+2. **Standardized-patient simulation** (rehearse hands-on): [Simulation](../elements/simulation.md). Students practice procedures on head models in standardized-patient simulation.
+3. **Real clinical cases** (authentic application): [Case-Based Learning](../elements/case-based-learning.md). Students take mid-phase real clinical cases as the guide for chairside work.
+4. **Next-day seminar** (consolidate understanding): no wiki element named. Students discuss the cases in interdisciplinary seminars the following day.
+5. **Comprehensive examination and planning** (integrate and apply): no wiki element named. Students carry out comprehensive examination and general-practice-oriented treatment planning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

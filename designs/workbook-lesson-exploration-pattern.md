@@ -40,6 +40,13 @@ The Workbook's instructional pattern deliberately avoids the tutorial style of o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attempt the exercise** (practice): [Practice](../elements/practice.md). Work through the lesson's proposed exercise before consulting the answers chapter.
+2. **Explore program options** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Explore program options and discover theory limitations for themselves.
+3. **Troubleshoot failures** (diagnose): no wiki element named. Puzzle out what to do when the program does not work as expected.
+4. **Check the answers chapter** (feedback): [Provide Feedback](../elements/provide-feedback.md). Consult the final answers chapter for the answer and its in-depth analysis.
+
 ## Related Designs
 - 
 

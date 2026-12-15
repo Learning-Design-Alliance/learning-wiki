@@ -40,6 +40,13 @@ The CCASP organizes its teaching around a didactic structure with three dimensio
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curricular modules** (convey knowledge): [Lectures](../elements/lectures.md). Deliver knowledge-based content, evidence-based medicine, and state-of-the-art therapy through pre-recorded video lectures with a chat function for lecturer questions.
+2. **Module reading** (extend study): [Assigned Readings](../elements/assigned-readings.md). Deepen each module unit with 2.5 hours of additional reading beyond the 30-min lecture.
+3. **Processual case work** (build procedure): [Case-Based Learning](../elements/case-based-learning.md). Analyze and reflect on clinical treatment, developing procedural knowledge through clinical cases, virtual clinical cases, and e-grand rounds.
+4. **Performative presentations** (perform treatment): [Whole-task performance](../elements/whole-task-performance.md). Present and perform clinical treatment implementing good clinical practice in participant case presentations and e-grand rounds at the face-to-face seminars.
+
 ## Related Designs
 - 
 

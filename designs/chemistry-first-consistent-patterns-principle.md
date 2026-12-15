@@ -39,6 +39,17 @@ The course integrates Python instruction directly with chemical examples rather 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anchor in a chemical scenario** (situate): [Anchored Instruction](../elements/anchored-instruction.md). Encounter each new topic inside a chemical scenario from their own research context.
+2. **Study a working baseline model** (observe): [Worked Examples](../elements/worked-examples.md). Start from prepopulated, already-working baseline models in code cells rather than writing code from scratch.
+3. **Work through chunked code** (scaffold): [Provide guidance](../elements/provide-guidance.md). Process long code snippets in smaller chunks with intermediate outputs shown along the way.
+4. **Reuse consistent templates** (practice): no wiki element named. Apply the same coding templates repeatedly across notebooks so syntax becomes familiar.
+5. **Focus on new concepts** (extend): no wiki element named. Meet new ML concepts on top of familiar syntax, seeing models as extensions of structure-property reasoning.
+
+## Principles Applied
+- [Chunking](../principles/chunking.md)
+
 ## Related Designs
 - 
 

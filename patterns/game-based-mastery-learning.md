@@ -177,6 +177,10 @@ This pattern is scoped to cumulative skills that break into items scored on the 
 - Technical skill trainers that unlock later levels only after demonstrated competence.
 - [My Math Academy adaptive game design](../designs/mma-adaptive-game-design-pattern.md) — early math games with in-game scaffolding and a personalised path between skills
 - [Serious educational game for burn management covering eight content domains with mastery-based progression and instructor feedback](../designs/burn-management-serious-game-platform.md)
+- [Learning in Blocks: HeteroMAD-scored conversational assessment driving mastery-based progression and spaced review](../designs/learning-in-blocks-framework.md)
+- [Stateful Diesel Exercise (SDE): an adaptive gamified thermodynamics exercise on the Diesel cycle](../designs/stateful-diesel-exercise-sde.md)
+- [Tutor-web library model with SmileyCoin tablet-purchase rewards](../designs/tutor-web-library-model-smileycoin.md)
+- [Video-game model of physics learning based on balancing skill and challenge, clear goals and feedback, and repetition without penalty](../designs/video-game-mastery-pedagogy-physics.md)
 
 ## Key Sources
 - Gee, J. P. (2003). *What video games have to teach us about learning and literacy*. Palgrave Macmillan. [doi:10.1145/950566.950595](https://doi.org/10.1145/950566.950595)

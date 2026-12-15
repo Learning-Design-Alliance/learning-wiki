@@ -42,6 +42,13 @@ The article's instructional pattern arranges implant training as a graduated seq
 - [Digital Cbl Significant Pre Post Theoretical Gain](../claims/digital-cbl-significant-pre-post-theoretical-gain.md) [+M]
 - [Digital Cbl Dops Scores Comparable](../claims/digital-cbl-dops-scores-comparable.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Digital theory** (builds knowledge): [Digital Learning](../elements/digital-learning.md). Learns implantology theory with digital tools assisting the instruction.
+2. **Real case analysis** (applies concepts): [Case-Based Learning](../elements/case-based-learning.md). Analyzes a typical real implant case beside the chair with three-dimensional reconstructed anatomy shown.
+3. **Digital planning** (plans treatment): [Digital Tools](../elements/digital-tools.md). Designs implant plans on the navigation platform before practicing independently on the digital platform.
+4. **Model-based operation** (practices skills): [Practice](../elements/practice.md). Performs navigation-assisted and free-hand implant procedures on models.
+
 ## Related Designs
 - 
 

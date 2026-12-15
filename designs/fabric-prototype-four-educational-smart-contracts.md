@@ -41,6 +41,13 @@ A working prototype built on Hyperledger Fabric with 4 peer nodes belonging to f
 
 - [Educational smart contracts execute in 21–49 ms with certification the costliest and the only human-approved contract](../claims/smart-contract-execution-21-49ms-certification-costliest.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll** (register): no wiki element named. Registers the student for the course through the EnrollmentContract, creating an on-chain EnrollmentRecord.
+2. **Assessment** (grade): [Assess performance](../elements/assess-performance.md). Submits work that the AssessmentContract grades automatically against an expected answer.
+3. **Feedback and regrades** (correct): no wiki element named. Receives feedback stored off-chain, with any regrades preserved in the GradeRecord history.
+4. **Certification** (credential): no wiki element named. Earns a certificate issued by the CertificationContract once human approval is granted.
+
 ## Related Designs
 - 
 

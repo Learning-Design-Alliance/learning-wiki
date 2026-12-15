@@ -39,6 +39,16 @@ A role-playing game built in RPG Maker MZ "to mimic the functionality of an asse
 ### Claims
 - [Gbl Assessment Self Efficacy Correlation](../claims/gbl-assessment-self-efficacy-correlation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reach the Exam Centre** (orient): [Role-Playing](../elements/role-playing.md). Play through the role-playing game until students reach the Exam Centre.
+2. **Take the five-Master exam** (assess): [Assess performance](../elements/assess-performance.md). Take an English exam in which five Masters each test a different skill through 24 question elements.
+3. **Receive multi-dimensional feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Get multi-dimensional feedback triggered by their answers.
+4. **Earn rewards** (reward): no wiki element named. Collect Experience Points and Reward Items granted by the incentive function.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

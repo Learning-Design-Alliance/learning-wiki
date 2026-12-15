@@ -39,6 +39,12 @@ The article breaks a grading process into three phases - preparation, grading an
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (setup): no wiki element named. Sets up the rubric, grade sheet, and organized submission storage before any grading begins.
+2. **Grading and feedback** (evaluate): [Assess performance](../elements/assess-performance.md). Evaluates each submission and assigns grades and feedback, repeating the tasks for every submission.
+3. **Finalization** (finalize): no wiki element named. Completes the grading process with the final phase's own tasks.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ An adaptive discussion system in which a virtual agent (ID GX07) joins two stude
 ### Claims
 - [Argumentative Scaffolding Increased Agent Keyword Centrality](../claims/argumentative-scaffolding-increased-agent-keyword-centrality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join timed discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Two students discuss online together with virtual agent GX07.
+2. **Contribute and be categorized** (categorize): no wiki element named. Each student contribution is automatically assigned a category by keyword matching.
+3. **Receive diverse views** (broaden): no wiki element named. The agent offers semantically diverse views from its eight-category corpus of typical viewpoints.
+4. **Agree and give reasons** (argue): [Argumentation](../elements/argumentation.md). The agent asks students for agreement and reasons in the experimental condition.
+
 ## Related Designs
 - 
 

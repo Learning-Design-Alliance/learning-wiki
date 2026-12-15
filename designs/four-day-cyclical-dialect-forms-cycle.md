@@ -39,6 +39,13 @@ Both intervention conditions used a weekly cycle teaching two dialect forms per 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduce forms** (present): no wiki element named. Introduces the two dialect forms of the week.
+2. **Receptive practice** (build foundation): [Practice](../elements/practice.md). Builds a foundation for the new knowledge through receptive language activities like sentence sorts and cloze sentences.
+3. **Expressive practice** (practice using): [Practice](../elements/practice.md). Has learners practice using the forms through expressive activities like sentence generation.
+4. **Weekly measure** (assess): [Assess performance](../elements/assess-performance.md). Measures weekly understanding and usage with a writing or sentence-editing task.
+
 ## Related Designs
 - 
 

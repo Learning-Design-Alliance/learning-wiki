@@ -37,6 +37,13 @@ The intervention consisted of six lessons in which Year Three students used two 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Software familiarization** (orient): no wiki element named. Complete an introductory lesson getting familiar with the Geometer's Sketchpad before angle instruction begins.
+2. **Visualize the angle** (visualize): [Visual Imagery](../elements/visual-imagery.md). Work through the first pre-constructed Sketchpad activity for each angle concept, visualizing the angle.
+3. **Identify angle properties** (identify): [Practice](../elements/practice.md). Complete the second pre-constructed Sketchpad activity for each angle concept, identifying the properties of right, acute, and obtuse angles.
+4. **Posttest** (assess): [Assess performance](../elements/assess-performance.md). Take a posttest after each lesson pair to measure angle learning.
+
 ## Related Designs
 - 
 

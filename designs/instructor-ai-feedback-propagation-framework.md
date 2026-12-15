@@ -42,6 +42,13 @@ The framework integrates instructor expertise, LLMs, and an explainable AI model
 - [Feedback Matching Precision Recall Falconcode](../claims/feedback-matching-precision-recall-falconcode.md) [+M]
 - [Gpt4O Verification Reduces Incorrect Feedback](../claims/gpt4o-verification-reduces-incorrect-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active problem solving** (Practice): no wiki element named. Works on programming problems during active learning sessions where logical errors and misconceptions may arise.
+2. **Code submission** (Submit): no wiki element named. Submits code that the fine-tuned SANN model analyzes for errors.
+3. **Error localization** (Diagnose): no wiki element named. Has the system locate the influential AST subtrees of the learner's code via the attention mechanism.
+4. **Matched feedback delivery** (Feedback): [Provide Feedback](../elements/provide-feedback.md). Receives instructor-authored feedback matched by cosine similarity, delivered only above a 50% similarity threshold.
+
 ## Related Designs
 - Insight Classroom Assistant
 

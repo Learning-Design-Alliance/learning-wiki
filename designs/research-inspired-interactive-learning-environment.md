@@ -45,6 +45,12 @@ The article frames physics learning on the model of scientific research as a dyn
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): runs its introductory-physics units as cycles in which student teams construct mathematical models, test their predictions against experiment with computation (Modellus) alongside theory, and iteratively improve the models
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the model** (construct): [Team-Based Inquiry](../elements/team-based-inquiry.md). Student teams, helped by teachers rather than expository instruction, construct mathematical models of the physics they are studying.
+2. **Test against experiment** (test predictions): [Experimentation](../elements/experimentation.md). Teams test their model's predictions against experiment, with computation (Modellus) given a central role alongside theory.
+3. **Improve the model** (refine): [Model Revision](../elements/model-revision.md). Teams iteratively improve their models in light of the experimental test, running the cycle again.
+
 ## Related Designs
 
 - [ISLE (Investigative Science Learning Environment): inquiry organized around observational, testing and application experiments](isle-three-experiment-inquiry-approach.md)

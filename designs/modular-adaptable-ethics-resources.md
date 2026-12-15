@@ -40,6 +40,15 @@ QEP designs its materials as modular units adaptable to varied backgrounds, leve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modular integration** (delivers content): no wiki element named. The instructor incorporates a modular ethics unit into one or two lectures of an existing quantum technologies course.
+2. **Facilitated discussion** (elicits dialogue): [Open-Ended Discussion](../elements/open-ended-discussion.md). The instructor facilitates a non-hierarchical discussion in which students and instructor challenge one another.
+
+## Principles Applied
+- [Instructor Accessibility](../principles/instructor-accessibility.md)
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,12 @@ A one-day curriculum pairing two separate but concurrent one-hour simulations on
 - [Ficb Procedural Simulation Confidence Trend Pilot](../claims/ficb-procedural-simulation-confidence-trend-pilot.md) [+W]
 - [Immersive LAST simulation showed no change in residents' perceived comfort with diagnosing and managing uncommon conditions generally or with interdisciplinary teamwork](../claims/last-simulation-no-change-uncommon-conditions-teamwork.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersive LAST case** (Immersive practice): [Simulation](../elements/simulation.md). Learners recognize and manage seizure and cardiac arrest after a FICB, treating it with intralipid therapy and supportive care in a 30-minute immersive case.
+2. **Toxicologist debrief** (Reflect): [Debrief](../elements/debrief.md). A toxicologist-informed debrief follows the immersive case.
+3. **FICB procedural simulation** (Procedural practice): [Simulation](../elements/simulation.md). Concurrently, learners perform ultrasound-guided fascia iliaca compartment block on a manikin and porcine-tissue hydrodissection model using a standardized checklist and maximum-dose calculation handout.
+
 ## Related Designs
 
 - [Simulation session structure pairing 20-minute hands-on CBL practice with a 20-minute DwGJ roundtable debriefing](dwgj-cbl-simulation-session-structure.md)

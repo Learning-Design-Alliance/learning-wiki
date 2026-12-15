@@ -43,6 +43,9 @@ A module-level design in which students in teams of eight develop a smart rover 
 ### Claims
 - [Tdps Teamwork Outcomes Survey](../claims/tdps-teamwork-outcomes-survey.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the 17-week module as team project work on an authentic challenge—building a smart rover within a fixed budget and deadline—that drives sustained inquiry toward a tangible product
+
 ## Related Designs
 - 
 

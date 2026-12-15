@@ -47,6 +47,18 @@ The study's conceptual framework integrates Cognitive Load Theory, the Cognitive
 - [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md): sequencing the venipuncture video's instructional segments through Gagné's nine events, from gaining attention and stating objectives through presentation, elicited performance with feedback, and assessment
 - [Multimedia Learning](../patterns/multimedia-learning.md): designing the video as segmented, interactive multimedia that manages intrinsic and extraneous load across dual verbal and pictorial channels to optimize germane load for schema construction
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gain attention** (Engage): [Gain attention](../elements/gain-attention.md). Opens the segmented venipuncture video by capturing the learner's focus.
+2. **State objectives** (Orient): no wiki element named. Tells learners what they will achieve across communication, technical skill, and competency.
+3. **Present content** (Instruct): [Multimedia Instruction](../elements/multimedia-instruction.md). Delivers the procedure through segmented, interactive video that manages load across dual verbal and pictorial channels.
+4. **Elicit performance** (Practice): [Practice](../elements/practice.md). Has learners perform the venipuncture steps with feedback during the video's segments.
+5. **Assess** (Evaluate): no wiki element named. Checks learners' procedural and communication competency at the end of the sequence.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - 
 

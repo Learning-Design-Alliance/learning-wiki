@@ -40,6 +40,13 @@ The course makes demonstration attempts a limited resource: lab sessions have a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cluster achievements** (prepare): no wiki element named. Bundles achievements into larger, coherent presentations because demonstration attempts are scarce.
+2. **Spend a slot** (schedule): no wiki element named. Uses one of the fixed lab-session demonstration slots, capped on achievements per attempt.
+3. **Demonstrate** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Presents clustered achievements to pass them, since brute-force attempts waste the scarce resource.
+4. **Re-check** (retain): [Continuous Review](../elements/continuous-review.md). Re-demonstrates randomly selected passed achievements to keep knowledge fresh without losing passes.
+
 ## Related Designs
 - 
 

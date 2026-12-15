@@ -43,6 +43,11 @@ A 40-credit final-year module in the Environmental Health BSc at Cardiff Metropo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs and assets assessment** (analyze): [Data Analysis](../elements/data-analysis.md). Assess community health needs and assets using live public health and census data.
+2. **Intervention design and evaluation** (design): [Solution Development](../elements/solution-development.md). Design and evaluate community-level interventions through problem-based learning in groups of four to six.
+
 ## Related Designs
 - 
 

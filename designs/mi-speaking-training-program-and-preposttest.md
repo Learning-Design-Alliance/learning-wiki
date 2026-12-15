@@ -40,6 +40,12 @@ The researcher developed a multiple-intelligences-based training program to enha
 ### Claims
 - [Mi Instruction Improves Efl Preservice Speaking Overall](../claims/mi-instruction-improves-efl-preservice-speaking-overall.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Speaking pretest** (measure baseline): [Assess performance](../elements/assess-performance.md). Take the four-part speaking pretest covering oral presentations, requests, suggestions, and advice.
+2. **MI-based training** (build skill): no wiki element named. Work through the Student's Workbook with supplementary material on everyday language functions to build the four speaking subskills.
+3. **Speaking posttest** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Complete the same four-part speaking test after training, scored by rubric.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The e-module was created by the disaster-management course lecturer team, prepar
 - [E Module Blended Learning Disaster Preparedness Gain](../claims/e-module-blended-learning-disaster-preparedness-gain.md) [+M]
 - [E Module Blended Learning Media Design Innovation Gain](../claims/e-module-blended-learning-media-design-innovation-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the e-module** (Distribute): [Learning Management Systems](../elements/learning-management-systems.md). Reach the disaster-management e-module through the university's SIPEJAR learning management system.
+2. **Study module content** (Deliver content): no wiki element named. Work through the module's disaster topics and sample images flexibly, at any time and place.
+3. **Attend blended meetings** (Blend modes): no wiki element named. Take part in the course's mix of in-class and online meetings across the semester.
+4. **Design disaster learning media** (Apply): no wiki element named. Create a disaster-education project as the module's culminating design work.
+
 ## Related Designs
 - 
 

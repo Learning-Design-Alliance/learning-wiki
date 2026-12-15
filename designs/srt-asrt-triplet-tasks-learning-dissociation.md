@@ -44,6 +44,13 @@ The serial reaction time (SRT) task presents a deterministic 12-element sequence
 - [General skill learning appears to occur during rest periods, but fatigue release cannot be excluded as an explanation](../claims/general-skill-learning-offline-fatigue-caveat.md) [+W]
 - [Statistical learning in the ASRT task increases during practice periods and decreases during rest periods](../claims/statistical-learning-online-during-practice.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sequence practice blocks** (drill): [Drill & Practice](../elements/drill-practice.md). Respond repeatedly to the deterministic or probabilistic stimulus sequence across trial blocks.
+2. **Rest period** (consolidate): no wiki element named. Pause practice between blocks so offline gains in general skill and high-order rule learning can accrue.
+3. **Return session** (re-practice): no wiki element named. Come back for another session of the task, with sessions spaced 12 hours or a week apart.
+4. **Reaction-time measurement** (assess): [Assess performance](../elements/assess-performance.md). Have performance on pattern, random-high, and random-low trials scored to separate the subcomponents of learning.
+
 ## Related Designs
 
 - [Joint statistical learning complementary SRTT hyperscanning paradigm with OSF data release](joint-statistical-learning-complementary-srtt-hyperscanning-paradigm.md)

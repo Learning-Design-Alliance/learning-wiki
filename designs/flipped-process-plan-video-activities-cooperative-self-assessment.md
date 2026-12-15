@@ -38,6 +38,16 @@ The article's planned process for the unit: students watch video lectures and us
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video study** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch video lectures and use the instructional material before class to learn the theoretical information.
+2. **In-class cooperative learning** (apply): [Cooperative Learning](../elements/cooperative-learning.md). Conduct cooperative learning activities in the classroom guided by the teacher.
+3. **Web-assisted self-assessment** (self-evaluate): [Self-Assessment](../elements/self-assessment.md). Complete web-assisted self-assessment after finishing the unit.
+4. **Teacher-administered quiz** (measure mastery): [Summative Assessment](../elements/summative-assessment.md). Take a teacher-administered quiz on the unit.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

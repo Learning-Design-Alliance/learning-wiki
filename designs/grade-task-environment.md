@@ -40,6 +40,12 @@ GRADE (Grid Manipulation of Representational Alignment and Domain Expertise) is 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grid setup** (arrange stimuli): no wiki element named. Stimuli are arranged on a grid and labeled, with the arrangement possibly differing between student and teacher.
+2. **Teacher reveals examples** (demonstrate): [Worked Examples](../elements/worked-examples.md). The teacher selects labeled examples on the grid to reveal to the student.
+3. **Student classification** (assess): no wiki element named. The student classifies the remaining unlabeled stimuli into the underlying classes.
+
 ## Related Designs
 - 
 

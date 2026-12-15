@@ -44,6 +44,17 @@ A course-level implementation combining flipped classroom and case-based learnin
 - [Fc Cbl Higher Design Question Scores Mph](../claims/fc-cbl-higher-design-question-scores-mph.md) [+M]
 - [Mph High Satisfaction Fc Cbl Environmental Health](../claims/mph-high-satisfaction-fc-cbl-environmental-health.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class case delivery** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Classic cases in five content areas are sent to students through QQ or the Rain class platform before class.
+2. **Group case analysis** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Students in 3–4-person groups analyse the case and prepare slides.
+3. **In-class group reporting** (present): [In-Class Activities](../elements/in-class-activities.md). Groups report their case analysis in class.
+4. **Joint teacher–student analysis** (discuss): [Class Discussion](../elements/class-discussion.md). Teacher and students jointly analyse the reported cases.
+5. **Course assessment** (assess): [Assess performance](../elements/assess-performance.md). Grades combine daily performance (30%) and paper results (70%).
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

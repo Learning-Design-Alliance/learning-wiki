@@ -40,6 +40,14 @@ The study's game-based learning artefacts comprise the competitive "Cell Game", 
 ### Claims
 - [Non Competitive Gbl Higher Test Scores Than Competitive](../claims/non-competitive-gbl-higher-test-scores-than-competitive.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Game play** (retrieval practice): [Learning Mechanic](../elements/learning-mechanic.md). Play the turn-based Cell Game or a WISC-Online board game, answering multiple-choice motivation questions to earn points and expand territory.
+2. **Post-test quiz** (assessment): [Quizzes](../elements/quizzes.md). Take a closed-book quiz of 15 questions randomly sampled from the shared 166-item pool.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

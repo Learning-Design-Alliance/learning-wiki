@@ -41,6 +41,16 @@ A completely conceptual, research-based tutorial on charging conductors and insu
 ### Claims
 - [Tutorial Outperformed Lecture Post Test](../claims/tutorial-outperformed-lecture-post-test.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part 1: induction and grounding** (guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Work through the first part's guided-inquiry sections on whether conductors and insulators can be charged by induction and grounding.
+2. **Part 2: contact** (guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Continue the tutorial's inquiry sequences into charging by rubbing or contact.
+3. **Part 3: spherical cavities** (guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Complete the final part's sections on charge separation and forces for objects with spherical cavities.
+4. **Home completion** (consolidate): no wiki element named. Finish any sections left unfinished in class at home before the next recitation.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

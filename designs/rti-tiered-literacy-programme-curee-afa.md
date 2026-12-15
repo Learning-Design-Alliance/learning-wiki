@@ -42,6 +42,14 @@ RTI is a targeted, tiered approach to identifying the needs of low-achieving pup
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): organising the literacy programme as universal screening of Year 6 pupils, whole-class preventive teaching, and escalation of non-responders through small-group (Tier 2) and one-to-one (Tier 3) intervention, with progress tracked at fixed mid- and end-of-intervention points using the tracking tools
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening and needs analysis** (identify needs): [Assess performance](../elements/assess-performance.md). Year 6 pupils are screened using pre-test results, teacher judgement and the RTI diagnostic tool to identify eligible pupils.
+2. **Tier 1 whole-class teaching** (teach): no wiki element named. All pupils receive whole-class preventive literacy teaching.
+3. **Tier 2 small-group remediation** (remediate): no wiki element named. Pupils who do not respond to whole-class teaching are remediated in small groups.
+4. **Tier 3 one-to-one tutoring** (tutor): no wiki element named. Pupils who do not respond to small group instruction receive one-to-one tutoring.
+5. **Progress tracking** (monitor progress): [Progress Tracking](../elements/progress-tracking.md). Pupil progress is tracked at mid-intervention and end-of-intervention points using the tracking tools.
+
 ## Related Designs
 
 - [Dynamic RTI versus Typical RTI: two models for timing assignment to multi-tier reading intervention](dynamic-vs-typical-rti-assignment-models.md)

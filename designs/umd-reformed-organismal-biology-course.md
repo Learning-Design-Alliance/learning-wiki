@@ -47,6 +47,15 @@ An introductory biology course at the University of Maryland reformed to focus o
 - [In a reformed introductory biology course, students report expecting knowledge to consist of facts given by authority, and this expectation shapes their exam and study strategies](../claims/biology-students-authority-facts-expectation.md) [~W]
 - [About half of the analyzed questions used mathematics and physics for biologically authentic sense-making of organisms, a use differing from typical physics-course uses of the same tools](../claims/biologically-authentic-sense-making-prevalent.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive lecture** (engage): [ConcepTest](../elements/conceptest.md). Sit through lectures made interactive with clicker questions.
+2. **Class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Talk through content in whole-class discussions during lecture.
+3. **Equations as referents** (anchor): no wiki element named. Treat equations as referents for biological phenomena, revisited in discussions of form, function, and evolutionary constraints.
+4. **Small-group concept-mapping** (organize): [Concept Map](../elements/concept-map.md). Build concept maps in small groups during activity periods.
+5. **Small-group discussion** (articulate): [Peer Discussion](../elements/peer-discussion.md). Work through ideas in small-group discussions.
+6. **Enactment** (embody): [Act It Out](../elements/act-it-out.md). Enact biological concepts physically in group activities.
+
 ## Related Designs
 
 - [Reformed Organismal Biology course at the University of Maryland combining content reform with group active engagement](reformed-organismal-biology-course-umd.md)

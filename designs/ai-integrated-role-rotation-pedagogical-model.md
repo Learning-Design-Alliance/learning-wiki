@@ -44,6 +44,14 @@ The model combines four interconnected components: a digital educational environ
 - [Role Rotation Distributes Professional Engagement Ai Cases](../claims/role-rotation-distributes-professional-engagement-ai-cases.md) [+M]
 - [Ai As Support Not Substitute For Judgment](../claims/ai-as-support-not-substitute-for-judgment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case-based task** (situate): [Case-Based Learning](../elements/case-based-learning.md). Analyze a professional case with AI use embedded and prompts requiring comparison with theory and contextual adaptation.
+2. **AI mediation** (mediate): no wiki element named. Engage generative AI within the case work as a mediating cognitive and reflective tool that produces outputs to work on.
+3. **Role rotation** (rotate): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Rotate through all four professional roles across iterative learning cycles.
+4. **Reconsidering AI outputs** (critique): no wiki element named. Reconsider the AI-generated outputs from analytical, practical, and reflective positions, testing them against theory and context.
+5. **Collaborative reflection** (reflect): [Peer Interaction](../elements/peer-interaction.md). Reflect together on the case work and the structured human-AI interaction.
+
 ## Related Designs
 - 
 

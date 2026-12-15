@@ -39,6 +39,13 @@ A Slack channel bot deployed in the Fall 2025 Astro 17 course to answer student 
 ### Claims
 - [Gai Utility Ranked Task Focused Work Highest](../claims/gai-utility-ranked-task-focused-work-highest.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active textbook reading** (build foundation): no wiki element named. Reads the course's cosmology textbook, the activity the bot is deployed to support.
+2. **Ask the Slackbot** (ask): [Question Formulation](../elements/question-formulation.md). Posts course content questions to the Slack channel bot, as text or as an image the Vision Bot can read.
+3. **Get a textbook-cited answer** (answer): [Provide guidance](../elements/provide-guidance.md). Receives answers retrieved from the uploaded textbook knowledge base rather than the model's training data.
+4. **Master and wean off** (consolidate): [Fading](../elements/fading.md). Works toward mastery of the content so the bot becomes obsolete and no longer needed.
+
 ## Related Designs
 
 - [Markdown textbook with Wiki RAG and custom structural tags](nupad-markdown-textbook-wiki-rag.md)

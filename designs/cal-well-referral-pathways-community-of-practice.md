@@ -40,6 +40,14 @@ Referral pathways are site-level processes for routing students to behavioral an
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Request submission** (submit): [Submission](../elements/submission.md). Students, parents, or personnel submit an online request-for-assistance form on the school website.
+2. **Site review and routing** (triage): [Review](../elements/review.md). Designated individuals at each site review incoming requests and route them for support.
+3. **Tier 2 team discussion** (discuss): no wiki element named. The Tier 2 team discusses referrals together to decide on appropriate supports.
+4. **Connection to supports** (support): no wiki element named. Students are routed to behavioral and mental health supports in a timely way.
+5. **Referral-pathways learning community** (share practice): no wiki element named. Participating district staff join SCOE-facilitated sessions to continue developing referral pathways together.
+
 ## Related Designs
 
 - [Closed-loop referral system linking DNUSD wellness centers with community and county behavioral health providers](closed-loop-referral-system-dnusd.md)

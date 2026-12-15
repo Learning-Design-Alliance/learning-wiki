@@ -44,6 +44,19 @@ A case-based teaching intervention for acute coronary syndrome that layers three
 - [Pbl Mdt Flipped Higher Theoretical Exam Scores Acs](../claims/pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) [+M]
 - [Pbl Mdt Flipped Higher Skill Exam Scores Acs](../claims/pbl-mdt-flipped-higher-skill-exam-scores-acs.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (Prepare): [Flipped Classroom](../elements/flipped-classroom.md). Study lecture videos and materials on the online platform before class.
+2. **Initial case discussion** (Engage): no wiki element named. Open the first PBL session by discussing the acute coronary syndrome case in small groups.
+3. **Independent research** (Investigate): no wiki element named. Research the case issues independently between the two PBL sessions.
+4. **Resolution session** (Resolve): no wiki element named. Return in the second 120-minute session to resolve the case as a group.
+5. **Simulated MDT discussion** (Apply): [Role-Playing](../elements/role-playing.md). Adopt specialty doctor roles and simulate a multidisciplinary team discussion of key ACS issues.
+6. **Teacher evaluation** (Assess): no wiki element named. Have the supervising teacher guide the discussions and evaluate the group reports.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

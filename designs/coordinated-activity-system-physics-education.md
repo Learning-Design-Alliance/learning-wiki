@@ -46,6 +46,12 @@ The article proposes a course model whose three components — physics content s
 ## Patterns Used
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): The course runs three interleaved strands — studying E&M content, reading research on how physics is learned and taught, and teaching real learners in supervised community fieldwork — temporally aligned so the same week's concept is studied, read about, and taught, with the strands co-constructing each other
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content study** (learn content): no wiki element named. Studies the week's E&M concept in weekly class sessions.
+2. **Teaching-and-learning readings** (study pedagogy): [Assigned Readings](../elements/assigned-readings.md). Reads research on how that same concept is learned and taught, including difficulties learners have with it.
+3. **Community fieldwork teaching** (practice teaching): no wiki element named. Teaches that week's concept to real learners in two to four hours of supervised fieldwork at community sites.
+
 ## Related Designs
 - 
 

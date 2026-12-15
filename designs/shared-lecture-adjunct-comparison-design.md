@@ -41,6 +41,15 @@ The study's design framework holds both modalities constant in everything except
 ### Claims
 - [Bls Prepost Knowledge Gain Both Groups](../claims/bls-prepost-knowledge-gain-both-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared lecture** (instruct): [Lectures](../elements/lectures.md). Delivers the same standardized instructor-led lecture to both groups before the modality-specific intervention.
+2. **Modality-specific practice** (practice): [Simulation](../elements/simulation.md). Practices in either simulation or facilitated interactive video, held to the same 40-minute duration across groups.
+3. **Debrief** (reflect): [Provide Feedback](../elements/provide-feedback.md). Debriefs learners after the simulation practice in the simulation arm.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

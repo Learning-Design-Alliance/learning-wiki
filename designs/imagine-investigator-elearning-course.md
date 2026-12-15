@@ -45,6 +45,12 @@ A series of four e-learning modules developed for investigators in the IMAGINE s
 ### Claims
 - [Imagine Elearning High Satisfaction 4 56](../claims/imagine-elearning-high-satisfaction-4-56.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced modules** (deliver content): no wiki element named. Work through four e-learning modules covering study eligibility criteria, outcome assessment, data collection procedures, and data security.
+2. **Vignette questions** (practice application): [Case-Based Learning](../elements/case-based-learning.md). Answer interactive multiple-choice questions built on clinical vignettes.
+3. **Pass-mark gate** (certify mastery): [Assess performance](../elements/assess-performance.md). Reach the 75% pass mark mandatory for participation in the IMAGINE study.
+
 ## Related Designs
 - 
 

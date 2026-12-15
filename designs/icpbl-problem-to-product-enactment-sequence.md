@@ -43,6 +43,15 @@ A unit-level enactment sequence for the model. The article reports that its impl
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): enacting the unit as a project: the lecturer launches groups with authentic real-life problems, teams sustain inquiry to investigate and solve them, and the work culminates in designed inquiry tools presented/communicated as results
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Launch with a real-life problem** (launch): [Problem Presentation](../elements/problem-presentation.md). The lecturer launches the groups by presenting problems connected to real-life phenomena.
+2. **Plan investigations** (plan): no wiki element named. Students carry out activities to plan the investigations for their project.
+3. **Formulate the problem** (formulate): no wiki element named. Students formulate the problem that will drive their group inquiry.
+4. **Sustain group inquiry** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams sustain inquiry to investigate and solve the daily-life problem together.
+5. **Design inquiry tools** (design): no wiki element named. Students design the inquiry tools for their project.
+6. **Communicate results** (share): no wiki element named. Students present and communicate the results of their inquiry as the culminating step.
+
 ## Related Designs
 
 - [Guided Inquiry Learning model: concept discovery through a sequence of scientific procedures with teacher facilitation](gil-guided-inquiry-scientific-procedures-model.md)

@@ -46,6 +46,12 @@ The intervention pattern combines three daily-trained components delivered one-t
 - [Immediate Posttest Effects Grade3](../claims/immediate-posttest-effects-grade3.md) [+M]
 - [Sustained Word Decoding Effect 5 Years](../claims/sustained-word-decoding-effect-5-years.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phonemic decoding training** (automate decoding): [Part-task practice](../elements/part-task-practice.md). Trains phonemic decoding and awareness one-to-one with articulation support for phoneme/grapheme mapping, taking around 60% of daily time.
+2. **Comprehension strategies** (build comprehension): [Dialogic Reading](../elements/dialogic-reading.md). Trains reading comprehension strategies through teacher-read texts and discussion.
+3. **Fluency training** (build fluency): [Drill & Practice](../elements/drill-practice.md). Builds reading fluency through repeated reading with progress tracked on graphs.
+
 ## Related Designs
 - 
 

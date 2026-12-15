@@ -186,6 +186,7 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - [Generative learning model with its staged syntax (orientation, cognitive conflict, disclosure, construct, application, reflection-evaluation)](../designs/generative-learning-model-syntax-stages.md)
 - [Cognitive Conflict-Based Generative Learning Model (GLBCC)](../designs/glbcc-cognitive-conflict-generative-model.md)
 - [Scientific inquiry learning model based on conceptual change as a four-phase instructional framework](../designs/scientific-inquiry-conceptual-change-model-framework.md)
+- [Five-part conceptual change text structure moving from misconception diagnosis to transfer problems](../designs/five-part-conceptual-change-text-structure.md)
 
 ## Key Sources
 - Rosenshine, B. (2012). Principles of instruction: Research-based strategies that all teachers should know. *American Educator, 36*(1), 12-19, 39.

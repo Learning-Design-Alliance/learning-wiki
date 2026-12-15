@@ -45,6 +45,14 @@ The article's framework combines distributed pair programming with collaboration
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](../claims/dpp-pre-post-knowledge-gains.md) [~W]
 - [Structured collaboration did not influence assignment completion time compared to free collaboration](../claims/structured-dpp-no-completion-time-effect.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Script setup** (configures): no wiki element named. The teacher defines the script's participants, groups, activities, roles, and policies in the authoring tool.
+2. **Task decomposition** (decomposes): no wiki element named. Each programming assignment is broken into smaller problem-solving tasks categorized by learning goals.
+3. **Pair formation** (groups): no wiki element named. The script assigns participants to pairs and distributes tasks under its group-formation and task-distribution policies.
+4. **Guided pair problem solving** (collaborates): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Pairs work through the decomposed tasks steered by the script's task-role distribution policies.
+5. **Role switching** (rotates roles): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Roles rotate across tasks while students may request individual switches at any time.
+
 ## Related Designs
 - 
 

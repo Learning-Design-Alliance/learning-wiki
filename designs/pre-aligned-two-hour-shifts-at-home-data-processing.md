@@ -39,6 +39,12 @@ A reusable lesson-level design for advanced physics labs: the optical setup is p
 ### Claims
 - [Students Reconstruct Wigner Vacuum Coherent States](../claims/students-reconstruct-wigner-vacuum-coherent-states.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-booked lab shift** (operate apparatus): [Experimentation](../elements/experimentation.md). Attend in a group of up to three during a pre-booked two-hour shift to control the pre-aligned setup and take quadrature data.
+2. **At-home data processing** (analyze data): [Data Analysis](../elements/data-analysis.md). Process the quadrature data at home to computationally reconstruct the Wigner function.
+3. **Report submission** (submit work): [Submission](../elements/submission.md). Submit a report of the measurement and reconstruction.
+
 ## Related Designs
 
 - [Dual manual-then-automated progression for hands-on quantum kits](dual-manual-automated-kit-progression.md)

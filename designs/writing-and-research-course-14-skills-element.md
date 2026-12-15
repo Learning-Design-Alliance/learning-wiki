@@ -39,6 +39,12 @@ The writing and research (WR) course is a required first-year course in the Saud
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skills through five aspects** (build skills): no wiki element named. Cover 14 writing and research skills through five broad aspects of learning, including teamwork and technology use.
+2. **Research paper** (apply): [Research](../elements/research.md). Conduct and write up a 3,500-5,000-word research paper with proposals, literature reviews, hypotheses, and APA formatting.
+3. **Final exam** (assess mastery): [Assess performance](../elements/assess-performance.md). Demonstrate mastery of the skills on a 20-question multiple-choice final exam.
+
 ## Related Designs
 - 
 

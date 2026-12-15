@@ -44,6 +44,16 @@ A lesson-level instructional pattern in which face-to-face process writing instr
 ## Patterns Used
 - [Structured Peer Review](../patterns/structured-peer-review.md): the peer-revise phase, where students critique classmates' first drafts against the Peer Editor's Worksheet's explicit criteria and each author must revise before final submission for grading
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Face-to-face instruction** (teach): no wiki element named. The teacher delivers process-writing instruction in class before the cycle moves online.
+2. **Brainstorm** (generate ideas): [Peer Discussion](../elements/peer-discussion.md). Students brainstorm their ideas and thoughts together with classmates on the discussion board under teacher supervision.
+3. **First draft** (draft): [Submission](../elements/submission.md). Students write and post a first draft of their paragraph for review.
+4. **Peer revise** (critique): [Peer Review](../elements/peer-review.md). Classmates critique each first draft against the Peer Editor's Worksheet's explicit criteria.
+5. **Revise** (improve): [Revision](../elements/revision.md). Each author revises their draft in response to the peer critique.
+6. **Final submission** (submit): [Submission](../elements/submission.md). Students hand in the final draft through the assignment feature for teacher correction.
+7. **Teacher correction & grading** (assess): [Assess performance](../elements/assess-performance.md). The teacher corrects the final draft while the backpack folder records grades and tracks progress.
+
 ## Related Designs
 - Edmodo Social Learning Platform
 
