@@ -44,9 +44,6 @@ A 12-hour emergency coping education program for care workers, developed with th
 - [Cbl Program Increased Emergency Knowledge](../claims/cbl-program-increased-emergency-knowledge.md) [+M]
 - [Cbl Program Increased Emergency Coping Ability](../claims/cbl-program-increased-emergency-coping-ability.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring each emergency-response module as knowledge-building case discussion with an expert booklet, then expert demonstration, monitored simulation practice with feedback, and performance evaluation against standard sheets
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Case discussion** (analyze cases): [Case-Based Learning](../elements/case-based-learning.md). Care workers discuss emergency cases in small groups of seven to eight, supported by an expert-reviewed booklet.

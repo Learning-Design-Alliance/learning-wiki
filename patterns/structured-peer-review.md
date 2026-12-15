@@ -207,7 +207,6 @@ This pattern is scoped to peers commenting on an individual's draft that the aut
 - [Five-phase online peer feedback essay design on a university integrated online learning system](../designs/five-phase-online-peer-feedback-essay-design.md)
 - [Observational learning and self-regulated learning as the theoretical basis for role-based online peer assessment](../designs/observation-srl-basis-peer-assessment-roles.md)
 - [Course pattern: shared table of contents, student-owned sections, in-class defence presentations, and multi-round peer review culminating in publication](../designs/publishable-review-article-course-pattern.md)
-- [Two-spell reciprocal peer observation design alternating presenters and observers](../designs/two-spell-peer-observation-design.md)
 
 ## Key Sources
 - Topping, K. J. (1998). Peer assessment between students in colleges and universities. *Review of Educational Research, 68*(3), 249-276. [https://doi.org/10.3102/00346543068003249](https://doi.org/10.3102/00346543068003249)

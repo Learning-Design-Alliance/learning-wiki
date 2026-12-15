@@ -42,9 +42,6 @@ A scalable, low-cost online module of two self-administered sessions of roughly 
 - [Growth Mindset Reduces Fixed Mindset Beliefs](../claims/growth-mindset-reduces-fixed-mindset-beliefs.md) [+M]
 - [Growth Mindset Increases Advanced Math Enrolment](../claims/growth-mindset-increases-advanced-math-enrolment.md) [+M]
 
-## Patterns Used
-- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): running a short self-administered sequence that reframes ability as malleable (brain-as-muscle metaphor, stories from older students and admired adults) and has ninth-graders internalize the reframe through a self-persuasion exercise explaining the idea to a struggling future ninth-grader
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Mindset lesson** (teach): no wiki element named. In the first self-administered session, teaches that intellectual abilities can be developed using the brain-like-a-muscle metaphor and stories from older students and admired adults.

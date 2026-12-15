@@ -127,8 +127,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Examples
 - [Eight-session CBT-based psycho-educational group program for academic procrastination](../designs/cbt-psychoeducational-procrastination-group-program.md)
-- [Growth mindset reading–writing assignment (adapted scientific article plus saying-is-believing letter)](../designs/growth-mindset-reading-writing-assignment-platte.md)
-- [Short online growth mindset intervention module (two self-administered sessions)](../designs/online-growth-mindset-intervention-module-nslm.md)
 - [Online self-administered strategic mindset intervention for secondary school students](../designs/strategic-mindset-online-intervention-secondary.md)
 
 ## Key Sources

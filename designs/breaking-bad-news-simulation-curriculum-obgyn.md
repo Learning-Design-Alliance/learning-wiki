@@ -43,9 +43,6 @@ A 3-hour curriculum combining a 15-minute palliative medicine didactic on the SP
 ### Claims
 - [Simulation Breaking Bad News Improves Obgyn Resident Self Perceived Preparedness](../claims/simulation-breaking-bad-news-improves-obgyn-resident-self-perceived-preparedness.md) [+M]
 
-## Patterns Used
-- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each standardized patient encounter as a simulated bad-news case closed by a structured faculty debrief using the PEARLS tool
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **SPIKES didactic** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). A short palliative medicine didactic presents the SPIKES protocol as the framework residents will apply.

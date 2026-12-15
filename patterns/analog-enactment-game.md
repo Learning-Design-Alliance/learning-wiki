@@ -118,15 +118,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [Qubit-first learning path: a two-state axiomatic curriculum using light polarization as the physical realization of qubits](../designs/qubit-first-learning-path-polarization.md)
 - [Miniature billiards-table guided-inquiry activity for virtual image formation](../designs/billiards-table-virtual-image-activity.md)
-- [Bloch-cube measurement game: X, Y, and Z questions with dice-rolling to enact the Born rule](../designs/bloch-cube-measurement-game.md)
 - [Cardboard-disk box model representing molecules and glass halves to teach entropy probabilistically](../designs/cardboard-disk-box-model-entropy.md)
 - [CHSH card game demonstrating Bell's inequality with classical objects](../designs/chsh-card-game-demonstration.md)
-- [Four-step Bell-test teaching unit moving from discussion of locality and realism to data-driven violation of the CHSH inequality](../designs/four-step-bell-test-unit-sequence.md)
 - [The Marble Game: a prototypical kinetic Monte Carlo framework for stochastic processes across the STEM disciplines](../designs/marble-game-kmc-conceptual-framework.md)
 - [Monte Carlo area-ratio principle: randomly allocated points distribute in proportion to area](../designs/monte-carlo-area-ratio-principle.md)
 - [Real-time stochastic outbreak simulation among course participants with realistic data reporting followed by dual-tradition analysis](../designs/real-time-stochastic-outbreak-simulation-pattern.md)
 - [Research-process-tracing workshop pattern: set a question, analyze quantitatively, build a hypothesis, verify with a simple model](../designs/research-process-tracing-workshop-pattern.md)
-- [Two-phase without/with-entanglement runs contrasted by a cross-correlation symbol analysis that makes entanglement operationally detectable](../designs/without-with-entanglement-correlation-symbol-contrast.md)
 
 ## Key Sources
 - Amabile, A., Bondani, M., De Simone, I., Nazzaro, M., Viscardi, M., Hamma, A. (2026). QTris: a pedagogical board game to teach Quantum Mechanics. [doi:10.48550/arXiv.2608.09430](https://doi.org/10.48550/arXiv.2608.09430)

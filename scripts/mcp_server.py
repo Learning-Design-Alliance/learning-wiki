@@ -261,6 +261,42 @@ def _hub_rows(wiki: "Wiki", terms: list, kind, seen: set) -> list:
     return out
 
 
+
+# ---------------------------------------------------------------------------
+# Intent: keep the kinds a question asks for (eval/search/graph-relinked/, 2026-12-15)
+# ---------------------------------------------------------------------------
+# Keeping only the kinds a designer's question asks for was the largest search effect measured: on 80 fresh,
+# pre-registered queries it took exemplar search from 0.07 to 0.58 nDCG@10 and recommendation from 0.49 to
+# 0.58 (embedding search), and graph expansion added nothing. The study routed with a model; this server makes
+# no model calls, so it routes with these rules, which put 234 of the study's 240 queries in the right family
+# (written while reading those queries, so that is a tuning figure, not a held-out one). A query no rule
+# matches (most short topic phrases, "prior knowledge") is not filtered, exactly as before. A calling agent
+# that knows what it wants passes `intent` or `kinds` and the rules are not used.
+INTENT_KINDS = {"recommend": ["pattern", "strategy", "design", "principle"], "evidence": ["claim"],
+                "explain": None, "exemplar": ["design", "product"]}
+INTENT_RULES = [
+    ("explain", r"^what do we know about\b|^explain\b|\bwhat is (the )?(theory|principle|idea)\b|\bhow does .{3,40} theory\b"),
+    ("evidence", r"\b(evidence|research|studies) (for|against|on|about)\b|\bfor (and|or) against\b|"
+                 r"\bwhat (does|do) (the )?(research|evidence|studies) (say|show)\b|^(does|do|can) .{3,60}\b(work|help|improve|raise|increase|reduce)\b"),
+    ("exemplar", r"\b(examples? of|exemplars?|as (a )?models?|show me|case stud(y|ies) of)\b|"
+                 r"\b(real|well-evidenced|effective) (courses|programmes|programs|lessons|trainings|designs)\b|"
+                 r"\bwhat (courses|programmes|programs) (have|that)\b|"
+                 r"\b(courses|programmes|programs|lessons) (that|where) .{0,80}\bwith evidence\b"),
+    ("recommend", r"\b(most effective|best|should i|recommend|suggest|how should i|what works)\b|"
+                  r"\b(what|which)( [a-z-]+){0,3} (design|designs|pattern|patterns|strategy|strategies|approach|"
+                  r"approaches|activity|activities|method|structure)\b|\bare there (course )?(designs|approaches)\b"),
+]
+
+
+def route_intent(query: str) -> str | None:
+    """The family a designer's question belongs to, by the rules above, or None."""
+    t = query.lower().strip()
+    for intent, rx in INTENT_RULES:
+        if re.search(rx, t):
+            return intent
+    return None
+
+
 def _search_indexed(wiki: Wiki, query: str, terms: list, phrase: str, kind, limit: int):
     """The same search through search_index.py's FTS5 index, which answers in
     milliseconds at any wiki size where the scan below reads every page. Returns
@@ -345,7 +381,7 @@ def _search_indexed(wiki: Wiki, query: str, terms: list, phrase: str, kind, limi
         r = {"id": pid, "title": p.get("title") or p["id"], "url": wiki.url(pid),
              "kind": p["type"], "status": p.get("status"),
              "description": p.get("description") or "", "matched": fields,
-             "matched_words": mode}
+             "matched_words": mode, "_score": score}
         if hypothesis(p):
             r["hypothesis"] = hypothesis(p)
         if p.get("canonical"):
@@ -359,14 +395,59 @@ def _search_indexed(wiki: Wiki, query: str, terms: list, phrase: str, kind, limi
     return {"query": query, "total_matches": total, "results": results, "engine": "fts5"}
 
 
-def tool_search(wiki: Wiki, query: str, kind: str | None = None, limit: int = 10) -> dict:
-    """Keyword search, scored title > id > description > body. Deliberately
-    simple and explainable: every hit says which fields matched, so an agent
-    can tell a title match from one stray word in a 5,000-word page."""
+def tool_search(wiki: Wiki, query: str, kind: str | None = None, limit: int = 10,
+                intent: str = "auto", kinds: list | None = None) -> dict:
+    """Keyword search, scored title > id > description > body, kept to the kinds the question asks for.
+    `kind` or `kinds` restricts the kinds directly; otherwise `intent` (recommend, evidence, explain,
+    exemplar, any) names them, and `auto` (the default) routes the question by INTENT_RULES. The result
+    says which intent was used and how it was chosen, so a caller can override it."""
     if not isinstance(query, str) or not query.strip():
         raise ToolError("query must be a non-empty string")
     if kind and kind not in wiki.resolve_map:
         raise ToolError(f"unknown kind {kind!r}; kinds are {wiki.kinds}")
+    if kinds:
+        bad = [k for k in kinds if k not in wiki.resolve_map]
+        if bad:
+            raise ToolError(f"unknown kind(s) {bad}; kinds are {wiki.kinds}")
+    if intent not in (*INTENT_KINDS, "any", "auto", None):
+        raise ToolError(f"unknown intent {intent!r}; intents are {sorted(INTENT_KINDS)}, 'any' and 'auto'")
+    routed_by, chosen = None, None
+    if kind:
+        keep = None
+    elif kinds:
+        keep, routed_by = list(dict.fromkeys(kinds)), "caller"
+    elif intent in INTENT_KINDS:
+        chosen, routed_by = intent, "caller"
+        keep = INTENT_KINDS[intent]
+    elif intent in ("auto", None):
+        chosen = route_intent(query)
+        routed_by = "rules" if chosen else None
+        keep = INTENT_KINDS.get(chosen) if chosen else None
+    else:
+        keep = None
+    if keep and len(keep) == 1:
+        kind, keep = keep[0], None
+    if keep:
+        out = {"query": query, "total_matches": 0, "results": []}
+        for k in keep:
+            r = tool_search(wiki, query, kind=k, limit=limit, intent="any")
+            out["total_matches"] += r.get("total_matches") or 0
+            out["results"] += r["results"]
+            out.setdefault("engine", r.get("engine"))
+        out["results"].sort(key=lambda x: -(x.get("_score") or 0))
+        out["results"] = out["results"][:max(1, min(int(limit or 10), 50))]
+        for x in out["results"]:
+            x.pop("_score", None)
+        out.update({"intent": chosen, "routed_by": routed_by, "kinds": keep})
+        return out
+    res = _tool_search_one(wiki, query, kind, limit)
+    for x in res["results"]:
+        x.pop("_score", None)
+    res.update({"intent": chosen, "routed_by": routed_by, "kinds": [kind] if kind else None})
+    return res
+
+
+def _tool_search_one(wiki: Wiki, query: str, kind: str | None, limit: int) -> dict:
     limit = max(1, min(int(limit or 10), 50))
     terms = [t for t in _tokens(query) if len(t) > 1]
     if not terms:
@@ -406,7 +487,7 @@ def tool_search(wiki: Wiki, query: str, kind: str | None = None, limit: int = 10
         p = wiki.pages[pid]
         results.append({"id": pid, "title": p.get("title") or p["id"], "url": wiki.url(pid),
                         "kind": p["type"], "status": p.get("status"),
-                        "description": p.get("description") or "", "matched": fields})
+                        "description": p.get("description") or "", "matched": fields, "_score": score})
         if currency(p):
             results[-1]["currency"] = currency(p)
         if hypothesis(p):
@@ -583,6 +664,16 @@ def tool_definitions(wiki: Wiki) -> list[dict]:
                         "processes, methods, theories, learner variables and empirical claims). Returns "
                         "ids of the form '<kind>/<slug>' for fetch. " + UNVERIFIED_NOTE,
          "inputSchema": _schema({"query": {"type": "string"}, "kind": kinds,
+                                 "kinds": {"type": "array", "items": {"type": "string", "enum": wiki.kinds},
+                                           "description": "Keep only these kinds of page."},
+                                 "intent": {"type": "string", "default": "auto",
+                                            "enum": ["auto", "recommend", "evidence", "explain", "exemplar", "any"],
+                                            "description": "What the question asks for. recommend keeps patterns, "
+                                                           "strategies, designs and principles; evidence keeps "
+                                                           "claims; exemplar keeps designs and products; explain "
+                                                           "and any keep every kind. auto (default) decides from "
+                                                           "the wording and says so in the result; pass it when "
+                                                           "you know."},
                                  "limit": {"type": "integer", "minimum": 1, "maximum": 50, "default": 10}},
                                 ["query"])},
         {"name": "fetch", "annotations": ro,

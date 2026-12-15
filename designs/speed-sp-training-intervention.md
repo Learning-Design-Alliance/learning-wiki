@@ -39,9 +39,6 @@ The SPEED intervention is a 2-day in-service training for healthcare workers car
 ### Claims
 - 
 
-## Patterns Used
-- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing adolescent-friendly communication, empathy, and motivational interviewing by running healthcare workers through seven repeated standardized-patient encounters, each followed by SP feedback and consolidated in group debriefings
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Didactics** (instruct): no wiki element named. Receive short didactics on adolescent-friendly services and motivational interviewing.

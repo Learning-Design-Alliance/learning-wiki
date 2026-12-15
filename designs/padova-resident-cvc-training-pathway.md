@@ -42,9 +42,6 @@ An institutional training pathway described in the article's Methods: from the f
 - Safe Skill Acquisition Under Direct Supervision [+M]
 - [Failure rate of ultrasound-guided internal jugular CVC placement does not differ between non-proficient and proficient residents under direct consultant supervision](../claims/cvc-failure-rate-proficiency-no-difference.md) [~W]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing residents' CVC training from frontal didactic lessons (Learn), through attending operating rooms to observe surgical patients and devices (See), simulation-center trainer practice on ultrasound and eye-hand coordination (Practice), to performing all in-room procedures under direct consultant supervision until proficiency (Do)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Frontal lessons** (teach foundations): [Direct instruction](../elements/direct-instruction.md). Residents follow frontal lessons on anatomy, CVC usage and related complications from the first year of residency.

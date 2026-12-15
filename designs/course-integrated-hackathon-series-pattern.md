@@ -42,9 +42,6 @@ This pattern integrates a series of online educational hackathon events at strat
 ### Claims
 - [Hackathon Interventions Perceived Learning Teamwork](../claims/hackathon-interventions-perceived-learning-teamwork.md) [+M]
 
-## Patterns Used
-- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): Each course-integrated event runs the hackathon format's phases — a shared security-analysis challenge brief, teams of three or four with a team-management plan, pre-event video lectures and live streams for skill leveling, intensive collaborative work on real-world use-cases, and submitted write-ups with public feedback — adapted to an online cybersecurity course setting
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-event lecture** (prepare): no wiki element named. Watch video lectures and live streams covering the content aspect before each hackathon event.

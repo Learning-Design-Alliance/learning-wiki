@@ -41,9 +41,6 @@ A four-session, one-month weekly education program combining a 3-hour lecture an
 - [Ebp Training Mentoring Improves Icu Nurse Competency](../claims/ebp-training-mentoring-improves-icu-nurse-competency.md) [+M]
 - [88 Percent Nurses High Skill After Ebp Training](../claims/88-percent-nurses-high-skill-after-ebp-training.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing bundle-component lectures, a standardized skill video, simulator practice with feedback, and mentor-monitored bedside implementation to build ICU nurses' VAP-prevention skills
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Bundle lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a 3-hour lecture on the CDC-based VAP prevention bundle components.

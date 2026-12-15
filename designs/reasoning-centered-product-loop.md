@@ -40,9 +40,6 @@ A five-part design framework the authors propose for educational AI, moving beyo
 - [Curriculum Fit Determines Trust Investment](../claims/curriculum-fit-determines-trust-investment.md) [+M]
 - [Transfer Practice Timing Mismatch Delayed Review](../claims/transfer-practice-timing-mismatch-delayed-review.md) [+M]
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students commit to their own solution attempt, then reveal the AI's answer as a diagnostic checkpoint, compare it against their own step-by-step work, judge where their reasoning diverges, and repair the identified step before delayed retrieval practice re-tests it
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Orient** (calibrate trust): [Resource Evaluation](../elements/resource-evaluation.md). Check the exposed curriculum-fit signal to judge whether the AI output is worth trusting before engaging with it.

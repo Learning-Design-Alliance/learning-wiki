@@ -44,9 +44,6 @@ CrewScaler organizes rapid upskilling as a pipeline in which AI accelerates prod
 - [Automated verification of AI-drafted content produced mixed results: strong accuracy and integrity scores but only 5 of 10 chapters meeting the pedagogical-progression bar](../claims/verification-layer-one-mixed-results.md) [+W]
 - [Three learners who studied only the framework's knowledge base all passed the NVIDIA Certified Professional in Agentic AI exam](../claims/three-learners-passed-ncp-aai-knowledge-base-only.md) [+W]
 
-## Patterns Used
-- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): Running its content-production pipeline so that quality criteria and the AI's allowed role are fixed per stage, AI drafts content only within that constrained role, human SMEs critically review every AI output (blueprint design, misconception authoring, item rating), and external validation (NASBA approval, vendor certification) makes the final accept/reject decision
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Study the knowledge base** (build knowledge): no wiki element named. Learners study only the framework's knowledge base to build competency in the frontier technical topic.

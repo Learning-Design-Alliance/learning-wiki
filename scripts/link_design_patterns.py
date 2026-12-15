@@ -350,7 +350,9 @@ def rejudge(dry: bool, workers: int):
             verdicts[m] = got[0] if got else None
             if m == MODEL_B and verdicts[m] is True:
                 break
-        ok = verdicts.get(MODEL_B) is True or (verdicts.get(MODEL_B) is False and verdicts.get(MODEL_C) is True)
+        # A link the third model alone settled is not written: on 2026-12-15 an audit found 14 of 19 such links
+        # right against 63 of 70 first-pass ones, and the maintainer had them pruned. C's verdict stays recorded.
+        ok = verdicts.get(MODEL_B) is True
         return {"design": d, "pattern": pid, "for": u.get("for"), "verdicts": verdicts, "linked": ok,
                 "cost": cost, "complete": all(v is not None for v in verdicts.values())}
 
@@ -387,16 +389,61 @@ def rejudge(dry: bool, workers: int):
                       "by_C": sum(1 for x in links if x["verdicts"].get(MODEL_B) is False), "cost_usd": round(cost, 3)}))
 
 
+def prune_settled(dry: bool):
+    """Remove the links the third model alone settled in the 2026-12-15 re-judge (maintainer, 2026-12-15), from
+    the design's `## Patterns Used` and the pattern's `## Examples`, and mark each record `pruned`."""
+    rows = [json.loads(l) for l in REJUDGE.open()]
+    gone = [x for x in rows if x.get("linked") and x["verdicts"].get(MODEL_B) is False]
+    n_d = n_p = 0
+    for x in gone:
+        d, pid = x["design"], x["pattern"]
+        dp, pp = ROOT / "designs" / f"{d}.md", ROOT / "patterns" / f"{pid}.md"
+        if dp.exists():
+            t = dp.read_text(encoding="utf-8")
+            lines = t.split("\n")
+            if "## Patterns Used" in lines:
+                i = lines.index("## Patterns Used") + 1
+                j = i
+                while j < len(lines) and not lines[j].startswith("## "):
+                    j += 1
+                keep = [l for l in lines[i:j] if f"](../patterns/{pid}.md)" not in l]
+                if len(keep) != j - i:
+                    n_d += 1
+                    if not any(l.startswith("- ") for l in keep):  # the section held only this link
+                        lines[i - 1:j] = []
+                    else:
+                        lines[i:j] = keep
+                    if not dry:
+                        dp.write_text("\n".join(lines))
+        if pp.exists():
+            t = pp.read_text(encoding="utf-8")
+            new = "\n".join(l for l in t.split("\n") if not (l.startswith("- [") and f"](../designs/{d}.md)" in l))
+            if new != t:
+                n_p += 1
+                if not dry:
+                    pp.write_text(new)
+    if not dry:
+        for x in rows:
+            if x in gone:
+                x["linked"], x["pruned"] = False, "2026-12-15: settled by the third model alone"
+        REJUDGE.write_text("".join(json.dumps(x) + "\n" for x in rows))
+    print(json.dumps({"settled_links": len(gone), "design_bullets_removed": n_d, "pattern_examples_removed": n_p}))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("designs", nargs="*")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--new", action="store_true", help="untracked design pages")
+    ap.add_argument("--prune-settled", action="store_true", help="remove links the third model alone settled")
     ap.add_argument("--rejudge", action="store_true", help="re-ask B, with pattern phases, on links it rejected; a third model settles")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--workers", type=int, default=16)
     a = ap.parse_args()
+    if a.prune_settled:
+        prune_settled(a.dry_run)
+        return
     if a.rejudge:
         rejudge(a.dry_run, a.workers)
         return

@@ -40,9 +40,6 @@ A custom-built web application integrated a GPT-4o-powered AI chatbot into a thr
 ### Claims
 - 
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students first commit to differential rankings without AI access, then use the chatbot's input to refine their reasoning and adjust rankings, repeating the commit-then-revise cycle across the three case parts
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Case part** (situate): [Case-Based Learning](../elements/case-based-learning.md). Work through each part of a three-part acute kidney injury case requiring iterative Bayesian reasoning.

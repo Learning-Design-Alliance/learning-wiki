@@ -181,7 +181,6 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [Hybrid teaching setting pairing iVR phases with classroom modules across the six cognitive apprenticeship phases](../designs/hybrid-ivr-cognitive-apprenticeship-setting.md)
 - [Stratified cognitive apprenticeship model teaching module (SCTM)](../designs/sctm-stratified-cognitive-teaching-module.md)
 - [SRI program: sustained multiple-strategy instruction grounded in self-regulated learning and cognitive apprenticeship](../designs/sri-strategic-reading-instruction-program.md)
-- [Yearlong coteaching residency with gradual release into full instructional responsibility](../designs/coteaching-gradual-release-residency-pattern.md)
 - [WMU co-teaching model: five activities mapped onto cognitive apprenticeship](../designs/wmu-coteaching-model-five-activities.md)
 
 ## Key Sources

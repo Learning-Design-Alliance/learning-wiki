@@ -42,9 +42,6 @@ The experimental course design pattern organizes each weekly unit around a well-
 - [Ps Instruction Higher Cp Achievement](../claims/ps-instruction-higher-cp-achievement.md) [+M]
 - [Ps Instruction Improved Psi Perceptions](../claims/ps-instruction-improved-psi-perceptions.md) [+M]
 
-## Patterns Used
-- [Problem-Based Learning](../patterns/problem-based-learning.md): structuring each weekly unit problem-first: lectures open with a well-defined programming problem, review what novices already know, then follow with explicit instruction (conceptual models, worked examples) and guided practice labs, judging units on individual achievement
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Problem opener** (anchor): [Problem Presentation](../elements/problem-presentation.md). Opens each weekly unit's lecture with a well-defined programming problem.

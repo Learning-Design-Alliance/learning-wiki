@@ -42,9 +42,6 @@ The intervention is a concrete FCBS implementation for the emergency care nursin
 - [Fcbs Cpr Higher Skill Scores](../claims/fcbs-cpr-higher-skill-scores.md) [+M]
 - [Fcbs Vs Sbe Ancova Knowledge Advantage](../claims/fcbs-vs-sbe-ancova-knowledge-advantage.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing CPR training as pre-class video/PowerPoint learning (Learn), mannequin practice with feedback (Practice), and OSCE assessment to a fixed standard (Prove) across the five weekly sessions
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-class LMS review** (prepare): no wiki element named. Download and study PowerPoint files and short videos through the LMS before class.

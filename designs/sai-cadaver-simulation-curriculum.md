@@ -41,9 +41,6 @@ A procedural training curriculum in which all participants receive a twenty-minu
 - [Simulation Training Raises Injection Self Confidence](../claims/simulation-training-raises-injection-self-confidence.md) [+M]
 - [No Technique Score Difference Simulation](../claims/no-technique-score-difference-simulation.md) [~M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing the curriculum through the pattern's phases: didactic lecture (Learn), technique video (See), mentored cadaver practice with coaching (Practice), and rubric-scored dyed-injection assessment verified by blinded dissection (Prove)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Teaches the subacromial injection content to all participants in a twenty-minute lecture.

@@ -43,9 +43,6 @@ An implementation of the tutor-web drilling system in Kenyan community libraries
 ### Claims
 - [Kenya Library Model Participation 1301 Students](../claims/kenya-library-model-participation-1301-students.md) [+M]
 
-## Patterns Used
-- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): running the tutor-web KCSE drillsets as mastery-gated levels where students attempt, get feedback, and retry until they ace, with the 1M SMLY reward paid for acing (accuracy/mastery) rather than mere activity
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Account assignment** (onboarding): no wiki element named. Receives a pre-registered account assigned by the librarian.

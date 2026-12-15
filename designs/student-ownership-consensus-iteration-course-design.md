@@ -42,9 +42,6 @@ In the Compass fall course, students have ownership over a final research projec
 ### Claims
 - 
 
-## Patterns Used
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): the fall course's final research project, where students choose a question personally interesting to them, refine it with graduate-student advising, and culminate in a community presentation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Choose project question** (choose): [Question Formulation](../elements/question-formulation.md). Students pick a final research project question personally interesting to them.

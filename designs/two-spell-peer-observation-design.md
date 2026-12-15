@@ -40,9 +40,6 @@ The article's constructive model organizes peer observation and feedback in two 
 - [Unstructured Peer Feedback Vague Negative](../claims/unstructured-peer-feedback-vague-negative.md) [+M]
 - [Structured Peer Feedback Format Improves Presentations](../claims/structured-peer-feedback-format-improves-presentations.md) [+M]
 
-## Patterns Used
-- [Structured Peer Review](../patterns/structured-peer-review.md): Peer observers apply a structured feedback format (explicit criteria) to classmates' seminar presentations, and presenters act on that formative feedback to improve their subsequent presentations
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Split into groups** (organize): no wiki element named. Divides students so one group gives technical seminars while the other observes.

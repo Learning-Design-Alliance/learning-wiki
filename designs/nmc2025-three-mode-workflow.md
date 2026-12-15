@@ -41,9 +41,6 @@ NMC2025 organizes the learning journey into three operational modes of increasin
 ### Claims
 - 
 
-## Patterns Used
-- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): organizing the three operational modes as a graduated autonomy sequence: learners first run simulations on existing Materials Project materials (use), then explore and adapt alternatives with AI-guided discovery (modify), and finally set up their own custom, unpublished material systems (create)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Welcome & mode selection** (orient & select): [Decision-Making](../elements/decision-making.md). Orients the student and lets them choose one of three operational modes.

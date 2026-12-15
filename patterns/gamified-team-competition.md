@@ -107,7 +107,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [SonoGames: a competitive game-based simulation workshop for radiology residents](../designs/sonogames-workshop-format-element.md)
 - [CRUSH: team-based competition gamification layered over a conventional 2-day POCUS workshop](../designs/crush-team-competition-gamified-pocus-workshop.md)
-- [Two-day outreach structure: day one of mastery-learning microcycles, day two of a decomposed hackathon challenge competition](../designs/two-day-microcycle-hackathon-structure.md)
 
 ## Key Sources
 - Kirsch J, Spreckelsen C. (2023). Caution with competitive gamification in medical education: unexpected results of a randomised cross-over study. BMC Medical Education 23:259. https://doi.org/10.1186/s12909-023-04258-5

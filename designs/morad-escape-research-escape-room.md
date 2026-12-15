@@ -40,9 +40,6 @@ MORAD ESCAPE is a research-based escape room at Tehran University of Medical Sci
 - [Statistics Station Highest Difficulty Discrimination](../claims/statistics-station-highest-difficulty-discrimination.md) [+M]
 - [Morad Escape Team Competency Scores](../claims/morad-escape-team-competency-scores.md) [+M]
 
-## Patterns Used
-- [Educational Escape Room](../patterns/educational-escape-room.md): The design runs a time-boxed, team-based 90-minute escape session framed by a narrative mission, in which five sequential stations' puzzles yield clues that unlock the next station under game-master monitoring, followed by assessment of research competencies
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Orientation** (Prepare): no wiki element named. Meet before play to orient teams to the escape-room scenario and rules.

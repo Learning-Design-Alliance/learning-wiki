@@ -43,9 +43,6 @@ A researcher-developed education programme delivered over 3 weeks (one 4-hour da
 - [Education Programme Increased Health Cadre Competency](../claims/education-programme-increased-health-cadre-competency.md) [+M]
 - [Scenario Training Improved Cadre Skills Domains](../claims/scenario-training-improved-cadre-skills-domains.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the 3-week programme from theory lecture through hands-on skills practice and simulated-patient scenarios to a checklist-scored performance evaluation of each cadre
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theory lecture** (instruct): no wiki element named. Delivers the theory underpinning pregnancy risk factors, danger signs, and health assessment.

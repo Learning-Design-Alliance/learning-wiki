@@ -39,9 +39,6 @@ The GLASS intervention is a one-week intensive trabeculectomy simulation-based s
 ### Claims
 - [Simulation Course Sustained Trabeculectomy Competency Gain](../claims/simulation-course-sustained-trabeculectomy-competency-gain.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): the course deconstructs trabeculectomy and runs the pattern's early phases—didactic instruction, expert demonstration via a modified Peyton's four-stage approach, feedback-rich practice on low- and high-fidelity simulators, and performance assessment to a fixed standard with the Sim-OSSCAR rubric—adapted to a one-week surgical skills course for residents
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theoretical teaching** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Receives the theoretical teaching that the one-week intensive course combines with its practical teaching.

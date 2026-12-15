@@ -45,9 +45,6 @@ The course pattern organizes clinical communication training into three four-wee
 - [Simulation Course Posttest Higher Than Control Ancova](../claims/simulation-course-posttest-higher-than-control-ancova.md) [+M]
 - [Simulation Course High Satisfaction](../claims/simulation-course-high-satisfaction.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Each four-week unit runs the Learn–See–Practice–Prove arc: weekly sessions move from conceptual introduction via narration and Q&A, through video simulation observation of expert performance, to hands-on role-play with simulated patients giving immediate feedback, and culminate in a tested counseling encounter assessed by OSCE-accredited examiners against a fixed standard
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Introduction** (introduce): no wiki element named. The week opens with the unit's topic delivered through narration and Q&A.

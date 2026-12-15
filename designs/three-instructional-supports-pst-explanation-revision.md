@@ -42,9 +42,6 @@ The article proposes and tests three distinct supports for provoking revision of
 - [Correct Exemplars Improve Pst Fraction Explanations](../claims/correct-exemplars-improve-pst-fraction-explanations.md) [+M]
 - [Correct Exemplars Beat Defining Features For Error Detection](../claims/correct-exemplars-beat-defining-features-for-error-detection.md) [+M]
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): scaffolding revision of PSTs' fraction-comparison explanations: they commit to a first-draft explanation with a confidence rating, encounter an external candidate (a correct exemplar or a flawed case), and revise their own explanation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **First draft** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Produce a first-draft explanation of a fraction comparison along with a confidence rating.

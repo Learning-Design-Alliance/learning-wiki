@@ -43,9 +43,6 @@ A 375-minute curriculum combining "90 minutes of theoretical instruction (COVID-
 ### Claims
 - [Simulation Covid Training 97 8 Percent Pass Osce 27 6](../claims/simulation-covid-training-97-8-percent-pass-osce-27-6.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the 1-day curriculum from theoretical instruction (Learn) through technical skills practice and full-process simulator training (Practice) to an OSCE pass standard (Prove) for prehospital SARS-CoV-2 testing skills
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theoretical instruction** (teach): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive 90 minutes of theoretical instruction on COVID-19 and hygiene.

@@ -42,9 +42,6 @@ A Stage 2 lesson built on the textbook's vacuum-flask temperature dataset, in wh
 - [Reflection on a prediction failure shifted students' isomorphism awareness from structural recognition to boundary awareness](../claims/prediction-failure-reflection-builds-boundary-awareness.md) [+W]
 - [Dual-track comparison of manual estimation with AI prediction activated students' isomorphism awareness in a Grade 5 lesson](../claims/dual-track-comparison-activates-isomorphism-awareness.md) [+W]
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit to their own estimate of when the flask reaches 70°C before seeing any AI output, then the AI Prediction Comparison segment juxtaposes their estimate with the AI's prediction, and the Reflection on Prediction Failures segment has them critique the failed prediction and name its limits (boundary awareness)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Mathematical Inquiry** (inquiry): [Data Analysis](../elements/data-analysis.md). Students construct compound line graphs of the vacuum-flask temperature data and estimate when the flask reaches 70°C.

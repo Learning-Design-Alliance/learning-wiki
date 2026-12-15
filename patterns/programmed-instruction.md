@@ -166,8 +166,6 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [Team Assisted Individualised (TAI) instruction combining cooperative learning with individualised programmed instruction](../strategies/tai-cooperative-individualised-strategy.md)
 - [Use a five-question PI compliance checklist when designing course material](../strategies/pi-compliance-checklist-strategy.md)
 - [Self-paced CALL grammar program with audio-visual explanation, exercises, and immediate feedback per section](../designs/self-paced-call-grammar-feedback-pattern.md)
-- [Computerized Grammar Program for seventh-grade Arabic grammar unit](../designs/computerized-grammar-program-arabic-unit.md)
-- [Thirty-frame PI sequence teaching entanglement coding in Qiskit for early-stage quantum software engineers](../designs/pi-entanglement-qiskit-frame-sequence.md)
 
 ## Key Sources
 - Molenda, M. (2008). The programmed instruction era: When effectiveness mattered. *TechTrends, 52*(2), 52–58. Republished in R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/programmed_instruction](https://edtechbooks.org/lidtfoundations/programmed_instruction)

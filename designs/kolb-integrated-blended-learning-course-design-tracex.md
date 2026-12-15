@@ -44,9 +44,6 @@ The TraceX intervention operationalizes Kolb's experiential learning cycle by in
 ### Claims
 - [Integrated Blended Learning Improves Shoulder Exam Performance](../claims/integrated-blended-learning-improves-shoulder-exam-performance.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the shoulder-examination skill as cognitive pre-learning (online anatomy and examination modules), expert demonstration (physiotherapist-led videos), feedback-rich practice (peer-tutor session), and performance assessment (videoconferenced exams)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Online modules** (prepare): [Demonstration](../elements/demonstration.md). Work through structured online modules of functional and topographic anatomy, physiotherapist-led examination, and professionalism videos.

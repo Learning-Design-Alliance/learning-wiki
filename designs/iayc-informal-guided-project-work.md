@@ -42,9 +42,6 @@ The IAYC's core instructional pattern replaces timetabled teaching with three-we
 ### Claims
 - [Iayc Survey Career Choice Influence](../claims/iayc-survey-career-choice-influence.md) [+W]
 
-## Patterns Used
-- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): replacing timetabled teaching with three-week small-group astronomy research projects, where leaders pose adaptable open topics that groups adopt or adapt and guide to a written report
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Project choice** (select): [Decision-Making](../elements/decision-making.md). Participants choose from a range of leader-offered project ideas or propose their own.

@@ -40,9 +40,6 @@ The intervention was an OSCE-based simulation programme with three structured OS
 ### Claims
 - 
 
-## Patterns Used
-- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each 10-minute OSCE station as a fixed three-phase arc in which nurses read the case to orient to the scenario, enact the emergency response in the high-fidelity simulation, and close with feedback on their performance
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Case reading** (orient): [Problem Scenario](../elements/problem-scenario.md). Read the standardized case that opens each of the three OSCE stations (airway/CPR, ECG/defibrillator, documentation).

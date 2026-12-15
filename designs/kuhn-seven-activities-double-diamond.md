@@ -40,9 +40,6 @@ The article organises the architectural design studio around seven fundamental a
 ### Claims
 - 
 
-## Patterns Used
-- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): organizing the architecture studio's open-ended semester projects, rapid iterations, critiques, and constraint setting as an iterative design cycle of investigating, generating, building, and revising artifacts, structured by the Double Diamond's divergent-convergent phases
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Discover** (diverge): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners take on open-ended semester projects and weigh heterogeneous issues.

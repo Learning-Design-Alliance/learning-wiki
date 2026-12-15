@@ -40,9 +40,6 @@ The learning environment contained a task database of monohybrid cross problems 
 ### Claims
 - [Video Modeling Srl Training Improves Posttest Performance](../claims/video-modeling-srl-training-improves-posttest-performance.md) [+M]
 
-## Patterns Used
-- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): structuring the task database as simple-to-complex task classes (five complexity levels) with fading support (worked steps fading to none via the completion strategy), from which learners select whole tasks
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Free task selection** (choose): [Self-Assessment](../elements/self-assessment.md). Freely pick eight tasks from the database, exercising trained self-assessment and task-selection skills.

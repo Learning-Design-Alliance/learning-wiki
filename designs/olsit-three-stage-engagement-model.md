@@ -40,9 +40,6 @@ The OLSit model is a three-stage design framework for student-centered learning 
 ### Claims
 - 
 
-## Patterns Used
-- [Self-Directed Learning](../patterns/self-directed-learning.md): its Own It and Learn It stages hand learners control of goals and activities by having students define their purpose and run their learning through a teacher-assisted written learning plan
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Own It** (plan): [Provide guidance](../elements/provide-guidance.md). Students define their purpose and create a learning plan with the assistance of the teacher.

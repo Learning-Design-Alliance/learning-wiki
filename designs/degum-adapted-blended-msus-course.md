@@ -44,7 +44,6 @@ A blended-learning musculoskeletal ultrasound curriculum for undergraduates, ada
 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning the 24-session course across modes: Moodle videos and lecture notes online in the pre-course phase, reserving face-to-face time for impulse lectures with live demos and small-group practical training, with a post-course phase closing the sequence
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing MSUS skill acquisition from pre-course e-learning on anatomy and equipment (Learn), through live expert demonstrations (See), small-group hands-on practice with tutors (Practice), to written test and DOPS assessment against a standard (Prove)
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

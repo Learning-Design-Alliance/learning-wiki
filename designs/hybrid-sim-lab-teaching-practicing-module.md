@@ -46,9 +46,6 @@ An online course delivery system for preclinical ultrasonic supragingival scalin
 - [High Acceptance Hybrid Sim Lab Course](../claims/high-acceptance-hybrid-sim-lab-course.md) [+M]
 - [Remote Guidance Improving Practical Skills High Ratings](../claims/remote-guidance-improving-practical-skills-high-ratings.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the module as cognitive pre-learning (live-streamed lecture), expert demonstration (multi-camera phantom-head demo), and feedback-rich practice in a safe setting (remote-guided scaling practice on phantom heads) for a hands-on clinical procedure
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Live-streamed lecture** (Present content): [Direct instruction](../elements/direct-instruction.md). Attends a live-streamed 15-minute lecture, posting real-time comments and WeChat questions.

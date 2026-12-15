@@ -43,9 +43,6 @@ The paper proposes a complete pedagogical framework in which students move from 
 - Relative Angle Strongest Violation 30 Degrees [+M]
 - Asymmetric Absolute Angle Violation Regions [+M]
 
-## Patterns Used
-- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring the scientific arc in which students commit to hypotheses/model predictions, observe actual Bell-inequality violations in measured data, and reconcile the mismatch by falsifying the classical model
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Hypothesis & modeling** (theorize): [Hypothesis Testing](../elements/hypothesis-testing.md). Students begin by forming hypotheses and models of the quantum correlations they will go on to test.

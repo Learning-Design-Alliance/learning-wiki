@@ -40,9 +40,6 @@ The article's courses were structured in five phases: introduction via concrete 
 ### Claims
 - 
 
-## Patterns Used
-- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The course's core sequence—discovering serious games and design methods, then spending most of the hours in group design and execution of a serious game project with teacher mentoring, followed by presentation and evaluation—runs the pattern's investigate–ideate–build–present cycle for an authentic design challenge in its setting
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Example-game introduction** (introduce): no wiki element named. Introduces the serious game concept through concrete example games.

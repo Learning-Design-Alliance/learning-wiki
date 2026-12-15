@@ -40,9 +40,6 @@ A set of interactive e-learning teaching resources designed by the authors to su
 - [E Learning Adjunct Higher Overall Osce Scores Ohns](../claims/e-learning-adjunct-higher-overall-osce-scores-ohns.md) [+M]
 - [Favorable Student Feedback Ohns E Learning Survey](../claims/favorable-student-feedback-ohns-e-learning-survey.md) [+M]
 
-## Patterns Used
-- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering OHNS examination content as videos with interactive questions at intervals and an end-of-video quiz for self-assessment
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Access** (entry): no wiki element named. Enters the video resources through a unique link and login details.

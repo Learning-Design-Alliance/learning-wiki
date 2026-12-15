@@ -65,7 +65,13 @@ def run(root: Path, show_misses: bool) -> dict:
     for s in by_phase.values():
         for k in total:
             total[k] += s[k]
-    return {"search": dict(by_phase), "total": total, "misses": misses, "situations": situations}
+    intent = []
+    if hasattr(m, "route_intent"):
+        for q in spec.get("intent", []):
+            got = m.route_intent(q["query"])
+            intent.append({"query": q["query"], "want": q["intent"], "got": got, "ok": got == q["intent"]})
+    return {"search": dict(by_phase), "total": total, "misses": misses, "situations": situations,
+            "intent": intent}
 
 
 def main() -> None:
@@ -91,6 +97,12 @@ def main() -> None:
                   f"{x['pages']:3} pages {x['rows']:4} rows  top {x['top']}")
     else:
         print("\nsituations: no situations tool in this checkout")
+    if res.get("intent"):
+        ok = sum(x["ok"] for x in res["intent"])
+        print(f"\nintent routing: {ok} of {len(res['intent'])} pass")
+        for x in res["intent"]:
+            if not x["ok"]:
+                print(f"  FAIL {x['query'][:70]!r}: wanted {x['want']}, got {x['got']}")
     if args.misses:
         print("\nmisses (not in the top 5):")
         for mi in res["misses"]:

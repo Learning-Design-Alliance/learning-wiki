@@ -40,9 +40,6 @@ The treatment consisted of ten classroom sessions of 30 minutes each, developed 
 ### Claims
 - [Explicit Metapragmatic Instruction Improves Request Awareness](../claims/explicit-metapragmatic-instruction-improves-request-awareness.md) [+M]
 
-## Patterns Used
-- [Direct Instruction](../patterns/direct-instruction.md): running its sessions as explicit teaching of the request speech act: teacher-fronted explanation and modeling of request behaviors (with information sheets and native-speaker dialogues as models), followed by guided practice through role-plays, pair-work appropriateness discussions, and whole-class checks of how requests are realized
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Opening meaning discussion** (Orient): [Class Discussion](../elements/class-discussion.md). Open each session with a teacher-fronted discussion of how one utterance conveys different meanings in context.

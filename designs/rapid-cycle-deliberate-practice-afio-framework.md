@@ -41,9 +41,6 @@ Rapid-cycle deliberate practice is an educational framework using repeated pract
 - [Rcdp Simulation Improves Afio Grs](../claims/rcdp-simulation-improves-afio-grs.md) [+M]
 - [Rcdp Simulation Decreases Afio Simulator Time](../claims/rcdp-simulation-decreases-afio-simulator-time.md) [+M]
 
-## Patterns Used
-- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): Structuring awake fiberoptic intubation training as repeated short practice cycles on a manikin and bronchoscopy simulator, with 1:1 instructor interruption and restart at any non-mastered step until the performance criterion is met
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Simulator attempt** (perform): [Simulation](../elements/simulation.md). Attempts awake fiberoptic intubation on a manikin and bronchoscopy simulator under 1:1 supervision.

@@ -39,9 +39,6 @@ SIMBA (Simulation via Instant Messaging for Bedside Application) is a simulation
 ### Claims
 - [Led Education Support Gap Protected Time](../claims/led-education-support-gap-protected-time.md) [+M]
 
-## Patterns Used
-- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running its remote WhatsApp/Zoom clinical scenarios as simulation sessions that orient learners beforehand, immerse them in a moderated live case, and close with structured post-session reflective feedback, per its Kolb-grounded pre-/during-/post-session structure
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-session survey** (baseline): no wiki element named. Learners complete a structured pre-session survey before the scenario begins.

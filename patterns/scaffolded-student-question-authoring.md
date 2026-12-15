@@ -114,7 +114,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Examples
 - [Five-step scaffolded sequence of question answering, evaluation, and solo-then-cooperative authoring](../designs/five-step-scaffolded-question-authoring-sequence.md)
-- [Four-element in-class scaffolding session preparing students to author high-quality questions](../designs/four-element-question-authoring-scaffolding-session.md)
 
 ## Key Sources
 - Bates, S. P., Galloway, R. K., Riise, J., and Homer, D. (2013). Assessing the quality of a student-generated question repository. https://arxiv.org/abs/1308.2202 [doi:10.48550/arxiv.1308.2202](https://doi.org/10.48550/arxiv.1308.2202)

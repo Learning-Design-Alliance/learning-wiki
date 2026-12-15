@@ -42,9 +42,6 @@ The researchers prepared five project pre-study files, one for each sub-issue of
 
 ### Claims
 
-## Patterns Used
-- [Project-Based Learning](../patterns/project-based-learning.md): running the unit as weekly group inquiries anchored by the research issue in each pre-study file, with teacher-guided investigation of resources and culminating project presentations in the final week
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Open with the research issue** (orient): [Problem Presentation](../elements/problem-presentation.md). Open the week's file with that week's research issue.

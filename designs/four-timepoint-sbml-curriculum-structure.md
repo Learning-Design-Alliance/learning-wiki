@@ -40,9 +40,6 @@ The ED SLIT LAMP curriculum was organized as "four unique time points (Time 0–
 ### Claims
 - [Sbml Slitalmp Checklist Score Increase](../claims/sbml-slitalmp-checklist-score-increase.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing slit-lamp procedure training as the Learn–See–Practice–Prove arc — asynchronous packet with a 90% readiness gate before hands-on work, expert demonstration by an ophthalmologist, rapid-cycle deliberate practice with feedback on a standardized patient, and milestone-mapped performance assessment to a fixed standard, with the 60-day follow-up touching the maintain phase
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Baseline exam** (baseline measure): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete a video-recorded baseline slit-lamp exam.

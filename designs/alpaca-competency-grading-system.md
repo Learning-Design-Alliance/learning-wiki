@@ -44,9 +44,6 @@ ALPaCA is a competency-based grading model for calculus-based introductory physi
 - [Alpaca Dfw Rates Decreased Cohorts](../claims/alpaca-dfw-rates-decreased-cohorts.md) [+M]
 - [Alpaca Grade Distribution Shift](../claims/alpaca-grade-distribution-shift.md) [+M]
 
-## Patterns Used
-- [Competency-Based Learning](../patterns/competency-based-learning.md): structuring the whole course grade around demonstrated proficiency in six stated content areas, with criterion-referenced grades per area, required demonstration on more than one assessment, and repeated opportunities to show competence, combined into a final grade via geometric mean
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Course engagement** (engage): no wiki element named. Completes homework and participates in class, which count toward the grade alongside the six content areas.

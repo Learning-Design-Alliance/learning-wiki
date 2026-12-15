@@ -39,9 +39,6 @@ Participants valued the program's brevity and phone delivery: 'It was short and 
 ### Claims
 - Qstream Acceptable For Guideline Dissemination [+M]
 
-## Patterns Used
-- [Spaced Learning](../patterns/spaced-learning.md): distributing guideline-update learning as small five-to-ten-minute mobile doses over time, with emailed question prompts reminding busy clinicians to return repeatedly rather than sitting through one long module
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Emailed prompt** (prompt): no wiki element named. Receive questions by email on the phone as reminders to engage.

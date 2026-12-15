@@ -43,9 +43,6 @@ ICE-T is a multi-faceted didactic framework for teaching machine learning whose 
 - [Ml Tools Rarely Integrate Three Didactic Facets](../claims/ml-tools-rarely-integrate-three-didactic-facets.md) [+M]
 - [K12 Ml Activities Cluster Low Abstraction](../claims/k12-ml-activities-cluster-low-abstraction.md) [+M]
 
-## Patterns Used
-- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): operationalizes its computational-thinking facet by sequencing ML learning units from using a complete working artifact, to modifying it, to creating their own
-
 ## Related Designs
 
 - [PETSP-ML: a four-stage classroom process model for explanatory thinking in machine learning, adapted from CRISP-DM](petsp-ml-process-model.md)

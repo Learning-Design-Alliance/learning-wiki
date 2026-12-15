@@ -40,9 +40,6 @@ Explorations in Physics (EiP) is a concept-oriented introductory physics course 
 ### Claims
 - 
 
-## Patterns Used
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): dedicating one-third of the quarter to student-directed group projects, formed around joint proposals, that culminate in a written report and poster presentation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Group projects** (self-directed inquiry): [Inquiry](../elements/inquiry.md). Carry out student-directed small-group projects with joint proposals and experiments.

@@ -41,9 +41,6 @@ A lesson-level instructional pattern for laboratory animal skills training in wh
 ### Claims
 - 
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing each session as cognitive pre-learning (lecture and handouts), expert demonstration via training videos, simulator rehearsal, then supervised hands-on performance with live mice for habituation, restraint, and smear sampling
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Handout distribution** (prepare): no wiki element named. Receive handouts distributed in advance of the session to build background before the lecture.

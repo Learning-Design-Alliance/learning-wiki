@@ -39,9 +39,6 @@ After defining team roles, the authors designed a simulation schedule so that "s
 ### Claims
 - [Propensity Matched Cohort Trauma Team Times](../claims/propensity-matched-cohort-trauma-team-times.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences ED trauma-team training as a staged arc: cognitive pre-learning of roles and team theory (Learn), then live demonstration and video exemplars of expert teams (See), then escalating simulation scenario practice through role assignment, coordination and complex reassignment (Practice), with debriefing assessment closing the sequence
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Role and theory introduction** (introduce): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Introduces the new roles and team theory.

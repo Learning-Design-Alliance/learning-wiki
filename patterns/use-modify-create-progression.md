@@ -113,11 +113,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Laplace applet: a relaxation-method exercise in which students implement the numerical solution of Laplace's equation](../designs/laplace-applet-exercise.md)
 - [Staged development of GIS competence across secondary grades](../designs/staged-gis-competence-formation.md)
 - [Three design tensions from expert feedback: authenticity versus cognitive load, integration versus visible progress, and team construction versus individual accountability](../designs/three-design-tensions-robotics-curriculum.md)
-- [Five design principles: one artifact, dependency sequencing, progressive sim-hardware integration, scaffolded bounded choice, and paired collaboration with individual evidence](../designs/five-principles-robotics-course-framework.md)
-- [ICE-T: a didactic framework integrating intermodal transfer, computational thinking, and explanatory thinking for ML education](../designs/ice-t-didactic-framework-ml.md)
-- [Three-mode graduated workflow: known-material simulation, AI-guided discovery, and frontier material setup](../designs/nmc2025-three-mode-workflow.md)
-- [Hands-on quantum course pattern: progressive spin systems combining analytical exercises with reproducible simulations](../designs/progressive-spin-systems-hands-on-pattern.md)
-- [Three-tier exercise progression: probabilistic gates, equivalent-circuit simplification, and unknown-gate identification](../designs/quantum-simulator-exercise-progression.md)
 
 ## Key Sources
 - Carbonaro, M., Szafron, D., Cutumisu, M., & Schaeffer, J. (2010). Computer-game construction: A gender-neutral attractor to Computing Science. *Computers & Education, 55*(3), 1098–1111. [doi:10.1016/j.compedu.2010.05.007](https://doi.org/10.1016/j.compedu.2010.05.007)

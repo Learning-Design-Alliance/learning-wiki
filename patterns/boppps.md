@@ -136,8 +136,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Modified BOPPPS model: experiential anchoring of the Bridge-in phase guided by experiential learning and situated cognition theories](../designs/modified-boppps-experiential-anchor-model.md)
 - [\"W + flipped classroom\": course development based on working process systematization fused with flipped classroom activities](../designs/w-flipped-classroom-working-process-systematization.md)
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](../designs/boppps-cbl-clerkship-sequence-pattern.md)
-- [Synergistic complementarity of BOPPPS, FC, and CBL as explanation for large effect sizes](../designs/boppps-fc-cbl-synergistic-complementarity-theory.md)
-- [Six-step webinar session structure: clinical case, individual questions, shared answers with feedback, objectives and content, work documents, and closing questions](../designs/webinar-case-question-feedback-session-structure.md)
 
 ## Key Sources
 - Fan J, Wang M, Lv Q, Li D, Jiang H, Fu G, Zhang W. (2025). Application of the BOPPPS-CBL model in emergency chest pain management teaching for resident physicians: a randomized comparison. BMC Medical Education. https://doi.org/10.1186/s12909-025-06939-9

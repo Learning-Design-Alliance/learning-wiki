@@ -43,9 +43,6 @@ The course is organized as a progression from one spin to two spins (where entan
 - Singlet Connected Correlations Hallmark [+M]
 - [The article reports that a spin-first, discrete-variable approach gives students more opportunities to understand quantum concepts independently of heavy mathematics](../claims/spin-first-approach-aids-conceptual-understanding.md) [+W]
 
-## Patterns Used
-- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): Students first run the provided Python modules to reproduce the presented spin-system results, are encouraged to modify the code themselves (e.g. matplotlib visualizations), and use the modules as a basis for their own further projects
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Spin-system progression** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Advance from one spin to two spins to three spins, meeting entanglement at the two-spin stage.

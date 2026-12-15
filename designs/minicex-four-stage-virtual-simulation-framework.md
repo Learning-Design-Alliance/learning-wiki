@@ -48,9 +48,6 @@ The article proposes an organizing framework in which the Mini-CEX competency-ba
 - [The study's single-center, no-control-group, cross-sectional design limits attribution of positive perceptions to the Mini-CEX integration](../claims/single-center-no-control-design-limits-attribution.md) [-W]
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](../claims/online-pbl-cbl-minicex-overall-competence-gain.md) [+W]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing final-year interns' clinical skills training through the framework's four modules—didactic theory, faculty demonstration, virtual simulation practice with feedback, and bedside clinical training—culminating in Mini-CEX performance assessment against a fixed standard, which runs the pattern's Learn–See–Practice–Prove–Do phases adapted to a clinical internship setting
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theoretical instruction** (build foundations): no wiki element named. Delivers the medical theoretical knowledge module that grounds the clinical skills pathway.

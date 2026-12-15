@@ -45,9 +45,6 @@ The 'Professional Claimant Communication' course is a two-day post-graduate trai
 ### Claims
 - [Active Strategies Role Play Teach Communication Skills](../claims/active-strategies-role-play-teach-communication-skills.md) [+M]
 
-## Patterns Used
-- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing physician–claimant communication through repeated role-plays in which a teacher simulates the claimant, with observer feedback and reflection in a safe 'playground' setting
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theory introduction** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Receives the theoretical information that introduces each topic, addressed in assessment-interview order.

@@ -46,9 +46,6 @@ This pattern organises a statistics course into two stages: pre-class activity o
 - [Flipped Preclass Videos Perceived Useful](../claims/flipped-preclass-videos-perceived-useful.md) [+M]
 - [Flipped Classroom Internet Infrastructure Difficulty](../claims/flipped-classroom-internet-infrastructure-difficulty.md) [-M]
 
-## Patterns Used
-- [Peer Instruction](../patterns/peer-instruction.md): opening 3 of 4 in-class meetings with Desmos-polled conceptual questions that students answer individually and then resolve through peer discussion before group problem solving
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-class multimedia** (Deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch screencast videos and listen to podcasts uploaded to YouTube and embedded in the LMS before class.

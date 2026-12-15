@@ -40,9 +40,6 @@ The instrument's first version comprised five assessment chunks: a header with i
 ### Claims
 - 
 
-## Patterns Used
-- [Authentic Assessment](../patterns/authentic-assessment.md): assessing nursing interns' clinical competency in the real supervised-practice setting, with explicit scored criteria per domain, formative feedback and self-assessment before the summative judgement
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Guidelines** (orient): [Provide guidance](../elements/provide-guidance.md). Accompany the instrument with presentation and usage guidelines before it is used.

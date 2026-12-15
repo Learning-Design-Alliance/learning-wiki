@@ -39,9 +39,6 @@ The Web-based intervention delivered equivalent educational material over a 4-we
 ### Claims
 - [Web Based Acceptability Post Course](../claims/web-based-acceptability-post-course.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its exercise-prescription instruction from self-directed reading and quizzes (learn), through tutor-selected exemplar submissions for benchmarking (see) and interactive skills-practice sessions with feedback (practice), to tutor-reviewed video uploads of skill mastery as performance assessment (prove), adapted to a remote online setting
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Self-directed reading** (builds knowledge): [Assigned Readings](../elements/assigned-readings.md). Learners work through the course's educational material on their own over the 4-week period.

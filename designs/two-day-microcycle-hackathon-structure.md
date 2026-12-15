@@ -39,9 +39,6 @@ The event's grain structure pairs a first day of lectures each followed by a for
 ### Claims
 - 
 
-## Patterns Used
-- [Gamified Team Competition](../patterns/gamified-team-competition.md): structuring the event as a competition in which day-one lectures brief the content, teams form, and day two runs sequenced challenge rounds (modules of pass/fail-graded objectives with breadth requirements) aligned to the taught content
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Lecture** (instruct): no wiki element named. Attend day-one lectures on the quantum computing content needed for the challenges.

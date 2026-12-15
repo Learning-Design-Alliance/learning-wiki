@@ -41,9 +41,6 @@ A blended modification of the European Trauma Course's 4-step technique for teac
 ### Claims
 - [Blended Approach Non Inferior Pelvic Binder Performance](../claims/blended-approach-non-inferior-pelvic-binder-performance.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing pelvic binder training as pre-course cognitive learning (manual reading and an online module with theory, demonstration videos, and practice activities) followed by face-to-face hands-on practice with corrective instructor feedback
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-course reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Candidates read the ETC manual pelvic binder instructions before the course.

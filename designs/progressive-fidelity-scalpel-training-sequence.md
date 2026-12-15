@@ -39,9 +39,6 @@ The article describes a commonly used structured progression for teaching scalpe
 ### Claims
 - 
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing scalpel skill instruction from theoretical pre-learning and expert demonstration, through feedback-rich part-task practice on inanimate objects and wax simulation, to supervised real performance debriding peers' callus and treating public patients in the clinic
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theory & demonstration** (Model): [Demonstration](../elements/demonstration.md). Learners receive theoretical content and observe the scalpel skill demonstrated before attempting it.

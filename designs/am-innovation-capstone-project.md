@@ -38,9 +38,6 @@ The course capstone asks student teams to conceptualize, justify, design, and pr
 ### Claims
 - 
 
-## Patterns Used
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): the capstone has teams define their own open-ended AM project within instructor-set scope constraints (semester feasibility, $1000 budget, machine shop access) and develop it across the semester with weekly advising and feedback from instructional staff
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Team formation** (organize): no wiki element named. Form project teams in week one, free to pick any AM topic within semester feasibility, budget, and machine-shop limits.

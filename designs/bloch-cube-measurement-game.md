@@ -42,9 +42,6 @@ A reusable lesson-level pattern in which students simulate quantum measurement w
 ### Claims
 - 
 
-## Patterns Used
-- [Analog Enactment Game](../patterns/analog-enactment-game.md): students play a physical Bloch-cube game whose roll rules reproduce quantum measurement and the Born rule, then tabulate outcomes and compare them against the calculated |⟨□|□⟩|² probability table
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Set random state** (Prepare): [Simulation](../elements/simulation.md). Roll the Bloch cube to set a random initial state before any question is asked.

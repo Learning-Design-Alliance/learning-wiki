@@ -40,9 +40,6 @@ The article used Hmelo-Silver's (2004) model for practical implementation of PBL
 ### Claims
 - [Pbl Tasks Improve Vocabulary Recall Efl](../claims/pbl-tasks-improve-vocabulary-recall-efl.md) [+M]
 
-## Patterns Used
-- [Problem-Based Learning](../patterns/problem-based-learning.md): running the vocabulary tasks as a problem-first PBL sequence: exposing a real-life problem, having learners generate and apply hypotheses, and revise through peer and tutor feedback
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Problem exposure** (present problem): [Problem Presentation](../elements/problem-presentation.md). Learners are exposed to a real-life problem that starts the vocabulary task process.

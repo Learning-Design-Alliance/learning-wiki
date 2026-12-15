@@ -40,9 +40,6 @@ The course organises training as a hierarchy of sequential modules that build fr
 ### Claims
 - [Ecmo Simulation Confidence Increase](../claims/ecmo-simulation-confidence-increase.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing intensive-care clinicians' ECMO training from mandatory precourse reading and self-assessment (Learn), through seminar and manikin introduction with expert-led observation (See), to hands-on troubleshooting and paired scenario practice with expert debriefing (Practice), and a concluding formal assessment (Prove)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Precourse self-study** (Builds foundations): [Assigned Readings](../elements/assigned-readings.md). Complete mandatory precourse reading and self-assessment before the practical component.

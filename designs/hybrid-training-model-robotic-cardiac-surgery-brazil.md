@@ -45,9 +45,6 @@ The article proposes a hybrid training model integrating two complementary pathw
 - [AATS certification requires substantial prior cardiac surgery experience and at least 50 supervised robotic cases](../claims/aats-certification-prerequisites-supervised-cases.md) [+W]
 - [Surgeons' previous experience and participation in structured training programmes are associated with shorter robot-assisted learning curves](../claims/experience-and-training-programmes-shorten-learning-curves.md) [+W]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring its stepwise progression — theoretical instruction, simulation-based training, supervised clinical practice, and structured follow-up — so surgeons in both the certification and fellowship pathways learn, rehearse on simulators, then perform under supervision with ongoing maintenance
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Entry requirements** (Screening): no wiki element named. Sets the prior experience and supervised-case thresholds surgeons must meet to enter a pathway.

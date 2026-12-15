@@ -42,9 +42,6 @@ The article describes a structured active-learning sequence combining role-play,
 ### Claims
 - 
 
-## Patterns Used
-- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): sequencing pre-service teachers from analyzing problematic teaching cases in small groups, through structured planning and role-play rehearsal of responses in a safe environment, to applying them in authentic field experiences
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Present problem** (present): [Problem Presentation](../elements/problem-presentation.md). The teacher presents students with critical thinking problems drawn from problematic teaching scenarios.

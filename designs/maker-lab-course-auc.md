@@ -42,9 +42,6 @@ A four-month, six-ECTS lab course cross-listed between physics and information s
 ### Claims
 - [Maker Lab Two Round Projects Second Round Smoother](../claims/maker-lab-two-round-projects-second-round-smoother.md) [+W]
 
-## Patterns Used
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students conceive and set up their own open-ended Arduino experiments in pairs, iterating across two project rounds with instructor support largely through individual team meetings
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **First project round** (Open inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Pairs conceive and set up their own microcontroller-based experiments, working through the full empirical research cycle.

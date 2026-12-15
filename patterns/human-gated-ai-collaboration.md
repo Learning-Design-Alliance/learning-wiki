@@ -131,18 +131,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three-principle framework for ethical GenAI integration in writing assessment: transparency, human mediation, reflective practice](../designs/three-principle-framework-genai-writing-assessment.md)
 - [Generative AI as a cognitive and instructional partner in teacher professional learning](../designs/ai-cognitive-partner-teacher-pd.md)
 - [AI-EDL: a cyclical, theory-grounded framework modeling learning as an iterative feedback loop with Student, AI Agent, and Teacher roles](../designs/ai-edl-framework.md)
-- [Calibrated hybrid feedback model for EAP writing instruction](../designs/calibrated-hybrid-feedback-model-eap.md)
 - [Card-based design-time GenUI paradigm for educational content](../designs/card-based-design-time-genui-paradigm.md)
-- [CoTAL: a three-phase framework unifying Evidence-Centered Design, human-in-the-loop prompt engineering, chain-of-thought prompting, and active learning for formative assessment scoring](../designs/cotal-framework.md)
-- [CrewScaler: an end-to-end five-stage AI-accelerated upskilling pipeline](../designs/crewscaler-five-stage-ai-upskilling-pipeline.md)
-- [Domain-grounded mediation framework for LLM-assisted VR instruction](../designs/domain-grounded-mediation-llm-vr-instruction.md)
-- [Engage-to-Unlock: engagement-based access as a productive-friction mechanism for GenAI](../designs/engage-to-unlock-productive-friction-mechanism.md)
-- [A five-step generative-AI-assisted procedure for creating isomorphic problem banks using GPT-3, Inkscape and Wolfram Alpha](../designs/gpt3-assisted-isomorphic-problem-bank-procedure.md)
-- [Human-in-the-loop human–AI–human collaboration workflow for critical prompt engineering](../designs/human-in-the-loop-critical-collaboration-workflow.md)
-- [LLM-backed Chrome extension surfacing AI feedback drafts within Gradescope](../designs/llm-chrome-extension-gradescope-feedback-drafts.md)
-- [LLM-assisted partial-credit grading and feedback workflow with grading confidence index](../designs/llm-partial-credit-grading-confidence-workflow.md)
-- [Two-stage planning-then-execution workflow with objective specifications and world-model constraints](../designs/planning-execution-separation-hitl-workflow.md)
-- [PrairieLearn-integrated AI grading tool for handwritten mathematics with single-call transcription and rubric evaluation](../designs/prairielearn-vision-llm-handwritten-math-grader.md)
 - [Two-stage data comic creation pattern separating human-led narrative design from human–AI co-creation of visual elements](../designs/two-stage-human-narrative-genai-comic-creation.md)
 
 ## Key Sources

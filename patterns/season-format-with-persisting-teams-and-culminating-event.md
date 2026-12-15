@@ -117,7 +117,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [TGfU-SE 10-week basketball curricular plan with pre-season, season and post-season phases](../designs/tgfu-se-basketball-curricular-plan.md)
 - [The hybrid TGfU-SE curricular model for game-centered physical education](../designs/tgfu-se-hybrid-model.md)
-- [16-week SEM-SEL volleyball program sequencing SEL competencies weekly within a Sport Education season](../designs/sem-sel-volleyball-program-16-week.md)
 
 ## Key Sources
 - Heber Stefan, Wagner-Menghin Michaela, Volf Ivo, Slak Rupnik Marjan, Schmid Diethart, Marz Richard, Fischer Michael J.M. (2024). Short-term cognitive learning outcomes in team-based learning: is the permanent team important? Medical Education Online, 29(1). https://doi.org/10.1080/10872981.2024.2397864

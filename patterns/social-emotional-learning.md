@@ -248,7 +248,6 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Personal and social responsibility program: story-based teaching units, student mediation, teacher and family training](../designs/personal-social-responsibility-program-element.md)
 - [Reasoned action framework extended with habits and models for responsibility education](../designs/reasoned-action-extended-habits-models.md)
 - [Social-Emotional Skills Training Program for youth school physical education classes (48 fifteen-minute sessions, five training stages, eight targeted skills)](../designs/sel-skills-training-program-pe-element.md)
-- [16-week SEM-SEL volleyball program sequencing SEL competencies weekly within a Sport Education season](../designs/sem-sel-volleyball-program-16-week.md)
 
 ## Key Sources
 - Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D., & Schellinger, K. B. (2011). The impact of enhancing students' social and emotional learning: A meta-analysis of school-based universal interventions. *Child Development, 82*(1), 405–432. [doi:10.1111/j.1467-8624.2010.01564.x](https://doi.org/10.1111/j.1467-8624.2010.01564.x)

@@ -42,9 +42,6 @@ The experimental training protocol layered four components: reading related Engl
 ### Claims
 - [Model Practice Higher Cystostomy Performance Scores](../claims/model-practice-higher-cystostomy-performance-scores.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): teaching suprapubic catheter insertion by sequencing cognitive pre-learning (≈50 days of literature review), expert demonstration (instructor video), and feedback-rich hands-on practice on a simulation model before real-world performance
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Literature pre-study** (build foundations): [Assigned Readings](../elements/assigned-readings.md). Read related English literature over about 50 days before training.

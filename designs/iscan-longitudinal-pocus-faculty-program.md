@@ -43,9 +43,6 @@ I-ScaN (Integrated Sonography Course at NYU) is a faculty development program fo
 - [Iscan Clip Uploads Hands On Attendance Correlate Success](../claims/iscan-clip-uploads-hands-on-attendance-correlate-success.md) [+M]
 - [Iscan Hands On Skill Maintained One Year](../claims/iscan-hands-on-skill-maintained-one-year.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its faculty POCUS training as pre-course self-study and didactics (Learn), hands-on instruction with expert feedback (See/Practice), supervised bedside scanning with 1:3 coaching (Do), fixed-standard knowledge and hands-on tests plus a portfolio (Prove), and ongoing skill maintenance with QA and case conferences (Maintain)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Self-study** (prepare): no wiki element named. Complete roughly one month of self-study before the two-day course.

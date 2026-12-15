@@ -42,9 +42,6 @@ The article states five principles (P1-P5) describing the framework: coordinate 
 ### Claims
 - 
 
-## Patterns Used
-- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): Sequencing learner activity from running a worked example to controlled modification to independent decisions/creation, as stated in the design's progression principle
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Shared artifact orientation** (Coordinate): no wiki element named. Work across disciplines around one shared robot artifact.

@@ -40,9 +40,6 @@ Table 2 enumerates the design characteristics the authors built into the VCL: co
 
 ### Claims
 
-## Patterns Used
-- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring the VCL experiment flow, where students record predictions before the observation step and final evaluation compares their prior knowledge (predictions) with the experiment result to reconcile their reasoning
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Launch question** (Hook): no wiki element named. Begin the lesson with an interesting question posed by the teacher.

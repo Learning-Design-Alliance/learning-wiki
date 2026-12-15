@@ -39,9 +39,6 @@ A dedicated channel on the OpenHPI platform, established in 2022, hosting free M
 ### Claims
 - 
 
-## Patterns Used
-- [Massive Open Online Course (MOOC)](../patterns/massive-open-online-course.md): running each quantum computing course as a free, open MOOC whose short video segments, self-tests and one-attempt final exam let self-directed adult learners study at scale without individual teacher support
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Introductory curriculum** (orient): no wiki element named. Work through the kernel of nine interconnected introductory MOOCs on the quantum channel.

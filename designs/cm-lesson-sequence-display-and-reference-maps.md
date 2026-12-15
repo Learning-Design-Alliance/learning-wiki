@@ -41,9 +41,6 @@ This is the instructional routine the CM group followed in the study. On the fir
 ### Claims
 - 
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students first commit to their own concept maps, then compare them against expert reference maps, adjudicating through debate and teacher correction before revising their maps
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Focus questions** (elicit ideas): [Conceptual Questioning](../elements/conceptual-questioning.md). Students answer focus questions on photosynthesis and summarize the main ideas.

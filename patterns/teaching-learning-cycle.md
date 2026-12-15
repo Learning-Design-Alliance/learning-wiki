@@ -118,7 +118,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Concentrated Language Encounter (CLE) approach: staged lesson sequences producing target texts through scaffolding, routines, and teacher-student negotiation](../designs/cle-concentrated-language-encounter-theory.md)
 - [Genre-based teaching-learning cycle of five stages as the core instructional design of the ESP writing course](../designs/feez-five-stage-teaching-learning-cycle-esp-writing.md)
 - [The genre-based approach derived from systemic functional linguistics, operationalized as the teaching-learning cycle of modeling, joint negotiation of text, and independent construction](../designs/genre-based-approach-teaching-learning-cycle.md)
-- [Concentrated language encounter (CLE) instructional process](../designs/concentrated-language-encounter-process.md)
 
 ## Key Sources
 - Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. Instructional Science. https://doi.org/10.1007/s11251-022-09577-6

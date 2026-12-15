@@ -38,9 +38,6 @@ The Target-Task Model is "an adaptation of the guided discovery method for teach
 
 ### Claims
 
-## Patterns Used
-- [Problem-Based Learning](../patterns/problem-based-learning.md): structuring the unit as a problem-centred guided-discovery cycle in which senior-secondary physics students, guided by the teacher, first attempt target problems in small groups (generating partial solutions without knowing all the required rules), and instruction then follows in the teacher-led analysis and practice stages
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-task** (orient): [Problem Presentation](../elements/problem-presentation.md). The teacher introduces the topic, states objectives, and presents the target problem before students attempt it.

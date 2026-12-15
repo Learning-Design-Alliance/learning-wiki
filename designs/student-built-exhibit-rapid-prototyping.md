@@ -43,9 +43,6 @@ On day two, students collectively design and build a coherent public exhibit of 
 ### Claims
 - 
 
-## Patterns Used
-- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): Day two runs as a time-bounded sprint: a fixed public deadline (the exhibit opening), a short skill-leveling introduction to fast prototyping with a thirty-minute mock-up exercise, intensive collaborative building of a working product, and a public demo of the result
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Inspiration room** (inspire): [Provide guidance](../elements/provide-guidance.md). Students browse references on science, design, art, and do-it-yourself projects and receive an introduction to fast prototyping.

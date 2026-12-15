@@ -42,9 +42,6 @@ The ITM is the article's named teaching approach for university large size class
 - [Itm Beats Traditional Lectures Lsc](../claims/itm-beats-traditional-lectures-lsc.md) [+M]
 - [Peer Learning Exposure Threshold Lsc](../claims/peer-learning-exposure-threshold-lsc.md) [+M]
 
-## Patterns Used
-- [Peer Instruction](../patterns/peer-instruction.md): running its periodic in-class peer learning sessions as question-driven cycles of individual response, peer discussion and revote via a student response system, embedded in the traditional lecture-and-drill structure of the large physics course
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Traditional lecture** (instruct): [Lectures](../elements/lectures.md). Receive instructor-led lectures delivering the introductory physics content that forms the course's backbone.

@@ -229,8 +229,6 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [MyTeachingPartner video-based coaching cycle for supporting curriculum implementation](../strategies/mtp-video-based-coaching-cycle-strategy.md)
 - [PAX GBG + MTP combined classroom management program](../designs/pax-gbg-mtp-combined-program.md)
 - [GTA preparation course integrating pedagogy, physics content, and professional development in an Orientation-plus-Follow-Ups structure](../designs/gta-prep-orientation-followups-pattern.md)
-- [Two-week modeling instruction teacher workshops with ongoing peer collaboration and observation for fidelity of implementation](../designs/modeling-instruction-teacher-workshops-fidelity.md)
-- [One-year IBI-focused professional development program](../designs/one-year-ibi-pd-program.md)
 - [Five-month workplace-based PD program blueprint for teacher differentiation skills](../designs/pd-program-differentiation-blueprint.md)
 - [Autonomy-supportive training programme for PE teachers (informational session plus individualised video guidance)](../designs/tessier-pe-autonomy-supportive-training-programme.md)
 

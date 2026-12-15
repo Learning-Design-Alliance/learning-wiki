@@ -38,9 +38,6 @@ An English-taught two-year, 120 ECTS curriculum structured over four semesters, 
 ### Claims
 - 
 
-## Patterns Used
-- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the programme from taught theoretical, experimental and computational foundations through guided research practice to an independent dissertation as the authentic research artifact
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theoretical Foundations** (Grounding): no wiki element named. Teaches core particle-physics theory from the Standard Model to BSM.

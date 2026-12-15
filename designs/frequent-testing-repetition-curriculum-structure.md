@@ -42,9 +42,6 @@ The second key domain is curriculum structure and content: a two-year preclinica
 ### Claims
 - [Step1 Curve Shift Full Sd](../claims/step1-curve-shift-full-sd.md) [+M]
 
-## Patterns Used
-- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): structuring the two-year preclinical curriculum so each content chunk is followed by a test every 3–4 weeks with intentional repetition of earlier material to build retention and exam performance
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Frequent testing** (test recall): [Practice Testing](../elements/practice-testing.md). Learners sit in-course tests on a fixed every-three-to-four-weeks schedule across the preclinical curriculum.

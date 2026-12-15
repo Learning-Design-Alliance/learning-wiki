@@ -41,9 +41,6 @@ The concrete instructional element evaluated in the study: an Environmental Know
 - [Hybrid Pjbl Higher Learning Outcomes](../claims/hybrid-pjbl-higher-learning-outcomes.md) [+M]
 - [Hybrid Pjbl Higher Creative Thinking](../claims/hybrid-pjbl-higher-creative-thinking.md) [+M]
 
-## Patterns Used
-- [Project-Based Learning](../patterns/project-based-learning.md): the course unit runs the PjBL sequence: students launch from the real environmental problem of plastic waste, inquire into efforts to overcome it, and create innovative products from plastic waste as the tangible answer, in place of the control's lectures and individual tasks
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Course unit** (build foundation): no wiki element named. Study the Environmental Knowledge unit on the impact of human activities on the environment.

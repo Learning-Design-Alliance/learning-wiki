@@ -38,9 +38,6 @@ The curriculum "separates problem solving into planning and execution phases". I
 ### Claims
 - 
 
-## Patterns Used
-- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): gating AI-assisted implementation: students first author the acceptance criteria and world-model constraints that define the AI's permitted role, the LLM then generates only within those bounds, and students monitor every output against the specification, treating violations as control failures before accepting a compliant deliverable
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Planning** (specify): [Criteria Development](../elements/criteria-development.md). Produce an objective specification and world-model constraints before any substantial AI code generation.

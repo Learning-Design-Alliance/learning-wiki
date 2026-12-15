@@ -41,9 +41,6 @@ A recurring unit-level instructional design in which each probation lesson runs 
 ### Claims
 - [7E Model Higher Course Grades Nursing Probation](../claims/7e-model-higher-course-grades-nursing-probation.md) [+M]
 
-## Patterns Used
-- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): Sequences each probation unit from pre-class study of cases and materials, through CBL–RISE group case analysis, to student-authored simulation rehearsal, with the lessons themselves situated in supervised clinical probation practice
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Elicit** (activate): no wiki element named. Pre-class elicitation materials (cases, literature, reference materials) are released on the online platform before each lesson.

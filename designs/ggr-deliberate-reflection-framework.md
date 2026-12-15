@@ -41,9 +41,6 @@ GGR is a six-step structured group reflection intervention delivered in 60-minut
 - [Ggr Higher Posttest Than Snapps](../claims/ggr-higher-posttest-than-snapps.md) [+M]
 - [Ggr Domain Specific Advantages](../claims/ggr-domain-specific-advantages.md) [+M]
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running each case-based session as a commit–compare–revise cycle on diagnostic hypotheses: students first commit to initial hypotheses, then test them against the case's supportive, contradictory and missing findings, then generate alternative hypotheses and re-prioritise differentials with facilitator feedback
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Initial hypothesis generation** (activate): [Prediction](../elements/prediction.md). Learners generate initial diagnostic hypotheses for the case.

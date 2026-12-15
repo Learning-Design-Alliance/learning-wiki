@@ -158,7 +158,6 @@ This pattern is scoped to a course or unit in which control is handed to learner
 - A secondary independent-study unit run as a choice board of tasks mapped to the unit's criteria, with a weekly five-minute conference
 - [Seven-phase SAGS-in-SDL educational intervention for primary language teaching](../designs/sags-sdl-seven-phase-intervention.md)
 - [Three learning technologies matched to a pupil's degree of subjectness: 'I want to learn', 'I can learn', 'I know how to learn'](../designs/three-learning-technologies-subjectness.md)
-- [OLSit three-stage model of student-centered engagement (Own It, Learn It, Share It)](../designs/olsit-three-stage-engagement-model.md)
 
 ## Key Sources
 - Knowles, M. S. (1975). *Self-directed learning*. Follett.

@@ -39,9 +39,6 @@ After the 3-credit course, weeks 13–16 form a 1-credit practical module in whi
 ### Claims
 - 
 
-## Patterns Used
-- [Project-Based Learning](../patterns/project-based-learning.md): teams are launched on an authentic real-world problem as their driving brief, sustain inquiry on it across the four-week module, and produce a tangible product (a demonstrated quantum approach and a LaTeX report), with weekly progress reports acting as milestone feedback
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Form teams** (organize): [Collaborative Learning](../elements/collaborative-learning.md). Form teams of three to carry the module's work together.

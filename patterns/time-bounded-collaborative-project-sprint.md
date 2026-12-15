@@ -121,9 +121,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Scaffolded hackathon structure interweaving tutorials, breakout groups, small group coding challenges, and report-outs](../designs/scaffolded-hackathon-session-structure.md)
 - [Re-designing exercise sessions around the SCRUM framework — teacher as Product Owner, student teams working in sprints aligned to course modules — can structure a compulsory mathematics course while preserving its prescribed content and assessment.](../designs/scrum-framework-in-exercise-sessions.md)
 - [Three-day teaching-hackathon schedule: Common Ground, Project and Analysis, Project Finalization](../designs/teaching-hackathon-3-day-schedule.md)
-- [Beginner-friendly workshop series preceding a hackathon as a gateway to quantum computing learning and outreach](../designs/beginner-friendly-workshop-series-then-hackathon.md)
-- [Course-integrated series of online hackathon events aligned to course content aspects, supported by lecture, feedback, and team management plan interventions](../designs/course-integrated-hackathon-series-pattern.md)
-- [Student-built public exhibit with rapid prototyping as the culminating format](../designs/student-built-exhibit-rapid-prototyping.md)
 
 ## Key Sources
 - Abasi-amefon O. Affia, Alexander Nolte, and Raimundas Matulevičius. (2022). Integrating Hackathons into an Online Cybersecurity Course. arXiv preprint. [doi:10.1145/3510456.3514151](https://doi.org/10.1145/3510456.3514151)
