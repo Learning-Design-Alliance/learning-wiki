@@ -5,6 +5,14 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-15 · Graph expansion for evidence questions: third test, not supported
+
+Pre-registered (`eval/search/graph-evidence/PREREGISTRATION.md`) and frozen before ranking: 60 new evidence questions,
+the re-test's 240 as the tune set. G2-route − S on balanced recall@50: **−0.001 [−0.012, +0.009]**, not supported.
+The expansion reached claims only through related-claim and citation edges and swapped relevant claims for other
+relevant claims (433 in, 430 out). By the rule fixed in advance, graph expansion is dropped from the search roadmap
+and the `CLAUDE.md` proposal is closed. Judge kappa 0.78 with a second judge on 15%. About $5.50.
+
 ## 2026-12-15 · Kind filter applied; patterns given phases; gap elements; strategies linked to patterns
 
 Done on the maintainer's list after the re-test confirmed the kind filter.

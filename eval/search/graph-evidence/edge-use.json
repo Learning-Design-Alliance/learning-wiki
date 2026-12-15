@@ -1,0 +1,43 @@
+{
+ "by_edge_type": {
+  "cites": {
+   "top50_pages_reached": 1307,
+   "relevant": 1296,
+   "changed_since_retest": 0
+  },
+  "cited_by": {
+   "top50_pages_reached": 0,
+   "relevant": 0,
+   "changed_since_retest": 0
+  },
+  "related": {
+   "top50_pages_reached": 1925,
+   "relevant": 1907,
+   "changed_since_retest": 0
+  },
+  "learner_var": {
+   "top50_pages_reached": 0,
+   "relevant": 0,
+   "changed_since_retest": 0
+  },
+  "patterns_used": {
+   "top50_pages_reached": 0,
+   "relevant": 0,
+   "changed_since_retest": 0
+  }
+ },
+ "test_queries": 60,
+ "top50_not_in_S_top50": 443,
+ "of_which_relevant": 433,
+ "of_which_changed_since_retest": 0,
+ "S_top50_not_in_G2_top50": 444,
+ "of_which_relevant_lost": 430,
+ "tuned_B_weights": {
+  "cites": 0.5,
+  "cited_by": 0.5,
+  "related": 0.5,
+  "learner_var": 0.0,
+  "patterns_used": 0.5
+ },
+ "pages_changed_since_retest": 7726
+}

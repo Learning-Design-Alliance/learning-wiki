@@ -509,7 +509,9 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
     99% right) and **again found no gain from graph expansion**, even with the links in place and used. **Applied
     2026-12-15 (maintainer):** `mcp_server.py` search takes `intent` (recommend / evidence / explain / exemplar / any)
     or `kinds`, and by default routes the question with `route_intent`'s rules (234 of the study's 240 queries;
-    topic phrases stay unfiltered) and says which intent it used. Graph expansion stays out of ranking. The
+    topic phrases stay unfiltered) and says which intent it used. Graph expansion stays out of ranking. **Closed 2026-12-15:** a third pre-registered test on 60 fresh evidence
+    questions (`eval/search/graph-evidence/`) found G2-route − S −0.001 [−0.012, +0.009]; by its fixed rule graph expansion
+    is dropped from the search roadmap. Do not re-run it. The
     embedding half lives in Lazuli, not here.
 
 ---

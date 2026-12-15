@@ -741,7 +741,7 @@ def cmd_score(_):
                     v = metric(fam, lst, grades[q["id"]])
                     if v is not None:
                         per[name][q["id"]] = v
-            famres[split] = {"queries_with_relevant": len(per["S"]), "queries": len(sub),
+            famres[split] = {"queries_with_relevant": len(per.get("S", {})), "queries": len(sub),
                              "mean": {k: round(mean(v.values()), 4) for k, v in per.items()},
                              "by_phrasing": {ph: {k: round(mean(v[q["id"]] for q in sub
                                                                if q["phrasing"] == ph and q["id"] in v) or 0, 4)
