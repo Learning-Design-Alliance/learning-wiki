@@ -114,7 +114,7 @@ This pattern is scoped to one shared video within a lesson. It does not cover ma
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Pre-viewing preparation** (activate): [Advance Organizers](../elements/advance-organizers.md). Pose questions or organizers on the video's topic to activate schemata and set a purpose for viewing.
-2. **Guided viewing** (present input): an element the wiki does not have yet (video-viewing). Learners watch the (often captioned) video as shared input for the lesson.
+2. **Guided viewing** (present input): [Guided Video Viewing](../elements/video-viewing.md). Learners watch the (often captioned) video as shared input for the lesson.
 3. **Post-viewing response** (consolidate): [Discussion Prompt](../elements/discussion-prompt.md). Learners discuss, answer questions, or produce output grounded in what the video showed.
 
 ## Further evidence, not yet read against this model

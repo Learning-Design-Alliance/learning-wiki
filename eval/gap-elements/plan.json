@@ -1,0 +1,657 @@
+{
+ "gaps": 54,
+ "unassigned": [
+  "tiered-peer-delivery"
+ ],
+ "cost_usd": 0.124,
+ "groups": [
+  {
+   "names": [
+    "ai-output-critique"
+   ],
+   "decision": "new",
+   "slug": "ai-output-critique",
+   "title": "AI Output Critique",
+   "description": "Learners evaluate AI-generated output against criteria and decide what to adopt, adapt, regenerate or reject.",
+   "why": "Used by two patterns. Resource-evaluation and provide-feedback cover other things, and judging AI output is a distinct reusable step.",
+   "ok": true,
+   "check_why": "AI Output Critique is a reusable cross-subject activity focused on evaluating AI-generated work and deciding how to handle it, which is distinct from giving feedback, assessing learner performance, or evaluating a conventional resource.",
+   "checked": true,
+   "cost": 0.000762
+  },
+  {
+   "names": [
+    "ai-role-contract",
+    "ai-use-declaration"
+   ],
+   "decision": "new",
+   "slug": "ai-use-agreement",
+   "title": "AI Use Agreement",
+   "description": "States which AI functions are permitted or forbidden for a task and the quality criteria that apply, and has learners declare how they used AI.",
+   "why": "Both names describe setting and declaring the terms of AI use. No existing element does this.",
+   "ok": true,
+   "check_why": "The listed elements are only related examples, while an AI use agreement is a genuine, reusable building block that sets permitted AI roles and quality criteria and captures learners\u2019 declarations of use.",
+   "checked": true,
+   "cost": 0.0008
+  },
+  {
+   "names": [
+    "constrained-ai-generation"
+   ],
+   "decision": "skip",
+   "why": "This is the AI doing its assigned job inside one pattern. It is not a separate learner-facing building block, and the role limits are already covered by ai-use-agreement.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "pre-ai-effort"
+   ],
+   "decision": "new",
+   "slug": "unaided-attempt-first",
+   "title": "Unaided Attempt First",
+   "description": "Learners draft, decide or defend their own answer before seeing any AI or expert output.",
+   "why": "A general, reusable ordering move, and no existing element captures it.",
+   "ok": true,
+   "check_why": "Unaided Attempt First is a genuine, subject-general building block requiring learners to draft, decide, or defend before seeing assistance, and none of the listed elements specifically captures that prerequisite.",
+   "checked": true,
+   "cost": 0.0002254
+  },
+  {
+   "names": [
+    "process-artefact-log"
+   ],
+   "decision": "new",
+   "slug": "process-artefact-log",
+   "title": "Process Artefact Log",
+   "description": "Learners keep and submit versioned drafts and a raw record of their working process, such as prompts and responses, as assessable evidence.",
+   "why": "Submission and shared-documents do not cover documenting process as an artefact.",
+   "ok": true,
+   "check_why": "Process Artefact Log is a distinct, reusable building block for capturing versioned work and raw process evidence across subjects, and none of the listed elements specifically provides that function.",
+   "checked": true,
+   "cost": 0.0003258
+  },
+  {
+   "names": [
+    "analogy-mapping"
+   ],
+   "decision": "new",
+   "slug": "analogy-mapping",
+   "title": "Analogy Mapping",
+   "description": "Explicitly map each feature or relation of an analog onto the corresponding part of the target concept.",
+   "why": "Two patterns use it. The existing analogy and concept-mapping elements do not cover explicit analog-to-target correspondence.",
+   "ok": true,
+   "check_why": "Analogy mapping is a general instructional building block\u2014explicitly aligning features or relations in a source analog with a target\u2014and none of the listed mapping, assessment, or concept-map elements specifically performs that cross-domain correspondence.",
+   "checked": true,
+   "cost": 0.0004324
+  },
+  {
+   "names": [
+    "analogy-breakdown"
+   ],
+   "decision": "new",
+   "slug": "analogy-breakdown",
+   "title": "Analogy Breakdown",
+   "description": "Show where an analogy fails so that learners do not overextend it.",
+   "why": "A distinct step of limiting an analogy that the existing analogies elements do not cover.",
+   "ok": true,
+   "check_why": "Analogy breakdown is a distinct, general instructional move for explicitly delimiting where an analogy fails, and none of the listed existing elements captures that boundary-setting function.",
+   "checked": true,
+   "cost": 0.000215
+  },
+  {
+   "names": [
+    "artifact-drafting"
+   ],
+   "decision": "existing",
+   "element": "product",
+   "why": "Producing a first version of a solution or product is what the product element covers.",
+   "ok": true,
+   "check_why": "The existing Product element already captures learners creating an artifact\u2014including an initial draft\u2014so artifact-drafting is not a distinct general building block.",
+   "checked": true,
+   "cost": 0.0003816
+  },
+  {
+   "names": [
+    "belief-inventory"
+   ],
+   "decision": "new",
+   "slug": "belief-inventory",
+   "title": "Belief Inventory",
+   "description": "Learners record their current assumptions, values or positionality through surveys, journals or structured reflection before new content.",
+   "why": "General elicitation of beliefs. The existing inquiry and question elements do not fit.",
+   "ok": true,
+   "check_why": "Belief Inventory is a genuine, subject-general building block for eliciting and recording learners\u2019 pre-existing assumptions or positionality, and none of the listed elements\u2014 including the broader Eliciting Student Thinking and the specific Educational Belief Scale\u2014already denotes that practice.",
+   "checked": true,
+   "cost": 0.0002798
+  },
+  {
+   "names": [
+    "belief-reframing-message"
+   ],
+   "decision": "new",
+   "slug": "belief-reframing-message",
+   "title": "Belief Reframing Message",
+   "description": "A credible message that reinterprets difficulty, for example that worries are temporary or ability is malleable.",
+   "why": "A reusable motivational building block with no existing page.",
+   "ok": true,
+   "check_why": "The decision is right: a belief-reframing message is a distinct, reusable instructional building block that delivers a credible reinterpretation of difficulty, and none of the listed elements necessarily performs that messaging function.",
+   "checked": true,
+   "cost": 0.000394
+  },
+  {
+   "names": [
+    "self-persuasion-exercise"
+   ],
+   "decision": "new",
+   "slug": "self-persuasion-exercise",
+   "title": "Self-Persuasion Exercise",
+   "description": "Learners elaborate a target message in their own words through structured writing or reflection tied to their own experience.",
+   "why": "A distinct internalization technique. Persuasion and reflection do not capture it.",
+   "ok": true,
+   "check_why": "Self-Persuasion Exercise is a genuine cross-subject instructional building block focused on personally elaborating and internalizing a target message, and the broader existing elements such as reflection, self-explanation, revision, or practice do not capture that specific persuasive purpose.",
+   "checked": true,
+   "cost": 0.0002762
+  },
+  {
+   "names": [
+    "reinforcement-cue"
+   ],
+   "decision": "skip",
+   "why": "Follow-up reminders specific to the reframing intervention. The existing reinforcement, prompts and review elements cover the general idea.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "choice-of-product"
+   ],
+   "decision": "existing",
+   "element": "learner-choice",
+   "why": "Letting students choose the product format is learner choice.",
+   "ok": false,
+   "check_why": "\u201cVary products\u201d is the provision or assignment of alternative output formats or challenge levels, not necessarily learner choice, so Learner Choice does not capture the building block and choice-of-product is a distinct general element.",
+   "checked": true,
+   "cost": 0.0004284
+  },
+  {
+   "names": [
+    "tiered-content"
+   ],
+   "decision": "new",
+   "slug": "tiered-content",
+   "title": "Tiered Content",
+   "description": "Offer the same concepts at multiple levels of complexity, text difficulty or modality matched to diagnosed readiness.",
+   "why": "A general differentiation building block that no existing element covers.",
+   "ok": true,
+   "check_why": "Tiered content is a genuine, general instructional building block for presenting the same concepts at differentiated levels, and none of the listed existing elements directly represents that practice.",
+   "checked": true,
+   "cost": 0.0002384
+  },
+  {
+   "names": [
+    "tiered-activities"
+   ],
+   "decision": "new",
+   "slug": "tiered-activities",
+   "title": "Tiered Activities",
+   "description": "Run parallel tasks at different scaffolding levels that all work toward the same learning goal.",
+   "why": "A general differentiation building block, distinct from tiering input.",
+   "ok": true,
+   "check_why": "Tiered activities are a genuine cross-subject building block, and the listed elements describe related scaffolding, practice, or a specific three-tier task set rather than the general use of parallel tasks at different support levels toward one goal.",
+   "checked": true,
+   "cost": 0.0007562
+  },
+  {
+   "names": [
+    "tiered-objectives"
+   ],
+   "decision": "skip",
+   "why": "Specific to the layered-curriculum pattern. The existing objective and learning-objectives elements cover writing objectives.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "flexible-grouping"
+   ],
+   "decision": "new",
+   "slug": "flexible-grouping",
+   "title": "Flexible Grouping",
+   "description": "Form and dissolve groups by readiness, interest or profile as new formative evidence arrives.",
+   "why": "Differs from stable cooperative groups, and no existing element covers it.",
+   "ok": true,
+   "check_why": "Flexible grouping is a genuine general lesson-design building block, and none of the listed existing elements directly represents forming and dissolving groups in response to formative evidence.",
+   "checked": true,
+   "cost": 0.0001698
+  },
+  {
+   "names": [
+    "cohort-co-enrollment"
+   ],
+   "decision": "skip",
+   "why": "Programme structure specific to linked-course learning communities.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "faculty-collaboration"
+   ],
+   "decision": "skip",
+   "why": "Instructor coordination specific to the linked-course programme, not a learner-facing building block.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "content-linked-movement"
+   ],
+   "decision": "new",
+   "slug": "content-linked-movement",
+   "title": "Content-Linked Movement",
+   "description": "Students rehearse just-taught content through whole-body activity, such as stepping counts, acting out procedures or moving between answer stations.",
+   "why": "A general embodiment building block that is broader than act-it-out.",
+   "ok": true,
+   "check_why": "Content-Linked Movement is a genuine, subject-general activity in which learners physically rehearse recently taught content, and none of the listed elements\u2014including the narrower Act It Out and generic Practice\u2014captures this broader building block.",
+   "checked": true,
+   "cost": 0.0003818
+  },
+  {
+   "names": [
+    "creative-drama-warm-up"
+   ],
+   "decision": "new",
+   "slug": "structured-warm-up",
+   "title": "Structured Warm-Up",
+   "description": "Open a session with music, movement, freeze-frame or other structured play to ready students for enactment.",
+   "why": "A reusable preparatory step for physical or drama-based activity. Engage and activation are cognitive rather than embodied.",
+   "ok": true,
+   "check_why": "Structured Warm-Up is a distinct, reusable lesson-opening activity that prepares learners through guided movement or play, and none of the listed elements specifically represents that preparatory function.",
+   "checked": true,
+   "cost": 0.0007386
+  },
+  {
+   "names": [
+    "relaxation-and-reflection"
+   ],
+   "decision": "existing",
+   "element": "reflection-activities",
+   "why": "Closing with reflective debrief is covered by reflection activities and debrief.",
+   "ok": false,
+   "check_why": "Reflection Activities covers the reflective-debrief portion but not the relaxation/settling activity, so it is not the full building block used by this phase.",
+   "checked": true,
+   "cost": 0.000441
+  },
+  {
+   "names": [
+    "culminating-event"
+   ],
+   "decision": "new",
+   "slug": "culminating-event",
+   "title": "Culminating Event",
+   "description": "A final showcase or tournament, often with awards, that concludes and celebrates a unit or season.",
+   "why": "A general closing building block. Final-exam and summative-assessment are different.",
+   "ok": true,
+   "check_why": "Culminating event is a genuine, reusable lesson or course building block for a final showcase, tournament, or celebration, and none of the listed elements specifically captures that closing event.",
+   "checked": true,
+   "cost": 0.0002822
+  },
+  {
+   "names": [
+    "scheduled-competition"
+   ],
+   "decision": "skip",
+   "why": "Specific to the season-format pattern, with officiating and records.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "team-formation"
+   ],
+   "decision": "new",
+   "slug": "team-formation",
+   "title": "Team Formation",
+   "description": "Assign learners to teams, often persistent, with a shared goal or score and a plan for working together.",
+   "why": "Used by two patterns. Differentiated-team-roles covers roles, not forming the teams.",
+   "ok": true,
+   "check_why": "Team formation is a genuine, reusable building block for assigning learners into working teams, and none of the listed existing elements specifically performs that formation step.",
+   "checked": true,
+   "cost": 0.000211
+  },
+  {
+   "names": [
+    "dual-objective mapping"
+   ],
+   "decision": "skip",
+   "why": "Specific to content-and-language integration. The existing objectives elements cover the general idea.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "language-of-learning focus"
+   ],
+   "decision": "new",
+   "slug": "language-focus-instruction",
+   "title": "Language Focus Instruction",
+   "description": "Explicitly teach the vocabulary, structures and discourse moves that content tasks demand.",
+   "why": "A general language-support building block that no existing element covers.",
+   "ok": true,
+   "check_why": "The phase uses a distinct, general building block for explicitly teaching task-needed vocabulary, structures, and discourse moves, and none of the listed existing elements represents that full instructional function.",
+   "checked": true,
+   "cost": 0.000203
+  },
+  {
+   "names": [
+    "field-teaching-practicum"
+   ],
+   "decision": "new",
+   "slug": "field-teaching-practicum",
+   "title": "Field Teaching Practicum",
+   "description": "Students plan and deliver real lessons to real learners in classroom or community settings.",
+   "why": "Authentic practice with real learners, which peer-teaching and case-based-learning do not cover.",
+   "ok": true,
+   "check_why": "Field Teaching Practicum is a genuine cross-subject building block involving planning and teaching real learners, and it is more specific than generic practice/application or peer teaching, so none of the listed elements already duplicates it.",
+   "checked": true,
+   "cost": 0.0004166
+  },
+  {
+   "names": [
+    "graded-exposure"
+   ],
+   "decision": "new",
+   "slug": "graded-exposure",
+   "title": "Graded Exposure",
+   "description": "Learners apply skills in increasingly demanding real or simulated situations, with follow-up to consolidate use.",
+   "why": "A general progressive-transfer building block.",
+   "ok": true,
+   "check_why": "Graded exposure is a distinct, generalizable building block in which learners progressively apply skills under increasingly demanding conditions, and none of the listed existing elements specifically captures that graduated challenge and follow-up.",
+   "checked": true,
+   "cost": 0.0005382
+  },
+  {
+   "names": [
+    "guided-evidence-search"
+   ],
+   "decision": "existing",
+   "element": "research",
+   "why": "Structured searching and gathering of sources is covered by research.",
+   "ok": true,
+   "check_why": "The phase uses the general Research building block\u2014conducting searches and gathering sources\u2014while \u201cguided\u201d describes its scaffolding rather than a distinct element.",
+   "checked": true,
+   "cost": 0.0002986
+  },
+  {
+   "names": [
+    "heuristic-selection"
+   ],
+   "decision": "new",
+   "slug": "strategy-selection",
+   "title": "Strategy Selection",
+   "description": "Students choose and sequence problem-solving strategies before computing.",
+   "why": "A general planning step that existing problem-solving elements do not isolate.",
+   "ok": true,
+   "check_why": "Strategy Selection is a genuine general building block for choosing and sequencing problem-solving strategies before execution, while the listed elements are either context-specific, whole methods, or broader processes rather than this precise element.",
+   "checked": true,
+   "cost": 0.0002714
+  },
+  {
+   "names": [
+    "independent-construction"
+   ],
+   "decision": "existing",
+   "element": "transfer-tasks",
+   "why": "Producing one's own examples with support faded is a transfer task.",
+   "ok": true,
+   "check_why": "Transfer Tasks is the existing general building block used when learners independently apply modeled criteria to produce and evaluate novel examples, so no new element is needed.",
+   "checked": true,
+   "cost": 0.0005544
+  },
+  {
+   "names": [
+    "narrative-exemplar"
+   ],
+   "decision": "existing",
+   "element": "exemplars",
+   "why": "A worked story or comic is an exemplar.",
+   "ok": true,
+   "check_why": "A narrative exemplar is a specialized exemplar that illustrates target concepts through a worked story or other narrative, so the existing general-purpose exemplars element is the appropriate building block.",
+   "checked": true,
+   "cost": 0.0005026
+  },
+  {
+   "names": [
+    "narrative-analysis"
+   ],
+   "decision": "skip",
+   "why": "Guided interpretation of an exemplar is specific to the narrative pattern and is covered by guided-inquiry.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "narrative-construction"
+   ],
+   "decision": "new",
+   "slug": "narrative-construction",
+   "title": "Narrative Construction",
+   "description": "Students author their own story, comic or cartoon that externalizes their understanding of the content, with scaffolds faded.",
+   "why": "A reusable creation format that creating-visual-representations does not fully cover.",
+   "ok": true,
+   "check_why": "Narrative Construction is a genuine cross-subject building block in which learners author a story to externalize understanding, and none of the listed elements\u2014including Creating Visual Representations or Generative Processing\u2014specifically captures narrative authoring.",
+   "checked": true,
+   "cost": 0.0003596
+  },
+  {
+   "names": [
+    "interdisciplinary-design-build"
+   ],
+   "decision": "skip",
+   "why": "Specific to the integrated-project curriculum. It is essentially a whole activity.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "just-in-time-instruction"
+   ],
+   "decision": "existing",
+   "element": "just-in-time-information",
+   "why": "Teaching knowledge as project work demands it is just-in-time information.",
+   "ok": false,
+   "check_why": "The phase uses just-in-time teaching or instruction\u2014an instructor actively teaches knowledge as needed\u2014not merely the provision of just-in-time information, so Just-in-Time Information is not the correct existing element.",
+   "checked": true,
+   "cost": 0.0004208
+  },
+  {
+   "names": [
+    "linked-representations"
+   ],
+   "decision": "new",
+   "slug": "linked-representations",
+   "title": "Linked Representations",
+   "description": "Re-describe the same event in several synchronized representations, such as graph, vector field or equation, alongside the real view.",
+   "why": "A general multi-representation building block.",
+   "ok": true,
+   "check_why": "Linked Representations is a genuine, subject-general building block for synchronizing multiple representations of the same event, and none of the listed existing elements specifically captures that linked re-description.",
+   "checked": true,
+   "cost": 0.000285
+  },
+  {
+   "names": [
+    "modify-existing-artifact"
+   ],
+   "decision": "new",
+   "slug": "modify-existing-artifact",
+   "title": "Modify Existing Artifact",
+   "description": "Learners alter the code, parameters or design of a working artifact to pursue changed goals.",
+   "why": "A distinct step between use and create that revision elements do not cover.",
+   "ok": false,
+   "check_why": "Although modifying an existing artifact is a genuine general building block, it substantially overlaps with the existing Revision element, which already covers altering an existing work or artifact, so a separate element is not warranted.",
+   "checked": true,
+   "cost": 0.0004816
+  },
+  {
+   "names": [
+    "partner-discipline-content-mapping"
+   ],
+   "decision": "skip",
+   "why": "A planning step specific to the cross-disciplinary contextualization pattern.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "prebriefing"
+   ],
+   "decision": "new",
+   "slug": "prebriefing",
+   "title": "Prebriefing",
+   "description": "Orient learners to objectives, roles, ground rules and expectations before an immersive or practice session.",
+   "why": "Used by two patterns, and it is the counterpart to the existing debrief.",
+   "ok": true,
+   "check_why": "Prebriefing is a genuine, reusable building block that orients learners to objectives, roles, expectations, and ground rules before an immersive or practice session, and none of the listed existing elements specifically serves that function.",
+   "checked": true,
+   "cost": 0.0001792
+  },
+  {
+   "names": [
+    "proposal-advising"
+   ],
+   "decision": "new",
+   "slug": "project-proposal",
+   "title": "Project Proposal",
+   "description": "Students pitch a proposal and iterate it with advisor or peer feedback until agreed.",
+   "why": "A reusable commitment step for open-ended projects.",
+   "ok": true,
+   "check_why": "Project Proposal is a general, reusable building block in which learners develop and refine a project proposal through feedback, and none of the listed elements already captures that combined activity.",
+   "checked": true,
+   "cost": 0.0003536
+  },
+  {
+   "names": [
+    "prototyping"
+   ],
+   "decision": "new",
+   "slug": "prototyping",
+   "title": "Prototyping",
+   "description": "Construct a physical or conceptual prototype of a chosen design.",
+   "why": "A general design-process building block.",
+   "ok": true,
+   "check_why": "Prototyping is a genuine, subject-general building block involving construction of a physical or conceptual design prototype, and none of the listed existing elements is that generic activity.",
+   "checked": true,
+   "cost": 0.0001932
+  },
+  {
+   "names": [
+    "puzzle-chain"
+   ],
+   "decision": "skip",
+   "why": "A game mechanic specific to the escape-room activity.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "question-curation"
+   ],
+   "decision": "new",
+   "slug": "question-curation",
+   "title": "Question Curation",
+   "description": "The teacher, optionally with experts, selects learner-generated questions that are meaningful and aligned with curriculum goals.",
+   "why": "Distinct from question-formulation, which is generating the questions.",
+   "ok": true,
+   "check_why": "Question curation is a reusable building block in which an instructor selects and aligns learner-generated questions, and none of the listed existing elements captures that distinct activity.",
+   "checked": true,
+   "cost": 0.0003018
+  },
+  {
+   "names": [
+    "real-time-data-capture"
+   ],
+   "decision": "new",
+   "slug": "real-time-data-capture",
+   "title": "Real-Time Data Capture",
+   "description": "Sensors or apps record an event and display measurements in a standard representation while it runs.",
+   "why": "A general building block. The existing page is a specific hardware product.",
+   "ok": true,
+   "check_why": "Real-Time Data Capture is a genuine, subject-general building block for recording and displaying live measurements, and none of the listed existing elements represents that same instructional action.",
+   "checked": true,
+   "cost": 0.0002418
+  },
+  {
+   "names": [
+    "service-project-planning"
+   ],
+   "decision": "skip",
+   "why": "A step specific to the service-learning pattern.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "text-set-curation"
+   ],
+   "decision": "new",
+   "slug": "text-set-curation",
+   "title": "Text Set Curation",
+   "description": "Assemble several texts that vary on one instructive dimension, such as genre, stance or reliability.",
+   "why": "A reusable teacher step with no existing element.",
+   "ok": true,
+   "check_why": "Text-set-curation is a genuine, subject-general building block for assembling varied texts, and none of the listed existing elements represents that curation activity.",
+   "checked": true,
+   "cost": 0.0002338
+  },
+  {
+   "names": [
+    "timed-rotation"
+   ],
+   "decision": "new",
+   "slug": "timed-rotation",
+   "title": "Timed Rotation",
+   "description": "Groups move between stations on timed signals until each has completed every station.",
+   "why": "A general classroom-management building block.",
+   "ok": true,
+   "check_why": "Timed rotation is a genuine, subject-general building block in which groups cycle through stations on fixed signals, and none of the listed existing elements already represents that structure.",
+   "checked": true,
+   "cost": 0.0002514
+  },
+  {
+   "names": [
+    "video-diagnosis"
+   ],
+   "decision": "skip",
+   "why": "Applying a professional-vision framework to novel video is specific to that pattern. Video-based-reflection is the nearest element.",
+   "ok": true,
+   "checked": false
+  },
+  {
+   "names": [
+    "video-viewing"
+   ],
+   "decision": "new",
+   "slug": "video-viewing",
+   "title": "Guided Video Viewing",
+   "description": "Learners watch a video, often captioned, as shared input for the lesson.",
+   "why": "A general input-presentation step. The existing video pages are a style index and reflection.",
+   "ok": true,
+   "check_why": "Guided Video Viewing is a distinct, reusable lesson step in which learners watch shared video input, and none of the listed elements denotes that viewing activity itself.",
+   "checked": true,
+   "cost": 0.000279
+  },
+  {
+   "names": [
+    "working-groups"
+   ],
+   "decision": "existing",
+   "element": "group-work",
+   "why": "Small stable groups are group work; the near-peer mentor is a pattern detail.",
+   "ok": false,
+   "check_why": "The phase uses the distinct building block of forming stable working groups with a designated mentor, whereas group-work describes the activity of working together rather than the group-formation structure itself.",
+   "checked": true,
+   "cost": 0.0003592
+  }
+ ]
+}

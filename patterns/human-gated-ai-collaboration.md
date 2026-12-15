@@ -96,10 +96,10 @@ This pattern is scoped to a single AI-supported task inside a lesson. It does no
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Set criteria and AI role** (frame): an element the wiki does not have yet (ai-role-contract). Define the quality criteria and specify exactly what the AI may and may not produce.
-2. **Unaided effort first** (prime): an element the wiki does not have yet (pre-ai-effort). Learners (or instructors) draft, decide, or defend before any AI output appears.
+1. **Set criteria and AI role** (frame): [AI Use Agreement](../elements/ai-use-agreement.md). Define the quality criteria and specify exactly what the AI may and may not produce.
+2. **Unaided effort first** (prime): [Unaided Attempt First](../elements/unaided-attempt-first.md). Learners (or instructors) draft, decide, or defend before any AI output appears.
 3. **Constrained AI output** (draft): an element the wiki does not have yet (constrained-ai-generation). The AI produces suggestions, scores, or feedback only within its assigned role.
-4. **Critique the AI output** (evaluate): an element the wiki does not have yet (ai-output-critique). Judge each AI output against the criteria, rejecting, regenerating, or revising it.
+4. **Critique the AI output** (evaluate): [AI Output Critique](../elements/ai-output-critique.md). Judge each AI output against the criteria, rejecting, regenerating, or revising it.
 5. **Human finalizes** (decide): [Model Revision](../elements/model-revision.md). The human makes the final revision or decision and owns the product of record.
 
 ## Further evidence, not yet read against this model

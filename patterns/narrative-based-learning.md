@@ -93,9 +93,9 @@ This pattern is scoped to a unit in which the story is a means of interpreting c
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Narrative exemplar** (Model): an element the wiki does not have yet (narrative-exemplar). Present a worked story, comic, or cartoon in which the target concepts play out as characters, events, or plot.
+1. **Narrative exemplar** (Model): [Exemplars](../elements/exemplars.md). Present a worked story, comic, or cartoon in which the target concepts play out as characters, events, or plot.
 2. **Guided narrative analysis** (Interpret): an element the wiki does not have yet (narrative-analysis). Students interpret the exemplar with prompts linking story events to the underlying concepts.
-3. **Narrative construction** (Create): an element the wiki does not have yet (narrative-construction). Students author their own narrative (comic strip, cartoon, science-fiction story, oral or visual story) that externalizes their understanding of the content, with scaffolds removed over time.
+3. **Narrative construction** (Create): [Narrative Construction](../elements/narrative-construction.md). Students author their own narrative (comic strip, cartoon, science-fiction story, oral or visual story) that externalizes their understanding of the content, with scaffolds removed over time.
 4. **Share and critique** (Refine): [Peer Review](../elements/peer-review.md). Students share their narratives and receive structured peer or rubric-based critique.
 5. **Concept debrief** (Consolidate): [Formative Assessment](../elements/formative-assessment.md). Whole-group discussion connects the student narratives back to the canonical concepts and checks for misconceptions.
 

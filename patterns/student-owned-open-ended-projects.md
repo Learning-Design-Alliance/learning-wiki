@@ -93,7 +93,7 @@ This pattern is scoped to a course-level block in which students own the questio
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Frame and choose** (ownership): [Learner Choice](../elements/learner-choice.md). Students select from a curated menu of options or define their own open-ended project within instructor-set scope constraints.
-2. **Propose and refine** (commit): an element the wiki does not have yet (proposal-advising). Students pitch a proposal on a question personally interesting to them and iterate it with advisor or peer feedback until agreed.
+2. **Propose and refine** (commit): [Project Proposal](../elements/project-proposal.md). Students pitch a proposal on a question personally interesting to them and iterate it with advisor or peer feedback until agreed.
 3. **Equip just in time** (prepare): an element the wiki does not have yet (just-in-time-instruction). The instructor teaches domain, managerial, and nature-of-the-discipline knowledge as the project work demands it.
 4. **Extended work cycles** (produce): [Experimentation](../elements/experimentation.md). Students design, build, test, and revise their project over weeks, individually or in small groups.
 5. **Milestone check-ins** (monitor): [Formative Assessment](../elements/formative-assessment.md). Advisors review progress at milestones and negotiate next steps with the team.

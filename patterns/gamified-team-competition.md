@@ -90,7 +90,7 @@ This pattern is scoped to a briefing-plus-tournament event or short unit. It is 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Content briefing** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens with a focused lecture or overview of the knowledge and skills the challenges will draw on.
-2. **Team formation** (organize): an element the wiki does not have yet (team-formation). Assigns learners to persistent teams whose members share a cumulative score.
+2. **Team formation** (organize): [Team Formation](../elements/team-formation.md). Assigns learners to persistent teams whose members share a cumulative score.
 3. **Challenge rounds** (apply): [Gamification](../elements/gamification.md). Teams compete through sequenced content-aligned challenges such as quiz questions, cases, escape-room tasks or timed simulations, earning points for accuracy and speed.
 4. **Live standings** (motivate): [Gamification](../elements/gamification.md). Updates and publicly displays team scores between rounds to sustain engagement.
 5. **Debrief** (consolidate): [Immediate Feedback](../elements/immediate-feedback.md). Reviews answers and performance gaps with all teams after rounds or at the close of the competition.

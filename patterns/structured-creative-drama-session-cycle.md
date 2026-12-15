@@ -96,7 +96,7 @@ This pattern is scoped to a lesson-sized structure inside a larger unit. It is n
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Warm-up** (prepare): an element the wiki does not have yet (creative-drama-warm-up). Open with music, movement, freeze-animation, or other structured play to ready students for enactment.
+1. **Warm-up** (prepare): [Structured Warm-Up](../elements/structured-warm-up.md). Open with music, movement, freeze-animation, or other structured play to ready students for enactment.
 2. **Improvisation** (enact): [Role-Playing](../elements/role-playing.md). Have students improvise or take roles in groups around the unit's learning goals.
 3. **Interim assessment** (check): [Formative Assessment](../elements/formative-assessment.md). Check progress toward the learning goals during or after the enactment.
 4. **Closing** (settle): an element the wiki does not have yet (relaxation-and-reflection). Close the session with relaxation or reflective debrief activities.

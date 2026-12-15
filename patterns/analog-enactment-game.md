@@ -97,7 +97,7 @@ This pattern is scoped to one lesson built on one analog. The analog is only as 
 1. **Build the analog** (model): [Concrete Modeling](../elements/concrete-modeling.md). Introduce tangible objects, roles, and rules chosen so that game behavior is isomorphic to the target system's entities and operations.
 2. **Enact the system** (experience): [Simulation](../elements/simulation.md). Students play the game, generating authentic outcomes first-hand such as random measurements, forbidden combinations, or correlations.
 3. **Record and compare** (data): [Data Analysis](../elements/data-analysis.md). Students tabulate individual and joint outcomes and compare the patterns against everyday/classical expectations.
-4. **Map to formalism** (debrief): an element the wiki does not have yet (analogy-mapping). The class explicitly assigns each game element and event its formal counterpart (state, observable, operation, probability rule).
+4. **Map to formalism** (debrief): [Analogy Mapping](../elements/analogy-mapping.md). The class explicitly assigns each game element and event its formal counterpart (state, observable, operation, probability rule).
 5. **Predict and extend** (transfer): [Prediction](../elements/prediction.md). Students use the game model to predict behavior in new configurations, optionally adding game elements for advanced concepts, before formal verification.
 
 ## Further evidence, not yet read against this model

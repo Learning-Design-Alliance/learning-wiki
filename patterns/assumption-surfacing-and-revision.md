@@ -93,7 +93,7 @@ This pattern is scoped to a unit in which beliefs are the target. It does not re
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Surface beliefs** (elicit): an element the wiki does not have yet (belief-inventory). Learners record their current assumptions, values, or positionality through surveys, journals, or structured self-reflection before new content is taught.
+1. **Surface beliefs** (elicit): [Belief Inventory](../elements/belief-inventory.md). Learners record their current assumptions, values, or positionality through surveys, journals, or structured self-reflection before new content is taught.
 2. **Challenge assumptions** (disequilibrate): [Cognitive Conflict](../elements/cognitive-conflict.md). Learners encounter counter-evidence, disorienting cases, or alternative perspectives that conflict with the assumptions they just surfaced.
 3. **Reconstruct understanding** (revise): [Model Revision](../elements/model-revision.md). Learners explicitly revisit their initial stated beliefs and articulate what changed and why.
 4. **Redesign and act** (transfer): [Act](../elements/act.md). Learners produce a redesigned artifact, plan, or stance that puts the revised assumptions into practice.

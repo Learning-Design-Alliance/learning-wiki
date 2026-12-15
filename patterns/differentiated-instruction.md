@@ -98,10 +98,10 @@ This pattern is scoped to a unit with shared goals and a teacher or system able 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Diagnose learners** (assess starting points): [Formative Assessment](../elements/formative-assessment.md). Gather baseline evidence of each learner's readiness, interests, and learning profile before planning variation.
-2. **Vary content** (tier input): an element the wiki does not have yet (tiered-content). Offer the same concepts at multiple levels of complexity, text difficulty, or modality matched to diagnosed readiness.
-3. **Vary process** (tier practice): an element the wiki does not have yet (tiered-activities). Run parallel activities or tasks at different scaffolding levels through which students work toward the same goals.
+2. **Vary content** (tier input): [Tiered Content](../elements/tiered-content.md). Offer the same concepts at multiple levels of complexity, text difficulty, or modality matched to diagnosed readiness.
+3. **Vary process** (tier practice): [Tiered Activities](../elements/tiered-activities.md). Run parallel activities or tasks at different scaffolding levels through which students work toward the same goals.
 4. **Vary products** (tier output): an element the wiki does not have yet (choice-of-product). Let students demonstrate the same learning through different product formats or challenge levels.
-5. **Regroup and adjust** (flexible grouping): an element the wiki does not have yet (flexible-grouping). Form and dissolve groups by readiness, interest, or profile as new formative evidence arrives, re-tiering content and tasks.
+5. **Regroup and adjust** (flexible grouping): [Flexible Grouping](../elements/flexible-grouping.md). Form and dissolve groups by readiness, interest, or profile as new formative evidence arrives, re-tiering content and tasks.
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.

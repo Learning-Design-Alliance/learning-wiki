@@ -99,9 +99,9 @@ This pattern is scoped to one abstract target concept per cycle where a familiar
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Target focus** (anchor): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduce the abstract target concept and what students need to explain about it.
 2. **Analog review** (familiarize): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Activate and review the familiar analog system students already understand.
-3. **Feature mapping** (correspond): an element the wiki does not have yet (analogy-mapping). Explicitly map each relevant feature or relation of the analog onto the target.
+3. **Feature mapping** (correspond): [Analogy Mapping](../elements/analogy-mapping.md). Explicitly map each relevant feature or relation of the analog onto the target.
 4. **Applied prediction** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students use the mapped relations to answer questions or predict outcomes in the target domain.
-5. **Boundary setting** (limit): an element the wiki does not have yet (analogy-breakdown). Show where the analogy fails so students do not overextend it.
+5. **Boundary setting** (limit): [Analogy Breakdown](../elements/analogy-breakdown.md). Show where the analogy fails so students do not overextend it.
 6. **Reflect and consolidate** (consolidate): [Formative Assessment](../elements/formative-assessment.md). Check and consolidate understanding of the target concept in its own terms.
 
 ## Further evidence, not yet read against this model

@@ -89,7 +89,7 @@ This pattern is scoped to coping with stress through teaching, practice and grad
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Conceptualization** (Build understanding): [Conceptual Overviews](../elements/conceptual-overviews.md). Provide psychoeducation on the nature of stress and the rationale for the coping approach so learners share a common model of how stress works.
 2. **Skill acquisition and rehearsal** (Train coping skills): [Guided Practice](../elements/guided-practice.md). Teach and rehearse specific coping techniques (cognitive reappraisal, relaxation, mindfulness, problem-solving) with demonstration, feedback, and guided practice.
-3. **Application and follow-through** (Transfer to stress): an element the wiki does not have yet (graded-exposure). Have learners apply the coping skills in increasingly stressful real or simulated situations, with homework and booster follow-up to consolidate use.
+3. **Application and follow-through** (Transfer to stress): [Graded Exposure](../elements/graded-exposure.md). Have learners apply the coping skills in increasingly stressful real or simulated situations, with homework and booster follow-up to consolidate use.
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.

@@ -102,7 +102,7 @@ This pattern is scoped to a unit organised around a testable artifact. It does n
 1. **Design challenge** (launch): [Problem Scenario](../elements/problem-scenario.md). Present an open-ended, authentic design challenge with success criteria and constraints.
 2. **Investigate** (build knowledge): [Guided Inquiry](../elements/guided-inquiry.md). Have students gather the information, concepts, and skills needed to address the challenge.
 3. **Ideate** (generate solutions): [Ideation discussion activities in Design Thinking course](../elements/ideation-discussion-design-thinking-course.md). Generate, discuss, and select candidate solutions or designs.
-4. **Build** (construct artifact): an element the wiki does not have yet (prototyping). Construct a physical or conceptual prototype of the chosen design.
+4. **Build** (construct artifact): [Prototyping](../elements/prototyping.md). Construct a physical or conceptual prototype of the chosen design.
 5. **Test** (evaluate): [Experimentation](../elements/experimentation.md). Test the prototype against the challenge's criteria and constraints.
 6. **Revise** (iterate): [Model Revision](../elements/model-revision.md). Redesign the artifact based on test results and repeat the cycle.
 7. **Share** (culminate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present and justify the final artifact to an audience.

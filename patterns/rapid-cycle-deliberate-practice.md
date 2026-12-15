@@ -89,7 +89,7 @@ This pattern is scoped to a skills lesson with an observable checklist and a coa
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Prebrief** (orient): an element the wiki does not have yet (prebriefing). Orients learners to the scenario, expectations, and the coach's interruption signal before practice begins.
+1. **Prebrief** (orient): [Prebriefing](../elements/prebriefing.md). Orients learners to the scenario, expectations, and the coach's interruption signal before practice begins.
 2. **Brief performance cycle** (perform): [Simulation](../elements/simulation.md). Learners run a short scenario or task segment.
 3. **Coach interruption** (correct): [Immediate Feedback](../elements/immediate-feedback.md). The coach stops the action at the critical error and delivers a brief, directive correction.
 4. **Rewind and repeat** (rehearse): [Practice](../elements/practice.md). Learners restart at the interruption point and repeat the segment, with cycles growing more complex until they meet the criterion.

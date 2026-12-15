@@ -95,7 +95,7 @@ This pattern is scoped to a multi-week unit with persisting teams and scorable r
 1. **Team affiliation** (form teams): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Assign persisting teams and differentiate duty roles such as coach, referee, scorekeeper, and manager.
 2. **Training** (build skill): [Practice](../elements/practice.md). Teams run practice sessions on the skills and tactics they will need in competition.
 3. **Competition** (apply in rounds): an element the wiki does not have yet (scheduled-competition). Teams meet in scheduled rounds while a duty team officiates, scores, and keeps season records.
-4. **Culminating event** (close season): an element the wiki does not have yet (culminating-event). Hold a final tournament or showcase with awards that concludes and celebrates the season.
+4. **Culminating event** (close season): [Culminating Event](../elements/culminating-event.md). Hold a final tournament or showcase with awards that concludes and celebrates the season.
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.

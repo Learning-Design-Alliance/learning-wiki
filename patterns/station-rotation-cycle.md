@@ -97,7 +97,7 @@ This pattern is scoped to one lesson that fits the circuit. It is a poor fit whe
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Launch** (orient): [Direct instruction](../elements/direct-instruction.md). Opens with a brief whole-class framing of the goal, each station's task, and the rotation schedule.
-2. **Timed rotation** (transition): an element the wiki does not have yet (timed-rotation). Starts each group at a different station and moves all groups on timed signals until every group completes every station.
+2. **Timed rotation** (transition): [Timed Rotation](../elements/timed-rotation.md). Starts each group at a different station and moves all groups on timed signals until every group completes every station.
 3. **Teacher-led station** (instruct): [Guided Practice](../elements/guided-practice.md). Gives each small group a timed round of targeted teacher instruction, support, or feedback.
 4. **Collaborative station** (practice): [In-Class Activities](../elements/in-class-activities.md). Has groups work together on a shared task, scenario, or equipment-based activity.
 5. **Independent station** (practice): [Independent Study](../elements/independent-study.md). Has each student work alone on self-paced or digital tasks.

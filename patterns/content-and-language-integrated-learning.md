@@ -97,7 +97,7 @@ This pattern is scoped to a unit in which a subject is taught through a target l
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Dual-objective planning** (framing): an element the wiki does not have yet (dual-objective mapping). Map the subject content outcomes and the target-language outcomes for the unit as one integrated plan.
 2. **Scaffolded content input** (input): [Advance Organizers](../elements/advance-organizers.md). Present new subject matter through the target language with organizers, visuals and glossaries that make it comprehensible.
-3. **Language focus** (language work): an element the wiki does not have yet (language-of-learning focus). Explicitly teach the vocabulary, structures and discourse moves the content tasks demand.
+3. **Language focus** (language work): [Language Focus Instruction](../elements/language-focus-instruction.md). Explicitly teach the vocabulary, structures and discourse moves the content tasks demand.
 4. **Cognitive processing tasks** (application): [Guided Inquiry](../elements/guided-inquiry.md). Have students explore, discuss and solve content problems in the target language at both lower- and higher-order thinking levels.
 5. **Intercultural connection** (broadening): [Perspective-Taking](../elements/perspective-taking.md). Link the content to learners' own and other cultures and compare perspectives.
 6. **Dual-focused output** (consolidation): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students produce a content artifact that is assessed for both subject mastery and target-language use.

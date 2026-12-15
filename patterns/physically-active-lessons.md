@@ -95,7 +95,7 @@ This pattern is scoped to the structure of a single lesson. It is not a physical
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Brief seated input** (instruct): [Demonstration](../elements/demonstration.md). Presents one short chunk of new content while students are seated.
-2. **Content-linked movement** (embody): an element the wiki does not have yet (content-linked-movement). Has students rehearse the just-taught content through whole-body activity such as stepping counts, acting out procedures, or moving between answer stations.
+2. **Content-linked movement** (embody): [Content-Linked Movement](../elements/content-linked-movement.md). Has students rehearse the just-taught content through whole-body activity such as stepping counts, acting out procedures, or moving between answer stations.
 3. **Energizer break** (recharge): [Exercise Breaks](../elements/exercise-breaks.md). Inserts a 5–10 minute moderate-to-vigorous whole-class routine when a segment has no natural movement form.
 4. **Refocus check** (consolidate): [Retrieval Practice](../elements/retrieval-practice.md). Settles students back in seats with a quick recall or application task on the material just covered.
 

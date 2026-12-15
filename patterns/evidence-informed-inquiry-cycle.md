@@ -106,7 +106,7 @@ Limits. The cited courses are health-professions settings, and most results come
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Authentic trigger** (anchor): [Problem Scenario](../elements/problem-scenario.md). Present a real case or decision that raises a question worth answering.
 2. **Question formulation** (focus): [Question Formulation](../elements/question-formulation.md). Learners convert the trigger into a structured, answerable question.
-3. **Guided search** (gather): an element the wiki does not have yet (guided-evidence-search). Learners run structured searches and assemble candidate sources.
+3. **Guided search** (gather): [Research](../elements/research.md). Learners run structured searches and assemble candidate sources.
 4. **Critical appraisal** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Learners judge each source's validity and applicability against explicit criteria.
 5. **Apply and justify** (transfer): [Justification & Argumentation](../elements/justification-argumentation.md). Learners apply the appraised evidence to the original case and defend the resulting decision.
 

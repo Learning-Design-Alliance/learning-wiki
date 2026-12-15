@@ -104,7 +104,7 @@ This is a course-level architecture. It is not a lesson routine, and it needs pl
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Learn the subject** (build content mastery): [Guided Practice](../elements/guided-practice.md). Students study the core disciplinary content and solve problems in the subject itself.
 2. **Study the learning** (build pedagogical knowledge): [Assigned Readings](../elements/assigned-readings.md). Students read and discuss research and theory on how the subject is learned and taught.
-3. **Teach real learners** (authentic practice): an element the wiki does not have yet (field-teaching-practicum). Students plan and deliver actual lessons to real learners in classroom or community settings.
+3. **Teach real learners** (authentic practice): [Field Teaching Practicum](../elements/field-teaching-practicum.md). Students plan and deliver actual lessons to real learners in classroom or community settings.
 4. **Reflect and connect** (integrate the strands): [Self-Assessment](../elements/self-assessment.md). Students debrief their own teaching and coursework against theory, linking content, pedagogy, and practice.
 
 ## Further evidence, not yet read against this model

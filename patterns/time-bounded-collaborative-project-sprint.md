@@ -95,7 +95,7 @@ This pattern is scoped to a bounded event with a shared challenge. It does not r
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Challenge framing** (orient): [Problem Scenario](../elements/problem-scenario.md). Opens the event with a shared, motivating challenge brief and goals so all participants start on common ground.
-2. **Team formation** (organize): an element the wiki does not have yet (team-formation). Forms flat-hierarchy teams around the challenge, often with a team-management plan.
+2. **Team formation** (organize): [Team Formation](../elements/team-formation.md). Forms flat-hierarchy teams around the challenge, often with a team-management plan.
 3. **Skill leveling** (prepare): [Guided Practice](../elements/guided-practice.md). Delivers short tutorials or talks so every participant has the baseline skills to contribute.
 4. **Intensive build** (produce): [Peer Collaboration](../elements/peer-collaboration.md). Teams work intensely and collocatedly toward a working product within the hard time limit.
 5. **Demo and report-out** (showcase): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams publicly demonstrate or report their product, sometimes in competition.
