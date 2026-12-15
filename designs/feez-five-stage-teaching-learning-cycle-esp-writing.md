@@ -39,6 +39,9 @@ The Writing for Service Industry course implements the genre-based approach, und
 ### Claims
 - 
 
+## Patterns Used
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): structuring the ESP writing course's core instruction so undergraduates build the context, analyze modeled business texts, jointly construct a text with the teacher, then independently write business correspondence
+
 ## Related Designs
 - 
 

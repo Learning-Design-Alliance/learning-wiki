@@ -39,6 +39,9 @@ Every experiment in the manual follows the same reusable structure: an objective
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each virtual lab as a fixed simulation-session arc where the objective, theory, procedure steps and pre-lab questions prebrief students, the named simulation is enacted, and post-lab questions with data-analysis tables debrief by reconciling observed vs. calculated results
+
 ## Related Designs
 - 
 

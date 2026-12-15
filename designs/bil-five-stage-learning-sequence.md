@@ -39,6 +39,9 @@ The BIL program sequences each lesson through five recurring stages in which stu
 ### Claims
 - [Bil Program Practicality Ratings](../claims/bil-program-practicality-ratings.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): sequencing each undergraduate biology lesson as an inquiry cycle: students encounter local-wisdom phenomena, formulate research problems, investigate in groups, communicate results in discussion, and evaluate outcomes
+
 ## Related Designs
 - 
 

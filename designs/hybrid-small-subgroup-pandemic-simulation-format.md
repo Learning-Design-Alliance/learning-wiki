@@ -42,6 +42,9 @@ During COVID-19 restrictions the course ran in a hybrid online-lecture plus stat
 
 - [Free comments from participants indicated the 1-hour practice session was perceived as too short for hands-on practice and that face-to-face training was valued during the pandemic](../claims/postcourse-comments-course-too-short-face-to-face-valued.md) [~W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running its ECMO simulation sessions in the 4-person subgroups as prepare–enact–debrief arcs, with theoretical preparation before immersion and instructor-led debriefing after each scenario
+
 ## Related Designs
 - 
 

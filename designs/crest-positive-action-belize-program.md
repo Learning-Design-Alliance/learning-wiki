@@ -40,6 +40,9 @@ CREST was a one-year comprehensive schoolwide social and character development p
 
 ### Claims
 
+## Patterns Used
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): delivering the Positive Action units as a sustained, teacher-led social-emotional and character curriculum, with school infrastructure and parent/community involvement cueing the skills across the Belize City pilot
+
 ## Related Designs
 - 
 

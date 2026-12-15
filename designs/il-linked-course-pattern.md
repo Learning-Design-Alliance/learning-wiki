@@ -42,6 +42,9 @@ The pattern pairs a content course with a support course that meets twice weekly
 ### Claims
 - [Integrated Learning Course Model](integrated-learning-course-model.md) [+M]
 
+## Patterns Used
+- [Linked-Course Learning Community](../patterns/linked-course-learning-community.md): pairs a content course with a support course for the same cohort, built from the content course's own textbook and readings, to teach and rehearse study strategies on live course work
+
 ## Related Designs
 - 
 

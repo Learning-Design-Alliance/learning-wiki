@@ -41,6 +41,9 @@ The program is an educational intervention embedded in modified physical educati
 ### Claims
 - [Sel Training Pe Youth Schools Significant Interaction](../claims/sel-training-pe-youth-schools-significant-interaction.md) [+M]
 
+## Patterns Used
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): delivering a sustained, teacher-led programme that explicitly teaches each named social-emotional skill in turn (90 minutes each) with demonstration, active rehearsal, feedback and reinforcement, embedded in the youth school's PE classes
+
 ## Related Designs
 - 
 

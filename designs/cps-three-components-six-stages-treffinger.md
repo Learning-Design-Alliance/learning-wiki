@@ -38,6 +38,9 @@ The article describes the CPS process as a structured creativity-nurturing frame
 
 ### Claims
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): structuring the experimental teaching as explicit training in a named multi-stage problem-solving heuristic — the six CPS stages (understand the problem → generate ideas → plan for action) — applied to creative problem solving in accounting
+
 ## Related Designs
 - 
 

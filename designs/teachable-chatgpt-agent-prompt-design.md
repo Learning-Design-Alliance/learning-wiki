@@ -43,6 +43,9 @@ The teachable ChatGPT agent is a prompt-based configuration of gpt-4 that role-p
 - [Chatgpt Teachable Agent Knowledge Gains](../claims/chatgpt-teachable-agent-knowledge-gains.md) [+M]
 - [Chatgpt Teachable Agent No Correctness Gain](../claims/chatgpt-teachable-agent-no-correctness-gain.md) [~M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): structuring the AI interaction as a teachable-agent tutoring exchange: the agent role-plays a help-seeking tutee following Gall's five-stage model, the human learner does the teaching and reasoning, and an automatic judge evaluates the agent's unaided generated code
+
 ## Related Designs
 - 
 

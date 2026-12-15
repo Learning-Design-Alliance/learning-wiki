@@ -41,6 +41,9 @@ The article proposes a technology of self-regulation formation implemented throu
 ### Claims
 - [Self Regulation Technology Significant Gains Experimental Groups](../claims/self-regulation-technology-significant-gains-experimental-groups.md) [+M]
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): the design stages the hand-over of regulation in its engineering-language courses: teacher-led external regulation, joint checking with the teacher and comparison with a standard serve as modelled self-assessment, after which students take over monitoring and checking their own (and peers') work as the regulation function is transferred to them
+
 ## Related Designs
 - 
 

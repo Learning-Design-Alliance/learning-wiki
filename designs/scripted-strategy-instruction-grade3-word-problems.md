@@ -40,6 +40,9 @@ The intervention comprised "20scriptedlessons administeredover 8 weeks," each 30
 ### Claims
 - [Verbal Visual Strategy Improves Md Problem Solving](../claims/verbal-visual-strategy-improves-md-problem-solving.md) [+M]
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): delivering its 20 scripted lessons as recurring small-group (2–4) tutoring sessions three times weekly, each running the same fixed routine of warm-up, explicit strategy instruction, guided practice with feedback, and independent practice without feedback
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ The authors recommend integrating TeamSTEPPS with medical movies, MOOCs, 3D comp
 - [Multimodal Simbie Codebriefing Improves Teamstepps Performance](../claims/multimodal-simbie-codebriefing-improves-teamstepps-performance.md) [+M]
 - [Vr Simbie Increases Simulator Sickness](../claims/vr-simbie-increases-simulator-sickness.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring its TeamSTEPPS SimBIE sessions as a prepare–enact–debrief arc: multimodal preparation (medical movies, MOOCs with quizzes) orients undergraduates to team objectives before 3D/VR scenario enactment, closed by structured multiprofessional co-debriefing
+
 ## Related Designs
 - 
 

@@ -44,6 +44,9 @@ In the Optics and Lasers courses at Bethel University, the final 7 weeks of each
 ### Claims
 - [Division Of Labor Collective Brainstorming Balance Ownership](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): dedicating the final seven weeks to open-ended group projects that students choose by ranking a curated portfolio, pursue autonomously in research labs with instructor mentoring instead of lab manuals, and culminate in oral presentations and journal-style reports
+
 ## Related Designs
 - 
 

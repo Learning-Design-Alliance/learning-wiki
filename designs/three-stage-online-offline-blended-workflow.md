@@ -41,6 +41,9 @@ The RG-UClass model organizes teaching into three stages: pre-class online previ
 ### Claims
 - [Rg Uclass Higher Deep Learning Strategies](../claims/rg-uclass-higher-deep-learning-strategies.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning the medical course's pre-class preview/testing and post-class assignments/feedback to the online mode and reserving in-person class time for interactive discussion
+
 ## Related Designs
 - 
 

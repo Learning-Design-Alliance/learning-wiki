@@ -44,6 +44,9 @@ The article recommends video cases portraying clinical encounters as an alternat
 - [Video Cases Increase Patient Centredness Self Efficacy](../claims/video-cases-increase-patient-centredness-self-efficacy.md) [+M]
 - [Video Cases No Change Attitudes Psychiatry](../claims/video-cases-no-change-attitudes-psychiatry.md) [~M]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the preparatory clinical-encounter cases as video segments with built-in questions and feedback, followed by instructor-led reflection and discussion
+
 ## Related Designs
 - 
 

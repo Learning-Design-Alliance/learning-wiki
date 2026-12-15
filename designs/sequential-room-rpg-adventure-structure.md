@@ -41,6 +41,9 @@ The complete adventure O Efeito FotoNewtoniano is organized as "4 salas sequenci
 ### Claims
 - [Rpg Newton Engagement Comprehension Preliminary](../claims/rpg-newton-engagement-comprehension-preliminary.md) [+W]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): running its photoelectric-effect RPG as a narrative-briefed sequence of content-puzzle rooms whose solutions gate advancement, ending in a Master-led debrief room
+
 ## Related Designs
 - Vinganca De Newton Rpg Game
 

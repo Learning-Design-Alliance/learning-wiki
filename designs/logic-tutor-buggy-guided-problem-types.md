@@ -41,6 +41,9 @@ An intelligent tutoring system for propositional logic used in an undergraduate 
 ### Claims
 - 
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): running propositional-logic proof practice as software tutoring that keeps the learner doing the reasoning, gives immediate error feedback, controls hint availability (none on pretest/posttest, varied Buggy/Guided support during training), and judges proficiency on unaided pretest/posttest performance
+
 ## Related Designs
 - 
 

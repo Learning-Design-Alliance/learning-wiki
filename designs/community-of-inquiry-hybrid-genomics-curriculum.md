@@ -40,6 +40,9 @@ The article grounds its hybrid course redesign in the Community of Inquiry conce
 
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](../claims/course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning rote knowledge acquisition to asynchronous online work and collaborative engagement with faculty to in-person time by what each mode does that the other does not
+
 ## Related Designs
 - 
 

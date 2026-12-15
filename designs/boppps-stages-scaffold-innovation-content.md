@@ -43,6 +43,10 @@ The article recommends structuring innovation content within orientation, nurse-
 - [Boppps Pbl Course Creativity Increase](../claims/boppps-pbl-course-creativity-increase.md) [+M]
 - [Boppps Pbl Course Self Efficacy Increase](../claims/boppps-pbl-course-self-efficacy-increase.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring innovation courses for newly recruited nurses as the full six-stage loop from authentic-problem bridge-in through objectives, pre-assessment, participatory learning, post-assessment and reflective summary
+- [Problem-Based Learning](../patterns/problem-based-learning.md): embedding small-group problem-first work with explicit scaffolding for novices inside the participatory-learning phase, judging outcomes on individual gains
+
 ## Related Designs
 - 
 

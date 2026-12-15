@@ -41,6 +41,9 @@ In this pattern, two subjects' lessons are designed to complement each other: "t
 
 - [Students who transferred prior-domain knowledge tended to offer correct explanations in the other domain](../claims/transfer-associated-with-correct-cross-domain-explanations.md) [+W]
 
+## Patterns Used
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): The design runs the pattern's phases in its setting: a short formal introduction presents the biology concept (muscle build-up, cardiovascular system, endurance), the practical PE phase has students physically enact and visualise it through exercise, and observation/reflection connects the bodily experience back to the theoretical content
+
 ## Related Designs
 - 
 

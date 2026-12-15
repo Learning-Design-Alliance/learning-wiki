@@ -42,6 +42,9 @@ The article contrasts two idealized learning environments for fostering adaptive
 - [Implicit Environment Sustainable Compensation Strategies](../claims/implicit-environment-sustainable-compensation-strategies.md) [+M]
 - Generation Effect Not Confirmed Complex Content [~M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): The explicit environment runs the direct-instruction sequence: the teacher demonstrates strategies with explicit efficiency criteria, then has students practice them to build a repertoire of routinely executed strategies
+
 ## Related Designs
 - 
 

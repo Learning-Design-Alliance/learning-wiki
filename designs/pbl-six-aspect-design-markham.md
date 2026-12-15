@@ -38,6 +38,9 @@ The article adopts Markham et al.'s (2003) characterization of project-based lea
 
 ### Claims
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): the grade-seven statistics project runs the pattern's phases: launching from an authentic driving problem (a video scenario of collecting and presenting school data for a building decision), sustaining inquiry through investigating questions, proposing hypotheses and discussing ideas, and producing data-collection and graph-presentation outcomes, matching Markham et al.'s six-aspect PBL characterization the design adopts
+
 ## Related Designs
 - Problem Based Learning
 

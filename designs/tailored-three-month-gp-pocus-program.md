@@ -49,6 +49,9 @@ A longitudinal educational program for office-based general practitioners consis
 - [Formal scanning proficiency varied across POCUS applications and changed unevenly by follow-up, decreasing for pleural effusion](../claims/formal-scanning-proficiency-varied-uneven-change.md) [+W]
 - [Lowest OSAUS item scores concerned technical performance (applied knowledge, image optimization, systematic examination), yet all seven items improved significantly at follow-up](../claims/osaus-item-scores-technical-items-lowest.md) [+W]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences the GP's POCUS learning from pre-seminar webinars and guided self-study (Learn), through expert-led hands-on training on healthy individuals (See/Practice), OSAUS-based assessment against a standard (Prove), to mentor-supervised use of ultrasound in daily clinical practice with follow-up (Do/Maintain)
+
 ## Related Designs
 
 - [Tailored three-component FLUS training program for general practitioners (theoretical self-study with validated MCQ test, one-day hands-on course with LUS-OSAUS assessment, and supervised real-life scans)](gp-flus-three-component-training-program.md)

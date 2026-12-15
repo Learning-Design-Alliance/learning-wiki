@@ -46,6 +46,9 @@ The article recommends embedding research-oriented PrBL and simulation technolog
 - [Prbl Lower Turnitin Similarity](../claims/prbl-lower-turnitin-similarity.md) [+M]
 - [Anatomage Sbl Lower Similarity](../claims/anatomage-sbl-lower-similarity.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the medical curriculum so students move from foundational knowledge through faculty-mentored, research-oriented project work to producing original academic writing (papers checked for originality), building research competence and science communication
+
 ## Related Designs
 - [Prbl Structured Research Project Sequence](../strategies/prbl-structured-research-project-sequence.md)
 - [Anatomage Table Virtual Case Analysis](anatomage-table-virtual-case-analysis.md)

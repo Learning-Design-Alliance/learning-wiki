@@ -42,6 +42,9 @@ The article describes a reusable session structure designed in accordance with t
 - [Simulation Cbl Higher Hands On Cpr Scores Pediatric Interns](../claims/simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) [+M]
 - [Simulation Cbl Higher Bag Valve Mask Ventilation Scores](../claims/simulation-cbl-higher-bag-valve-mask-ventilation-scores.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each pediatric CPR session as pre-simulation preparation (including role allocation), real-time scenario facilitation with clinical decision points, and a structured debriefing with peer feedback and facilitator-guided reflection
+
 ## Related Designs
 
 - [Simulation session structure pairing 20-minute hands-on CBL practice with a 20-minute DwGJ roundtable debriefing](dwgj-cbl-simulation-session-structure.md)

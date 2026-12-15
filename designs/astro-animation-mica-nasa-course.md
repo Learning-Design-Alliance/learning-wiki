@@ -42,6 +42,9 @@ An undergraduate elective at the Maryland Institute College of Art, jointly taug
 ### Claims
 - [Astro Animation Screening Attractive Science Learning Needs Support](../claims/astro-animation-screening-attractive-science-learning-needs-support.md) [+M]
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): astrophysics content is selected with scientist partners for authentic use in animation, the course opens from scientists' real research topics, mixed student groups bridge the disciplines with mentor scientists through storyboard and studio work, and the assessment is an authentic screening of the films for the scientist audience at NASA GSFC
+
 ## Related Designs
 - 
 

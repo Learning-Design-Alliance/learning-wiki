@@ -40,6 +40,9 @@ A five-activity teacher professional development program in gender, conflict, an
 ### Claims
 - 
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): scaling the gender-socialization PD by first equipping CCTs and national-level trainers in a three-day training of trainers, who then deliver the standardized teacher training to Karamoja teachers, with SMS support and refresher trainings to sustain fidelity
+
 ## Related Designs
 - 
 

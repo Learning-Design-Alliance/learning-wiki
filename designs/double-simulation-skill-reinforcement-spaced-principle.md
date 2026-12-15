@@ -41,6 +41,10 @@ The article concludes that a theoretically based, 2 h teaching model characteriz
 - [Hfs Performance Gain And 15 Day Retention](../claims/hfs-performance-gain-and-15-day-retention.md) [+M]
 - [Self Confidence Slight Drop 15 Day Interval](../claims/self-confidence-slight-drop-15-day-interval.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each of the two simulation sessions is structured as a briefing, a simulated case enactment, and a video-assisted debriefing arc
+- [Spaced Learning](../patterns/spaced-learning.md): The two simulation sessions are distributed as a double session repeated about 15 days apart, with supervised skill reinforcement filling the interval to preserve performance across the gap
+
 ## Related Designs
 - 
 

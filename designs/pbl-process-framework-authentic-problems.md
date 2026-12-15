@@ -42,6 +42,9 @@ In its discussion, the article frames why PBL works via a process account: the p
 - [Pbl Improves Solution Accuracy Malaysian Undergraduates](../claims/pbl-improves-solution-accuracy-malaysian-undergraduates.md) [+M]
 - [Pbl Improves Solution Quality Malaysian Undergraduates](../claims/pbl-improves-solution-quality-malaysian-undergraduates.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running its undergraduate sequence as classic PBL: a facilitator-set trigger problem, group discussion to explore solutions and activate prior knowledge, information gathering across sources, and presentation of solutions
+
 ## Related Designs
 
 - Problem Based Learning

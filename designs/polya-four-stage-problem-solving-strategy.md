@@ -45,6 +45,9 @@ The article operationalizes problem solving strategy as Polya's (1973) four stag
 - [Problem Solving Strategy More Effective Problem Solving](../claims/problem-solving-strategy-more-effective-problem-solving.md) [+M]
 - [Problem Solving Strategy More Effective Reasoning](../claims/problem-solving-strategy-more-effective-reasoning.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): the design's instructional sequence runs Polya's named four-stage heuristic (understand the problem, devise a plan, carry out the plan, look back) with NCTM indicators, taught to 10th-grade students on linear equations to build HOTS outcomes
+
 ## Related Designs
 - 
 

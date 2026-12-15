@@ -41,6 +41,9 @@ The Session Selector/Planner sits on the practitioner's homepage and "provides m
 ### Claims
 - 
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): running a data-driven tiering cycle in therapy: an initial caregiver interview identifies each child's priority problems, two core modules are recommended for all, weekly YTP ratings are monitored on a fixed schedule, and a fixed decision rule (score ≥5, in priority order) escalates to additional targeted modules until ratings fall below threshold
+
 ## Related Designs
 - Meya Online Self Instruction Platform
 

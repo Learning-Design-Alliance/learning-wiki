@@ -42,6 +42,9 @@ The article uses design thinking as a creative problem-solving framework through
 ### Claims
 - [Dt Tl Questionnaire Workshop Project Differences](../claims/dt-tl-questionnaire-workshop-project-differences.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): Multidisciplinary student teams run an iterative design cycle on real local/national problems: they investigate via bibliographic review, generate solutions by applying mathematical functions, build tangible prototypes, and test-and-revise them through feedback from teachers and domain experts
+
 ## Related Designs
 - 
 

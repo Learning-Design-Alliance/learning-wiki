@@ -46,6 +46,9 @@ A three-stage pedagogical framework guiding learners from AI-dependent toward AI
 - [Hybridization Of Authorship Argumentation](../claims/hybridization-of-authorship-argumentation.md) [+M]
 - [Distributed Epistemic Agency Machine Authority](../claims/distributed-epistemic-agency-machine-authority.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): Sequencing AI-mediated interpretation so learners first ground their own reading of primary materials before any AI output, the AI is kept to a constrained scaffold role, and every AI contribution is critically evaluated and finalized under human control across the six checkpoints
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A professional development program designed with 4C/ID and the Ten Steps to teac
 - [Four Phases Expert Differentiation](../claims/four-phases-expert-differentiation.md) [+M]
 - [Ten Steps design of a workplace PD program is time and resource-intensive, spanning nearly two years for a five-month program](../claims/ten-steps-design-cost-time-intensive.md) [~W]
 
+## Patterns Used
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): structuring the five-month program as simple-to-complex whole-task classes of daily classroom practice with fading support (coaching, cognitive feedback) instead of part-task practice
+
 ## Related Designs
 - Emphasis Manipulation Task Sequencing
 

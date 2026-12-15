@@ -43,6 +43,9 @@ The intervention operationalizes algorithm learning as a generate–compare–re
 ### Claims
 - [Structure Understanding Conditional Pattern Non Robust](../claims/structure-understanding-conditional-pattern-non-robust.md) [~W]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit to their own sorting procedures before standard algorithms are introduced, compare execution results side-by-side with teacher-provided standard-algorithm programs across input sizes, and critique and refine their procedures using peer feedback and comparative evidence
+
 ## Related Designs
 - 
 

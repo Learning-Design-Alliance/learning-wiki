@@ -44,6 +44,9 @@ The article describes a lesson-level instructional pattern used in physics-major
 - [Fci Gender Gap Narrowed Blended Sections](../claims/fci-gender-gap-narrowed-blended-sections.md) [+M]
 - [Positive Expertlike Class Shifts Both Genders](../claims/positive-expertlike-class-shifts-both-genders.md) [+M]
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): sequencing explicit conceptual direct teaching ahead of small-group quantitative problem solving so instruction precedes and supports the group application
+
 ## Related Designs
 - 
 

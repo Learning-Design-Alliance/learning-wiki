@@ -42,6 +42,9 @@ A 10-minute simulated hypovolemic shock scenario in a replicated single-patient 
 ### Claims
 - [Hfs Larger Selfconfidence Change Score Rct](../claims/hfs-larger-selfconfidence-change-score-rct.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the hypovolemic shock simulation as a 10-minute pre-brief, a 10-minute enacted high-fidelity scenario, and a 30-minute PEARLS debrief for senior nursing students
+
 ## Related Designs
 - 
 

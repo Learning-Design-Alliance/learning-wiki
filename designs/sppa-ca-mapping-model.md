@@ -42,6 +42,9 @@ The CA Mapping Model operationalises Biggs' Constructive Alignment inside SPPA: 
 
 - [Grounding LAI feedback in constructive alignment and the Hattie–Timperley feedback model structures personalised interventions](../claims/ca-and-feedback-model-structure-lai-interventions.md) [+W]
 
+## Patterns Used
+- [Constructive Alignment](../patterns/constructive-alignment.md): the design operationalises constructive alignment by having instructors map course learning outcomes to assessment tasks and teaching–learning activities, so that knowledge-gap identification, personalised revision plans, and course evaluation are all judged against the aligned outcome–activity–assessment structure
+
 ## Related Designs
 
 - Sppa Framework

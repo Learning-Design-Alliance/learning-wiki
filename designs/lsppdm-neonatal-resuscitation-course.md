@@ -41,6 +41,9 @@ A six-week educational intervention implementing the LSPPDM steps for neonatal r
 - [Lsppdm Higher Technical Skill Gain](../claims/lsppdm-higher-technical-skill-gain.md) [+M]
 - Lsppdm Higher Non Technical Skill Gain [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Structuring the six-week neonatal resuscitation course as the Learn–See–Practice–Prove–Do–Maintain sequence: lectures and a shared video for cognitive pre-learning and expert demonstration, simulator practice with on-the-spot error correction, checklist-based skill proving, observation of real resuscitations during clinical rotation (adapted Do due to ethical constraints), and additional self-directed practice sessions for maintenance
+
 ## Related Designs
 - 
 

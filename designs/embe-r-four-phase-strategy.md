@@ -44,6 +44,9 @@ The EMBE-R strategy is an inquiry-based chemistry learning strategy built from t
 - [Embe R Beats Verification Rr Misconception Elimination](../claims/embe-r-beats-verification-rr-misconception-elimination.md) [+M]
 - [Embe R Higher Cucet Chemical Equilibrium Understanding](../claims/embe-r-higher-cucet-chemical-equilibrium-understanding.md) [+M]
 
+## Patterns Used
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): running its sequence as a pretest-diagnosed cycle — a diagnostic probe of prerequisite misconceptions, then small-group guided-inquiry worksheets that confront those misconceptions through cognitive conflict, then a checking/consolidation evaluation — to eliminate rate-of-reaction misconceptions and build chemical equilibrium understanding
+
 ## Related Designs
 - 
 

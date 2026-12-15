@@ -42,6 +42,9 @@ A lesson-level instructional pattern that organizes a computational practice int
 - Openfoam Simulated Experiment Validates Hydrogen Diffusion [+M]
 - Error Function Spreadsheet Prediction Error [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Its three sessions run the pattern's arc—students first ground in diffusion theory via a lecture with a worked example, then generate predicted results (spreadsheet error-function solutions), then run the OpenFOAM simulation and validate it against those predictions, adapting the authentication phase from a physical experiment to code validation against the analytical benchmark
+
 ## Related Designs
 - 
 

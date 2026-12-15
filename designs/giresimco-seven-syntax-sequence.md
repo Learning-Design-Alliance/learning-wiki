@@ -43,6 +43,9 @@ The article's own enumerated lesson-level design: seven syntaxes in which studen
 - [Giresimco Significant Effect Science Process Skills](../claims/giresimco-significant-effect-science-process-skills.md) [+M]
 - [Giresimco Significant Effect Cognitive Learning Outcomes](../claims/giresimco-significant-effect-cognitive-learning-outcomes.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): the seven syntaxes run the inquiry arc: observing phenomena orients the inquiry, students formulate and refine critical questions, then plan and conduct a teacher-guided investigation and carry it through to sharing tentative conclusions and presenting and arguing results, with the teacher guiding rather than directing
+
 ## Related Designs
 - 
 

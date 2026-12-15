@@ -46,6 +46,9 @@ A multidisciplinary pedagogical model combining a simulation learning framework,
 - [Trainers Utilize Organizational Resources For Training Development](../claims/trainers-utilize-organizational-resources-for-training-development.md) [+M]
 - [Sociocultural Context Supports Ivr Safety Training Model](../claims/sociocultural-context-supports-ivr-safety-training-model.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the IVR safety training as a facilitated briefing (introduction + IVR briefing) before, an individually enacted IVR scenario during, and a reflective debriefing discussion after the immersive simulation
+
 ## Related Designs
 - 
 

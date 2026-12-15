@@ -41,6 +41,9 @@ The article adopts Arends' (2008) five-phase Problem Based Learning syntax: orie
 - [Pbl Improves Problem Solving Skills Geography Higher Ed](../claims/pbl-improves-problem-solving-skills-geography-higher-ed.md) [+M]
 - [Pbl Improves Scientific Writing Skills Geography Higher Ed](../claims/pbl-improves-scientific-writing-skills-geography-higher-ed.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running its course sequence through Arends' five-phase problem-centred PBL syntax (orientation, organizing, investigation, presenting, evaluating) to develop problem-solving and scientific writing skills
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ The course was organized as a three-stage 'vertical' progression woven with cros
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from building computational foundations on familiar problems, through guided practice on harder junior-senior physics problems, to independently producing results comparable to the research literature
+
 ## Related Designs
 - 
 

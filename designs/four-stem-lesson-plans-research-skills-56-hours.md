@@ -40,6 +40,9 @@ The article developed "Four lesson plans of STEM education and four skill practi
 ### Claims
 - [Stem Lesson Plans Efficiency 87 12 74 17](../claims/stem-lesson-plans-efficiency-87-12-74-17.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the 14-week research course from taught research foundations (design, instruments) through guided skill-practice exercises applying theory to action, up to producing classroom action research analysis and writing
+
 ## Related Designs
 - 
 

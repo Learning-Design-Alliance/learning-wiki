@@ -41,6 +41,9 @@ The program structures online simulation learning into four phases: pre-learning
 
 - [The developed web-based PFA program passed expert and user usability evaluations before trial deployment](../claims/web-pfa-program-usability-evaluation.md) [+W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring the web-based PFA lesson as a pre-briefing phase (scenario introduction, participation instructions, learning goals), then an immersive simulation phase (video clips and quiz games), then a closing debriefing phase (self-debriefing), adapted to a self-paced online setting
+
 ## Related Designs
 
 - [A 4-hour, three-session PFA training program adapted from WHO guidelines with lecture, simulation, and role-playing](who-pfa-4h-three-session-training.md)

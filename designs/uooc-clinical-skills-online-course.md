@@ -40,6 +40,9 @@ The online component of the blended intervention was the UOOC course "Clinical S
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): Assigning course content to modes by what each does best: theory, demonstrations and self-assessment online (25% of hours), with hands-on practical skills work kept offline because online teaching cannot substitute for it
+
 ## Related Designs
 - 
 

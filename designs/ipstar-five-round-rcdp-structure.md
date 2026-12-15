@@ -40,6 +40,9 @@ The IP-STAR scenario was segmented into five structured RCDP rounds, each with p
 ### Claims
 - [Ipstar Rcdp Teamstepps Model](ipstar-rcdp-teamstepps-model.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running resuscitation training as five escalating rounds where learners restart from Round 1 each iteration, hard stops interrupt errors for directive correction, and progression to the next round is gated on demonstrated proficiency
+
 ## Related Designs
 - 
 

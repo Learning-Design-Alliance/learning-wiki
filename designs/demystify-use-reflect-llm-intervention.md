@@ -45,6 +45,9 @@ The course design centers on a structured intervention that works by "demystifyi
 - [Assistant Role Dominates Llm Conceptualization](../claims/assistant-role-dominates-llm-conceptualization.md) [+M]
 - [Verification Nearly Universal Multiple Strategies](../claims/verification-nearly-universal-multiple-strategies.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): guided LLM use, where students learn prompting strategies and iteratively craft prompts, evaluate AI output reliability, and refine their prompts and products
+
 ## Related Designs
 - 
 

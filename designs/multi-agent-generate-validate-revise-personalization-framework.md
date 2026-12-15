@@ -40,6 +40,9 @@ The framework formalizes context personalization of math problems as an iterativ
 - [Single Refinement Iteration Reduces Personalization Failures](../claims/single-refinement-iteration-reduces-personalization-failures.md) [+M]
 - [Validator Reliability Highest Realism Lowest Authenticity](../claims/validator-reliability-highest-realism-lowest-authenticity.md) [~M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): Runs the generate–evaluate–refine loop as an iterative cycle in which an agent produces a candidate problem, validators judge it against explicit criteria (solvability, realism, readability, authenticity), and refinement agents revise it using that feedback before re-evaluating, up to a fixed iteration cap
+
 ## Related Designs
 
 - [Four specialized evaluation agents for LLM-generated problems](four-specialized-evaluation-agents-llm-problems.md)

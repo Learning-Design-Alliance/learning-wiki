@@ -43,6 +43,9 @@ A spectral educational escape room in physics covering mechanics, optics, electr
 - [Eerp Normalized Knowledge Increase Means](../claims/eerp-normalized-knowledge-increase-means.md) [+M]
 - [Eerp Vp Earned Per Player](../claims/eerp-vp-earned-per-player.md) [+M]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): running the physics review as a time-boxed, story-framed escape room in which vet students solve a sequential chain of mandatory and optional physics puzzles whose answers are checked and scored by victory points
+
 ## Related Designs
 - 
 

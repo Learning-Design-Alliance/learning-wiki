@@ -38,6 +38,9 @@ The article states that the experimental teaching approach "was, as a matter of 
 
 ### Claims
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): structuring the lesson as explicit expository teaching of the required facts, formulas and procedures followed by student problem-solving that applies that taught content
+
 ## Related Designs
 - 
 

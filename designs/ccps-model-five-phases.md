@@ -41,6 +41,9 @@ The CCPS model (Chevalier et al., 2020, 2021) is a framework for structuring the
 ### Claims
 - [Microintervention Posttest Differences Three Dimensions](../claims/microintervention-posttest-differences-three-dimensions.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its guided creative challenges as an iterative cycle in which pre-service teachers understand the problem, generate ideas, formalize and build a programming/robotics artifact, then evaluate, debug, and improve it
+
 ## Related Designs
 
 - [Design-based thinking operationalized through Capobianco et al.'s iterative phases](design-based-thinking-phases-element.md)

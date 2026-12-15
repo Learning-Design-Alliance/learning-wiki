@@ -42,6 +42,9 @@ The article adopts Jonassen's (1997) "Instructional Design Model for Well-Struct
 - [Ps Instruction Higher Cp Achievement](../claims/ps-instruction-higher-cp-achievement.md) [+M]
 - [Ps Instruction Improved Psi Perceptions](../claims/ps-instruction-improved-psi-perceptions.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): The seven-step sequence runs an explicit-teaching cycle in its setting: lectures review rules and concepts, present conceptual models and worked examples (explain and model), then practice problems with instructor support (guided practice), before lab hours hand over to students searching for their own solutions and reflecting on unaided work
+
 ## Related Designs
 
 - [Instructional root-cause analysis fishbone diagram for diagnosing the CP course](instructional-root-cause-analysis-fishbone.md)

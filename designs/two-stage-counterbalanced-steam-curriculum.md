@@ -41,6 +41,9 @@ A project-based curriculum pattern of two stages and four steps: a Lock Science 
 - [Course Sequence No Significant Difference Scientific Creativity](../claims/course-sequence-no-significant-difference-scientific-creativity.md) [+M]
 - [Steam Curriculum Improves Scientific Creativity Elementary](../claims/steam-curriculum-improves-scientific-creativity-elementary.md) [+M]
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): teaching science principles in a separate focused stage (Lock Science Courses) and then having students integrate the disciplines in one shared build project (the house-shaped money-saving tube), with the reverse stage order tested as a counterbalance
+
 ## Related Designs
 - 
 

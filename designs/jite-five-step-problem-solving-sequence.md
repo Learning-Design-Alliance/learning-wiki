@@ -40,6 +40,9 @@ Under JITE, students working on a complex problem such as nanotechnology follow 
 ### Claims
 - 
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): Structuring the JITE project as one complex multidisciplinary problem that students approach by identifying the intersecting disciplines, learning what each contributes, and synthesizing the perspectives into an acceptable whole
+
 ## Related Designs
 - 
 

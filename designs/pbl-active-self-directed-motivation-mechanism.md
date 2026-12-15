@@ -41,6 +41,9 @@ The review proposes that "The mechanisms through which PBL is assumed to enhance
 ### Claims
 - [Pbl Small Positive Effect Deep Approach](../claims/pbl-small-positive-effect-deep-approach.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): the design's sequence is a PBL environment in higher/professional education—professionally relevant problems, small-group discussion with a tutor, and self-study initiated by learning issues—run to foster deep learning via active, self-directed study
+
 ## Related Designs
 - 
 

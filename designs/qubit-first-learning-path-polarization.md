@@ -42,6 +42,9 @@ The curriculum introduces quantum mechanics in its axiomatic structure restricte
 - [School Bell Test Chsh Violation](../claims/school-bell-test-chsh-violation.md) [+M]
 - [Mathematics As Interpretive Language Quantum](../claims/mathematics-as-interpretive-language-quantum.md) [+M]
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): the curriculum opens with a CHSH card game whose rules reproduce quantum correlations, letting upper-secondary students experience Bell-inequality violation as a playable game before the two-state formalism and polarization implementation are mapped onto it
+
 ## Related Designs
 - 
 

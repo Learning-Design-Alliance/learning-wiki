@@ -44,6 +44,9 @@ A six-hour medicine education study module ('Flu'), part of the course 'Teaching
 ### Claims
 - [Scaffolding Improves Information Seeking In Collaborative Inquiry](../claims/scaffolding-improves-information-seeking-in-collaborative-inquiry.md) [+M]
 
+## Patterns Used
+- [WebQuest](../patterns/webquest.md): running the flu module as a structured inquiry in which student teachers are oriented with three teacher-provided websites on flu symptoms, home resources and self-care medicines, work through the scaffolded Scenario–Inquiry–Decision-making stages in the Google Sites presentation template, and produce an annotated presentation artifact
+
 ## Related Designs
 - 
 

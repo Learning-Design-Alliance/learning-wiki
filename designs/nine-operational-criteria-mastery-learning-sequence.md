@@ -39,6 +39,9 @@ For Study 1 the author defined a mastery learning sequence with nine operational
 ### Claims
 - 
 
+## Patterns Used
+- [Mastery Learning](../patterns/mastery-learning.md): runs its gate-correct-recheck cycle across the 10-day unit: daily criterion-referenced quizzes gate advancement through sequential topics, shortfalls trigger the specified remediation procedures, and alternate-form quizzes recheck mastery before learners proceed
+
 ## Related Designs
 - 
 

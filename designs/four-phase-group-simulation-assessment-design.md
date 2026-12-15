@@ -42,6 +42,9 @@ A summative, 100% weighted module assessment in which first-year student paramed
 - [Realism Enhanced Engagement Decision Confidence](../claims/realism-enhanced-engagement-decision-confidence.md) [+M]
 - [Debrief Reflection Benefited Professional Development](../claims/debrief-reflection-benefited-professional-development.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): the assessment's sequence runs the pattern's arc — pre-briefing with role allocation, team enactment of a realistic two-patient clinical emergency, and a structured debrief (TALK tool) with reflection-on-action — adapted to a summative team-based NTS assessment for first-year paramedic students
+
 ## Related Designs
 - 
 

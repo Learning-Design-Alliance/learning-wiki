@@ -42,6 +42,9 @@ The course is organized as a two-phase pattern: students first build foundationa
 - [Positive Evaluations Cure Plasma Course](../claims/positive-evaluations-cure-plasma-course.md) [+W]
 - [Eclass Increased Interest Physics Cure](../claims/eclass-increased-interest-physics-cure.md) [+W]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the semester so students first build foundational plasma-physics knowledge through lectures, homework, and a midterm, then apply it by executing an authentic unsolved research investigation in the laboratory
+
 ## Related Designs
 
 - [PHYS 2150 photovoltaics CURE: a three-phase, in-person experimental physics CURE partnered with a national laboratory](phys2150-photovoltaics-cure-element.md)

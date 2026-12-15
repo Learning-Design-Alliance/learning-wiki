@@ -42,6 +42,9 @@ The article presents a small-group interaction framework (Figure 1) in which PBL
 - [Pbl Significantly Improves Efl Reading Comprehension Taiwan University](../claims/pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) [+M]
 - [Pbl Fosters Active English Learning Attitudes](../claims/pbl-fosters-active-english-learning-attitudes.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running small groups through the problem-solving cycle (confronting, examining, re-examining, reviewing, presenting solutions) as the core of a university EFL reading unit, with heterogeneous grouping and teacher/peer scaffolding
+
 ## Related Designs
 - 
 

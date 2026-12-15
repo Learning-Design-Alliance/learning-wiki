@@ -43,6 +43,9 @@ The intervention comprised two complementary components: an outreach component a
 - [Service Learning Empathy Increase Dental Students](../claims/service-learning-empathy-increase-dental-students.md) [+M]
 - [Service Learning Perceived Costs Reduction](../claims/service-learning-perceived-costs-reduction.md) [+M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): structuring the 15-week program so dental students meet authentic community needs (oral health promotion at preschools and an elderly care center) through service paired with curricular integration and structured reflection to build social responsibility, empathy, and understanding of community health needs
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ Two disciplinary courses (Polymer Science and Dance Choreography) each taught as
 - [Literal Translation Versus Choreographic Exploration Disconnect](../claims/literal-translation-versus-choreographic-exploration-disconnect.md) [~M]
 - [Visuals Bridged Disciplinary Language Gap](../claims/visuals-bridged-disciplinary-language-gap.md) [+M]
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): each course teaches its own discipline separately (~80% of sessions, plus basic choreography exercises and science-concept introductions as foundations), then mixed science–dance groups combine both in an integrative build—choreography developed from scientific concepts and performed as the shared artifact that neither discipline could produce alone
+
 ## Related Designs
 - 
 

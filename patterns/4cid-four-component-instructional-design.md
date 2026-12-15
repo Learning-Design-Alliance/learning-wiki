@@ -165,6 +165,11 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 - Technical lessons that begin with a real task, activate prior knowledge, model performance, and then move into coached application.
 - Adult education modules that connect existing experience to a new strategy and then ask learners to apply it in work or life.
 - [Implementation recommendations for 4C/ID: authentic-problem research first, pre-built materials, explicit framing of task-based learning, and multi-role preparation for teachers and students](../strategies/4cid-implementation-recommendations-review.md)
+- [Circuitos Elétricos: a 4C/ID-based digital learning environment for 9th-grade electrical circuits](../designs/circuitos-eletricos-digital-learning-environment.md)
+- [Need-supportive 4C/ID learning environment with 12 integrated autonomy, competence and relatedness implementations](../designs/need-supportive-4cid-learning-environment.md)
+- [Five-month workplace-based PD program blueprint for teacher differentiation skills](../designs/pd-program-differentiation-blueprint.md)
+- [The module's instructional design integrated competency-based medical education, the 4CID model, and constructive alignment under Kern's six-step model](../designs/vc-module-cbme-4cid-constructive-alignment-design.md)
+- [Worksheet-driven problem sequence with just-in-time concepts and fading support](../designs/worksheet-just-in-time-concepts-fading-support.md)
 
 ## Key Sources
 - van Merrienboer, J. J. G. (1997). *Training complex cognitive skills*. Educational Technology Publications.

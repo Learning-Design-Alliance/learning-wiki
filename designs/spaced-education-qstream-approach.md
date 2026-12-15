@@ -39,6 +39,9 @@ The article defines spaced education as "an approach to distance learning in whi
 ### Claims
 - 
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing clinical-knowledge questions across an 8-week schedule, repeating each item over time until answered correctly twice
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ A 12-week undergraduate design thinking course in which generative AI tools were
 - [Genai Design Thinking Four Themes](../claims/genai-design-thinking-four-themes.md) [+M]
 - [Genai Sentiment 86 Positive 62 Negative Ethics](../claims/genai-sentiment-86-positive-62-negative-ethics.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the 12-week course's sequence runs Design Thinking's five stages as an iterative design cycle—open design challenge, investigation, ideation, building/prototyping, and testing with revision—with ChatGPT and DALL·E integrated into each phase
+
 ## Related Designs
 - 
 

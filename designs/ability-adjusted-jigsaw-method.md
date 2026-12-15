@@ -44,6 +44,9 @@ The ability-adjusted jigsaw method unites learning by design, learning together,
 - [Worksheet Improves Heterogeneous Group Dialogue](../claims/worksheet-improves-heterogeneous-group-dialogue.md) [+M]
 - [Prompts Active Effective Inquiry Ability Differences](../claims/prompts-active-effective-inquiry-ability-differences.md) [+M]
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): its core research-and-teach jigsaw cycle, adapted so children become expert on one topic in ability-matched expert groups and then teach and integrate that knowledge in heterogeneous design groups
+
 ## Related Designs
 - Be Cool Learning Environment
 

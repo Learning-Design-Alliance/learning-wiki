@@ -39,6 +39,9 @@ The FSTT® is a force-sensing table used with a human analogue mannikin to teach
 ### Claims
 - [Fstt Practice Time Confidence Not Competence](../claims/fstt-practice-time-confidence-not-competence.md) [~M]
 
+## Patterns Used
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): During SMT practice on the FSTT® mannikin, the table captures force–time data live and displays it as quantified measures (preload, peak force, time to peak force), giving students real-time visual feedback that links their thrust technique to its biomechanical formalism and lets them check performance against the trace
+
 ## Related Designs
 - 
 

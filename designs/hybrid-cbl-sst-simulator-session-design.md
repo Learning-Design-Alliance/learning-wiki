@@ -45,6 +45,9 @@ A six-week weekly two-hour session structure integrating Case-Based Learning, Sc
 - [Hybrid Cbl Sst Higher Segue Communication Than Lbl](../claims/hybrid-cbl-sst-higher-segue-communication-than-lbl.md) [+M]
 - [Hybrid Cbl Sst No Difference Theoretical Knowledge](../claims/hybrid-cbl-sst-no-difference-theoretical-knowledge.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each weekly session as a simulation arc — pre-class case review and theory review orient students, the role-played clinical encounter and simulator practice enact the case, and the feedback/evaluation plus summary phases debrief it
+
 ## Related Designs
 - 
 

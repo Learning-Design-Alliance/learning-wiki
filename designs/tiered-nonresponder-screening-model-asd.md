@@ -43,6 +43,9 @@ The authors propose, based on their findings, a possible new "tiered" model for 
 - First Step Teacher Symptom Improvements Asd Risk [+M]
 - [First Step Parent Reported Outcomes Asd Risk](../claims/first-step-parent-reported-outcomes-asd-risk.md) [+M]
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): delivering a broad-based tier-two intervention to all at-risk preschoolers and escalating non-responders through additional screening and augmented intervention, replacing diagnosis-first targeting with response-based tier movement
+
 ## Related Designs
 - 
 

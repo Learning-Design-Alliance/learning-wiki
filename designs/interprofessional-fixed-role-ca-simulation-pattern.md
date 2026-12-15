@@ -41,6 +41,9 @@ This session-level design organizes residents into stable interprofessional team
 ### Claims
 - [Simulation Debriefing Improves Nontechnical Skills Immediately](../claims/simulation-debriefing-improves-nontechnical-skills-immediately.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): organizing each team simulation session as a prebrief (residents assign leader and roles, simulator orientation), enactment of the high-complexity ventricular fibrillation scenario, and a structured instructor-led debrief to consolidate non-technical skills
+
 ## Related Designs
 - 
 

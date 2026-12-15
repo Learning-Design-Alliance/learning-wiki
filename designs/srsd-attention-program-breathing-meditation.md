@@ -43,6 +43,9 @@ A five-week classroom writing program combining the same SRSD planning-strategy 
 ### Claims
 - [Srsd Groups Improved Executive Functions Vs Waitlist](../claims/srsd-groups-improved-executive-functions-vs-waitlist.md) [+M]
 
+## Patterns Used
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): teaching Grade 3 students the 2P2EAcaba! argumentative-writing planning strategy through the staged SRSD sequence (background knowledge, goal discussion, modeling with the SETA self-instructions, memorization, scaffolded practice, independent use) in long lessons run by trained psychologists
+
 ## Related Designs
 - 
 

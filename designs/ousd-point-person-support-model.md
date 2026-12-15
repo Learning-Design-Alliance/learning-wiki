@@ -39,6 +39,9 @@ Oakland Unified School District's support model for open-access dual enrollment 
 ### Claims
 - [Readiness Illusion Disproportionate Failure High Achievement](../claims/readiness-illusion-disproportionate-failure-high-achievement.md) [~M]
 
+## Patterns Used
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): The Point Person role runs the pattern's proactive support cycle in this setting: a designated staff member is set up at the start of the semester, tracks progress signals in coordination with the high school and college instructors, and proactively reaches out to students before small difficulties become insurmountable — adapting the mentor policy from self-paced online courses to open-access dual enrollment classrooms
+
 ## Related Designs
 - 
 

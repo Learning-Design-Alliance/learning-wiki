@@ -42,6 +42,9 @@ The module structures a full space project development cycle into one term using
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the term as an authentic space-development project in which teams carry a driving challenge through to a tangible flight outcome, with milestone reviews serving as the feedback and evaluation points that gate and assess the work
+
 ## Related Designs
 - 
 

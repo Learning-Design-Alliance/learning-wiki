@@ -40,6 +40,9 @@ Quadrant 3 (Flexible-Individualistic) PjBL, exemplified by Course E, lets each s
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Course E's sequence runs this pattern's phases: each student frames and chooses an individual open-ended project with emerging technologies, sets goals/timetables/deliverables refined through weekly progress monitoring (advising), receives just-in-time support in the shared production space, and culminates in a separate final presentation
+
 ## Examples
 -
 

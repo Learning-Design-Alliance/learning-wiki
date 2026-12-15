@@ -41,6 +41,9 @@ The study's training procedure (Fig. 1) is an eight-step sequence conducted in p
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each in situ team-training session as a briefing/orientation phase, enactment of a scripted scenario with a standardized patient, and a facilitator-led debriefing after each scenario
+
 ## Related Designs
 - 
 

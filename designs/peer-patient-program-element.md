@@ -41,6 +41,9 @@ Peer Patient is a curriculum-embedded peer simulation program developed in 2016â
 - [Peer Patient Improves Portrayal Accuracy Subtotal](../claims/peer-patient-improves-portrayal-accuracy-subtotal.md) [+M]
 - [Peer Patient Improves Portrayal Quality Subtotal](../claims/peer-patient-improves-portrayal-quality-subtotal.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each classroom session is structured as a fixed three-phase arc in which triads prepare (orienting to the patient role and scenario), enact the simulation in their rotating peer-therapist/peer-observer/peer-patient roles, and close with a SHARP-informed structured debrief
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ This pattern delivers brief, focused educational content via one text message pe
 - [Sms Microlearning Increased Tobacco Confidence Pilot](../claims/sms-microlearning-increased-tobacco-confidence-pilot.md) [+W]
 - [Sms Microlearning Link Engagement 67 Percent](../claims/sms-microlearning-link-engagement-67-percent.md) [+W]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing brief teaching messages as one daily SMS over a fixed 13-day series rather than a single massed session
+
 ## Related Designs
 - 
 

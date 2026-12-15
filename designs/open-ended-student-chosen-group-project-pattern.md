@@ -43,6 +43,9 @@ In the second half of the course, students worked in groups of 2-4 on final proj
 ### Claims
 - [Pos Items 1 10 High Ownership Lasers Course](../claims/pos-items-1-10-high-ownership-lasers-course.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): running a seven-week block of open-ended group final projects that students choose from an instructor-curated menu, with no lab guides and self-managed coordination, culminating in oral presentations and a journal-style report
+
 ## Related Designs
 - 
 

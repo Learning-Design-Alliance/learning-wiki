@@ -41,6 +41,9 @@ The article uses Wildt's didactic triangle model as a framework for theoreticall
 ### Claims
 - 
 
+## Patterns Used
+- [Peer Teaching](../patterns/peer-teaching.md): structuring the PT-BET exam training so paired medical students alternate teacher and learner roles, with the 'teacher' examining and guiding the partner's answers and the 'learner' reflecting on and deepening their own knowledge
+
 ## Related Designs
 - 
 

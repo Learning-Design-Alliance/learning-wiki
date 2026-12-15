@@ -45,6 +45,9 @@ A redesigned laboratory curriculum in which students generate and analyze their 
 - [Spirometry Lab Improves Respiratory Disease Performance](../claims/spirometry-lab-improves-respiratory-disease-performance.md) [+M]
 - [Spirometry Lab No Significant Gain Volume Pressure](../claims/spirometry-lab-no-significant-gain-volume-pressure.md) [~M]
 
+## Patterns Used
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): students' own breathing is captured live by the data acquisition device and displayed as a real-time spirometry trace, so they link the respiratory phenomenon to its canonical graphical representation while measuring volumes and disease signatures
+
 ## Related Designs
 - 
 

@@ -244,6 +244,10 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Embed whole-class computerized SEL activities as a universal, cost-effective supplement to PSHE provision](../strategies/whole-class-computerized-sel-universal-provision.md)
 - [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](../strategies/whole-school-generalization-socio-emotional-program.md)
 - [Calmamente (Calmly – Learning to Learn Yourself)](../products/calmamente-calmly-learning-to-learn-yourself.md)
+- [CREST: a schoolwide Positive Action-based social and character development program grounded in Cognitive Behavioral Theory and integrated with Belize's HFLE curriculum](../designs/crest-positive-action-belize-program.md)
+- [Personal and social responsibility program: story-based teaching units, student mediation, teacher and family training](../designs/personal-social-responsibility-program-element.md)
+- [Reasoned action framework extended with habits and models for responsibility education](../designs/reasoned-action-extended-habits-models.md)
+- [Social-Emotional Skills Training Program for youth school physical education classes (48 fifteen-minute sessions, five training stages, eight targeted skills)](../designs/sel-skills-training-program-pe-element.md)
 
 ## Key Sources
 - Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D., & Schellinger, K. B. (2011). The impact of enhancing students' social and emotional learning: A meta-analysis of school-based universal interventions. *Child Development, 82*(1), 405–432. [doi:10.1111/j.1467-8624.2010.01564.x](https://doi.org/10.1111/j.1467-8624.2010.01564.x)

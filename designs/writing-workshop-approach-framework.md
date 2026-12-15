@@ -45,6 +45,9 @@ The writing workshop is defined in the article as "a process-based approach for 
 
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](../claims/student-centered-environments-lower-anxiety-increase-confidence.md) [+W]
 
+## Patterns Used
+- [Workshop Model](../patterns/workshop-model.md): structuring each writing session as a mini-lesson followed by sustained writing and rewriting time with the teacher guiding and conferring, then a sharing/celebration time such as an author's chair
+
 ## Related Designs
 
 - [Social-constructionist collaborative writing classroom](social-constructionist-collaborative-writing-classroom.md)

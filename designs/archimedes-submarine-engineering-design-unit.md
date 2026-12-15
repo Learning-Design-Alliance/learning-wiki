@@ -48,6 +48,9 @@ A project-based unit in which grade 8 students act as mechanical engineers answe
 - [Formative assessment probes indicate improved density understanding after the submarine project](../claims/density-understanding-gains-submarine-project.md) [+W]
 - [Students devise three forward-propulsion methods, and propeller propulsion usually fails under load](../claims/three-propulsion-methods-propeller-fails-loaded.md) [+W]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The unit launches students with an authentic public contract to build a stable submarine, then runs iterative design-build-test cycles against explicit criteria (stability under load, propulsion, load carrying) with blueprint approval and final scored trials, revising prototypes until they satisfy the challenge
+
 ## Related Designs
 - 
 

@@ -44,6 +44,9 @@ TIDE is a preliminary model combining open tinkering workshops with disciplinary
 ### Claims
 - [Tinkering Surfaces Questions Teachers Unprepared](../claims/tinkering-surfaces-questions-teachers-unprepared.md) [+M]
 
+## Patterns Used
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): running the sequence from open tinkering that elicits a cloud of learner questions, through teacher curation of significant questions aligned with development and goals, into disciplinary investigations that resolve those questions
+
 ## Related Designs
 - 
 

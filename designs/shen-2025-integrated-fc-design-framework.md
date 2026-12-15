@@ -44,6 +44,9 @@ The article proposes a conceptual framework of FC design with three main aspects
 ### Claims
 - 
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): running an SRL cycle of Proactive Planning, Performance Monitoring, and Learning Reflection in parallel with the flipped classroom's pre-class, in-class, and after-class stages to develop students' self-regulation skills
+
 ## Related Designs
 
 - [A design model for flipped learning in higher education that integrates online and face-to-face sessions](flipped-learning-design-model-higher-education.md)

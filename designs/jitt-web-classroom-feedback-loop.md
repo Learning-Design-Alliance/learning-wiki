@@ -46,6 +46,9 @@ JiTT is a teaching and learning approach that combines traditional in-class inst
 - [Students self-reported less cramming and more class preparation in the JiTT course than in their non-JiTT courses, except students receiving D or F grades](../claims/jitt-improves-study-habits-self-report.md) [+W]
 - [On Newton's Third Law questions specifically, Just-in-Time Teaching students gained 50.8%±4.1% while traditional lecture students gained only 6.6%±5.2%](../claims/jitt-newtons-third-law-question-gains.md) [+W]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running its whole course sequence as the JiTT feedback loop: weekly web-based Warm Up assignments whose responses faculty review before class and use to tailor the active-learning class session
+
 ## Related Designs
 
 - [Ten-phase JiTT lesson sequence for English reading and writing with vocational students](jitt-ten-phase-english-lesson-pattern.md)

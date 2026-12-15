@@ -131,6 +131,10 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 - [MetaForest identifies worked-out examples, intervention duration, intervention condition, learning outcome type, and immediate measurement as the most important moderators](../claims/metaforest-top-moderators-its-effects.md) [~M]
 - [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](../claims/its-on-demand-features-significant-effects.md) [+W]
 
+## Examples
+- [Four-step heuristic worked example model for mathematical modeling with dialogical fictitious-student examples](../designs/four-step-heuristic-worked-example-model-modeling.md)
+- [Before-the-problem complete worked examples for a game-based puzzle task](../designs/worked-examples-for-game-based-puzzle-problem-solving.md)
+
 ## Key Sources
 
 - van Gog, T., Kester, L., & Paas, F. (2011). Effects of worked examples, example-problem, and problem-example pairs on novices' learning. *Contemporary Educational Psychology, 36*(3), 212–218. [doi:10.1016/j.cedpsych.2010.10.004](https://doi.org/10.1016/j.cedpsych.2010.10.004)

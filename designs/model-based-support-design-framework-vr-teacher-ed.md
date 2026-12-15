@@ -40,6 +40,9 @@ The article proposes a design framework for model-based support in simulation-ba
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its model-based support as a three-phase arc around the VR simulation—pretraining preparation before immersion, in-simulation practice with virtual students, and post-simulation consolidation—mirroring the prebrief/enact/debrief sequence adapted to preservice teacher education
+
 ## Related Designs
 
 - [Dual Empowerment (DE) framework: staged instructional integration of VR-based cognitive precision and authentic physical practice](dual-empowerment-framework.md)

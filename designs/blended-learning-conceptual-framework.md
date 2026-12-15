@@ -44,6 +44,9 @@ The article frames blended learning as courses that "combine face-to face classr
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): as its course-level policy for splitting instruction between face-to-face and online modes by what each does best, restructuring and replacing traditional lecture-style contact hours with student-centred in-person interaction while moving the rest online
+
 ## Related Designs
 
 - [FLEX blended learning study format with halved classroom time and video-based online self-study](flex-blended-learning-format-zhaw.md)

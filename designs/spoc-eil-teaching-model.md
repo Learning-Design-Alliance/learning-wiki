@@ -48,6 +48,9 @@ The article proposes a blended teaching model combining a small private online c
 - [EIL students apply a wider range of bonding methods in practice than LBL students](../claims/eil-wider-range-bonding-methods.md) [+W]
 - [Students taught with SPOC+EIL score higher on the dental adhesion operation test than LBL students](../claims/spoc-eil-operation-test-higher.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning preclass knowledge delivery to the online SPOC and reserving in-person time for evaluative group discussion and interactive competition, with postclass interaction online
+
 ## Related Designs
 - 
 

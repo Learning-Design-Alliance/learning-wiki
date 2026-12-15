@@ -40,6 +40,9 @@ The article describes a one-year in-service blended professional development pro
 ### Claims
 - Blended Pd Creativity Effectiveness Correlation [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigns the knowledge-building work (mathematics content and pedagogy) to the online SPADA semester and reserves in-person time for interactive teaching practice in the residential semester
+
 ## Related Designs
 - 
 

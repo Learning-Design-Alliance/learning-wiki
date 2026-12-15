@@ -43,6 +43,9 @@ The article adopts a six-stage UX design process diagram (Fig. 1) for website pr
 - [GenAI tools proved most valuable in early UX ideation stages, while design and testing require a human touch](../claims/genai-most-valuable-early-ux-stages.md) [+W]
 - [AI tools compress idea-to-prototype time, freeing UX teams for human-led connection and alignment](../claims/ai-compression-frees-human-led-alignment.md) [+W]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring course projects as an iterative design cycle: campaign briefings pose the authentic challenge, students investigate via research/competitor review and user analysis, build prototypes (sketches/wireframes/mockups), and test with possible iteration on their website products
+
 ## Related Designs
 - 
 

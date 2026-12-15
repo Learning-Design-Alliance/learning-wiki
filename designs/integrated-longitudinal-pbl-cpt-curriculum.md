@@ -40,6 +40,9 @@ The article describes a curriculum redesign in which pharmacology is integrated 
 - [Pbl Programme Higher Prescribing Knowledge](../claims/pbl-programme-higher-prescribing-knowledge.md) [+M]
 - [Pbl Fewer Inappropriate Therapy Choices](../claims/pbl-fewer-inappropriate-therapy-choices.md) [+M]
 
+## Patterns Used
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): restructuring the curriculum so pharmacology is woven with pathophysiology, microbiology and neurosciences across years 2–3 and delivered through patient cases in working groups, replacing the discipline-based lecture programme
+
 ## Related Designs
 - 
 

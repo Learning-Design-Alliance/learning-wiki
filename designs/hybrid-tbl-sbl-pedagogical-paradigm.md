@@ -42,6 +42,9 @@ The article proposes an integrated pedagogy that sequences team-based learning's
 - [Tbl Sbl Clinic Knowledge Gain Whole Class](../claims/tbl-sbl-clinic-knowledge-gain-whole-class.md) [+M]
 - [Tbl Sbl Clinic Confidence Gain Overall](../claims/tbl-sbl-clinic-confidence-gain-overall.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its simulation component for infant dysphagia training as a pre-briefing, scenario enactment, and facilitator-led debriefing arc
+
 ## Related Designs
 - 
 

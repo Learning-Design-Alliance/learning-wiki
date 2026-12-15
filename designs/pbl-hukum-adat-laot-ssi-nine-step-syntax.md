@@ -41,6 +41,9 @@ A nine-step lesson syntax (Table 1) embeds Acehnese customary coastal law, Hukum
 - [Manova Pbl Local Wisdom Ssi Significant Multivariate Effect](../claims/manova-pbl-local-wisdom-ssi-significant-multivariate-effect.md) [+M]
 - [Pbl Local Wisdom Ssi Higher Posttest Means Both Outcomes](../claims/pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): the design's nine-step lesson syntax runs problem-based learning's phases—problem orientation, collaborative exploration and investigation, meaning-making, and presentation of findings—adapted to ecosystem topics with Hukum Adat Laȏt as local-wisdom context
+
 ## Related Designs
 - 
 

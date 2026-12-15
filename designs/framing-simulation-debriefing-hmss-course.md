@@ -40,6 +40,9 @@ The HMSS course followed "the recommended three-phase approach of framing, simul
 ### Claims
 - [Hmss Positive Csa Gains Skills Highest](../claims/hmss-positive-csa-gains-skills-highest.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the four-week online course as a framing phase (pre-recorded lectures and live practice), an unsupervised group simulation phase over six chronic-disease cases, and a debriefing phase with peers and teachers
+
 ## Related Designs
 - 
 

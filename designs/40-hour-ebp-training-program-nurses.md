@@ -39,6 +39,9 @@ A 40-hour evidence-based practice training program for clinical nurses delivered
 ### Claims
 - [40 Hour Ebp Training Improves All Five Hs Ebp Domains](../claims/40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structuring the 40-hour program around the five EBP steps, where nurses turn real clinical problems into PICO questions, search for evidence, appraise it, and apply it to practice with facilitator support
+
 ## Related Designs
 - 
 

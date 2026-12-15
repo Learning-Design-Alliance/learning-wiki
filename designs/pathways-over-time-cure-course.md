@@ -44,6 +44,9 @@ A 3-credit, multisection introductory laboratory course in which students study 
 - [Pathways Over Time Content Knowledge Gain](../claims/pathways-over-time-content-knowledge-gain.md) [+M]
 - [Pathways Over Time Research Skills Gains](../claims/pathways-over-time-research-skills-gains.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the course sequences students from a boot-camp skills foundation through scaffolded lab modules into running the authentic cross-species complementation experiments that produce real research data on the methionine pathway question
+
 ## Related Designs
 - 
 

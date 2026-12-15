@@ -44,6 +44,9 @@ The PHR program is the intervention evaluated in this study: "a blended teaching
 - [Gee Time Group Interaction Pc Geriatric Nursing](../claims/gee-time-group-interaction-pc-geriatric-nursing.md) [+M]
 - [Both intervention and control groups showed significant within-group professional competency gains from pre-test to follow-up, but the percentage increase was notably higher in the intervention group](../claims/within-group-pc-gains-both-groups-geriatric.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): The design's core structure is a course-level blend that assigns lectures, group work, case studies, simulation seminars and clinical practice to face-to-face time while moving reflective writing, discussion groups and the professional portfolio online under Picciano's blending-with-purpose model
+
 ## Related Designs
 
 - [Nurse educators should implement holistic reflective learning with a blended face-to-face and online modality during geriatric clinical education](implement-holistic-reflective-learning-geriatric-clinical-education.md)

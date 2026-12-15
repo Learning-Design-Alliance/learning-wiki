@@ -40,6 +40,9 @@ A replicable instructional design system with three sequenced stages and explici
 ### Claims
 - [Instructional Framing Shifts Path Distribution](../claims/instructional-framing-shifts-path-distribution.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): its three stages run the gated sequence in this setting: documented unaided reasoning before any AI contact, AI constrained to challenging the student's position rather than producing answers or drafts, and student evaluation integrating AI-augmented thinking into a final position
+
 ## Related Designs
 - 
 

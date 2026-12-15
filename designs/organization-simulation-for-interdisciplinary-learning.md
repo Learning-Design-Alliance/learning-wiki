@@ -73,6 +73,9 @@ Students form simulated consulting organizations (e.g., HR-service companies) th
 - The specific simulated industry/client can vary; what matters structurally is a real external evaluator, a competitive framing, and a single evolving shared artifact
 - Diary-based individual reflection can be swapped for other individual-accountability mechanisms if diaries are not culturally or logistically suitable
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the multi-week course as one authentic project: teams launch from a real client's request for tenders, iteratively build a shared offer as their tangible product, revise it through draft feedback, and present it to an external evaluator who selects the winning offer
+
 ## Related Designs
 
 - [Evolving-artifact course organization: each module's output becomes the next module's input](evolving-artifact-module-chain.md)

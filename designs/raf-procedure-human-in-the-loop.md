@@ -39,6 +39,9 @@ The RAF procedure is a flowchart (Figure 1) for AI-assisted report assessment. T
 ### Claims
 - 
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): running AI-assisted report assessment so the AI drafts only low- and intermediate-level feedback within predefined checkpoints and a rubric, the human assessor accepts, rejects, or modifies every AI output at each stage, and the assessor's final approval gates release of the student-facing report
+
 ## Related Designs
 
 - [Human-in-the-Loop AI-assisted evaluation framework for high-stakes writing assessment](hitl-ai-assisted-writing-assessment-framework.md)

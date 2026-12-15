@@ -42,6 +42,9 @@ The POEEd strategy is this study's extension of the Predict-Observe-Explain inqu
 - [Shom Prepost Gain Experimental Class](../claims/shom-prepost-gain-experimental-class.md) [+M]
 - [Chemical Literacy Prepost Gain Experimental Class](../claims/chemical-literacy-prepost-gain-experimental-class.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the design's core sequence runs the POE phases—students predict links between the chemistry concept and the SSI, observe/collect data through experiments, observation and literature study, then explain whether their predictions held, with the Extend step added on top
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ The article proposes that improving calibration with grades requires support on 
 - [Grade Estimates Improve Calibration Secondary](../claims/grade-estimates-improve-calibration-secondary.md) [+M]
 - [Reflection Support No Differential Calibration Gain](../claims/reflection-support-no-differential-calibration-gain.md) [~M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running the calibration sequence as a cycle in which students first commit to their own grade estimate, then compare it against the actual grade received, and finally critique the mismatch by reflecting on its causes to revise future estimates
+
 ## Related Designs
 - 
 

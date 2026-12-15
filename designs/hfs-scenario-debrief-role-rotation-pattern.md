@@ -41,6 +41,9 @@ This pattern organizes each simulation session around a case presentation, a 15â
 ### Claims
 - [Hfs Beats Cbd Simulation Checklist Large Effects](../claims/hfs-beats-cbd-simulation-checklist-large-effects.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): organizing each session as a case presentation/orientation, a real-time simulated pediatric emergency with rotating active-player roles, and a structured teacher-led debriefing of adequate and inadequate actions
+
 ## Related Designs
 - 
 

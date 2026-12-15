@@ -41,6 +41,9 @@ The article defines a structural analogy between QTris (basic version) and QM fo
 
 - [QTris game mechanics put key quantum concepts in clear light: probabilistic measurement, deterministic unitary transformation, and incompatibility](../claims/qtris-mechanics-convey-key-quantum-concepts.md) [+W]
 
+## Patterns Used
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): explicitly mapping QTris game elements onto qubit-QM concepts feature-by-feature at four levels (observables, states, unitary operations, measurement), translating game problems into Dirac notation, and stating where the correspondence breaks down
+
 ## Related Designs
 
 - [Entanglement extension of QTris via the Controlled-X card and triangular-tile Bell states](qtris-controlled-x-entanglement-extension.md)

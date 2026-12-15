@@ -42,6 +42,10 @@ A course-level instructional design combining project-based learning with the Th
 - [Pjbl Tps Higher Posttest Creative Thinking](../claims/pjbl-tps-higher-posttest-creative-thinking.md) [+M]
 - [Pjbl Tps Originality Largest Posttest Gap](../claims/pjbl-tps-originality-largest-posttest-gap.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): the course's five stages run PBL's phases—launching an authentic open-ended task (designing classroom games), sustained cooperative inquiry, building a tangible product, and evaluating/concluding it—in this setting
+- [Think-Pair-Share](../patterns/think-pair-share.md): the Project Pair Cooperation stage runs the think–pair–share policy on the open creative tasks, with deliberately balanced pairs and shared responses
+
 ## Related Designs
 - [Tps Effective Implementation Considerations](../strategies/tps-effective-implementation-considerations.md)
 

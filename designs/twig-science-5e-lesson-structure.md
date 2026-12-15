@@ -40,6 +40,9 @@ Twig Science organizes instruction around the 5E model, which the summary spells
 ### Claims
 - 
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the K–8 science curriculum's lesson sequences as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle with inquiry at the center
+
 ## Related Designs
 
 - [Twig Science Curriculum K 8](../products/twig-science.md)

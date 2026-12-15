@@ -205,6 +205,7 @@ This is the article's described classroom pattern for formative assessment in la
 ## Examples
 
 - [Self-assessment as a formative assessment practice that supports students to act as self-regulated agents](../strategies/self-assessment-supports-self-regulated-agents.md)
+- [Embedded formative assessment as classroom-embedded activities that make student thinking visible and inform subsequent instruction](../designs/embedded-formative-assessment-classroom-definition.md)
 
 ## Key Sources
 - Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120

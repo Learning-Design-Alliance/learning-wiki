@@ -42,6 +42,9 @@ The article defines the FC Model as "a new pedagogical model where the instructo
 
 ### Claims
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning content delivery to out-of-class online videos (Khan Academy) and reserving in-person time for interactive practice and feedback (Kahoot quizzes, group presentations)
+
 ## Related Designs
 - 
 

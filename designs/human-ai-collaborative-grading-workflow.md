@@ -40,6 +40,9 @@ A lesson/workflow-level design pattern for AI-assisted assessment in which the L
 ### Claims
 - 
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): gating the AI's role in grading: instructors co-design the metrics and set the AI's role first, the LLM produces only preliminary scores and evidence-backed comments within that constrained role, instructors critically evaluate each output against the criteria, and a human assigns the final grade
+
 ## Related Designs
 - 
 

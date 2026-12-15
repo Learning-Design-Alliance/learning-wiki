@@ -39,6 +39,9 @@ A clinical simulation activity for a 6-ECTS second-year Health Education course.
 ### Claims
 - [Ccs High Satisfaction Sds Domain Scores](../claims/ccs-high-satisfaction-sds-domain-scores.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each 45-minute community care session as a fixed prebrief–enact–debrief arc in the high-fidelity lab, with one student enacting the primary care nurse while all students join the reflective debrief
+
 ## Related Designs
 
 - [Three-component simulation design: prebriefing, immersive scenario, and structured debriefing aligned with Healthcare Simulation Standards of Best Practice](prebriefing-scenario-debriefing-simulation-design.md)

@@ -43,6 +43,9 @@ The curriculum is "built as a progressive sequence of computational Jupyter note
 
 - [High school participants' coding confidence rose with the curriculum, with 67% reporting intermediate-level confidence after Notebooks 2 and 3 versus 33% beginner-level confidence after Notebook 1](../claims/gw-explorer-coding-confidence-gains-high-school.md) [+W]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing the notebook series so students first build conceptual footing in gravitational-wave physics, then practice analysis in simplified simulated workflows, and finally run authentic GW data-analysis workflows by the end of the sequence
+
 ## Related Designs
 
 - [Gradual-difficulty Jupyter Notebook curriculum combining in-person introductory sessions with asynchronous application notebooks](gradual-difficulty-jn-lab-curriculum.md)

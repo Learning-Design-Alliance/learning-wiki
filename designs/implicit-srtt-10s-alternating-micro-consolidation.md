@@ -39,6 +39,9 @@ An implicit serial reaction time task (SRTT) in which "the task alternated every
 ### Claims
 - [Implicit Sequence Micro Offline Gains](../claims/implicit-sequence-micro-offline-gains.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing practice as 16 brief 10-s bouts separated by 10-s rest gaps, so micro-offline gains across the gaps can be measured
+
 ## Related Designs
 - 
 

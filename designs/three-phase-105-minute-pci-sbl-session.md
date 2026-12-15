@@ -39,6 +39,9 @@ The SBL session studied: a 105-minute format with introduction, simulation, and 
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the 105-minute PCI session as a fixed three-phase arc — introduction with case discussion prebriefing the trainees, 70 minutes of hands-on scenario enactment as first operator, and a closing structured debrief
+
 ## Related Designs
 - 
 

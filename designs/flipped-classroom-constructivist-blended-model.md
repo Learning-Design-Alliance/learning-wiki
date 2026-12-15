@@ -42,6 +42,9 @@ The article describes the flipped classroom as "a specific type of blended learn
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): the design runs its sessions as a blend, assigning lower-order foundational knowledge to pre-class online videos and reserving in-person time for higher-order problem-solving, discussion and clinical application
+
 ## Related Designs
 
 - [Flipped classroom as an inversion of knowledge delivery explained via zone of proximal development and cognitive-process staging](fc-inversion-zpd-account.md)

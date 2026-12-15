@@ -42,6 +42,9 @@ The framework maps the acoustics of a pipe open at both ends onto a particle in 
 - Confinement Removal Restores Continuity [+M]
 - [Confinement Quantization Conceptual Gain](../claims/confinement-quantization-conceptual-gain.md) [+M]
 
+## Patterns Used
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): using the familiar straw-pipe acoustics as the analog system, explicitly mapped feature-by-feature onto the infinite square well (mode shapes ↔ wavefunctions, shared zero-at-boundaries conditions, k-quantization ↔ energy quantization) as a conceptual bridge before formal treatment, with the analogy's limits stated (well only a first approximation of hydrogen)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ The article's Jigsaw implementation organises a 15-week laboratory course into f
 ### Claims
 - [Jigsaw Laboratory Higher Science Process Skills](../claims/jigsaw-laboratory-higher-science-process-skills.md) [+M]
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): running its expert-then-teach jigsaw cycle: each member becomes expert on one sub-topic (with its experiments) in a topic-based expert group and teaches it back to the heterogeneous home group so every member covers the whole shared theme
+
 ## Related Designs
 - Cooperative Learning
 

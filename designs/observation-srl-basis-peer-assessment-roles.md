@@ -40,6 +40,9 @@ The article adopts observational learning and self-regulated learning as the the
 
 ### Claims
 
+## Patterns Used
+- [Structured Peer Review](../patterns/structured-peer-review.md): structuring the role-based online peer assessment in the business plan writing course, where reviewers comment on drafts against explicit evaluation criteria and authors revise, with feedback kept formative
+
 ## Related Designs
 - 
 

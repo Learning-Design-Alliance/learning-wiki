@@ -43,6 +43,9 @@ The P-I-T-D-S model is a five-step extended flipped classroom framework for dent
 - [Pitds Flipped Higher Scores Than Lecture](../claims/pitds-flipped-higher-scores-than-lecture.md) [+M]
 - [Pitds Flipped Higher Satisfaction](../claims/pitds-flipped-higher-satisfaction.md) [+M]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): its I and T steps run the loop: students complete pre-class self-learning tasks and tests, and the instructor uses the test results to target in-class teaching at the difficulties they reveal
+
 ## Related Designs
 
 - [O-PIRTATD/S: an extended flipped-classroom model adding transfer and discussion stages](o-pirtatd-s-extended-flipped-classroom-model.md)

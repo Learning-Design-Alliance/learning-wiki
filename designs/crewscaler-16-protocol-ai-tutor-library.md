@@ -41,6 +41,9 @@ The framework specifies the AI tutor's pedagogy in advance as a library of 16 na
 
 - [Prompt specificity changes AI tutor pedagogy: a no-direct-answer guardrail alone produces uniform questioning, while a detailed guided protocol produces varied, impasse-sensitive responses](../claims/prompt-specificity-shapes-tutor-pedagogy.md) [+W]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): specifying the AI tutor's pedagogy in advance as a protocol library with a selection layer that governs how much the tutor gives away and keeps the learner doing the reasoning
+
 ## Related Designs
 
 - [Retrieval-augmented Conversational AI Tutor with modular GROW-aligned coaching routines](rag-conversational-ai-tutor-modular-coaching-routines.md)

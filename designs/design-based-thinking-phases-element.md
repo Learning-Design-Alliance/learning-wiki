@@ -39,6 +39,9 @@ The article interprets design-based thinking as an "iterative, problem-solving p
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The design's sequence runs the iterative design cycle's phases — problem scoping with criteria and constraints, solution formulation, building and testing (conceptual) prototypes, communication with feedback, and optimization — adapted to undergraduate engineering physics where resource constraints replace physical artifacts with conceptual models
+
 ## Related Designs
 
 - [Creative Computational Problem Solving (CCPS) model: five interactive phases structuring computational thinking development through creative problem solving with programming and robotics](ccps-model-five-phases.md)

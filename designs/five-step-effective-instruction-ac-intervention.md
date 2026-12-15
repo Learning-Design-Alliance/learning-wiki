@@ -39,6 +39,9 @@ The control intervention was a 12-lesson (6 multiplication, 6 division) program 
 ### Claims
 - [Effective Instruction Improves Ac Fluency Ld Mid](../claims/effective-instruction-improves-ac-fluency-ld-mid.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): running its five-step explicit-teaching sequence — reviewing prerequisite arithmetic combinations, direct teaching across the three knowledge-representation modes, guided practice with reinforcement, and independent practice handed over against a fluency success criterion — to build fluent, accurate recall of multiplication and division combinations in small groups of primary students with LD/MID
+
 ## Related Designs
 - 
 

@@ -43,6 +43,10 @@ The article defines a repeatable lesson-level sequence for guest lecturing in on
 
 ### Claims
 
+## Patterns Used
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): student groups study the course content and generate the questions that the guest expert then answers in a pure question-and-answer interview, so the speaker session runs as an investigation resolving learner-posed questions
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): the recorded guest interview serves as shared video input: question preparation sets a purpose before viewing, all students watch the recording, and they consolidate it afterward through forum reflection and a term paper on the video series
+
 ## Related Designs
 - 
 

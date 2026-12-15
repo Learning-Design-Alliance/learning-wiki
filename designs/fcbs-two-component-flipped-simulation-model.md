@@ -42,6 +42,9 @@ FCBS is described as "a specific type of flipped learning that emphasizes clinic
 - [Fcbs Cpr Higher Skill Scores](../claims/fcbs-cpr-higher-skill-scores.md) [+M]
 - [Fcbs Vs Sbe Ancova Knowledge Advantage](../claims/fcbs-vs-sbe-ancova-knowledge-advantage.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Its simulation component runs the three-phase arc: preparatory activities before simulation (per INACSL) orient learners, learners enact CPR practice on simulators, and a debriefing phase lets them react and reflect on their performance
+
 ## Related Designs
 - 
 

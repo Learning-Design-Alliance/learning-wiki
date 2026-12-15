@@ -43,6 +43,9 @@ A training course for medical and nursing staff at a tertiary pediatric center b
 - [High Ratings Blended Approach Components](../claims/high-ratings-blended-approach-components.md) [+M]
 - [Blended Emergency Training Self Assessed Gains T3](../claims/blended-emergency-training-self-assessed-gains-t3.md) [+M]
 
+## Patterns Used
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing pediatric emergency management and interprofessional teamwork by having physicians and nurses work through profession-specific virtual patient encounters with feedback as preparation, then enact team scenarios on manikin-simulated patients with debriefing from physician–nurse tutor tandems
+
 ## Related Designs
 
 - [Online-only eight-week competency-based medical course with virtual patient encounters (Microsoft Teams, BYOD)](online-only-competency-course-teams-virtual-patients.md)

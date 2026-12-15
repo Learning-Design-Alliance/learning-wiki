@@ -40,6 +40,9 @@ A reusable program-level design in which the clinical year is broken into 2-week
 ### Claims
 - 
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the six Danielson Clusters across the residency year as 2-week focal periods, with residents cycling through all six once in fall and again in spring so cluster learning is spaced rather than covered once
+
 ## Related Designs
 
 - [Residency clinical faculty site coordinator role](residency-site-coordinator-role.md)

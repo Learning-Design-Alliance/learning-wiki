@@ -41,6 +41,9 @@ The article's example drama lesson is organized into named phases: "Preparation"
 ### Claims
 - [Creative drama instruction gave the highest pre-test-adjusted post-test achievement of three groups in the IT unit \"Tomorrow's Technology\" among sixth graders, ahead of computer-based instruction and standard curriculum, in a significant ANCOVA group effect with no pairwise tests reported](../claims/creative-drama-higher-it-achievement-than-computer-based.md) [+M]
 
+## Patterns Used
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): running its sixth-grade IT lesson as a warm-up, group improvisation, and relaxation drama cycle to teach communication tools
+
 ## Related Designs
 - 
 

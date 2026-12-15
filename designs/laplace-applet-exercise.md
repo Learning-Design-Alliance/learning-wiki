@@ -41,6 +41,9 @@ The Laplace applet is a homework exercise built on the fact that a solution of L
 ### Claims
 - 
 
+## Patterns Used
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): students run the supplied working Laplace applet (use), alter one line of Laplace.java to implement the neighbor-averaging relaxation update (modify), and write their own Energy() function from scratch (create)
+
 ## Related Designs
 - Physicsapplet Java Class Library
 

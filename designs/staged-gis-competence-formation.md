@@ -40,6 +40,9 @@ The article proposes a two-stage model for forming GIS competence. The first sta
 ### Claims
 - 
 
+## Patterns Used
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): staging GIS competence so learners first use the complete electronic atlas with basic techniques (grades 6-7), then adapt it through layer overlays and data analysis, and finally create their own thematic maps (grades 8-9)
+
 ## Related Designs
 
 - [Geoinformation (GIS) competence as a learnable learner characteristic](geoinformation-competence-definition.md)

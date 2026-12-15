@@ -41,6 +41,9 @@ A set of guidance materials developed on the 5E model (Engage, Explore, Explain,
 ### Claims
 - [5E Guidance Materials Improve Earth Crust Conceptual Understanding](../claims/5e-guidance-materials-improve-earth-crust-conceptual-understanding.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): structures the whole 8-hour Earth's-crust unit as the five 5E phases — Engage with a 'Mines' case study, Explore with a make-a-fossil worksheet, Explain with a 'Fossils' conceptual change text, Elaborate with a Pamukkale case study, and Evaluate with a concept map
+
 ## Related Designs
 
 - [5E-based inquiry curriculum design with embedded formative assessment](stemscopes-5e-inquiry-design.md)

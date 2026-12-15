@@ -44,6 +44,9 @@ The Prompt–Reflect–Refine cycle is the study's structured pedagogical routin
 - [Gpt Cognitive Partner Typology Four Roles](../claims/gpt-cognitive-partner-typology-four-roles.md) [+M]
 - [Gpt Metacognitive Regulation Growth](../claims/gpt-metacognitive-regulation-growth.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): running its weekly AI-mediated tasks as a cycle in which pre-service teachers craft a prompt, evaluate the AI response against explicit pedagogical criteria (TPACK/AITSL), and refine their prompt or artefact with documented reasoning
+
 ## Related Designs
 
 - [The P-A.I.R. framework: a four-step structured AI-use cycle of identify, explain, replicate, and reflect](pair-framework-identify-explain-replicate-reflect.md)

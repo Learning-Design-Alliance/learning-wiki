@@ -42,6 +42,9 @@ The pattern divides students' work into two phases with seven tasks: topic and d
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): each student frames an open-ended project around a personally chosen topic and dataset, proposes and refines a design through Five Design-Sheets sketches with tutor support, and the work culminates in a public exhibition
+
 ## Related Designs
 - 
 

@@ -39,6 +39,9 @@ The article frames its virtual consultation module with a design framework combi
 ### Claims
 - 
 
+## Patterns Used
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): The design explicitly structures the virtual consultation module with the 4C/ID model's four components—structured learning tasks, supportive information, procedural information, and part-task practice—within its simulation-based education framework
+
 ## Related Designs
 - 
 

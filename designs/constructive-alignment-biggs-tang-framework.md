@@ -41,6 +41,9 @@ The study is underpinned by the theory of constructive alignment coined by Biggs
 ### Claims
 - [Six Learning Outcomes Mathematics Methodology Ca](../claims/six-learning-outcomes-mathematics-methodology-ca.md) [+M]
 
+## Patterns Used
+- [Constructive Alignment](../patterns/constructive-alignment.md): the design's module sequence runs the alignment pattern's core move—establishing learning outcomes, designing teaching-and-learning activities, and setting assessment tasks that mirror those outcomes at the same level—for mathematics pre-service teacher education
+
 ## Related Designs
 
 - [Extension of Biggs' constructive alignment for embedding GenAI in existing curricula](constructive-alignment-genai-embedding-extension.md)

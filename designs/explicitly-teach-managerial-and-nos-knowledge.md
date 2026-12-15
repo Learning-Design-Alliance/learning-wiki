@@ -40,6 +40,9 @@ For instructors who want to foster project ownership, the article argues that te
 - [Knowledge Types Map To Project Phases](../claims/knowledge-types-map-to-project-phases.md) [+M]
 - [Choice Phase Domain Managerial Knowledge](../claims/choice-phase-domain-managerial-knowledge.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): providing the multi-week, student-driven experimental project structure — with its choice, execution, and deliverables phases — across which the design explicitly teaches and values managerial and nature-of-science knowledge to foster ownership
+
 ## Related Designs
 - 
 

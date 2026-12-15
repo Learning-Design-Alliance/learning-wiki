@@ -40,6 +40,9 @@ The article proposes that embodied designs stage a coordination between an egoce
 - [Returning To Bnl Perspectival Mutuality](../claims/returning-to-bnl-perspectival-mutuality.md) [+M]
 - Bnl Success Snl Coordination Breakdown [+M]
 
+## Patterns Used
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): grounding integer addition and subtraction by cycling middle-schoolers between their embedded egocentric viewpoint (walking the body-scale number line) and an external viewpoint of the same system (puppeteering a figurine on the desk-scale number line), then explicitly reconciling the two frames through perspectival mutuality and synergy
+
 ## Related Designs
 
 - [Walking number line design: body-scale number line plus desk-scale number line with figurine, using a four-step orientation-and-movement procedure](walking-number-line-bnl-snl-design.md)

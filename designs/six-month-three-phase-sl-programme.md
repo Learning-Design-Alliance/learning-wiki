@@ -42,6 +42,9 @@ A service learning elective in a Hong Kong university's General Education progra
 - [Sl Improves Trait Ei Wleis Dimensions](../claims/sl-improves-trait-ei-wleis-dimensions.md) [+M]
 - [Sl Improves Adversity Quotient Co2Re](../claims/sl-improves-adversity-quotient-co2re.md) [+M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): running its phases as a six-month elective in which student groups prepare through pre-employment workshops, carry out 80+ hours of real service to vulnerable community groups under teacher supervision, and close with reflection via oral presentation and reflective essay
+
 ## Related Designs
 - 
 

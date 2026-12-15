@@ -42,6 +42,9 @@ Tiered assessment is a differentiated assessment strategy in which all students 
 ### Claims
 - 
 
+## Patterns Used
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): structuring the electromagnetics assessment as student-chosen tiers running from a foundational pass-level tier to optional higher-order tasks (challenge by choice), with an aggregation method tracking achievement across tiers and communicating progress
+
 ## Related Designs
 - Differentiated Assessment Frameworks
 

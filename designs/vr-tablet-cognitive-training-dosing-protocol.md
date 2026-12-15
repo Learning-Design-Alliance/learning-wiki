@@ -41,6 +41,9 @@ A dosing and assessment structure for supplementing sport training with cognitiv
 ### Claims
 - [Vr Cognitive Training Greater Utr Improvement Ancova](../claims/vr-cognitive-training-greater-utr-improvement-ancova.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the 24 VR-and-tablet cognitive training sessions across 10 weeks as a fixed ~14-hour total dose, with the pre/post assessment gap of ~4 months serving as the assessment horizon
+
 ## Related Designs
 - Mastermind Cognitive Training Program
 

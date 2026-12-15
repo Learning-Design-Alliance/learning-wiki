@@ -43,6 +43,9 @@ The intervention ran for three weeks and "included lectures, small group project
 - [Pbedm Significant Effect Mathematical Knowledge](../claims/pbedm-significant-effect-mathematical-knowledge.md) [+M]
 - [Pbedm Didactic Knowledge Highest Gain](../claims/pbedm-didactic-knowledge-highest-gain.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running its three-week sequence as small teams launched into a collaborative project that produces tangible ethnomathematical tasks, refined through peer review and shared in class discussions
+
 ## Related Designs
 - [Ethno Didactics Of Mathematics Approach](ethno-didactics-of-mathematics-approach.md)
 

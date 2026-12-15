@@ -39,6 +39,9 @@ A lesson-level instructional pattern from the active math intervention: each 45-
 ### Claims
 - [Bodily Experience Math Comprehension Rationale](../claims/bodily-experience-math-comprehension-rationale.md) [+W]
 
+## Patterns Used
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): structuring each 45-minute math lesson as short seated segments alternating with whole-class movement bouts so at least 15 minutes of activity are spread across the lesson and no sedentary stretch exceeds 20 minutes
+
 ## Related Designs
 - 
 

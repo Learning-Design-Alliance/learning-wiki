@@ -38,6 +38,9 @@ This instructional pattern pairs memorable experiences (such as trips to local l
 
 ### Claims
 
+## Patterns Used
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): running the SRSD staged sequence—genre discussion, pre-assessment, IPEELL mnemonic memorization, graphic-organiser planning, self-talk, and self-scoring/graphing—to teach persuasive and informative genre writing, with memorable experiences supplying the content to write about
+
 ## Related Designs
 - 
 

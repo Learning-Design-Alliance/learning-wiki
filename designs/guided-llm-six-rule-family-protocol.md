@@ -39,6 +39,9 @@ The guided-use protocol is a student-facing training and rule set delivered befo
 ### Claims
 - [Guided Llm Training Raises Rule Following Compliance](../claims/guided-llm-training-raises-rule-following-compliance.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): operationalizing a policy for LLM-as-tutor use in which the model is framed as a fallible tutor that gives process guidance and stepwise hints rather than answers, keeps the learner doing the reasoning through concept tutoring and active practice, and pairs assisted help with verification and calibrated trust of outputs
+
 ## Related Designs
 - 
 

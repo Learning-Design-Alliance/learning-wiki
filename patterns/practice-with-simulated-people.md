@@ -373,6 +373,8 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Assess social sensibility and multitasking in residency applicants using OSCEs, situational judgment tests and simulated multitasking scenarios](../strategies/og-residency-selection-assessment-strategies.md)
 - [Standardized 360° feedback sequence: self-reflection, peer feedback, SP feedback, then trainer synopsis](../strategies/standardized-360-feedback-sequence-strategy.md)
 - [Attach skills-training models to a simulated patient so students attend to the person and practice communication during the procedure](../strategies/attach-model-to-simulated-patient-for-communication.md)
+- [Blended interprofessional pediatric emergency training combining in-house guidelines, profession-specific virtual patients, and simulation-based team training](../designs/blended-interprofessional-pediatric-emergency-training.md)
+- [The eight-day ACP facilitator qualification standard of ACP Germany and ACP Swiss with SP-supported training](../designs/eight-day-acp-facilitator-qualification-standard.md)
 
 ## Related Patterns
 - [Case-Based Learning](case-based-learning.md)

@@ -40,6 +40,9 @@ MAI is the article's framework combining the authenticity and story character of
 - [Pupils Perceive Nsp Authentic](../claims/pupils-perceive-nsp-authentic.md) [+M]
 - [Nsp Raise Motivation Over Conventional Tasks](../claims/nsp-raise-motivation-over-conventional-tasks.md) [+M]
 
+## Patterns Used
+- [Anchored Instruction](../patterns/anchored-instruction.md): MAI's whole sequence runs the anchored-instruction phases: it builds physics lessons around an authentic narrative anchor (newspaper story problems), embeds the target concepts (kinematics, electrical energy) in the anchor's problem, connects the anchor explicitly to the concepts, and judges the unit on transfer to real-life contexts, while adapting the pattern's media and complexity requirements to its setting
+
 ## Related Designs
 - Anchored Instruction
 

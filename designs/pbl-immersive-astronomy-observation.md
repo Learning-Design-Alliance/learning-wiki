@@ -46,6 +46,9 @@ A student-centred project-based learning approach in which students prepare nigh
 - [Students Independent Evscope Operation](../claims/students-independent-evscope-operation.md) [+M]
 - [Students Public Outreach Session](../claims/students-public-outreach-session.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): The design runs a small stable group of three students through open-ended observational astronomy work with supervisor support progressively fading until they independently operate the telescope and deliver a public outreach session
+
 ## Related Designs
 - 
 

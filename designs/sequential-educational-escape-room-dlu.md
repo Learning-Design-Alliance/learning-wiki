@@ -41,6 +41,9 @@ The unit adopts the escape room model, relying on the EscapED theoretical framew
 
 - [Linear path design in EERs tends to foster collaboration, while open-path structures enable positive social interdependence](../claims/eer-path-design-collaboration.md) [+W]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): running the unit as a narrative-framed sequential escape room where solving each math enigma yields a code or piece that unlocks the next stage up to the final Domus room
+
 ## Related Designs
 
 - [D-UDA: a digital didactic learning unit combining an escape room with multisensory games for fifth-grade mathematics](duda-digital-didactic-learning-unit.md)

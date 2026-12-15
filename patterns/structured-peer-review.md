@@ -202,6 +202,10 @@ This pattern is scoped to peers commenting on an individual's draft that the aut
 - Writing classes using peer comments to guide draft revision.
 - [Calibrated Peer Review](../strategies/calibrated_peer_review.md) — learners rate calibration samples of known quality before reviewing peers' work and receiving reviews of their own.
 - [Peer assessment of student research presentations to teach assessment criteria](../strategies/peer-assessment-research-presentations.md)
+- [Argumentative Essay Writing online module with FeedbackFruits peer feedback](../designs/aew-module-feedbackfruits-peer-feedback.md)
+- [Blended process-writing cycle on a social learning platform: brainstorm, draft, peer-revise, submit, revise](../designs/edmodo-process-writing-cycle.md)
+- [Five-phase online peer feedback essay design on a university integrated online learning system](../designs/five-phase-online-peer-feedback-essay-design.md)
+- [Observational learning and self-regulated learning as the theoretical basis for role-based online peer assessment](../designs/observation-srl-basis-peer-assessment-roles.md)
 
 ## Key Sources
 - Topping, K. J. (1998). Peer assessment between students in colleges and universities. *Review of Educational Research, 68*(3), 249-276. [https://doi.org/10.3102/00346543068003249](https://doi.org/10.3102/00346543068003249)

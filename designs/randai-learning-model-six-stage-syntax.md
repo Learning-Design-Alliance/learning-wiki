@@ -39,6 +39,9 @@ RANDAI is a learning model produced by integrating Minangkabau Randai cultural v
 ### Claims
 - [Randai Ancova Effect Critical Thinking](../claims/randai-ancova-effect-critical-thinking.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): its six-stage sequence runs PBL's problem-centred phases—analyzing a problem wrapped in kaba stories, then narrating, doing, and assessing the solution—adapted to pre-service biology teacher education
+
 ## Related Designs
 - 
 

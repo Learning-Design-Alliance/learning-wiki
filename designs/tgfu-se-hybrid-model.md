@@ -49,6 +49,9 @@ The article presents the hybrid TGfU-SE model as a game-centered curricular mode
 - [Tgfu Se Game Performance Decision Making Only](../claims/tgfu-se-game-performance-decision-making-only.md) [~M]
 - [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](../claims/tgfu-se-nonlinear-functional-games-beat-control-under18.md) [+W]
 
+## Patterns Used
+- [Season Format with Persisting Teams and Culminating Event](../patterns/season-format-with-persisting-teams-and-culminating-event.md): structuring the PE unit as an SE season — fixed heterogeneous teams with duty roles, training on skills and tactics, scheduled formal competition with record keeping, and a culminating event — to provide the authentic game situations in which students apply TGfU tactics and motor skills
+
 ## Related Designs
 - [Tgfu Se Model Fidelity Checks](../claims/tgfu-se-model-fidelity-checks.md)
 

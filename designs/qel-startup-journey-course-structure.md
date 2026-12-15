@@ -42,6 +42,9 @@ The QEL is a one-semester, project-based course whose structure "follows a struc
 ### Claims
 - [Qel Post Course Student Outcomes](../claims/qel-post-course-student-outcomes.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): The design runs the pattern's phases in its setting: it launches teams with an authentic, industry-sourced project topic, sustains inquiry through an ideation phase with progress-report milestones, develops tangible deliverables (technical report, business white paper), and presents the product publicly at a Demo Day pitch
+
 ## Related Designs
 - 
 

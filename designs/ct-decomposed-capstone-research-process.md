@@ -43,6 +43,9 @@ The article presents a structured systematic process that decomposes the undergr
 - [Ct Capstone Procedure Reduced Staff Workload](../claims/ct-capstone-procedure-reduced-staff-workload.md) [+M]
 - [Student Feedback Choice Learning Structure](../claims/student-feedback-choice-learning-structure.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing capstone students through structured, scaffolded research-shaped procedures (choice menus, logic circuits, fill-in-the-blank topic statements, question decomposition) that bridge them from guided steps to independently conducting and reporting an authentic research project
+
 ## Related Designs
 - 
 

@@ -45,6 +45,9 @@ A one-day, simulation-enhanced interprofessional training module for mixed teams
 ### Claims
 - [Interprofessional Simulation C2C Majority Commit](../claims/interprofessional-simulation-c2c-majority-commit.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each simulated emergency case as a prebrief on roles, self-concepts and communication barriers, real-time enactment of the prehospital–handover–ED scenario, and a structured GAS-model debrief
+
 ## Related Designs
 - 
 

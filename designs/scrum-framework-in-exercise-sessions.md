@@ -43,6 +43,9 @@ The article implements SCRUM elements into the exercise pillar of Mathematics 1:
 - [Scrum Pilot Group Higher Success Rate Mathematics 1](../claims/scrum-pilot-group-higher-success-rate-mathematics-1.md) [+W]
 - [Scrum Pilot Students Satisfied With Course Form And Evaluation](../claims/scrum-pilot-students-satisfied-with-course-form-and-evaluation.md) [+W]
 
+## Patterns Used
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): structuring each course module's exercises as a time-bounded team sprint that runs planning, intensive collaborative work, review and retrospective phases
+
 ## Related Designs
 - 
 

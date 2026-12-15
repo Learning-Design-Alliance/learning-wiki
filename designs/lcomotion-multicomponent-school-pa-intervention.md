@@ -41,6 +41,9 @@ The LCoMotion intervention targeted physical activity across the whole school da
 - [School Pa Intervention Null Flanker Primary Outcomes](../claims/school-pa-intervention-null-flanker-primary-outcomes.md) [-M]
 - School Pa Intervention Null Activity Levels [-M]
 
+## Patterns Used
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): Teachers were trained to incorporate physical activity into academic lessons using whole-body movement games, running lessons as alternating seated teaching and whole-class movement bouts
+
 ## Related Designs
 - 
 

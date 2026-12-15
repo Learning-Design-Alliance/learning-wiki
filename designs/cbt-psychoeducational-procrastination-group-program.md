@@ -41,6 +41,9 @@ A researcher-developed group program of eight 90-minute sessions guided by Beck'
 - [Cbt Group Program Reduced Academic Procrastination Posttest](../claims/cbt-group-program-reduced-academic-procrastination-posttest.md) [+M]
 - [Cbt Procrastination Effect Persisted Follow Up](../claims/cbt-procrastination-effect-persisted-follow-up.md) [+M]
 
+## Patterns Used
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): Running a sequenced belief-change intervention for academic procrastination: sessions reinterpret learners' automatic thoughts, intermediate beliefs, and core beliefs about academic tasks (reframe), have group members articulate and elaborate more adaptive beliefs through Socratic dialogue, activities, and metaphors (self-persuade), assign homework to act on the new beliefs, and open each following session by reviewing progress (follow-up cues), adapted from a brief stealthy classroom message into an explicit eight-session therapeutic group format
+
 ## Related Designs
 - 
 

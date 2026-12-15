@@ -48,6 +48,9 @@ A literacy-instruction pattern in which students research a concept in voluntary
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running conceptual change as repeatable cycles where each student first commits to their own written interpretation, juxtaposes it with peers' texts and prior knowledge, questions each other's conceptions, and revises after peer and teacher feedback
+
 ## Examples
 
 - [Use Student-Written Texts in Literacy Instruction](../strategies/use-student-written-texts-in-literacy-instruction.md)

@@ -40,6 +40,9 @@ A six-module instructional sequence organized by the Revised Bloom's taxonomy (R
 - [Ml Outperforms Control Analyze Module](../claims/ml-outperforms-control-analyze-module.md) [+M]
 - [Fa Retakes Improve Pcp Module Scores](../claims/fa-retakes-improve-pcp-module-scores.md) [+M]
 
+## Patterns Used
+- [Mastery Learning](../patterns/mastery-learning.md): gating progress through each module: students scoring below the 80% criterion on the formative assessment review the instructional material and retake it before advancing to the summative assessment
+
 ## Related Designs
 
 - Btpl Open Pcp Literacy Test

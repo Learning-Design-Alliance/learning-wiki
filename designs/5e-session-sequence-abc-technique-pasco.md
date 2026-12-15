@@ -39,6 +39,9 @@ This pattern is the article's own enumerated design for implementing the 5E phas
 ### Claims
 - [Wilcoxon P008 5E Meaningful Learning Pasco](../claims/wilcoxon-p008-5e-meaningful-learning-pasco.md) [+W]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): structuring each class session as the full five-phase 5E cycle — Engage with novel images and provocative questions, Explore via an ABC-technique learning module, Explain through team presentations, Elaborate via student essays, and Evaluate through reflection, peer feedback and teacher assessment
+
 ## Related Designs
 
 - [Eight-laboratory 5E-informed image-to-evidence sequence for introductory Solar System astronomy](seestar-s50-eight-lab-sequence.md)

@@ -41,6 +41,9 @@ A lesson-level instructional pattern in which learners first read a short story 
 - [Short Stories Posttest Mean Difference](../claims/short-stories-posttest-mean-difference.md) [+M]
 - [Short Stories Improve Speaking Writing Within Group](../claims/short-stories-improve-speaking-writing-within-group.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing each lesson around a short story that the group reads and then retells/summarizes orally, with a written summary as the follow-up task extending the story into the target skills of speaking and writing
+
 ## Related Designs
 - 
 

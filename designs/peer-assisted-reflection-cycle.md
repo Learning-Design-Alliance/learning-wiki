@@ -41,6 +41,9 @@ PAR is a formative-assessment-based approach in which students use peer feedback
 ### Claims
 - 
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): running its weekly cycle as repeated produce–self-assess–peer-feedback–revise iterations on open-ended homework, with students submitting a packet of initial attempt, reflection, peer feedback, and revised work each week
+
 ## Related Designs
 - 
 

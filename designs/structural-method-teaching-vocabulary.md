@@ -38,6 +38,9 @@ The structural method of teaching vocabulary is an approach based on "the morpho
 
 ### Claims
 
+## Patterns Used
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): teaching English vocabulary by explicitly teaching prefixes, roots and suffixes, then having students decompose words into those parts to infer meanings and generate new words from root forms, with the teacher fading to facilitator
+
 ## Related Designs
 
 - [Contextual and structural approaches as two contrasting methods of vocabulary teaching](contextual-vs-structural-vocabulary-methods.md)

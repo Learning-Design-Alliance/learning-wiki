@@ -40,6 +40,10 @@ HBOPPPS is a hybrid teaching method introduced in 2019 that incorporates online 
 ### Claims
 - 
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures each Physiology lesson as the six-phase BOPPPS loop (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary), with in-class sign-in, multiple-choice questions and task allocation
+- [Blended Learning](../patterns/blended-learning.md): splits the course between modes: pre-class guidance, micro-lecture videos, science stories and chapter tests run online via the resource library and Xuexi Tong app, while in-person class time is spent on interactive participatory work
+
 ## Related Designs
 
 - Mastery Learning

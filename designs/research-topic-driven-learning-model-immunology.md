@@ -43,6 +43,9 @@ The article proposes and implements a "research topic–driven learning" model i
 - [Research Topic Proposal Scores Significantly Higher Post Reform](../claims/research-topic-proposal-scores-significantly-higher-post-reform.md) [+M]
 - [Masters Proposal Defense Scores Improved Phd Not Significant](../claims/masters-proposal-defense-scores-improved-phd-not-significant.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the course sequences graduate students from foundational training (orientation in literature-search and data-extraction skills, core immunological theory) through mentor-guided, topic-driven inquiry to producing and defending an authentic research artifact—their research topic proposal
+
 ## Related Designs
 - 
 

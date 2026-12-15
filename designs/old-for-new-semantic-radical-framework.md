@@ -43,6 +43,9 @@ The article's Figure 2 framework models how semantic radical teaching works: "Se
 - [For Untrained material, accuracy for characters containing untaught radicals rose from pre-test to post-test within the experimental groups receiving semantic radical teaching](../claims/semantic-radical-strategy-transfer-untaught-radicals.md) [+W]
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](../claims/teaching-effect-exceeds-transfer-effect-cloze.md) [+M]
 
+## Patterns Used
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): teaching a selected set of high-yield semantic radicals and having learners decompose unfamiliar characters into those parts to infer meanings in context, with transfer to untaught radicals as support fades
+
 ## Related Designs
 - 
 

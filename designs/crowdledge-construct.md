@@ -42,6 +42,9 @@ The article deploys dos Santos's construct of crowdledge to give meaning to Big 
 - [Big Data Constructionist Environment Sla As Effective Richer](../claims/big-data-constructionist-environment-sla-as-effective-richer.md) [+M]
 - [Gt Semantic Boldness And Objectivity](../claims/gt-semantic-boldness-and-objectivity.md) [+M]
 
+## Patterns Used
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): Learners pursue personally chosen questions (terms of personal interest) as the driver of the activity, investigating them through Google Trends search-interest curves as a prototype experience of scientific research, with question curation dropped because the environment deliberately stands outside curriculum-aligned content coverage
+
 ## Related Designs
 - 
 

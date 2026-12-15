@@ -40,6 +40,9 @@ Nearly all submissions instantiate a six-stage cascade: "persona parsing and rou
 
 - [Reviewer free-text comments identified synthetic voice, slide–narration reveal timing, and slide layout as the main remaining quality issues](../claims/bespoke-free-text-voice-reveal-layout-issues.md) [~W]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): governing how each generated lesson pairs words with pictures — script and narration composed against slide templates and figures, narration force-aligned to animation, and pacing/segmentation adapted to learner personas
+
 ## Related Designs
 
 - [Bespoke: a five-stage pipeline that regenerates a complete industry-personalized lecture video from a seed transcript](bespoke-lecture-video-generation-pipeline.md)

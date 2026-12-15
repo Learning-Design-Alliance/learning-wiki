@@ -42,6 +42,9 @@ This pattern organizes a semester of PeerWise-supported activities so that answe
 - [Question Authoring Quality Predicts Mcq Exam](../claims/question-authoring-quality-predicts-mcq-exam.md) [+M]
 - [Cooperative Question Authoring Predicts Metabolism Exam](../claims/cooperative-question-authoring-predicts-metabolism-exam.md) [+M]
 
+## Patterns Used
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): organizing the semester-long PeerWise sequence so students first answer and evaluate existing questions, then author their own MCQs solo and then cooperatively with peer feedback and rating
+
 ## Related Designs
 - Peerwise Online Mcq Authoring Platform
 

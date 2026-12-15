@@ -45,6 +45,9 @@ The A-5E-STEM model combines the 5E instructional cycle for integrated STEM with
 - [A5E Stem Greater Learning Interest](../claims/a5e-stem-greater-learning-interest.md) [+M]
 - [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](../claims/a5e-stem-greater-learning-attention.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the integrated STEM unit as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, with Toulmin argumentation embedded in each phase
+
 ## Related Designs
 
 - [The 5E+AI instructional model: the 5E cycle as organizational framework with generative AI supporting content generation, simulation-based training, and feedback optimization](5e-ai-instructional-model-framework.md)

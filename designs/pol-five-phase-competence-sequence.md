@@ -40,6 +40,9 @@ The article structures POL as five steps: needs detection, improvement proposal,
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running its five-phase sequence as a project arc: an authentic need detected as the problem, team proposals and a ~4-week development building the product, and a written report plus oral defence presenting the result for evaluation
+
 ## Related Designs
 - 
 

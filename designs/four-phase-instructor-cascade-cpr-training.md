@@ -41,6 +41,9 @@ A reusable unit-level design in which an expert coordinating group trains local 
 ### Claims
 - [Ribepci 3637 Students 182 Courses Five Autonomous Groups](../claims/ribepci-3637-students-182-courses-five-autonomous-groups.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Scaling paediatric and neonatal resuscitation training capacity across countries by having an expert Spanish coordinating group train local instructors, who then progress through supervised to independent teaching and join the educational team for subsequent countries, reducing dependence on the coordinating group
+
 ## Related Designs
 - 
 

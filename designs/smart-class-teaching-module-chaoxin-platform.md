@@ -40,6 +40,9 @@ The Smart Class teaching module is a blended learning module mixing traditional 
 - [Smart Class Traditional Class Similar Medical English Exam Scores](../claims/smart-class-traditional-class-similar-medical-english-exam-scores.md) [+M]
 - [Smart Class Greater Academic Load Questionnaire](../claims/smart-class-greater-academic-load-questionnaire.md) [-M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning pre-class preview and after-class review to online autonomous study on the Chaoxin platform while reserving in-class time for interactive teaching in the rehabilitation medical English course
+
 ## Related Designs
 - 
 

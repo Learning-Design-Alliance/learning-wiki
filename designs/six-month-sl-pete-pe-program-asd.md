@@ -44,6 +44,9 @@ A service-learning (SL) physical education program in which PETE students in gro
 - [Sl Pe Program Improves Asd Dynamic Postural Control](../claims/sl-pe-program-improves-asd-dynamic-postural-control.md) [+M]
 - [Sl Pe Program Improves Asd Vestibular Pathway](../claims/sl-pe-program-improves-asd-vestibular-pathway.md) [+M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): PETE students plan, deliver, and critically reflect on real PE sessions for children with ASD, meeting an authentic community need while building their inclusion competencies
+
 ## Related Designs
 - 
 

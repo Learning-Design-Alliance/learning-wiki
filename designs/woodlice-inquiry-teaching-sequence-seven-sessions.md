@@ -44,6 +44,9 @@ A seven-session inquiry-based teaching sequence about woodlice for preschool chi
 - [Preschool children's prior ideas about woodlice showed naming confusion and age-related anthropomorphic and syncretic explanations](../claims/preschool-children-ideas-woodlice-anthropomorphic-syncretic.md) [+W]
 - [Preschool children showed difficulties understanding the purpose of experiments and drawing conclusions, though some children succeeded](../claims/preschool-experiment-purpose-conclusion-difficulties.md) [+W]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring the seven woodlouse sessions as an inquiry cycle that moves preschoolers from an orienting encounter with woodlice, through observing morphology and formulating hypotheses, to planning and conducting light/humidity experiments and applying conclusions in a habitat-design task
+
 ## Related Designs
 - 
 

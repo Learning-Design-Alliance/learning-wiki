@@ -44,6 +44,9 @@ A lesson-level design pattern in which scenario simulation is embedded in the pa
 ### Claims
 - [Boppps Simulation Higher Summative Total Scores](../claims/boppps-simulation-higher-summative-total-scores.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring the whole lesson as a BOPPPS closed loop, with the scenario simulation embedded in the participatory-learning phase
+
 ## Related Designs
 
 - [Clinical-scenario simulation practice with web-based preview and teacher-guided debriefing](sbme-clinical-scenario-practice-pattern.md)

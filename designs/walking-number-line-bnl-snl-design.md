@@ -44,6 +44,9 @@ The design consists of a body-scale number line (a 20' × 4' paper roll displayi
 - [Walking the body-scale number line disrupted students' prior misconceptions and erroneous rules, which resurfaced when they returned to the desk-scale number line](../claims/walking-disrupts-misconceptions-which-resurface.md) [+W]
 - [Students' errors on the desk-scale number line cluster on subtracting a negative number, with fewer errors on subtracting a positive from a negative or adding a negative to a positive](../claims/snl-errors-subtracting-negative.md) [+W]
 
+## Patterns Used
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): The design cycles Grade 7 students between an embedded first-person viewpoint (walking the body-scale number line, facing and moving per the operation) and an external viewpoint of the same system (the desk-scale number line with a puppy figurine re-enacting the walk), and has them reconcile the two frames when stuck on the desk-scale line by returning to the body-scale line to validate answers, achieving perspectival mutuality
+
 ## Related Designs
 
 - [Perspectival coordination framework: egocentric-to-allocentric coordination as the cognitive process of symbol grounding in embodied mathematics designs](egocentric-allocentric-perspectival-coordination.md)

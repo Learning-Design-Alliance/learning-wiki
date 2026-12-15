@@ -40,6 +40,9 @@ The FAR model is an instructional framework the article uses to structure analog
 - [Analogy Limits Metacognitive Reflection](../claims/analogy-limits-metacognitive-reflection.md) [+M]
 - [Phenomenographic Levels Analogical Reasoning](../claims/phenomenographic-levels-analogical-reasoning.md) [+M]
 
+## Patterns Used
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): structuring its atomic-structure lesson as a full analogy sequence: the Focus phase anchors the target and maps source/target features, Action has students apply the analogy to explain and predict, and Reflection states where the analogy breaks down
+
 ## Related Designs
 - 
 

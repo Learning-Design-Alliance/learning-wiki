@@ -39,6 +39,9 @@ The integrated curriculum spreads the drug list across the first 2 years so that
 ### Claims
 - [Flipped Small Group Case Sessions Pharmacology](flipped-small-group-case-sessions-pharmacology.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing encounters with the same drugs across multiple cases and courses over 15 months so key pharmacology content is deliberately re-encountered in different disease contexts
+
 ## Related Designs
 - 
 

@@ -37,6 +37,9 @@ The program's organizing instructional pattern is the 5E+IA model: "Engage, Expl
 
 ### Claims
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): organizing its K–Algebra 1 mathematics instruction as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, extended with Intervention and Acceleration pathways
+
 ## Related Designs
 
 - [Stemscopes Math Curriculum](../products/stemscopes.md)

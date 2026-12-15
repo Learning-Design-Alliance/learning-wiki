@@ -42,6 +42,9 @@ A lesson-level design in which each control topic is first explained in the cour
 ### Claims
 - [Didactic Stations Higher Overall Course Average](../claims/didactic-stations-higher-overall-course-average.md) [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): For each control topic, the design runs the pattern's sequence: lecture grounds students in theory, Matlab/Simulink simulation lets them practice and predict results, and the physical didactic station serves as the real experiment validating those results, with feedback closing each cycle
+
 ## Related Designs
 - 
 

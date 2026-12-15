@@ -45,6 +45,9 @@ The article proposes "a novel blended teaching model for chairside teaching of d
 - [Blended Pbl Cbl Seminar Improves Dops Scores](../claims/blended-pbl-cbl-seminar-improves-dops-scores.md) [+M]
 - [Blended Group Higher Questionnaire Satisfaction](../claims/blended-group-higher-questionnaire-satisfaction.md) [+M]
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): sequencing the chairside internship from literature-prepared case work (PBL/CBL) through standardized-patient simulation on head models to supervised real-patient treatment and general-practice-oriented planning
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ The department's remote curriculum sequences a single topic across a day and int
 ### Claims
 - [Remote Curriculum Continued Resident Education Covid](../claims/remote-curriculum-continued-resident-education-covid.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the topic's learning over a day-plus sequence — live teleconference, a several-hour gap, then a chief resident-led question review of the earlier topic before the next day's session — which the authors explicitly frame as spaced repetition
+
 ## Related Designs
 - 
 

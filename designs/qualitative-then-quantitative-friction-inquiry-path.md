@@ -46,6 +46,9 @@ A laboratory learning path that begins with an inquiry-based exploratory phase i
 - [Cognitive Conflict Metal Blocks Electromagnetic Friction](../claims/cognitive-conflict-metal-blocks-electromagnetic-friction.md) [+M]
 - Leonardo Laws Verified Steel Not Wood [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the qualitative exploration runs prediction–test–re-prediction cycles in which students commit to predictions about materials' sliding behaviour, test them with the low-cost apparatus, and reconcile their reasoning, before the quantitative verification lab
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 

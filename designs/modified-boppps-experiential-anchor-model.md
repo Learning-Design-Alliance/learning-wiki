@@ -44,6 +44,9 @@ The article's modified BOPPPS model redefines the Bridge-in phase from a "theore
 - [Modified Boppps Higher Imaging Analysis Ability](../claims/modified-boppps-higher-imaging-analysis-ability.md) [+M]
 - [Modified Boppps Higher Clinical Application Ability](../claims/modified-boppps-higher-clinical-application-ability.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running the 300-minute thoracic surgery lesson as the full BOPPPS closed loop, with the Bridge-in phase reworked as an experiential anchor (ward visit plus thoracoscopy simulation) while the other phases and timing stay intact
+
 ## Related Designs
 - 
 

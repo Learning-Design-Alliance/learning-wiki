@@ -44,6 +44,9 @@ The scientific inquiry learning model based on conceptual change is a learning m
 ### Claims
 - Scientific Inquiry Conceptual Change Improves Physics Cognitive Competence [+M]
 
+## Patterns Used
+- [Develop Understanding](../patterns/develop-understanding.md): its four inquiry phases run the elicit existing ideas → refute wrong ones via conflicting evidence → build and apply new explanations → review change in ideas sequence as a senior-high physics conceptual-change unit
+
 ## Related Designs
 
 - [Inquiry as teaching science as science is done, with facilitator-guided student investigation](inquiry-as-science-is-done-with-facilitation.md)

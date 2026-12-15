@@ -40,6 +40,9 @@ The sound Tutorial is a one-hour University of Washington-style group activity t
 ### Claims
 - [Tutorial Improves Sound Wave Oscillation Responses](../claims/tutorial-improves-sound-wave-oscillation-responses.md) [+M]
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): students observe the concrete phenomenon (candle-flame video), then re-describe that same event in displacement-time graphs from the VideoPoint data and translate between observation and graphical form to derive period, phase difference, and wavelength
+
 ## Related Designs
 - 
 

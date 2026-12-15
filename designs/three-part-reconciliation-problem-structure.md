@@ -40,6 +40,9 @@ In the mathematical sensemaking course, homework problems were structured in thr
 ### Claims
 - 
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): running students' intuitive conceptual reasoning alongside the formal calculation as two synchronized views of the same problem, with part (c) using the mismatch between them to prompt prediction-translation and revision until the two cohere
+
 ## Related Designs
 - 
 

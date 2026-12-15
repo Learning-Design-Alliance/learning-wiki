@@ -39,6 +39,9 @@ Authentic Inquiry through Modeling in Biology (AIM-Bio) is an undergraduate mode
 ### Claims
 - [Model Creation Goal Explanatory Models](../claims/model-creation-goal-explanatory-models.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running its multiweek lab units as an iterative cycle in which students build mechanistic models of a phenomenon, design and run experiments that put model-based predictions at risk, and revise their models with their own and peers' evidence
+
 ## Related Designs
 - 
 

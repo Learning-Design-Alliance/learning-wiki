@@ -43,6 +43,9 @@ A web-based learning environment for remote teaching of optical measurements usi
 ### Claims
 - 
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): students ground in background literature on interferometry, practice generating optical images in numerical simulation, then run the real Mach-Zehnder interferometer via remote lab access to verify their simulated results
+
 ## Related Designs
 - Remote Mach Zehnder Interferometer Website Portal
 - Openfoam Optical Image Simulation Portal

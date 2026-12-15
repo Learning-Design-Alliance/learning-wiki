@@ -41,6 +41,9 @@ The workshop used the "Jigsaw" learning technique, a cooperative learning techni
 ### Claims
 - [Prescribing Workshop Raises Ipl Acceptance](../claims/prescribing-workshop-raises-ipl-acceptance.md) [+M]
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): running the prescribing workshop as a jigsaw cycle in which home-team members become experts at stations on parts of the WHO prescribing guide, then reassemble to teach each other and solve cases covering the whole theme
+
 ## Related Designs
 - 
 

@@ -49,6 +49,9 @@ The SCTM is "an innovative instructional approach that combines the differentiat
 - [Sctm Communication Performance](../claims/sctm-communication-performance.md) [+M]
 - [Sctm Application Performance](../claims/sctm-application-performance.md) [+M]
 
+## Patterns Used
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): the design's core sequence runs the CAM cycle — modeling, coaching, scaffolding, fading, articulation and reflection — as the instruction delivered within each performance tier of the ninth-grade math module
+
 ## Related Designs
 
 - Cam Six Core Strategies

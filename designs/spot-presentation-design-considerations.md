@@ -41,6 +41,9 @@ SPOT presentations follow a recurring design pattern: accurate, engaging, locall
 ### Claims
 - [Nanograv Ambassador Evaluations Engagement Appropriate Level](../claims/nanograv-ambassador-evaluations-engagement-appropriate-level.md) [+M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): delivering the presentation's explanations as spoken narration (detailed presenter notes) paired with high-quality videos and simulations while keeping almost no text on the slides, i.e., putting the words in the spoken channel and the content in informative visuals
+
 ## Related Designs
 - 
 

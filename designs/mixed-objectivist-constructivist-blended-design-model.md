@@ -38,6 +38,9 @@ The article applies an instructional design model that combines objectivist feat
 
 ### Claims
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the intensive Oriental Music course by assigning teacher-led structured instruction to face-to-face lessons and student-controlled knowledge-construction activities to the Moodle online part, so each mode does what the other cannot within limited lesson time
+
 ## Related Designs
 
 - [Tarnopolsky's constructivist blended learning approach to ESP](tarnopolsky-constructivist-blended-learning-esp.md)

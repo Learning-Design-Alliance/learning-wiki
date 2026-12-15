@@ -41,6 +41,9 @@ The experiments used problem-solving booklets in which learners compute each glo
 - [Experiment 2: with element interactivity increased, explicit instruction first was superior on both similar and transfer questions](../claims/exp2-explicit-first-superior-similar-and-transfer.md) [+M]
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running a problem-first booklet phase in which uninstructed Year 5 learners generate their own (partially incorrect) efficiency solutions from prior knowledge before interactive explicit instruction follows to consolidate them
+
 ## Related Designs
 - 
 

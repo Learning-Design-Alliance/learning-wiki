@@ -38,6 +38,9 @@ The paper proposes "a three-principle framework (transparency, human mediation, 
 
 ### Claims
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): running GenAI-generated feedback and scores within a rubric-constrained role while the instructor mediates every AI judgment and makes the final grading decision
+
 ## Related Designs
 
 - [Aligned Generative AI Course Policy framework for deciding allowed and unallowed GenAI use per task](aligned-generative-ai-course-policy-framework.md)

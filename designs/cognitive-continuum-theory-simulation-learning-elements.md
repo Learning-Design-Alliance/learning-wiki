@@ -41,6 +41,9 @@ The article applies cognitive continuum theory, which posits that "cognition mov
 ### Claims
 - [Vr Disaster Simulation Triage Accuracy](../claims/vr-disaster-simulation-triage-accuracy.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the VR disaster triage training as a pre-briefing, immersive simulation, and reflective debriefing arc
+
 ## Related Designs
 - Cct Based Vr Disaster Triage Simulation Program
 

@@ -39,6 +39,9 @@ CBC casework proceeds through "a series of stages comprised of meetings coupled 
 ### Claims
 - [Cbc Fidelity High Rural Trial](../claims/cbc-fidelity-high-rural-trial.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running the consultation as a staged problem-solving cycle — needs identification (understand the problem), co-constructed plan development and implementation (devise and carry out the plan), and plan evaluation (look back) — adapted from student instruction to teacher-parent behavioral intervention planning
+
 ## Related Designs
 
 - [Four-week antenatal orientation interviews training delivered through home visits to prospective parent couples](antenatal-orientation-interviews-training.md)

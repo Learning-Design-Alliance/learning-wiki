@@ -44,6 +44,9 @@ The Meta-analysis of Diagnostic Accuracy Studies (MADAS) course trained 19 docto
 ### Claims
 - [Madas Blended Course 94 Percent Recommend](../claims/madas-blended-course-94-percent-recommend.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning the course's parts across synchronous web conferencing, asynchronous Moodle/email and co-located local tutors, with in-person/local time supporting practical tasks like literature searches and data extraction
+
 ## Related Designs
 - 
 

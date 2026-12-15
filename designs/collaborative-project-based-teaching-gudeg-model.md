@@ -46,6 +46,9 @@ A five-phase instructional model that uses the Gudeg-making process as the conte
 - [The Indonesian national curriculum's Phase E/F structure creates room for project-based cultural-context learning in physics](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
 - [The authors report that empirical effectiveness data for the Gudeg-based model are not yet available](../claims/gudeg-model-effectiveness-data-missing.md) [~W]
 
+## Patterns Used
+- [Context-Based Learning](../patterns/context-based-learning.md): structures the physics sequence around the Gudeg-making cultural context: contextualizing concepts in the local practice, exploring them through hands-on experiments within it (density, heat transfer), and co-constructing and presenting explanations collaboratively before reflection
+
 ## Related Designs
 
 - [Project-based learning organized around eight principles with a five-phase project procedure](pobl-eight-principles-five-phase-procedure.md)

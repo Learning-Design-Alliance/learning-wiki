@@ -40,6 +40,9 @@ The article's cooperative learning intervention organised students into heteroge
 ### Claims
 - [Cl Greater Cct Gains Than Lecture](../claims/cl-greater-cct-gains-than-lecture.md) [+M]
 
+## Patterns Used
+- [Think-Pair-Share](../patterns/think-pair-share.md): running explicit Think-Pair-Share episodes within its heterogeneous cooperative groups to analyse pedagogical scenarios
+
 ## Related Designs
 - 
 

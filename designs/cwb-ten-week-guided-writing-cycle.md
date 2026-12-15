@@ -38,6 +38,9 @@ The CWB curriculum organized writing practice into five two-week exercises acros
 
 ### Claims
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): organizing the ten-week writing practice as repeated two-week cycles in which students draft a complete essay, receive timely teacher scores and suggestions, and revise their work
+
 ## Related Designs
 - 
 

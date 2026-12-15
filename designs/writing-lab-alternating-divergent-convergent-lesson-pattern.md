@@ -41,6 +41,9 @@ A reusable lesson-series pattern for creative writing in upper secondary educati
 ### Claims
 - 
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): the fixed activity cycle in lessons two through five, where students generate their own story material, set it against strong and weak peer model texts in the compare-contrast phase, select and evaluate which works better, then apply and revise it in their drafting
+
 ## Related Designs
 
 - [A five-phase lesson structure for metacognitive strategy instruction on divergent thinking](five-phase-strategy-instruction-lesson-structure.md)

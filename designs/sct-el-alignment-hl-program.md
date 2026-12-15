@@ -45,6 +45,9 @@ The HL program was underpinned by Social Cognitive Theory combined with experien
 - [Stakeholders perceived the museum-delivered Healthy Living program as feasible, with all 56 planned sessions implemented](../claims/hl-program-feasible-museum.md) [+W]
 - [Children were highly engaged in and enjoyed the HL activities, with participation increasing in 60% of observed sessions](../claims/hl-activities-engagement-enjoyment.md) [+W]
 
+## Patterns Used
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): structuring the HL program's activities as a Kolb-style cycle of concrete hands-on experience, reflection, conceptualisation and real-world application, repeated across sessions
+
 ## Related Designs
 
 - [Pedagogical framework of Exploring 3D Anatomy: multimodal, experiential, and social learning with art-based cycles](exploring-3d-anatomy-pedagogical-framework.md)

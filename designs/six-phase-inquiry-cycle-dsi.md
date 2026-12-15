@@ -44,6 +44,9 @@ DSI lessons follow a six-phase inquiry cycle that runs from "inquisition, beginn
 - [Systematic review identifies five distinct general inquiry phases: Orientation, Conceptualization, Investigation, Conclusion, and Discussion](../claims/five-general-inquiry-phases-identified.md) [+W]
 - [The Conceptualization phase divides into two alternative sub-phases, Questioning and Hypothesis Generation](../claims/conceptualization-questioning-hypothesis-subphases.md) [+W]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring DSI lessons as a six-phase inquiry cycle that moves from an initial question through investigation to sharing findings, with teacher facilitation across the phases
+
 ## Related Designs
 
 - [Guided inquiry learning model via Liewelyin's six-stage inquiry cycle](guided-inquiry-six-stage-cycle-liewelyin.md)

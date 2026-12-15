@@ -39,6 +39,10 @@ BE COOL! structures the lesson series as a seven-step learning-by-design cycle: 
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the whole lesson series runs the iterative design cycle — authentic problem statement, gathering information, designing, testing and improving, prototype, reporting — to engage learners in designing a solution
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): step 3 embeds an inquiry cycle (orientation, investigation, drawing conclusions, evaluating, broadening) run by homogeneous expert groups before the design phase
+
 ## Related Designs
 - Be Cool Learning Environment
 

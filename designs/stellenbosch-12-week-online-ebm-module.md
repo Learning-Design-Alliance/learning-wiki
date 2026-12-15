@@ -44,6 +44,9 @@ A 12-week, completely online EBM module within the Family Medicine division at S
 - [Online Ebm Module Covers Most Ebm Competencies](../claims/online-ebm-module-covers-most-ebm-competencies.md) [+M]
 - [Students Least Confident Critical Appraisal Despite Module Focus](../claims/students-least-confident-critical-appraisal-despite-module-focus.md) [~M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): organizing the module's themes as the EBM cycle, where registrars phrase an answerable question from their own practice, search the literature, appraise it with GATE, and apply the evidence in a final assignment on a real knowledge gap
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A repeatable lesson-level sequence the authors operationalize across two 50-minu
 - [Gci Group Work Ai Most Preferred](../claims/gci-group-work-ai-most-preferred.md) [+M]
 - [Gci Reflections Four Themes](../claims/gci-reflections-four-themes.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): structuring its two-session group sequence so undergraduate engineering groups reason and analyze unaided first, then consult AI only within specific roles (surfacing perspectives, critiquing analyses, generating alternatives), and critically evaluate every AI output against their own collective reasoning before producing artifacts and reflecting
+
 ## Related Designs
 - 
 

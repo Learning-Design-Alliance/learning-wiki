@@ -42,6 +42,9 @@ The lesson pattern uses two 75-minute computer laboratory lessons in which a wor
 ### Claims
 - [Tracker Lessons Large Kinematics Gains](../claims/tracker-lessons-large-kinematics-gains.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring the worksheet tasks as predict–observe–explain cycles on the toss-up motion, with Tracker video analysis serving as the observation step in a computer-lab setting
+
 ## Related Designs
 
 - [Modified predict-observe-explain (POE) instructional design for scenario-based tutor lessons](modified-poe-scenario-tutor-lessons.md)

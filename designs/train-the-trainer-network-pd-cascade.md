@@ -40,6 +40,9 @@ A district-scale professional development delivery pattern in which each school 
 ### Claims
 - [Cps Ccss M Professional Learning Program](../elements/cps-ccss-m-professional-learning-program.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): reaching the district's math teachers at scale by training a first tier of experienced network facilitators at district sessions, who replicate the same sessions at network Teacher Leader Institutes for teacher leaders, who then cascade the content to colleagues in their own schools
+
 ## Related Designs
 
 - [Train-the-trainer model cascading simulation-based obstetric training from master trainers to local facilitators to senior house officers](train-the-trainer-obstetric-simulation-cascade.md)

@@ -41,6 +41,9 @@ The model rests on design thinking principles and constructivist learning theory
 ### Claims
 - [Needs Analysis Supports Imaginative Model Medical Innovation](../claims/needs-analysis-supports-imaginative-model-medical-innovation.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running Chinese medical students through the five-stage design thinking cycle (empathy, definition, ideation, prototyping, testing) as an iterative design process to build innovation competencies
+
 ## Related Designs
 
 - [Theoretical framework of the WPP-based Business English Writing mode: constructivism, mobile learning, input-output and interaction theories](wpp-bew-mode-theoretical-framework.md)

@@ -41,6 +41,9 @@ The article applies the principle of constructive alignment to justify the whisp
 ### Claims
 - [Whisper Exam Feasible Summative Collaborative Assessment](../claims/whisper-exam-feasible-summative-collaborative-assessment.md) [+M]
 
+## Patterns Used
+- [Constructive Alignment](../patterns/constructive-alignment.md): The design's whole rationale is constructive alignment: it justifies the whisper exam by aligning the stated learning objectives, the preceding case-based teaching, and the assessment format so the exam validly reflects achievement of those objectives
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ A didactic design implemented in Class 3, inspired by profession simulation game
 ### Claims
 - [Eqm Expert Roles Improved Perceived Learning](../claims/eqm-expert-roles-improved-perceived-learning.md) [+M]
 
+## Patterns Used
+- [Epistemic Games](../patterns/epistemic-games.md): having students take on professional roles (experimental physicists, IT professionals running virtual experiments in the game, theoretical experts) within a simulation of quantum-physics practice, then share across roles to produce joint conclusions
+
 ## Related Designs
 - Quantum Moves Educational Game Platform
 

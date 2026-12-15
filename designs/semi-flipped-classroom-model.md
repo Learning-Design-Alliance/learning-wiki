@@ -44,6 +44,9 @@ The semi-flipped classroom (SFC) is the article's teaching model, "a combination
 - [Sfc Improved Final Exam Scores Oral Medicine](../claims/sfc-improved-final-exam-scores-oral-medicine.md) [+M]
 - [Students Positive Perceptions Sfc Oral Medicine](../claims/students-positive-perceptions-sfc-oral-medicine.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): splits the course by mode: self-paced online video study before class, with in-person time reserved for teacher-guided interaction and explaining difficult points
+
 ## Related Designs
 - 
 

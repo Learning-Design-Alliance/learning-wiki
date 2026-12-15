@@ -42,6 +42,9 @@ The DPBL classroom pattern organises a lesson into three phases. In Phase 1 the 
 ### Claims
 - 
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): organising the lesson as the DPBL phase sequence: the lecturer directly presents theory and the problem, small groups collaboratively define and solve the real-world problem with lecturer advice, and the session closes with group reports and lecturer summary
+
 ## Related Designs
 
 - [Direct Problem-Based Learning (DPBL) integrated model](dpbl-integrated-model.md)

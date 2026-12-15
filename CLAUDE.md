@@ -306,6 +306,11 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   `fetch_article.py` decodes hex glyph codes (`/G4A/G65` is "Je") and refuses text still made of codes,
   such as old TeX font codes (`/CW/CT`), fetched or cached: decoding those loses "c" and the ligatures,
   and a quotation taken from that text is not the article's.
+- **Every new design is linked to the patterns it uses, both ways** (`scripts/link_design_patterns.py --new` in every
+  batch, after settling; 2026-12-15). One model proposes from the design's nearest patterns, a second confirms, and only
+  a link both agree on is written to the design's `## Patterns Used` and the pattern's `## Examples`. A pattern mined
+  from designs (`mine_patterns.py`, `write_mined_patterns.py`) names a wiki element per phase under `## Phases and
+  elements`, never a Lazuli pack.
 - **Claims about a learner characteristic link into its `learner-variables/` page and back**
   (`scripts/link_learner_variables.py`, `--new` in every batch): learning-design-spec's learner
   dimensions reach the research only through those pages. The model names the role (predictor,
@@ -493,7 +498,8 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
     expansion helped evidence questions (+0.095 balanced recall@50 [0.020, 0.162]) but missed the Holm threshold, and
     did nothing for recommend and exemplar questions because only 18 of 6,889 designs link one of the 54 patterns.
     The maintainer's order (2026-12-14): mine patterns from designs and strategies and link designs to them before
-    any re-run.
+    any re-run. **Done 2026-12-15:** 76 mined patterns written (`write_mined_patterns.py`) and 873 designs linked
+    (`link_design_patterns.py`); the re-test is pre-registered in `eval/search/graph-relinked/`.
 
 ---
 

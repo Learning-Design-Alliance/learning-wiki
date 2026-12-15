@@ -45,6 +45,9 @@ Van Hiele's account of geometry lessons as five sequential phases, named in the 
 - [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](../claims/van-hiele-improves-learning-transfer-geometry.md) [+M]
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](../claims/vhpi-higher-geometric-thinking-levels-than-conventional.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): sequencing Grade Three tangram lessons so students explore shapes hands-on (inquiry, guided orientation) before terminology is introduced (explication), then apply it to new shapes (free orientation) and consolidate by summarizing and generalizing (integration)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A 12-week authentic interdisciplinary learning experience in which nursing, arch
 ### Claims
 - 
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): structuring the 12-week project around the refuge-design theme that no single discipline can resolve alone, with nursing, architecture and landscape perspectives contributed through mixed teams, case studies, fieldwork and placement knowledge, and synthesized into design guides presented to a stakeholder panel
+
 ## Related Designs
 - 
 

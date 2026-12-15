@@ -40,6 +40,9 @@ This course-level pattern splits a genre-based first-year composition course so 
 - Blended F2F Essay Quality Comparable Feedback Differs [+M]
 - [Blended Composition Wider Learning Tool Range](../claims/blended-composition-wider-learning-tool-range.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): splitting the first-year composition course so recorded lectures, electronic readings, and online writing exercises carry content delivery and practice, while the weekly face-to-face sessions are reserved for discussion, workshop, and formative feedback
+
 ## Related Designs
 - 
 

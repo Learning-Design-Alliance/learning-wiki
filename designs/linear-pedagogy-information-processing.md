@@ -40,6 +40,9 @@ Linear pedagogy is a PE pedagogical approach grounded in Information Processing 
 - [High Pedagogic Fidelity Interventions](../claims/high-pedagogic-fidelity-interventions.md) [+M]
 - Interventions More Pa Promoting Practices [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): structuring its PE lessons as teacher-led demonstration and modelling, simplified skill drills with corrective feedback, then independent application once children show mastery
+
 ## Related Designs
 - Nonlinear Pedagogy Ecological Dynamics
 

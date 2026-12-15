@@ -43,6 +43,9 @@ The article names and describes a paradigm for Course-based Undergraduate Resear
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the course so students move from learning research methods and simulation skills (foundations), through structured assigned calculations on an instructor-selected materials set (guided research practice), to generating and analyzing a novel class dataset and an individually chosen property, drawing conclusions not known beforehand (authentic research production)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ The article maps the specific ways students applied GenAI onto the Double Diamon
 - [Genai Execution Phase Faster Prototyping](../claims/genai-execution-phase-faster-prototyping.md) [+M]
 - [Genai Definition Stage Shallow Learning Risk](../claims/genai-definition-stage-shallow-learning-risk.md) [~M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the Double Diamond phases (Discover, Define, Develop, Deliver) as an iterative design cycle in a graduate interactive-device design studio course, with GenAI uses mapped onto each phase
+
 ## Related Designs
 - 
 

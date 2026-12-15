@@ -44,6 +44,9 @@ A train-the-trainer team strategy prepares large numbers of health professionals
 ### Claims
 - [Ebola Training Workshop Increased Knowledge Confidence](../claims/ebola-training-workshop-increased-knowledge-confidence.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): rapidly scaling Ebola preparedness training to 364 hospital professionals by training cohorts who can then cascade the standardized workshop onward
+
 ## Related Designs
 
 - [Train-the-trainer model cascading simulation-based obstetric training from master trainers to local facilitators to senior house officers](train-the-trainer-obstetric-simulation-cascade.md)

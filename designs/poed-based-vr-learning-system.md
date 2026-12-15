@@ -39,6 +39,9 @@ A spherical video-based virtual reality (SVVR) learning system implemented with 
 ### Claims
 - [Poed Vr Better Chemistry Achievement Than Poee](../claims/poed-vr-better-chemistry-achievement-than-poee.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each VR chemistry task as a predict → observe (watch the experiment video) → explain cycle, with the two-tier test extending the diagnosis
+
 ## Related Designs
 
 - [SVVR-supported writing learning system built with EduVenture VR](svvr-writing-learning-system-eduventure.md)

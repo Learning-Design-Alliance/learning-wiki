@@ -41,6 +41,9 @@ A prototype mLearning system built on open source technologies (FreeSWITCH for v
 ### Claims
 - 
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing its IVR quiz questions and explanations over time with daily SMS prompts, repeating items until they are retired after two correct answers
+
 ## Related Designs
 - 
 

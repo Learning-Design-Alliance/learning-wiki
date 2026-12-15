@@ -41,6 +41,9 @@ The article's lesson design combines an individual iVR learning situation with t
 ### Claims
 - [Ivr Authentic Classroom Factual Knowledge Gains](../claims/ivr-authentic-classroom-factual-knowledge-gains.md) [+M]
 
+## Patterns Used
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): The design's lesson sequence runs the cognitive apprenticeship phases—modeling, coaching and scaffolding in iVR, then articulation, reflection and exploration in teacher-led classroom modules—adapted to vocational technical troubleshooting
+
 ## Related Designs
 
 - Cognitive Apprenticeship

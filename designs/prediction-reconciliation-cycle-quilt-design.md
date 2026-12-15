@@ -41,6 +41,9 @@ Both QuILT versions embed recurring cycles in which students predict outcomes, r
 ### Claims
 - 
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring recurring tutorial tasks in which students commit to predictions about quantum optics outcomes, observe results via scaffolding and simulations, and reconcile discrepancies between prediction and observation
+
 ## Related Designs
 - 
 

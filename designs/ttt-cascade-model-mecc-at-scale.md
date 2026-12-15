@@ -42,6 +42,9 @@ The TtT model "involves using a principal trainer to provide training to individ
 - [Ttt Local Knowledge Increases Training Quality](../claims/ttt-local-knowledge-increases-training-quality.md) [+M]
 - [Quantity Monitoring Overlooks Cascade Quality](../claims/quantity-monitoring-overlooks-cascade-quality.md) [~M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): scaling MECC training by having a principal trainer equip selected staff to become MECC trainers who cascade the training to others across the NENC region
+
 ## Related Designs
 
 - [Train-the-trainer model cascading simulation-based obstetric training from master trainers to local facilitators to senior house officers](train-the-trainer-obstetric-simulation-cascade.md)

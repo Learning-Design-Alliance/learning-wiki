@@ -43,6 +43,9 @@ The article describes and tests a blended model in which a WeChat public platfor
 - Wechat Tbl Flipped Biochemistry Final Exam Scores [+M]
 - [Wechat Tbl Flipped Teaching Satisfaction](../claims/wechat-tbl-flipped-teaching-satisfaction.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the biochemistry course as a blend in which the WeChat platform carries pre-class and after-class work online while in-class time is spent on team-based problem solving
+
 ## Related Designs
 - 
 

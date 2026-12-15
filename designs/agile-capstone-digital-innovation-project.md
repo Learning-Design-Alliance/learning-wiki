@@ -41,6 +41,9 @@ An instructional element added after iteration 1 in which "a new principle was a
 ### Claims
 - [In iteration 3, when student teams partnered with start-up entrepreneurs, industry partners rated student conduct highest of the three iterations on 7 of 10 items, but innovation usefulness highest on only 3 of 10](../claims/industry-feedback-improved-iteration3.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the capstone as team inquiry into an authentic industry-partner problem that produces a working digital innovation, revised through weekly milestone feedback and evaluated by an outside audience
+
 ## Related Designs
 - 
 

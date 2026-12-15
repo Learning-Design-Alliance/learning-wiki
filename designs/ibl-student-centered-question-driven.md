@@ -40,6 +40,9 @@ Inquiry-based learning is a student-centered method in which "students are at th
 ### Claims
 - [Ibl Best For High Involvement Pbl For Low](../claims/ibl-best-for-high-involvement-pbl-for-low.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the python programming course as an inquiry cycle in which vocational students pose their own problems and hypotheses and test them through data collection, with the lecturer facilitating as teacher control fades
+
 ## Related Designs
 - 
 

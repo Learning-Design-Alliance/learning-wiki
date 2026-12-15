@@ -41,6 +41,9 @@ The didactic intervention was a training scenario divided into three sections re
 ### Claims
 - [Cscl Wiki Improves Collaboration Attitudes Pre Post](../claims/cscl-wiki-improves-collaboration-attitudes-pre-post.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): structuring the Literature scenario's three-text training as the Engage–Explore–Explain–Elaborate–Evaluate cycle, run cooperatively at networked workstations
+
 ## Related Designs
 - 
 

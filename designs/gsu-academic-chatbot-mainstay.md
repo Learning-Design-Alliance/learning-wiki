@@ -44,6 +44,9 @@ A text-based chatbot with non-generative AI capability that sent 2-3 scheduled, 
 - [Chatbot Outreach Increases Ab Grades](../claims/chatbot-outreach-increases-ab-grades.md) [+M]
 - [Chatbot Increases Tutoring Attendance](../claims/chatbot-increases-tutoring-attendance.md) [+M]
 
+## Patterns Used
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): supporting learners in large asynchronous online courses through proactive, progress-customized outreach (scheduled messages triggered by gradebook signals) and on-demand help, with automated bot outreach dividing the work with a human TA who takes over unmatched queries and maintains the knowledge base
+
 ## Related Designs
 
 - [Custom-built online waves module with simulations integrated with a chatbot](waves-module-simulations-integrated-chatbot.md)

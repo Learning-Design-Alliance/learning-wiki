@@ -42,6 +42,10 @@ A blended online and offline implementation of the BOPPPS teaching model in whic
 - [Wfc Boppps Integration Improved Academic Performance](../claims/wfc-boppps-integration-improved-academic-performance.md) [+M]
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): organizes all teaching around the six BOPPPS modules — bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary — with the objective module prioritized before class
+- [Blended Learning](../patterns/blended-learning.md): splits course work between online (MOOC plus an independent SPOC with exercise and discussion banks supporting offline learning) and in-person parts in an undergraduate bioengineering course
+
 ## Related Designs
 
 - [HBOPPPS hybrid teaching model with online resource library for Physiology at Harbin Medical University](hboppps-hybrid-physiology-teaching-model.md)

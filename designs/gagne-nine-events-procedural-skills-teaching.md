@@ -40,6 +40,9 @@ Gagne's model derives from information processing theory, which "tries to explai
 ### Claims
 - [Teaching Procedures Workshop Attitudes Improved](../claims/teaching-procedures-workshop-attitudes-improved.md) [+M]
 
+## Patterns Used
+- [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md): organizing the workshop's lesson sequence around the nine instructional events, adapted to teaching procedural skills to medical residents and fellows
+
 ## Related Designs
 - 
 

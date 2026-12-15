@@ -385,6 +385,8 @@ The pattern can work reasonably well for broad content coverage and for learners
 - Large introductory survey courses organized around lectures, textbook reading, and two major exams.
 - Professional certification courses built around content delivery and standardized test preparation.
 - Online lecture-heavy courses where recorded presentations and readings dominate the learning experience.
+- [KUHT-TV educational television station of the University of Houston and its televised psychology and biology course sections](../designs/kuht-tv-instruction-sections.md)
+- [Traditional lecture and practice (LP) condition](../designs/lecture-practice-condition-kapur-2011.md)
 
 ## Impact
 - Efficient for scaling content delivery, but often criticized for weak engagement and limited feedback before summative judgment.

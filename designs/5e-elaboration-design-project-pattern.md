@@ -41,6 +41,10 @@ This lesson-level pattern places a design-build-test project in the Elaboration 
 - [Most Students Proficient Replication Limited](../claims/most-students-proficient-replication-limited.md) [+M]
 - [Best Insulation Box Three Hours Hypothermic](../claims/best-insulation-box-three-hours-hypothermic.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): running the sequence as the Elaborate phase of a 5E cycle, where students apply concepts from prior Engage/Explore/Explain investigations to a new context and are rubric-assessed
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the elaboration activity itself as a design-build-test cycle: an authentic insulation-box challenge with explicit criteria (4–8 °C) that students design, construct, and test
+
 ## Related Designs
 - [5E Learning Cycle Leader Professional Learning](../strategies/5e-learning-cycle-leader-professional-learning.md)
 

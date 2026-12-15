@@ -39,6 +39,9 @@ Each dietary behavior module follows a reusable session structure: "Each module 
 ### Claims
 - 
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): its three sessions run the pattern's plan–monitor–act arc adapted to dietary change: session 1 sets goals and implementation intentions (plan), session 2 evaluates goal achievement and forms coping plans (monitor/act), and session 3 supports monitoring and long-term maintenance (act)
+
 ## Related Designs
 - 
 

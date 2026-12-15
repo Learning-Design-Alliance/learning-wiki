@@ -44,6 +44,9 @@ CSSC is a simulation-based in-service training program for ANE management delive
 - [Cssc Subgroup Item Advantages](../claims/cssc-subgroup-item-advantages.md) [+M]
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): CSSC runs every simulation session as the standardized three-phase Briefing–Facilitation–Debriefing arc: a pre-briefing clarifying objectives and roles, real-time enactment of ANE scenarios in a simulated clinical setting, and an instructor-led reflective debriefing on recognition, teamwork, and reporting
+
 ## Related Designs
 
 - [Psychiatric emergency simulation program: co-designed scenarios, small groups, psychological-safety briefing, and PEARLS debriefing](psychiatric-emergency-simulation-program-design.md)

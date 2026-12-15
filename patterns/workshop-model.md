@@ -165,6 +165,8 @@ This pattern is scoped to building skill in a practice learners can carry out at
 - **College first-year composition:** Many composition programs run workshop-style peer review sessions in which students exchange drafts with structured response sheets before revision, replacing instructor-only grading.
 - [A week-long creative writing residential led by two professional writers, with group workshops, one-to-one tutorials, individual writing time and a shared anthology](../designs/teachers-as-writers-residential-intervention.md)
 - [30-minute invented spelling session structure: explicit mini-lesson, continuous writing, share, and reflection](../strategies/invented-spelling-session-structure-strategy.md)
+- [Workshop session structure: local data, small-group testing, collective discussion](../designs/local-data-small-group-collective-discussion-sessions.md)
+- [Writing workshop as a student-centered, process-based approach to teaching writing](../designs/writing-workshop-approach-framework.md)
 
 ## Key Sources
 - Atwell, N. (1998). *In the middle: New understandings about writing, reading, and learning* (2nd ed.). Boynton/Cook.

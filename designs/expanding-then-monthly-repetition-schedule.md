@@ -43,6 +43,9 @@ The article prescribes a two-phase repetition schedule for audio vocabulary less
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing audio vocabulary listening repetitions in an expanding schedule with later monthly maintenance repetitions to sustain long-term retention
+
 ## Examples
 
 - [Thematic bilingual audio dictionary lessons delivered via Telegram for incidental mobile listening](../elements/thematic-bilingual-audio-dictionary-telegram.md)

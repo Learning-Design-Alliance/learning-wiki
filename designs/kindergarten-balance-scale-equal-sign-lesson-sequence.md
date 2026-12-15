@@ -47,6 +47,9 @@ Seven lessons within an 18-lesson kindergarten early algebra intervention that "
 - [Manipulatives](../strategies/manipulatives.md)
 - [Concrete Modeling](../elements/concrete-modeling.md)
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): the lessons run concrete balance-scale and Unifix-cube views of quantity relationships re-described as written equations (a = a, c = a + b), with true/false and missing-value tasks having kindergartners translate between and judge equivalence across the concrete and symbolic representations
+
 ## Examples
 -
 

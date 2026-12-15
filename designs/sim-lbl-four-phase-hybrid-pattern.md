@@ -46,6 +46,9 @@ A lesson-level instructional pattern combining scenario-based simulation with le
 - [Sim Lbl Case Analysis Scores Large Effect](../claims/sim-lbl-case-analysis-scores-large-effect.md) [+M]
 - [Sim Lbl Greater Satisfaction Engagement Competency](../claims/sim-lbl-greater-satisfaction-engagement-competency.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the lesson's simulation core as a prepare (case-script rehearsal and concept preview) → enact (timed outpatient role-play) → debrief (instructor-facilitated structured feedback with peer assessment) arc, extended with a closing test
+
 ## Related Designs
 
 - [Four-week progressive scaffolded case-based curriculum: foundations, planning, simulation, then evaluation](four-week-scaffolded-cbd-curriculum.md)

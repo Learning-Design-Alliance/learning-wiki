@@ -40,6 +40,9 @@ The article lays out PjBFC as a six-step sequence beginning "Pre-class Students 
 ### Claims
 - [Cl Pjbfc Syntax Observations Ct](../claims/cl-pjbfc-syntax-observations-ct.md) [+W]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing its research methods course from pre-class video foundations through in-class analysis and lecturer-monitored project planning to students independently producing research proposal artifacts
+
 ## Related Designs
 - 
 

@@ -44,6 +44,9 @@ The reading instruction delivered identically in RANX and RMATH was multicompone
 - [Ranx Outperformed Bau Reading Comprehension](../claims/ranx-outperformed-bau-reading-comprehension.md) [+M]
 - [Rmath Outperformed Bau Reading Comprehension](../claims/rmath-outperformed-bau-reading-comprehension.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): delivering each reading component (decoding, repeated reading, comprehension, stretch text) through explicit teacher-modeling, guided-practice, and independent-practice routines with specific feedback
+
 ## Related Designs
 - 
 

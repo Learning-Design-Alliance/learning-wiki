@@ -41,6 +41,9 @@ DPBL is a conceptual framework combining direct instruction with problem-based l
 ### Claims
 - [Dpbl Outperformed Direct Instruction Outcomes](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+M]
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): its whole lesson sequence in the Computer Networks subject: the lecturer first presents theory and objectives, then poses the problem for small groups to solve, closing with evaluation and conclusion
+
 ## Related Designs
 
 - [Three-phase DPBL lesson sequence: introduction and identification, application and solution, evaluation and conclusion](dpbl-three-phase-lesson-sequence.md)

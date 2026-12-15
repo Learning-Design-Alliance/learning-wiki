@@ -42,6 +42,9 @@ The proposed course is delivered in three modes. Interactive lectures with a con
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from taught conceptual foundations (interactive lectures) through guided hands-on practice with techniques and data analysis (labs) to students independently producing research plans for their individual projects
+
 ## Related Designs
 - [Integrated Techniques Multidisciplinary Science Course](integrated-techniques-multidisciplinary-science-course.md)
 

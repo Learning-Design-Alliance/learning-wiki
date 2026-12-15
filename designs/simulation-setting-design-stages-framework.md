@@ -41,6 +41,9 @@ The article frames health simulation design as "the structure adopted for its el
 ### Claims
 - [High Satisfaction Simulation Design Ed](../claims/high-satisfaction-simulation-design-ed.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): runs its CRA training sessions through the framework's application arc of briefing (prebriefing learners on the case), intrasimulation (enacting the scenario), and debriefing (structured reflection linking experience to theory and practice)
+
 ## Related Designs
 
 - [Three-phase clinical simulation framework: preparation, participation and debriefing](clinical-simulation-three-phase-framework-caregivers.md)

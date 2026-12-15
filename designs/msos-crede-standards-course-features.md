@@ -42,6 +42,9 @@ Table 1.1 maps Making Sense of SCIENCE course features onto the CREDE Five Stand
 ### Claims
 - [Msos No Ell Student Gains](../claims/msos-no-ell-student-gains.md) [~M]
 
+## Patterns Used
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): teaching middle school science to English language learners through collaborative investigations, sense-making discussions, and reading/writing/speaking activities that jointly build science content understanding and academic English proficiency
+
 ## Related Designs
 - 
 

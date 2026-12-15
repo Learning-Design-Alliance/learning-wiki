@@ -41,6 +41,9 @@ At the studied polytechnic, students work on a single problem for a whole day in
 ### Claims
 - [Engagement Increases Gradually Pbl Day](../claims/engagement-increases-gradually-pbl-day.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the one-day cycle as problem-first team learning: define the problem and learning goals, do self-directed study, share and re-study findings, then synthesize and evaluate the learning goals under a tutor
+
 ## Related Designs
 - 
 

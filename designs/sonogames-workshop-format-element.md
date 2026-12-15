@@ -44,6 +44,9 @@ SonoGames was a four-hour workshop at the Centre for Innovation in Medical Educa
 ### Claims
 - [Se Gains After Game Based Simulation Radiology](../claims/se-gains-after-game-based-simulation-radiology.md) [+M]
 
+## Patterns Used
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): structuring the four-hour workshop as an inter-team tournament: interactive lectures brief the content, resident teams compete in sequenced timed ultrasound-simulator challenge rounds with medals for the winners, and a grand debriefing closes the event
+
 ## Related Designs
 - 
 

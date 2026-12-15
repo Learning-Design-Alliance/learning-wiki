@@ -43,6 +43,9 @@ The article contrasts two assignment models for multi-tier reading intervention.
 - [Students initially eligible for Tier 2 in Dynamic RTI had significantly higher reading outcomes than Tier 2-eligible students in Typical RTI who had to wait](../claims/tier2-eligible-dynamic-outperform-waiting-tier2.md) [+W]
 - [Students initially eligible for Tier 3 who received Tier 3 intervention immediately achieved higher Brief Reading scores than Tier 3-eligible students who waited until Session 3](../claims/tier3-immediate-higher-brief-reading.md) [+W]
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): The design's two RTI models both run the pattern's phases in a first-grade reading setting — universal September screening flags at-risk readers, all students receive core Tier 1 instruction, progress monitoring recurs on a fixed 8-week schedule, and non-responders are escalated to Tier 2 or Tier 3 small-group/intensive intervention — with the design varying only the timing of that escalation
+
 ## Related Designs
 
 - [Eight-week tier movement cycles with fast-tracking and exit rules aligned to report card periods](eight-week-tier-movement-fast-tracking.md)

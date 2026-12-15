@@ -42,6 +42,9 @@ A simulation-based educational design comprising 3 structured components aligned
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the whole session as a prebriefing that establishes psychological safety and objectives, an immersive high-fidelity manikin scenario, and a structured reflective debriefing
+
 ## Related Designs
 
 - [Four faculty-designed community care simulation scenarios in a high-fidelity laboratory with prebriefing, enactment and debriefing](ccs-four-scenario-community-care-simulation-activity.md)

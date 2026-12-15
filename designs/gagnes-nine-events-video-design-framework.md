@@ -39,6 +39,9 @@ The article designed its interactive educational video based on Gagné's nine ev
 ### Claims
 - 
 
+## Patterns Used
+- [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md): structuring the interactive educational video's sequence for teaching oral medication administration according to the nine events
+
 ## Related Designs
 - 
 

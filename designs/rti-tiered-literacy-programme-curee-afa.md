@@ -39,6 +39,9 @@ RTI is a targeted, tiered approach to identifying the needs of low-achieving pup
 ### Claims
 
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): organising the literacy programme as universal screening of Year 6 pupils, whole-class preventive teaching, and escalation of non-responders through small-group (Tier 2) and one-to-one (Tier 3) intervention, with progress tracked at fixed mid- and end-of-intervention points using the tracking tools
+
 ## Related Designs
 
 - [Dynamic RTI versus Typical RTI: two models for timing assignment to multi-tier reading intervention](dynamic-vs-typical-rti-assignment-models.md)

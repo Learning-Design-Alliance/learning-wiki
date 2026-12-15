@@ -45,6 +45,9 @@ A project-based lab for third-year fundamental physics students at Paris-Sud, or
 - [Arduino Open Projects All Pairs Produced Working Setups](../claims/arduino-open-projects-all-pairs-produced-working-setups.md) [+M]
 - [Open Project Students Emphasize Experimental Process](../claims/open-project-students-emphasize-experimental-process.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Running the five-day project period as student-defined open-ended projects—pairs choose their own phenomenon to study (no pre-made topic list), with teachers validating feasibility and mentoring, culminating in an oral defense and written report
+
 ## Related Designs
 
 - [Low-budget Arduino-based sensor kit with datasheet calibration for CanSat atmospheric measurement](cansat-arduino-low-budget-sensor-kit.md)

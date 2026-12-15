@@ -39,6 +39,9 @@ A teacher-delivered rhythm training program of four short daily tasks totalling 
 ### Claims
 - [Rhythm Training Improves Synchronization Only](../claims/rhythm-training-improves-synchronization-only.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing rhythm practice as short daily 5-minute sessions sustained across a 10-week schedule rather than massed training
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ A 10-week basketball curricular plan for junior high PE: "The curricular unit of
 ### Claims
 - 
 
+## Patterns Used
+- [Season Format with Persisting Teams and Culminating Event](../patterns/season-format-with-persisting-teams-and-culminating-event.md): structures the 10-week basketball unit as a season in which persisting teams take duty roles and move through pre-season training, scheduled competitive rounds with records, and a post-season culminating event, per the six SE features added to the TGfU plan
+
 ## Related Designs
 - 
 

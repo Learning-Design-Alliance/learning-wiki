@@ -41,6 +41,9 @@ KUHT-TV is the University of Houston's educational TV station, evaluated for ins
 - [Tv Lecture No Achievement Difference 1955](../claims/tv-lecture-no-achievement-difference-1955.md) [+M]
 - [Kuht Audience Survey 1955](../claims/kuht-audience-survey-1955.md) [+M]
 
+## Patterns Used
+- [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): running the psychology and biology sections as lecture-centered courses — televised lectures standing in for campus lectures, with twice-weekly discussion periods added in some sections
+
 ## Related Designs
 - 
 

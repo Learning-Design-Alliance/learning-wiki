@@ -42,6 +42,9 @@ An active learning methodology in which each student "chose a motor skill of the
 - [Students Applied Ml Elements In Learning By Doing](../claims/students-applied-ml-elements-in-learning-by-doing.md) [+M]
 - [Active Ml Course Increased Pt Student Self Efficacy](../claims/active-ml-course-increased-pt-student-self-efficacy.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Students choose a personally meaningful motor skill, define their own performance goal and measures, iterate through 10 weeks of practice with instructor feedback and biweekly reflection, and culminate in a demonstration of skill level plus a written paper with recommendations
+
 ## Related Designs
 - 
 

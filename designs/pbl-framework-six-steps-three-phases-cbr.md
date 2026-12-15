@@ -39,6 +39,9 @@ The article's framework, built from a thematic synthesis of 14 articles on PBL, 
 ### Claims
 - [Pbl Perceived Effective Cbr Competence 133 Students](../claims/pbl-perceived-effective-cbr-competence-133-students.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): Running its course sequence as a problem-centred unit: students start from a problem scenario, identify what they know and their knowledge gaps, then move through self-directed learning and reporting with tutor guidance, judged on learning rather than problem solving alone
+
 ## Related Designs
 - 
 

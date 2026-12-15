@@ -40,6 +40,9 @@ The curriculum organizes content into four coordinated tracks connecting discipl
 ### Claims
 - 
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): running the four discipline tracks (ME, Build, EE, CS+AI) as separate focused instruction that converges on one shared robot artifact, with dependency gates like the power-on check and standing test serving as the points where the disciplines combine
+
 ## Related Designs
 
 - [MLME: an open-access, project-based AI curriculum for thermal engineering totaling 39.1 hours with four core projects and three optional projects](mlme-course-thermal-ai-curriculum.md)

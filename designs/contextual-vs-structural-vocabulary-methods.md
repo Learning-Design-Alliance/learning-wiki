@@ -40,6 +40,9 @@ The article contrasts two vocabulary-teaching frameworks. The contextual approac
 
 - [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](../claims/structural-method-outperforms-contextual-posttest-vocabulary.md) [+W]
 
+## Patterns Used
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): its structural-method lesson sequence teaches prefixes, roots and suffixes as a part inventory and has learners repeatedly decompose and generate words from those parts to infer and modify meaning
+
 ## Related Designs
 
 - [Structural method of teaching vocabulary (SMTV)](structural-method-teaching-vocabulary.md)

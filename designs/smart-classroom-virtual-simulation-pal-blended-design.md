@@ -44,6 +44,9 @@ An instructional design for basic nursing courses that, in the article's words, 
 - [Smart Classroom Blended Higher Theory And Practical Scores](../claims/smart-classroom-blended-higher-theory-and-practical-scores.md) [+M]
 - [Independent Learning Ability Dimensions Higher Blended Group](../claims/independent-learning-ability-dimensions-higher-blended-group.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning preclass theory to online microclasses and task sheets on the platform while reserving in-person time for Rain Classroom interaction, virtual-simulation lab practice, and paired PAL with scoring
+
 ## Related Designs
 - 
 

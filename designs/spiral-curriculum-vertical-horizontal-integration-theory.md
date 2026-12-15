@@ -41,6 +41,9 @@ The article describes the spiral curriculum as an integrated design "designed to
 - [Spiral Curriculum Better Concussion Mechanism Knowledge](../claims/spiral-curriculum-better-concussion-mechanism-knowledge.md) [+M]
 - [Spiral Curriculum More Formal Concussion Hours](../claims/spiral-curriculum-more-formal-concussion-hours.md) [+M]
 
+## Patterns Used
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): structuring the medical program as horizontally integrated, theme-based units (e.g., body-system blocks) that weave basic-science disciplines together and vertically revisit clinical themes at increasing depth across training
+
 ## Related Designs
 - 
 

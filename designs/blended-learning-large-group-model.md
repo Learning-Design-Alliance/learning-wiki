@@ -40,6 +40,9 @@ The article presents a model for incorporating blended learning into large group
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): splitting each topic's delivery by what each mode does best in a large university course — keeping one face-to-face overview lecture, moving remaining content into short online modules with interactive questions and quizzes, and closing each topic with an in-person integration and feedback session
+
 ## Related Designs
 - 
 

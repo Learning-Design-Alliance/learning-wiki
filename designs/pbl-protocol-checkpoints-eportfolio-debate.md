@@ -39,6 +39,9 @@ The protocol is a group work-based, learner-centred, problem-oriented teaching d
 ### Claims
 - [Pbl Perceived Effective Cbr Competence 133 Students](../claims/pbl-perceived-effective-cbr-competence-133-students.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the 13-week course as problem-first units in which groups of six analyse assigned real-world community problem scenarios, generate hypotheses, then pursue self-directed study and present at module checkpoints, so instruction follows the problem attempt and CBR theory is applied to practice
+
 ## Related Designs
 - 
 

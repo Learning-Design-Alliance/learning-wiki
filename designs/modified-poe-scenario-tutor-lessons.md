@@ -40,6 +40,9 @@ The lessons follow a sequence in which tutors see a scenario, predict the best a
 - [No Condition Main Effect Mcq Vs Open Response Posttest](../claims/no-condition-main-effect-mcq-vs-open-response-posttest.md) [+M]
 - [Mcq Only Faster Completion Time](../claims/mcq-only-faster-completion-time.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each scenario-based tutor lesson as a predict–observe–explain sequence, where tutors commit to a prediction about the best approach for a scenario, observe the research-recommended approach during the instruction phase, and explain/reconcile their rationale against it
+
 ## Related Designs
 
 - [Modified predict-observe-explain cycle for scenario-based tutor lessons with pretest/posttest transfer scenarios](modified-poe-scenario-tutor-lesson.md)

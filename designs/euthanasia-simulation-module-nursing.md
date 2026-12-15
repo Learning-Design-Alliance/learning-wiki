@@ -43,6 +43,9 @@ A simulation module developed to prepare nursing students for dealing with a eut
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the module as a preparatory phase (online module, good-practice video, scenario orientation) before the euthanasia role-play, closed by a structured debriefing session
+
 ## Related Designs
 - 
 

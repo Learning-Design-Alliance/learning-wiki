@@ -42,6 +42,9 @@ The article's curriculum is a guided-inquiry active-learning case study in which
 - [Students Discover Ug Exponential Growth Covid](../claims/students-discover-ug-exponential-growth-covid.md) [+M]
 - Sirv Predicts Unfitted Holiday Data [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): students construct increasingly complex epidemiological models in spreadsheets, test each against US cases-per-day data via least-squares fitting, and revise the model by adding parameters only when data discrepancies call for them
+
 ## Related Designs
 - 
 

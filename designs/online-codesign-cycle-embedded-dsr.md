@@ -39,6 +39,9 @@ The study embeds participatory design into the design science research methodolo
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the co-design cycle runs an iterative design process—planning, exploring, designing, discussing, and evaluating—in which higher education students generate and refine artifacts (mini games) against the challenge of building computational-thinking games, adapted to an online participatory setting
+
 ## Related Designs
 - 
 

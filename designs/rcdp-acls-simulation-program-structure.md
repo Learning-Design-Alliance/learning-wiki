@@ -43,6 +43,10 @@ The article's program combines Ludlow's preparation, orientation, and pre-briefi
 - [Rcdp Second Simulation Performance Communication Gains](../claims/rcdp-second-simulation-performance-communication-gains.md) [+M]
 - [RCDP can impose high cognitive load and lower learning satisfaction compared to traditional training, per prior literature cited by the authors](../claims/rcdp-cognitive-load-and-satisfaction-concerns.md) [-W]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): its core practice cycle runs the pattern's phases—brief simulation attempt, corrective feedback (video review plus on-the-spot corrections), rerun of the scenario with restarting and increasing complexity, closed by a debrief—adapted to team ACLS resuscitation training
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each session follows the fixed three-phase arc, with Ludlow's standardized three-stage prebriefing before the simulated cardiac arrest case and a structured gather-analysis-summarize debriefing after it
+
 ## Related Designs
 
 - [Standardized simulation session structure of pre-briefing, brief simulation, and structured debriefing using the 4Es technique](prebriefing-brief-simulation-debriefing-4es-structure.md)

@@ -43,6 +43,9 @@ A program of three psychiatric emergency scenarios — olanzapine post-injection
 - [Simulation Training Increases House Officer Confidence Psychiatric Emergencies](../claims/simulation-training-increases-house-officer-confidence-psychiatric-emergencies.md) [+M]
 - [Confidence gains after psychiatric simulation training are significant for each scenario: post-injection syndrome, deliberate self-harm, and non-fatal hanging](../claims/scenario-specific-confidence-gains-psychiatric-simulation.md) [+W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures each 2-hour psychiatric emergency scenario as a psychological-safety prebrief, immersive enactment with props and actors in small groups, and a PEARLS debriefing
+
 ## Related Designs
 
 - [Clinical Scenario Simulation Course (CSSC): a standardized Briefing–Facilitation–Debriefing simulation program for ANE management](cssc-briefing-facilitation-debriefing-model.md)

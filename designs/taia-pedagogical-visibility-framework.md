@@ -41,6 +41,9 @@ TAIA is the framing model of this study: a classroom orchestration system that i
 - [Taia Teacher Action Distribution Shift](../claims/taia-teacher-action-distribution-shift.md) [+M]
 - [Taia Inquiry Centered Loop Lsa](../claims/taia-inquiry-centered-loop-lsa.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its rural eighth-grade science lessons as a scaffolded inquiry cycle — orienting problem, hypothesis formulation, controlled experimentation, and evidence-based argumentation — with the WeInquiry platform decomposing and externalizing each phase for teacher orchestration
+
 ## Related Designs
 
 - [Stripling's social inquiry model as the pedagogic framework for the app's scaffolds](stripling-social-inquiry-model-framework.md)

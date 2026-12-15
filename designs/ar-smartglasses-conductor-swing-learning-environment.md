@@ -44,6 +44,9 @@ An AR application written in Unity running on the Microsoft HoloLens 2 that over
 ### Claims
 - [Ar Lorentz Force Sus 80 Excellent Usability](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+M]
 
+## Patterns Used
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): streaming live current and displacement measurements from the instrumented conductor swing into real-time AR overlays of field vectors, field lines, and the right-hand rule, so students link the unfolding physical phenomenon to its canonical physics representations
+
 ## Related Designs
 - 
 

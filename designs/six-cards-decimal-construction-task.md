@@ -39,6 +39,9 @@ The six-cards task presents "Six cards containing the digits 0, 0, 5, 8, 4, and 
 ### Claims
 - [Argumentation Mechanisms Mediate Bug Repair](../claims/argumentation-mechanisms-mediate-bug-repair.md) [+W]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): having each student commit to a constructed decimal, then juxtapose it with their partner's conflicting answer and argue (with calculator checks) which is correct before revising to agreement
+
 ## Related Designs
 - 
 

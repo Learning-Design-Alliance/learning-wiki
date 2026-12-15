@@ -41,6 +41,9 @@ A research-based OnRamp tutorial for the lock-in amplifier, built from professor
 - [Lia Tutorial Case1 Prepost Score Gain](../claims/lia-tutorial-case1-prepost-score-gain.md) [+M]
 - [Lia Tutorial Case2 Prepost Score Gain](../claims/lia-tutorial-case2-prepost-score-gain.md) [+M]
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): its integrated LIA simulation serves as the concrete world view while questions make students predict outputs from input parameter sets and reconcile them with the tutorial's mathematical and conceptual explanations, linking representations to connect conceptual and mathematical aspects of LIA operation
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ The article describes PST as the systematic learning and practice of psychologic
 - [Pst Improves Team Cohesion Youth Basketball](../claims/pst-improves-team-cohesion-youth-basketball.md) [+M]
 - [Pst Increases Self Confidence Youth Basketball](../claims/pst-increases-self-confidence-youth-basketball.md) [+M]
 
+## Patterns Used
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): structuring the PST program as a three-phase sequence — education on the rationale and importance of psychological skills, instructor-guided acquisition and rehearsal of the techniques, then athletes applying the skills on their own in real competition and practice — mirroring SIT's conceptualization, skill acquisition/rehearsal, and application/follow-through phases
+
 ## Related Designs
 - 
 

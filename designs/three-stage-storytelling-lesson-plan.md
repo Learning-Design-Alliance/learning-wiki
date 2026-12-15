@@ -41,6 +41,9 @@ The article's storytelling treatment was organized as a lesson plan "had three s
 - [Storytelling Approach Vocabulary Posttest Advantage Young Efl](../claims/storytelling-approach-vocabulary-posttest-advantage-young-efl.md) [+M]
 - [Storytelling Boosts Young Efl Learner Interest Rate](../claims/storytelling-boosts-young-efl-learner-interest-rate.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing the EFL lesson around one story: pre-teaching key vocabulary with pictures and gestures, telling the story interactively with PowerPoint support, then consolidating through vocabulary games and role-play of the story
+
 ## Related Designs
 - 
 

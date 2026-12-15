@@ -40,6 +40,9 @@ A teaching design that reorganizes the BSE course around systematized work proce
 ### Claims
 - [Wfc Boppps Integration Improved Academic Performance](../claims/wfc-boppps-integration-improved-academic-performance.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring the flipped-classroom sessions as BOPPPS closed loops (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary) inside the work-process-systematized bioseparation course, per the design's BOPPPS-integration claim
+
 ## Related Designs
 
 - [System of specialized courses based on a single problem with professionally-oriented interdisciplinary relationships](specialized-courses-single-problem-system.md)

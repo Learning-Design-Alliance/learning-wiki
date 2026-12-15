@@ -44,6 +44,9 @@ The article concludes that a blended reflective approach is "a practical, cost-e
 - [Within Group Pc Gains Both Groups Geriatric](../claims/within-group-pc-gains-both-groups-geriatric.md) [+M]
 - [A blended professional holistic reflective learning program produced significant time-by-group interaction effects on overall professional competency and all six of its dimensions in geriatric nursing internship students](../claims/gee-time-group-interaction-pc-geriatric-nursing.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): delivering the holistic reflective learning program across online teaching, activity assessment, and written feedback combined with in-person geriatric clinical practice
+
 ## Related Designs
 - [Blended Phr Learning Program Geriatric](blended-phr-learning-program-geriatric.md)
 

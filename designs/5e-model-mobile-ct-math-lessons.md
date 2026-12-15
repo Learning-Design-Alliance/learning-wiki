@@ -43,6 +43,9 @@ The article uses the 5E instructional model (engagement, exploration, explanatio
 
 - [Students developed communication and collaboration skills through group-based app design](../claims/students-collaboration-app-design.md) [+W]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the mobile app development mathematics lessons into the five Engage–Explore–Explain–Elaborate–Evaluate phases, with each stage mapped to app development activities
+
 ## Related Designs
 
 - [Mobile CT framework adapting Brennan and Resnick's CT framework for App Inventor-based mathematics learning](mobile-ct-framework-app-inventor-math.md)

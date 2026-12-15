@@ -42,6 +42,9 @@ Each PPC meeting follows a defined eight-phase procedure: problem appointment, p
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): each meeting runs a fixed staged problem-solving heuristic on a real, non-routine career problem — identify and describe the problem, question the situation, explore alternative behaviors, design solutions, carry them out as homework, and look back in a feedback round — so adolescents repeatedly practice problem solving as a transferable procedure
+
 ## Related Designs
 - 
 

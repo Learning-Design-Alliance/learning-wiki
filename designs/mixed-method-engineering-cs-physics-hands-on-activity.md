@@ -40,6 +40,9 @@ The article's educational design adopts "a mixed method that is based on applyin
 ### Claims
 - [Hands On Gamma Spectroscopy Increases Student Awareness](../claims/hands-on-gamma-spectroscopy-increases-student-awareness.md) [+M]
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): teaching basic physics of environmental radioactivity entirely inside an authentic nuclear-engineering task — in-situ gamma spectroscopy and outdoor surveying with real detectors and CS data-analysis tools — so the physics concepts are learned through their genuine use in the partner disciplines
+
 ## Related Designs
 - 
 

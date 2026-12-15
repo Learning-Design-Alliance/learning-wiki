@@ -39,6 +39,9 @@ A three-task design pattern for A-5E-STEM science units. The first task "begins 
 ### Claims
 - [A5E Stem Greater Achievement Than 5E Stem And Didactic](../claims/a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): structuring the science unit's instruction as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, with learning content and hands-on activities designed for each E and argumentation integrated into the appropriate phases
+
 ## Related Designs
 - 
 

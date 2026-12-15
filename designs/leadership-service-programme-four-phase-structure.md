@@ -39,6 +39,9 @@ The article's Table 1 organizes the leadership training programme into four phas
 ### Claims
 - 
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): the programme trains students then has them plan and carry out real voluntary service activities (practice camp, school visits, elder academy, festival events) for the community, closing with evaluation and experience sharing so the service develops their leadership, service-organization skills and empathy
+
 ## Related Designs
 - 
 

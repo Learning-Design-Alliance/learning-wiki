@@ -42,6 +42,9 @@ Each clinical scenario followed the same three-session structure: pre-briefing (
 ### Claims
 - [Empathy Changed Over Time All Groups](../claims/empathy-changed-over-time-all-groups.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each clinical scenario as a fixed three-phase arc of 10-minute pre-briefing, short simulation, and 20-minute structured 4Es debriefing for final-year midwifery students
+
 ## Related Designs
 
 - [Scenario-based simulation session structure: briefing, short simulation, and extended video-based debriefing using the GAS technique](briefing-simulation-gas-debriefing-structure.md)

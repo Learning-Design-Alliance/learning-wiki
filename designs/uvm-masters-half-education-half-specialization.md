@@ -39,6 +39,9 @@ At the master's level, the department pairs education study with disciplinary sp
 ### Claims
 - 
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): having candidates study education and their special subject separately, then combine both in one integrative artifact—a thesis on the special subject discussed in light of educational principles
+
 ## Related Designs
 
 - [Vermont education program pattern combining education courses, two outside subjects, secondary methods, and an educational thesis](uvm-education-requirements-pattern.md)

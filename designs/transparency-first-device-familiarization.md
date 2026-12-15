@@ -43,6 +43,9 @@ This lesson-level pattern opens a laboratory sequence with an exploratory exerci
 - [Mytech Improves Accelerometer Explanations](../claims/mytech-improves-accelerometer-explanations.md) [+M]
 - [Even motivated and talented high-school students showed serious gaps in fundamental topics, especially in collecting and correctly using experimental data](../claims/talented-students-data-collection-learning-problems-waves.md) [+W]
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): the device-familiarization exercise anchors students in the ball-and-spring world view of the accelerometer's operation and has them predict the accelerometer graphs it would produce, translating between the instrument's internal model and its canonical graphical output before any real data collection
+
 ## Related Designs
 
 - Ncsu Mytech App

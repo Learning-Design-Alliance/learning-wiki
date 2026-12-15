@@ -42,6 +42,9 @@ A STEMcoding project activity in which "students take an asteroids-like code and
 ### Claims
 - Math World Vs Computer World Verification [+M]
 
+## Patterns Used
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): planting a subtly buggy version of the collision code that students must run, detect, and explain, turning the wrong output into the verification assessment
+
 ## Related Designs
 - 
 

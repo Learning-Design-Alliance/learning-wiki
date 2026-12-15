@@ -42,6 +42,10 @@ A blended continuing-education program for ultrasound-guided spinal anesthesia c
 - [Blended Boppps Spoc Shorter Operation Time](../claims/blended-boppps-spoc-shorter-operation-time.md) [+M]
 - [High Satisfaction Blended Boppps Spoc Training](../claims/high-satisfaction-blended-boppps-spoc-training.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures its offline sessions as a BOPPPS loop — pre-assessment of entering knowledge, tutor-led theory, participatory work on clinical scenarios with 3D anatomy and simulated skills practice, then post-assessment and summary — to teach ultrasound-guided spinal anesthesia
+- [Blended Learning](../patterns/blended-learning.md): assigns program parts by mode: online (WeChat group, shared PPTs, operation videos, tutor-monitored discussion) for self-paced pre-learning and peer support, with in-person time devoted to interactive theory and hands-on simulated practice
+
 ## Related Designs
 - 
 

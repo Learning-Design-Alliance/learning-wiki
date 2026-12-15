@@ -48,6 +48,9 @@ El patrón organiza la enseñanza en cinco actividades encadenadas: indagación 
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): cycling secondary students between their everyday embedded view of shadows and the Sun's apparent motion and external models (solar-arc maqueta, globe/latitude models) to reconcile the two frames and culminate in building an oriented sundial
+
 ## Examples
 
 - [Ubicar el norte marcando la sombra de la punta de un gnomon sobre una circunferencia, en lugar de usar una brújula](../strategies/find-north-with-gnomon-shadow-curve.md): orientación sin brújula con la curva de la sombra de un gnomon

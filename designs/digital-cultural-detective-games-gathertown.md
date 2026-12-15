@@ -40,6 +40,9 @@ An instructional tool in which bilingual kindergarten teachers worked as "cultur
 ### Claims
 - [Digital Detective Games Sel Higher Posttest Csq Iri](../claims/digital-detective-games-sel-higher-posttest-csq-iri.md) [+M]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): running weekly detective-framed treasure hunts in which small teams solve sequenced culturally-themed puzzles and analyze clues on Gather.town maps, followed by post-game reflection debriefs
+
 ## Related Designs
 - 
 

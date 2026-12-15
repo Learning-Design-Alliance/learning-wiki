@@ -41,6 +41,9 @@ The Prompt Literacy Cycle is the instructional tool nested within Phase Two of t
 ### Claims
 - 
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): The design's five recursive stages (clarify purpose, craft the prompt, engage with output, refine the prompt, reflect) run the pattern's craft–interrogate–evaluate–refine–consolidate cycle as the daily structure for students' prompting practice with LLMs
+
 ## Related Designs
 - [Instructional Model Human Centered Generative Ai Engagement](instructional-model-human-centered-generative-ai-engagement.md)
 

@@ -44,6 +44,9 @@ HPBL is the article's modified PBL model in which "problem-based learning method
 - [Pbl Higher Overall Higher Order Performance Posttest](../claims/pbl-higher-overall-higher-order-performance-posttest.md) [+M]
 - [Delayed Posttest Retention Advantage Pbl](../claims/delayed-posttest-retention-advantage-pbl.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the unit as small-group work on real-world trigger problems with a tutor who guides novices explicitly (guided questions, minimal lecturing, corrective feedback), judged on individual posttest and retention outcomes
+
 ## Related Designs
 - 
 

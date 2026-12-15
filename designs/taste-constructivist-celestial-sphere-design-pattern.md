@@ -43,6 +43,9 @@ The intervention is a learning sequence of an 80-minute school module, two plane
 - [Taste Similar Limited Learning Gains Both Treatments](../claims/taste-similar-limited-learning-gains-both-treatments.md) [+M]
 - [No Gain Observer Position Questions](../claims/no-gain-observer-position-questions.md) [-M]
 
+## Patterns Used
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): cycling students between the embedded geocentric view of the sky (dome presentation, everyday Sun/star motion) and an external allocentric view built with the hands-on 3D celestial-sphere model, with explicit mapping between the two reference frames
+
 ## Related Designs
 - 
 

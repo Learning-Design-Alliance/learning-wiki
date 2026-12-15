@@ -44,6 +44,9 @@ A 16-week (25-hour) in-service PD model for Kindergarten to Grade 3 educators, b
 - [Year1 Pd Teacher Student Gains](../claims/year1-pd-teacher-student-gains.md) [+M]
 - [Year2 Pd Mixed Effects](../claims/year2-pd-mixed-effects.md) [~W]
 
+## Patterns Used
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): the 16-week teacher course runs as interleaved strands — teachers engage with mathematics themselves, study numerical-cognition research on how young children learn number, and implement and assess classroom activities with their own K-3 students between sessions, with the research serving as a base and point of return tying practice back to theory
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ Forskarkursen ("The science course") is a special course at Hulebäcksgymnasiet 
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the course sequences months of weekly preparatory training (reading scientific papers, discussing ethical dilemmas) into a one-week research stint inside a university research group, culminating in an authentic research artifact (report and poster presentation)
+
 ## Related Designs
 - 
 

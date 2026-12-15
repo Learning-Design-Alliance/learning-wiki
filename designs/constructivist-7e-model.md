@@ -40,6 +40,9 @@ The 7E model is an instructional model for constructivism developed by the BSCS 
 - [7E Model Higher Science Achievement Secondary](../claims/7e-model-higher-science-achievement-secondary.md) [+M]
 - [7E Posttest No Difference Across Iq Groups](../claims/7e-posttest-no-difference-across-iq-groups.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): runs the five-phase constructivist cycle (Engage, Explore, Explain, Elaborate, Evaluate) — extended with Elicit and Expand — as unit-wise lesson plans with teaching aids for Class IX physical science
+
 ## Related Designs
 - 
 

@@ -39,6 +39,9 @@ The course organized preventive medicine content into "five distinct case themes
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the course so each case's content is delivered as online video self-study (280 minutes per case plus virtual simulation) while the in-person periods are reserved for interactive case-teaching sessions
+
 ## Related Designs
 - 
 

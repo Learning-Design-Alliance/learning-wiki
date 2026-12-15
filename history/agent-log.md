@@ -5,6 +5,39 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-15 · 76 patterns mined from the designs, and 873 designs linked to the patterns they use
+
+The graph-task study found the wiki had 54 patterns and 18 of 6,889 designs linking one, so nothing connected a
+pattern to the courses that run it. At the maintainer's direction (2026-12-14) patterns were mined from the designs
+and strategies before any search re-run, each drafted as a sequence of phases on wiki elements (the spec resolves an
+element to the Lazuli packs and components that realise it; pages name no pack, maintainer's choice).
+
+- **Mining** (`scripts/mine_patterns.py --mine`, $8.88): every strategy screened, 586 seeds (377 design clusters and
+  209 strategies), each drafted by one model and checked by another; 150 candidates both agreed were new and general.
+- **Joining** (`--join`, $0.96): two models judged 488 close candidate pairs and each candidate against its three
+  nearest existing patterns. Single linkage chained unrelated candidates (BOPPPS, story-based lessons and drama in one
+  group), so a group now joins only when both models put every pair in it together: 117 groups, 13 folded into an
+  existing pattern. 60 of 152 drafted element gaps were matched to an existing canonical element by both models.
+- **Pages** (`scripts/write_mined_patterns.py`, $32): 79 groups were new and met the promotion rule. Jigsaw is
+  already an alias of `fostering-communities-of-learning-fcl`, and a cognitive-behavioural therapy programme is not
+  instruction; both were skipped. One model wrote each page in the conditional-model format from a fixed list of
+  claims (its designs' claims and the nearest by embedding, each with its capped marker); code checked links,
+  capped markers and ran `check_design_page.py`; a second model read the page against the same claim text and listed
+  unsupported statements, and the writer revised up to five rounds. **76 written, 1 held**
+  (`creative-thinking-development-sequence`). `## Phases and elements` and `## Key Sources` are written by code,
+  never by a model. The record is `eval/mine-patterns/`.
+- **Links** (`scripts/link_design_patterns.py --all`, $6.63): every design against its six nearest patterns plus its
+  mined one; one model proposes, a second confirms. 2,284 designs had a proposal, and **873 designs gained 893 links
+  across 107 patterns** (from 18). The second model is strict (about one proposal in four survives), which is the
+  intended error. Decisions are committed in `eval/design-patterns/decisions.ndjson`; it now runs on every batch's
+  new designs (`run_scrape_batch.py`, after settling).
+
+Same-name strategies (`strategies/differentiated-instruction`, `service-learning`, `gradual-release-of-responsibility`,
+`predict-observe-explain`) were **not folded** into the new patterns as first proposed: a strategy slug is something a
+shipped course's phase can name (`strategy:`), and the strategy is the classroom recipe while the pattern is the
+general design, the same split as `design-thinking` across process and strategy. The search re-test on the relinked
+wiki is pre-registered in `eval/search/graph-relinked/`. About $49 in all.
+
 ## 2026-12-14 · Graph-task search study: graph expansion not kept; kind filter and pattern links come first
 
 A second pre-registered study (`eval/search/graph-tasks/`, PR #704 for the plan) tested typed graph expansion on

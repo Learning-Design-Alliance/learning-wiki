@@ -51,6 +51,9 @@ A reusable course-level design in which students begin with a galaxy-size invest
 - [The author predicts that after the sequence students will be able to define a measurement rule, distinguish observation from inference, convert pixels to angular quantities, use the small-angle relation, and name a claim-limiting factor.](../claims/expected-outcomes-image-to-evidence-skills.md) [+W]
 - [Students misinterpret what spectra indicate, including temperature, composition, and distance information](../claims/spectra-interpretation-misconceptions.md) [~W]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): each of the eight image-to-evidence investigations is explicitly structured as a 5E-informed session, with an Engage prompt, hands-on image acquisition and measurement, explanation, and evaluation producing a student product
+
 ## Related Designs
 
 - [OPIS! lab sequence organized around the cosmic distance ladder, in which students reproduce great astronomical discoveries with self-collected data](opis-cosmic-distance-ladder-lab-sequence.md)

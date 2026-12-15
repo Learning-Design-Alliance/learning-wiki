@@ -40,6 +40,9 @@ A computational essay is "a type of essay or report that explicitly incorporates
 ### Claims
 - [Computational Essay Creative Freedom Motivating](../claims/computational-essay-creative-freedom-motivating.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Students select an open-ended electromagnetism question (from suggested prompts or their own) and carry it through an extended 4–6 week project with scaffolds and help-desk advising, culminating in a presentation to peers
+
 ## Related Designs
 
 - [Computational Letter writing assignment in a Jupyter notebook addressed to an external reader](computational-letter-jupyter-assignment.md)

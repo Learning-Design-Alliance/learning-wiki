@@ -47,6 +47,9 @@ Three adaptive tutorials (Newton's second law, conservation of energy/work-energ
 - [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](../claims/post-tutorial-near-far-transfer-success.md) [+W]
 - [Students perform significantly better on conservation-of-energy problems where the height change is salient than on nearly identical problems with superfluous angle information, with learning gains about three times larger](../claims/surface-features-block-energy-conservation-transfer.md) [~W]
 
+## Patterns Used
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): structuring the adaptive physics tutorials as a model–coach–wean sequence that builds self-reliant problem solving
+
 ## Related Designs
 
 - [Three-method treatment of the Atwood's machine: Newton's second law for particles, centre-of-mass dynamics, and energy conservation](atwood-three-method-solution-framework.md)

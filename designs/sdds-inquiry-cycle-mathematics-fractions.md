@@ -42,6 +42,9 @@ The article adapts the Scientific Discovery as Dual Search (SDDS) model and Peda
 - [Basketball Context Better Verbal Reasoning Fractions](../claims/basketball-context-better-verbal-reasoning-fractions.md) [+M]
 - [No Empirical Feedback Effect Fraction Inquiry](../claims/no-empirical-feedback-effect-fraction-inquiry.md) [-M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the lesson sequence as an inquiry cycle — orientation, hypothesis formulation, investigation via fraction-bar experimentation, conclusion and discussion — adapted from Pedaste et al.'s cycle and SDDS to mathematical inquiry
+
 ## Related Designs
 - 
 

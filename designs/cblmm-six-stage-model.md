@@ -43,6 +43,9 @@ The CBLMM is a structured instructional model for mobile website design educatio
 - [Cblmm Skills Exceed 60 Benchmark](../claims/cblmm-skills-exceed-60-benchmark.md) [+M]
 - [Cblmm Achievement Gain Large Effect](../claims/cblmm-achievement-gain-large-effect.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): running the course as a blend in which asynchronous online self-study (stage 1) precedes in-person sessions devoted to lectures, group activities, and project presentations (stages 2–6)
+
 ## Related Designs
 - 
 

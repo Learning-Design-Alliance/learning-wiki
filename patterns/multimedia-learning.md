@@ -200,6 +200,15 @@ This pattern is scoped to explanations of structures, processes and relations pr
 - [Integrate animated video education into pre-procedural patient education](../strategies/animated-video-preprocedural-education-strategy.md)
 - [Pause real-time field simulations to render static LIC images connecting dynamic and standard representations](../strategies/pause-simulation-static-lic-strategy.md)
 - [Provide real-time in-notebook visual guidance instead of relying on written instructions alone](../strategies/in-notebook-real-time-execution-guidance.md)
+- [Bespoke: a five-stage pipeline that regenerates a complete industry-personalized lecture video from a seed transcript](../designs/bespoke-lecture-video-generation-pipeline.md)
+- [Dual CTML-CLT framework with Gagné's Nine Events guiding segmented-interactive video design](../designs/ctml-clt-gagne-framework-segmented-video.md)
+- [Five-category artifact taxonomy for evaluating AI-generated images](../designs/five-category-ai-image-artifact-taxonomy.md)
+- [The lightning-formation multimedia lesson used in Mayer and Moreno's 1998 split-attention study](../designs/lightning-formation-multimedia-lesson.md)
+- [Ultrasound teaching videos segmented step by step and designed around Mayer's multimedia learning principles](../designs/segmented-multimedia-ultrasound-video-design.md)
+- [Six-stage cascade architecture for end-to-end instructional video generation](../designs/six-stage-instructional-video-cascade.md)
+- [SPOT presentation design considerations for engaging, story-driven slides](../designs/spot-presentation-design-considerations.md)
+- [ViST course: two multimedia-designed ultrasound teaching videos plus trained student peer tutors with faculty back-up](../designs/vist-video-student-tutor-ultrasound-course.md)
+- [Customized web-based tool supporting PS and traditional course groups](../designs/web-based-tool-cp-course.md)
 
 ## Related Patterns
 

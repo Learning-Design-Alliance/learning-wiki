@@ -44,6 +44,9 @@ The article frames situational simulation teaching as an immersive approach that
 - [Sst Higher Clinical Thinking Scores Rct](../claims/sst-higher-clinical-thinking-scores-rct.md) [+M]
 - [Sst Higher Epa Scores Compliance](../claims/sst-higher-epa-scores-compliance.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its SST session as a prepare–enact–debrief arc: pre-class preparation and quizzes ready second-year emergency medicine residents, they enact a timed deteriorating hypovolemic shock scenario on high-fidelity mannequins, and instructor debriefing with post-class personalized feedback consolidates the experience into transferable clinical thinking
+
 ## Related Designs
 - 
 

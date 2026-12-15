@@ -42,6 +42,9 @@ A classroom activity in which students estimate the footprint of an everyday ite
 ### Claims
 - [Footprinting Unit Independent Calculations](../claims/footprinting-unit-independent-calculations.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): students first commit to an explicit preliminary footprint estimate via a Q=mcΔT calculation, then measure the actual outcome by boiling water with timers and meters, then reflect to reconcile the initial calculation with what the measurement and the footprint definition include
+
 ## Related Designs
 - 
 

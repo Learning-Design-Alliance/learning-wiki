@@ -227,6 +227,7 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [Design educator preparation around pedagogical alignment, tightly linked clinical experiences, and a developmental approach to educator learning](../strategies/preparation-program-design-three-strategies.md)
 - [Video-based coaching cycles in which teachers analyze their own discussions, practice talk moves, and reflect on effectiveness](../strategies/video-based-strengths-based-coaching-cycles.md)
 - [MyTeachingPartner video-based coaching cycle for supporting curriculum implementation](../strategies/mtp-video-based-coaching-cycle-strategy.md)
+- [PAX GBG + MTP combined classroom management program](../designs/pax-gbg-mtp-combined-program.md)
 
 ## Key Sources
 - Darling-Hammond, L., Hyler, M. E., & Gardner, M. (2017). Effective teacher professional development. *Learning Policy Institute*. [doi:10.54300/122.311](https://doi.org/10.54300/122.311)

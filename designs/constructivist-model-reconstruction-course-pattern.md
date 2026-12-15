@@ -45,6 +45,9 @@ The restructured Introductory Astronomy course was "lecture-free, problem-center
 
 - [Traditional Lecture / Reading / Midterm / Final Assessment](../patterns/traditional-lecture-based-instruction.md)
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the course as a cycle in which students construct their own cosmology models, confront them with observations such as retrograde motion and the phases of Venus, and iteratively rebuild improved models through group discussion and facilitation
+
 ## Examples
 
 - [Six recommendations for fostering reflective judgment in introductory college science](../strategies/six-recommendations-fostering-reflective-judgment.md)

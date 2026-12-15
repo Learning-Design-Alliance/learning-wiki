@@ -43,6 +43,9 @@ A digital learning platform developed for a university 3D modeling course, desig
 - [Experimental Group Higher Posttest Than Control](../claims/experimental-group-higher-posttest-than-control.md) [+M]
 - [85 Percent Satisfaction Ai Platform](../claims/85-percent-satisfaction-ai-platform.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): grading practical assignments, where Gemini assesses only within the rubric's constrained role and instructors verify and approve the final grades
+
 ## Related Designs
 - 
 

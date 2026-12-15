@@ -46,6 +46,9 @@ A 50-minute daily reading intervention class taught during an elective period in
 - [Grade8 Intensive Reading Comprehension Gain](../claims/grade8-intensive-reading-comprehension-gain.md) [+M]
 - [Grade8 Intensive Reading Word Identification Gain](../claims/grade8-intensive-reading-word-identification-gain.md) [+M]
 
+## Patterns Used
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): diagnosing each student's reading profile from posttest and biweekly CBM data, then varying the weekly allocation of minutes across phonics, word study, fluency, vocabulary, and comprehension per profile and regrouping/adjusting lessons as ongoing progress evidence arrives
+
 ## Related Designs
 - 
 

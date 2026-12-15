@@ -39,6 +39,9 @@ sources:
 ### Claims
 - 802X Enrollment 43758 84 Percent Male [+M]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the electricity-and-magnetism lectures as 5-10 minute recorded segments interrupted by machine-graded multiple-choice questions, with weekly homework sets as the follow-up application
+
 ## Related Designs
 - 
 

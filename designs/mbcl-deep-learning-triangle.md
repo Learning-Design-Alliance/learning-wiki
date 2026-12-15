@@ -45,6 +45,9 @@ The authors propose an MBCL deep learning model in which students' cooperative s
 - [Mbcl Table Grades Increase Over Semester](../claims/mbcl-table-grades-increase-over-semester.md) [+M]
 - [Students approved the MBCL platform, with survey mean scores ranging from 3.47 to 4.17 on a 5-point Likert scale](../claims/mbcl-student-approval-survey.md) [+W]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): the design runs the feedback loop in real time: students' cooperative study progress on shared whiteboards surfaces their thinking, the instructor reviews it instantly to diagnose difficulties and give targeted advice, and students then do additional cooperative study that revisits and applies the ideas
+
 ## Related Designs
 
 - [MBCL platform: iPad, Apple Pencil, LiveBoard, Google Forms, Google Drive, and Blackboard for in-class cooperative learning](mbcl-platform.md)

@@ -41,6 +41,9 @@ When choosing a lab activity to meet iterative experimentation and quantitative 
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the lab as an iterative cycle in which students collect data on linearly related variables, quantitatively compare two competing models' predictions against the messy data, and revise the experimental procedure until the discrepancies resolve and one model is distinguished
+
 ## Related Designs
 
 - [Quantitative comparison tool set with decision tree (t′-score, weighted χ2, residual plots)](quantitative-comparison-tools-decision-tree.md)

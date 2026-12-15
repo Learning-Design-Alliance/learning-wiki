@@ -39,6 +39,9 @@ Each treatment session followed a three-part structure for exploiting video clip
 ### Claims
 - [Authentic Video Improves Efl Vocabulary](../claims/authentic-video-improves-efl-vocabulary.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each EFL vocabulary session as a three-phase arc around a short video clip: pre-movie questions to activate schemata, watching the clip as shared input with note-taking, and post-movie vocabulary practice and discussion
+
 ## Related Designs
 - 
 

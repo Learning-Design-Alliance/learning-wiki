@@ -40,6 +40,9 @@ A randomized experiment embedded in a working problem-based medical curriculum a
 ### Claims
 - Pbl Discussion Prior To Text Increases Accurate Recall [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the problem-first phase of its sequence: trained tutorial groups discuss a curriculum problem to elicit what they know before instruction (the physiology text) follows
+
 ## Related Designs
 - 
 

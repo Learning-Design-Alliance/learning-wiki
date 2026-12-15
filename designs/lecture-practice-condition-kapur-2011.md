@@ -40,6 +40,9 @@ The lecture and practice condition is the traditional baseline against which pro
 - [Pf Outperformed Lp Fcps Post Test Problems](../claims/pf-outperformed-lp-fcps-post-test-problems.md) [+M]
 - [Fcps Lp Difference Not Significant](../claims/fcps-lp-difference-not-significant.md) [+M]
 
+## Patterns Used
+- [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): Serving as the traditional baseline condition in which the same teacher delivers lecture followed by practice, against which the other instructional designs' post-test problem solving is compared
+
 ## Related Designs
 - 
 

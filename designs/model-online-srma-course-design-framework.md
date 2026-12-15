@@ -46,6 +46,9 @@ The article proposes a model online SR/MA course that integrates self-paced and 
 - [Proposed course provides highest human interaction among compared courses](../claims/proposed-course-highest-human-interaction.md) [+W]
 - [Proposed course is the only compared course with individualized expert feedback on assignments](../claims/proposed-course-only-individualized-expert-feedback.md) [+W]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structures the whole course as an ask–acquire–appraise–apply cycle in which learners formulate an answerable review question, run structured literature searches, critically appraise and quality-assess sources under PRISMA, and apply the findings in a real learner-performed systematic review/meta-analysis project
+
 ## Related Designs
 - 
 

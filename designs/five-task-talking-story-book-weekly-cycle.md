@@ -45,6 +45,9 @@ The article describes a weekly instructional cycle built around one talking stor
 - [Talking Story Books Retelling Skills](../claims/talking-story-books-retelling-skills.md) [+M]
 - [Talking Story Books Phonics Skills](../claims/talking-story-books-phonics-skills.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing each week's instruction around one talking story book: learners listen to the read-aloud story, then retell it, answer comprehension questions, and complete follow-up tasks (phonics word completion, written story ending) that extend the story into target skills
+
 ## Related Designs
 
 - [Minimal-integration illustrated hero's-journey story woven through an existing lecture sequence](illustrated-heros-journey-story-pattern.md)

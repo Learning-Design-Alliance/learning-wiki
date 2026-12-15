@@ -45,6 +45,9 @@ A 1-h training session delivered directly after a general feedback-preparation s
 - [Training No Effect Psychological Safety Peer Assessment](../claims/training-no-effect-psychological-safety-peer-assessment.md) [~M]
 - [Training No Effect Trust Assessor Peer Assessment](../claims/training-no-effect-trust-assessor-peer-assessment.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the session's core as role-plays introduced via a detailed roadmap (prebrief), enacted in groups of six (enact), and consolidated in an open class discussion summarized into a mind map (debrief)
+
 ## Related Designs
 - 
 

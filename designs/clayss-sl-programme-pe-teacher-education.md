@@ -43,6 +43,9 @@ A service-learning programme embedded in the course on body language and motor g
 ### Claims
 - [Sl Programme Improves Sec Pst](../claims/sl-programme-improves-sec-pst.md) [+M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): structures the whole course as a community service project cycle — initial motivation, diagnosis, planning, execution, closure — in which student groups design and deliver motor-game sessions for children with functional diversity or social exclusion, linking the service to the course's didactic and social-entrepreneurship learning goals
+
 ## Related Designs
 
 - [Service-learning project on digital music competences in secondary music education](sl-music-ict-secondary-school-project.md)

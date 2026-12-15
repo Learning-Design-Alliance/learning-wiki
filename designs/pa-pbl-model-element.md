@@ -48,6 +48,9 @@ PA-PBL is a blended model in which problem-based learning sessions are facilitat
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](../claims/pa-pbl-tutor-nontutor-no-difference.md) [+W]
 - [Students' academic rankings were significantly higher after four PA-PBL sessions than after two](../claims/four-pa-pbl-rounds-beat-two-rankings.md) [+W]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): its core sequence runs problem-centred rounds—problem-first exploration of department-approved cases, then self-directed learning and knowledge sharing—adapted to clinical history-taking with peer-tutor facilitation
+
 ## Related Designs
 - 
 

@@ -45,6 +45,9 @@ A two-part narrative medicine program for Grade 3 nursing students. The theoreti
 - [Narrative Medicine Theory Practice Higher Empathy](../claims/narrative-medicine-theory-practice-higher-empathy.md) [+M]
 - [Thesis Gain Only With Practice Component](../claims/thesis-gain-only-with-practice-component.md) [+M]
 
+## Patterns Used
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): Building narrative competence and empathy by having students first interpret narrative exemplars (films and medical narrative books in the theoretical sessions) and then author their own narratives about real patients (parallel charts, diary exchange, reflective papers) during clinical practice
+
 ## Related Designs
 
 - [Twelve-session psychological skill training structure: introduction, exercises, and reflective discussion](twelve-session-pst-session-structure.md)

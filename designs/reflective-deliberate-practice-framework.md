@@ -39,6 +39,9 @@ Reflective Deliberate Practice (RDP) is a proposed synergistic debriefing framew
 ### Claims
 - [Rcdp Vs Trd No Meaningful Difference](../claims/rcdp-vs-trd-no-meaningful-difference.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): the practice half of its proposed RDP framework, in which interprofessional ED teams run short resuscitation cycles with moment-of-error coach interruption, immediate directive feedback, and rewind-and-repeat, paired alongside reflective debriefing
+
 ## Related Designs
 - [Deliberate Practice](../principles/deliberate-practice.md)
 - Debriefing

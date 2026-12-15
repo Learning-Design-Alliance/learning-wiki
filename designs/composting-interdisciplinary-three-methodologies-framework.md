@@ -43,6 +43,9 @@ The article proposes composting as a curricular bridge between environmental edu
 ### Claims
 - [Temperature Monitoring Maturation Phase Identification](../claims/temperature-monitoring-maturation-phase-identification.md) [+M]
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): The design runs Biology, Physics and Chemistry content (biodegradation, thermophilic processes, respiration equations, temperature data analysis) inside the authentic real-world phenomenon of school composting, exercising all three scientific methodologies within that context rather than as isolated subject matter
+
 ## Related Designs
 - 
 

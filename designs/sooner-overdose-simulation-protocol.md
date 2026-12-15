@@ -39,6 +39,9 @@ A three-component simulation protocol — standardized video briefing, a staged 
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running the overdose training as a standardized video briefing, an enacted near-fatal overdose scenario on a manikin, and a PEARLS-adapted debriefing
+
 ## Related Designs
 - 
 

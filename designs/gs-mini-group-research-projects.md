@@ -42,6 +42,9 @@ A course component in which graduate students work in small groups of 2-4 to car
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the component from literature-review foundations and class-time interview-technique practice into an independent research cycle that produces an authentic artifact — analyzed student-reasoning data and a draft of research-based learning materials
+
 ## Related Designs
 - 
 

@@ -48,6 +48,9 @@ A lesson-level design pattern the article demonstrates with an Italian fifth-gra
 
 - [Multimedia Learning](../patterns/multimedia-learning.md)
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): structuring its slides as words paired with relevant pictures — printed words next to images, narration with visuals, signaling and gradual build-up from key terms to sentences — to make second-language social-studies content comprehensible for emergent bilinguals
+
 ## Examples
 -
 

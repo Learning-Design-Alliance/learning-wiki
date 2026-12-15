@@ -43,6 +43,9 @@ The paper draws four principles from the education literature and translates eac
 ### Claims
 - [Three Structural Gaps Medical Ai Lab Teaching](../claims/three-structural-gaps-medical-ai-lab-teaching.md) [+M]
 
+## Patterns Used
+- [Constructive Alignment](../patterns/constructive-alignment.md): governing the curriculum architecture so every laboratory unit pairs an explicit outcome statement with activities and an assessment task that cannot be passed without achieving that outcome
+
 ## Related Designs
 - 
 

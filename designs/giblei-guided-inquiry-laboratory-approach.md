@@ -41,6 +41,9 @@ GIBLEI is an instructional approach that integrates hands-on laboratory experime
 - [Giblei Higher Sps Posttest Than Traditional Labs](../claims/giblei-higher-sps-posttest-than-traditional-labs.md) [+M]
 - [Giblei Within Group Sps Gain Wilcoxon](../claims/giblei-within-group-sps-gain-wilcoxon.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its eight-stage laboratory cycle in which Grade 10 biology students move from semi-structured problems through hypothesizing, experimenting, and drawing conclusions, with scaffolded teacher facilitation fading across stages
+
 ## Related Designs
 - 
 

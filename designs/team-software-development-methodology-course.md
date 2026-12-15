@@ -42,6 +42,9 @@ A blended course, Team software development methodology, designed with a Communi
 - [Team Leaders Mediate Teacher Communication](../claims/team-leaders-mediate-teacher-communication.md) [+M]
 - [Teamwork Shifts Sentiment Positive](../claims/teamwork-shifts-sentiment-positive.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the course so that self-paced study of materials happens online in Moodle while offline sessions carry discussion of cases and team project work, assigning each part to the mode that serves it
+
 ## Related Designs
 - 
 

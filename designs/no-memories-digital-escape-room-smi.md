@@ -43,6 +43,9 @@ An online, synchronous educational escape room in which players "must remember b
 - [Escape Room Reduces Stigma Nursing Students](../claims/escape-room-reduces-stigma-nursing-students.md) [+M]
 - [Escape Room Stigma Gains Maintained Six Months](../claims/escape-room-stigma-gains-maintained-six-months.md) [+M]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): running the design's core activity itself — a 60-minute, team-based online escape room where a narrative mission (discovering the character has severe mental illness) frames a linear chain of puzzles whose solutions unlock the next clues, with lock-style validation and clue support, to build SMI knowledge and reduce stigma in nursing students
+
 ## Related Designs
 - 
 

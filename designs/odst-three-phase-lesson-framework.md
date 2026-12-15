@@ -40,6 +40,9 @@ Each ODST lesson followed a "structured three-phase framework designed to suppor
 ### Claims
 - [Odst Engagement Dimensions Gains](../claims/odst-engagement-dimensions-gains.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each ODST listening lesson as pre-viewing schema activation and prediction from title and visual cues, guided viewing of the material (global viewing plus segmented replay with comprehension checks), and post-viewing response through retelling, role-play, drawing, and gist/detail follow-up tasks
+
 ## Related Designs
 - 
 

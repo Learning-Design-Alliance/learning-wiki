@@ -44,6 +44,9 @@ An undergraduate-level course at the Maryland Institute College of Art, started 
 - [Astro Animation Positive Audience Reception](../claims/astro-animation-positive-audience-reception.md) [+M]
 - [Astro Animation Student Science Learning](../claims/astro-animation-student-science-learning.md) [+M]
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): The course selects introductory astrophysics content for its authentic use in the animation students' discipline—science communication and animation practice—and runs the whole sequence inside that context: NASA scientists present research phenomena, students pick a topic and work in groups with a scientist mentor, and the hands-on work and final products (science-accurate animations screened publicly) are the partner discipline's real tasks
+
 ## Related Designs
 - 
 

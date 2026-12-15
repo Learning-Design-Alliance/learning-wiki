@@ -41,6 +41,9 @@ The POED strategy extends the Predict-Observe-Explain-Evaluate (POEE) strategy b
 - [Poed Vr Better Chemistry Achievement Than Poee](../claims/poed-vr-better-chemistry-achievement-than-poee.md) [+M]
 - [Poed Diagnostic Feedback Drives Supplementary Material Use](../claims/poed-diagnostic-feedback-drives-supplementary-material-use.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the design's core sequence runs the POE cycle's phases—students commit to a prediction, observe the outcome in VR scenes, then explain and reconcile it with their prediction—before its added two-tier diagnostic test replaces the evaluation step
+
 ## Related Designs
 - 
 

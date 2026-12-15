@@ -41,6 +41,9 @@ A course-level curriculum pattern restructuring biostatistics into three difficu
 - [Block Teaching More Positive Biostatistics Perceptions](../claims/block-teaching-more-positive-biostatistics-perceptions.md) [+M]
 - [Block Cohort Higher Exam Scores](../claims/block-cohort-higher-exam-scores.md) [+M]
 
+## Patterns Used
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): structuring the biostatistics course as tiered levels—a compulsory basic block, a choice of intermediate modules, and optional advanced blocks—with credit-gated progression and student selection matched to professional direction
+
 ## Related Designs
 - 
 

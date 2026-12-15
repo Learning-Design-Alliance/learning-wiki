@@ -253,6 +253,13 @@ The retrieval evidence supports the readiness tests as retrieval with feedback; 
 - [Pair TBL courses with faculty development sessions and student orientation on TBL objectives](../strategies/faculty-development-and-orientation-for-tbl.md)
 - [Use team-based learning with iRAT/tRAT readiness assurance to build ACP knowledge before skills practice](../strategies/tbl-readiness-assurance-acp-knowledge-strategy.md)
 - [Adapt TBL units for teaching clinical reasoning by focusing readiness-assessment questions and application exercises on reasoning steps and structured approaches](../strategies/tbl-clinical-reasoning-adaptation-strategy.md)
+- [Constructivist and cooperative learning theories, informed by TPACK, as the theoretical basis for integrating flipped classroom and team-based learning](../designs/constructivist-cooperative-theory-fc-tbl-integration.md)
+- [Interprofessional 'back pain' TBL module for medical and physiotherapy students](../designs/interprofessional-back-pain-tbl-module.md)
+- [Modified TBL session structure with pre-reading, IRAT/TRAT readiness assurance, immediate feedback and team problem-solving](../designs/modified-tbl-session-structure-medical-pbl.md)
+- [TBL readiness assurance sequence: preparation, IRAT, GRAT consensus discussion, appeals, and instructor feedback](../designs/tbl-readiness-assurance-sequence.md)
+- [Team-based learning (TBL) as a structured, facilitator-guided alternative to PBL using individual and team readiness assurance tests.](../designs/tbl-structured-alternative-to-pbl.md)
+- [TBL as a three-phase structured active-learning method: preparation, readiness assurance (iRAT/tRAT), and application exercises](../designs/tbl-three-phase-structure-theory.md)
+- [Virtual TBL delivery structure: three phases using Zoom breakout rooms with remotely administered readiness assurance and proctored summative assessments](../designs/virtual-tbl-three-phase-zoom-structure.md)
 
 ## Key Sources
 - Michaelsen, L. K., & Sweet, M. (2008). The essential elements of team-based learning. *New Directions for Teaching and Learning, 2008*(116), 7–27. [doi:10.1002/tl.330](https://doi.org/10.1002/tl.330)

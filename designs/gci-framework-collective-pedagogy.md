@@ -42,6 +42,9 @@ The paper's central theoretical proposal adapts Kehler, Page, Pentland, Reeves, 
 - [Gci Group Work Ai Most Preferred](../claims/gci-group-work-ai-most-preferred.md) [~M]
 - [Students Recognize Ai Timing Matters](../claims/students-recognize-ai-timing-matters.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): sequencing collective problem-solving so students establish their own reasoning first, AI is then consulted only within a constrained role (surfacing perspectives, critiquing preliminary analyses), and the group critically evaluates every AI output as one voice among many
+
 ## Related Designs
 - 
 

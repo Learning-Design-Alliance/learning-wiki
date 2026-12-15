@@ -38,6 +38,9 @@ The article defines a learning technology as "a system of actions of a pupil aim
 
 ### Claims
 
+## Patterns Used
+- [Self-Directed Learning](../patterns/self-directed-learning.md): stages the hand-over of control over aims, planning and evaluation to pupils across the three technologies — from teacher-initiated aim-setting, through co-management via personal aiming and choice situations, to pupils running an individual educational program with the teacher as consultant — while teaching the self-direction moves (self-goal-setting, self-planning, self-organization, self-control, self-assessing, self-correction)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ A demonstration device for the Air and Aviation unit, built at modest cost by Pe
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running an iterative design cycle in which students design their own airfoils, test them in the wind tunnel, and revise the designs based on their observations
+
 ## Related Designs
 - 
 

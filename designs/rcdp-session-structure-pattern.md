@@ -42,6 +42,9 @@ The curriculum's session structure moves learners through scenarios of increasin
 ### Claims
 - Rapid Cycle Deliberate Practice Model [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): structuring the anesthesiology residents' ACLS simulation session as escalating pause–rewind practice cycles—prebrief, facilitator interruptions with directive feedback on microskills, rewinds until each skill is perfected, and a closing debrief per case
+
 ## Related Designs
 - 
 

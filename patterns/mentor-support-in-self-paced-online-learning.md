@@ -171,6 +171,12 @@ This pattern is scoped to support around self-paced online courses and programme
 - [Mastery Learning](mastery-learning.md)
 - [Blended Learning](blended-learning.md)
 
+## Examples
+- [Non-generative AI academic chatbot with TA-supported knowledge base and #quizme practice function](../designs/gsu-academic-chatbot-mainstay.md)
+- [OUSD open-access dual enrollment support model with the Point Person role](../designs/ousd-point-person-support-model.md)
+- [Progressive home-based digital exercise pattern with eCoach guidance, reminders and self-paced progression](../designs/progressive-ecoach-digital-exercise-pattern.md)
+- [SMS early-warning contact immediately upon missing a continuous assessment component](../designs/sms-early-warning-missing-coursework.md)
+
 ## Key Sources
 
 - What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education. (2019, November). Supporting Postsecondary Success intervention report: InsideTrack© Coaching. https://ies.ed.gov/ncee/wwc/InterventionReport/696 (reports Bettinger & Baker, 2014)

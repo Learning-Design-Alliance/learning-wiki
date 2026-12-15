@@ -40,6 +40,9 @@ An automated system built on the institution's customer relationship management 
 ### Claims
 - 
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the three written education pieces as timed learning opportunities at spaced points along the care path ahead of each appointment, rather than as a single pre-treatment packet
+
 ## Related Designs
 - 
 

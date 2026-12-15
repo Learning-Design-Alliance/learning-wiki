@@ -45,6 +45,9 @@ The article's DBL model runs a science methods course as repeated cycles through
 - [Dbl Improved Preservice Decision Making Prepost](../claims/dbl-improved-preservice-decision-making-prepost.md) [+M]
 - Preservice Views Dbl Decision Making [+W]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the course as repeated engineering design cycles—grand design challenges with success criteria and constraints, supporting mini-investigations, then building, testing, and redesigning prototypes
+
 ## Related Designs
 - 
 

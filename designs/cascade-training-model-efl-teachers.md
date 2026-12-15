@@ -40,6 +40,9 @@ The cascade model is a tiered training structure in which "the participants are 
 ### Claims
 - [Phonics Trained Teachers Students Higher Overall Achievement](../claims/phonics-trained-teachers-students-higher-overall-achievement.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): scaling phonics training to rural EFL teachers by first training a selected tier of provincial-level trainers, who then cascade the same training through county-level trainers down to ordinary teachers
+
 ## Related Designs
 
 - [In-service professional support system for rural EFL teachers](rural-efl-professional-support-system.md)

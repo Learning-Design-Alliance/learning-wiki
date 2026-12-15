@@ -44,6 +44,9 @@ The article proposes an integrated teaching model centered on a closed-loop "Pro
 - Pbl Higher Practical Slide Quality Ebers Ish [+M]
 - [Roc Key Differentiating Ebers Ish Skills](../claims/roc-key-differentiating-ebers-ish-skills.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running its problem-first PBL sequence—problem identification, knowledge-gap analysis, independent research, collaborative synthesis, and practical validation with expert feedback—as the structure for EBERs-ISH training units, with authentic clinical-failure problems driving learning rather than prescribed protocols
+
 ## Related Designs
 - 
 

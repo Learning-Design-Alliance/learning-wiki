@@ -44,6 +44,9 @@ A free web-based learning platform built with the Google Sites application, part
 - [Google Sites Ecg Platform Improves Interpretation Scores](../claims/google-sites-ecg-platform-improves-interpretation-scores.md) [+M]
 - [Google Sites Increases Worksheet Use](../claims/google-sites-increases-worksheet-use.md) [+M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit to their own interpretation of each ECG using the nine-step worksheet before answers appear, then compare their attempt with the weekly published answer key and critique/adjust their reasoning in the tutor-led debriefing sessions, repeating the cycle across the 30-tracing bank
+
 ## Related Designs
 - 
 

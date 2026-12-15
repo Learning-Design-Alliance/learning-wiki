@@ -39,6 +39,9 @@ A two-hour teaching seminar at a Barcelona university hospital in which 131 phys
 ### Claims
 - [Live Scene And Video Groups Improve Delirium Knowledge Large Es](../claims/live-scene-and-video-groups-improve-delirium-knowledge-large-es.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the seminar as a simulation session in which a pre-session written case summary orients students to the delirium scenario, the case is enacted in real time by actors (or on video), and the open-question group discussion with teacher feedback serves as the interactive debrief that consolidates principles — adapted so students observe the enactment rather than perform it themselves
+
 ## Related Designs
 - 
 

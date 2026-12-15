@@ -41,6 +41,9 @@ The article's research experience is designed in two phases within a regular cou
 - Cures Discovery Word Length Party Difference [+M]
 - [Cures Classification Accuracy 61 Percent](../claims/cures-classification-accuracy-61-percent.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the course so students first run a structured, shared research protocol together (guided research practice with the same data and tools) and then move to independently producing their own small original study by choosing their own research problem within that same data and toolset
+
 ## Related Designs
 
 - [Split-semester CURE design: traditional instruction first half, authentic research investigation second half](split-semester-cure-lecture-then-research.md)

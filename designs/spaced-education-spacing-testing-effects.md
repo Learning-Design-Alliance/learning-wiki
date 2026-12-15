@@ -43,6 +43,9 @@ Spaced education is a learning strategy that 'harnesses the spacing effect and t
 ### Claims
 - [Spaced Education Alerts No Significant Clinical Knowledge Gain](../claims/spaced-education-alerts-no-significant-clinical-knowledge-gain.md) [~M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing case-completion and review encounters across 67 weeks of mobile-app alerts instead of massed presentation
+
 ## Related Designs
 - 
 

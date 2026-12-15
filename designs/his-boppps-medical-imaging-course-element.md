@@ -42,6 +42,9 @@ An instructional implementation in which 117 medical imaging interns at the Firs
 - [Boppps His Higher Case Reading Total Scores](../claims/boppps-his-higher-case-reading-total-scores.md) [+M]
 - [Boppps His No Difference Multiple Choice](../claims/boppps-his-no-difference-multiple-choice.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring each lesson for the medical imaging interns as a BOPPPS closed loop, with real cases drawn from the hospital information system feeding the bridge-in and participatory-learning phases to build diagnostic, case-analysis, and clinical-thinking skills
+
 ## Related Designs
 - 
 

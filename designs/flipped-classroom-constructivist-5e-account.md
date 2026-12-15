@@ -41,6 +41,9 @@ The article frames flipped teaching as grounded in constructivism, described as 
 ### Claims
 - [Flipped Teaching Higher Course Scores Nursing](../claims/flipped-teaching-higher-course-scores-nursing.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): runs its flipped nursing/midwifery instruction as the five-phase constructivist Engage–Explore–Explain–Elaborate–Evaluate cycle, shifting passive acquisition to pre-class and reserving class time for exploration, elaboration and evaluation
+
 ## Related Designs
 - 
 

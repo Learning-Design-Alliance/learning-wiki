@@ -49,6 +49,10 @@ The article develops a comprehensive educational program for neonatal ETI built 
 - [Rcdp Improves Neonatal Resuscitation Performance](../claims/rcdp-improves-neonatal-resuscitation-performance.md) [+M]
 - [Changes in the credentialing market have produced demand for shorter credentials focused around job market competencies](../claims/credentialing-market-demand-shorter-competency-credentials.md) [+W]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the neonatal ETI program as a standardised sequence from learning materials (videos, instruction card) through mannequin practice to checklist-based assessment, micro-credentialing, and ongoing skill maintenance
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running its mannequin practice component as short cycles with coach interruption, immediate corrective feedback, and repetition until the performance criterion is met
+
 ## Related Designs
 - [Deep Slow Breathing Attenuates Procedural Stress](../strategies/deep-slow-breathing-attenuates-procedural-stress.md)
 - [Mental Skills Training Rehearses Procedural Steps](../strategies/mental-skills-training-rehearses-procedural-steps.md)

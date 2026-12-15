@@ -40,6 +40,9 @@ The article describes the mastery method, pioneered by Benjamin Bloom in the 196
 ### Claims
 - [Mastery Homework Outperformed Trial One](../claims/mastery-homework-outperformed-trial-one.md) [+M]
 
+## Patterns Used
+- [Mastery Learning](../patterns/mastery-learning.md): running its homework as a gate-correct-recheck cycle: each problem set elicits criterion-referenced responses, a correctness threshold gates progression, shortfalls trigger additional learning opportunities, and a parallel problem set rechecks the same material until mastery
+
 ## Related Designs
 - 
 

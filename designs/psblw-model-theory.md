@@ -40,6 +40,9 @@ The PSBLW model integrates Balinese local wisdom values into problem-solving lea
 ### Claims
 - [Psblw Improves Math Problem Solving Ability](../claims/psblw-improves-math-problem-solving-ability.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running its multi-stage problem-solving process (understand, plan, carry out, look back) with elementary math students, adapted by embedding Balinese local-wisdom slogans and character values into each stage
+
 ## Related Designs
 - 
 

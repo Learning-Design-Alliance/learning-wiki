@@ -41,6 +41,9 @@ A self-learning environment developed in a qualitative design-research study, im
 - [Video Beats Control When Engagement Accounted](../claims/video-beats-control-when-engagement-accounted.md) [+M]
 - [Engagement Treatment Interaction Predicts Posttest](../claims/engagement-treatment-interaction-predicts-posttest.md) [~M]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the variables-as-generalizers content as a short video that pauses for embedded response prompts (open-response or drag-and-drop), gives immediate feedback or re-watch invitations, and ends with follow-up application tasks
+
 ## Related Designs
 - 
 

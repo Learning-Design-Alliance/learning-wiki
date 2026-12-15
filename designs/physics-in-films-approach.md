@@ -42,6 +42,9 @@ The approach uses popular movies to illustrate the principles of physical scienc
 - [Physics In Films Higher Exam Averages](../claims/physics-in-films-higher-exam-averages.md) [+M]
 - [Physics In Films Student Support Evaluations](../claims/physics-in-films-student-support-evaluations.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring the course around popular films as shared input—students watch with the assigned purpose of analyzing physics in scenes, then consolidate through written and oral scene analyses and in-class clips integrated with lecture, quizzes, and demonstrations
+
 ## Related Designs
 - 
 

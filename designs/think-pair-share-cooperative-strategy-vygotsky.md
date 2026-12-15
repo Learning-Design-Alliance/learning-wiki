@@ -41,6 +41,9 @@ Think-Pair-Share is a cooperative discussion technique, initially proposed by Ly
 ### Claims
 - [Tps Improves Efl Speaking Performance Sman5 Palu](../claims/tps-improves-efl-speaking-performance-sman5-palu.md) [+M]
 
+## Patterns Used
+- [Think-Pair-Share](../patterns/think-pair-share.md): structuring EFL speaking practice as the pattern's three phases — individual reflection on a prompt, partner rehearsal with peer support, then public oral sharing — across four sessions
+
 ## Related Designs
 - 
 

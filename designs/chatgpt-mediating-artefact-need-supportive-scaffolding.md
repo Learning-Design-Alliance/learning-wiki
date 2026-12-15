@@ -41,6 +41,9 @@ The framework integrates interactive reading models, sociocultural scaffolding, 
 - [Chatgpt Integrated Reading Larger Comprehension Gains](../claims/chatgpt-integrated-reading-larger-comprehension-gains.md) [+M]
 - [Chatgpt Integrated Reading Larger Autonomy Gains](../claims/chatgpt-integrated-reading-larger-autonomy-gains.md) [+M]
 
+## Patterns Used
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): runs B1 reading support as need-supportive scaffolding—cognitive scaffolding for comprehension paired with SDT-based autonomy and competence support—fading from AI- and teacher-led control toward learner-led reading
+
 ## Related Designs
 - 
 

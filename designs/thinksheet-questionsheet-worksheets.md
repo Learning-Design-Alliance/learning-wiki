@@ -43,6 +43,9 @@ The thinksheet is a three-step worksheet modified from the WIRC project's thinks
 
 - [Students at different proficiency levels used the thinksheet differently, with advanced students revisiting prior steps and beginning students failing to complete or use them as intended](../claims/proficiency-differences-thinksheet-use.md) [~W]
 
+## Patterns Used
+- [Experience with Languaging Activities (ELAs) guided by a sequence of experience-based questions](../patterns/experience-with-languaging-activities.md): the thinksheet-plus-questionsheet sequence has EFL readers answer in writing what they read (identify/paraphrase key ideas), what they think of it (select and reflect), what they learned (summary and reflection), and what more they need to know (cooperative questionsheet questions on vocabulary, grammar, and the story)
+
 ## Related Designs
 - 
 

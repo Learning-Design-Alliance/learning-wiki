@@ -39,6 +39,9 @@ A curriculum-level pattern for embedding VPs in a clerkship: VPs and other activ
 ### Claims
 - [Vp Implementation Six Themes Clerkship](../claims/vp-implementation-six-themes-clerkship.md) [+M]
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): sequencing the clerkship so students build core knowledge in a lecture, work through virtual-patient cases with tutor-led discussion, then apply their reasoning under supervision with real patients at the bedside
+
 ## Related Designs
 - 
 

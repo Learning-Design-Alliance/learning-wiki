@@ -41,6 +41,9 @@ The article frames the Wikipedia writing assignment—students research a topic 
 ### Claims
 - [Educators Report Positive Wikipedia Teaching Experiences](../claims/educators-report-positive-wikipedia-teaching-experiences.md) [+M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): running the Wikipedia article-writing assignment as a service project—motivated by an authentic public need (free-knowledge gaps the article fills), with the writing as the service action assessable by the community and reflection tied to course objectives, per the article's six service-learning elements
+
 ## Related Designs
 - 
 

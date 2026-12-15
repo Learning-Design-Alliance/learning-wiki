@@ -41,6 +41,9 @@ The article holds that quantum technology is intrinsically interdisciplinary and
 ### Claims
 - 
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): the program builds discipline foundations through a core curriculum spanning physics, CS, engineering, and math plus electives outside each student's primary field, then has master's students from the hardware, software, and superconducting circuits pathways combine them in interdisciplinary group projects and cross-disciplinary second-year research projects
+
 ## Related Designs
 - Collaborative Learning
 

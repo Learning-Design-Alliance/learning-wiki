@@ -43,6 +43,9 @@ The article's drama treatment was organised as a sequence of sessions aligned to
 - [Creative Drama Improves Social Studies Achievement](../claims/creative-drama-improves-social-studies-achievement.md) [+M]
 - [Creative Drama Improves Attitude Towards Social Studies](../claims/creative-drama-improves-attitude-towards-social-studies.md) [+M]
 
+## Patterns Used
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): structuring each of its 9 sessions as a warm-up game, a central improvisation/role-play phase with a leader in role, an interim assessment, and a closing group activity to enact the social studies unit's learning goals
+
 ## Related Designs
 
 - [Drama sessions structured in three stages: warm-up, impersonation, and assessment](drama-three-stage-session-structure.md)

@@ -48,6 +48,9 @@ Quiet eye training (QET) teaches learners to adopt the gaze behaviour of skilled
 - [QE2 tracking onset mediated the effect of QE1 aiming duration on catch success in children with DCD](../claims/qe2-onset-mediates-qe1-catch-success-dcd.md) [+M]
 - [Parents of children in both training groups reported improvements in confidence, social benefits and predilection for sport after the group-based intervention](../claims/parents-report-psychosocial-gains-group-training-dcd.md) [+W]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): explicitly teaching the quiet-eye gaze strategy: the instructional videos explain and model the expert's gaze behaviour, understanding is checked by questioning, and coaches reinforce the gaze instructions while guiding practice
+
 ## Related Designs
 - 
 

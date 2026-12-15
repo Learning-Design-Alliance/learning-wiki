@@ -43,6 +43,9 @@ The programme rebuilt ECG content into a three-level knowledge system of typical
 - [Bl Ecg Longer Study Time](../claims/bl-ecg-longer-study-time.md) [+M]
 - [Bl Ecg Satisfaction Structure Self Learning](../claims/bl-ecg-satisfaction-structure-self-learning.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning ECG content delivery to online self-paced micro-lesson study blocks on Tencent Classroom while reserving the two offline sessions for interactive Question-and-Answer work
+
 ## Related Designs
 - 
 

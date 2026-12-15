@@ -38,6 +38,9 @@ The article's simulation lab ran over three weeks (one day per week per section 
 
 ### Claims
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each maternity simulation lab session as a briefing (patient report and work-allocation meeting), recorded hands-on practice, and a recurring 20-minute reflective debrief after every 40 minutes of practice
+
 ## Related Designs
 
 - [Standardized simulation session structure of pre-briefing, brief simulation, and structured debriefing using the 4Es technique](prebriefing-brief-simulation-debriefing-4es-structure.md)

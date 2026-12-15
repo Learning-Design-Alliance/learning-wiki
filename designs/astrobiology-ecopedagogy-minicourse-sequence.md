@@ -43,6 +43,9 @@ The article describes a six-session remote minicourse (16–23 November 2021) wh
 ### Claims
 - [Balanced Votes Top Three Astrobiology Meetings](../claims/balanced-votes-top-three-astrobiology-meetings.md) [+M]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): anchoring the six-session sequence in the rich cosmic-history theme that exceeds any one discipline, rotating through disciplinary perspectives via active-researcher presenters from diverse fields, and converging the lenses on environmental reflection and planetary citizenship in the Ecopedagogy session and closing evaluation circle
+
 ## Related Designs
 - 
 

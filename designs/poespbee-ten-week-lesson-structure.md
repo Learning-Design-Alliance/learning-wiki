@@ -42,6 +42,10 @@ The POESPBEE application ran 40 lesson hours over ten weeks. In the first five w
 ### Claims
 - [Poespbee Approach Model](poespbee-approach-model.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the first part of each weeks 1–5 lesson runs POE cycles on environmental issues (with a prepared POE activity document per issue) to draw attention and build preliminary knowledge, and POE also supports the weeks 6–10 project sharing and discussion
+- [Project-Based Learning](../patterns/project-based-learning.md): the second part of weeks 1–5 lessons runs PBL stages from group formation through project preparation, with guided student groups investigating environmental problems and producing projects that are shared and discussed in class in weeks 6–10
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ The article restructures 4-credit introductory physics classes into three weekly
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigns each weekly component to its mode by what it does best — the asynchronous online lecture delivers content while the in-person time is spent on problem-solving practice and hands-on laboratory interaction
+
 ## Related Designs
 
 - [ICT-Integrated Mathematics Pedagogy module: a four-week online course built on Google Classroom with synchronous Google Meet support](ict-integrated-mathematics-pedagogy-module.md)

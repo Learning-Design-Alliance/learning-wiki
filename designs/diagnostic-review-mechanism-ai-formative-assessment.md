@@ -46,6 +46,9 @@ The article proposes a classroom sequence in which AI diagnostic feedback become
 - [Comprehension Strongest Link Revision Quality](../claims/comprehension-strongest-link-revision-quality.md) [+M]
 - [Teacher Review Workload Higher Diagnostic Review](../claims/teacher-review-workload-higher-diagnostic-review.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): constraining the AI to issue-level diagnosis that never rewrites the work, having students commit their own writing before any AI output, and requiring both student interpretation and structured teacher review (confirm, correct, supplement, re-explain) of the AI feedback before reassessment proceeds
+
 ## Related Designs
 - 
 

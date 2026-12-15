@@ -40,6 +40,9 @@ The article presents blended e-learning training for postgraduate health profess
 ### Claims
 - [Ccasp 166 Graduates Final Exam Pass](../claims/ccasp-166-graduates-final-exam-pass.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning pre-recorded video lectures and module tests to self-paced online study while reserving the face-to-face seminars for interaction and gating the certification exam behind the online module tests, in a postgraduate oncology course
+
 ## Related Designs
 - 
 

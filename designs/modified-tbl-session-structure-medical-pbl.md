@@ -45,6 +45,9 @@ The article describes a modified TBL format replacing two PBL iterations in a Ye
 - [Tbl Rat Competitiveness Motivate Preparation](../claims/tbl-rat-competitiveness-motivate-preparation.md) [+M]
 - [Tbl Testing Promotes Critical Reflection](../claims/tbl-testing-promotes-critical-reflection.md) [+M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): running its readiness-assurance sequence in a modified single-session form: compulsory pre-reading, individual then team MCQ tests with immediate feedback and facilitator clarification, followed by team application tasks, adapted by dropping peer evaluation and appeals
+
 ## Related Designs
 - 
 

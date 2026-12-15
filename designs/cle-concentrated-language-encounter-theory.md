@@ -46,6 +46,9 @@ The CLE approach, developed by Gray at Traeger Park and defined as "a sequence o
 - [Cle Meta Analysis Large Effects Thai English](../claims/cle-meta-analysis-large-effects-thai-english.md) [+M]
 - [Cle Thailand Large Scale Experiment 73 74 Percent](../claims/cle-thailand-large-scale-experiment-73-74-percent.md) [+M]
 
+## Patterns Used
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): producing target texts through staged routines in which the teacher pre-analyzes the needed language resources, negotiates construction with learners, and gradually hands over control to independent text production
+
 ## Related Designs
 - 
 

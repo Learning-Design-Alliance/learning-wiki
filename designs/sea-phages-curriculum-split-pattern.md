@@ -44,6 +44,9 @@ The pattern takes a selective two-semester research course and redistributes its
 - [Phage Discovery Content Test Gains](../claims/phage-discovery-content-test-gains.md) [+M]
 - [Phage Discovery Cure Gains Comparable](../claims/phage-discovery-cure-gains-comparable.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): The three-course sequence moves students from taught lab foundations (Phage Discovery) through guided research-like work (genome annotation in the Genetics lab) to independent research production (the Advanced Phage Research lab), adapted to an introductory curriculum serving mostly non-majors
+
 ## Related Designs
 - 
 

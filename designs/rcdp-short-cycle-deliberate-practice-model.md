@@ -41,6 +41,9 @@ RCDP is a simulation technique aligned with the principles of deliberate practic
 - [Rcdp Psychological Safety High](../claims/rcdp-psychological-safety-high.md) [+M]
 - [Rcdp High Acceptability Perceived Impact](../claims/rcdp-high-acceptability-perceived-impact.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running ICU simulation sessions as short practice–feedback–rewind cycles in which facilitators interrupt at performance gaps, give immediate directive correction, and have residents repeat the scenario segment until adequate
+
 ## Related Designs
 - 
 

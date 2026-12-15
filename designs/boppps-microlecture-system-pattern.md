@@ -40,6 +40,9 @@ This instructional pattern sequences a rotation around the six BOPPPS stages: st
 - [Boppps Microlecture Mini Cex Diagnostic Advantage](../claims/boppps-microlecture-mini-cex-diagnostic-advantage.md) [+M]
 - [Boppps Microlecture Student Satisfaction](../claims/boppps-microlecture-student-satisfaction.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): Sequences the rotation as a closed BOPPPS loop: the pre-rotation micro-lectures and pre-clinical test gate serve as bridge-in/objectives/pre-assessment, the in-rotation CBL/PBL/TBL sessions are the participatory learning phase, and Mini-CEX/DOPS with individualised feedback form the post-assessment and summary
+
 ## Related Designs
 - 
 

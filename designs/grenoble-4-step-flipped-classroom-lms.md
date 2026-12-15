@@ -41,6 +41,9 @@ A hybrid learning model used in health studies at Grenoble-Alpes University sinc
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring each theme as a hybrid sequence that assigns knowledge delivery to online capsules and questions while reserving in-person time for interactive training and practice-test sessions
+
 ## Related Designs
 
 - [Rudimentary model of K-12 flipped classroom approach](rudimentary-flipped-classroom-model-k12.md)

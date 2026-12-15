@@ -42,6 +42,9 @@ The article frames the educational escape room as a hybrid active methodology: i
 ### Claims
 - 
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): The design's core sequence is exactly this pattern: a teacher-designed, time-boxed, team-based escape room in which Master's students solve a chain of content puzzles (linear, open, or multilinear) toward the escape goal, to activate engagement and assimilate didactic content through problem solving
+
 ## Related Designs
 - Gamification
 - Problem Based Learning

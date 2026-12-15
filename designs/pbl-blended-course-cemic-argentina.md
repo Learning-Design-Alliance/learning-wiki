@@ -42,6 +42,9 @@ This element is the four-week, non-mandatory PBL course reported by the article,
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): splitting the four-week course between in-person tutor-led lessons built on health vignettes, where group interaction happens, and online group discussion forums on the learning platform between meetings
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ TCLEBL combines four pedagogies the article describes separately: team-based lea
 - [Tclebl Higher Theory Exam Scores](../claims/tclebl-higher-theory-exam-scores.md) [+M]
 - [Tclebl Literature Review Scores Mixed](../claims/tclebl-literature-review-scores-mixed.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): The design runs the full cycle on an authentic clinical case: the ocular toxocariasis case triggers a question, students formulate it into searchable terms, run pre-class literature searches for trials and meta-analyses, critically appraise the retrieved evidence, and apply it to justify diagnostic and treatment plans and a review article
+
 ## Related Designs
 - 
 

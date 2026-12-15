@@ -42,6 +42,9 @@ The article presents CDIO-PBL as a combined teaching model in which the conceive
 - [Cdio Improves Dops Procedural Skills Obstetrics](../claims/cdio-improves-dops-procedural-skills-obstetrics.md) [+M]
 - [Pbl Raises Positive Theoretical Learning Ratings Obstetrics](../claims/pbl-raises-positive-theoretical-learning-ratings-obstetrics.md) [+M]
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): The obstetrics rotation sequence runs theoretical learning through small-group analysis of real patient cases (PBL), rehearses obstetric procedures in simulation, then has students apply the skills on real patients under supervision with end-of-cycle DOPS assessment
+
 ## Related Designs
 - 
 

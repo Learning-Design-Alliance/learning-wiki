@@ -40,6 +40,9 @@ The study implemented a full-scale three-tier Response to Intervention framework
 ### Claims
 - [Fewer Rti Students Below Cutoff Followup](../claims/fewer-rti-students-below-cutoff-followup.md) [+W]
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): running the full tiered prevention sequence — universal screening, evidence-based core instruction, scheduled progress monitoring with cutoff decision rules, and escalation of non-responders to small-group then one-to-one intervention — to identify and support struggling grade 2 readers
+
 ## Related Designs
 - [Balanced Evidence Based Reading Program Components](balanced-evidence-based-reading-program-components.md)
 

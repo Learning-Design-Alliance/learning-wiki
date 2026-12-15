@@ -47,6 +47,9 @@ The MCC is a multi-institution coalition implementing protein-focused course-bas
 - [Condition differences in self-reported learning gains concentrate in research-focused activities, with no differences in course structure or data handling activities](../claims/ccure-research-learning-activities-differ.md) [+W]
 - [URM students report greater learning gains, STEM career interest and importance, and iteration than White/Asian students regardless of course condition](../claims/urm-greater-gains-across-conditions.md) [~W]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the CURE so students first build foundations in a Hypothesis Development Module, then do guided research-shaped work (mCUREs analyzing previously generated constructs in ~six weeks), and finally produce an authentic research artifact through a robust full-semester investigation carried through to conclusions and presentation
+
 ## Related Designs
 
 - [ec-CURE structured external collaboration model (Malate Dehydrogenase CUREs Community)](mcc-ec-cure-external-collaboration-model.md)

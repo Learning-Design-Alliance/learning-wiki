@@ -42,6 +42,9 @@ The article frames adult literacy instruction as divided between two approaches.
 
 ### Claims
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): its explicit-skills arm runs the Direct Instruction Corrective Reading program's graduated scripted sequence with modeling, massed guided practice, immediate feedback, and unison responding to teach decoding and comprehension to adult literacy learners
+
 ## Related Designs
 - 
 

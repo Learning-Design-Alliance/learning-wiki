@@ -41,6 +41,9 @@ The learning material was an adapted version of a simulation used by Petersen et
 - [Performance during the virtual pipetting lesson predicts real-life transfer test performance](../claims/in-lesson-performance-predicts-real-life-transfer.md) [+W]
 - [No significant difference between virtual simulation and authentic video on the basic observation dimension of assignments](../claims/vs-av-no-difference-observation-dimension.md) [~W]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): the simulation's two-part sequence runs the explicit-teaching arc in its setting: a virtual agent explains, models and guides students through the pipetting steps, then hands over to unaided serial-dilution performance checked with feedback on mistakes
+
 ## Related Designs
 - 
 

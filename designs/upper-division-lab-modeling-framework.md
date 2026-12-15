@@ -42,6 +42,9 @@ The framework divides the full experimental apparatus into two parts, each subje
 ### Claims
 - [Students Meaningfully Model Measurement Tools](../claims/students-meaningfully-model-measurement-tools.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running the full modeling cycle—constructing models from principles, parameters, and assumptions, using them for predictions and data interpretation, comparing, and revising—applied in parallel to both the physical system and the measurement tools in upper-division labs
+
 ## Related Designs
 - 
 

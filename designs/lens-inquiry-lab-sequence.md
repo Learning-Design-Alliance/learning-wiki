@@ -42,6 +42,9 @@ The Lens Inquiry is a three-hour inquiry activity on converging lenses and teles
 - [58% of students answered a conceptual converging-lens exam question correctly, close to the lab-final average](../claims/58-percent-correct-lens-exam-question.md) [+W]
 - [The Lens Inquiry activity was successful in emphasizing communication skills and giving students opportunities to engage in the process of science](../claims/lens-inquiry-built-communication-skills.md) [+W]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): the lab runs the full inquiry arc in its setting — demonstrations orient students, they generate their own questions, design and conduct group investigations with fading instructor control, then communicate conclusions via posters and an instructor-led synthesis
+
 ## Related Designs
 
 - Inquiry Based Learning

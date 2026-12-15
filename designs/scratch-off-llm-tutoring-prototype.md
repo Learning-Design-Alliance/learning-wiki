@@ -41,6 +41,9 @@ An LLM-based tutoring prototype built as a design probe for studying interactive
 - [Interactive Llm Scaffolding Quiz Score Trend](../claims/interactive-llm-scaffolding-quiz-score-trend.md) [+W]
 - [Interactive Scaffolding No Workload Increase](../claims/interactive-scaffolding-no-workload-increase.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): running tutoring by software as an LLM chatbot whose scratch-off masking controls how much scaffolded content the tutor gives away while the learner works, with learning judged on an unaided post-phase quiz
+
 ## Related Designs
 - 
 

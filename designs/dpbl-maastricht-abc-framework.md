@@ -41,6 +41,9 @@ The review presents a framework building on the Maastricht PBL framework and the
 ### Claims
 - [Distance Based Dpbl Knowledge Subgroup](../claims/distance-based-dpbl-knowledge-subgroup.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): Structuring the technology-supported delivery around the PBL cycle itself — the framework maps digital tools to activities within the Maastricht PBL components (first meeting, self-directed learning, second meeting), so courses adopting it run a problem-first PBL sequence adapted to digital/blended delivery
+
 ## Related Designs
 
 - [Seven-step Maastricht PBL tutorial cycle with progressive case disclosure and group presentation](maastricht-seven-step-pbl-tutorial-cycle.md)

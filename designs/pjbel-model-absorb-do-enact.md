@@ -42,6 +42,9 @@ The PjBeL model is "a learning model that combines PjBL with e-learning strategi
 - [Pjbel Higher Critical Thinking Than Del](../claims/pjbel-higher-critical-thinking-than-del.md) [+M]
 - [Pjbel Higher Achievement Than Del](../claims/pjbel-higher-achievement-than-del.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): The design's enact stage runs the full PjBL syntax—launching students on a real-world topic investigation, sustaining inquiry, and producing a product—adapted to a fully online asynchronous chemistry setting
+
 ## Related Designs
 - 
 

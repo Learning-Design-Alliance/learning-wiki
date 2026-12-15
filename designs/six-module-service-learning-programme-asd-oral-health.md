@@ -39,6 +39,9 @@ The programme was "structured into six sequential modules that integrated theore
 ### Claims
 - 
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): The six-module sequence runs the service-learning arc in its setting: students are oriented to an authentic community need (health education for children with ASD), investigate it through field work, plan and produce educational materials with the partner institution, deliver the service, and close with evaluation and reflection tied to academic learning goals in oral epidemiology and ASD-specific communication
+
 ## Related Designs
 
 - [Pair service learning with structured reflection and multi-method pre-post evaluation](structured-reflection-multimodal-evaluation-service-learning.md)

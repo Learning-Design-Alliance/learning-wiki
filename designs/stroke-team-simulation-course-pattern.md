@@ -46,6 +46,9 @@ The programme's reusable course pattern runs scenarios "in a usual format (brief
 - [Participant Reaction Ratings Simulation Stroke Training](../claims/participant-reaction-ratings-simulation-stroke-training.md) [+M]
 - [Simulation Training Improved Dnt Change Versus Control](../claims/simulation-training-improved-dnt-change-versus-control.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each stroke-team simulation round as a briefing–simulation–debriefing arc, with the briefing orienting trainees to roles and objectives, real-case enactment (including a trainee-played patient), and observer-checklist-fed debriefing
+
 ## Related Designs
 - 
 

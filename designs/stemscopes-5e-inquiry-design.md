@@ -39,6 +39,9 @@ The curriculum is organized around the 5E instructional model (Engage, Explore, 
 ### Claims
 - 
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the Grade 5 science curriculum's sequence as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, with hands-on investigation before formal explanation and application/assessment phases
+
 ## Related Designs
 
 - [5E Learning Cycle](../principles/inquiry-based-learning.md)

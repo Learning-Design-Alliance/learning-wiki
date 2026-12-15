@@ -42,6 +42,9 @@ This pattern structures content-subject lessons as CLIL applications attending t
 - [Clil Applications Most Frequent Items G And Q](../claims/clil-applications-most-frequent-items-g-and-q.md) [+M]
 - [Clil Experimental Group Levels With Control Posttest](../claims/clil-experimental-group-levels-with-control-posttest.md) [+M]
 
+## Patterns Used
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): structuring Nursing subject lessons as CLIL applications that plan content and language objectives together (4Cs: Content, Communication, Cognition, Culture) for A1.1 English learners
+
 ## Related Designs
 - 
 

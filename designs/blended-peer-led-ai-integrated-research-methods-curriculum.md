@@ -43,6 +43,9 @@ The intervention is an eight-component postgraduate research methods program: fl
 - [Blended Ai Curriculum Higher Satisfaction Postgraduate Dental](../claims/blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) [+M]
 - [Total Performance Nonsignificant Trend Blended Ai Curriculum](../claims/total-performance-nonsignificant-trend-blended-ai-curriculum.md) [~M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the program from flipped lecture foundations through guided research-like tasks (article critiques, study design exercises, CASP appraisal rounds) to an authentic final research proposal with oral defense
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ A WebQuest site designed and developed by the researchers using Google Sites at 
 ### Claims
 - [Webquest Enhances Spiritual Intelligence Experimental](../claims/webquest-enhances-spiritual-intelligence-experimental.md) [+M]
 
+## Patterns Used
+- [WebQuest](../patterns/webquest.md): the site's sequence runs the WebQuest phases as its six pages (Introduction, Task, Process, Resources, Evaluation, Conclusion), guiding 4th-grade cooperative groups through scaffolded inquiry with teacher-curated web resources to enhance spiritual intelligence
+
 ## Related Designs
 - 
 

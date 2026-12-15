@@ -42,6 +42,9 @@ The Guided Inquiry Learning model, as applied in this study, lets students disco
 - [Gil Posttest Mean Exceeds Pbl Explanatory Writing](../claims/gil-posttest-mean-exceeds-pbl-explanatory-writing.md) [+M]
 - [Gil Pbl Prepost Significant Improvement Explanatory Writing](../claims/gil-pbl-prepost-significant-improvement-explanatory-writing.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): discovering respiratory-system concepts by running a facilitated sequence from problem identification and hypothesis formulation through experiments to discussion, conclusions, and peer communication
+
 ## Related Designs
 
 - [Unit-level enactment sequence for Inquiry Collaboration Project Based Learning: from problem formulation to communicating results](icpbl-problem-to-product-enactment-sequence.md)

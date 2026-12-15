@@ -42,6 +42,9 @@ The article defines a making project in its computational physics course with a 
 ### Claims
 - [Students Engage Nonlinear Computational Modeling Practices](../claims/students-engage-nonlinear-computational-modeling-practices.md) [+W]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the making project as an iterative modeling cycle in which students build a computational model of their constructed physical artifact, collect quantitative data (video capture and tracking), compare simulated against experimental results, and revise through critique and iteration
+
 ## Related Designs
 - 
 

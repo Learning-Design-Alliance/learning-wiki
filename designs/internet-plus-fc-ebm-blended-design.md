@@ -42,6 +42,9 @@ The article's blended learning intervention combines 'internet plus' resources w
 - [Blended Learning Higher Satisfaction Ebm](../claims/blended-learning-higher-satisfaction-ebm.md) [+M]
 - [Blended Learning Higher Self Evaluation Ebm](../claims/blended-learning-higher-self-evaluation-ebm.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): The design splits the course between online pre-class work (videos, handouts, knowledge maps, advance questions sent a week ahead) and in-person sessions devoted to subgroup debriefing, instructor feedback, and summary, with the online part supported by review resources for self-regulation
+
 ## Related Designs
 - 
 

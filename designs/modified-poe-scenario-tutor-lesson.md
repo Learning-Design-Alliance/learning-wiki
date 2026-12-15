@@ -54,6 +54,9 @@ A lesson-level design in which tutors work through authentic scenarios following
 - [Tutors' learning scores rose from pre-test to post-test in the Jeremiah:Alexis order but fell slightly in the Alexis:Jeremiah order, in one uncontrolled pre-post study](../claims/scenario-order-interaction-learning-gains.md) [~W]
 - Llm Feedback Tot Higher Posttest [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each scenario-based tutor lesson so tutors predict the best tutoring response, explain their prediction, then observe the research-recommended approach with feedback before a transfer scenario
+
 ## Related Designs
 
 - [Modified predict-observe-explain (POE) instructional design for scenario-based tutor lessons](modified-poe-scenario-tutor-lessons.md)

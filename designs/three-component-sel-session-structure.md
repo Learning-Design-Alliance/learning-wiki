@@ -42,6 +42,9 @@ Each intervention session followed a repeating three-part structure: a warm-up a
 ### Claims
 - 
 
+## Patterns Used
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): running each emotional-skills session as a three-part cycle of warm-up check-in, role-play/emotional-training enactment, and closing reflection
+
 ## Related Designs
 - [Pavlodar Seven Week Soft Skills Program](pavlodar-seven-week-soft-skills-program.md)
 

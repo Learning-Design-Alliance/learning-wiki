@@ -41,6 +41,9 @@ A mobile continuing-education intervention in which nurses received "two to thre
 - [Wechat Push Messages Increase Nurse Pivc Knowledge](../claims/wechat-push-messages-increase-nurse-pivc-knowledge.md) [+M]
 - [Wechat Push Messages Increase Nurse Pivc Practice Scores](../claims/wechat-push-messages-increase-nurse-pivc-practice-scores.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing concise PIVC micro-messages twice daily across a 10-day schedule instead of a single massed session
+
 ## Related Designs
 - 
 

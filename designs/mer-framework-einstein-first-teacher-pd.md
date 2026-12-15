@@ -40,6 +40,9 @@ The Model of Educational Reconstruction (MER), attributed to Duit et al. (2012),
 ### Claims
 - [Three Pd Formats Upskill Teachers Einsteinian Physics](../claims/three-pd-formats-upskill-teachers-einsteinian-physics.md) [+M]
 
+## Patterns Used
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): structuring Einstein-First teacher PD as interleaved strands—clarifying Einsteinian physics content, building pedagogical knowledge, and teaching real learners in school trials—whose feedback refines the curriculum
+
 ## Related Designs
 - 
 

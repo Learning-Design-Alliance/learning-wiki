@@ -41,6 +41,9 @@ The redesign was inspired by an introductory lab framework in which students eng
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring its labs as iterative experimentation in which students analyze data, connect it with physical and measurement models, and evaluate and refine those models (including reexamining assumptions) when measurements reveal model limitations
+
 ## Related Designs
 - 
 

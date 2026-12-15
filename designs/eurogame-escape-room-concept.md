@@ -46,6 +46,9 @@ The article combines a sequential escape-room structure, in which mandatory phys
 - [Eerp Significant Knowledge Increase](../claims/eerp-significant-knowledge-increase.md) [+M]
 - [Eerp Acceptance Ratings](../claims/eerp-acceptance-ratings.md) [+M]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): The design's core sequence is a time-boxed, team-based escape room in which a narrative-framed chain of mandatory physics puzzles must be solved in order, with knowledge-transfer documents supporting the content puzzles and assessment of physics learning
+
 ## Related Designs
 - 
 

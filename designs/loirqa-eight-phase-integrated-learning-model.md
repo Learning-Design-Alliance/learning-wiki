@@ -44,6 +44,9 @@ LoIRQA is described as "an active, student-centred learning model" combining the
 - [Loirqa Significant Overall Effect Creative Thinking](../claims/loirqa-significant-overall-effect-creative-thinking.md) [+M]
 - [Loirqa Higher Creative Thinking Than Loi Rqa](../claims/loirqa-higher-creative-thinking-than-loi-rqa.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its lesson sequence as a staged inquiry that moves eleventh-grade biology students from home-reading orientation through discovery, interactive demonstration, guided inquiry lesson and laboratory investigation, to answering, real-world application and hypothetical inquiry, with the inquiry levels providing progressively deeper stages toward critical and creative thinking
+
 ## Related Designs
 - Rqa Reading Questioning Answering Strategy
 - Levels Of Inquiry Six Level Model

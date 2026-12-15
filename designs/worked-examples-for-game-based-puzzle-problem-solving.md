@@ -44,6 +44,9 @@ A worked example intervention inserted between two rounds of a commercial comput
 - [Worked Examples Improve Problem Solving Strategy Transfer In A Puzzle Game](../claims/worked-examples-improve-problem-solving-strategy-transfer-in-a-puzzle-game.md) [+M]
 - [Worked Example Gains In A Puzzle Game Remain Small Relative To Expert Knowledge Maps](../claims/worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md) [~M]
 
+## Patterns Used
+- [Worked Examples](../patterns/worked-examples.md): presenting complete, before-the-problem worked examples (with integrated diagrams and steps, no fading) between two rounds of the SafeCracker puzzle game to improve learners' content understanding and problem-solving strategy retention and transfer
+
 ## Related Designs
 
 - [Diagnostic computer-based arithmetical puzzle task implemented in Imagine Logo](imagine-logo-arithmetical-puzzle-task.md)

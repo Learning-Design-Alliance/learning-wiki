@@ -41,6 +41,9 @@ The intervention model assigns trained District Eye Coordinators (DECs) responsi
 - [Enhanced Supervision Modest Score Gain Pec](../claims/enhanced-supervision-modest-score-gain-pec.md) [+M]
 - [Supervision Improved Va Not Condition Knowledge](../claims/supervision-improved-va-not-condition-knowledge.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Scaling enhanced eye-care supervision by first training a small selected tier of District Eye Coordinators to deliver a standardized package of five primary eye care subjects, then having them deliver it to health workers at facilities, with quarterly phone monitoring by study coordinators to protect fidelity of the visits
+
 ## Related Designs
 - 
 

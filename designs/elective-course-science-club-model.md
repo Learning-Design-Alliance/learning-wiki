@@ -44,6 +44,9 @@ A teacher-education model integrating targeted coursework with practical researc
 - [Research Confidence Grew 28 To 71 Percent](../claims/research-confidence-grew-28-to-71-percent.md) [+M]
 - [Research Method Application Rose 25 To 67 Percent](../claims/research-method-application-rose-25-to-67-percent.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the elective course's taught methodological foundations into club-based independent research projects and conference presentations for future special education teachers
+
 ## Related Designs
 - 
 

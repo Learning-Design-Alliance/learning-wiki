@@ -39,6 +39,9 @@ The article describes a lesson-level structure for listening instruction in whic
 ### Claims
 - 
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): running the same prepare–shared-input–consolidate arc around a recorded audio text instead of video: pre-listening preparation sets context and purpose, while-listening tasks guide engagement with the recording as common input, and post-listening feedback consolidates the listening content
+
 ## Related Designs
 
 - [Three-stage metacognitive listening instruction model (planning, listening, post-listening)](three-stage-metacognitive-listening-model.md)

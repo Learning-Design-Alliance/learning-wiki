@@ -42,6 +42,9 @@ The course replaced collected problem-set solutions with a learner-controlled ho
 - [Superficial Reflection No Correlation With Grades](../claims/superficial-reflection-no-correlation-with-grades.md) [~M]
 - [Learner Controlled Homework Comparable Exam Performance](../claims/learner-controlled-homework-comparable-exam-performance.md) [+M]
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): structuring the weekly homework reports as plan–monitor–adjust prompts (goals before practice, effectiveness reflection, next steps) that make regulation explicit and are read by the instructor
+
 ## Related Designs
 - 
 

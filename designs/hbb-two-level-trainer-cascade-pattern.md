@@ -43,6 +43,9 @@ The article's training design pairs experienced central and country master train
 - [Hbb Initial Training Improves Knowledge](../claims/hbb-initial-training-improves-knowledge.md) [+M]
 - [Hbb Initial Training Raises Bmv Skills](../claims/hbb-initial-training-raises-bmv-skills.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): first training facility-level master trainers in a four-day hands-on course, who then deliver the same standardized three-day program to birth attendants across facilities, with roving monitors providing feedback to protect fidelity
+
 ## Related Designs
 - 
 

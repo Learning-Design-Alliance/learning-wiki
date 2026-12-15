@@ -40,6 +40,9 @@ LDHF is a capacity-building approach defined in the article as one that promotes
 ### Claims
 - [Hbb Cochrans Q All Measures Significant](../claims/hbb-cochrans-q-all-measures-significant.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing short simulation-based newborn-resuscitation workshops over time, with structured on-the-job practice between sessions, to retain clinical skills among community midwives
+
 ## Related Designs
 - 
 

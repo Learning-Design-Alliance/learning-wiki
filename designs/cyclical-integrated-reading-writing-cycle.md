@@ -39,6 +39,9 @@ The article describes a recurring instructional cycle in which the tutor introdu
 ### Claims
 - [Blackboard Cmc Improves Integrated Reading Writing](../claims/blackboard-cmc-improves-integrated-reading-writing.md) [+M]
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): each unit students produce blog/wiki writing, get peer feedback on public wikis guided by rubrics, and revise via inter-team proofreading and editing, repeating the cycle all semester
+
 ## Related Designs
 
 - [Blog-mediated writing cycle of regular posting, peer commenting, and teacher monitoring](blog-posting-peer-commenting-cycle.md)

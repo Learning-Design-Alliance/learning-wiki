@@ -41,6 +41,9 @@ The model's teaching and learning process follows the engineering design process
 - [Eleven experts rated the tentative STEM-ICT instructional model as appropriate at a high level](../claims/stem-ict-model-expert-evaluation-high.md) [+W]
 - [Five professionals approved the model as appropriate at a high level](../claims/stem-ict-model-professional-approval-high.md) [+W]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the engineering design process as the course sequence — problem identification as the design challenge, information search as investigation, solution design as ideation, prototype development, testing against real conditions, and improvement — to build elementary students' technological and ICT skills
+
 ## Related Designs
 
 - [Quantum Teaching content sequence: enroll, experience, demonstrate, and celebrate](qts-five-step-content-sequence.md)

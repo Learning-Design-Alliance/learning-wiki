@@ -43,6 +43,9 @@ QASEE is a constructivism-based learning model designed to develop pre-service t
 - [The interaction between learning model and academic ability significantly affects pre-service teachers' critical thinking skills](../claims/learning-by-academic-ability-interaction-critical-thinking.md) [+W]
 - [Under conventional learning, pre-service teachers at all ability levels obtain the lowest critical thinking scores, with upper and middle groups statistically equal](../claims/conventional-learning-lowest-critical-thinking-scores.md) [+W]
 
+## Patterns Used
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): pre-service teachers individually generate their own questions about unread course material, and the subsequent phases (independent answering, group sharing, application) are structured as investigations that resolve those learner-posed questions
+
 ## Related Designs
 - 
 

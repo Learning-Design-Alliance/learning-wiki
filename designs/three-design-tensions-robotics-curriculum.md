@@ -40,6 +40,9 @@ The article synthesizes expert feedback into three tensions organizing the frame
 ### Claims
 - 
 
+## Patterns Used
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): The revised response to the authenticity-versus-cognitive-load tension sequences novice robotics learners from working with supplied code (use), through bounded customization (modify), to independent implementation positioned as an extension (create)
+
 ## Related Designs
 
 - [Expert Review Six Cross Case Themes](../claims/expert-review-six-cross-case-themes.md) [~W]

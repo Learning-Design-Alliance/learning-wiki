@@ -44,6 +44,9 @@ A lightweight lesson integrating selected CS1/CS2 concepts (function structure, 
 - [Brief Prompting Lesson Modest Performance Gains](../claims/brief-prompting-lesson-modest-performance-gains.md) [+M]
 - [Prompting Lesson Raises Self Efficacy](../claims/prompting-lesson-raises-self-efficacy.md) [+M]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): structuring the 45-minute session as five short (~5 min) lecture segments, each followed by an active application activity (live demos and Promptly problems) with immediate automated feedback, adapting the segmented-present-then-practice-with-feedback cycle from recorded video to live mini-lectures
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ An early-warning component of the Director of Learning Support role in which the
 ### Claims
 - [Continuous Assessment Nonsubmission Deadline Unawareness](../claims/continuous-assessment-nonsubmission-deadline-unawareness.md) [+M]
 
+## Patterns Used
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): proactive support outreach triggered by a progress signal: the Director of Learning Support contacts a student by SMS immediately when they miss a continuous assessment component, with mobile numbers volunteered at the start and SMS chosen to give a buffer to compose a response and submit the work
+
 ## Related Designs
 - 
 

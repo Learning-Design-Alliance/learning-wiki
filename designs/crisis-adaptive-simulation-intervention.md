@@ -42,6 +42,9 @@ CRI:SIS (COVID-19 Responsive Intervention: Systems Improvement Simulations) is a
 ### Claims
 - [Adaptive Simulation Reduced Physiologic Stress Hrv](../claims/adaptive-simulation-reduced-physiologic-stress-hrv.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each of its four virtual COVID-19 scenarios as a prebriefing on guideline changes, real-time scenario enactment, and a structured clinician-led debriefing
+
 ## Related Designs
 - 
 

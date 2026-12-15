@@ -40,6 +40,9 @@ The ALIVE seasons instructional module follows the Willard & Roseman learning pr
 
 ### Claims
 
+## Patterns Used
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): the lecture cycles learners between Earth-bound views of the sky from different latitudes (embedded observer viewpoint) and orbital views looking back at Earth (external viewpoint), with the instructor explicitly mapping the two frames to explain seasons and apparent solar motion
+
 ## Related Designs
 
 - [Seasonal four-part scaffold: structuring a show as one step outward into the cosmos per Earth season](seasonal-four-part-cosmic-scaffold.md)
