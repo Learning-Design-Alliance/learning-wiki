@@ -44,6 +44,9 @@ A set of classroom activities in which students experience physics concepts soma
 - [Students new to physics typically have considerable difficulty with Newton's third law, which guided activities can address](../claims/students-difficulty-newtons-third-law-guided-activities.md) [+M]
 - [Releasing unnecessary muscle tension while performing everyday actions can foster a more relaxed, open mind that supports learning](../claims/releasing-muscle-tension-relaxed-mind-learning.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Active Learning](../principles/active-learning.md)

@@ -43,6 +43,9 @@ The review recommends three strategies to optimize intrinsic load and stimulate 
 
 - [Constantly high complexity lowers reported intrinsic cognitive load and metacognitive strategy use compared with gradually increasing complexity](../claims/high-complexity-lowers-icl-and-metacognitive-strategy-use.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Future CLT research in medical education should incorporate emotion and assessment as under-researched factors, and use mixed quantitative and qualitative methods to develop measures](extend-clt-emotion-assessment-factors.md)

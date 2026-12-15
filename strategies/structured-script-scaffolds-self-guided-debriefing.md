@@ -46,6 +46,9 @@ In self-guided debriefing, dyads reflect on each VR scenario using the PEARLS de
 - [Self-guided and facilitator-guided debriefing showed no significant difference in paediatric emergency performance outcomes](../claims/no-performance-difference-between-debriefing-methods.md) [+W]
 - [Time to critical actions improved significantly only in the self-guided debriefing group](../claims/time-to-critical-actions-improved-self-guided-only.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Structured post-scenario debriefing after each simulation scenario](post-scenario-debriefing-triage-simulation.md)

@@ -46,6 +46,9 @@ The article recommends that instructors notice students' spontaneous gestures an
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](../claims/gesturing-facilitates-idea-construction.md) [+W]
 - [In triadic robot-mediated problem solving, children spontaneously embodied early mathematics and science knowledge, using gestures and whole-body movement to represent properties, processes, and reasoning sequences](../claims/embodied-early-math-science-reasoning.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Gestures](gestures.md)

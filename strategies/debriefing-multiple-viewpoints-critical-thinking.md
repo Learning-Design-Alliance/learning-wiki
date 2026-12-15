@@ -44,6 +44,9 @@ As a practitioner implication, the article recommends designing debriefing conve
 - [Debriefing analysis and application phases operate as distributed metacognition on the publicly shared account](../claims/distributed-metacognition-analysis-application.md) [+W]
 - [The facilitator builds the shared account by shifting between narrator, mentor, and monitor roles and consolidating group consensus](../claims/facilitator-role-shifting-shared-account.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Explicit Discussion of Perspectives](explicit_discussion_of_perspectives.md)

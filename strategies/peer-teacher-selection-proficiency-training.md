@@ -38,6 +38,9 @@ Peer teachers were recruited from senior high achievers: "Ten 4th-year nursing s
 ### Target Learning Goals
 - psychomotor skill acquisition and peer-teaching methods
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - Integrate Peer Education Psychomotor Nursing

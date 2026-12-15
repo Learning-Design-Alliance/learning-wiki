@@ -36,6 +36,9 @@ The implementation notes identify a suggested improvement from the Floyd County 
 ### Target Learning Goals
 - sustained, faithful implementation of the Pathblazer reading and mathematics program
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Support curriculum implementation with initial multi-day training plus ongoing onsite consultation during the school year](training-plus-onsite-consultation-support.md)

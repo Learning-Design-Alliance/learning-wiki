@@ -67,6 +67,9 @@ Problem posing sits at the deep end of mathematical understanding: to write a so
 4. Have learners exchange problems and solve a peer's, then give the author feedback on clarity and solvability.
 5. Debrief by comparing several authored problems that share a deep structure, prompting learners to explain the commonality ([Self-Explanation](../elements/self-explanation.md)).
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 - [Solve Before You Teach](solve-before-you-teach.md) — the complementary direction of the same inversion
 - [Peer Instruction](peer-instruction.md) — a structure for using learner-authored problems in class

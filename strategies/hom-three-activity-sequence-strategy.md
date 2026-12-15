@@ -42,6 +42,9 @@ A compact classroom workflow for a 50-minute meeting built on a predict–observ
 ### Affordances
 - [Three Metric Output Framework Hom](../designs/three-metric-output-framework-hom.md)
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Data Driven Dialogue](data-driven-dialogue.md)

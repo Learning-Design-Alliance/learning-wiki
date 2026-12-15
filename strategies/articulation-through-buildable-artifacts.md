@@ -39,6 +39,9 @@ Articulation means "forcing students to explain and think about what they are do
 ### Affordances
 - [Cognitive Apprenticeship Technology Framework](../theories/cognitive-apprenticeship-technology-framework.md)
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Articulation
+
 ## Related Strategies
 
 - [Peer Discussion](peer-discussion.md)

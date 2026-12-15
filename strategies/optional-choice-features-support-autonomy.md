@@ -40,6 +40,9 @@ The article describes incorporating choice through optional check buttons, optio
 
 - [All-in-one lesson structure with prior knowledge, optional help and challenge, and chunking supported autonomy and competence](../claims/all-in-one-lesson-structure-supported-autonomy-competence.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Adaptive systems should scaffold strategic disengagement as a reflective metacognitive choice rather than penalize it](scaffold-strategic-disengagement.md)

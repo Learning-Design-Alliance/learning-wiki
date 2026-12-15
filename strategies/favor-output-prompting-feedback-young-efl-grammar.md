@@ -45,6 +45,9 @@ Based on its finding that the output-prompting group achieved the highest gramma
 - [Uptake rates do not differ significantly between input-providing and output-prompting feedback groups](../claims/no-uptake-difference-input-output-groups.md) [~W]
 - [Output-prompting feedback outperforms input-providing and no-feedback conditions on both immediate and delayed grammar posttests in young EFL learners](../claims/output-prompting-outperforms-input-providing-grammar.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors
+
 ## Related Strategies
 - 
 

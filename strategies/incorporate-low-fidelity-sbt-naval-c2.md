@@ -46,6 +46,9 @@ The article recommends that maritime organizations "should consider incorporatin
 - [Low-fidelity simulation settings do not differ from high-fidelity settings in overall NASA-TLX workload experienced by a Swedish naval C2 team.](../claims/low-fidelity-sbt-comparable-workload-naval-c2.md) [+W]
 - [Low- and high-fidelity simulation settings do not produce different results regarding situation awareness.](../claims/no-sa-difference-between-fidelity-settings.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Combine low-fidelity theoretical training with high-fidelity real-world application to prepare teams for complex tasks.](combine-low-and-high-fidelity-sbt.md)

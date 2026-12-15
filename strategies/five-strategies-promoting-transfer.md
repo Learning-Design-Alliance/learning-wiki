@@ -40,6 +40,9 @@ The article lists five procedures for promoting transfer of knowledge: using var
 
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Adopt guided discovery and other student-centred strategies for teaching physics concepts](adopt-guided-discovery-student-centred-physics.md)

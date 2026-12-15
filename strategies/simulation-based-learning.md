@@ -80,6 +80,9 @@ Simulation works because it lets learners generate and test hypotheses in an env
 5. Debrief with a structured protocol (e.g., plus-delta or advocacy-inquiry): elicit the learner's reasoning, compare it to expert reasoning, and generalize to principles.
 6. Repeat with varied scenarios so learners abstract the underlying structure rather than memorizing one scenario ([Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+M]).
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — the non-interactive sibling: learners analyze a described case rather than acting inside a simulated one

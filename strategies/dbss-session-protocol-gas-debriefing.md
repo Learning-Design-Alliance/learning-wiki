@@ -49,6 +49,9 @@ A repeatable weekly session structure for implementing DBSS: after a unified lec
 - [Self-rated critical thinking disposition scores of nurse anesthetists rose from the measurement after traditional teaching to the measurement after DBSS in one group with no comparison group, though both values remained below the positive-disposition threshold](../claims/dbss-improves-na-critical-thinking-disposition.md) [+W]
 - [Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures](../claims/dbss-reduces-clinical-practice-error-rates.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)

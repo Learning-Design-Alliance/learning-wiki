@@ -44,6 +44,9 @@ An implementable tutorial recipe for clinical skills teaching: for each examinat
 - [Near-peer course participants received substantially higher OSCE grades, with 18 of 25 earning 'very good' versus none in the control group](../claims/near-peer-higher-osce-grades.md) [+W]
 - [A single near-peer-led OSCE-style tutorial significantly improves overall OSCE performance in upper limb musculoskeletal examination among pre-clinical medical students](../claims/near-peer-tutorial-improves-msk-osce-overall-performance.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do (supervised real-world performance)
+
 ## Related Strategies
 
 - [Run standardized 60-minute simulation workshops in small groups of 5 with a fixed sequence of introduction, demonstration, supervised practice, and feedback](standardized-small-group-simulation-workshop-sequence.md)

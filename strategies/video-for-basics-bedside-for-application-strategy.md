@@ -44,6 +44,9 @@ Both students and clinician educators in this study recommended a supplemental m
 - [Clinician educators identified increasing student numbers as the main factor affecting clinical teaching and suggested video demonstrations as one way to cope with larger groups](../claims/assessors-video-coping-large-groups.md) [+W]
 - [Faculty regard bedside teaching as irreplaceable for learning empathy and communication, and students say simulation cannot fully replicate real patients](../claims/bedside-teaching-irreplaceable-empathy-communication.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn, See
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

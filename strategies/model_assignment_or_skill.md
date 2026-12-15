@@ -89,6 +89,9 @@ Modeling works because it converts tacit expert knowledge into explicit, observa
 4. Move learners immediately into guided practice on an analogous task ([Practice](../elements/practice.md)), with [Coaching](../elements/coaching.md) that references the modeled strategies.
 5. Fade the support across successive tasks ([Fading](../elements/fading.md)) — from full model, to partial model, to independent work.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](think-aloud-modeling.md) — the specific verbalization technique that makes modeling effective

@@ -47,6 +47,9 @@ The review proposes intentional instruction as a future direction to enhance rhi
 - [Residents who underwent a 40-hour cadaver rhinoplasty training program performed better on live rhinoplasty than those who did not, with higher \"very good\" scores (76% vs. 4%, p<0.001).](../claims/cadaver-rhinoplasty-training-improves-live-performance.md) [+W]
 - [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate task-specific feedback on self-monitoring accuracy into regular progress test reports](feedback-on-self-monitoring-in-progress-test-reports.md)

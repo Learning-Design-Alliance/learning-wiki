@@ -44,6 +44,9 @@ A set of implementable actions the article recommends for addressing the perceiv
 - [Retrospective analysis of CDSA data patterns across 20,085 pediatric consultations identified 10 of 16 health centers with irregular data patterns signaling potential clinical skill gaps](../claims/cdsa-data-patterns-flag-skill-gap-health-centers.md) [+W]
 - [More complex measures done by healthcare workers in the consultation room were often skipped: respiratory rate (43%), heart rate (37%), blood oxygen saturation (33%)](../claims/complex-vital-signs-frequently-skipped.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [On-site personalized mentoring based on healthcare workers' own consultation data, eLearning programs, and continuous monitoring of CDSA data trends to track skill development](data-driven-mentoring-elearning-strategy.md)

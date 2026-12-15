@@ -47,6 +47,9 @@ The article describes peer review worksheets that are "specifically task-oriente
 - [Learners in an EFL academic-writing course reported positive responses on most critical-thinking indicators after peer review, with mixed answers on identifying proper academic writing](../claims/peer-review-critical-thinking-perception.md) [+W]
 - [More than 70% of participants reported peer review improved multiple aspects of their writing, and the vast majority approved of the method](../claims/peer-review-overall-approval-efl.md) [+W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Peer Tutoring With Structured Materials](peer-tutoring-with-structured-materials.md)

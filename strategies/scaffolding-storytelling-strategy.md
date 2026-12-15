@@ -46,6 +46,9 @@ In this strategy the instructor prompts the child to create their own story abou
 - [The scaffolding word-learning advantage was not driven by greater stimulus exposure or child speech production](../claims/scaffolding-advantage-not-exposure-or-speech-production.md) [+W]
 - [Scaffolding storytelling yields better novel word learning than passive story-listening in first-grade children during in-person sessions](../claims/scaffolding-storytelling-better-word-learning-in-person.md) [+W]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Narrative construction
+
 ## Related Strategies
 
 - [Dialogic Reading](dialogic_reading.md)

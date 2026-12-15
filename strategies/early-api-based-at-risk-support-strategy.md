@@ -49,6 +49,9 @@ The article recommends using the fitted prediction equations at the start of the
 - [Excluding high school GPA from the regression models worsens fit in every degree](../claims/excluding-gpa-worsens-model-fit.md) [+W]
 - [Gender is not a significant predictor of first-term academic performance in any of the analyzed degrees](../claims/gender-not-significant-predictor-api.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Integrate background grade-prediction models into early alert advising systems](grade-prediction-early-alert-integration.md)

@@ -44,6 +44,9 @@ The article recommends pairing EA visual feedback with balance-based exergaming:
 - [EA-based training changes minimum-spanning-tree network topology in theta (larger diameter and average eccentricity) and alpha (smaller leaf fraction) bands only in the EA group](../claims/ea-training-mst-topology-theta-alpha-changes.md) [+W]
 - [EA training shifts older adults' postural strategy away from the ankle strategy, reducing ankle–plate kinematic coupling](../claims/ea-training-reduces-ankle-plate-coupling.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)

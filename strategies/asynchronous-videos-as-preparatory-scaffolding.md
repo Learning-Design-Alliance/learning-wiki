@@ -44,6 +44,9 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Medical students perceived asynchronous videos as facilitating prior preparation for hands-on practice by allowing flexible, self-paced review of procedural steps.](../claims/asynchronous-videos-support-preparation-for-hands-on-practice.md) [+W]
 - [Integrating asynchronous videos with simulation-based practice was perceived as enabling more focused engagement during supervised sessions, shifting attention from procedural recall to technical execution.](../claims/video-simulation-integration-focuses-technical-execution.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Use microlearning-based preparatory materials to scaffold simulation-based communication skills training](microlearning-preparation-before-simulation-strategy.md)

@@ -44,6 +44,9 @@ The article proposes a specific pairing rule for peer work on conceptual multipl
 - [Individual normalized gains did not differ significantly depending on whether a student was paired with a high- or low-scoring partner.](../claims/pairing-ability-level-no-significant-gain-difference.md) [-W]
 - [C students paired with A students scored lower individually two weeks later (61%) than their group score (72%) in one group with no comparison group](../claims/ac-pairing-c-students-group-score-exceeds-retained-individual-score.md) [~W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Peer discussion
+
 ## Related Strategies
 
 - [Use heterogeneous-pair CPS in which students first generate individual solutions then revise them after collaboration](heterogeneous-pair-cps-individual-then-revise.md)

@@ -36,6 +36,9 @@ For every skill covered in the program, offline Guided Practice materials are av
 ### Target Learning Goals
 - Consolidating mathematical skills through teacher-led small group or individual practice
 
+## Related Patterns
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): carries out Guided practice with feedback
+
 ## Related Strategies
 
 - [Use data dashboards and alerts so teachers monitor progress and intervene when students struggle](dashboard-monitoring-teacher-intervention.md)

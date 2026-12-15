@@ -49,6 +49,9 @@ The article suggests that incorporating simulation into basic science curricula 
 - [Students perceive simulation practice as a protective factor that enhances confidence, safety, and readiness for real procedures](../claims/simulation-perceived-protective-factor-confidence.md) [+W]
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate simulation, case-based learning, and communication-focused training into pre-clinical delirium curricula](simulation-case-based-delirium-training.md)

@@ -74,6 +74,9 @@ Process writing works because it externalizes and distributes the cognitive dema
 5. **Edit last**: address mechanics only in a final pass, once content and organization are settled, to avoid splitting attention during composing.
 6. **Publish and assess the process**: evaluate drafts, revision evidence, and reflection alongside the final product ([Assessment](../elements/assessment.md)).
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Self-Regulated Strategy Development](../products/self-regulated-strategy-development-srsd.md) — adds explicit self-regulation instruction to the process cycle; strongest-evidence writing intervention

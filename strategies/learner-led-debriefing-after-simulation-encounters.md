@@ -37,6 +37,10 @@ After each completed patient encounter, the small group and faculty expert enter
 ### Target Learning Goals
 - Reflect on counseling performance and identify areas for improvement
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Feedback and debrief
+
 ## Related Strategies
 
 - [Adopt interdisciplinary simulation sessions to address curriculum gaps in topics spanning multiple specialties](interdisciplinary-simulation-for-cross-specialty-gaps.md)

@@ -41,6 +41,9 @@ To help students instruct the LLM effectively, the methodology applies three est
 - [Chain-of-thought prompting yields higher-quality GenAI feedback on argumentative essays than Zero-shot prompting and teacher feedback](../claims/cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher.md) [+W]
 - [Few-shot prompting does not improve diagnostic F1 or accuracy but reduces evidence over-attribution and false-attribution](../claims/few-shot-prompting-no-f1-gain-reduces-overattribution.md) [~W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Translate deductive coding rubrics into structured zero-shot prompts to compare LLM coding against human coding](zero-shot-prompt-codebook-translation-strategy.md)

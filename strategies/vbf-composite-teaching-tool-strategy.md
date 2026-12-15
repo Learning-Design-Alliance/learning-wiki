@@ -44,6 +44,9 @@ The article operationalizes video-based feedback as a "composite teaching tool":
 - [Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing](../claims/students-favour-vbf-perceptions.md) [+W]
 - [Video-based feedback of oral presentations produces a significantly greater reduction in state anxiety than usual practice without formal feedback in 4th-year medical students during a 3-month ICU/ED internship](../claims/vbf-greater-stai-reduction-than-usual-practice.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - Repeated Video Feedback Debriefing Principle

@@ -47,6 +47,9 @@ A proposed implementation strategy using automated skills testing as the formati
 - [Nearly 40% of students agreed the test was too long and caused fatigue, an atypical item that failed to load on either PCA component](../claims/item-nine-test-too-long-fatigue-atypical.md) [-W]
 - [Students rated the automated testing station very positively, with mean scores of 5.3/6 for instructional organisation and 5.0/6 for usability](../claims/students-rate-automated-bls-testing-positively.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Phased implementation of AI in nursing education: simulation for emergency care, adaptive platforms for at-risk learners, automated formative feedback, and multi-site pilots](phased-ai-implementation-nursing-education-strategy.md)

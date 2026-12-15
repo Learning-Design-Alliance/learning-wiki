@@ -36,6 +36,9 @@ The digest recommends setting up learning centers in the classroom with more tas
 ### Target Learning Goals
 - Self-directed engagement with science tasks
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+
 ## Related Strategies
 
 - [Form Interest Groups and Strengths-Based Groups in Science](interest-based-grouping-in-science.md)

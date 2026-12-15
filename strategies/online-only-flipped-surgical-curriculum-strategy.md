@@ -49,6 +49,9 @@ The article's implementable recipe: students prepare a week in advance with eith
 - [Undergraduate students preparing with an interactive surgical video platform scored significantly higher on written exams than students preparing with standard textbooks](../claims/video-platform-preparation-higher-exam-scores-than-textbooks.md) [+W]
 - [Perceived workload and desire to become a surgeon did not differ between video-platform and textbook groups](../claims/workload-and-career-goal-no-differences.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Combine flipped classroom pre-class self-study with Peyton's four-step in-class skill teaching and CBL](flipped-peyton-cbl-combination-strategy.md)

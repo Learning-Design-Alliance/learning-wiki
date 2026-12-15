@@ -60,6 +60,9 @@ Feedback is among the most powerful influences on learning, but its effects are 
 5. Build in immediate time to revise or retry ([Practice](../elements/practice.md)); the loop is not closed until learners act.
 6. Adjust instruction based on what the evidence showed — re-teach, regroup, or accelerate — and repeat the cycle.
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback-message design that makes each loop iteration effective

@@ -58,6 +58,9 @@ Data-informed problem framing improves the fit between interventions and local c
 5. Facilitate collaborative sense-making with a structured protocol that requires teams to generate multiple interpretations before acting ([Peer Collaboration](../elements/peer-collaboration.md))
 6. Summarize findings into a problem statement and revise research questions ([Summarization and Synthesis](../elements/summarization-and-synthesis.md))
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out Collect data
+
 ## Related Strategies
 
 - [Action Research](action-research.md) — preliminary data collection is the diagnosing phase of an action-research cycle

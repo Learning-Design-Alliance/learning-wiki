@@ -46,6 +46,9 @@ The article describes a concrete training recipe: quarterly sessions combining a
 - [Providers reported increased skill, knowledge, and confidence after training interventions](../claims/provider-confidence-knowledge-skill-increased-after-training.md) [+W]
 - [Vaginal twin birth rates increased significantly after training interventions, from 9.2% to 40.8% overall](../claims/vaginal-twin-birth-rate-increased-after-training-interventions.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Hybrid shoulder dystocia training combining theoretical instruction, simulation and 360°-VR](hybrid-vr-shoulder-dystocia-training-strategy.md)

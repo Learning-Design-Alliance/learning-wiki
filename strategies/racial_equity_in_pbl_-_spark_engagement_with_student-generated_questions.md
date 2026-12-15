@@ -60,6 +60,9 @@ Student question generation increases engagement because it builds on authentic 
 5. **Structure inquiry** — organize investigation, [Class Discussion](../elements/class-discussion.md), and [Choice Boards](../elements/choice-boards.md) around the prioritized questions, offering [Belonging](../elements/belonging.md)-affirming opportunities for students to pursue questions connected to their own communities
 6. **Close the loop** — in final reflections and presentations, students answer their original questions and evaluate which remain open, treating unanswered questions as legitimate intellectual outcomes
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Activating prior knowledge — anchor experiences work best when they surface what students already know and wonder about

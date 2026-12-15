@@ -50,6 +50,9 @@ The article recommends structured modules in the core medical curriculum focusin
 - [Collaborative research protocol writing enhanced medical students' team working skills, as perceived by participants](../claims/protocol-writing-enhanced-teamwork-perceptions.md) [+M]
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](../claims/time-conflicts-hindered-collaborative-protocol-writing.md) [+M]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Independent research production
+
 ## Related Strategies
 - 
 

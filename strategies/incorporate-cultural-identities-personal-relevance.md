@@ -39,6 +39,9 @@ This strategy, synthesized from the personal relevance theme (92 coded passages)
 - Increasing personal relevance of course content
 - Fostering student belonging and engagement in STEM classrooms
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Incorporate Students' Cultural Practices](incorporate_students_cultural_practices.md)

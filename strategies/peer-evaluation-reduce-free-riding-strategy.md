@@ -48,6 +48,9 @@ In the MBCL platform, every student scores each teammate's individual contributi
 - [Repeated MBCL table-building activities across a semester corresponded to an overall increase in rubric-graded table quality in the Immunology class](../claims/mbcl-table-grades-increase-over-semester.md) [+W]
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Mitigate the free-rider phenomenon in TBL through peer assessment and individual accountability](tbl-free-rider-mitigation-peer-assessment.md)

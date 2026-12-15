@@ -44,6 +44,9 @@ The article proposes an alternative textbook format in which each lesson is foll
 - [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](../claims/spacing-effect-non-rote-math-four-week-retention.md) [+M]
 - [Popular US mathematics textbooks devote 75%–92% of each assignment's problems to the immediately preceding lesson, fostering overlearning and massed practice](../claims/textbooks-foster-overlearning-and-massed-practice.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Rearrange existing practice problems into interleaved assignments rather than writing new materials](rearrange-problems-for-interleaved-practice.md)

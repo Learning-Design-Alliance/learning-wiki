@@ -60,6 +60,9 @@ Problem-based scenarios leverage [Active Learning](../principles/active-learning
 5. **Require [Application of Knowledge](../elements/application-of-knowledge.md)**: solutions must be artifacts or performances judged by real-world criteria (budget must balance, menu must be feasible).
 6. **Debrief**: explicitly extract the target concepts from the story so learning outlives the make-believe frame; connect solutions back to the big ideas.
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — the same authentic-problem core without the narrative role-play frame; cases are typically past-tense, make-believe PBL is present-tense

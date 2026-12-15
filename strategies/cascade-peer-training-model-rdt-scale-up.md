@@ -41,6 +41,9 @@ Trained health workers transfer RDT skills to colleagues at their own facilities
 - [Health workers trained on-the-job by trained peers performed RDTs comparably to centrally trained workers](../claims/peer-trained-workers-comparable-rdt-performance.md) [+M]
 - [One-day RDT training produced sustained practical competence in lower-level health workers six weeks post-training](../claims/one-day-rdt-training-competence-six-weeks.md) [+W]
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Trainer-of-trainees scale-up strategy combining Moyo device rollout with HBB simulation training](tot-moyo-hbb-scaleup-strategy.md)

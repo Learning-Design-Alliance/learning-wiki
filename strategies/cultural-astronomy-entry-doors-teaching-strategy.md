@@ -45,6 +45,9 @@ The article recommends taking "las ingeniosas preguntas que se hacían y aún se
 
 - [Students present serious difficulties and alternative conceptions in learning astronomical subjects, partly linked to traditional teaching distanced from observational and experiential experience](../claims/alternative-conceptions-astronomy-traditional-teaching-fragmented-knowledge.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Center the sequence on naked-eye observation and registration of the Moon and Sun, using ephemeris tables and free sky simulators when direct observation is not possible](observation-registration-moon-sun.md)

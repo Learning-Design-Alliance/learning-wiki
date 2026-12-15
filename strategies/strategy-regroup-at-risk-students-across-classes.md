@@ -46,6 +46,9 @@ For students the standard program did not reach, the article recommends designin
 - [Only the potentially curious cluster (PC) changed its self-esteem in a pedagogically significant manner in response to the program](../claims/pc-cluster-only-self-esteem-responder.md) [+W]
 - [PC-cluster self-esteem increased irrespective of the preceding teaching method, though a late change appeared under the teacher-centered method](../claims/teaching-method-no-effect-pc-self-esteem.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Target interventions at high-achieving girls in mathematics and low-achieving boys in reading, treating the two sex differences as separate problems](targeted-interventions-high-achieving-girls-math-low-achieving-boys-reading.md)

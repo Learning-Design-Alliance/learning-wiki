@@ -39,6 +39,9 @@ Because complications are inherent to endoscopy and human factors are amplified 
 ### Affordances
 - [Scopemanship Six Domain Framework](../products/scopemanship.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Reduce extraneous uncertainty and cognitive load through a thorough pre-brief, clear simulation plan and educator support](prebrief-reduce-extraneous-uncertainty-cognitive-load.md)

@@ -58,6 +58,9 @@ Pre questions exploit the pretesting effect: unsuccessful retrieval attempts enh
 5. Revisit the same questions after instruction as [retrieval practice](../elements/assessment.md), closing the loop between the failed attempt and the learned answer.
 6. Optionally use analogical variants — a question about a parallel case — when transfer rather than retention is the goal.
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — pre questions are a retrieval-based form of activation; both prepare schemas for new input

@@ -43,6 +43,9 @@ The article recommends to "Promote group work wherever possible", noting group w
 - [A compressed 6.5-week integrated anatomy course maintained final course grades and was associated with higher USMLE Step 1 anatomy sub-scores relative to the prior 16-week course](../claims/compressed-anatomy-course-maintained-outcomes.md) [+W]
 - [Perceptions of workload and of the clinical relevance of the course improved substantially in the second iteration after resource streamlining and explicit case guidelines](../claims/workload-and-clinical-relevance-perceptions-improved.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

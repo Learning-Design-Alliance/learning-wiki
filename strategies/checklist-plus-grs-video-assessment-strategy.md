@@ -42,6 +42,9 @@ The article states that the literature review suggests "the combination of a GRS
 - [Blinded expert video assessment showed significantly higher checklist, GRS, and overall scores for the in-house simulator from the third attempt onward](../claims/blinded-video-assessment-favors-in-house-simulator.md) [+W]
 - [Classic procedural assessment indicators (global rating scale, checklist, execution time) show no intergroup difference despite process-level gains from process-oriented feedback](../claims/classic-indicators-miss-process-level-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Combine case-specific checklist items capturing communication outcomes with a global rating scale for general communication competencies](combined-grs-checklist-communication-assessment-strategy.md)

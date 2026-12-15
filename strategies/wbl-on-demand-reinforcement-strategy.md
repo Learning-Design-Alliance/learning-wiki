@@ -43,6 +43,9 @@ Because newly acquired ECG interpretation skills are rapidly lost without repeti
 - [Retention-test scores do not differ significantly between short, medium, and long follow-up groups](../claims/retention-scores-similar-across-follow-up-intervals.md) [~M]
 - [A standalone web-based ECG tutorial significantly improves medical students' ECG interpretation test scores immediately after training](../claims/web-ecg-tutorial-improves-post-test-scores.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

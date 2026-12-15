@@ -92,6 +92,9 @@ Structured critique improves the quality of both feedback and revision because i
 4. The maker responds only after all feedback is given, stating what they will revise.
 5. Schedule time for revision and, ideally, a second critique round so learners see feedback translate into improved work.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Peer Review](../elements/peer-review.md) — the broader practice; a critique protocol is the structured form of it

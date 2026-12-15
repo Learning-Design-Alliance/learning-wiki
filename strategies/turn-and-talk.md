@@ -76,6 +76,9 @@ Turn-and-talk works because verbalizing forces retrieval and elaboration: learne
 4. Circulate and listen; note strong responses and misconceptions ([Coaching](../elements/coaching.md)).
 5. Debrief by having selected pairs report out, then correct or extend as needed ([Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Pair exchange
+
 ## Related Strategies
 
 - Think-Pair-Share — the canonical variant adding silent think time and whole-class sharing

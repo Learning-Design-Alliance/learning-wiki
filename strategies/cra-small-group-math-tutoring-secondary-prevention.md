@@ -36,6 +36,9 @@ The case study's secondary prevention is a university-developed tutoring program
 ### Target Learning Goals
 - Number concepts, place value, and addition/subtraction computation skills
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Concrete Representational Abstract Sequence](concrete-representational-abstract-cra.md)

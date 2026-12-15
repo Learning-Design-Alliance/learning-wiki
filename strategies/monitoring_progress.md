@@ -58,6 +58,9 @@ Monitoring works because it converts vague intentions into concrete feedback loo
 5. Convert findings into a specific adjustment — new strategy, revised timeline, or request for [Coaching](../elements/coaching.md)
 6. [Provide Feedback](../elements/provide-feedback.md) or seek it: external feedback calibrates self-judgments that drift over time
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Goal Setting](../elements/goal-setting.md) — monitoring is meaningless without a standard to monitor against

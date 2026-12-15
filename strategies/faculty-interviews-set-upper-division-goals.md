@@ -41,6 +41,9 @@ The reformers interviewed seven physics faculty about the most important concept
 
 - [A PER-reformed modern physics course for engineering majors produced higher normalized gains on the QMCS than traditional modern physics courses](../claims/reformed-modern-physics-higher-qmcs-gains.md) [+W]
 
+## Related Patterns
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): carries out Select for authentic use
+
 ## Related Strategies
 
 - [Operationalize lab learning goals through stakeholder interviews, prioritization, and concept mapping](stakeholder-interviews-concept-map-lab-goals.md)

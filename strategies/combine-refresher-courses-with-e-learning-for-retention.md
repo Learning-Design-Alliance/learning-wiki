@@ -41,6 +41,9 @@ A forward-looking recommendation from the Discussion: future studies should pair
 - [E-learning test performance rose significantly from pre-test to post-test after the online ultrasound modules, in one uncontrolled pre-post study](../claims/e-learning-post-test-score-improvement-us-modules.md) [+W]
 - [Total mOSAUS scores of prehospital physicians rose from pre-test to post-test after a four-hour hands-on ultrasound training course preceded by e-learning, in a single-group pre-post study](../claims/four-hour-hands-on-us-training-improves-mosaus-total-score.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide easily accessible, low-cost refresher training such as e-learning to maintain BLS/AED skills after initial training](accessible-low-cost-elearning-refresher-bls.md)

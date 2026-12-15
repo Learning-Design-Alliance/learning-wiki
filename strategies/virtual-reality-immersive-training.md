@@ -92,6 +92,9 @@ Immersion can increase engagement and situational interest, but engagement is no
 4. Follow immersion with [Practice](../elements/practice.md) in transfer contexts and a structured debrief, as in [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md) (reflection and articulation phases).
 5. Fade simulation support over repeated sessions — increasing scenario difficulty and removing prompts — consistent with [Scaffolding](../elements/scaffolding.md) and [Fading](../elements/fading.md).
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Simulation-Based Training](simulation-based-training.md) — the broader category; VR is the immersive end of the simulation spectrum

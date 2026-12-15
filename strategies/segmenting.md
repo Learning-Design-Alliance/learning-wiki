@@ -55,6 +55,9 @@ Segmenting works because working memory is severely limited; when a continuous a
 4. Optionally append a brief question or summary prompt after each segment to enforce active processing ([Practice](../elements/practice.md))
 5. Check that the full sequence still communicates the whole process — add an advance organizer or overview if segmentation obscures global structure ([Advance Organizers](../elements/advance-organizers.md))
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Pre-training](pre-training.md) — teaching names and characteristics of key concepts before the segmented presentation reduces load further; the two principles are complementary

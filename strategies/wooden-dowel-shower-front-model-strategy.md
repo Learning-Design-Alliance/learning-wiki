@@ -42,6 +42,9 @@ To make the inclined shower front tangible, students cut wooden dowels (e.g. sup
 - [Students respond positively to the Astroparticle Masterclass, especially to hands-on work with real experimental data](../claims/masterclass-positive-student-feedback-auger.md) [+W]
 - [Students find the introductory theory portion of the masterclass difficult and prefer practical experiments](../claims/masterclass-theory-intro-found-difficult.md) [+W]
 
+## Related Patterns
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): carries out Build the external model
+
 ## Related Strategies
 
 - [Equip every student with a hands-on pendulum by building apparatus from low-cost surplus computer mice](low-cost-mouse-pendulum-per-student-equipment-strategy.md)

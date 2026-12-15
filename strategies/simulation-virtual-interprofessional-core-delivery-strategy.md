@@ -54,6 +54,9 @@ The review's synthesis found that "Educational programs incorporating realistic 
 - [Simulated education and training improved nursing students' disaster evacuation knowledge, skills, and preparedness across all subcategories](../claims/simulated-education-improved-evacuation-competencies.md) [+W]
 - [A fully online interprofessional disaster simulation produced higher interprofessional collaborative skills than in-person cohorts](../claims/online-interprofessional-disaster-simulation-higher-collaborative-skills.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Build disaster nursing preparedness through a national competency framework, mandatory disaster modules, scenario-based simulation and leadership development](national-disaster-nursing-competency-framework-strategy.md)

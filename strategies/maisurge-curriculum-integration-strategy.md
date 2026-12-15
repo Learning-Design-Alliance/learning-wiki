@@ -45,6 +45,9 @@ The strategy is to use a realistic, procedure-specific, electrosurgery-capable u
 - [Approximately 92% of novices reported improved surgical performance after training on the MaiSurge model, while few experts did](../claims/maisurge-novices-perceived-improvement.md) [+W]
 - [Participants rate the MaiSurge PVA model as realistic and at least as suitable for training as a silicone version and a commercial model](../claims/maisurge-subjective-realism-ratings.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice, Prove
+
 ## Related Strategies
 
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)

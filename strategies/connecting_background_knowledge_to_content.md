@@ -57,6 +57,9 @@ New knowledge is stored in relation to existing knowledge structures; instructio
 4. **Check** that the activated knowledge is accurate and relevant; address misconceptions directly rather than building on them ([Cognitive Conflict](../elements/cognitive-conflict.md))
 5. **Fade** the familiar context, gradually presenting content in more formal or unfamiliar settings so learners generalize beyond the bridge
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the activation routine this strategy builds on; connecting goes further by explicitly bridging to new content

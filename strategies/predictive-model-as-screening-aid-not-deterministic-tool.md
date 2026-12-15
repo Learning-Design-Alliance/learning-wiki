@@ -44,6 +44,9 @@ The article recommends deploying the GPA-classification model as a screening aid
 - [SHAP analysis identifies undergraduate GPA rank as the most influential predictor, followed by gender, confidence, undergraduate score average, and CET-4 performance](../claims/shap-undergrad-gpa-rank-strongest-predictor.md) [+W]
 - [XGBoost demonstrated comparable overall performance to the baseline logistic regression model on the testing set](../claims/xgboost-comparable-to-logistic-regression.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Implement AI in assessment as a hybrid support tool for low-stakes, formative stages while humans retain final grading authority](hybrid-ai-human-assessment-implementation.md)

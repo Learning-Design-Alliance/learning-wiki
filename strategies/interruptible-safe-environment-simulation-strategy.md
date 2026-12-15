@@ -46,6 +46,9 @@ The article recommends obstetric simulation as a way for students to practice ne
 - [Students favoured practical, hands-on experience over lecture-based tutorials and saw simulation, including VR, as a safe way to practise without consequences for real patients.](../claims/practical-experience-preferred-over-lectures.md) [+W]
 - [Structured analytical (GAS) debriefing in MAES is perceived to support learning from errors without students feeling evaluated](../claims/structured-analytical-debriefing-learning-from-errors.md) [+W]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+
 ## Related Strategies
 
 - [Simulation Based Training](simulation-based-training.md)

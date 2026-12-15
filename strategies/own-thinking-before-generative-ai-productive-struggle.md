@@ -38,6 +38,9 @@ Under the Foster Metacognition practice, the framework recommends encouraging "l
 ### Affordances
 - Learner Centered Emerging Tech Agency Metacognition Accessibility
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Discourage mental offloading to AI by balancing guidance depth and frequency with application opportunities](discourage-mental-offloading-balance-guidance-application.md)

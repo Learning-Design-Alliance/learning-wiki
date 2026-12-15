@@ -61,6 +61,9 @@ EQUIP works by making the invisible visible: teachers' implicit calling patterns
 5. **Reflect and set a goal.** In [Individual Reflection](../elements/individual-reflection.md) or a coaching debrief, identify one concrete practice change (e.g., revising cold-call routines, adjusting wait time).
 6. **Re-observe.** Repeat the cycle to check whether the change shifted participation patterns, closing the formative-assessment loop [Assess Performance](../elements/assess-performance.md).
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Diagnose
+
 ## Related Strategies
 
 - [Formative Assessment](../patterns/formative-assessment.md) — EQUIP applies the same evidence-adjust cycle to teacher practice rather than student learning

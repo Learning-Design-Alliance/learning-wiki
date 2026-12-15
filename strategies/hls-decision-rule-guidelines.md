@@ -36,6 +36,9 @@ The paper summarizes guidelines for turning HLS responses into identification de
 ### Target Learning Goals
 - Strengthening the reliability and validity of inferences and actions derived from survey results
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Standardized administration procedures for HLS: training, translation, documentation, and exception handling](standardized-hls-administration-procedures.md)

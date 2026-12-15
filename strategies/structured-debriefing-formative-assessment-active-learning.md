@@ -47,6 +47,9 @@ Educators described reflective feedback and formative assessment as essential fo
 - [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](../claims/feedback-timing-post-session-debrief-preference.md) [~W]
 - [Immediate explanatory feedback prevents consolidation of erroneous concepts in interactive tutoring](../claims/immediate-explanatory-feedback-prevents-error-consolidation.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Integrate theory with clinical practice through coordinated planning and structured procedural teaching methods such as Peyton's four-step approach](theory-clinical-integration-peyton-four-step.md)

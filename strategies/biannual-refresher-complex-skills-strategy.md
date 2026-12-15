@@ -40,6 +40,9 @@ Based on the observed skill decay in both groups, the authors recommend that ski
 
 - [Skill complexity moderates the BPSL advantage: the more complex skill (IVC) shows a larger immediate benefit, while the simpler skill (NGT) benefits more in long-term retention](../claims/complexity-moderates-bpsl-advantage.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule remedial training at intervals scaled to procedure complexity, frequency, and consequence severity](remedial-training-interval-strategy.md)

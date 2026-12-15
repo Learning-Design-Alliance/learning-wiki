@@ -42,6 +42,9 @@ Post-course open-ended feedback from the blended group yielded concrete design r
 - [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](../claims/high-satisfaction-blended-boppps-spoc-training.md) [+W]
 - [Blended BOPPPS–SPOC training yielded higher post-training theoretical scores than traditional teaching for attending anesthesiologists](../claims/blended-boppps-spoc-higher-theoretical-scores.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Collect student feedback via online surveys and act on it: prioritize live video-lectures over posted presentations, manageable task loads, and extended thesis deadlines](strategy-student-suggestions-improve-e-learning.md)

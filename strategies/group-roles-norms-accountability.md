@@ -46,6 +46,9 @@ The essay recommends establishing group norms and procedural roles that support 
 - [Cisgender men speak more during small-group or whole-class discussions, reinforcing perceptions of greater competence in STEM.](../claims/men-speak-more-discussions-competence-perceptions.md) [+W]
 - [The Ringelmann effect describes declining average contribution as group size increases, with large groups of five or more often dividing work into subtasks and reducing motivation and collaboration.](../claims/ringelmann-effect-group-size-contribution-declines.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Establish Group Norms](establish-group-norms.md)

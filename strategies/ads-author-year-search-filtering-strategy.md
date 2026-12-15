@@ -37,6 +37,9 @@ For finding a specific assigned paper, the guide recommends the SAO/NASA Astroph
 - locating specific scientific papers independently
 - distinguishing peer-reviewed from non-refereed work
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Citation_Chaining](citation_chaining.md)

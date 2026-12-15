@@ -46,6 +46,9 @@ Since 2012 the initiative has offered two consecutive days of workshop activitie
 
 - [The dual Native Skywatchers educator workshops have been offered annually since 2012 with about 30 participants each](../claims/annual-workshops-30-participants.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Interdisciplinary hands-on art-science-culture workshops (carving, clay, art-making)](nsw-interdisciplinary-art-science-workshops.md)

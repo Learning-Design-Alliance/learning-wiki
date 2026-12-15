@@ -42,6 +42,9 @@ The article recommends that future iterations of the modules "may contain more c
 
 - [Students scored well on module quizzes overall but lower on critical appraisal and MeSH-only searching items](../claims/module-quiz-scores-weaker-on-appraisal-and-mesh.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Expand the simulation to an interprofessional audience by adding profession-specific content, faculty, and adjusted assessments](interprofessional-expansion-med-rec-simulation-strategy.md)

@@ -44,6 +44,9 @@ The authors' forward-looking design recommendation from the study's findings: pr
 
 - [Multimedia design was a frequently reported facilitator, and one study found e-modules with more sophisticated visual and interactive features led to stronger learning outcomes](../claims/multimedia-design-facilitator-sophisticated-features.md) [+M]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

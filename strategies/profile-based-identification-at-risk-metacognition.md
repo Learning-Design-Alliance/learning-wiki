@@ -44,6 +44,9 @@ The article proposes using person-oriented latent profile analysis over multiple
 - [Metacognition profile classifications differ between second and fourth graders](../claims/grade-level-differences-metacognition-profiles.md) [+W]
 - [Task performance relates to metacognition profile membership at the first measurement point but not one year later](../claims/performance-profile-relation-dissociates-over-time.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

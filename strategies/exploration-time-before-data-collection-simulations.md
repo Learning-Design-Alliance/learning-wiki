@@ -36,6 +36,9 @@ The article recommends giving students 'play time' with a simulation before form
 ### Target Learning Goals
 - practical skills in physics of light, including reflection and refraction
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use
+
 ## Related Strategies
 
 - [Require pre-laboratory play with the simulation and provide more open-ended exploration time](rtr-prelab-play-and-open-exploration.md)

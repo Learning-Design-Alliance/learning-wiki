@@ -37,6 +37,9 @@ The guide recommends introducing a sentence construction activity so students le
 ### Target Learning Goals
 - constructing compound, complex, and compound-complex sentences
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 
 - [Sentence Combining](sentence-combining.md)

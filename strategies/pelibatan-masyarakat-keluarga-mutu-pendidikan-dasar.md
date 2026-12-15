@@ -43,6 +43,9 @@ Strategi ini menempatkan masyarakat sebagai subjek sekaligus pihak yang mendapat
 
 - [Enam penyebab rendahnya mutu pendidikan dasar di daerah: kurikulum sentralistik, penataan SDM, sinkronisasi kebijakan, penyelewengan anggaran, pembelajaran kognitif-sentris, dan lemahnya dukungan masyarakat](../claims/enam-penyebab-rendah-mutu-pendidikan-dasar.md) [+W]
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

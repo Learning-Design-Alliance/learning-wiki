@@ -39,6 +39,9 @@ The Lee Teng Undergraduate Internships, instituted in FY 2008 by Argonne, Fermil
 - hands-on research experience
 - preparation for graduate study
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Organize a two-day accelerator workshop in which student groups take over distinct parts of an ongoing beam experiment with researcher and undergraduate mentors](accel-kitchen-two-day-mentor-supported-experiment-strategy.md)

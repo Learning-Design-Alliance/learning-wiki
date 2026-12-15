@@ -48,6 +48,9 @@ This strategy operationalizes segmented teaching as stage-gated practice: the op
 - [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](../claims/segmented-teaching-no-theoretical-score-difference.md) [~W]
 - [SEEQ teaching quality evaluation scores showed no statistically significant differences between the segmented and traditional teaching groups](../claims/segmented-teaching-no-seeq-difference.md) [~W]
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured/Segmented Instruction](structured-segmented-instruction.md)

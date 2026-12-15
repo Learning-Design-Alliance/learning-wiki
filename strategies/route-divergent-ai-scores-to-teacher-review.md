@@ -41,6 +41,9 @@ As a mitigation for language bias, the article suggests human–AI collaboration
 ### Affordances
 - Language Bias Task Inherent Explanation Scoring
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Human critical evaluation of AI output (the human-gate phase, in which AI-flagged or divergent cases are routed to a human who reviews them and makes the final decision)
+
 ## Related Strategies
 
 - [Awareness of Implicit Biases](awareness_of_implicit_biases.md)

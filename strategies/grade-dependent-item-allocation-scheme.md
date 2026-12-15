@@ -42,6 +42,9 @@ The article proposes a four-part item allocation scheme for learning-oriented qu
 - [IRT analysis showed the tutor-web item banks contained more easy than difficult questions](../claims/tutor-web-item-banks-skewed-easy.md) [+W]
 - [The two-parameter logistic IRT model fit best only for the hypotheses-concerning-means bank; the one-parameter model sufficed for the other three banks](../claims/irt-model-fit-varies-by-item-bank.md) [~W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Cumulative retrieval
+
 ## Related Strategies
 
 - [Item allocation rules: start easy, increase difficulty with grade, and re-select past incorrect and old material with some probability](item-allocation-rules-difficulty-with-grade.md)

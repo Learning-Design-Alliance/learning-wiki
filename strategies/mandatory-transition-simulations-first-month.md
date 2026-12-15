@@ -42,6 +42,9 @@ The review recommends that VET institutions introduce mandatory "induction simul
 - [Up to 67% of injuries in vocational settings occur within the initial weeks of employment (first-month vulnerability).](../claims/first-month-vulnerability-67-percent-injuries.md) [+W]
 - [Generic safety curricula fail to address specific lethal risks such as falls in construction or transport-related injuries in healthcare.](../claims/generic-curricula-fail-sector-specific-risks.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Provide additional self-defense OHS training for students entering SME placements.](self-defense-ohs-training-sme-placements.md)

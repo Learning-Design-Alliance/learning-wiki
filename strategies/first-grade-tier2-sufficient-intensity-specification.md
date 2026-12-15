@@ -44,6 +44,9 @@ The article recommends that preventative Tier 2 for at-risk first graders be int
 - [For primary-grade students, reading intervention in groups of three produces outcomes comparable to one-on-one intervention](../claims/group-of-three-comparable-to-one-on-one-reading-intervention.md) [+W]
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](../claims/tier2-dosage-scheduling-mixed-findings.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Deliver high-dosage tutoring as recurring 30-minute sessions two to three times per week over 12 weeks](high-dosage-tutoring-30-minute-sessions-12-weeks.md)

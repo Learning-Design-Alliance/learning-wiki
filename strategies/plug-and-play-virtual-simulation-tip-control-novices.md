@@ -48,6 +48,9 @@ The article supports integrating low-barrier virtual simulators into structured 
 - [The Endonix simulator achieves a median SUS score of 75, indicating good usability across experience levels](../claims/endonix-sus-good-usability.md) [+W]
 - [Virtual endoscopy simulator training is superior to no-simulator control for independent procedure completion in gastroscopy training of novices (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](../claims/simulator-training-improves-gastroscopy-independent-completion.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Combine background theory, video demonstrations, and simulator training in an integrated endoscopy curriculum (GATE model)](gate-integrated-endoscopy-training-concept.md)

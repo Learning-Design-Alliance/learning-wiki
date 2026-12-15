@@ -42,6 +42,9 @@ The article recommends that the teacher "demonstrate some simple yet revealing f
 
 - [The authors report that simple pre-lecture fiber optics demonstrations bring out student curiosity and help students, especially non-science majors, learn more easily](../claims/fiber-optics-demonstrations-aid-understanding.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Use light propagation in a glass rod as a blown-up fiber model to teach acceptance angle, numerical aperture, and Rayleigh scattering](glass-rod-light-propagation-demonstration.md)

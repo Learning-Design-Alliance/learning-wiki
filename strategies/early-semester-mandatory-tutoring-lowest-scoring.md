@@ -42,6 +42,9 @@ The strategy is to administer a short prerequisite-skills survey on the first da
 ## Claims
 
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Mastery Based Progression](mastery-based-progression.md)

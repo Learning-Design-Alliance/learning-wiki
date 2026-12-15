@@ -45,6 +45,9 @@ This strategy blends a procedure-specific educational video (produced by the sam
 - [Students rate procedure-specific videos favourably for skill repetition, competence feeling, and understanding of preclinical lab skills](../claims/student-perception-favours-procedure-videos.md) [+W]
 - [Adding procedure-specific educational videos to live demonstration improves preclinical operative dentistry competence in second-year dental students](../claims/video-plus-live-demonstration-improves-preclinical-dental-competence.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)

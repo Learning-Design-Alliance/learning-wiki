@@ -62,6 +62,9 @@ Peer review works through two channels: learners receive feedback from multiple 
 6. Build in revision time and, optionally, a second review round on the revision
 7. Assess review quality, not just the reviewed product — rewarding useful feedback sustains reviewer effort
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Rubric-Based Self-Assessment](../strategies/rubric-based-self-assessment.md) — the solo counterpart; peer review builds the evaluative judgment self-assessment requires

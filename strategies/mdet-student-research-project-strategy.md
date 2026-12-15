@@ -40,6 +40,9 @@ The article describes a course implementation in which "the potential of mobile 
 - experimental physics competences such as introducing variation, carrying out measurement series, and considering errors
 - higher order thinking skills: autonomy, curiosity, creativity, problem solving, critical thinking
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Forty-hour intersemester training course introducing exact-science teachers to the smartphone-app method](forty-hour-teacher-smartphone-training-course.md)

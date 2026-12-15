@@ -58,6 +58,9 @@ Pre-reading storytelling works as a form of [Activation](../principles/activatio
 4. Make the bridge explicit: pose one or two questions connecting the story to what learners are about to read, functioning as an [Advance Organizer](../elements/advance-organizers.md).
 5. Transition directly into the reading task, referring back to the story during follow-up discussion to reinforce the connection.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the broader family of pre-reading techniques; storytelling is its narrative form

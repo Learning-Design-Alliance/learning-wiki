@@ -59,6 +59,9 @@ Naming emotions supports emotion understanding and regulation, which in turn und
 5. **Follow labels with action.** Pair naming with a regulation or problem-solving move; a label alone does not teach what to do with the feeling.
 6. **Build vocabulary deliberately.** Introduce increasingly precise emotion words (annoyed → exasperated; pleased → proud) and use them consistently in [Check-In](../elements/check-in.md) routines.
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Modelling
+
 ## Related Strategies
 - [What's My Emotion? Game Check-In](whats_my_emotion_game_check-in.md) — a structured routine that turns emotion labeling into a low-stakes warm-up
 - [Active Listening](active-listening.md) — the attending and reflecting skills that make accurate labeling possible

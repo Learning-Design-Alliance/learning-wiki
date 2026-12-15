@@ -48,6 +48,9 @@ The article concludes that "learning surgical skills in simulation was more effe
 - [Nearly all students exposed to the AI tutor preferred learning with a combination of AI tutoring and expert instruction](../claims/students-prefer-combined-ai-expert-feedback.md) [+W]
 - [Global OSATS ratings did not differ significantly among groups, but subscores favored VOA over control on overall subscore and both feedback arms on tissue respect and economy of movement](../claims/osats-global-null-subscore-differences.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate student feedback loops so AI assessment systems improve accuracy and guide learning](student-feedback-loops-ai-assessment.md)

@@ -44,6 +44,9 @@ The article recommends that "vocational education programs should give trainees 
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](../claims/reflective-practice-evidence-mixed-in-professional-education.md) [+M]
 - [Errorless discrimination training avoids emotional responses and yields more effective transfer than errorful training (Terrace's pigeon studies)](../claims/errorless-discrimination-learning-transfer-advantage.md) [-W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [After instruction, have students practice designing deliberately invalid experiments, explain and correct their own errors, and optionally exchange designs with peers for spot-explain-fix discussion](practice-designing-deliberately-invalid-experiments-strategy.md)

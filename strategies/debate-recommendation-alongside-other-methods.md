@@ -52,6 +52,9 @@ An implementable teaching activity in which educators run structured classroom d
 - [95% of dental students agreed or strongly agreed that debate is better than class discussion on controversial topics and enhanced their skills for answering questions before a group](../claims/debate-satisfaction-dental-students-95-percent.md) [+W]
 - [Tutors rated the large majority of dental students as having reasoning and critical thinking skills after the debate intervention](../claims/tutor-rated-debate-skills-dentistry-high.md) [+W]
 
+## Related Patterns
+- [Debate](../patterns/debate.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured Academic Controversy](structured-academic-controversy.md)

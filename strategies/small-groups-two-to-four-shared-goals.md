@@ -44,6 +44,9 @@ Student-based learning is implemented as small groups of two to four members who
 ## Claims
 
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Implement CIRC through heterogeneous four-member groups reading, discussing, presenting and summarizing a shared text](circ-group-reading-discussion-presentation-strategy.md)

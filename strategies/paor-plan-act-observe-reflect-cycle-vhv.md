@@ -40,6 +40,9 @@ The PAOR cycle was operationalised across four sequential stages: Plan, Act, Obs
 ### Affordances
 - [Smart Vhv Plus Model Framework](../designs/smart-vhv-plus-model-framework.md)
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

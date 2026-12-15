@@ -46,6 +46,9 @@ The article recommends that science educators off-load simulation activities fro
 - [Intrinsic motivation does not differ between students completing a science simulation at home and in class](../claims/simulation-motivation-equivalent-home-classroom.md) [+W]
 - [Self-efficacy does not differ between students completing a science simulation at home and in class](../claims/simulation-self-efficacy-equivalent-home-classroom.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Adopt the flipped classroom gradually: start small, front-load video preparation, gather student feedback, and scale up as comfort grows](gradual-flipped-classroom-adoption-strategy.md)

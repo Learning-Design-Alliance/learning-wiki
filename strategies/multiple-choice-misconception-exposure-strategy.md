@@ -38,6 +38,9 @@ The author used an in-class multiple-choice problem on parity in quantum field t
 - understanding that parity transformation properties belong to the Lagrangian, not the field
 - retrieval practice strengthening memory interconnections
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Use carefully selected contrasting cases to have students discover general rules rather than explaining the rules first](contrasting-cases-discover-rules-strategy.md)

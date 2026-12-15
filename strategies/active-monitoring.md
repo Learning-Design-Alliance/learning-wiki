@@ -56,6 +56,9 @@ Monitoring quality predicts learning outcomes largely because unmonitored learne
 4. **Calibrate against external feedback.** Have learners compare their self-assessment to quiz results or instructor feedback so judgments become more accurate over time [Assessment that provides feedback improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S]
 5. **Fade the prompts.** Shift from embedded prompts to learner-initiated monitoring as the habit internalizes.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [3-2-1 Reflection](3-2-1_reflection.md) — a lightweight structured routine that externalizes monitoring at the end of a learning episode

@@ -57,6 +57,9 @@ Intrinsic motivation is a stronger predictor of persistence, depth of engagement
 4. **Make competence visible.** Provide feedback at the process level so students attribute progress to their own actions and strategies [Feedback most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 5. **Reflect on the feeling.** Close with brief reflection — students articulate how their positive action made them feel, closing the loop and reinforcing the cycle.
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — a structured routine for giving students autonomy over their learning

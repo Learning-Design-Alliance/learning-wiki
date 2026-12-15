@@ -44,6 +44,9 @@ The training protocol wraps the technical procedure in a simulated complete clin
 
 - [Preoperative mental practice and mental imagery enhance MIS surgical performance](../claims/mental-practice-enhances-mis-performance.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Structured stepwise simulator training protocol: instructional video, console familiarization, then repeated dissection practice with and without force feedback](stepwise-simulator-training-protocol-vascular-dissection.md)

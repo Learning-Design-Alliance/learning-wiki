@@ -41,6 +41,9 @@ To align course contents with the real world, the authors designed a social netw
 
 - [Students in an open science citizen science platform gained understanding of experimental design and research ethics but struggled with peer review and aligning methods to questions](../claims/open-science-platform-students-gain-design-ethics-struggle-peer-review.md) [~W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing](quest-gamichallenge-writing-sequence.md)

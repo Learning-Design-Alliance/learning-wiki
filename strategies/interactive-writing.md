@@ -61,6 +61,9 @@ Interactive writing operationalizes the gradual release of responsibility at the
 4. **Segment and check**: for each unknown word, the group stretches the sounds, discusses which letters could represent them, and rereads to confirm.
 5. **Reread the finished text** chorally, then display it as a reusable chart for independent reading and as a model during independent writing time.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Joint construction
+
 ## Related Strategies
 - [Shared writing](../strategies/shared-writing.md) — the teacher holds the pen throughout; interactive writing adds student physical writing
 - [Guided writing](../strategies/guided-writing.md) — the independent-writing follow-on where children apply the strategies practiced jointly

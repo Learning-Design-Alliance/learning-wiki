@@ -42,6 +42,9 @@ A pedagogical principle for legal translator education: students should first de
 ### Affordances
 - Ai Literacy Framework Legal Translation Four Dimensions
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Integrate AI literacy education as an integral component of first-year curriculum development rather than an add-on](ai-literacy-integral-first-year-curriculum.md)

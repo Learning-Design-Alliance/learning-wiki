@@ -140,6 +140,9 @@ Word Sorts work by forcing retrieval and elaboration of prior knowledge before a
 5. Reconvene groups to revise their sorts, explicitly comparing their original categories to the formal ones.
 6. Close with a whole-class discussion of which categories changed and why, connecting the revised sort to what comes next in the course.
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 - [Concept Attainment](../patterns/concept-attainment.md) — the complementary direction: deriving category rules from examples rather than sorting terms into categories
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the general mechanism Word Sorts operationalize with vocabulary

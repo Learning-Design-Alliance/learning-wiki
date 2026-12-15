@@ -38,6 +38,9 @@ The briefs prescribe a classroom strategy in which "A strong prompt usually incl
 - clarity, writing, and thinking skills
 - critical evaluation of AI outputs
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Metacognitive Reflection Prompts](metacognitive_reflection_prompts.md)

@@ -42,6 +42,9 @@ The review recommends starting support for BVI students' propensity to lag in ma
 - [Math achievement of BVI students lags sighted peers and the gap widens with age](../claims/bvi-math-achievement-lags-and-gap-widens.md) [+W]
 - [BVI students face material and instructional barriers: late STEM materials, error-laden tactile worksheets, and variable teacher graphic descriptions](../claims/bvi-material-instructional-barriers.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Add a gestures-teaching world to enable differentiated starting points, and expand content beyond linear equations](fh2t-differentiation-and-content-expansion-strategy.md)

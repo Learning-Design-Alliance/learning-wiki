@@ -60,6 +60,9 @@ Think-aloud modeling is a strategy in which an instructor performs a task while 
 ## Impact
 - Stronger transfer than silent modeling when the explanation reveals strategic thinking and self-monitoring moves.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 
 - [Train self-assessment and task-selection with video modeling examples before a self-regulated learning phase](video-modeling-examples-train-self-assessment-task-selection.md)

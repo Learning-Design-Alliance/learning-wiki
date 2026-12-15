@@ -45,6 +45,9 @@ The strategy opens each flipped classroom seminar with a short individual quiz t
 
 - [Student quiz performance appears correlated with final examination scores in the upgraded dental programme](../claims/quiz-performance-correlates-final-exams-dental.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Low Stakes Quizzing](low-stakes-quizzing.md)

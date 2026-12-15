@@ -42,6 +42,9 @@ The authors recommend leveraging regional hospital rotations because university 
 - [BERTopic topic modeling of 24 NMLE sessions identified 25 topics, of which 10 increased in prominence, including non-organ-specific topics such as accountability and community health care](../claims/nmle-topic-modeling-ten-increasing-topics.md) [+W]
 - [Clinical exposure and performance are not consistently associated with shelf exam scores](../claims/clinical-exposure-inconsistent-shelf-scores.md) [-W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 
 - [Structured case-based or simulation-based exercises that vary clinical modifiers and require explicit justification of choices](case-based-exercises-varying-clinical-modifiers.md)

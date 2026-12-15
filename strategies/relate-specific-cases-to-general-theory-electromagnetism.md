@@ -44,6 +44,9 @@ The article's teaching implication is that instruction which highlights only spe
 - [About three in ten students wrongly treat the magnetic field circulation as proportional to the electric field itself rather than to its rate of change](../claims/students-confuse-electric-field-with-its-rate-of-change.md) [+W]
 - [Two thirds of students attribute a magnetic field in an empty region to conduction currents rather than to a time-varying electric field](../claims/students-attribute-magnetic-field-to-conduction-current.md) [+W]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Make principle explicit
+
 ## Related Strategies
 
 - [Explicitly examine analogies and models as thinking tools, not merely use them to teach circuit ideas](explicit-analogy-examination-thinking-tools.md)

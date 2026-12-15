@@ -42,6 +42,9 @@ Immediately after the first simulation, the instructor played a recording of the
 - [Within the RCDP experimental group, ACLS performance skill and team communication rose significantly from the first to the second simulation](../claims/rcdp-second-simulation-performance-communication-gains.md) [+M]
 - [RCDP can impose high cognitive load and lower learning satisfaction compared to traditional training, per prior literature cited by the authors](../claims/rcdp-cognitive-load-and-satisfaction-concerns.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use recorded practice with expert video review and re-practice to improve practical CPR skills](video-feedback-practice-review-repractice-strategy.md)

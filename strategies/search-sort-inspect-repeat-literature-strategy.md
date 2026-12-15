@@ -48,6 +48,9 @@ The article describes a four-step algorithm for finding influential papers on a 
 - [Undergraduate students with little or no prior database use show a statistically significant increase in their reported use of online journal databases after learning the search methodology](../claims/novice-students-increase-database-use-after-search-methodology.md) [+W]
 - [Undergraduate students rate the search methodology's perceived usefulness 4.4 ± 0.2 out of 5, with 60% responding 5](../claims/students-rate-search-methodology-usefulness-4-4.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Citation_Chaining](citation_chaining.md)

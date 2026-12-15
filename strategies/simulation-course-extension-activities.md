@@ -38,6 +38,9 @@ The article proposes extensions for different student levels: students can build
 - understanding accuracy-performance trade-offs in simulation
 - Newton's third law and planetary interactions
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify, Create
+
 ## Related Strategies
 
 - [Per-solver student exploration exercises that modify or extend the solver to build deeper method understanding](pyro-student-exploration-extensions.md)

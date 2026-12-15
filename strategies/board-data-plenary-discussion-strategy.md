@@ -37,6 +37,9 @@ The course interrupts individual group work so that data become a shared object 
 - comparing distributions across groups
 - weighted means and compatibility of results
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Checkout
+
 ## Related Strategies
 
 - [Aggregating Information](aggregating_information.md)

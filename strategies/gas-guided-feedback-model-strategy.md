@@ -45,6 +45,9 @@ A structured post-simulation feedback recipe recommended by the Best Practice St
 
 - [INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback](../claims/inacsl-simulation-improves-design-perceptions.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

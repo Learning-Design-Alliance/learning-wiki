@@ -39,6 +39,9 @@ Based on the observed associations, the article recommends that "universities co
 ### Affordances
 - [Cvt Tam Support Model Ai Learning Anxiety](../theories/expectancy-value-theory.md)
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Evaluate
+
 ## Related Strategies
 
 - [Provide accessible guidelines, training materials, or workshops to help students understand responsible GenAI use](accessible-genai-guidelines-training-workshops.md)

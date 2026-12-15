@@ -45,6 +45,9 @@ The authors recommend that tutoring software provide additional scaffolds guidin
 - [A model including SRL cycle characteristics fits next-attempt correctness better than a model using only in-the-moment SRL codes](../claims/srl-cycle-features-outperform-in-the-moment.md) [+W]
 - [Correctness rises the farther students are into an ongoing SRL cycle, and longer average cycles relate to higher correctness](../claims/srl-cycle-position-correctness.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Provide supportive information as a static scaffold to improve self-monitoring when adaptive scaffolding is not feasible](static-supportive-scaffold-self-monitoring.md)

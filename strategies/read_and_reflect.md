@@ -59,6 +59,9 @@ Post-reading reflection works because it converts passive reading into [Active L
 4. Run the discussion phase — pairs ([Class Discussion](../elements/class-discussion.md) protocol) or small groups — with a visible time limit.
 5. Close with a synthesis move: a constrained summary, a whole-class share of one insight per pair, or a written exit reflection ([Application](../elements/application.md) of the reading to a new question).
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Read and respond
+
 ## Related Strategies
 
 - Reciprocal Teaching — a formalized read-and-reflect cycle in which students alternate predicting, questioning, clarifying, and summarizing roles

@@ -44,6 +44,9 @@ The article recommends introducing quantum computing via applied courses in whic
 
 - [Qiskit-based exercises agree with theoretical predictions and support introducing quantum computing to undergraduates](../claims/qiskit-agrees-with-theory-classroom-effectiveness.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use
+
 ## Related Strategies
 
 - [Teach multiple quantum algorithms on the same QUBO task so students learn to select a proper algorithm for a given computing task](same-qubo-multiple-algorithms-strategy.md)

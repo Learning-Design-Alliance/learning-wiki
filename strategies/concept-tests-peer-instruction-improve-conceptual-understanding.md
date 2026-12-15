@@ -36,6 +36,9 @@ The concept test/peer instruction model developed by Eric Mazur stops lectures e
 ### Target Learning Goals
 - conceptual understanding and immediate formative assessment of misconceptions
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md)

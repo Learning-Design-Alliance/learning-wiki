@@ -59,6 +59,9 @@ JIT delivery exploits the fact that information encountered at the moment of app
 6. Provide an advance organizer or overview so learners retain a map of the whole domain even though details arrive on demand [Advance organizers improve learning.](../claims/advance-organizers-improve-learning.md) [+M]
 7. Schedule spaced follow-up so just-learned content is revisited and retained [Spaced practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Scaffolding](../elements/scaffolding.md) — JIT support is scaffolding delivered at need points; both require fading as competence grows

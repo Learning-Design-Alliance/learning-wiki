@@ -40,6 +40,9 @@ The intervention iterated a five-day weekly schedule: students set one to two we
 ### Affordances
 - [Zimmerman Cyclical Srl Model Acting Intervention](../theories/self-regulated-learning.md)
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teach a detailed pre-exam Plan of Study with weekly intention setting and accountability check-ins](plan-of-study-intentions-accountability-strategy.md)

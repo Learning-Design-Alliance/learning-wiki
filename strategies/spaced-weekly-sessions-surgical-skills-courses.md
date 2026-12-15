@@ -45,6 +45,9 @@ The article recommends that microsurgical and basic surgical skills training be 
 - [No difference in bronchoscopy skill test scores between one-day spaced and weekly distributed training in Bjerrum et al.](../claims/bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) [~M]
 - [Shorter intervals (1–2 days) between proficiency-based laparoscopy simulator training sessions are not superior to longer intervals (6–8 days) in time to reach proficiency](../claims/short-versus-long-intervals-no-difference-time-to-proficiency.md) [~W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Spread time-limited skills courses over several days in shorter sessions rather than massing practice on one day](spread-skills-courses-over-several-days-strategy.md)

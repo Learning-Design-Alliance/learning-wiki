@@ -115,6 +115,9 @@ Retrieval practice produces substantially larger and more durable learning gains
 6. **Interleave** topics or problem types once basic mastery is reached.
 7. **Explain the effect to learners** so they persist through the effortful feeling rather than reverting to re-reading.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz, Cumulative retrieval
+
 ## Related Strategies
 
 - [Spaced Repetition](../elements/spaced-repetition.md) — spacing multiplies retrieval's benefit; the two are strongest combined

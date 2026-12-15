@@ -40,6 +40,9 @@ This strategy designs hyperbola lessons as analogy transfer from the ellipse: st
 ### Affordances
 - [Dl Integrated Trial Error Stream Mode](../designs/dl-integrated-trial-error-stream-mode.md)
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use concrete props and algebraic patterns to scaffold analogical skill in geometry discovery lessons](props-and-algebraic-patterns-analogy-scaffolding.md)

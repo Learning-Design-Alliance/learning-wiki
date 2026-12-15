@@ -45,6 +45,9 @@ The article prescribes four application steps: transforming abstract aspirations
 - [The article claims adopting deliberate practice can significantly enhance skill development and accelerate the proficiency timeline in advanced periodontal and implant protocols](../claims/deliberate-practice-enhances-skill-development-claim.md) [+W]
 - [Deliberate practice carries stated limitations: it is time-consuming, mentally and physically demanding, and risks burnout without rest](../claims/deliberate-practice-limitations-burnout.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Achievable Micro-goals](achievable_micro-goals.md)

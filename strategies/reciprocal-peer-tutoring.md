@@ -78,6 +78,9 @@ RPT converts review and practice into an active, social format: explaining mater
 5. Switch roles within or across sessions so both students experience teaching.
 6. Monitor pairs, assess individual understanding with brief quizzes or assignments, and re-pair as needed.
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Cooperative Learning](../patterns/cooperative-learning.md) — the broader family of structured peer interaction; RPT is a dyadic, role-alternating variant

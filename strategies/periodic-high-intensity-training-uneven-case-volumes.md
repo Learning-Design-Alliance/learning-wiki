@@ -44,6 +44,9 @@ The article recommends that in paediatric surgery, "where case volumes may be li
 - [Mean age at surgery for herniorrhaphy was significantly lower in the post-training period](../claims/herniorrhaphy-age-reduction-post-training.md) [~W]
 - [Complication rates did not differ significantly between pre- and post-training periods](../claims/no-significant-complication-change-after-porcine-training.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use self-directed simulator practice as an adjunct to early colonoscopy training, with future curricula adding targeted instructor feedback](self-directed-simulator-adjunct-colonoscopy-training.md)

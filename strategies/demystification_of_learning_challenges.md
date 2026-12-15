@@ -57,6 +57,9 @@ Demystification works by replacing maladaptive ability attributions with process
 4. **Model the strategy in action.** Demonstrate it on current course material via [Think-Aloud](../elements/think-aloud.md) so learners see it applied, not just described.
 5. **Revisit at the next point of struggle.** Reinforce the reframing in feedback and [Check-Ins](../elements/check-in.md), asking learners to diagnose their own difficulty using the shared vocabulary.
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 - [Teaching Study Strategies Explicitly](../strategies/explicit-strategy-instruction.md) — the strategy-delivery counterpart to the explanation
 - [Error Analysis Routines](../principles/error-analysis.md) — a recurring structure that operationalizes "errors are information"

@@ -43,6 +43,9 @@ Just-in-time training delivers refresher training immediately before a clinical 
 - [Skill retention after neuraxial technical training tends to decline over time](../claims/skill-retention-declines-after-neuraxial-training.md) [+W]
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](../claims/refresher-training-needed-for-muac-accuracy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Just In Time Learning](just-in-time-learning.md)

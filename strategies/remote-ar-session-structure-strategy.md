@@ -46,6 +46,9 @@ The article's implementable session recipe: an orientation introducing the study
 - [Remote AR headset use imposes minimal reported ergonomic burden and no adverse events in neonatal resuscitation simulation](../claims/remote-ar-simulation-ergonomics-adverse-events.md) [+W]
 - [Participants rate the remote AR simulation system as highly usable, with mixed responses only about needing technical support](../claims/remote-ar-simulation-sus-high-usability.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use remote instructor-led AR simulation to deliver standardized team-leader assessment where in-person simulation access is limited](remote-ar-assessment-resource-limited-settings-strategy.md)

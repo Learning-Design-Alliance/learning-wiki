@@ -52,6 +52,9 @@ The article recommends that parents set aside time to assist children because "i
 - [Higher stress significantly lowers students' well-being, interest in learning, and mathematics achievement](../claims/stress-negative-effects-wellbeing-interest-achievement.md) [+W]
 - [Interest in learning mathematics is the strongest significant positive predictor of students' mathematics achievement in a PLS-SEM model of Indonesian secondary students](../claims/interest-strongest-predictor-math-achievement-pls-sem.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Support lower secondary teachers' ability to connect with students in emotionally supportive ways during the transition](supportive-teacher-connections-transition-strategy.md)

@@ -49,6 +49,9 @@ This strategy operationalises the non-injury model as a concrete clinical teachi
 - [Reduction in activity limitation was associated with reduction in fear-avoidance beliefs irrespective of treatment type](../claims/activity-limitation-reduction-associated-with-fabq-reduction.md) [+W]
 - [The educational programme used fewer treatment sessions than the physical training programme (median 3 vs 6)](../claims/educational-programme-fewer-sessions-median-3-vs-6.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Individualize metaphor choice to the patient's presentation, history, and lived experience when explaining ACEs](individualize-metaphor-to-patient-presentation.md)

@@ -58,6 +58,9 @@ Comparison is what drives the abstraction: a single case tends to be encoded in 
 5. Follow with a transfer problem that shares the structure but not the surface ([Application of Knowledge](../elements/application-of-knowledge.md)), so learners must retrieve the schema from memory.
 6. As expertise grows, fade the pairing and the prompts ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 - [Case-Based Learning](case-based-learning.md) — analogical encoding specifies *how* cases should be processed: comparison, not sequential reading
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — a familiar case can serve as the first analog in the pair

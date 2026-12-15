@@ -41,6 +41,9 @@ The article proposes displaying the analytical expressions for kinetic and poten
 - [The authors hypothesize that dynamically displayed, resizing energy formulas facilitate explicit understanding and strengthen ties to analytical problem solving](../claims/hypothesis-dynamic-font-size-facilitates-explicit-understanding.md) [+W]
 - [The authors hypothesize that understanding gained in Potential Penguin transfers to Quantum Moves performance and quantum understanding](../claims/hypothesis-inter-game-transfer-penguin-to-quantum-moves.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out Linked representations
+
 ## Related Strategies
 
 - [Implement progressive mathematical modeling in simulations: students propose an initial model, predict, observe, and compare fit with simulated data](progressive-mathematical-modeling-strategy.md)

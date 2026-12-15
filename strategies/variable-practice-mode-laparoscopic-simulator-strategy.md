@@ -48,6 +48,9 @@ The authors recommend that "training centers should consider using the variable 
 - [Variable practice improves retention: faster return to proficiency after 3-5 weeks than self-directed training](../claims/variable-practice-improved-retention-laparoscopy.md) [+W]
 - [Variable practice raises perceived mental demand, frustration, and task complexity at the first session, but lower task complexity by the final session](../claims/variable-practice-sim-tlx-cognitive-load-pattern.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

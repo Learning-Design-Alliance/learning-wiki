@@ -58,6 +58,9 @@ Mini lessons manage attention and cognitive load by limiting the amount of new i
 4. **Release to practice**: transition learners into [Practice](../elements/practice.md), [Collaborative Learning](../principles/collaborative-learning.md), or independent work applying the target
 5. **Regroup as needed**: use observation during practice to plan the next mini lesson — targeted, small-group, or whole-class
 
+## Related Patterns
+- [Workshop Model](../patterns/workshop-model.md): carries out Mini-lesson
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the connect phase depends on it

@@ -36,6 +36,9 @@ The final part of the second year was dedicated to "considering energy transfer 
 ### Target Learning Goals
 - Apply understanding of resonance and energy transfer to evaluate natural phenomena as renewable energy sources
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Independent research production
+
 ## Related Strategies
 
 - [Sequenced extracurricular laboratory path: Shive machine, sound with oscilloscope, acoustic interference, then resonance](sequenced-waves-laboratory-path-strategy.md)

@@ -42,6 +42,9 @@ The article recommends that, in addition to the analogy intervention, students b
 - [Requiring free body diagrams did not significantly improve performance on the friction problem or help students see the pair's similarity](../claims/free-body-diagrams-did-not-help-transfer.md) [-W]
 - [In this study, the correctness of the vector arrows in students' diagrams did not significantly impact problem-solving performance](../claims/diagram-vector-correctness-no-score-effect.md) [-W]
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out Feature mapping
+
 ## Related Strategies
 - 
 

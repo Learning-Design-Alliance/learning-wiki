@@ -51,6 +51,9 @@ The article recommends using its EPA-based instruments so a supervising resident
 - [Resident opinion of intern consult ability correlates strongly (r = .65) with how well the consult question used the PICO framework](../claims/strong-correlation-resident-rating-pico-quality.md) [+W]
 - [Interns and residents disagreed on supervision level needed: 77% of interns felt they needed no supervision versus 35% of residents saying so](../claims/supervision-level-self-assessment-discrepancy.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 - 
 

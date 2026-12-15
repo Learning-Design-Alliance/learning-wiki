@@ -47,6 +47,9 @@ The APA Task Force (1998) recommended a classroom activity using the Bogardus So
 - [A Time x Condition x Target interaction on the Open variable occurred only for the atheist target, where the Display condition showed no pretest-to-posttest change](../claims/open-atheist-time-condition-interaction.md) [+W]
 - [Lecture only, lecture plus seeing peer BSDS responses, and lecture plus the BSDS activity were equally effective at shifting student attitudes](../claims/three-teaching-methods-equally-effective.md) [-W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Understand Your Bias](understand_your_bias.md)

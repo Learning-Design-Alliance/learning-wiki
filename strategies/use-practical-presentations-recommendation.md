@@ -41,6 +41,9 @@ The authors recommend adopting practical presentations as a teaching method: "Us
 - [No statistically significant gender difference in achievement among ninth graders taught with practical presentations](../claims/no-gender-difference-practical-presentations-achievement.md) [+W]
 - [Ninth graders taught pre-vocational education with practical presentations had higher raw post-test means than peers taught by lecturing, but the pre-test-adjusted difference was reported at p = 0.053](../claims/practical-presentations-higher-achievement-than-lecturing.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

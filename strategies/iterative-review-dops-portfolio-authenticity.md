@@ -43,6 +43,9 @@ A strategy for work-based and portfolio assessment in which trainers demonstrate
 - [AI-detection tools can detect raw ChatGPT output but provide a weak standard of evidence, raising false-allegation concerns](../claims/ai-detection-tools-weak-evidence-standard.md) [+W]
 - [ChatGPT writes essays of comparable quality to human authors, which markers rarely flag as AI-generated](../claims/chatgpt-essay-quality-equivalent-human.md) [+W]
 
+## Related Patterns
+- [Authentic Assessment](../patterns/authentic-assessment.md): carries out Draft with feedback
+
 ## Related Strategies
 
 - [Assess the process: grade design rationales, prompt logs, and oral defenses, avoiding reliance on AI detectors](assess-process-evidence-genai.md)

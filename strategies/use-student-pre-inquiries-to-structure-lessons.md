@@ -48,6 +48,9 @@ This strategy has the teacher gather students' own questions about an upcoming u
 - [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](../claims/pre-inquiry-subskill-gains-measuring-inferencing.md) [+W]
 - [Sixth graders' pre-inquiries about 'Acid and Base' were mostly information-type questions, and 24 of 52 were selected as meaningful pre-inquiries](../claims/pre-inquiry-type-distribution-acid-base.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Spark Engagement with Student-Generated Questions](spark_engagement_with_student-generated_questions.md)

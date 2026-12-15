@@ -109,6 +109,9 @@ The framework works because it replaces exhaustive, page-internal evaluation wit
 3. **Find better coverage.** Look for the claim in more authoritative outlets; the goal is the *claim's* credibility, not the original page's.
 4. **Trace to the original.** Follow quotes, figures, and media upstream to their original context — via citation-chasing, reverse image search, or archival links — and check whether the original supports the framing. Verbalizing why a source passed or failed each move strengthens the evaluative schema [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+M]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — complementary framework emphasizing how to locate authoritative sources rather than vet a given one

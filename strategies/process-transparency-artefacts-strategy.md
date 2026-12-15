@@ -38,6 +38,9 @@ The paper recommends that students submit "process logs, AI prompt records, or o
 - metacognitive reflection
 - justification of AI tool use
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Documented drafting
+
 ## Related Strategies
 
 - [Institutional safeguards for safe, transparent AI use in assessment](institutional-ai-safeguards-assessment.md)

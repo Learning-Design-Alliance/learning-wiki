@@ -42,6 +42,9 @@ A training recipe in which each inexperienced surgeon independently performs the
 - [In one single-group pre-post study, VSD and RVOT patch appliance times fell significantly from the first to third simulation surgery among inexperienced cardiothoracic surgeons on a 3D-printed TOF model](../claims/simulation-surgery-3d-tof-model-reduces-patch-appliance-time.md) [+W]
 - [The amount of patch-appliance time decrease was not correlated with attendee cardiothoracic surgery experience (p > 0.05)](../claims/time-decrease-not-correlated-with-experience.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Combine instructional video viewing with hands-on practice on a 3D-printed procedure-specific model before live performance](video-plus-3d-printed-model-training-strategy.md)

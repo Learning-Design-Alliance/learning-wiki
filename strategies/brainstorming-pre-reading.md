@@ -58,6 +58,9 @@ Pre-reading brainstorming works because retrieval and generation before reading 
 4. Compile a class list on the board; flag predictions and questions to revisit
 5. Read the text, explicitly linking it back to brainstormed ideas; after reading, have learners compare what they generated with what the text said
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the broader principle this routine instantiates

@@ -37,6 +37,9 @@ At tertiary prevention, standard decision rules guide whether to raise a goal or
 - Setting and adjusting IEP goals
 - Deciding when instructional programs need revision
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

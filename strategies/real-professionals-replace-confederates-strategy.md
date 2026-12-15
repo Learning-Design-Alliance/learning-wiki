@@ -44,6 +44,9 @@ A concrete staffing recipe drawn from the Control condition: instead of trained 
 - [Presence of trained confederates during full-scale crisis simulation does not significantly affect emergency medicine residents' overall CRM performance](../claims/confederates-no-effect-ogrs-overall-performance.md) [~W]
 - [Confederates instructed to take no initiatives did not reduce residents' communication scores relative to unbriefed real team members](../claims/confederates-no-negative-impact-communication.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 - 
 

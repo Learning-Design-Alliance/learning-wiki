@@ -48,6 +48,9 @@ The review recommends designing educational escape rooms that address broad glob
 - [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](../claims/escape-room-student-satisfaction.md) [+W]
 - [A research-based escape room was rated 3.7 ± 0.31 out of 5 for overall experience by health professions student participants](../claims/morad-escape-overall-experience-rating.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use higher-aligned curricula as practical models for targeted AMS curriculum revision across professions](high-alignment-curricula-as-revision-models.md)

@@ -46,6 +46,9 @@ The article recommends collecting baseline self-report data on cultural competen
 - [First-year PA student cohorts differ significantly in multicultural experiences, exhaustion, and personal accomplishment](../claims/pa-cohort-differences-multicultural-experiences-burnout.md) [+W]
 - [Age correlates negatively with ethnic identity and positively with multicultural experiences in PA students](../claims/age-correlations-ethnic-identity-multicultural-experiences.md) [~W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Assess nurses' spiritual care competencies as a baseline before implementing tailored training programs](baseline-assessment-before-spiritual-care-training.md)

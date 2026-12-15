@@ -49,6 +49,9 @@ Based on the trial findings, the authors recommend that information mastery curr
 - [First-time resident users retrieved relevant answers to a higher proportion of clinical questions with UpToDate (76%) than with PubMed Clinical Queries (43%)](../claims/uptodate-higher-answer-retrieval-than-pubmed-clinical-queries.md) [+M]
 - [UpToDate users reported higher satisfaction with accuracy of retrieved answers, interaction with the system, and overall satisfaction than PubMed Clinical Queries users](../claims/uptodate-higher-user-satisfaction-than-clinical-queries.md) [+M]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 - 
 

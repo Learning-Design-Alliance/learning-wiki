@@ -44,6 +44,9 @@ Facing the observed decline in skills at the 2-month follow-up, the authors reco
 - [Overall PFA competence (total score) is significantly higher in the trained group only immediately after training, not at the 2-month follow-up](../claims/pfa-total-competence-t1-only.md) [+W]
 - [PFA training improves community nurses' self-reported PFA skills immediately after training, but the skills advantage is not retained at 2 months](../claims/pfa-training-improves-skills-not-retained.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

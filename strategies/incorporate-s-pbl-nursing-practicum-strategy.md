@@ -47,6 +47,9 @@ The article recommends that nursing colleges "incorporate S-PBL into the learnin
 - [S-PBL did not produce a significant improvement in metacognition after a one-week intervention](../claims/s-pbl-no-metacognition-effect-short-term.md) [-W]
 - [Learning attitude, metacognition, and critical thinking were strongly positively correlated among nursing students](../claims/attitude-metacognition-critical-thinking-correlated.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis, Simulated rehearsal
+
 ## Related Strategies
 
 - [Integrate PBL modules into existing clinical nursing curricula to cultivate reflective thinking and engagement](integrate-pbl-modules-clinical-curricula-strategy.md)

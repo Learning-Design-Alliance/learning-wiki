@@ -43,6 +43,9 @@ Because the first attempt "could not fully achieve our expectations", the author
 
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Run in-class group assignments with rotating member roles, ID-integrated problems, and JEDI ground rules reinforced by role holders](rotating-roles-jedi-ground-rules-group-work.md)

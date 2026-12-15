@@ -74,6 +74,9 @@ Self-regulation instruction has consistent positive effects on academic performa
 4. **Prompt self-reflection**: after tasks, learners evaluate what worked, what didn't, and what they will change — closing the self-regulation loop.
 5. **Fade supports**: progressively remove prompts and templates as learners internalize the cycle, transferring regulatory control to the learner.
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teach Metacognitive Strategies](teach-metacognitive-strategies.md) — the cognitive-monitoring subset of the self-regulation cycle

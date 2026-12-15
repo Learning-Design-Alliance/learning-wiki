@@ -58,6 +58,9 @@ Reassessment aligns grading with the mastery learning finding that most learners
 5. Administer a parallel reassessment form; replace the original score upon demonstrated proficiency.
 6. Track mastery across targets over time ([Check-in](../elements/check-in.md) or mastery dashboard) so reassessment informs pacing decisions.
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Formative Assessment](../patterns/formative-assessment.md) — reassessment is the grading-policy extension of formative assessment cycles

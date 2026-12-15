@@ -42,6 +42,9 @@ For services where overall exposure to prehospital advanced airway management is
 - [Specific airway management training was absent in 77% of Italian HEMS bases and 44% did not require a minimum number of prior endotracheal intubations for new personnel](../claims/italian-hems-77-percent-no-airway-training-44-percent-no-minimum-eti.md) [+W]
 - [An anesthesiology OR rotation during PGY 1 did not improve EM residents' subsequent intubation success or adverse event rates when adequate ED clinical volume was available](../claims/or-rotation-no-outcome-benefit-em-residents.md) [-W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use interprofessional, simulation-inclusive training toward a universal airway management approach, blending simulation, clinical volume, and effective learning strategies](interprofessional-universal-airway-training-strategy.md)

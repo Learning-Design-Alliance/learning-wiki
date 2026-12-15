@@ -43,6 +43,9 @@ The article recommends that LLMs be embedded in medical education and clinical w
 
 - [GPT-4o sometimes selects correct answers with flawed reasoning and answers inaccuracies in an authoritative tone, risking user overconfidence](../claims/llm-flawed-reasoning-authoritative-tone.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Humans critically evaluate every AI output against the criteria
+
 ## Related Strategies
 
 - [Design human-LLM collaborative systems in which LLMs assist diagnostic reasoning while human experts oversee complex decisions](human-llm-collaborative-diagnostic-reasoning-strategy.md)

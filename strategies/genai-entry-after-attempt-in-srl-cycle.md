@@ -41,6 +41,9 @@ The article's regulatory recommendation from the discussion: GenAI's effect on p
 ### Affordances
 - Ecological Co Agency Framework
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Provide opportunities for independent practice with repeated cycles of use and structured reflection to strengthen regulatory skills over time](independent-practice-cycles-for-ai-regulation.md)

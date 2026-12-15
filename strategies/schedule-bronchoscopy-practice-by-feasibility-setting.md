@@ -44,6 +44,9 @@ Because the study found no additional effect of distributing bronchoscopy practi
 - [Unsupervised practice produced relatively slow performance improvement compared with bronchoscopy simulation studies that included feedback](../claims/unsupervised-practice-slower-improvement-than-feedback-studies.md) [~W]
 - [The distributed practice effect appears to depend on task type and task complexity as well as the interval between sessions](../claims/distributed-practice-effect-depends-on-task-type-complexity.md) [~W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -46,6 +46,9 @@ Debriefing sessions of 15 minutes immediately after each simulation are delivere
 - [Learners perceive the multimodal SimBIE curriculum as positively affecting satisfaction, engagement, knowledge, skills, attitudes, and confidence across Kirkpatrick levels 1-3](../claims/simbie-focus-group-kirkpatrick-positive-perceptions.md) [+W]
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](../claims/ervipe-engagement-increase-versus-control.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 - 
 

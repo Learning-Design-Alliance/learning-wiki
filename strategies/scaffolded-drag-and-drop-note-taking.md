@@ -45,6 +45,9 @@ When learners must collect and summarize information while reading, restrict not
 - [After app use, students were significantly better at identifying factors affecting sleep quality and benefits of later school start times, but not effects of sleep deprivation](../claims/cityhacks-openended-sleep-understanding-mixed.md) [+W]
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](../claims/guided-note-taking-supported-remote-engagement.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Note Taking](note-taking.md)

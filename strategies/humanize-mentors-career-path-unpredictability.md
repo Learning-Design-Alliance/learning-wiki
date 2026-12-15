@@ -38,6 +38,9 @@ This strategy asks mentors to open their career stories by acknowledging that ca
 - professional identity
 - adoption of mentor advice
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Guide stage-based small groups through a five-year career planning path with senior mentors](five-year-career-planning-small-groups.md)

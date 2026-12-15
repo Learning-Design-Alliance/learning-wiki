@@ -45,6 +45,9 @@ In the Mini-CEX encounter, an evaluator directly observes a trainee performing a
 - [Mini-CEX with structured feedback improves orthodontic residents' technical and decision-making skills](../claims/mini-cex-improves-orthodontic-resident-skills.md) [+W]
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](../claims/ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 - 
 

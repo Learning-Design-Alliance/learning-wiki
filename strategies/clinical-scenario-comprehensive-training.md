@@ -43,6 +43,9 @@ The article recommends that Chinese dental specialty teaching adopt "clinical sc
 - [Most respondents perceived judging RCT indications in the clinic as more intricate and doctor–patient communication as diverging from academic instruction](../claims/clinic-indications-communication-more-intricate.md) [~W]
 - [Only 3.7% of respondents reported exposure to VR or AR in school learning, while cavity preparation training and video demonstration predominated](../claims/minimal-vr-ar-exposure-dental-education.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Reform TDI residency training with blended learning, simulation-based training, and competency-based assessment](blended-simulation-competency-tdi-training-reform.md)

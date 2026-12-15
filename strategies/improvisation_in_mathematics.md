@@ -58,6 +58,9 @@ Improv activities function as a form of embodied, socially mediated learning: en
 4. **Debrief into formalism**: students [Articulation](../elements/articulation.md) what the enactment showed, then translate it into notation and structured [Practice](../elements/practice.md).
 5. **Reflect**: brief written or oral reflection connecting the embodied experience to the concept, supporting transfer [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Acting-Role-Play](acting-role-play.md) — the broader role-play strategy of which mathematical improv is a content-specific instance

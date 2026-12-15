@@ -42,6 +42,9 @@ The article describes low-dose high-frequency training as a competence-building 
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](../claims/skills-decay-unannounced-retest-12-24-months.md) [+W]
 - [A single facilitated work-through with instant feedback restored decayed performance to proficiency on a simulated model](../claims/brief-facilitated-retraining-restores-proficiency.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

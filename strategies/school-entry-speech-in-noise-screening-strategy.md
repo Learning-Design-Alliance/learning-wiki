@@ -46,6 +46,9 @@ The authors recommend applying speech-in-noise screening at school entry, arguin
 - [Speech-in-noise ability interacts with year level to predict NAPLAN literacy outcomes, with significant interactions for reading, grammar/punctuation and writing and a marginal effect for spelling](../claims/speech-in-noise-year-level-interaction-literacy.md) [+W]
 - [Speech-in-noise ability and its interaction with year level are not significant predictors of NAPLAN numeracy scores](../claims/speech-in-noise-not-predicting-numeracy.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use a 30-minute neurophysiological assessment of consonants-in-noise coding for early identification of children at risk for language and literacy problems](early-neurophysiological-screening-for-literacy-risk.md)

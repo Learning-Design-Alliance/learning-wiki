@@ -46,6 +46,9 @@ The authors' forward-looking recommendation, based on their path analysis showin
 - [Sex differences in OSCE outcome appear in univariate analysis but are not significant in the path model, and SSC mitigates them](../claims/ssc-mitigates-sex-differences-osce.md) [+W]
 - [Prior academic performance directly affects both OSCE performance and clerkship performance](../claims/academic-performance-predicts-osce-and-clerkship.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -44,6 +44,9 @@ The article encourages audiovisual playback during meta-debriefing because it "e
 - [All interviewed facilitators preferred video-assisted debriefing over verbal debriefing because video allowed precise, objective feedback that they felt participants accepted more readily across differences in hierarchy](../claims/facilitators-prefer-vad-objective-feedback.md) [+W]
 - [Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance](../claims/video-debriefing-precision-safety-tradeoffs.md) [~W]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Reflect on own recorded practice
+
 ## Related Strategies
 
 - [Use familiar debriefing frameworks (PEARLS, the Diamond, Scottish centre debrief model, Gather-Analyze-Summarize) to structure meta-debriefing conversations and role-model ideal debriefing behaviors](framework-structured-meta-debriefing-strategy.md)

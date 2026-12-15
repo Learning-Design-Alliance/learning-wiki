@@ -42,6 +42,9 @@ The authors recorded screencasts of an instructor working through problems to te
 - [Sandwiching computational tasks between analytical work in homework problems raised computational task completion from 25-40% to 80-90% of students](../claims/sandwiching-computational-tasks-raises-completion.md) [+M]
 - [End-of-semester survey: most students reported the computational project let them explore new physics and roughly 90% gained confidence with Mathematica](../claims/student-survey-project-exploration-confidence.md) [+M]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Sustain computational instruction with flipped homework while replacing the faculty-intensive final project with peer review or student videos](sustaining-computational-instruction-strategy.md)

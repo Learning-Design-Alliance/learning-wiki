@@ -49,6 +49,9 @@ This strategy combines video-feedback with supervisor-led questioning as an expl
 - [The programme does not significantly change the variety of concepts in problem representation](../claims/video-feedback-questioning-no-change-concept-variety.md) [-W]
 - [The programme transfers to a higher percentage of successful decisions during real match play](../claims/video-feedback-questioning-transfers-to-successful-decisions.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Analyzing Video Replays](analyzing_video_replays.md)

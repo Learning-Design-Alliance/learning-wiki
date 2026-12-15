@@ -44,6 +44,9 @@ As the state prepares to approve screeners in languages other than English for 2
 
 - [Screening language practices are related to English language education program type: SEI students were mostly screened in English while DLBE students were more often screened in Spanish or alternately](../claims/screening-language-tied-to-ele-program-type.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use students' home language (Marshallese) to supplement English instruction in entry-level ELA courses](home-language-supplement-english-instruction.md)

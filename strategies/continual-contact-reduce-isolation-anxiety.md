@@ -41,6 +41,9 @@ The article recommends that instructors of online mathematics courses maintain o
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](../claims/motivation-and-lost-interaction-challenges-remote.md) [~W]
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](../claims/lost-interaction-community-lockdown.md) [~W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins
+
 ## Related Strategies
 
 - [Contacts Between Students And Faculty](contacts-between-students-and-faculty.md)

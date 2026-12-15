@@ -46,6 +46,9 @@ The article recommends video training as an alternative to face-to-face instruct
 - [Video training and instructor-led training produce no statistically significant difference in PPE doffing scores one month after training](../claims/video-vs-instructor-doffing-no-significant-difference.md) [+W]
 - [Video training and instructor-led training produce no statistically significant difference in PPE donning scores one month after training](../claims/video-vs-instructor-donning-no-significant-difference.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 - 
 

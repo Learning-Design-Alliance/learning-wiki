@@ -58,6 +58,9 @@ Answering questions forces retrieval and elaboration, which strengthens memory f
 5. Give immediate corrective or confirming feedback ([Assessment](../elements/assessment.md))
 6. Re-ask the same or parallel questions later in the session or after a delay to exploit spaced retrieval [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Socratic questioning](../elements/socratic-questioning.md) — a sustained dialectical variant where follow-up questions drive the whole exchange

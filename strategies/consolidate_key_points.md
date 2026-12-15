@@ -55,6 +55,9 @@ Consolidation closes the loop opened by student talk: discussion generates ideas
 4. State the takeaway explicitly and briefly — one or two chunked sentences, not a recap of the whole conversation [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S].
 5. Record the takeaway visibly (board, organizer, shared notes) and, where possible, ask students to restate or write it in their own words [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+M].
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Summary
+
 ## Related Strategies
 - [Think-Pair-Share](../patterns/think-pair-share.md) — consolidation is the "share" phase made explicit and teacher-synthesized
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the bookend: activation opens the lesson, consolidation closes it

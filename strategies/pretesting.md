@@ -57,6 +57,9 @@ Pretesting exploits the finding that unsuccessful retrieval attempts enhance lat
 5. Provide feedback on the pretest answers promptly, either within the lesson or via an immediate follow-up
 6. Follow with [practice](../elements/assess-performance.md) on the same concepts to consolidate the corrected answers
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Retrieval practice](../principles/active-learning.md) — pretesting is retrieval practice applied before learning rather than after; the same retrieval mechanisms are at work

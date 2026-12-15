@@ -41,6 +41,9 @@ The article presents scaffolding as the primary classroom application of Vygotsk
 ### Affordances
 - [Vygotsky Sociocultural Theory Overview](../theories/vygotsky-sociocultural-theory-overview.md)
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Use the CoRP framework to identify students' covariational reasoning resources and target instruction within their zone of proximal development](corp-lens-identify-resources-target-instruction.md)

@@ -44,6 +44,9 @@ Estrategia del proyecto: comenzar por un diagnóstico situacional de los docente
 - [Respuestas muy variadas sobre definiciones astronómicas corrientes y terminología cotidiana](../claims/terminologia-cotidiana-respuestas-variadas.md) [+W]
 - [Respuestas unánimes sobre verticalidad sin explicación: el conocimiento de la dirección del campo gravitatorio no resulta una estructura conceptual estable](../claims/verticalidad-respuesta-unanime-sin-explicacion.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Pretest
+
 ## Related Strategies
 
 - [Rediseño iterativo de un instrumento de diagnóstico mediante pruebas piloto sucesivas](rediseno-iterativo-pilotos-cuestionario-diagnostico.md)

@@ -46,6 +46,9 @@ The lecture's classroom example shows that when later worksheet questions "can't
 - [In a ticker-tape Tutorial, students' confidently wrong answer about segment timing is an epistemological framing error, corrected when later questions shift the context](../claims/ticker-tape-framing-error-not-misconception.md) [+W]
 - [Journeyman physics students can shift their epistemological framings quickly yet in a controlled manner during problem solving](../claims/journeymen-quick-controlled-epistemological-frame-shifts.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 - 
 

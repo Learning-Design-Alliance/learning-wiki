@@ -37,6 +37,9 @@ To strengthen reception of the CanSat's 433.35 MHz signal, students built a rudi
 - radio antenna theory and construction
 - telemetry reception
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Build
+
 ## Related Strategies
 
 - [Select parachutes by measured drop tests comparing descent speed and stability before flight](measured-drop-test-parachute-selection.md)

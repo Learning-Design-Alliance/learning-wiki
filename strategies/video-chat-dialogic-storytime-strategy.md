@@ -48,6 +48,9 @@ The article supports remote shared book reading over video chat: an adult reads 
 - [Children respond more to dialogic prompts in contingent Live and Video chat reading than in pseudo-contingent prerecorded reading](../claims/responsiveness-higher-contingent-conditions.md) [+W]
 - [Children's overall responsiveness to prompts (regardless of accuracy) is not related to their comprehension or vocabulary outcomes](../claims/responsiveness-not-related-to-outcomes.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Teach reading with a local culture-based storybook using dialogic reading technique](dialogic-reading-local-culture-storybook-strategy.md)

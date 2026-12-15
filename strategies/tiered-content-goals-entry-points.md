@@ -43,6 +43,9 @@ When a wide range of student background knowledge caused some students to be bor
 - [Facilitation challenges in team-based design activities include dominant members, reluctant contributors, late arrivals, and uneven background knowledge](../claims/team-facilitation-challenges-design-activities.md) [~W]
 - [The CCD modeling activity met its primary content and process goals as evaluated by formative assessment and post-activity evaluation forms](../claims/ccd-modeling-activity-goals-met.md) [+W]
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Tier the outcomes
+
 ## Related Strategies
 
 - [Tiered Assignments](tiered-assignments.md)

@@ -47,6 +47,9 @@ Following the chain mediation logic, the article recommends mentorship programs 
 - [P-O fit positively predicts teaching self-efficacy and perceived teacher competence](../claims/po-fit-predicts-efficacy-and-competence.md) [+W]
 - [Teaching self-efficacy positively predicts perceived teacher competence and job satisfaction](../claims/self-efficacy-predicts-competence-satisfaction.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Pre-internship psychological inoculation through situational simulations and case studies](pre-internship-psychological-inoculation-simulations.md)

@@ -61,6 +61,9 @@ The workshop's effectiveness rests on separating the cognitively demanding subpr
 5. **Revision and editing as separate passes:** revise for ideas and organization first, edit mechanics last, so surface concerns do not crowd out substantive rethinking [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]
 6. **Author's chair / sharing and publication:** students read work aloud or publish to a real audience, closing the loop on purpose and audience [Authentic audiences improve student work.](../claims/authentic-audiences-improve-student-work.md) [+M]
 
+## Related Patterns
+- [Workshop Model](../patterns/workshop-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — the individual conferencing engine of the workshop, compressed to a manageable routine

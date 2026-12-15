@@ -44,6 +44,9 @@ The article describes a sequence of VR exercises beginning with "Preparation of 
 - [VR simulator practice produces significantly greater improvement in overall cavity preparation performance than conventional typodont practice alone](../claims/vr-simulator-greater-overall-performance-improvement-dental.md) [+W]
 - [VR simulator practice reduces critical errors in cavity preparation more than conventional practice alone](../claims/vr-simulator-reduces-critical-errors-dental.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Sequence VR haptic simulator training before students' first artificial-tooth access cavity preparation in preclinical endodontic curricula](sequence-vr-simulator-before-artificial-teeth.md)

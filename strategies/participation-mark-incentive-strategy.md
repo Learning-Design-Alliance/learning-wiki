@@ -43,6 +43,9 @@ The instructors incentivized timely quiz participation by awarding course credit
 - [Students whose Quizzical engagement increased from one exam period to the next earned significantly higher scores on the subsequent exam](../claims/increased-engagement-subsequent-exam.md) [+W]
 - [Reviewing early-term Quizzical questions in the weeks before the final is associated with higher scores on the cumulative portion of the final exam](../claims/early-topic-review-cumulative-final.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Offer extra-credit incentives to encourage full effort on ungraded pre- and post-tests](extra-credit-incentive-concept-tests.md)

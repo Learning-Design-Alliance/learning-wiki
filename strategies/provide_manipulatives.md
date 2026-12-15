@@ -75,6 +75,9 @@ Manipulatives work by grounding abstract symbols in perceptual, enactive experie
 4. Explicitly ask learners to explain the mapping — "what does this regrouping action mean in the written problem?" ([Articulation](../elements/articulation.md)).
 5. Fade toward drawings and then symbols ([Fading](../elements/fading.md)), keeping the manipulative available but no longer required.
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out Build the analog
+
 ## Related Strategies
 
 - [Concrete-Representational-Abstract sequence](concrete-representational-abstract-cra.md) — the instructional sequence that formalizes the fading of manipulatives

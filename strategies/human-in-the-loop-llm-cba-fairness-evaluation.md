@@ -41,6 +41,9 @@ The article recommends that LLM-generated assessment conversations be evaluated 
 
 - [AI systems can produce biased or inaccurate diagnostic outputs, requiring critical teacher evaluation before integration](../claims/ai-biased-inaccurate-outputs-require-critical-evaluation.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Critical evaluation
+
 ## Related Strategies
 
 - [Build infrastructure-level mechanisms to monitor, benchmark, and control LLM response behavior across model transitions in conversation-based assessment](infrastructure-mechanisms-for-llm-response-consistency.md)

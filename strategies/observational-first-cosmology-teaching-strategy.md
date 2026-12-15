@@ -44,6 +44,9 @@ The article recommends structuring cosmology teaching around observational evide
 - [The most common student misconception of the big bang is an explosion of pre-existing matter into empty space](../claims/big-bang-explosion-into-empty-space-misconception.md) [+W]
 - [The AQA GCSE exemplar statement that the Universe started from one place is a common misconception, since with no matter there could be no place to define](../claims/universe-started-from-one-place-misconception.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Cite evidence for the Big Bang at Key Stage 4 level: expansion redshift and the cosmic microwave background](cite-big-bang-evidence-ks4.md)

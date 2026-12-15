@@ -40,6 +40,9 @@ An implementable cooperation recipe: instructors trained in one country join the
 
 - [The RIBEPCI program created five autonomous paediatric resuscitation groups and certified 3637 students across 182 courses in five years](../claims/ribepci-3637-students-182-courses-five-autonomous-groups.md) [+W]
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out Cascade through tiers
+
 ## Related Strategies
 
 - [Facilitate educator networks and knowledge-sharing hubs for educational AI](educator-networks-knowledge-sharing-ai.md)

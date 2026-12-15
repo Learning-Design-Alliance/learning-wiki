@@ -36,6 +36,9 @@ The article recommends that, because learners rarely take advantage of self-pace
 ### Target Learning Goals
 - Building mental representations of dynamic processes from animated presentations
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Segmenting](segmenting.md)

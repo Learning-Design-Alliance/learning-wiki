@@ -46,6 +46,9 @@ The authors assigned 4 to 6 LON-CAPA questions per warm-up, ranging from simple 
 - [Graded pre-class flip-JiTT warm-up assignments achieved an 83.1% participation rate among 69 E&M students](../claims/flip-jitt-83-percent-participation.md) [+W]
 - [Lectures can engage students when they have been properly prepared before class, as in the flip-JiTT structure](../claims/lectures-useful-when-students-prepared.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Leveraging Instructor Office Hours](leveraging_instructor_office_hours.md)

@@ -41,6 +41,9 @@ After a few rounds of gaming sessions, a debrief session should be conducted to 
 - [The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation](../claims/quantum-port-jargon-free-implicit-learning.md) [+W]
 - [Quantum Port was prototyped and featured at three public engagement events](../claims/quantum-port-three-engagement-events.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

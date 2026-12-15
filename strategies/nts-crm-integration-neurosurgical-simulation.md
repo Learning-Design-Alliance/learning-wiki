@@ -43,6 +43,9 @@ The article recommends that "future simulation programmes should prioritize the 
 - [Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs](../claims/senior-resident-engagement-declines-without-realism-yield.md) [+W]
 - [Simulation is limited in replicating crisis adaptation, anatomical variability, and the psychological pressures of real patient care](../claims/simulation-limits-crisis-stress-risk-replication.md) [-W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Incorporate structured non-technical skills training and structured debriefing sessions within simulation-based education](structured-nts-training-debriefing-recommendation.md)

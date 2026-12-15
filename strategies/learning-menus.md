@@ -58,6 +58,9 @@ Learning menus operationalize differentiation by pairing teacher-designed tasks 
 5. Circulate and [check in](../elements/check-in.md) with learners across different options; hold a common debrief or exit task so all learners converge on the same understanding.
 6. Debrief the choices themselves — asking learners to justify their selection builds metacognition and improves future menu use.
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+
 ## Related Strategies
 
 - [Choice Boards](../elements/choice-boards.md) — the most common visual format for a learning menu

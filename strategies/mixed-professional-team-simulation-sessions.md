@@ -45,6 +45,9 @@ The authors deliberately trained physicians and nurses together because quality 
 - [Score improvement after simulation training is significantly higher in the paramedical subgroup than in physicians, except for telestroke and rt-PA treatment knowledge](../claims/paramedical-improvement-exceeds-physicians.md) [~M]
 - [Posttraining scores remain higher for physicians than paramedical staff except for patient-management knowledge, where scores are similar](../claims/posttraining-medical-higher-except-patient-management.md) [~M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 - 
 

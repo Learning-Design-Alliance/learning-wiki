@@ -62,6 +62,9 @@ Extension projects work because they convert mastery into meaningful application
 6. **Coach, don't direct.** Advise through questioning and process-level feedback at checkpoints rather than solving problems for teams ([Coaching](../elements/coaching.md)).
 7. **Publish and debrief.** Have teams present to an authentic audience, then reflect on what the project taught them about the underlying concepts.
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Curriculum compacting — the standard companion: reclaiming time from mastered content to fund the project

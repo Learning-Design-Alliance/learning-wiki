@@ -55,6 +55,9 @@ Hands-on experimentation makes abstract, invisible properties like density tangi
 5. Compare across cases to abstract the rule that buoyancy depends on relative density of object and liquid [Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 6. Apply the rule to a novel prediction (e.g., an untested object in cooking oil) [Application](../elements/application.md)
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — surfaces the "heavy sinks" misconception the experiment must confront

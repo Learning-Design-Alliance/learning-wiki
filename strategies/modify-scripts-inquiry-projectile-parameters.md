@@ -42,6 +42,9 @@ The article recommends having learners adjust launch parameters in the provided 
 
 - [Students preferred structured consolidation tasks over open-ended exploration of the exercise scripts](../claims/students-prefer-structured-tasks-over-open-exploration.md) [-W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Provide structured end-of-exercise tasks with model solutions in introductory coding courses](structured-end-of-exercise-tasks-strategy.md)

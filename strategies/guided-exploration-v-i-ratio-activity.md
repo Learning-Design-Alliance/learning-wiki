@@ -45,6 +45,9 @@ The article recommends providing students "with guided exploration activities wi
 - [Only 54% of introductory students correctly identify that an ohmic resistor's resistance depends on cross-sectional area and length, not current and voltage](../claims/introductory-students-resistance-mc-difficulty.md) [+W]
 - [Students believe a physical quantity should have only one formula and treat intrinsic properties as depending on the variables in definitional equations](../claims/one-formula-belief-intrinsic-property-confusion.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Pair simulations with guided-inquiry activities rather than relying on undirected exploration](guide-simulation-exploration-with-activities.md)

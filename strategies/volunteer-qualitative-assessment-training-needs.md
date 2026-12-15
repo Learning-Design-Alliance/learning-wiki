@@ -51,6 +51,9 @@ The article proposes engaging learning-motivated volunteers in high-level qualit
 - [The RBP protocol's subjectivity and imprecision compel monitors to rely on background knowledge and personal experience, and its scales can mislead](../claims/rbp-protocol-interpretation-challenges.md) [+W]
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Target older-volunteer training by assessed needs: workshops for awareness, activity-design practice, and monthly case meetings](needs-targeted-older-volunteer-training-strategy.md)

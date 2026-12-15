@@ -74,6 +74,9 @@ Distributed practice is one of the most robust findings in learning science: spa
 4. Expand intervals as accuracy improves (e.g., 3 days → 1 week → 3 weeks), scaling the final interval to the assessment date.
 5. Track decreasing error rates across sessions as evidence that spacing is working; escalate difficulty or interleave related material as fluency grows.
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Retrieval Practice](../elements/practice.md) — the mechanism spacing amplifies; spaced retrieval is the strongest known combination

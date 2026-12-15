@@ -47,6 +47,9 @@ The authors recommend that "screen-based 360° contextual simulation videos may 
 - [Screen-based 360° contextual simulation videos yield higher posttest Simulation Design Scale scores than dose-matched 2D instructional videos in undergraduate nursing students](../claims/360-video-higher-sds-nursing.md) [+W]
 - [μ-Suppression scores are greater in the 360° video group at Cz and C4 but not at C3](../claims/360-video-mu-suppression-cz-c4.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use simulated student sections as a scalable supplement to teacher training and lesson preparation](simulated-role-play-teacher-training-supplement.md)

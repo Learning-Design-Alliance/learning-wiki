@@ -38,6 +38,9 @@ The article proposes a replicable set of implementation principles for instructo
 - responsible use of AI-generated instructional text
 - verification literacy and critical engagement with probabilistic text
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out humans critically evaluate every AI output against the criteria
+
 ## Related Strategies
 
 - [Design PjBL projects so students must evaluate, critique, and improve AI-generated outputs rather than prohibiting AI use](design-projects-for-evaluating-ai-outputs.md)

@@ -58,6 +58,9 @@ The routine works because it forces generative processing: learners must select,
 3. **Collect or share** — use an exit ticket, LMS form, or pair-share; if collecting, actually read and respond to questions
 4. **Close the loop** — open the next session by addressing the most common "1 question" or misconception, making the routine visibly consequential
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Summary
+
 ## Related Strategies
 
 - [3-2-1_Reflection](3-2-1_reflection.md) — the canonical slug for this routine; variants across grade levels share the same structure

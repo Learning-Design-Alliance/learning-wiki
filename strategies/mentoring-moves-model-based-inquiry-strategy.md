@@ -47,6 +47,9 @@ Experienced AIM-Bio instructors used concrete in-the-moment mentoring moves duri
 - [In model creation, experienced AIM-Bio instructors' overall goal was that students create explanatory models of their own ideas, supported by encouraging modeling as a cognitive tool and building a supportive classroom culture.](../claims/model-creation-goal-explanatory-models.md) [+W]
 - [In model revision, instructors emphasized incorporating experimental evidence into mechanistic explanations, using supports such as Connect Evidence to Model and Make Ideas in the Room Accessible that were not relevant during model creation.](../claims/model-revision-incorporate-evidence.md) [+W]
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out Model construction, Data collection, Comparison
+
 ## Related Strategies
 
 - [Science Through Inquiry](science_through_inquiry.md)

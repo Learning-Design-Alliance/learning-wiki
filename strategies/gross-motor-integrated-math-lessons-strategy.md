@@ -48,6 +48,9 @@ The article's GMM intervention integrated gross motor movements into math lesson
 - [Low math performers showed no between-group differences in math improvement from motor-enriched teaching](../claims/no-gmm-benefit-low-performers.md) [~W]
 - [Changes in visuo-spatial short-term memory accounted for approximately 35% of the intervention effect on mathematical performance](../claims/visuospatial-stm-accounts-35-percent.md) [+W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -47,6 +47,9 @@ Based on postdelivery interviews, physiotherapists recommended format adaptation
 - [Two of 15 self-determination theory-based communication strategies were delivered below the competence level during implementation](../claims/two-sdt-strategies-below-competence-delivery.md) [-M]
 - [Physiotherapists valued the comprehensive, self-paced web-based modules but were frustrated by unwieldy platform features](../claims/self-paced-modules-valued-platform-frustrations.md) [~M]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adapt the E-5C model for fully online delivery by converting each of the 5Cs to a virtual equivalent](e5c-online-adaptation-strategy.md)

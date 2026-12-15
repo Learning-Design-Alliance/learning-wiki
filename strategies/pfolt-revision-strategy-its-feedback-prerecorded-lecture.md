@@ -43,6 +43,9 @@ Based on instructor feedback and feedback-effectiveness literature, the authors 
 - [Learning gains differ significantly across instructional methods (lecture-only, PFLT, in-person PFOLT, asynchronous PFOLT)](../claims/anova-learning-gains-instructional-methods-planet-formation.md) [~W]
 - [Highest learning gains occurred in classes with small-group collaboration, but implementation factors confound modality comparisons](../claims/small-group-and-prior-instruction-moderate-lt-gains.md) [+W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Revision And Resubmission](revision-and-resubmission.md)

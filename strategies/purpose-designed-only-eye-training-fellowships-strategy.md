@@ -46,6 +46,9 @@ The article recommends that outcomes of only eye surgery may be improved through
 - [Senior surgeons perceive that current ophthalmology training provides insufficient exposure to high-stakes cases, with falling case numbers and shortened training years leaving trainees unprepared for only eye surgery](../claims/unmet-training-needs-ophthalmology-high-stakes.md) [+W]
 - [Surgeons' previous experience and participation in structured training programmes are associated with shorter robot-assisted learning curves](../claims/experience-and-training-programmes-shorten-learning-curves.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 

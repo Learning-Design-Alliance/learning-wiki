@@ -44,6 +44,9 @@ The article describes EMI as a systematic approach with clear statements of purp
 - [The constructive teaching method produced better quality performance than the explicit method in a university mathematics classroom experiment](../claims/constructive-method-better-quality-performance-university-math.md) [-W]
 - [The constructive method benefited higher-performing students more, while the explicit group had a lower failure percentage](../claims/constructive-method-failure-rate-lower-performers.md) [~W]
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Constructive teaching sequence: problem-solving in small groups with computer-laboratory support and guided discussion](constructive-teaching-sequence-groups-computer-lab.md)

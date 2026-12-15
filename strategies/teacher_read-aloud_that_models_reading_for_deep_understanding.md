@@ -60,6 +60,9 @@ Read-alouds work because they decouple comprehension modeling from decoding: lea
 5. Briefly introduce target vocabulary in context during the second reading or a follow-up session.
 6. Follow with [practice](../elements/practice.md) in shared, guided, or independent reading where learners apply the same strategy, and provide [feedback](../elements/assessment.md) on their attempts.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - Think-Aloud Modeling — the core modeling move inside an effective read-aloud

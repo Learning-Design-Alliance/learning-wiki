@@ -41,6 +41,9 @@ Forkosh-Baruch and colleagues propose simulations of practice as a way to cope w
 - [Stegman (2021) proposes blended designs combining simulations/games with strategically placed authentic home-based experiences for iterative learning](../claims/stegman-blended-design-iterative-learning.md) [+W]
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](../claims/ai-supports-transformative-experiential-learning.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use ANN-based adaptive feedback to provide scalable, process-oriented real-time feedback at scale in higher education](scalable-ann-feedback-strategy.md)

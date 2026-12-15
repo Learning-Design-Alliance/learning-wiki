@@ -43,6 +43,9 @@ The article's concluding recommendation is that "The decisive condition for the 
 - [Initial formation levels are predominantly low and medium in both experimental and control groups, with the high level absent in the experimental group](../claims/predominantly-low-medium-initial-formation-levels.md) [+W]
 - [Future teachers' knowledge of the polylingual approach is superficial, with only 27% recognizing its essence and 13% knowing CLIL methodology and technologies](../claims/superficial-polylingual-knowledge-future-teachers.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners
+
 ## Related Strategies
 
 - [Embed research methods and creative activity across physics studies to strengthen competency formation](embed-research-methods-across-physics-studies.md)

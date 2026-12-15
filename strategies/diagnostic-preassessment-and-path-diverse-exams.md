@@ -41,6 +41,9 @@ Adaptive courses require beginning-of-course assessments to determine each stude
 - [Recent studies of adaptive systems report improvements in perceived learning, motivation, and satisfaction](../claims/adaptive-systems-improve-perceived-learning-motivation.md) [+W]
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](../claims/aeh-effective-tailoring-heterogeneous-groups.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Baseline Assessment](baseline-assessment.md)

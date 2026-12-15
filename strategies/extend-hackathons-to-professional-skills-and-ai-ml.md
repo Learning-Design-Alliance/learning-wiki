@@ -43,6 +43,9 @@ The authors plan to incorporate "more modeling and simulations into the toolbox 
 - [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](../claims/hackathon-self-reported-gains-and-adoption.md) [+W]
 - [Research-informed and ML-based rubrics assess students' mechanistic reasoning comparably, supporting ML techniques in rubric development](../claims/ml-and-research-informed-rubrics-assess-comparably.md) [+W]
 
+## Related Patterns
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Incorporate artificial intelligence and high-technology simulation methods into future oncology simulation research and practice](ai-enhanced-future-oncology-simulation.md)

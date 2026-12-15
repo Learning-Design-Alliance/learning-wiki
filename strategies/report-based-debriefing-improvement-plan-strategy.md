@@ -45,6 +45,9 @@ After each operation, hold a brief (30-minute) structured debriefing anchored to
 - [AI-assisted coaching improves novice surgeons' overall operative performance in laparoscopic cholecystectomy, outperforming self-learning by study end](../claims/smartcoach-improves-lcrf-performance.md) [+W]
 - [Coached surgeons report improved CVS understanding and compliance and high satisfaction with the AI coaching program](../claims/smartcoach-satisfaction-and-cvs-perception.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [After Action Review](after-action-review.md)

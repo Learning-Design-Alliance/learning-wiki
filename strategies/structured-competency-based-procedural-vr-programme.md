@@ -45,6 +45,9 @@ The article recommends developing robotic surgical training programmes around st
 - [Procedural VR training is more effective than both basic VR training and no training for robotic surgical skill transfer](../claims/procedural-vr-more-effective-than-basic-vr.md) [+W]
 - [Trial evidence for procedural VR is limited by small sample size and use of a cadaveric RARP surrogate for live surgery](../claims/procedural-vr-trial-limitations-small-sample-cadaver-surrogate.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)

@@ -44,6 +44,9 @@ The paper recommends using biologically primary contexts for presenting secondar
 
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](../claims/personalized-problem-contexts-boost-engagement-grades-4-8.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate, Experience
+
 ## Related Strategies
 - 
 

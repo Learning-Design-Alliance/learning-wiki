@@ -51,6 +51,9 @@ SMART Goal Enhanced Debriefing adds five minutes of formal instruction on develo
 - [SMART Goal Enhanced Debriefing does not improve the quality of residents' learning goals](../claims/smart-debriefing-no-goal-quality-gain.md) [-W]
 - [SMART Goal Enhanced Debriefing does not increase the number of learning goals residents recall after simulation debriefing](../claims/smart-debriefing-no-more-learning-goals.md) [-W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Future iterations of the intervention should encourage users to set a more realistic and actionable behavior change goal](realistic-actionable-goal-setting-strategy.md)

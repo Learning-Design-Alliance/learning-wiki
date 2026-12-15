@@ -44,6 +44,9 @@ Based on the pilot findings, the authors recommend revising the target competenc
 - [Clarity of learning objectives and subjectively perceived learning achievements were the aspects rated least positively, with fewer than half of students in both sub-samples agreeing their expectations had been met](../claims/learning-outcome-clarity-rated-least-positively.md) [+W]
 - [Revisions after the failed first piloting — compacting lectures to 1.5 days, making the course voluntary for all third-year nursing students, and intensified promotion — preceded successful re-implementation](../claims/curriculum-revisions-second-piloting.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Map the competencies
+
 ## Related Strategies
 
 - [Embed the shared competencies into undergraduate and postgraduate interprofessional education curricula](embed-shared-competencies-ipe-curricula.md)

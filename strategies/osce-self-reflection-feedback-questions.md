@@ -36,6 +36,9 @@ The second edition revised the objective structured clinical evaluations by addi
 ### Target Learning Goals
 - Resuscitation skill self-assessment and continuous improvement
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 - 
 

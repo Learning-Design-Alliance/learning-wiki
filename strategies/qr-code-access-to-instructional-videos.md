@@ -43,6 +43,9 @@ Upload self-created demonstration videos and supplementary materials (instructio
 - [Students reported greater comprehension and confidence in OSPE techniques after using QR-code-linked demonstration videos](../claims/students-report-videos-improve-ospe-comprehension.md) [+W]
 - [Students prefer learning via demonstration videos and recommend them for future batches](../claims/students-prefer-and-recommend-demonstration-videos.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Provide accessible caregiver resources and QR-code video lessons to strengthen the school-home literacy connection](family-support-hub-caregiver-literacy-resources.md)

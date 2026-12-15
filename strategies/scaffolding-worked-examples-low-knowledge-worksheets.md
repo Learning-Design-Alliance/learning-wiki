@@ -40,6 +40,9 @@ Based on think-aloud feedback from in-service teachers reviewing FACET worksheet
 
 - [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Deepen personalization for low-motivation learners with narrative elements, everyday-life relevance, and fewer tasks to prevent overload](narrative-relevance-reduced-tasks-low-motivation.md)

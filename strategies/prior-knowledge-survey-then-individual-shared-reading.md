@@ -37,6 +37,9 @@ A classroom routine used during the intervention: "before starting a new content
 - reading comprehension
 - selection of main ideas
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [KWL Chart](kwl-chart.md)

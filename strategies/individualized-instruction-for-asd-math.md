@@ -36,6 +36,9 @@ The authors propose that applying a "one-size fits all" approach to students wit
 ### Target Learning Goals
 - mathematical word problem solving
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Assess and tailor language therapy by comprehension phenotype rather than spoken-language level alone](phenotype-tailored-language-therapy.md)

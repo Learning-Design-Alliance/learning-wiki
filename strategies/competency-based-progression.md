@@ -59,6 +59,9 @@ CBP operationalizes [Mastery Learning](../patterns/competency-based-learning.md)
 5. **Assess on demand** — let learners attempt competency demonstrations when ready, with retakes after further [Fading](../elements/fading.md) of support
 6. **Advance or remediate deliberately** — route non-mastery to targeted reteaching, not repetition of the same instruction; use [Adaptive Difficulty](../elements/adaptive-difficulty.md) where platform support exists
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Standards-Based Grading](standards-based-grading.md) — the reporting layer that often accompanies CBP

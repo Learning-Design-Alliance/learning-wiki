@@ -44,6 +44,9 @@ In its implications the article recommends that "the students should be given mo
 - [WSDC debate instruction significantly improved tenth-grade EFL students' critical thinking achievement within the experimental group](../claims/wsdc-debate-improves-efl-critical-thinking.md) [+W]
 - [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](../claims/wsdc-debate-improves-efl-speaking-skill.md) [+W]
 
+## Related Patterns
+- [Debate](../patterns/debate.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

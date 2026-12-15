@@ -46,6 +46,9 @@ The authors recommend "simplifying the ePortfolio platform, introducing authenti
 - [Medical leads felt written feedback was qualitatively different to feedback on verbal presentations, allowing concentration on correcting the structure of students' work](../claims/medical-leads-written-feedback-qualitatively-different-structure.md) [+W]
 - [Technical barriers in the Pebblepad ePortfolio detracted from an otherwise positive student experience, with students spending up to 5 h on a single case](../claims/pebblepad-technical-barriers-detracted-engagement.md) [+W]
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Feedback
+
 ## Related Strategies
 - 
 

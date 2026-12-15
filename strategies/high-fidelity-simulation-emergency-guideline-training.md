@@ -49,6 +49,9 @@ The article demonstrates using high-fidelity simulation with a programmable mann
 - [Guideline format did not significantly affect vital sign checks or most other diagnostic and treatment interventions in simulated status epilepticus](../claims/guideline-format-no-effect-vital-sign-checks.md) [~W]
 - [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Simulation Based Training](simulation-based-training.md)

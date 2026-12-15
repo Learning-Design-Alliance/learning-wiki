@@ -44,6 +44,9 @@ The authors recommend integrating the DNH model into structured ESD training cur
 - [En-bloc resection and perforation outcomes on the DNH model stratify by experience: experts 100% resection and 0% perforation versus residents 60% and 20%](../claims/dnh-model-resection-perforation-stratify-experience.md) [+M]
 - [Technical-step realism was uneven: marking and circumferential incision scored higher than submucosal injection and dissection](../claims/dnh-model-step-realism-uneven.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Dnh Gastric Esd Training Model

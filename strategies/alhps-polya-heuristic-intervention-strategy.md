@@ -48,6 +48,9 @@ The experimental intervention taught linear programming through active learning 
 - [The integrated intervention group outperformed the conventionally taught control group on the follow-up word problem test](../claims/integrated-group-outperformed-control-followup.md) [+W]
 - [Contextualized heuristic instruction with metacognitive control yields dramatic problem-solving gains, and reciprocal teaching yields large reading gains with in-class transfer](../claims/contextualized-heuristic-instruction-yields-gains.md) [+W]
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [IDEAL Problem-Solving Model](ideal-problem-solving-model.md)

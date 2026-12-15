@@ -36,6 +36,9 @@ Because the study's patterns are observational and correlational, the authors ad
 ### Target Learning Goals
 - Singing accuracy across vocal registers and efficient skill acquisition through practice scheduling
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Mastery Learning](mastery-learning.md)

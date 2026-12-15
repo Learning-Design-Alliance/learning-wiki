@@ -44,6 +44,9 @@ The authors propose incorporating their laparoscopic cadaver model into existing
 - [Body donor models are perceived by postgraduate trainees as authentic and of high educational value for laparoscopic training](../claims/bdm-perceived-authentic-high-educational-value.md) [+W]
 - [Soft-embalmed body donor models remain usable over prolonged sequential use without perceived tissue deterioration](../claims/soft-embalmed-prolonged-reuse-feasible.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Lisa Surgical Anatomy Courses Residents

@@ -43,6 +43,9 @@ The article recommends structuring continuing health education around Kolb's fou
 - [Thematic analysis of occupational therapy students' interviews yielded four overarching themes mapped onto the four stages of Kolb's experiential learning cycle](../claims/dvsim-four-kolb-themes-qualitative.md) [+W]
 - [The e-learning platform mapped onto the four stages of the Kolb experiential learning cycle within a blended learning design](../claims/kolb-cycle-blended-elearning-mapping.md) [+W]
 
+## Related Patterns
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design medication safety continuing education around career-stage needs, self-reflection, communication training, and RCA practice](career-stage-medication-safety-education-strategy.md)

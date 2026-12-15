@@ -56,6 +56,9 @@ Working memory can hold only a few novel elements at once; presenting more than 
 4. Close each chunk with a brief retrieval or application task ([Practice](../elements/practice.md)) to consolidate before moving on.
 5. Provide periodic integration activities — summaries, concept maps, cumulative practice — that connect chunks into a whole.
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - **Segmented multimedia presentation** — chunking applied to video and animation, per segmenting principles in multimedia design

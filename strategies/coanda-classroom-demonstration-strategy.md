@@ -41,6 +41,9 @@ The article recommends a low-cost demonstration setup in which a jet of air atta
 ### Affordances
 - Lift Flow Deviation Jet Vs Extended Flow
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Introduce the concept
+
 ## Related Strategies
 
 - [Use classroom demonstrations (water tank, fire extinguisher on cart) to teach recoil via unbalanced forces](recoil-classroom-demonstrations-water-tank-fire-extinguisher.md)

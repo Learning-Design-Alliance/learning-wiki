@@ -46,6 +46,9 @@ The article recommends a mid-level of assistance in inquiry learning: providing 
 - [Reading outperforms self-generation with feedback on CVS immediately after inquiry, but the difference disappears after one week](../claims/reading-beats-generation-immediately-cvs.md) [~W]
 - [Retention of CVS declined over one week in the reading condition but remained stable in the self-generation condition](../claims/retention-decline-reading-stable-generation.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Design AI educational systems that fade support and require learner justification to preserve independent problem solving](fade-ai-support-require-justification.md)

@@ -58,6 +58,9 @@ Hyperlinked teaching leverages learner choice and self-direction, which supports
 5. Require a synthesis product that cites at least three sources and makes an argued connection ([Case Studies](../elements/case-studies.md) can anchor the product).
 6. Debrief: have students share the most valuable link they found and justify its relevance, building collective curation skills.
 
+## Related Patterns
+- [WebQuest](../patterns/webquest.md): carries out Investigate
+
 ## Related Strategies
 
 - [Inquiry-based learning](../principles/inquiry-based-learning.md) — hyperlinked teaching is a resource-supported variant; the same guidance caveats apply

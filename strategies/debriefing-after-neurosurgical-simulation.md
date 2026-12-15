@@ -37,6 +37,9 @@ The review's future-directions section recommends attending to the psychological
 - consolidation of simulation-based learning through reflection
 - management of subjective detachment from reality after VR simulation
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Integrate VR simulation design with prebriefing, intuitive interfaces, adaptive difficulty, scenario variability, ergonomic hardware, and structured debriefing](vr-design-balance-usability-load-debriefing-strategy.md)

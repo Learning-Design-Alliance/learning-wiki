@@ -41,6 +41,9 @@ The feedback group received terminal feedback after each trial: task completion 
 - [Augmented feedback during simulator training produces no significant group differences in task completion time or collisions](../claims/augmented-feedback-no-group-differences-time-collisions.md) [-W]
 - [Augmented feedback improves the speed-accuracy tradeoff distribution during and immediately after training, but not at two-day retention](../claims/augmented-feedback-speed-accuracy-distribution-effect.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

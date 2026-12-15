@@ -76,6 +76,9 @@ Co constructing rubrics makes evaluative criteria explicit and gives learners pr
 5. Apply the rubric immediately in [Self-Assessment](../elements/self-assessment.md) or peer feedback on a draft, then revise work against it ([Practice](../elements/practice.md) with [Feedback](../elements/feedback.md))
 6. Revisit and refine the rubric after use — treat it as a living document
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Exemplar analysis — the typical entry activity that grounds criteria discussion in concrete cases

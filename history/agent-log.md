@@ -5,6 +5,26 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-15 · Kind filter applied; patterns given phases; gap elements; strategies linked to patterns
+
+Done on the maintainer's list after the re-test confirmed the kind filter.
+
+- **Kind filter in search** (`mcp_server.py`): `search` takes `intent` or `kinds` and routes an unlabelled question with
+  `route_intent`'s rules; `eval_search.py` checks the routing (9/9). Proposal 11 in `CLAUDE.md` is marked applied.
+- **Settled pattern links pruned** (`link_design_patterns.py --prune-settled`): the 239 design-pattern links only the
+  third model had accepted were removed (audit: 14 of 19 correct, below the other tiers), with 168 pattern `## Examples`
+  lines.
+- **Phases and elements on the original patterns** (`sequence_designs.py --patterns`): 51 of 54. `blended-learning`,
+  `online-course-design` and `professional-development` describe a format, not a sequence, and got none.
+- **Gap elements** (`scripts/write_gap_elements.py`): the mined patterns named 30 phases the wiki had no element for;
+  29 element pages were written and 29 patterns relinked to them (`linked-representations` is held as a likely
+  duplicate). 19 patterns still name an element the wiki lacks. `creative-thinking-development-sequence`, held at the
+  first write, was written on retry and passes `check_design_page.py`.
+- **Strategies linked to patterns** (`link_design_patterns.py --strategies`, $20.57): one model proposed from each
+  strategy's six nearest patterns, a second confirmed. 6,048 proposals on 5,891 strategies, 2,815 confirmed; **2,729
+  strategy pages gained `## Related Patterns`** naming the phase each carries out. Only the strategy page is written:
+  a pattern's `## Examples` stay designs.
+
 ## 2026-12-15 · Designs written as element sequences; rejected pattern links re-judged
 
 Before the search change, the maintainer asked whether designs could link better to elements, patterns and principles.

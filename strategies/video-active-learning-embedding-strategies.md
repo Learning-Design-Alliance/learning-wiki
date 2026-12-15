@@ -42,6 +42,9 @@ The essay recommends packaging video with interactive questions (using tools lik
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](../claims/interactive-video-control-improves-learning.md) [+W]
 - [Mind wandering increases and retention decreases across a 1-hour video lecture](../claims/mind-wandering-increases-across-long-lecture.md) [~W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Interactive Video Quizzing](interactive-video-quizzing.md)

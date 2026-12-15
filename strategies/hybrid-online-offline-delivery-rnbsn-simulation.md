@@ -41,6 +41,9 @@ For RN-BSN students working full time, the article recommends mixed online-offli
 
 - [Students suggested a hybrid online-offline teaching format and higher-fidelity simulators to improve the course](../claims/student-suggestions-hybrid-teaching-fidelity.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Combine online and offline teaching (blended learning) to maximize benefits in undergraduate medical education](blended-learning-ume-recommendation.md)

@@ -57,6 +57,9 @@ Game based review works primarily because it forces repeated retrieval of prior 
 4. Run the game with immediate feedback after each item; briefly reteach any item the majority missed before moving on ([Feedback](../elements/feedback.md))
 5. Close with a short individual retrieval task (exit ticket, mini-quiz) so learning is checked without game scaffolds ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 
 - [Spaced Repetition](../elements/spaced-repetition.md) — scheduling review games across time multiplies their retention benefit

@@ -43,6 +43,9 @@ The article's pilot curriculum indicates that a didactics-simulation model with 
 - [In one single-group pre-post study with no comparison group, hands-on image acquisition scores did not change from post-training to month 6, while name recall scores fell 29% and probe adjustment scores fell 38%](../claims/rtee-decay-varies-by-domain.md) [+W]
 - [A single spaced-repetition simulation session one month after the washout reduces rTEE skill decay from 41% to 19%, though scores do not return to baseline](../claims/spaced-repetition-reduces-rtee-decay.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use e-learning as a low-dose, high-frequency skill maintenance tool after an initial blended learning course to counter skill decay](e-learning-low-dose-high-frequency-maintenance-strategy.md)

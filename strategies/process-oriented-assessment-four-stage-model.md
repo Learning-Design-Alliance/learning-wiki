@@ -44,6 +44,9 @@ The paper proposes a concrete process-oriented assessment model in which "Studen
 ### Affordances
 - Detectors Infer From Textual Properties Not Provenance
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Assess process over product using staged, connected tasks with iterative evidence](assess-process-over-product-staged-tasks.md)

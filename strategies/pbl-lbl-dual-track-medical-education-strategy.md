@@ -50,6 +50,9 @@ The article recommends administering problem-based learning together with lectur
 - [PBL+LBL raises satisfactory teaching effect but not general or poor teaching effect ratings](../claims/pbl-lbl-teaching-satisfaction-effects.md) [~W]
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](../claims/pbl-lbl-hybrid-better-theory-scores-china.md) [+W]
 
+## Related Patterns
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Problem Based Learning](problem-based-learning.md)

@@ -47,6 +47,9 @@ The article recommends using cadaveric specimens for practising oculoplastic, or
 - [Educators found AR presented more challenges than benefits for anatomy education, citing hardware instability and inadequate anatomical detail compared to cadaveric specimens](../claims/ar-more-challenges-than-benefits-anatomy.md) [+W]
 - [A significant group–cadaver interaction indicates the effect of case-specific training varied across cadaver specimens](../claims/group-cadaver-interaction-anatomy-moderation.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

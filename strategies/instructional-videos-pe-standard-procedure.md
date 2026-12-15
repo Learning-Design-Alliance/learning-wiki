@@ -40,6 +40,9 @@ The article suggests that "It has proven useful to utilize instructional videos 
 
 - [Students rated dynamic visual, auditory, and still-image resources as contributing more to skill acquisition than kinesthetic simulator practice or self-written notes](../claims/multimodal-resource-contribution-rankings.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Have students learn physical examination skills in groups with peer observation, near-peer teachers, and simulated or real patients with feedback](group-peer-practice-pe-skills.md)

@@ -44,6 +44,9 @@ This strategy recommends placing science-fiction reading at the beginning of eac
 - [Content analysis of student diaries identifies specific science concepts that arouse the most curiosity, including extra-terrestrials, celestial bodies, space vehicles, genetics, and simple machines](../claims/diary-content-analysis-curiosity-concepts.md) [+W]
 - [Middle-school students who read a mostly science-fiction book set alongside the science curriculum gained significantly in science curiosity, in a study whose groups already differed at pre-test](../claims/science-fiction-books-increase-science-curiosity.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Use science-fiction books to make science lessons more enjoyable and to build a general reading habit](scifi-enjoyment-reading-habit.md)

@@ -56,6 +56,9 @@ Short activity bouts acutely improve on-task attention and classroom behavior, p
 4. Return to seated work with a brief re-focusing task (one quick recall question) to consolidate arousal into attention.
 5. Provide adapted participation options so all students can take part ([Accommodations](../elements/accommodations.md)).
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Active Recess](../strategies/active-recess.md) — structured recess activity that complements in-class bouts

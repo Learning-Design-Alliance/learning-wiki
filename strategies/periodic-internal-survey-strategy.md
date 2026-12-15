@@ -44,6 +44,9 @@ The authors recommend that each hospital run internal surveys on crucial issues 
 - [Confidence in using a defibrillator rose significantly from 38.8% to 67.9% from pre-test to post-test in one group with no comparison group](../claims/defibrillator-confidence-increase.md) [+W]
 - [In one uncontrolled pre-post study, the share of staff who self-rated their cardiac arrest management skills as adequate rose significantly from 17.9% to 42.3% after BLS-D training](../claims/self-assessed-preparation-rise-post-course.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-assessment
+
 ## Related Strategies
 
 - [Target future BLS/AED training at recognition of cardiac arrest, minimizing hands-off time, adequate tidal volumes, and defibrillation safety checks](targeted-bls-training-recognition-hands-off-tidal-volume-safety-checks.md)

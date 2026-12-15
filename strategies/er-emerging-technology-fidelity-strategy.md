@@ -47,6 +47,9 @@ The review recommends that medical and nursing faculties teach with "augmented r
 - [First-year AI simulation deployment faced operational challenges: unstable Wi-Fi disrupted sessions, background noise interfered with speech recognition, and missing dynamic nonverbal cues reduced realism](../claims/ai-sim-operational-challenges-uae.md) [-W]
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](../claims/immersive-cinematic-escape-room-improved-preparedness.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Position AI simulation as a complement to—not a replacement for—traditional clinical placements, with faculty preparation and dedicated quiet spaces](ai-simulation-as-complement-not-replacement.md)

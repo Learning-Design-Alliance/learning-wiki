@@ -41,6 +41,9 @@ In the Hybrid Course, each online phase ended with a synchronous recitation in w
 - [Time zone differences affected international students' timely participation in asynchronous forums, and a balance of synchronous and asynchronous communication was regarded as beneficial](../claims/time-zone-differences-asynchronous-participation-balance.md) [+W]
 - [Students prefer working together live on exercise sheets over handouts of solutions, and perceive forums as ineffective for recitations](../claims/live-problem-solving-preferred-over-handouts.md) [-W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Hybrid Course Wheelchair Service Provision Element

@@ -36,6 +36,9 @@ The report recommends giving learners space to generate their own thinking and i
 ### Target Learning Goals
 - productive struggle, sense-making, reflection, self-regulated learning
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Create Space for Students to Reflect](create_space_for_students_to_reflect.md)

@@ -42,6 +42,9 @@ The article recommends asynchronous pre-recorded lectures so synchronous meeting
 
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](../claims/students-prefer-synchronous-lectures-large-course.md) [-W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation, Embedded prompt
+
 ## Related Strategies
 
 - [For online lectures, decide between synchronous streaming and asynchronous delivery, and always post recordings for equity](online-lecture-synchronous-asynchronous-recordings-equity.md)

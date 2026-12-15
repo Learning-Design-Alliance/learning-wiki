@@ -37,6 +37,9 @@ Students "select the desired damping option from the dropdown menu" and click pl
 ### Target Learning Goals
 - collecting steady-state amplitude data across damping levels
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Allow exploration time with simulations before data collection](exploration-time-before-data-collection-simulations.md)

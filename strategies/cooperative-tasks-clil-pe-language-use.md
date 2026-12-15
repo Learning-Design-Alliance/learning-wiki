@@ -41,6 +41,9 @@ This strategy comes from teachers' own accounts of how they plan CLIL Physical E
 
 - [Teachers and students perceive that CLIL increases collaboration, helpfulness and interactions among Physical Education students](../claims/clil-pe-perceived-increase-collaboration.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Choose a group-worthy task
+
 ## Related Strategies
 
 - [Collaborative Group Work](collaborative_group_work.md)

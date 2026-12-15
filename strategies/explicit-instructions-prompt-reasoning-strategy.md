@@ -45,6 +45,9 @@ Generative instructors in this study did not assume students would reason aloud 
 
 - [Generative instructors drew on pedagogical knowledge to teach lessons focused on students generating reasoning, unlike active instructors](../claims/generative-instructors-pk-student-reasoning.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Discussions to Guide Reflection](discussions_to_guide_reflection.md)

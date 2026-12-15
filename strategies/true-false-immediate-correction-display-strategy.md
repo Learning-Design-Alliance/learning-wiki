@@ -39,6 +39,9 @@ The article recommends a true-false examination routine in which students check 
 ## Claims
 
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Immediate feedback
+
 ## Related Strategies
 
 - [Use frequent, low-stakes, cumulative tests in varied formats, including pretests, and encourage student self-testing](frequent-low-stakes-cumulative-testing-strategy.md)

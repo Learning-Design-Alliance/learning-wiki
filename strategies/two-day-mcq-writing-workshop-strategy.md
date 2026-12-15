@@ -50,6 +50,9 @@ The intervention was a two-day full-time workshop for 25 newly joined faculty. O
 - [Non-functioning distractors were significantly fewer in post-training MCQ examinations](../claims/fdp-reduces-nonfunctioning-distractors.md) [+W]
 - [Student mean scores and overall passing rates rose from before to after the faculty development intervention in one single-group pre-post study](../claims/fdp-associated-student-performance-gains.md) [+W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 - 
 

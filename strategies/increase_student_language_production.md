@@ -59,6 +59,9 @@ Language production forces learners to organize knowledge into coherent verbal s
 5. Periodically have students author their own problems, exchange with a partner, and solve each other's.
 6. Review writing samples to give feedback on both mathematical content and language use.
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — front-loads the vocabulary and concepts students need before producing language

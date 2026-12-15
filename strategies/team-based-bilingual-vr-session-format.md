@@ -44,6 +44,9 @@ The article's session recipe consists of four components: an introduction and or
 - [Usefulness ratings of VR neonatal resuscitation training did not differ significantly by professional role or by years of NICU experience](../claims/vr-usefulness-no-subgroup-differences-role-experience.md) [~W]
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structure a remote AR simulation session as orientation, preparatory video, simulation, structured debriefing, and post-intervention questionnaires](remote-ar-session-structure-strategy.md)

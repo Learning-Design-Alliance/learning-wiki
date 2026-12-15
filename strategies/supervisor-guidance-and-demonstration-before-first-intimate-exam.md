@@ -44,6 +44,9 @@ Based on the evaluation findings, the authors recommend strengthening the tutor 
 - [Students' self-rated skill, confidence and comfort for male genital examination were particularly low before the programme and rose more than for female examination, reaching similar levels afterwards, in a single-group pre-post survey](../claims/male-exam-ratings-lowest-pre-improved-more.md) [+W]
 - [Male students report far less supervisor support for intimate examinations than female students, while general-examination confidence shows no gender difference](../claims/supervisor-support-gender-difference-intimate-exams.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Adapt clinical teaching in conservative, gender-divided contexts using simulation, models and standardised patients to build intimate examination skills](adapted-clinical-teaching-gender-divided-contexts.md)

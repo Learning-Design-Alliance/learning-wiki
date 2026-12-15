@@ -92,6 +92,9 @@ Self monitoring improves learning primarily when it is *accurate* and *criterion
 5. Build calibration: have learners predict performance before assessments and compare predictions to outcomes, discussing discrepancies.
 6. Fade the scaffolds: shift from provided checkpoints to learner-initiated monitoring as self-assessment accuracy improves.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Self-Regulated Learning](../theories/self-regulated-learning.md) — the theoretical framework; monitoring is its central cyclical phase

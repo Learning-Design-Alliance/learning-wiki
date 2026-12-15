@@ -42,6 +42,9 @@ Because surveys showed girls were more proficient than boys with scissors and so
 - [A three-month folk games intervention improved the overall fine motor skills of the intervention class, which scored 0.09 higher than the control class at post-test](../claims/folk-games-fine-motor-posttest-advantage.md) [+W]
 - [Post-test gains were skill-specific: the intervention class exceeded the control class in pinching, touching, drawing and cutting, but not in folding and stringing](../claims/folk-games-skill-specific-gains-mixed.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Vary process
+
 ## Related Strategies
 
 - [Guide peer cooperation so children assist each other in fine motor operations](folk-games-peer-cooperation-strategy.md)

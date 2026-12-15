@@ -61,6 +61,9 @@ Differentiation is fundamentally an assessment-driven practice: it works only wh
 6. Re-assess and regroup frequently — groups are task-specific and temporary, not fixed labels.
 7. Use a common closing synthesis so all learners consolidate the shared goal.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Scaffolding](../principles/scaffolding.md) — the primary mechanism by which readiness-based differentiation raises struggling learners' ceiling

@@ -47,6 +47,10 @@ The authors' design recommendation for maximizing knowledge transfer from e-lear
 - [Prior vocational education, prior obstetric emergency experience, and gender showed no significant influence on simulation performance](../claims/no-significant-influence-prior-experience-gender-simulation.md) [+W]
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn, Practice
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Structure online small group work to maximize meaningful exchanges, assign conversational roles, ensure question-and-answer opportunity, and provide instructor feedback](structure-online-group-interactions-roles-feedback.md)

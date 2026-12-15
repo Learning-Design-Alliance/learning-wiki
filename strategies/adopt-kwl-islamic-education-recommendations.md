@@ -45,6 +45,9 @@ Based on the study's significant post-test advantage for K.W.L, the article reco
 
 - [K.W.L instruction produces significantly higher acquisition of religious concepts than traditional teaching among 8th-grade Jordanian students](../claims/kwl-improves-religious-concept-acquisition.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 - 
 

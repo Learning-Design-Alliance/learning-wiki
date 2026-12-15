@@ -51,6 +51,9 @@ The article's conclusion recommends combining formats: "Adding spaced education 
 - [Adding spaced education to face-to-face lectures leads students to spend significantly more time on the learning content](../claims/spaced-education-increases-time-on-learning-content.md) [+M]
 - [Combining spaced education with face-to-face lectures levels learning-style-related differences in examination results](../claims/spaced-education-levels-learning-style-exam-correlations.md) [+M]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

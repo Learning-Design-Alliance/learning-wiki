@@ -43,6 +43,9 @@ A session recipe in which students first create imagery from scratch with text p
 ### Affordances
 - [Constructionist Microworld Genai Studio](../theories/constructionism.md)
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create, Modify
+
 ## Related Strategies
 
 - [Two-phase classroom session: individual exploration followed by collective competition](two-phase-individual-then-competition-session.md)

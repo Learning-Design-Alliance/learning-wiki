@@ -48,6 +48,9 @@ The authors recommend integrating simulation-based learning experiences into nur
 - [SBLE significantly reduces cynicism among nursing students](../claims/sble-reduces-cynicism-nursing-students.md) [+W]
 - [SBLE significantly reduces emotional exhaustion among nursing students compared with traditional instruction](../claims/sble-reduces-emotional-exhaustion-nursing-students.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate occupational adaptive learning with simulation training, case studies, and interdisciplinary collaboration to strengthen clinical pharmacist preparation](integrate-adaptive-learning-with-simulation-case-studies.md)

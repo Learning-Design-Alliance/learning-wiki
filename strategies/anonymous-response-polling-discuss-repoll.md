@@ -39,6 +39,9 @@ Instructors pose questions to the entire class and students respond with electro
 - Real-time assessment of student understanding
 - Documenting change in opinions after scientific investigation
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use concept tests with peer instruction: poll challenging multiple-choice questions, then have students discuss and repoll](concept-tests-peer-instruction-improve-conceptual-understanding.md)

@@ -40,6 +40,9 @@ In this assignment, students forward a unique neologism and advocate a placement
 ### Affordances
 - [Critique Language Includes Critique Of Humanism](../principles/epistemic-cognition.md)
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Construct arguments
+
 ## Related Strategies
 - 
 

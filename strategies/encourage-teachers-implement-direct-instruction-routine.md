@@ -44,6 +44,9 @@ Based on the finding that the direct instruction routine significantly improved 
 - [Direct instruction routine produced higher reading comprehension post-test scores than conventional teaching among third-grade students](../claims/direct-instruction-routine-improves-third-grade-reading-comprehension.md) [+M]
 - [No statistically significant interaction between teaching method and gender on third-grade reading comprehension scores](../claims/no-method-gender-interaction-reading-comprehension.md) [+W]
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Include stories in the teaching methods of the first three grades of basic education](include-stories-first-three-grades-strategy.md)

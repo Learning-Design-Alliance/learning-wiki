@@ -45,6 +45,9 @@ The article offers its decay estimates as a planning tool: "Findings provide res
 - [Prior meta-analysis reports smaller decay for speed-based tasks than accuracy-based tasks](../claims/speed-tasks-decay-less-than-accuracy-tasks.md) [~M]
 - [Task exposure during the retention interval mitigates procedural skill loss](../claims/intervening-performance-opportunities-mitigate-decay.md) [~M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Non-routine practitioners of advanced procedural skills should receive periodic reinforcement or retraining after initial simulator training](periodic-retraining-rarely-used-procedural-skills.md)

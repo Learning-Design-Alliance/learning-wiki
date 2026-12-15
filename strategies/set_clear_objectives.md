@@ -57,6 +57,9 @@ Clear objectives function as advance organizers, giving learners a schema for in
 4. Build the [Assessment](../elements/assessment.md) directly from the objectives so that what is tested matches what was promised.
 5. Return to objectives during feedback and [Check-Ins](../principles/check-ins.md), so learners evaluate their progress against the stated goal rather than against peers or effort.
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Objectives
+
 ## Related Strategies
 
 - [Advance Organizers](../elements/advance-organizers.md) — objectives state *where* learning is going; organizers supply the structure for getting there

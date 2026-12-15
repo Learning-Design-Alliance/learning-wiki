@@ -41,6 +41,9 @@ Because students experience retrieval practice as more effortful than restudy an
 - [Students experience retrieval practice as more effortful than restudy, which leads to avoidance despite its long-term benefits](../claims/retrieval-practice-effort-avoidance.md) [+W]
 - [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Retrieval Practice Training](retrieval-practice-training.md)

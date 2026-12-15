@@ -38,6 +38,9 @@ The protocol uses a train-the-trainer model in which master trainers prepare loc
 ### Target Learning Goals
 - delivering the OBLS curriculum, facilitating rapid cycle deliberate practice, reflective checklist debriefs, and difficult-news role play
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Train-the-trainer facilitator preparation via an intensive 3-day course plus a 2-day standardization workshop with TeamGAINS debriefing](train-the-trainer-facilitator-course-workshop.md)

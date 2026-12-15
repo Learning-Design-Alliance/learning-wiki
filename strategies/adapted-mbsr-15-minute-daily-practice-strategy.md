@@ -43,6 +43,9 @@ The intervention adapts elements of the 8-week MBSR program: participants are in
 - [Mindfulness and meditation interventions supported teacher well-being in 10 of 12 studies, with two studies showing non-significant changes](../claims/mindfulness-interventions-support-teacher-wellbeing.md) [+W]
 - [Eight weeks of mindfulness-based stress reduction increases gray matter density in left hippocampus, PCC, left temporo-parietal junction, and cerebellum versus waitlist](../claims/mbsr-eight-weeks-gray-matter-increases.md) [+W]
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Mindfulness Practice](mindfulness-practice.md)

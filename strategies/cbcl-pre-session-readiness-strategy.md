@@ -42,6 +42,9 @@ The article describes a flipped-classroom preparation phase in which residents r
 - Self-regulated learning
 - Foundational concept acquisition before class
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Flipped Learning](flipped-learning.md)

@@ -43,6 +43,9 @@ After each roughly 10-minute simulated debriefing, the trainer delivers about 20
 - [Objective Structured Assessment of Debriefing scores rose over five standardized-learner simulation sessions in one group with no comparison group](../claims/sl-simulation-osad-scores-improved.md) [+M]
 - [Trainees' self-confidence in managing simulation-based medical education rose from pre-test to post-test across standardized-learner simulation sessions in one group with no comparison group](../claims/sl-simulation-self-confidence-increase-per-session.md) [+M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Record home simulation practice on the smartphone and review it with a trainer for feedback](record-home-practice-trainer-feedback-strategy.md)

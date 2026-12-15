@@ -41,6 +41,9 @@ The authors recommend a combined approach: "we recommend that teachers not aband
 
 - [Students rated the cartoon condition as more enjoyable than bibliotherapy, though the difference was significant only at the alpha = 0.10 level](../claims/cartoon-condition-higher-enjoyment-rating.md) [+W]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

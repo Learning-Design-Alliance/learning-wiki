@@ -50,6 +50,9 @@ The meta-analysis supports presenting textual information through an auditory mo
 - [Modality effect sizes differ across fields of study, with social science effects negative and science effects largest](../claims/modality-effect-field-of-study-moderator.md) [~M]
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](../claims/modality-effect-stronger-in-virtual-reality.md) [~M]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Multiple Ways to Perceive Information](multiple_ways_to_perceive_information.md)

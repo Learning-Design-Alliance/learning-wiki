@@ -42,6 +42,9 @@ Based on inquiries to biologists, including an AAMC committee and the authors' o
 - [In an interdisciplinary physics course for biology students, the centrality of chemical bond energy necessitates foregrounding negative energy from the beginning](../claims/interdisciplinary-energy-requires-negative-energy-early.md) [+W]
 - [In NEXUS/Physics test classes, biology students bring sophisticated reasoning from other courses and reconcile previously unnoticed inconsistencies in their knowledge.](../claims/nexus-physics-students-reconcile-inconsistencies.md) [+W]
 
+## Related Patterns
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): carries out Select for authentic use
+
 ## Related Strategies
 
 - [Co-design interdisciplinary problems with biologists, negotiating realism, modeling, and multiple representations, and explicitly naming what biology is simplified away](negotiated-interdisciplinary-problems.md)

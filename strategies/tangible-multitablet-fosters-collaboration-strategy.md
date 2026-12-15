@@ -41,6 +41,9 @@ The article recommends designing collaborative gamified activities where interac
 
 - [Consensus reaching and task division together predict learning gains across conditions](../claims/process-codes-predict-learning-gains.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Peer Collaboration
+
 ## Related Strategies
 - 
 

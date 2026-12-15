@@ -78,6 +78,9 @@ Growth mindset interventions have produced measurable gains in achievement for s
 5. Build in opportunities for students to reflect on their strategy use and progress ([Individual Reflection](../elements/individual-reflection.md)), connecting effort to outcomes they can see.
 6. Offer choice and voice in how students work and demonstrate learning, reinforcing that they control their learning trajectory and supporting autonomy [+M].
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - Provide specific, strategy-focused feedback — the operational core of mindset promotion; mindset framing without it is empty praise

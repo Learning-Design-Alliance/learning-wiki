@@ -60,6 +60,9 @@ Scenario based training works because it forces retrieval and application under 
 6. Follow with a contrasting scenario that varies surface conditions but shares underlying structure [Comparing contrasting cases improves learning.](../claims/comparing-contrasting-cases-improves-learning.md) [+M].
 7. Fade scaffolds across the scenario sequence until learners handle full-complexity cases independently.
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning strategies and pages](../elements/case-based-learning.md) — the discussion-based, lower-fidelity variant of the same idea

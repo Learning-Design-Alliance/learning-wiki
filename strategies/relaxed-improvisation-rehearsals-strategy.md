@@ -43,6 +43,9 @@ To motivate students to learn the physics concepts, the teacher conducted rehear
 - [Improvisation led student-actors to engage intellectually, physically and intuitively with the play's theme and was essential for performing the scenes correctly.](../claims/improvisation-intellectual-physical-engagement.md) [+M]
 - [Embodied dance improvisation supports physics engagement and sense-making](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [+W]
 
+## Related Patterns
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): carries out Improvisation
+
 ## Related Strategies
 
 - [Keyword cards chosen by the students to support student-actors during performances](keyword-cards-student-actors-strategy.md)

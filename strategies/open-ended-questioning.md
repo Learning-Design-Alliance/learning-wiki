@@ -57,6 +57,9 @@ Open questions push learners beyond retrieval into elaboration, explanation, and
 4. Probe with follow-ups that demand evidence, comparison, or implication rather than evaluating the first answer as right or wrong.
 5. Close by making the reasoning public — have learners compare positions or summarize the class's emerging answer, connecting to [Discussion-Based Learning](../principles/collaborative-learning.md).
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Cold Calling](cold-call.md) — a distribution mechanism that pairs with open questions to ensure broad participation

@@ -46,6 +46,10 @@ The authors recommend three flexible implementations after students learn entang
 - [Upper-level undergraduates' average scores rose from 56% on the pretest to 91% on the posttest after working through the QKD QuILT](../claims/quilt-qkd-prepost-average-score-improvement.md) [+W]
 - [Upper-level undergraduate students show large pretest-to-posttest gains on quantum key distribution concepts after working through the QKD QuILT](../claims/qkd-quilt-pretest-posttest-gains.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial (investigate)
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Peer discussion
+
 ## Related Strategies
 
 - [Use the superposition tutorial flexibly as in-class/recitation work, think-pair-share or clicker questions, or homework after prior instruction](superposition-tutorial-flexible-deployment-strategy.md)

@@ -36,6 +36,9 @@ The study assessed OHNS clinical examination skills through five 10-minute OSCE 
 ### Target Learning Goals
 - Objective assessment of clinical examination skills and knowledge application
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Comprehensive pre-exam SP and examiner training program with scripted cases, rubric walkthrough, video review, and simulated examinees](sp-examiner-pre-exam-training-program-strategy.md)

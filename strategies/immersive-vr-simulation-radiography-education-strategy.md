@@ -52,6 +52,9 @@ The article recommends integrating immersive VR simulation, such as the X-Ray Pr
 - [VR training standardises learning experiences by ensuring all learners complete the same scenarios, unlike variable participation in traditional simulation](../claims/vr-standardisation-of-scenarios.md) [+W]
 - [VR-trained radiographers outperform traditionally trained peers on objective clinical measures: supervisor evaluations, radiograph quality and emergency performance](../claims/vr-superior-objective-clinical-performance.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)

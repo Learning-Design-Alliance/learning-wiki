@@ -45,6 +45,9 @@ The article prescribes a structured debriefing during wound closing after each o
 
 - [Interventions combining core simulation with in-situ refreshers, visual prompts, and structured micro-debriefs more often reported larger or more durable behavioural improvements.](../claims/workflow-reinforcement-durable-behavioural-change.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

@@ -38,6 +38,9 @@ TBEER is a team-based procedure for strengthening reliability in qualitative res
 ### Target Learning Goals
 - enhancing rigor, transparency, and trustworthiness of qualitative findings in physics education research
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use practice rounds with independent dual extraction and third-reviewer consensus to strengthen data extraction consistency](practice-rounds-dual-extraction-consensus.md)

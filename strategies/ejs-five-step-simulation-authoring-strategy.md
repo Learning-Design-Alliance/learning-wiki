@@ -43,6 +43,9 @@ The article lays out a step-by-step recipe for students or tutors creating their
 
 - [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](../claims/ejs-u-tube-simulation-positive-survey-feedback.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create
+
 ## Related Strategies
 
 - [Hands-on workshop sequence: study an existing model, modify it, then self-direct a personal customization project](ejs-hands-on-model-modification-workshop-strategy.md)

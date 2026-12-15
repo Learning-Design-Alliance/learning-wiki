@@ -59,6 +59,9 @@ Text sets work because comprehension depends heavily on prior knowledge of the t
 5. Support the reading with [Annotating](../principles/annotating.md) routines and cross-text questions that direct attention to agreements and discrepancies.
 6. Close by having learners articulate how their understanding changed across the set, consolidating the knowledge built.
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Curate text set
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the anchor text functions as a knowledge activation device for everything that follows

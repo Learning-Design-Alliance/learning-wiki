@@ -39,6 +39,9 @@ Based on its theoretical analysis and review, the article recommends that ITS de
 ### Affordances
 - Kli Analysis Help Helps But Only So Much
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Hint Design](hint-design.md)

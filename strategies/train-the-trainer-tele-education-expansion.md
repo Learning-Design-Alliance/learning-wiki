@@ -44,6 +44,9 @@ The authors recommend expanding the weekly case-based tele-education program to 
 - [African tele-mentoring and online-module programs increased surgical capacity and competency](../claims/african-virtual-training-case-studies.md) [+W]
 - [Tele-mentoring programs in Rwanda and Ghana improved cardiac surgery outcomes](../claims/tele-mentoring-rwanda-ghana-cardiac-outcomes.md) [+W]
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Build LMIC web-based simulation capacity through global collaboration, train-the-trainer programs, and sustainable funding](lmic-simulation-capacity-building-strategy.md)

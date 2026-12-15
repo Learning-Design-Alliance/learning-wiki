@@ -45,6 +45,9 @@ The article proposes an imaginative use of generative AI in teaching: the teache
 - [GPT-3 fabricates plausible-looking but fake references and apparently invents the research studies they cite](../claims/gpt3-fabricates-fake-references.md) [-W]
 - [Plagiarism detection software does not detect AI-generated essays because the text is original, not copied](../claims/plagiarism-software-fails-on-generated-text.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Critique
+
 ## Related Strategies
 
 - [Use generative AI as an educator content-creation tool for student critique, supported by explicit guidelines and training](genai-content-creation-for-critique-with-guidelines-and-training.md)

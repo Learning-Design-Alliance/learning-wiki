@@ -44,6 +44,9 @@ The article recommends that future simulation training trial a combined strategy
 - [RCDP pre-post TEAM score gains were generally higher than TRD gains, except on timely completion of tasks and positive morale](../claims/rcdp-larger-gains-except-two-items.md) [~W]
 - [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](../claims/rcdp-vs-trd-no-meaningful-difference.md) [~W]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use RCDP with immediate directive feedback at scene interruptions, reserving debriefing for consolidation](rcdp-immediate-feedback-with-consolidation-debriefing.md)

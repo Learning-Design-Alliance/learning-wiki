@@ -48,6 +48,9 @@ From control-value theory the authors infer general guidelines for designing ins
 - [Formative assessment is theorized to foster motivation by supporting autonomy, competence, and relatedness](../claims/formative-assessment-fosters-motivation-autonomy-competence-relatedness.md) [+W]
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](../claims/self-efficacy-predicts-academic-persistence.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Build Relationships with Each Student](build_relationships_with_each_student.md)

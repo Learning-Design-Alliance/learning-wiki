@@ -44,6 +44,9 @@ This strategy assigns course credit to the individual readiness assurance test t
 - [Grading the individual readiness assurance test increases medical students' downloading of pre-class materials before team-based learning sessions](../claims/graded-irat-increases-pre-class-material-downloads.md) [+W]
 - [iRAT performance appears to affect end-of-year examination performance in team-based learning](../claims/irat-performance-relates-to-examination-scores.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out Individual readiness test
+
 ## Related Strategies
 
 - [Team Based Learning](team-based-learning.md)

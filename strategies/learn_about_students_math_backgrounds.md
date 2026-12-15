@@ -56,6 +56,9 @@ Prior knowledge is one of the strongest predictors of how much a learner takes f
 4. Group intentionally and with sensitivity — mixed-background groups where stronger informal reasoners can lead, with rotating [Application](../elements/application.md) roles so every learner demonstrates competence publicly
 5. Revisit and update background knowledge continuously; treat it as formative information, not a fixed label
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the in-lesson counterpart: this strategy supplies the knowledge base that activation draws on

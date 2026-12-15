@@ -60,6 +60,9 @@ Exposure to varied text structures builds the genre knowledge and vocabulary tha
 5. Close with a synthesis task that requires using the vocabulary and structures encountered (short written argument, summary across texts).
 6. Assess through discussion participation, cross-text summaries, and learners' application of new vocabulary in their own writing.
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out the whole pattern
+
 ## Related Strategies
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — prepares learners to comprehend unfamiliar genres and topics
 - [3-Source Rule](../strategies/3-source_rule.md) — a specific protocol for comparing multiple texts on one question

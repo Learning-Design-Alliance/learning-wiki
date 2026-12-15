@@ -44,6 +44,9 @@ The article recommends that cadaver-based colonoscopy sessions include live supe
 - [Skilled endoscopists rated the cadaver model's realism favorably on 19 of 22 survey items, with technical difficulty comparable to living-patient colonoscopy](../claims/rhccs-face-validity-realism.md) [+W]
 - [Perceived mental, physical and technical workload on the cadaver model was higher the lower the participant's endoscopic experience level](../claims/rhccs-workload-nasa-tlx.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use self-directed simulator practice as an adjunct to early colonoscopy training, with future curricula adding targeted instructor feedback](self-directed-simulator-adjunct-colonoscopy-training.md)

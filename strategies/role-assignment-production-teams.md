@@ -37,6 +37,9 @@ Structure multimedia production so students take diverse roles, including writer
 - collaboration
 - multimedia production skills
 
+## Related Patterns
+- [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): carries out Produce in roles
+
 ## Related Strategies
 - 
 

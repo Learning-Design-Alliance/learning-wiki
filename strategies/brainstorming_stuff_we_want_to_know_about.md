@@ -40,6 +40,9 @@ Brainstorming learner questions converts curiosity into a durable instructional 
 - **Question Formulation Technique (QFT)** — learners produce, refine, and prioritize their own questions in a structured protocol, shifting ownership of question quality to students
 - **Driving Question Boards** — in phenomenon-based science curricula, the class list is organized around an anchoring phenomenon
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Embed the KWL strategy across inquiry phases to guide question generation and question-quality monitoring](kwl-integrated-inquiry-question-generation.md)

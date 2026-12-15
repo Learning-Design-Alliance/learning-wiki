@@ -2,7 +2,7 @@
 
 Reusable instructional designs at the lesson or unit level.
 
-**130 entries** · 0 stable · 130 in review · 0 drafts
+**131 entries** · 0 stable · 131 in review · 0 drafts
 
 ---
 
@@ -39,6 +39,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Content-Pedagogy-Practice Integration](content-pedagogy-practice-integration.md) - Run a course as three interleaved strands in which students study the subject matter itself, study research and theory on how that subject is learned and taught, and teach real learners in an authentic setting, with structured reflection tying the strands together.
 * [Context-Based Learning](context-based-learning.md) - Structure instruction around a familiar real-life or cultural context: relate the new concept to learners' existing experiences, let them explore the phenomenon within that context, apply the concept to contextual problems in cooperative groups, and transfer it to new situations.
 * [Cooperative Learning](cooperative-learning.md) - A reusable policy for small-group work that elicits each member's starting response, sets interdependence and individual accountability together, and uses individual checks rather than the group product to choose the next activity.
+* [Creative Thinking Development Sequence](creative-thinking-development-sequence.md) - Structure lessons or units as a divergent-then-convergent arc for creative thinking: pose an open problem with many possible solutions, have students generate multiple varied ideas or hypotheses, develop and try out the most promising ones, synthesize them into a creative product, and evaluate it against criteria before revising.
 * [Cross-Disciplinary Contextualization](cross-disciplinary-contextualization.md) - Select course content for its authentic use in a partner discipline and run every phase of the course—unit openers, group tasks, hands-on work, and assessments—inside that discipline's real phenomena and questions.
 
 #### D {: #letter-d }

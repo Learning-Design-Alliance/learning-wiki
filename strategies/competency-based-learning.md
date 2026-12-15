@@ -59,6 +59,9 @@ CBL operationalizes [mastery learning](../theories/behaviorism.md) logic: holdin
 5. Certify mastery and advance the learner; record per-competency status in a dashboard visible to learner and instructor
 6. Periodically audit the competency framework for gaps in integrative or higher-order outcomes
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Mastery Learning](../patterns/competency-based-learning.md) — the pattern-level treatment; CBL is its institutionalized, credential-bearing form

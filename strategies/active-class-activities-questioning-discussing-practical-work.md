@@ -42,6 +42,9 @@ A concrete teaching activity recipe drawn from the article's recommendations: te
 - [Demonstration strategy produces significantly better academic performance in Electrical Installation than inquiry strategy](../claims/demonstration-beats-inquiry-electrical-installation.md) [+W]
 - [Demonstration strategy has the most significant effect on students’ academic performance in Electrical Installation among the four strategies compared](../claims/demonstration-most-effective-strategy-electrical-installation.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Use field trips to promote active engagement, self-motivation, discovery learning and learning by experience in practical subjects](field-trip-active-engagement-strategy.md)

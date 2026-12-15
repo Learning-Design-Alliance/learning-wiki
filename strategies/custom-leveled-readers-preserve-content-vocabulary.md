@@ -42,6 +42,9 @@ The design team found that commercial leveled texts "were inadequate inasmuch as
 
 - [Child Characteristic X Instruction (CXI) interactions in content learning were reduced through iterative design: leveled readers, explicit vocabulary instruction, and passage-comprehension-based flexible grouping eliminated significant CXI effects by the fourth iteration.](../claims/cali-cxi-interactions-reduced-through-design.md) [+M]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Vary content
+
 ## Related Strategies
 
 - [Use design-based implementation research with educator co-design and iterative pre-post testing cycles to develop a usable, feasible classroom intervention.](dbir-iterative-co-design-process.md)

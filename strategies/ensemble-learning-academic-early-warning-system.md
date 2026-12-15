@@ -45,6 +45,9 @@ The article recommends applying ensemble learning methods to executive function,
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](../claims/ef-fitness-demographics-key-factors-academic-achievement.md) [+W]
 - [Sex is ranked the most significant single factor for academic achievement by the XGB feature-selection algorithm](../claims/sex-most-significant-factor-xgb.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Deploy ML-based early-warning prediction to shift retention support from reactive to proactive intervention](ml-early-warning-proactive-retention-support.md)

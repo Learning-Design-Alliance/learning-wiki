@@ -36,6 +36,9 @@ Based on the finding that combination-preferring students showed nominally more 
 ### Target Learning Goals
 - productive struggle, sensemaking, and sustained engagement in epistemic practices during physics problem solving
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Chatbot support should reinforce that learning ability develops through effort, strategy use, feedback, and reflection](chatbot-support-reinforces-effort-and-strategy.md)

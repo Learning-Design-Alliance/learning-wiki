@@ -41,6 +41,9 @@ The team adopted an explicitly anti-oppressive and anti-colonial approach to adv
 ### Affordances
 - [Hec Health Equity Framework](../products/hec-health-equity-framework.md)
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out Redesign the meeting's tools
+
 ## Related Strategies
 
 - [Establish Group Norms](establish-group-norms.md)

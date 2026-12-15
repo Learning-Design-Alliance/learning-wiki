@@ -46,6 +46,9 @@ The article recommends that "leadership development initiatives should combine c
 - [Self-efficacy negatively moderates the association between educational appropriateness and both competence outcomes, with weaker positive associations among managers with higher self-efficacy](../claims/self-efficacy-moderates-educational-appropriateness-competence.md) [~W]
 - [Educational appropriateness and autonomy at work are positively associated with both competence knowledge and competence application; role clarity only with knowledge](../claims/educational-appropriateness-autonomy-associated-competence.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design structured, competency-based, stage-specific transition programmes for new nurse managers with mentoring by experienced managers](structured-stage-specific-nurse-manager-transition-programmes.md)

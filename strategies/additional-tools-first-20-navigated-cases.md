@@ -44,6 +44,9 @@ The authors recommend supplementing CT-based navigation during a trainee's earli
 - [Cup inclination accuracy improves significantly after 20 cases, while anteversion and 3D position differences do not change significantly](../claims/inclination-improves-after-20-cases-anteversion-does-not.md) [+M]
 - [No cup revisions, loosening, or dislocations occurred within six months under trainee-performed CT-navigated cup placement](../claims/no-revisions-or-dislocations-navigated-trainee-tha.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Provide real-time multimodal feedback during early training, then withdraw guidance for unassisted assessment to prevent over-reliance](guided-practice-then-unassisted-assessment.md)

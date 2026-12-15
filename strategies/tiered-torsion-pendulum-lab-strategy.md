@@ -41,6 +41,9 @@ The article proposes a progression of uses: "A compelling short sophomore-level 
 - demonstrating the power of Fourier analysis
 - developing student-designed experimental projects
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 - 
 

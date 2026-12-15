@@ -44,6 +44,9 @@ The article's own recommendation for practice: crisis management training for em
 - [The over-time-by-group interaction on crisis management score was statistically significant (P = 0.002)](../claims/earthquake-simulation-training-time-group-interaction.md) [+M]
 - [Crisis management scores increased significantly over time in the intervention group but not in the control group](../claims/earthquake-simulation-training-within-group-over-time-gain.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Theory Plus Simulation Maneuver Pattern

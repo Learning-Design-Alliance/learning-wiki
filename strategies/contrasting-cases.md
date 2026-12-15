@@ -84,6 +84,9 @@ The strategy is most distinctive when it runs *before* instruction. Schwartz and
 6. **Then tell.** Deliver the explanation, definition, or formalism, referring back to the specific cases learners just argued over ([Demonstration](../elements/demonstration.md)).
 7. **Test the discrimination on new cases.** Give unseen examples, including a near-miss, and ask learners to classify and justify ([Practice](../elements/practice.md), [Feedback](../elements/feedback.md)).
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Comparing Contrasting Cases](comparing-contrasting-cases.md) — the same move framed around the comparison activity rather than the design of the case set

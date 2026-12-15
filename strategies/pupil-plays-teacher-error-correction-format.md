@@ -45,6 +45,9 @@ Each test presents a naturalistic composition seeded with typical language error
 - [Tests B and C correlate 0.901 when given to the same pupils in grades III to VIII](../claims/wilson-tests-b-c-correlation-0901.md) [+W]
 - [Twelve-year-old pupils score a median of 23 on all three test forms](../claims/wilson-twelve-year-old-median-23-all-forms.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Erroneous Examples](erroneous_examples.md)

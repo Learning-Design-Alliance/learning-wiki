@@ -49,6 +49,9 @@ The authors propose that the Instructor Talk framework "holds promise in profess
 - [The two instructors differed nearly threefold in quantity of Instructor Talk per session yet used largely similar types of Instructor Talk](../claims/instructor-talk-quantity-differs-types-similar.md) [+W]
 - [The authors hypothesize specific Instructor Talk subcategories may mitigate student resistance and stereotype threat and build instructor immediacy](../claims/instructor-talk-subcategories-hypothesized-outcomes.md) [+W]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Orient (frame attention)
+
 ## Related Strategies
 - 
 

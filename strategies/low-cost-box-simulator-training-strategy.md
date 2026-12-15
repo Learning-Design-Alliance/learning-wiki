@@ -45,6 +45,9 @@ The article recommends implementing laparoscopic physical simulation as "a safe 
 - [ESTBS was rated superior to SLT on 7 of 10 questionnaire items, including triangulation, resistance and resilience, ergonomics, design, training, technology and teaching](../claims/estbs-superior-seven-of-ten-items.md) [+W]
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](../claims/laparoscopic-simulation-implementation-barriers.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use low-cost homemade box trainers to expand access to laparoscopic training in resource-limited settings](low-cost-homemade-box-trainers-resource-limited-settings.md)

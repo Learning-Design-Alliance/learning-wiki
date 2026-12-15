@@ -49,6 +49,9 @@ The article proposes a methodology in which students watch a video solution to a
 - [The most salient remembered feature of the solutions was that one equation was to be substituted into another, more prominent than how to derive the equations](../claims/substitution-most-salient-recalled-feature.md) [~W]
 - [On alternate transfer problems, students correctly translated new diagrams into equations in 5 of 6 cases, though most solutions were incomplete or contained minor errors](../claims/transfer-alternate-problems-five-of-six.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out Unassisted sample
+
 ## Related Strategies
 
 - [Design a small set of rotational-inertia problems solved by different techniques, with solutions handed out in advance to prompt classroom dialog](designed-inertia-problems-with-advance-solutions.md)

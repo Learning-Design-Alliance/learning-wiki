@@ -44,6 +44,9 @@ The article states that the observed decline in knowledge and skills at 3 months
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+M]
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](../claims/refresher-training-needed-for-muac-accuracy.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide regular, periodic refresher training on frailty rather than one-time orientation programs](regular-frailty-refresher-training-strategy.md)

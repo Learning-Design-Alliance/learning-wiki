@@ -75,6 +75,9 @@ Rubrics make evaluation criteria transparent, which supports learners' self-regu
 5. **Require a revision or application step** so feedback is acted on, not just received ([Feedback](../elements/feedback.md), [Revision](../elements/revision.md)).
 6. **Fade rubric dependence** over successive tasks, moving toward learner-generated criteria as evaluative judgment develops ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the rubric supplies the criteria; action-oriented phrasing supplies the "what to do next"

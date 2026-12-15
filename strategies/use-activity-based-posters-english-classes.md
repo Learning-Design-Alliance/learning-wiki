@@ -44,6 +44,9 @@ The article recommends that teachers adopt activity-based posters as a classroom
 - [Ninth-grade English students taught with activity-based posters scored significantly higher on the unit post-test than students taught with guidebook, course book and workbook](../claims/activity-based-posters-higher-posttest-achievement.md) [+W]
 - [Students taught with activity-based posters scored significantly higher on a retention test 21 days after the post-test than the control group](../claims/activity-based-posters-higher-retention-21-days.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Educational Posters](educational_posters.md)

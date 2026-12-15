@@ -44,6 +44,9 @@ Based on low baseline performance on traditions-and-customs tasks (34%), the art
 - [Socio-cultural and strategic component scores rose substantially at re-testing (87% value ranking, 58% traditions, 86% strategies, 82% social)](../claims/retest-sociocultural-strategic-gains.md) [+W]
 - [Experimental-group students far outperformed control students on choosing the correct synonym by value and linguistic environment (36% vs 3%)](../claims/synonym-task-experimental-36-control-3.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Experience (explore)
+
 ## Related Strategies
 
 - [Teachers enrich their own cultural awareness first, then explore native and foreign cultures through authentic settings](teacher-cultural-awareness-first-strategy.md)

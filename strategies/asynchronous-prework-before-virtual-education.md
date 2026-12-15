@@ -37,6 +37,9 @@ Before the videoconference-based session, all learners in both arms completed on
 ### Target Learning Goals
 - preparation for clinical lactation education sessions
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)

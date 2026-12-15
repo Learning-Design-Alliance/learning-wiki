@@ -44,6 +44,9 @@ The article recommends developing and validating instruments that enable in-dept
 - [The Spanish ARS shows satisfactory internal consistency, discriminant validity and temporal stability for its three factors](../claims/spanish-ars-reliability-temporal-stability.md) [+W]
 - [Pooled construct validity correlation between academic resilience measures and external criteria is moderate (r = .55) with substantial variability across outcome domains](../claims/pooled-validity-correlation-resilience.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - Spanish Ars 30 Academic Resilience Scale

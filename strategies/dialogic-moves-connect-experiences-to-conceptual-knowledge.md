@@ -44,6 +44,9 @@ This is the article's own implication for instructional work in life skills educ
 - [Inviting students to share everyday experiences contributed to a safe, inclusive classroom climate in which students willingly shared personal experiences in life skills conversations.](../claims/safe-inclusive-climate-supports-sharing-everyday-experiences.md) [~W]
 - [Teachers can guide students' conceptual understanding of life skills concepts by building on the everyday experiences students invoke in classroom conversations.](../claims/teachers-build-on-everyday-experiences-in-life-skills-conversations.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Design knowledge integration instruction around real-life connections, media and technology, Torrance-based measurement, and short repeated plans over more than four weeks](knowledge-integration-creative-thinking-design-strategy.md)

@@ -45,6 +45,9 @@ The article recommends scaffolding authentic data science activities through the
 - [High school students perceived interest-driven data exploration activities in a data science curriculum as personally authentic, though not uniformly](../claims/interest-driven-datasets-perceived-personally-authentic.md) [+W]
 - [Working with live, real-world datasets promoted students' perception of real-world authenticity and career transferability in a high school data science curriculum](../claims/live-real-world-datasets-real-world-authenticity.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use UMC rather than PRIMM to scaffold PSTs' learning with programmable simulations in science education](use-umc-to-scaffold-pst-programming-simulations.md)

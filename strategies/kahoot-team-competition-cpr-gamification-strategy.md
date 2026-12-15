@@ -42,6 +42,9 @@ In the study's gamification condition, designed by the researchers, after moulag
 - [In nursing students, self-rated CPR self-efficacy scores differed significantly from pre-test to post-test within the gamification and role-playing groups](../claims/cpr-self-efficacy-improves-gamification-role-playing.md) [+W]
 - [The teaching method used in CPR training affects post-training self-efficacy, which differed significantly among the gamification, role-playing and lecture groups](../claims/cpr-teaching-method-affects-self-efficacy-three-groups.md) [+W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 
 - [Role-playing CPR training: scenario with assigned resuscitation-team roles acted out in groups of four](role-playing-cpr-scenario-assigned-roles-strategy.md)

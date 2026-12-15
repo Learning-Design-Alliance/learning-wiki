@@ -42,6 +42,9 @@ Before reading, the teacher sets relevant questions that partly stimulate studen
 ### Affordances
 - Relevance Theory Ostensive Inferential
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+
 ## Related Strategies
 
 - [Purpose (Pre-Reading)](purpose-pre-reading.md)

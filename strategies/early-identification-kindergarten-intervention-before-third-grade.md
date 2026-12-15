@@ -41,6 +41,9 @@ The page's description of the "Behind at the starting line" brief frames early i
 - [In Virginia, Hispanic/Latino children labeled English Learners with low kindergarten literacy were 20 percent less likely to achieve grade-3 reading proficiency than similar peers](../claims/el-labeling-virginia-reading-proficiency-gap.md) [+W]
 - [Kindergarten entry scores predict grade 3 reading proficiency: Philadelphia kindergarteners with higher KEI scores in 2014/15 had higher grade 3 PSSA ELA scores](../claims/higher-kei-scores-predict-higher-grade3-ela-pssa.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Invest early: identify learning problems and intervene before third or sixth grade rather than waiting for promotional gates](early-identification-intervention-low-achievers.md)

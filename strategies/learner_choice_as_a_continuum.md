@@ -60,6 +60,9 @@ Choice supports motivation primarily by satisfying the basic psychological need 
 5. **Support self-directed phases.** As learners reach the far end of the continuum, shift to conferencing, milestone check-ins, and peer critique rather than directive feedback.
 6. **Reflect and recalibrate.** After each cycle, have learners evaluate whether their choices served their learning; use this to position them on the continuum for the next round.
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — a structured planning–working–reflecting cycle that operationalizes the middle of the continuum
 - [Project-Based Learning](project-based-learning-pbl.md) — a common vehicle for the learner-as-designer end of the continuum

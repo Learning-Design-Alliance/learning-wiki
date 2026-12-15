@@ -39,6 +39,9 @@ The article recommends a modeling approach for interim assessment data that resp
 ### Affordances
 - [Seasonal Growth Model Interim Achievement Data](../research-methods/compound-polynomial-growth-model.md)
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 - 
 

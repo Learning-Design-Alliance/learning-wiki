@@ -37,6 +37,9 @@ An implementable assessment routine on the platform: teachers upload chapter vid
 - memorization, comprehension, and analysis ability
 - independent learning of course chapters
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Implementation strategies for flipped clinical reasoning courses: manage pre-learning load, simplify quizzes, orient thoroughly, and use reflective journals for assessment](flipped-reasoning-implementation-strategies.md)

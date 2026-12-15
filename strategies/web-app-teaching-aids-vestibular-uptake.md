@@ -40,6 +40,9 @@ The article proposes "Modern teaching aids (internet-based or app-based)" as inv
 
 - [Not knowing how to perform the technique is the most important reason GPs give for not using repositioning manoeuvres and vestibular rehabilitation](../claims/not-knowing-technique-main-barrier-gp-vestibular.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Organise courses in which GPs and GP trainees learn and regularly practice repositioning manoeuvres and VR to build and maintain confidence](courses-learn-practice-vestibular-techniques.md)

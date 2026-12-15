@@ -39,6 +39,9 @@ Because information posted about apps is inconsistent and different sites promot
 ## Claims
 
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Evaluating Online Sources](evaluating_online_sources.md)

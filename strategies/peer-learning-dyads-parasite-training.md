@@ -45,6 +45,9 @@ The article recommends targeted, competency-based training to address identified
 - [Eastern-region practitioners significantly outperformed western-region practitioners in total score, specimen preparation, and microscopic examination](../claims/east-west-regional-competency-gap.md) [+W]
 - [Microscopic identification scores differ significantly among Plasmodium species, with P. vivax highest (51.85%) and P. ovale at 0.00%](../claims/plasmodium-species-microscopy-differences.md) [+W]
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out Form pairs
+
 ## Related Strategies
 - 
 

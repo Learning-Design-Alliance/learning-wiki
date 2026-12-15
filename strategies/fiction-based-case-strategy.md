@@ -46,6 +46,9 @@ The article recommends fiction as case material in several variants: a short sto
 - [Case-study teaching can include quantitative reasoning and is not limited to qualitative learning in quantitative science courses](../claims/case-study-supports-quantitative-reasoning.md) [+W]
 - [The article reports, citing Dinan and Frydrychowski (1995), that case studies combined with team learning yielded greater material coverage and higher national exam grades than traditional lecture in organic chemistry](../claims/case-study-team-learning-exam-grades-organic-chemistry.md) [+W]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Guided narrative analysis
+
 ## Related Strategies
 
 - [Teaching Social Awareness Through Current Events and Fictional Characters](teaching_social_awareness_through_current_events_and_fictional_characters.md)

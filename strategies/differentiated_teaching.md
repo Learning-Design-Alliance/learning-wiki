@@ -73,6 +73,9 @@ Differentiation works only when it is driven by evidence of what learners curren
 ## Impact
 - Differentiated teaching ensures that all students can achieve mastery by addressing their individual learning needs and starting points.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [adaptive-learning](../principles/adaptive-learning.md) — technology-mediated differentiation at scale

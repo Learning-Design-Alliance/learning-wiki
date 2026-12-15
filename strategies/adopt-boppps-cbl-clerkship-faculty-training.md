@@ -45,6 +45,9 @@ The article recommends that educators adopt the combined BOPPPS-CBL approach in 
 - [The BOPPPS-CBL effect on Section D and total Pt-test scores persists after adjusting for age, gender, and baseline academic scores](../claims/boppps-cbl-pt-test-regression-adjusted.md) [+W]
 - [BOPPPS-CBL students achieve significantly higher comprehensive case-analysis (Section D) scores than traditionally taught students](../claims/boppps-cbl-section-d-case-analysis-superior.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate BOPPPS, flipped classroom, and case-based learning into a single pedagogical model for residency training](integrate-boppps-fc-cbl-single-model-residency.md)

@@ -46,6 +46,9 @@ During the simulation scenario, teams may stop the simulation at will to confer 
 
 - [Testing a pediatric EVD simulation scenario with five nursing students needed no setup modifications, using three brief feedback pauses with repetition cycles of no more than five minutes](../claims/rcdp-scenario-testing-mastery-no-modifications.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Use clinical pause points during simulation debriefing to promote timely knowledge construction and clinical judgement](clinical-pause-simulation-debriefing.md)

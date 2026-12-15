@@ -48,6 +48,9 @@ The authors recommend establishing robotic techniques in students' education bec
 - [Inexperienced students can adequately perform simulated microsurgical steps with both microscope and robot without prior training](../claims/novices-complete-microsurgery-simulation-both-systems.md) [+W]
 - [Most novice students perceive the Symani robot as more precise and more relaxing and prefer it for clinical use despite longer times](../claims/students-prefer-symani-precision-ergonomics.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Use the hinotori™ system for structured skill acquisition in pediatric surgical training for novice robotic users](hinotori-structured-skill-acquisition-training-strategy.md)

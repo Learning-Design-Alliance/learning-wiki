@@ -57,6 +57,9 @@ Errors are cognitively valuable: being corrected after committing an error produ
 4. **Discuss errors publicly and safely.** Use [Class Discussion](../elements/class-discussion.md) or [Check-ins](../elements/check-in.md) to analyze a common error as a class, framing it as informative rather than shameful.
 5. **Weight improvement in evaluation.** In [Assess Performance](../elements/assess-performance.md), include growth from first attempt to revision as a graded component.
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - **Productive failure** — a formal instructional sequence built on this strategy: attempt first, fail, then learn from canonical instruction

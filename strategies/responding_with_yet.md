@@ -56,6 +56,9 @@ Adding the word "yet" to responses when learners express frustration or inabilit
 4. Reinforce the framing during [direct instruction](../elements/direct-instruction.md) by normalizing errors as expected stages ("This is the point where everyone gets confused — you just haven't consolidated it yet").
 5. Track progress visibly so learners can see the "yet" resolving into mastery over time.
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 - Process-focused praise — the feedback companion to "yet"; both redirect attention from the person to the process
 - Normalizing error — shares the goal of reframing mistakes as part of learning rather than evidence of inability

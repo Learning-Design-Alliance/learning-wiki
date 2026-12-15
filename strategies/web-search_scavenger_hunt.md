@@ -58,6 +58,9 @@ Scavenger hunts sit within the broader goal of information literacy: students le
 5. Award points for correct answers *and* credible sources; require teams to defend borderline sources during scoring.
 6. Debrief: compare queries and sources across teams, highlighting which search strategies and evaluation heuristics worked ([Practice](../elements/practice.md) with feedback).
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a companion framework for evaluating factual claims found online

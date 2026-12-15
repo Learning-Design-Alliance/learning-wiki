@@ -44,6 +44,9 @@ The article recommends incorporating concept-based virtual patients permanently 
 - [At baseline, students did not feel well prepared for clinical treatment, with a total mean competence score of 2.5 and 8.3% overall agreement](../claims/baseline-students-unprepared-clinical-course.md) [+W]
 - [Students' free-text expectations at baseline centered on wanting better preparation, especially for treatment planning and first patient contact](../claims/baseline-comments-wish-better-preparation.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Three-stage instructional sequence: theoretical instruction, virtual simulation training, then phantom-head practice](three-stage-vs-irrigation-instructional-framework.md)

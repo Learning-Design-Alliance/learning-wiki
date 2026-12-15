@@ -60,6 +60,9 @@ Video replay works because it converts fleeting performance into a stable, revie
 6. Deliver [Feedback](../elements/feedback.md) anchored to specific moments in the video, at the task and process level.
 7. Set one concrete adjustment and schedule the next recording to close the loop through [Application](../elements/application.md).
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Diagnose
+
 ## Related Strategies
 
 - Video-stimulated recall — a variant in which the replay prompts reconstruction of the performer's thinking rather than evaluation of technique

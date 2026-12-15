@@ -42,6 +42,9 @@ The article recommends attending to who demonstrates skills in instructional mat
 
 - [With identical training, Sierra Leonean associate clinician trainees outperformed UK surgical trainees on three of 12 performance parameters and four of five behaviour characteristics, and were not outperformed on any](../claims/sierra-leonean-associate-clinicians-outperform-uk-trainees-simulated-surgery.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

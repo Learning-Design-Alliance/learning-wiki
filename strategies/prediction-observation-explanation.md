@@ -55,6 +55,9 @@ POE works because committing to a prediction activates prior knowledge — inclu
 3. Have learners write an explanation reconciling prediction and observation, individually first, then optionally in [Class Discussion](../elements/class-discussion.md).
 4. Close with instructor consolidation that names the target concept and explicitly addresses the misconception the discrepancy was designed to expose.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - **Peer Instruction** — the clicker-based discussion variant of POE developed by Crouch and Mazur; adds peer debate between prediction and reveal

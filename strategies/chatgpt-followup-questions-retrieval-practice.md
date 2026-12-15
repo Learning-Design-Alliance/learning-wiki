@@ -46,6 +46,9 @@ The article's pedagogical principle of proactive knowledge checking instructs Ch
 - [Frequency of ChatGPT usage is positively correlated with improvement in ADAS response accuracy among ChatGPT-trained participants](../claims/chatgpt-familiarity-correlates-with-adas-accuracy.md) [+W]
 - [Research-question responses score higher Answer Relevancy (0.87) than follow-ups (0.72), while Faithfulness, Context Relevance and Response Groundedness are lower](../claims/rq-higher-relevancy-lower-grounding.md) [~W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Question Answering](question-answering.md)

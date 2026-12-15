@@ -42,6 +42,9 @@ The article recommends that students construct prompts around five elements: '(a
 - [The framework carries stated limitations: no empirical evidence yet and an equity risk from elaborate natural-language prompting](../claims/epistemic-prompting-limitations-equity.md) [~W]
 - [Epistemic prompting differs from prompt engineering in evaluative orientation: epistemic adequacy versus output quality](../claims/epistemic-prompting-vs-prompt-engineering-distinction.md) [+W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Trajectory-oriented assessment using prompt histories as process evidence](prompt-trajectory-assessment-rubric.md)

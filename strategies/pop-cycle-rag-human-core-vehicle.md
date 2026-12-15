@@ -46,6 +46,9 @@ The article defines effective GAI-supported data analysis as an iterative "POP c
 - [Single-turn prompts are insufficient for most realistic LLM-assisted data analysis tasks](../claims/single-turn-prompts-insufficient-llm-data-analysis.md) [+M]
 - [ChatGPT's Data Analysis plugin performed competently on well-specified computational tasks but yielded mediocre results overall, with failure modes clustered around judgment](../claims/chatgpt-data-analysis-plugin-competent-routine-mediocre-overall.md) [+M]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Assess reasoning, design, and judgment through design critiques, audit reports, POP documentation, and stakeholder communication exercises rather than correct final answers](assessment-formats-evaluate-reasoning-not-answers.md)

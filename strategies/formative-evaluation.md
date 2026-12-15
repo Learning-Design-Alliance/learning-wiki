@@ -58,6 +58,9 @@ Formative evaluation is among the highest-yield interventions in education; revi
 5. Adjust instruction — reteach, regroup, or modify upcoming tasks — and close the loop visibly so learners see that evidence changes what happens next.
 6. Periodically transfer the evaluative role to learners through [Self-Assessment](../elements/self-assessment.md) against exemplars.
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the delivery mechanism that makes formative evidence actionable

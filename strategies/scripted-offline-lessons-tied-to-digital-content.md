@@ -45,6 +45,9 @@ The article recommends that a blended learning approach pair the adaptive online
 - [More than 80% of at-risk ELs and non-ELs moved up at least one aimsweb tier during the second year of blended learning](../claims/year-two-at-risk-tier-movement.md) [+W]
 - [Tier status improved significantly over the second year, with Tier 3 percentages falling for both ELs and non-ELs](../claims/year-two-tier-status-significant-change.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

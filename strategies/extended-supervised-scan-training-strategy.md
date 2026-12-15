@@ -43,6 +43,9 @@ The authors recommend revising the training program because better accuracy was 
 - [Nonexpert practitioners who performed more than 200 scans showed better sensitivity and specificity than those with fewer scans](../claims/scan-volume-associated-with-better-diagnostic-accuracy.md) [+M]
 - [A 6-day blended training program enabled 15 of 18 nonexpert practitioners (doctors, nurses, and health workers without tertiary qualifications) to pass written and practical assessments in SPLASH echocardiography](../claims/six-day-training-nonexperts-pass-splash-assessments.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do (supervised real-world performance)
+
 ## Related Strategies
 - 
 

@@ -76,6 +76,9 @@ Goal setting conferences operationalize two well-supported findings: specific an
 5. Schedule brief follow-up [Check-Ins](../elements/check-in.md) to monitor progress and deliver [Feedback](../elements/feedback.md) tied to the goal criteria.
 6. At the next conference, review progress against the goal, celebrate or revise, and set the next goal — closing the cycle.
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - [Achievable Micro-Goals](achievable_micro-goals.md) — the goal-sizing principle that keeps conference goals proximal and attainable

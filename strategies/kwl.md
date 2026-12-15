@@ -53,6 +53,9 @@ KWL operationalizes [Activation](../principles/activation.md) by requiring learn
 2. **Want to know**: Learners convert gaps and curiosities into questions, which become the purpose for the upcoming text or lesson. Frame questions using an [Advance Organizer](../elements/advance-organizers.md) structure where helpful.
 3. **Learn**: After instruction, learners record what they learned, verify or correct K entries, and check each W question against the text. Follow with [Class Discussion](../elements/class-discussion.md) to resolve discrepancies.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the K phase is a structured instance of this broader strategy

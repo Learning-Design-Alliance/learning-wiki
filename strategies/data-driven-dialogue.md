@@ -56,6 +56,9 @@ The protocol works because it imposes cognitive discipline on a task — interpr
 3. **Infer.** Teams generate multiple hypotheses for observed patterns, deliberately seeking alternative explanations before settling on one.
 4. **Act.** Connect inferences to instructional changes, assign follow-ups, and schedule a check-in on the next data cycle.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action research](action-research.md) — data dialogue is the analysis step within a broader inquiry cycle

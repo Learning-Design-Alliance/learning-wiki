@@ -44,6 +44,9 @@ For future implementation, the authors recommend pairing the MVOLA with a formal
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](../claims/mvola-improves-ppe-learning-achievement.md) [+M]
 - [Mobile video online learning reduced nursing staff's PPE-related learning anxiety more than lecture-based teaching (d = 0.60)](../claims/mvola-reduces-ppe-learning-anxiety.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 - 
 

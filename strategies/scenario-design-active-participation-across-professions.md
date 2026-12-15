@@ -45,6 +45,9 @@ The review recommends that scenario development allow active participation acros
 - [Pharmacy students in one Korean simulation-based IPE study did not increase self-efficacy, attributed to scenarios limiting pharmacists' active problem-solving roles](../claims/pharmacy-students-self-efficacy-null-scenario-role-limits.md) [+W]
 - [Korean simulation-based IPE employed role-playing, standardized patients (including holographic), and high-fidelity simulators, with no single method dominant](../claims/korean-sim-ipe-methods-role-play-standardized-high-fidelity.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Use the observer role alongside active participation as a resource-efficient strategy to expand access to simulation-based education](observer-role-scaling-sbe-access-strategy.md)

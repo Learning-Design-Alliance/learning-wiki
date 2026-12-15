@@ -38,6 +38,9 @@ The article proposes educational practices that shift attention from how often s
 - maintaining active engagement with cognitively demanding creative tasks
 - self-regulated AI use
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Design activities that make students' AI-supported learning processes visible through reflection prompts and process documentation](process-documentation-ai-learning-visibility.md)

@@ -44,6 +44,9 @@ The authors recommend embedding the learning-oriented CAI into academic curricul
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](../claims/cai-pilot-high-usability-effectiveness-ratings.md) [+W]
 - [Simulated practice with the CAI helped master's students perform nutritional assessments more quickly](../claims/cai-simulation-improved-assessment-speed.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Integrate nutrition-related competencies horizontally and vertically and teach them in practical teaching formats from the start of studies through specialist training](horizontal-vertical-nutrition-competency-integration.md)

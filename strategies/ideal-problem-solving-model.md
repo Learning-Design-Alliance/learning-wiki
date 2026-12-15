@@ -61,6 +61,9 @@ Many other systems for teaching problem-solving exist for specific domains — g
 4. **Act** — Choose one strategy from those explored and apply it.
 5. **Look** — Evaluate whether the outcome is an acceptable solution; if not, cycle back to Identify with the new information gained.
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Task Analysis](task_analysis.md) — both decompose a complex task, though task analysis targets prerequisite-skill sequencing rather than in-the-moment problem-solving

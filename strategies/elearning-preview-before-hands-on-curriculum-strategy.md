@@ -43,6 +43,9 @@ The article recommends having novices preview the e-learning materials before th
 
 - [PGY-1 e-learning users scored higher on the FAST OSCE than non-users, and accessing e-learning before the curriculum was associated with better OSCE performance](../claims/elearning-before-curriculum-better-osce.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Supplement e-learning modules with in-person practice and formative OSCEs with feedback](elearning-plus-hands-on-bpm-strategy.md)

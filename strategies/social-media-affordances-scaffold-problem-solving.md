@@ -49,6 +49,9 @@ The article recommends deliberately leveraging social media affordances at each 
 - [Listening to podcasts improved EFL students' self-regulation more than listening to radio programs](../claims/podcasts-improved-efl-self-regulation.md) [+W]
 - [Educational social media use carries challenges: cognitive overload, misinformation, distraction, blurred privacy boundaries, and self-esteem effects](../claims/social-media-educational-challenges-overload-misinformation-privacy.md) [~W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 
 - [Professors integrating Facebook should leverage its social dimension while providing training and addressing privacy concerns.](leverage-social-dimension-facebook-training-privacy.md)

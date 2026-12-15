@@ -45,6 +45,9 @@ Based on the model's findings, the article recommends that PE teachers promote B
 - [Autonomy support has indirect negative effects and controlling style indirect positive effects on bullying perpetration and victimization](../claims/indirect-teaching-style-effects-bullying.md) [+W]
 - [Students' self-determined motivation in PE negatively predicts bullying perpetration and victimization](../claims/sdi-negative-predicts-bullying-pe.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Build autonomy-supportive learning contexts through perspective-taking, choice, self-initiation, and non-controlling language](autonomy-supportive-context-components.md)

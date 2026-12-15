@@ -42,6 +42,9 @@ The authors recommend accompanying offers to manage training resources efficient
 - [Medical students attend voluntary OSCE-relevant basic skills-lab sessions significantly more often than voluntary advanced sessions not tied to assessment](../claims/osce-relevant-basic-sessions-attended-more-than-advanced.md) [+W]
 - [The beginning-of-term attendance peak is attributed by the authors to self-directed learning processes rather than the assessment effect](../claims/term-start-peak-self-directed-learning.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Offer a peer-led practice day before the OSCE to support skills training and simulated station practice.](peer-led-practice-day-osce-preparation.md)

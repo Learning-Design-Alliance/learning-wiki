@@ -72,6 +72,9 @@ Formative assessment works because it converts assessment from a measurement eve
 - Conceptual understanding: surfacing misconceptions while they are still revisable
 - Self-regulation: building learners' capacity to judge their own work against criteria ([Self-Regulated
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use oral exams with instructor hints to assess conceptual understanding, problem-solving and scientific communication while eliciting rich semiotic coordination](oral-exams-eliciting-semiotic-coordination.md)

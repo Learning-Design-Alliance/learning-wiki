@@ -48,6 +48,9 @@ The intervention operationalised cooperative learning through six concrete struc
 - [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](../claims/cooperative-learning-increases-self-approach-goals.md) [+W]
 - [Task-approach goals showed only a marginally significant positive tendency (p = 0.060) after the cooperative learning intervention](../claims/task-approach-goals-marginal-tendency.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Cooperative Learning](cooperative-learning.md)

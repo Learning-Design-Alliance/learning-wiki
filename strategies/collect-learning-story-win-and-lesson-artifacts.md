@@ -38,6 +38,9 @@ The collect step names three artifact types. Students collect "specific and sequ
 - Documenting growth over time
 - Learning from mistakes and feedback
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 
 - [Identify 2-3 intentional pause points for collecting and reflecting on artifacts](identify-two-three-portfolio-pause-points.md)

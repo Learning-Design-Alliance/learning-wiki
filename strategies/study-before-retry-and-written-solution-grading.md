@@ -45,6 +45,9 @@ The article's discussion proposes concrete design moves for multi-attempt asynch
 - [GPT-4 rubric grades of written physics solutions correlate positively with manual grading, with R² ≈ 0.83 for total scores](../claims/gpt4-total-score-correlation-manual-grading.md) [+W]
 - [Learning from failed quiz attempts appears highly specific to problem format and generally lacks transfer to a new problem context](../claims/failed-attempt-learning-lacks-transfer.md) [~W]
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out Unit check
+
 ## Related Strategies
 
 - [Replace standard numerical free-response homework with truly open-ended or carefully crafted multipart questions to discourage trial-and-error](open-ended-multipart-homework-questions-strategy.md)

@@ -44,6 +44,9 @@ The article recommends early identification of math risk through assessment of s
 - [Visuo-motor integration and Arabic-numeral knowledge also longitudinally predict kindergarten arithmetic](../claims/visuo-motor-integration-and-arabic-numerals-predict-arithmetic.md) [+W]
 - [Symbolic numerical magnitude comparison has a more unique association than number line estimation with children's speed on indirect-addition subtraction items](../claims/magnitude-comparison-more-unique-than-number-line.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use the SYMP Test as a quick screening measure to identify children at risk for mathematical difficulties or dyscalculia](symp-screening-at-risk-children-strategy.md)

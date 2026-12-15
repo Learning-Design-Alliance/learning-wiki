@@ -52,6 +52,9 @@ The authors argue that limited clinical opportunities to perform procedures just
 - [VR-supplemented and purely conventional training produce no significant difference on the Standard Lumbar Puncture Rating Score or total procedure time](../claims/vr-lp-training-rating-score-and-time-null.md) [~W]
 - [AR and haptic feedback simulation training did not significantly improve lumbar puncture success rates compared to traditional bedside teaching](../claims/ar-simulation-no-lp-success-rate-improvement.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate mannequin-based simulation into supervised lumbar puncture training during hospital rotations](mannequin-simulation-lp-training-strategy.md)

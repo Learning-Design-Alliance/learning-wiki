@@ -46,6 +46,9 @@ Based on the finding that the intervention produced dissonance for only about 30
 - [Students who completed the instructional intervention showed larger pretest-to-posttest gains in budget knowledge than lecture-only controls](../claims/intervention-larger-budget-knowledge-gains.md) [+W]
 - [Reliance on the pattern-matching misconception dropped more in the experimental group than in the control group but persisted for the majority of students](../claims/pattern-matching-misconception-persists.md) [+W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Just In Time Teaching](just-in-time-teaching.md)

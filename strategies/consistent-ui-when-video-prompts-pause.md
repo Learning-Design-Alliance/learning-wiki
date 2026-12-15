@@ -41,6 +41,9 @@ The discussion identifies a design contributor to extraneous load: prompts chang
 - [Self-explanation prompts increase intrinsic and extraneous cognitive load but not germane load in instructional video learning](../claims/self-explanation-prompts-increase-intrinsic-extraneous-load.md) [+M]
 - [Self-explanation prompts in an instructional video do not improve retention or comprehension when learning time is controlled](../claims/self-explanation-prompts-no-learning-benefit-controlled-time.md) [~M]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Predictability: Environment & Structure](predictability-environment-structure.md)

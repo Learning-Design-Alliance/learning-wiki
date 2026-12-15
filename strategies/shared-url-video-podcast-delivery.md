@@ -42,6 +42,9 @@ The study used a delivery approach in which video files were uploaded to a websi
 - [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](../claims/video-podcast-knowledge-understanding-not-application.md) [+W]
 - [Websites improve practical skills performance in physiotherapy education](../claims/websites-improve-practical-skills-physiotherapy.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Podcast Based Learning](podcast-based-learning.md)

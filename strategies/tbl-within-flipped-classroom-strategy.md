@@ -47,6 +47,9 @@ The article recommends applying TBL within the FC because flipped-classroom lear
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](../claims/fc-tbl-improved-problem-solving.md) [+W]
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](../claims/active-learning-meta-analyses-improvement.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Refine team-building guidelines and pre-class materials when implementing FC-TBL](refine-team-building-and-pre-class-materials-strategy.md)

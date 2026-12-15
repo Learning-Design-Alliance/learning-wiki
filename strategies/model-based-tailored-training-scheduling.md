@@ -48,6 +48,9 @@ The article recommends computational modeling as a bridge between laboratory spa
 - [Spacing practice enhanced retention: accuracy was higher for items initially studied at a long ITI than at a short ITI on the intermediate retention tests of Experiment 1](../claims/spacing-enhanced-retention-long-iti-advantage.md) [+W]
 - [Spacing practice slowed acquisition: accuracy was higher for items presented at a short ITI than at a long ITI during the acquisition phase of Experiment 1](../claims/spacing-slowed-acquisition-short-iti-advantage.md) [~W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Deploy knowledge-tracing models that expose per-concept mastery levels so platforms can tailor practice and students can target their own gaps](concept-level-mastery-visibility-for-practice-personalization.md)

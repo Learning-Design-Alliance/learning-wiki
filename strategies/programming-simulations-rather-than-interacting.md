@@ -40,6 +40,9 @@ The article advocates that students engage in the actual creation of the simulat
 
 - [The training program was designed in collaboration with medical school faculty and emphasizes experiential, practice-based learning over didactic presentations](../claims/experiential-practice-based-communication-training-medical-physicists.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create
+
 ## Related Strategies
 
 - [Teaching the Principle of Least Action through three interactive simulations of light behavior](teaching-action-principle-three-optics-simulations.md)

@@ -45,6 +45,9 @@ The review recommends that competence assessment be multimodal, combining format
 - [Logbooks alone do not deliver sufficient reliability or validity for accreditation purposes and do not correlate with educational outcomes](../claims/logbooks-alone-insufficient-for-accreditation.md) [+W]
 - [Minimum numbers of procedures, taken in isolation, are unreliable as a marker of ultrasound competence due to wide variation in learning curves](../claims/minimum-procedure-counts-unreliable-competence-marker.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 - 
 

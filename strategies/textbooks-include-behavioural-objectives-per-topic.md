@@ -41,6 +41,9 @@ A specific implementable recommendation from the article's recommendations secti
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](../claims/behavioural-objectives-prior-presentation-improve-mathematics-performance.md) [+W]
 - [Performance differed significantly across low, medium and high scoring students taught with behavioural objectives, with low scorers benefiting most](../claims/behavioural-objectives-scoring-level-differences-set-theory.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Objectives
+
 ## Related Strategies
 
 - [Authors of Literature-in-English texts should state the instructional objectives of each chapter or topic](textbook-authors-state-instructional-objectives.md)

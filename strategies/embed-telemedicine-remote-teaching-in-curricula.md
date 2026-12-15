@@ -47,6 +47,9 @@ In their future implications the authors recommend that remote clinical teaching
 - [Online long case examination grade distributions were similar across student groups despite differing levels of prior clinical experience](../claims/similar-grades-despite-differing-clinical-experience.md) [+W]
 - [Students reported considerable satisfaction with the online program, with over 85% agreeing it was interactive and educational](../claims/student-satisfaction-online-case-program.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Deliver communication-skill training online where needed, integrate communication skills longitudinally across clinical subjects, and prepare medical students for telemedicine consultations](online-communication-training-longitudinal-telemedicine-strategy.md)

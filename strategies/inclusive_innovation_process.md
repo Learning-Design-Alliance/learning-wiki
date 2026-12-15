@@ -57,6 +57,9 @@ The framework applies participatory design principles to educational change: sol
 4. **Implement and Iterate** — pilot the solution, collect feedback, and refine; feedback should target the process and design decisions, not just outcomes [Feedback most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+M]
 5. **Sustain and Scale** — institutionalize what works, document the process, and hand ownership to community stewards
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Youth-led participatory action research (YPAR) — the closest research tradition; the Inclusive Innovation Process operationalizes its principles for district settings

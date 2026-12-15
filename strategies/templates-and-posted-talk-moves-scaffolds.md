@@ -35,6 +35,9 @@ The primer recommends giving students time to think and write responses before d
 ### Target Learning Goals
 - more meaningful discussion and deeper reasoning
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Think alone
+
 ## Related Strategies
 
 - [Complete Scripts of Academic Routines](complete_scripts_of_academic_routines.md)

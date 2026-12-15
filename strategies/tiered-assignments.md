@@ -78,6 +78,9 @@ Tiering operationalizes instruction within each learner's zone of proximal devel
 4. Assign tiers flexibly and discreetly, or offer tier choice; revisit placement after each formative check [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S].
 5. Bring tiers back together for shared discussion or synthesis so all students encounter the full range of thinking.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Vary process
+
 ## Related Strategies
 
 - [Choice Boards](../elements/choice-boards.md) — a student-agency variant where learners select their own tier

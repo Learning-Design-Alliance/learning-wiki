@@ -49,6 +49,9 @@ The article recommends instructors use BEDCI-like inventories at pre- and postte
 - [Question-level shifts: eight of 14 BEDCI questions improved significantly at posttest, while Random Sampling question 8 shifted significantly away from expert-like responses](../claims/bedci-question-level-shifts.md) [+W]
 - [BEDCI pretest responses from similar first-year student populations correlate highly, indicating reliability (r = 0.84)](../claims/bedci-reliability-r084.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Pretest
+
 ## Related Strategies
 
 - [Triangulate curriculum impact with multiple instruments plus longitudinal tracking](assessment-triangulation-longitudinal-tracking-strategy.md)

@@ -46,6 +46,9 @@ The article proposes a three-part national response to the skill gap: an advance
 - [For pediatric ETI on a child manikin, all outcomes are significantly better for anesthetists than pediatricians](../claims/pediatric-eti-outcomes-favor-anesthetists.md) [+W]
 - [Self-perceived ETI competence is miscalibrated in both specialties: pediatricians overestimate and anesthetists underestimate their neonatal ETI ability](../claims/self-perceived-competence-miscalibration-eti.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide specific airway management training for non-anaesthesiologist HEMS personnel, supported by simulation access and HEMS-tailored national guidelines](specific-airway-training-non-anaesthesiologist-hems-personnel-strategy.md)

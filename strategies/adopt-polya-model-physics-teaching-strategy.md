@@ -42,6 +42,9 @@ Based on the finding that the Polya model produced better PTCE performance "irre
 ## Claims
 
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Shift physics teaching from lecture methods to activity-based problem-solving models](shift-from-lecture-to-activity-based-physics-teaching.md)

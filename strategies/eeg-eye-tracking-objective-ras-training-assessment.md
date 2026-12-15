@@ -47,6 +47,9 @@ The article proposes that its EEG and eye-tracking regression models, once valid
 - [No significant correlation between hours of RAS practice and simulator task performance](../claims/no-correlation-practice-hours-performance.md) [+W]
 - [No significant correlation between simulator performance and self-reported mental workload (SURG-TLX)](../claims/no-correlation-performance-mental-workload-surg-tlx.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Use EEG-based real-time monitoring to inform personalized educational interventions](eeg-based-real-time-personalized-interventions.md)

@@ -46,6 +46,9 @@ The article proposes integrating the 3D-printed simulator into virtual and mixed
 - [The simulator receives particularly high ratings for visual realism (mean 4.14) and educational interest (mean 4.48)](../claims/high-visual-realism-and-educational-interest-ratings.md) [+W]
 - [Tactile feedback is the simulator's primary area for improvement, with gingival detachment realism rated lowest (mean 3.17)](../claims/tactile-feedback-primary-limitation-lowest-rated.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)

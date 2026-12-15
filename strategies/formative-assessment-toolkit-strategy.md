@@ -40,6 +40,9 @@ The article recommends that in the evaluation phase, student learning should be 
 
 - [Formative assessment and continuous feedback are prioritized over traditional offline final examinations in the evaluation phase](../claims/formative-assessment-over-final-exams-bmooc.md) [+W]
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Feedback
+
 ## Related Strategies
 
 - [Writing Process Portfolios](writing-process-portfolios.md)

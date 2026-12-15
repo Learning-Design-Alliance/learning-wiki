@@ -57,6 +57,9 @@ The authors advocate structured training programs such as the University of Pitt
 - [Comparing the first 15 RPDs per center with subsequent procedures, operative time decreased while bile leakage grade B/C increased and most other outcomes did not significantly differ](../claims/learnbot-first15-versus-later-outcomes.md) [+W]
 - [Previous laparoscopic experience accelerates the RDP learning curve](../claims/prior-laparoscopic-experience-accelerates-rdp-learning.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured return-to-work simulation bootcamp for surgeons returning after time out of training](return-to-work-surgical-bootcamp-strategy.md)

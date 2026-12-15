@@ -38,6 +38,9 @@ In the context of COVID-19 restrictions on surgical training, the article recomm
 - maintenance of surgical skills training during restricted access to operating rooms
 - remote feedback on operative technique
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Record home simulation practice on the smartphone and review it with a trainer for feedback](record-home-practice-trainer-feedback-strategy.md)

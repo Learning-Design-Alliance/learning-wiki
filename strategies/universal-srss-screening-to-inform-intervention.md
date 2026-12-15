@@ -36,6 +36,9 @@ The district implemented a universal screening process using the Student Risk Sc
 ### Target Learning Goals
 - identifying students' mental health needs to inform intervention
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

@@ -44,6 +44,9 @@ The authors recommend including inanimate simulation training in fellowship curr
 - [All six OSATS global rating scale variables scored significantly higher in the final drill than the first drill](../claims/osats-six-variables-improve-first-to-final-drill.md) [+W]
 - [Procedure completion time showed no significant change across the five repeated PJ drills](../claims/pj-drill-procedure-time-no-improvement.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Integrate multiple simulation modalities into a blended simulation-based surgical curriculum rather than using simulation as an adjunct](blended-simulation-curriculum-integration-strategy.md)

@@ -60,6 +60,9 @@ Structured discussion improves comprehension and literacy outcomes when it goes 
 6. Consolidate through [Whole-Class Sharing](../elements/class-discussion.md), where groups report and the teacher highlights strong textual reasoning.
 7. Follow with writing that extends the discussion, so oral language feeds into written composition.
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Peer discussion
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — discussions anchored in a rich case rather than a text

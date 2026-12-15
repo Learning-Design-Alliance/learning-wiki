@@ -40,6 +40,9 @@ The authors recommend future extensions to the literacy unit. "A Þeld-based com
 
 - [The study could not determine whether knowledge gains transferred to participants' classroom teaching](../claims/no-follow-through-classroom-transfer-unknown.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners
+
 ## Related Strategies
 
 - [Co-teach the literacy unit by combining mild and intense interventions methods courses for six weeks](co-teach-combined-methods-courses-literacy.md)

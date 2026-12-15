@@ -47,6 +47,9 @@ A **prompt** is a hint or supplementary instructional stimulus that helps a lear
 4. If the gestural prompt is insufficient, escalate to a physical prompt (hand-over-hand guidance).
 5. As the learner succeeds at a given level, drop back to a less intrusive prompt level on subsequent attempts, working toward no prompt at all.
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out Guide practice and check
+
 ## Related Strategies
 - [Behavioral Feedback for Correct and Incorrect Responses](behavioral-feedback-for-responses.md) — prompts precede the learner's response; feedback follows it
 

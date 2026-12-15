@@ -36,6 +36,9 @@ A classroom activity (Box 1) in which students play carbon dioxide molecules mov
 ### Target Learning Goals
 - Understanding steady state versus non-steady state and anthropogenic disruption of the carbon cycle
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use embodied role-play and picture-based story writing with humour devices to teach difficult grammar distinctions](humour-roleplay-and-picture-story-grammar-activities.md)

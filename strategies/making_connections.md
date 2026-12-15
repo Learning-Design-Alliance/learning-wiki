@@ -59,6 +59,9 @@ Connection-making works because new information is encoded more durably and retr
 5. Discuss and evaluate connections as a group, correcting misconceptions and highlighting the most structurally informative links
 6. Revisit and refine connections as understanding deepens, replacing idiosyncratic links with disciplinary ones
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the prerequisite step; connections can only be made to knowledge that is accessible

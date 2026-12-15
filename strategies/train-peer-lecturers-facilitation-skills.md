@@ -43,6 +43,9 @@ From the study's findings the authors draw two implementable recommendations for
 - [A five-hour MCH lecture session with participatory activities significantly increases Filipino community males' MCH knowledge immediately and maintains it at three months](../claims/mch-session-increases-male-knowledge-maintained-three-months.md) [+W]
 - [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](../claims/peer-males-teach-others-knowledge-but-not-attitude.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 - 
 

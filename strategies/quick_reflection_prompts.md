@@ -58,6 +58,9 @@ Brief written reflection converts passive reception into generative processing, 
 4. Collect responses; scan for patterns rather than grading individual entries.
 5. Open the next session by addressing the most common confusion — this closes the loop and sustains learner investment.
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Post-assessment
+
 ## Related Strategies
 
 - [Exit Tickets](exit-ticket.md) — the most common written implementation of this strategy

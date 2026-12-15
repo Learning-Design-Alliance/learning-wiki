@@ -39,6 +39,9 @@ During group inquiry the tutor shifts from lecturer to guide and catalyst, patro
 ### Affordances
 - [Pbl Cbl Dual Track Lymphoma Model](../designs/pbl-cbl-dual-track-lymphoma-model.md)
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Maintain a difficulty-classified dynamic case bank and rotate group roles to counter implementation challenges](case-bank-role-rotation-strategies.md)

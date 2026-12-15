@@ -42,6 +42,9 @@ The article identifies programming as the main technical obstacle to computer mo
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](../claims/ready-made-models-reproductive-limitation.md) [+W]
 - [Microworld-type pedagogical software can give significant pedagogical effect despite minimal teaching-management functions](../claims/activity-oriented-software-develops-intellect.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use
+
 ## Related Strategies
 
 - [Mandatory offline pass/fail coding exam as an artificial obstacle forcing independent programming](offline-coding-exam-obstacle-strategy.md)

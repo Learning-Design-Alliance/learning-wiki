@@ -58,6 +58,9 @@ Scenario-based learning works because it situates knowledge in the context of us
 5. Sequence multiple varied scenarios so learners compare cases and abstract the underlying rule [Comparing contrasting cases improves learning.](../claims/comparing-contrasting-cases-improves-learning.md) [+M].
 6. Debrief: have learners articulate the principles before the system states them ([Self-Explanation](../elements/self-explanation.md)).
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — scenario analysis without branching; scenarios are the interactive extension of cases

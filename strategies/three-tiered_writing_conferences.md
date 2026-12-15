@@ -58,6 +58,9 @@ The tiered structure disciplines feedback to one focus per layer, protecting wor
 4. **Tier 3: Teacherly response** — deliver one piece of direct instruction or a named strategy (e.g., varying sentence length), with a quick [Modeling](../elements/modeling.md) demonstration on the student's own text if needed.
 5. **Close with the student** — ask the student to say what they heard and what they will do next; record the focus in the log. This is [Coaching](../elements/coaching.md) toward independent revision.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [5-minute_writing_conferences](5-minute_writing_conferences.md) — the time-boxing discipline that makes the three-tier structure sustainable across a whole class

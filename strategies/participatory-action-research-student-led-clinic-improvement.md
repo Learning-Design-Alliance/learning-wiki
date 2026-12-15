@@ -52,6 +52,9 @@ The strategy has students identify clinic challenges with structured prioritizat
 - [Student-developed action strategies were largely implemented in the clinic, including a procedures table, adjusted clinic hours, electronic-only forms, protective window film, equipment maintenance, and a companions-waiting-room rule.](../claims/student-action-strategies-implemented-clinic.md) [+W]
 - [Managerial commitment and clinical educator support are crucial for establishing a workplace learning culture enabling SDL.](../claims/managers-educators-learning-culture-sdl.md) [~W]
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

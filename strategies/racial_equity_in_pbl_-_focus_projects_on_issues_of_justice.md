@@ -59,6 +59,9 @@ Anchoring projects in justice issues raises the authenticity and personal stakes
 5. **Develop and test solutions.** Students draft proposals, campaigns, or prototypes, gathering feedback from community partners and revising iteratively.
 6. **Act and reflect.** Deliver the work to an authentic audience, then debrief both the academic learning and the emotional experience of confronting injustice.
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Community-embedded and service-oriented project designs — share the commitment to consequential work beyond the classroom

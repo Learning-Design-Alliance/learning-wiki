@@ -36,6 +36,9 @@ The paper recommends that leaders using MAP Growth in screening, evaluation, or 
 ### Target Learning Goals
 - Accurate identification of students for intervention; fair teacher evaluation; valid school authorization and accreditation decisions
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use multiple evidence sources alongside benchmark scores when identifying students for intensive intervention](combine-screening-benchmarks-with-other-risk-factors.md)

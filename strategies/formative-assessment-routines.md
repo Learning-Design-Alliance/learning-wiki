@@ -58,6 +58,9 @@ Formative assessment is among the highest-yield instructional practices availabl
 5. Act on the evidence in the same or next lesson — reteach, regroup, or advance — and make the action visible to learners.
 6. Keep checks ungraded; reserve evaluation for separate [summative assessment](../elements/assessment.md) points.
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [3-2-1 reflection](3-2-1_reflection.md) — a ready-made exit routine structure for surfacing understanding and lingering questions

@@ -58,6 +58,9 @@ Reading Workshop operationalizes the finding that reading volume is a primary dr
 4. Pull small groups of students who share a need for targeted strategy lessons; use [Class Discussion](../elements/class-discussion.md) or partner talk to process texts.
 5. Close with a 5-minute share in which 1–2 students articulate how they applied the day's strategy, making thinking public.
 
+## Related Patterns
+- [Workshop Model](../patterns/workshop-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [5-minute writing conferences](../strategies/5-minute_writing_conferences.md) — the writing-workshop analogue; the two structures share the mini-lesson/work/conference architecture

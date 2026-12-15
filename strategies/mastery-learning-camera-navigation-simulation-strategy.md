@@ -41,6 +41,9 @@ The authors recommend a mastery learning approach in which, per the article, "al
 - [A contrasting groups' method sets a 70% pass/fail score with one false positive and no false negatives](../claims/contrasting-groups-pass-fail-70-camera-navigation.md) [+W]
 - [The VR camera navigation test shows high internal consistency (Cronbach's α = 0.88) and test–retest reliability (r = 0.84)](../claims/camera-navigation-test-high-reliability.md) [+W]
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate mastery learning principles into fixed-sequence simulation courses so trainees master earlier modules before progressing](integrate-mastery-learning-into-sim-course.md)

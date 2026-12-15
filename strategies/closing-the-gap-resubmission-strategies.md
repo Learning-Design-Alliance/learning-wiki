@@ -47,6 +47,9 @@ The article argues external feedback should help students recognise and take nex
 - [Tutors and students hold significantly different conceptions of essay goals and criteria, and mismatch correlates with poor performance (attributed)](../claims/tutor-student-goal-criteria-mismatch.md) [+W]
 - [Feedback that answers three questions (Where am I going? How am I doing? Where to next?) improves learning](../claims/feedback-answers-three-questions-improves-learning.md) [+W]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use classroom communication systems and structured peer dialogue to make feedback dialogic in large classes](clicker-feedback-dialogue-large-classes.md)

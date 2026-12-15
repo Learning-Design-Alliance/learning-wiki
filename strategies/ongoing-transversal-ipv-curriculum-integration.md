@@ -43,6 +43,9 @@ The authors recommend that IPV communication training should not remain a one-of
 - [Paired sample t-tests show a significant and positive pre-to-post change in general IPV self-efficacy and in the knowledge, skills and attitudes subscales after simulation-based IPV training](../claims/ipv-se-significant-increase-after-simulation-training.md) [+W]
 - [Students reported learning to address IPV with survivors in an empathic, non-judgmental manner](../claims/students-learned-empathic-nonjudgmental-ipv-approach.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Design RaT programs as longitudinal, integrated curricula with structured instruction, direct practice, formative feedback, and ongoing coaching](longitudinal-integrated-rat-program-design.md)

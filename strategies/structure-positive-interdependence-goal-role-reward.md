@@ -47,6 +47,9 @@ The article recommends cultivating positive interdependence deliberately rather 
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](../claims/cooperative-learning-improves-course-exam-achievement-college.md) [+W]
 - [Cooperative learning does not significantly improve overall English competency test scores compared with lecture teaching](../claims/cooperative-learning-no-competency-gain.md) [-W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Cooperative Learning](cooperative-learning.md)

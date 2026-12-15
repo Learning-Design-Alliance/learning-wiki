@@ -42,6 +42,9 @@ The article's definition assigns learners an active research role: the approach 
 
 - [PBL empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to a defined problem](../claims/pbl-empowers-research-theory-practice-integration.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 - 
 

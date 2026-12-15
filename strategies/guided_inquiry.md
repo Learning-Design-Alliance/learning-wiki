@@ -61,6 +61,11 @@ Guided inquiry outperforms unguided discovery because learners lack the prior kn
 6. **Synthesize and consolidate.** Lead a whole-group comparison of approaches and deliver direct instruction that names the target concepts, correcting residual misconceptions.
 7. **Fade over successive cycles.** Reduce scaffolds as learners show competence [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Investigate
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out Explore
+
 ## Related Strategies
 
 - [Productive Failure](productive-failure.md) — a guided-inquiry variant where exploration deliberately precedes instruction

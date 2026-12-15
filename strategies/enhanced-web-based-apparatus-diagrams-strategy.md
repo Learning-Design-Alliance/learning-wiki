@@ -38,6 +38,9 @@ To assist students with minimal direct instructor involvement, the authors devel
 - familiarity with modular radio-frequency components such as mixers and splitters
 - independent apparatus identification during lab work
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Use apparatus construction itself as a classroom exercise for discussing practical experimental considerations](build-apparatus-as-classroom-exercise-strategy.md)

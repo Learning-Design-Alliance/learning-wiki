@@ -41,6 +41,9 @@ The strategy is to evaluate course effectiveness by analysing "the users' inputt
 
 - [Students found motivational interviewing challenging but identified the MITI tool as useful for promoting self-reflection and isolating MI skills](../claims/students-find-mi-challenging-miti-useful-reflection.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Reuse abstract MI 'recipes' across scenarios so new virtual client cases require only modification of lower-level rules](ontology-recipe-scenario-reuse.md)

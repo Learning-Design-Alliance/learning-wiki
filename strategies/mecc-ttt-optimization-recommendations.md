@@ -49,6 +49,9 @@ The article recommends action at programme, individual and organizational levels
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](../claims/quantity-monitoring-overlooks-cascade-quality.md) [+W]
 - [The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered](../claims/ttt-local-knowledge-increases-training-quality.md) [+W]
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Cascading training model from tertiary specialists to primary care physicians and community health workers for MASLD screening](cascading-masld-training-model.md)

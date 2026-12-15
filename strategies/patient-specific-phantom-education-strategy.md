@@ -45,6 +45,9 @@ The authors recommend deploying the reusable patient-specific phantom across sev
 - [Patient-specific 3D-printed cloaca model rated high-quality and feasible for preoperative cysto-vaginoscopy training, with 85.4% recommending its use](../claims/3d-printed-cloaca-model-feasible-preoperative-training.md) [+W]
 - [3D-printed pediatric chest model with embedded force sensors distinguished skill levels where a conventional box trainer did not](../claims/takazawa-chest-model-skill-differentiation.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate 3D-printed biomimetic phantoms into VR/MR environments to create a 'see–feel–do' training continuum](integrate-3d-printed-phantoms-vr-mr-continuum.md)

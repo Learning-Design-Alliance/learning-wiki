@@ -57,6 +57,9 @@ Jigsaw operationalizes positive interdependence and individual accountability â€
 4. Return experts to home groups; each member teaches their segment while peers question and take notes ([Articulation](../elements/articulation.md), [Class Discussion](../elements/class-discussion.md)).
 5. Require an individual synthesis task that spans all segments, ensuring accountability for learning beyond one's own segment ([Assessment](../elements/assessment.md)).
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Form research groups (Assign expertise)
+
 ## Related Strategies
 
 - [Peer Tutoring](peer-tutoring.md) â€” jigsaw institutionalizes reciprocal tutoring rather than fixed tutor/tutee roles

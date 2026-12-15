@@ -59,6 +59,9 @@ Reading narrative fiction requires tracking characters' goals, beliefs, and emot
 5. Facilitate [Class Discussion](../elements/class-discussion.md) comparing interpretations, then connect to students' own experience: "When have you felt like this character?"
 6. Extend with role-play or rewriting from another character's perspective ([Acting-Role-Play](acting-role-play.md)).
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Structured rehearsal
+
 ## Related Strategies
 
 - [Acting-Role-Play](acting-role-play.md) — enacting the scene converts inferred emotion into embodied practice

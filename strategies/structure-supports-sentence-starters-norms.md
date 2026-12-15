@@ -36,6 +36,9 @@ The primer advises that teachers "must provide structure and support to promote 
 ### Target Learning Goals
 - Navigating social, cognitive, and emotional challenges of collaboration
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Light structuring
+
 ## Related Strategies
 
 - [Minimal Teacher Moves Prompting Questions](minimal-teacher-moves-prompting-questions.md)

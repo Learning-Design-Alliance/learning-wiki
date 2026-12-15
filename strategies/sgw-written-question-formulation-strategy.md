@@ -42,6 +42,9 @@ At the start of a small-group work session the tutor invites each student to thi
 - [Misconceptions can be uncovered in students’ written questions, with 11% of rated questions classified as containing a misconception](../claims/written-questions-uncover-misconceptions-11-percent.md) [+W]
 - [Students holding misconceptions score lower on the topic’s formal examination, and the underperformance is topic-specific](../claims/misconceptions-negatively-associated-exam-score-topic-specific.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Rotate students’ written questions among peers so they assess and discuss them to feed the dialogue](peer-rotation-written-questions-dialogue.md)

@@ -45,6 +45,9 @@ The article administered two voluntary online quizzes of cadaveric images with t
 - [Engagement with online quizzes is associated with higher practical exam scores](../claims/quiz-engagement-linked-to-practical-exam.md) [+M]
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](../claims/student-satisfaction-anatomical-image-repository.md) [+M]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Influence student study habits by assigning tasks sequentially arranged in time before exams](assign-tasks-sequentially-arranged-in-time.md)

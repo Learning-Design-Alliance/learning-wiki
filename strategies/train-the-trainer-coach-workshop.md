@@ -38,6 +38,9 @@ Because high levels of trainer competency and self-efficacy are acknowledged dri
 ### Target Learning Goals
 - competence and self-efficacy in delivering injury prevention training
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out Train first-tier trainers
+
 ## Related Strategies
 
 - [Support interventionists with focused professional development workshops plus ongoing in-classroom coaching](pd-workshops-plus-coaching-for-interventionists.md)

@@ -47,6 +47,9 @@ The review recommends integrating "validated assessment tools early in surgical 
 - [Only 35 of 2814 identified studies describe data-driven assessment tools implemented in laparoscopic skills training curricula for surgical residents](../claims/35-of-2814-studies-data-driven-assessment-curricula.md) [+W]
 - [Validity evidence for data-driven assessment tools relies predominantly on construct validity, with 11 of 35 studies using unvalidated tools](../claims/validity-evidence-construct-dominant-unvalidated-tools.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Prioritize predictive-validity research, benchmarking of existing tools, and integration of kinematic data and AI in surgical skill assessment](future-migs-assessment-kinematic-ai-benchmarking.md)

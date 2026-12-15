@@ -43,6 +43,9 @@ For time-constrained settings, the article recommends just-in-time methods. In t
 
 - [Reported barriers to simulation effectiveness include insufficient debriefing, lack of repeated exposure, and inadequate faculty development](../claims/simulation-barriers-debriefing-faculty.md) [+W]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+
 ## Related Strategies
 
 - [One-minute preceptor: five micro steps for short, focused bedside teaching encounters](one-minute-preceptor-five-micro-steps.md)

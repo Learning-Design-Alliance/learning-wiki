@@ -46,6 +46,9 @@ An implementable feedback-prompt recipe: after each simulated conversation, Chat
 - [CRI-HT scores rose from pre-test to post-test after AI-powered simulated patient practice, in one uncontrolled pre-post study](../claims/aisp-cortex-improves-cri-ht-reasoning.md) [+W]
 - [Clinical reasoning scores were higher after training than before training in every clinical domain assessed, in one single-group pre-post study with no comparison group](../claims/ofc-gains-across-all-clinical-domains.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Constrained AI output
+
 ## Related Strategies
 - 
 

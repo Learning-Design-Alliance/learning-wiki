@@ -40,6 +40,9 @@ In the conclusion, the authors recommend that "Prior frame assembly practice out
 
 - [Residents required significantly longer operation and anesthesia times than staff for frame-based biopsies, but not for navigated frameless biopsies](../claims/resident-frame-based-biopsy-longer-times.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use frameless navigation-guided biopsy technique to facilitate early resident involvement in surgical training](frameless-technique-facilitates-resident-training.md)

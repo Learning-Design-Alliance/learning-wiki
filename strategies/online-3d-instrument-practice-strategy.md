@@ -41,6 +41,9 @@ The authors recommend breaking through the traditional lab-operation practice mo
 - [Embedded broker response times are similar to a PC broker while learning is done in groups](../claims/embedded-broker-response-times-similar-to-pc-broker.md) [+W]
 - [Learners rated the circuit-measuring cooperative system positively on a five-point Likert questionnaire](../claims/likert-questionnaire-positive-circuit-measuring-system.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate, Authenticate
+
 ## Related Strategies
 
 - [Use 3D game-based simulation in blended learning environments alongside traditional teaching](blended-use-of-3d-game-simulation-nursing.md)

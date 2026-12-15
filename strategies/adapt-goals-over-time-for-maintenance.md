@@ -46,6 +46,9 @@ The article recommends systematically adapting behavioral goals upward (or downw
 - [MoBeGo self-monitoring significantly increased academic engagement more than business-as-usual from baseline to intervention in third- to eighth-grade students with challenging behavior](../claims/mobego-increases-academic-engagement-rct.md) [+W]
 - [MoBeGo significantly reduced disruptive behavior more than business-as-usual from baseline to intervention](../claims/mobego-reduces-disruptive-behavior-rct.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Progress Monitoring](progress_monitoring.md)

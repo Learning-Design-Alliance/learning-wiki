@@ -45,6 +45,9 @@ The article recommends that intensive simulation-based surgical education be for
 - [A one-week intensive trabeculectomy simulation course produces a large, sustained increase in residents' simulated surgical competency scores](../claims/simulation-course-sustained-trabeculectomy-competency-gain.md) [+W]
 - [Simulation training improved trabeculectomy-specific skills most, while speed showed the lowest scores at every intervention-arm timeline](../claims/skill-specific-gains-suturing-versus-speed.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)

@@ -40,6 +40,9 @@ Based on the finding that gardening exposure improved entrepreneurial attitudes,
 ## Claims
 
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 - 
 

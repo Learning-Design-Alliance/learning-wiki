@@ -40,6 +40,9 @@ The article's discussion recommends considering a standard-setting approach in w
 
 - [Changes in procedural competency requirements stem from patient safety concerns and work hour limitations, and residents have become less comfortable performing common bedside procedures](../claims/procedural-requirement-change-drivers-and-comfort-decline.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Pair VR haptic training with Entrustable Professional Activities (EPA) assessment to gauge trainee readiness for independent surgical practice](epa-assessment-for-vr-trainees.md)

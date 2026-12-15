@@ -46,6 +46,9 @@ The article reports implementation enhancements drawn from the literature and it
 - [A substantial minority of dental students report worsened poverty attitudes after a poverty simulation](../claims/poverty-simulations-worsen-attitudes-minority.md) [~W]
 - [Most dental students evaluate the poverty simulation positively, but agreement with intention-to-treat statements declines over time](../claims/simulation-evaluations-positive-but-intention-declines.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blend the PEARLS debrief with CHAT-guided facilitation to extend debriefing from the individual to the team and system](blended-pearls-chat-debrief-strategy.md)

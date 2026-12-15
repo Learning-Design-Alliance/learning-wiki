@@ -37,6 +37,9 @@ The article specifies staffing requirements for implementing the 95 Phonics Less
 ### Target Learning Goals
 - Closing specific phonics skill gaps through targeted small-group instruction
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [95 Phonics Lesson Library Element](../products/95-phonics-lesson-library-pll.md)

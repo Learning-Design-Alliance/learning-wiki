@@ -58,6 +58,9 @@ Cognitive apprenticeship works because it externalizes the tacit decision-making
 5. **Prompt reflection**: compare learner solutions against expert solutions and across problems to expose the variability of expert judgment.
 6. **Release to exploration**: encourage learners to apply the strategies to new problems and set their own goals, withdrawing support entirely.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — the canonical reading-comprehension application of the modeling–coaching–fading cycle

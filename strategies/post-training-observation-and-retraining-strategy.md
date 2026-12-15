@@ -46,6 +46,9 @@ The article recommends that simulation training with handmade phantoms be follow
 - [Handmade-phantom simulation training significantly increases novices' self-reported confidence in performing US-guided thoracocentesis and pericardiocentesis](../claims/handmade-phantom-training-confidence-increase.md) [+W]
 - [Experienced PGY-3 residents outperform novices in pericardiocentesis at the 3-month assessment despite comparable puncture times](../claims/pgy3-outperform-novices-pericardiocentesis.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Structured stepwise endodontic curriculum: preclinical training, clinical observation, then supervised clinical practice](stepwise-endodontic-curriculum-preclinical-observation-practice.md)

@@ -43,6 +43,9 @@ The article recommends that CPC for Irish paramedics and APs emphasise "a compul
 - [Pre-hospital practitioners rate practical, hands-on and simulation-based CPC activities as most relevant and passive individual activities as least relevant](../claims/practical-activities-preferred-for-cpc.md) [+W]
 - [Majorities of Irish pre-hospital practitioners favour a 'mixed' CPC model combining mandatory and voluntary activities](../claims/mixed-model-cpc-supported.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design CPC/CPD frameworks as a 'mixed' model emphasising practical, simulation-based and team-based activities with evidence of patient contact](mixed-model-cpc-design-strategy.md)

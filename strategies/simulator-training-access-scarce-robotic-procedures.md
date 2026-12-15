@@ -44,6 +44,9 @@ The authors recommend integrating the validated simulator as a training station 
 - [Twelve expert urologists rate an Aquablation training simulator as realistic, with face-validity item means of 3.25 to 3.75 on a 4-point scale and Cronbach's alpha of 0.92](../claims/aquablation-simulator-high-face-validity.md) [+W]
 - [Item-total correlations for the face-validity questionnaire range from 0.53 to 0.88, supporting the instrument's internal consistency](../claims/aquablation-face-survey-item-total-correlations.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Extend the low-cost homemade simulator principle to other basic, highly structuralized, standardized surgical procedures](extend-homemade-simulator-principle-other-procedures.md)

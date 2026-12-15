@@ -45,6 +45,9 @@ The article recommends its high-fidelity simulation model, combining a mannequin
 - [Only the mannequin-trained group showed significant improvement in scores from training to final assessment](../claims/only-mannequin-group-improved-training-to-final.md) [+W]
 - [Ventilation outcomes after PBL with high-fidelity simulation are mixed: lower ventilation rate and tidal volume, with both groups below ERC recommendations](../claims/pbl-simulation-ventilation-quality-mixed.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use hybrid simulations combining real-world materials with low-cost simulators to enable realistic, interactive scenarios at reduced cost](hybrid-simulation-real-world-materials-low-cost-simulators.md)

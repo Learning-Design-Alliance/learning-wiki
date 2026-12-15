@@ -44,6 +44,9 @@ The article recommends introducing Bayesian reasoning through two-way tables and
 - [Bayes' theorem exam scores showed a pronounced ceiling effect, with roughly 28–31% of students earning perfect scores in both conditions](../claims/bayes-exam-ceiling-effect-perfect-scores.md) [~W]
 - [POGIL and lecture students reported comparable High satisfaction, though sensitivity analyses show POGIL generally lower on upper-tail satisfaction probabilities](../claims/pogil-lecture-satisfaction-comparable-upper-tail-mixed.md) [~W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Teach Bayes' theorem with natural frequency trees and dot diagrams rather than the equation, introduced late in the semester](natural-frequency-trees-bayes-strategy.md)

@@ -46,6 +46,9 @@ The article proposes that as portable neuroimaging matures, teacher–student IN
 - [Teacher–student lPFC INS is positively correlated with students' autonomy need satisfaction and positive emotions, but not with post-test scores](../claims/lpfc-ins-correlates-need-satisfaction-positive-emotions.md) [+W]
 - [Teacher autonomy support did not produce significantly higher post-test scores than the controlling style in a single simulated 20-minute teaching session](../claims/autonomy-support-no-posttest-score-effect.md) [~W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [Use EEG-based real-time monitoring to inform personalized educational interventions](eeg-based-real-time-personalized-interventions.md)

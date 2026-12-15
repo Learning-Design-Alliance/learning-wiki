@@ -51,6 +51,9 @@ In the discussion the authors recommend that clinical nursing education programs
 - [Nursing interns in the PBL group reported significantly higher teaching satisfaction than the traditional teaching group (P = 0.003)](../claims/pbl-higher-teaching-satisfaction-nursing-interns.md) [+W]
 - [Health education ability, self-directed learning, and critical thinking were significantly positively intercorrelated among nursing interns (r = 0.478–0.854)](../claims/positive-correlations-three-nursing-competencies.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate flipped learning into theoretical and clinical nursing courses to build lifelong-learning competencies](integrate-fl-nursing-courses-strategy.md)

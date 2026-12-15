@@ -37,6 +37,9 @@ The reflect step leans on self-evaluation protocols so students internalize feed
 - Self-evaluation of learning artifacts
 - Internalizing feedback
 
+## Related Patterns
+- [Collaborative Evaluation](../patterns/collaborative-evaluation.md): carries out Judge alone in writing
+
 ## Related Strategies
 
 - [Collect three kinds of artifacts: learning stories, wins, and lessons learned](collect-learning-story-win-and-lesson-artifacts.md)

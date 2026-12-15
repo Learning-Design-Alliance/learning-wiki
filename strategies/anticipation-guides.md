@@ -77,6 +77,9 @@ Anticipation guides work by activating relevant prior knowledge before new mater
 5. Revisit the guide: learners revise answers and cite evidence for changes; resolve each statement explicitly in discussion.
 6. Close by naming the misconceptions that were overturned, connecting them to the target concepts.
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out the whole pattern
+
 ## Related Strategies
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the core mechanism the guide operationalizes
 - [KWL Charts](kwl-chart.md) — a related pre/during/post framework with open-ended rather than statement-based prompts

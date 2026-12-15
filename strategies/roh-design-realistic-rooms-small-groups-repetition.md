@@ -44,6 +44,9 @@ Based on student feedback and the authors' conclusions, future room of horror de
 - [Missing isolation precautions for a documented influenza infection were overlooked by nearly all groups in the room of horror exercise](../claims/roh-isolation-precautions-overlooked.md) [+W]
 - [All participating nursing students evaluated the room of horror as relevant and educational for professional practice and would recommend it to peers](../claims/roh-students-rated-format-relevant-educational.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structure the double-check systematically using the original prescription and drug, speaking each step aloud, and do not proceed with unresolved inconsistencies such as a documented allergy](structured-double-check-aloud-verification-strategy.md)

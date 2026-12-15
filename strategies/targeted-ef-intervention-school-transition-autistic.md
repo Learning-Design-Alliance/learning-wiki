@@ -47,6 +47,9 @@ Based on findings that EF predicted concurrent and later math achievement and th
 - [Preschool executive functions robustly predict mathematical skills during preschool and later in development](../claims/preschool-ef-predicts-mathematics.md) [+W]
 - [Executive functioning and early numeracy skills assessed in kindergarten directly predict mathematical performance in second grade, jointly explaining 57.3% of its variance](../claims/ef-and-early-numeracy-directly-predict-grade-2-math.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - Multimodal Ef Assessment Principle

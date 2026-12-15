@@ -44,6 +44,9 @@ Based on the trial findings of equivalent diagnostic outcomes, higher digital us
 - [High prior performers showed higher training success rates than low performers, with no group effect of learning modality](../claims/prior-knowledge-moderates-training-performance.md) [+W]
 - [Orthodontic educators perceived analogue exam correction as cognitively demanding and time-intensive, with a clear preference for digitalisation](../claims/educator-survey-analogue-correction-burden.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)

@@ -39,6 +39,9 @@ The article recommends that Literature-in-English teachers give students the top
 ## Claims
 
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Objectives
+
 ## Related Strategies
 
 - [Authors of Literature-in-English texts should state the instructional objectives of each chapter or topic](textbook-authors-state-instructional-objectives.md)

@@ -43,6 +43,9 @@ The article recommends replacing traditional lecture-based virtual teaching with
 - [Interview participants identified unsuitable teaching approaches, low engagement, and boredom as the main weaknesses of virtual education](../claims/virtual-education-weakness-engagement-boredom.md) [+W]
 - [Students rated the teaching-learning strategies subscale of e-learning quality significantly below the average level while student support, course structure, and infrastructure scored above it](../claims/elearning-subscores-teaching-strategies-below-average.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Use active, collaborative problem-solving methods with concrete teaching aids rather than lecture-only instruction](active-collaborative-problem-solving-with-teaching-aids.md)

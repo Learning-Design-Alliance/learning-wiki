@@ -44,6 +44,9 @@ The article recommends that "Nurse educators, infection control teams and hospit
 - [ICU nurses' MDRO infection control performance scores rose from pre-test to post-test and remained elevated at 3 months after repeated education, in a one-group pre-post study](../claims/repeated-education-improved-mdro-performance-icu-nurses.md) [+W]
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](../claims/repeated-education-increased-mdro-knowledge-icu-nurses.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Multimodal infection-prevention training combining theory with clinical practice, delivered by qualified internal experts with employer-supported time](multimodal-nosocomial-training-strategy.md)

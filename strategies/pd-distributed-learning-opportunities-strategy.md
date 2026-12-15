@@ -43,6 +43,9 @@ In the implications for practice, the authors recommend that planners explicitly
 - [Extended follow-up supports reinforcing in-service learning were associated with positive teacher and student outcomes, with replication in 13 of 15 research syntheses](../claims/pd-extended-follow-up-supports-positive-outcomes.md) [+W]
 - [One reviewed synthesis found studies with more than 14 hours of professional development showed a positive and significant effect on student achievement](../claims/pd-more-than-14-hours-significant-student-achievement.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structure AI-focused professional development as a supported trajectory of planning, reflection, design autonomy, and embedded critical AI literacy](pd-supported-trajectory-reflection-critical-ai-embedding.md)

@@ -45,6 +45,9 @@ In the three-week Manifold Lab, the class operates as a research collaboration w
 - [The quality of inter-group interactions shifted from brief, superficial exchanges to long, detailed, collaborative discussions as community norms were negotiated](../claims/adlab-interaction-quality-shifted-from-superficial-to-collaborative.md) [+W]
 - [Students perceived a jump in accountable disciplinary knowledge in the advanced laboratory, describing more authentic, less prescribed work than in previous labs](../claims/adlab-students-perceived-adk-jump-and-authentic-practice.md) [+W]
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design lab activities so students must rely on their notebooks in ways that emulate authentic documentation](authentic-documentation-lab-activity-design.md)

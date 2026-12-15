@@ -56,6 +56,9 @@ Remote AR support is essentially [Demonstration](../elements/demonstration.md) a
 4. **Fade to learner-led execution** — the learner performs subsequent steps while the expert intervenes only on error ([Practice](../elements/practice.md)).
 5. **Debrief and document** — capture the annotated session as a reusable reference and have the learner restate the procedure in their own words.
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - Remote Expert Consultation — voice/video-only predecessor; AR adds shared spatial reference

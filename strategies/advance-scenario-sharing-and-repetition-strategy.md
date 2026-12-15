@@ -36,6 +36,9 @@ The article reports that students received the postpartum hemorrhage scenario an
 ### Target Learning Goals
 - Knowledge of postpartum hemorrhage prevention and management; active engagement in simulation
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Spread simulation scenarios across multiple sessions, provide preparatory materials in advance, assign structured observer roles, and increase direct participation](ccs-session-design-improvement-strategy.md)

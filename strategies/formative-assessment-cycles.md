@@ -98,6 +98,9 @@ Two design consequences follow. The eliciting move has to be diagnostic rather t
 7. **Re-elicit on the same target.** Verify the adjustment worked before treating the target as met; an unverified adjustment is an assumption ([Feedback](../elements/feedback.md)).
 8. **Keep it ungraded.** Record what you need for planning, not for the gradebook, so students have no incentive to conceal confusion.
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Formative Assessment Loops](formative-assessment-loops.md) — the same cycle emphasized as a repeating structure across a unit

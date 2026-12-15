@@ -42,6 +42,9 @@ The article recommends low-cost VR simulation as a scalable approach to surgical
 - [Movement efficiency on the VR simulator was independently predicted by number of simulations, surgical experience level, and years since college graduation](../claims/movement-efficiency-predictors-simulations-experience-graduation.md) [+W]
 - [Time efficiency was independently predicted by number of simulations, days between sessions, sex, surgical experience, and age, with an interaction in which less experienced participants improved faster across simulations](../claims/time-efficiency-predictors-interaction-experience-simulations.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use an integrated laparoscopic surgical training program combining different training modalities](integrated-laparoscopic-training-program-strategy.md)

@@ -43,6 +43,9 @@ After each team scenario, residents reviewed a video recording of their performa
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](../claims/osce-four-month-skill-retention.md) [+W]
 - [Senior pediatric residents' overall neonatal resuscitation MCQ scores rose from pre-test to post-test after team-based simulation training, in one single-group pre-post study](../claims/team-simulation-increases-nrp-knowledge.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use video-recorded simulation sessions followed by instructor-led structured self-reflection and peer review to enable reflection-on-action](video-feedback-structured-reflection-strategy.md)

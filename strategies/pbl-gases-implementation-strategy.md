@@ -43,6 +43,9 @@ The article reports an implementable recipe: "The PBL method was applied to the 
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](../claims/pbl-no-motivation-attitude-difference.md) [-W]
 - [Observation records indicated that PBL increased students' intragroup and intergroup communication, self-confidence, and presentation and reporting skills](../claims/pbl-observation-communication-confidence.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement PBL as five-to-six-member student groups researching real-life wave problems and presenting solutions](pbl-group-problem-presentation-strategy.md)

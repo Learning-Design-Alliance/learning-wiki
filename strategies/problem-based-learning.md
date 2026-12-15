@@ -59,6 +59,9 @@ PBL aims to build flexible, usable knowledge by anchoring it in the context of a
 4. **Return and synthesize** — the group reconvenes to apply new knowledge to the problem, test hypotheses, and construct a solution ([Argumentation](../elements/argumentation.md)).
 5. **Reflect** — close with structured reflection on both the solution and the group's learning process, connecting to [Assessment for Learning](../principles/assessment-for-learning.md).
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — uses cases as illustrations *after* content teaching, whereas PBL puts the problem first; the two are often hybridized

@@ -46,6 +46,9 @@ The authors recommend deploying the validated metric beyond initial training: it
 - [An iterative six-stage development process culminating in a Delphi panel produced a validated ANTT wound-dressing observational metric with three phases, 31 steps, 18 errors, and 27 sentinel errors](../claims/antt-wound-dressing-metric-31-steps-delphi-validated.md) [+W]
 - [Iterative video-based task analysis of 14 wound-dressing recordings, with repeated independent scoring, produced step and error metrics with inter-rater reliability of at least 0.85](../claims/video-task-analysis-interrater-reliability-085.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Use validated assessment instruments rather than self-created surveys when evaluating wound care education](validated-instruments-wound-care-evaluation.md)

@@ -42,6 +42,9 @@ The article's training recipe: sessions twice a week for 4 weeks, each lasting a
 - [Training on a tablet-based box trainer is noninferior to a standard box trainer for improving total basic laparoscopic skills test scores in novices](../claims/tbt-noninferior-total-score-improvement.md) [+W]
 - [Both TBT and SBT training produce significant within-group improvement in total scores and all 4 FLS tasks](../claims/both-trainers-significant-skill-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure surgical skills courses as short weekly spaced sessions instead of a single massed day](spaced-weekly-sessions-surgical-skills-courses.md)

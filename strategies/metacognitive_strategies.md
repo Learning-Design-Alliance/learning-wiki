@@ -58,6 +58,9 @@ Metacognitive instruction reliably improves academic performance when it is inte
 4. Provide [Coaching](../elements/coaching.md) and process-level feedback on strategy use, not just correctness [Feedback is most effective at the task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 5. Close with structured evaluation — what worked, what did not, what to try next time — and gradually [fade](../elements/fading.md) the prompts as learners internalize the cycle [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Self-explanation](../elements/self-explanation.md) — a monitoring strategy that surfaces gaps in understanding during learning

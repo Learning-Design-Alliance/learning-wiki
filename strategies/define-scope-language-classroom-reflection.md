@@ -42,6 +42,9 @@ The authors recommend that language classrooms identify a particular focus for r
 
 - [Reflection in language learning contexts is hindered by learners' difficulty expressing thoughts in the target language](../claims/language-learners-expression-difficulty-reflection.md) [~W]
 
+## Related Patterns
+- [Experience with Languaging Activities (ELAs) guided by a sequence of experience-based questions](../patterns/experience-with-languaging-activities.md): carries out Bounded experience
+
 ## Related Strategies
 
 - [Prioritize meaningfulness of reflection over accuracy of language use when assessing learner reflection](prioritize-meaningfulness-over-language-accuracy.md)

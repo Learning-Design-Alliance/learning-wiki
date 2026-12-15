@@ -42,6 +42,9 @@ The article proposes that teachers use LLMs and generative AI to gamify teaching
 - [LLM output can be misleading or erroneous because a stochastic element in text generation sometimes selects less likely continuations, so it requires continuous supervision and critical evaluation by domain experts.](../claims/llm-stochastic-output-requires-domain-expertise.md) [~W]
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](../claims/well-designed-games-foster-practice-and-intrinsic-motivation.md) [+W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Learning by generating games with LLMs, supported by prompting pedagogy](learning-by-generating-games-with-llms.md)

@@ -40,6 +40,9 @@ The article's design strategy is to guide students through structured help-seeki
 
 - [Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases](../claims/within-session-hs-shifts-toward-closure-srl-increases.md) [~W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Help Seeking](help-seeking.md)

@@ -36,6 +36,9 @@ The article recommends using computer-based spaced repetition as a supplementary
 ### Target Learning Goals
 - Supplemental long-term vocabulary retention
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Daily Review](daily_review.md)

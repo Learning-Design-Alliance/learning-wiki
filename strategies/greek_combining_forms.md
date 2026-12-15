@@ -58,6 +58,9 @@ Because a few dozen combining forms generate thousands of technical terms, morph
 4. Have students analyze new terms independently and verify against context, using [Annotating](../principles/annotating.md) to mark morpheme boundaries in text.
 5. Extend with word-construction tasks and cumulative review so forms are retrieved, not just recognized ([Practice](../elements/practice.md)).
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — known words containing a target form serve as the anchor for new analysis

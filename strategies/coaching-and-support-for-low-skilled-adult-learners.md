@@ -37,6 +37,9 @@ The report closes by warning against assuming low-skilled adults can self-direct
 - persistence and confidence as learners
 - self-direction skills
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Learner Controlled Pace And Self Direction

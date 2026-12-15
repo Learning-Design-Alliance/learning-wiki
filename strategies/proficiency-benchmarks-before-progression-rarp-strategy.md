@@ -47,6 +47,9 @@ The article recommends implementing proficiency-based progression (PBP) training
 - [A majority of PBP trainees (73%) versus 20% of SIM trainees demonstrated the skills proficiency benchmark in video-recorded performance](../claims/pbp-benchmark-demonstration-73-vs-20-percent.md) [+M]
 - [In CRT training, proficiency-based progression demonstrated superiority over traditional simulation in which proficiency benchmarks were optional](../claims/pbp-superiority-crt-training.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Incorporate PBP systematically into academic/institutional surgical training curricula for novice CIED implanters](systematic-pbp-in-cardiology-training-curricula.md)

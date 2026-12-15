@@ -38,6 +38,9 @@ The article recommends ordering case questions so simpler ones lead groups towar
 - explaining molecular mechanisms underlying clinical findings
 - linear progression from basic concepts to clinical application
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Incorporate assessment questions that elicit causal mechanistic reasoning through phenomena, scaffolded but not over-probed](align-assessments-with-cmr-phenomena.md)

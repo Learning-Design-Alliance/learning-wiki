@@ -55,6 +55,9 @@ The article recommends a structured FISL course in which participants repeatedly
 - [Information flow within the MNS progressively shifts toward IFG dominance over repeated FISL sessions](../claims/mns-information-flow-ifg-dominance.md) [+W]
 - [Neural pattern similarity within the MNS increases across FISL sessions, more for positive emotions, and tracks behavioral improvement](../claims/mns-pattern-similarity-increases-fisl.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

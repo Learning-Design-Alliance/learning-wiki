@@ -41,6 +41,9 @@ After the pilot showed lower ease-of-use ratings, the team developed a video-bas
 - [Despite generational familiarity with technology, students uniformly requested more familiarization with VR hardware and free exploration before managing a virtual patient](../claims/students-requested-vr-hardware-familiarization.md) [+W]
 - [Students rated VR pediatric emergency training as highly useful (median 91.7/100) but ease-of-use was lower (median 77.8/100)](../claims/vr-pem-high-usefulness-lower-ease-of-use.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use a sandbox tutorial letting students freely explore equipment, medications and the virtual patient before scripted scenarios](sandbox-tutorial-free-exploration-before-scenarios.md)

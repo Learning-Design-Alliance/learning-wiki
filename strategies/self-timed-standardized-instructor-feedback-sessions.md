@@ -43,6 +43,9 @@ The intervention is a bounded feedback recipe: up to three instructor feedback s
 - [The authors hypothesize that instructor feedback during VR laparoscopic training significantly improves surgical skills and self-perception compared with simulator-generated automated feedback alone](../claims/instructor-feedback-hypothesized-to-improve-vr-laparoscopic-training.md) [+W]
 - [A prior randomized trial with 36 participants found that an independent approach relying solely on automated simulator feedback required fewer training hours than a proctored approach to reach proficiency on basic laparoscopic tasks](../claims/prior-trial-independent-approach-fewer-hours-basic-tasks.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

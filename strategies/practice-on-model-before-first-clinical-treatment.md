@@ -36,6 +36,9 @@ The authors recommend that students operate on the 3D-printed model before their
 ### Target Learning Goals
 - surgical skill acquisition and self-confidence in wisdom-tooth osteotomy
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use patient-specific 3D-printed phantoms to educate junior surgeons and preoperative patients and for preoperative rehearsal planning](patient-specific-phantom-education-strategy.md)

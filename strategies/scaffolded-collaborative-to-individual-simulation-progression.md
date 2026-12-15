@@ -44,6 +44,9 @@ The article recommends that collaborative simulation "should not be restricted t
 
 - [Both collaborative and individual simulation-based learning produce large pre-to-post gains in physical therapy students' clinical competence, with no statistically significant difference between modalities](../claims/collaborative-sbl-clinical-competence-gains-equivalent.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 
 - [Six-step implementation guideline for integrating collaborative simulation-based learning into health sciences curricula](collaborative-sbl-implementation-guidelines.md)

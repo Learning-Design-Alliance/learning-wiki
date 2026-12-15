@@ -40,6 +40,9 @@ The authors propose filming, editing and narrating real interventions with patie
 
 - [All surveyed residents wanted more expert-made videos of specific surgical techniques in their training](../claims/residents-want-more-expert-technique-videos.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Videos](videos.md)

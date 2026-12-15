@@ -46,6 +46,9 @@ The article recommends a simulation setting combining a basic open suturing mode
 - [No significant gender differences in outcome parameters were found within the novice or expert groups](../claims/no-gender-differences-suturing-tracking-outcomes.md) [+W]
 - [The authors position this construct validity study as a first step, with concurrent validity and a pass-fail cut-off as required next steps before true proficiency assessment](../claims/construct-validity-first-step-toward-concurrent-validity-pass-fail.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Develop portable low-cost COTS-based simulators to enable ubiquitous training and presurgical warm-up in minimally invasive surgery](low-cost-portable-cots-simulators-ubiquitous-mis-training.md)

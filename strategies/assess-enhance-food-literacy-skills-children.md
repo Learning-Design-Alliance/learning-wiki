@@ -48,6 +48,9 @@ The article's forward-looking recommendation is that to ensure an adequate level
 - [SES predicted academic achievement partially through Food Label Literacy and negatively through food insecurity](../claims/ses-academic-achievement-fll-food-insecurity-mediation.md) [+M]
 - [SES was directly and positively related to FNLIT and to overweight/obesity in students](../claims/ses-direct-fnlit-overweight.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

@@ -111,6 +111,9 @@ Cooperative learning reliably improves achievement when both interdependence and
 5. Assess each member individually (quiz, individual write-up, random reporter) and tie team recognition to individual gains.
 6. Close with brief group processing: what helped, what to change next time.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Peer Instruction — a large-class variant that alternates individual voting with peer discussion

@@ -38,6 +38,9 @@ The instructor presented four non-interacting quantum field theories and asked w
 - distinguishing key underlying structures from surface features when approaching a new problem
 - activating prior knowledge needed for expert reasoning
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Concept Discovery Through Examples and Non-examples](concept_discovery_through_examples_and_non-examples.md)

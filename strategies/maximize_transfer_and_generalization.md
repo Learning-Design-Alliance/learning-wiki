@@ -77,6 +77,9 @@ Transfer depends on learners encoding knowledge in a form that is decontextualiz
 5. Provide feedback focused on process and principle use, not just answers [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 6. Revisit the principle across the term in progressively more distant contexts, spaced over time [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teaching for Transfer (Hugging and Bridging)](../strategies/teaching-for-transfer.md) — the Salomon & Perkins framing of this strategy

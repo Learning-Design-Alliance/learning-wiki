@@ -51,6 +51,9 @@ A specific implementable program: twice-weekly one-hour group sessions of 5–6 
 - [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](../claims/music-training-working-memory-specific-effects.md) [+W]
 - [Music training effects do not generalize to all competences: vocabulary and mathematical skills did not improve more in the music group](../claims/music-training-effects-not-generalize.md) [-W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Use beat synchronization assessment and early music and rhythm training as early indicators and supports of reading readiness](beat-synchronization-early-reading-indicator-strategy.md)

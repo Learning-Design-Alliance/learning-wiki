@@ -43,6 +43,9 @@ While introducing the generalized switch function s(t), the author encourages st
 
 - [The piecewise-defined function keeps percent error below 1.4% but is discontinuous and violates time translation symmetry, making it pedagogically counterproductive](../claims/piecewise-function-discontinuity-time-translation-symmetry.md) [~W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Desmos Classroom Activities](desmos-classroom-activities.md)

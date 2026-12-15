@@ -60,6 +60,9 @@ Debriefing operationalizes the reflection stage of experiential learning: experi
 5. Consolidate: name the principles that emerged and connect them to prior instruction or [Case-Based Learning](../elements/case-based-learning.md) materials.
 6. Apply forward: have each learner commit to one specific change for the next attempt, then close the loop in a subsequent session.
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Check-In](../elements/check-in.md) — the brief opening counterpart; debriefing is the closing bookend of a session arc

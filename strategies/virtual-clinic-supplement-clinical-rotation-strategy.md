@@ -44,6 +44,9 @@ The article recommends implementing a virtual clinic such as VOC as an additiona
 - [Medical students rate the Virtual Ophthalmology Clinic highly: 88% found it a valuable learning activity and 93% agreed it would be a useful curriculum addition](../claims/voc-positive-student-satisfaction.md) [+M]
 - [Adding the Virtual Ophthalmology Clinic to an ophthalmology rotation produces a significantly greater pre-to-post knowledge improvement than traditional hospital-based teaching alone](../claims/voc-rct-greater-knowledge-gain.md) [+M]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Use multiagent virtual patient frameworks as scalable, customizable alternatives to standardized patients in clinical communication training](multiagent-vp-alternative-to-standardized-patients.md)

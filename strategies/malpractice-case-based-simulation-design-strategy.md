@@ -46,6 +46,9 @@ The article proposes that emergency medicine simulation content be selected by f
 - [Simulation-trained students were significantly more successful in approaching stab wound injury and potential great vessel injury complications](../claims/simulation-success-stab-wound-great-vessel-case.md) [+W]
 - [The vast majority of residents perceive their undergraduate forensic medicine education as insufficient and call for more training](../claims/residents-perceive-undergraduate-forensic-education-insufficient.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Develop simulation cases from an informal needs assessment of local ED census and staff input, keeping cases uncomplicated for simulation-naive learners](local-needs-assessment-case-development.md)

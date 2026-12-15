@@ -43,6 +43,9 @@ The authors recommend web-based learning as a supplemental format for practical 
 - [A preparatory web course before CPR training does not significantly increase willingness to act in a cardiac arrest situation, though willingness regarding a friend was marginally higher at 6 months](../claims/web-course-cpr-willingness-null.md) [~W]
 - [A preparatory web course before CPR training significantly improves students' theoretical knowledge of stroke, AMI and lifestyle factors, persisting at 6 months](../claims/web-course-improves-theoretical-knowledge.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Use flexible, context-specific BLS training strategies — mobile learning, small-group simulation, train-the-trainer, routine refreshers and remote supervision — in conflict settings](wartime-bls-training-strategies-gaza.md)

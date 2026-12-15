@@ -60,6 +60,9 @@ Mindfulness practice functions as attention training: repeated practice in notic
 5. **Build dosage.** Sustain brief daily practice over 4–8 weeks for measurable attention and stress benefits; do not expect single-session effects.
 6. **Pair with regulation strategies.** Combine with [Check-In](../elements/check-in.md) routines and explicit [self-regulated-learning](../theories/self-regulated-learning.md) instruction so attention awareness feeds into planning and monitoring.
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — mindfulness practices often serve as the affective check-in at lesson openings

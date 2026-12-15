@@ -57,6 +57,9 @@ Offering multiple representations and modes of expression broadens access and gi
 5. [Provide feedback](../elements/provide-feedback.md) on the stretch attempt, naming the gain ("explaining it aloud exposed the gap the written version hid").
 6. Assess via multiple demonstration options so competence, not format fluency, is what is measured.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — different learners arrive with different prior knowledge; activation surfaces it so instruction can build on it

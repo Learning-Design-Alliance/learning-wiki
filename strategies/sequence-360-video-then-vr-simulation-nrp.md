@@ -45,6 +45,9 @@ Based on participant feedback and study results, the authors recommend an orderi
 - [The VR simulation produced a significantly increased feeling of presence compared with 360-degree NRP video](../claims/vr-nrp-higher-presence-than-360-video.md) [+W]
 - [NRP trainees report significantly higher perceived usefulness for a VR simulation than for 360-degree NRP training videos](../claims/vr-nrp-higher-usefulness-than-360-video.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)

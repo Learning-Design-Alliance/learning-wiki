@@ -45,6 +45,9 @@ The article's discussion aligns with professional societies and guidelines "reco
 - [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](../claims/practice-based-vad-training-superior-retention.md) [+W]
 - [Procedure-specific skill decay after 4–8 weeks differs by training type: theory-based training lost cup placement, traction direction, examination and oxytocin-assessment skills, while practice-based training lost only perineum protection](../claims/procedure-specific-skill-decay-pattern.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule top-up or refresher sessions after short SBE workshops to maintain knowledge gains](top-up-sessions-maintain-sbe-gains.md)

@@ -39,6 +39,9 @@ When a student struggles, the AI proctor employs the System of Least Prompts, "o
 ### Affordances
 - [Socratic Test Framework Bloom Solo Zpd](../research-methods/the-socratic-test-framework.md)
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 - 
 

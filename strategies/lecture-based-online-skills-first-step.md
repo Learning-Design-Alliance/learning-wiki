@@ -42,6 +42,9 @@ The authors recommend that didactic online delivery, though rated lower than sma
 - [Small-group teaching, online or face-to-face, receives higher satisfaction ratings than didactic large-group lectures for feedback, instruction clarity and answers to questions](../claims/small-group-higher-satisfaction-than-didactic.md) [-W]
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](../claims/hybrid-pa-survey-connection-engagement.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use small-group online breakout-room teaching with remote supervision on identical models as an appropriate method for early-years surgical skills training](small-group-online-skills-teaching-strategy.md)

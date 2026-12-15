@@ -36,6 +36,9 @@ The paper recommends portfolio development as a way to accomplish a process-over
 ### Target Learning Goals
 - Documenting thinking, giving context to products, and evidencing growth as a maker over time
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 
 - [Portfolio Development](portfolio_development.md)

@@ -51,6 +51,9 @@ The review identifies project-based learning as a technique in which “students
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](../claims/messy-radon-data-window-into-scientists-world.md) [+W]
 - [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](../claims/studio-authentic-motivation-beyond-grades.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use inquiry-based learning starting from children's everyday experiences](stem-inquiry-based-learning-strategy.md)

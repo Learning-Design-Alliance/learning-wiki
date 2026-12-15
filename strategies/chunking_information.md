@@ -58,6 +58,9 @@ Working memory can hold only a handful of meaningful units at once; chunking res
 5. Give learners pacing control — pause, replay, or "continue" — so consolidation can complete before new load arrives.
 6. Follow each chunk or chunk group with retrieval or application ([Practice](../elements/practice.md)) so chunks integrate into schemas rather than staying isolated.
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Segmenting](segmenting.md) — the multimedia-learning variant: breaking continuous animation or narration into learner-paced segments

@@ -36,6 +36,9 @@ The authors recommend deploying simulated small-group sections as a supplement t
 ### Target Learning Goals
 - Practicing lesson delivery, anticipating student questions, and refining engagement strategies
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Educasim Simulated Section Teacher Practice Tool

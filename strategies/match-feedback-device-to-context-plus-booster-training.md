@@ -47,6 +47,9 @@ The review's concluding recommendation is that real-time feedback is valuable bu
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](../claims/real-time-feedback-improves-cpr-quality-simulation.md) [+W]
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](../claims/some-feedback-devices-reduce-compression-depth.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Select technology-based learning elements intentionally across four design considerations, chosen to align with stakeholders and learning theory](intentional-selection-four-design-considerations.md)

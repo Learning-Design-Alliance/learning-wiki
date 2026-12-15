@@ -46,6 +46,9 @@ The article distils student-perspective findings into facilitator guidance for s
 - [Students report mixed perceptions of whether debriefers focus on errors rather than successes, with about a third perceiving an error focus](../claims/error-focus-in-debriefing-mixed-perceptions.md) [~W]
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](../claims/vad-stress-psychological-safety-threat.md) [-W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 - 
 

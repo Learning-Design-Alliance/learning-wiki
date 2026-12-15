@@ -49,6 +49,9 @@ The article describes how Uppsala Monitoring Centre developed e-learning modules
 - [Learners rated the microlearning-based pharmacovigilance e-learning modules very highly, with over 90% selecting 'excellent' or 'good'](../claims/over-90-percent-rated-modules-excellent-or-good.md) [+M]
 - [Low bandwidth and lack of seamless internet connectivity constrained health trainees' use of e-learning opportunities in Ghana](../claims/low-bandwidth-poor-connectivity-constrain-e-learning-ghana-trainees.md) [+M]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 - 
 

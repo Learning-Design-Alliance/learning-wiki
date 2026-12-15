@@ -46,6 +46,9 @@ The article's first recommendation is that "Narrated case-based mobile virtual p
 - [Students reported that the narrated cases created a perception of reality and supported learning the story organization](../claims/mobile-vp-qualitative-realism-story-organization.md) [+W]
 - [Experimental-group students gained far more within-group achievement than control students (d = 1.215 vs d = .464)](../claims/mobile-vp-within-group-effect-sizes.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)

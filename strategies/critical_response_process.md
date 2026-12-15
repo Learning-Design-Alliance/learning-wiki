@@ -58,6 +58,9 @@ CRP operationalizes learner agency in feedback, which matters because feedback t
 5. **Opinion Time:** the creator names the areas where opinions are wanted and grants permission; responders offer opinions, which the creator may decline.
 6. Close by having the creator state what they will do next, converting the exchange into a revision plan.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [Peer Review](../elements/peer-review.md) — CRP is a structured alternative to conventional peer review that shifts control to the author

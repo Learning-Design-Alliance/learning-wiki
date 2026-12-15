@@ -58,6 +58,9 @@ Well-designed hints keep learners in productive struggle rather than either flou
 5. Log hint usage and use it diagnostically — frequent bottom-rung use signals a task or instruction problem, not a learner problem.
 6. Fade hint availability as learners gain competence, consistent with the [expertise-reversal effect](../theories/expertise-reversal-effect.md).
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Scaffolding](../strategies/scaffolding.md) — hints are the fine-grained, in-task form of scaffolding

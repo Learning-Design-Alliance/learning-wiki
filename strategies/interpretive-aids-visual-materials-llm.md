@@ -43,6 +43,9 @@ From the error analysis, the article recommends using standardized assessments a
 - [All four multimodal LLMs show a marked decrease in correct response rates on visually-based versus text-only JNEOT questions](../claims/llm-visual-question-decline-jneot.md) [+W]
 - [Ten JNEOT questions were answered incorrectly by all four LLMs, six of them visually-based](../claims/ten-questions-incorrect-by-all-llms.md) [+W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 - 
 

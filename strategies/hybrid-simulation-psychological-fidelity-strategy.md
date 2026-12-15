@@ -44,6 +44,9 @@ The article recommends preparing healthcare providers for real clinical situatio
 - [Directly observed performance did not differ between scenarios with and without the hybrid model](../claims/no-observed-performance-difference-scenarios.md) [-W]
 - [Self-perceived PAG examination skills increased significantly after the workshop, with no change for adult examination skills](../claims/self-perceived-pag-skills-increased.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use hybrid simulations combining real-world materials with low-cost simulators to enable realistic, interactive scenarios at reduced cost](hybrid-simulation-real-world-materials-low-cost-simulators.md)

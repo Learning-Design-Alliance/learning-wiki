@@ -45,6 +45,9 @@ The article's pipeline is replicable as a recipe: for each incorrect answer, ext
 - [No statistically significant baseline difference in radiographic diagnostic scores between the personalized-feedback and control groups](../claims/baseline-equivalence-diagnostic-scores.md) [+W]
 - [Students receiving ChatGPT-4o personalized feedback rate it higher than control students rate correct/incorrect feedback on clarity, usefulness, motivation and satisfaction](../claims/satisfaction-higher-personalized-feedback.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Transfer the feedback method to new settings by anchoring MeSH terms in the local curriculum and using diverse question and participant samples](transfer-feedback-method-curriculum-anchoring-strategy.md)

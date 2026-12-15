@@ -49,6 +49,9 @@ The article's pedagogical recommendation, drawn from its abstract and discussion
 - [Initial short-answer tests outperform initial multiple-choice tests mainly when feedback follows them; without feedback, the higher initial success of multiple-choice tests can favor multiple-choice](../claims/feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice.md) [+W]
 - [Wrong responses on intervening multiple-choice tests propagated to the final test, and corrective feedback diminished this negative effect of MC lures](../claims/mc-lures-propagate-false-answers-feedback-diminishes.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Use frequent, low-stakes, cumulative tests in varied formats, including pretests, and encourage student self-testing](frequent-low-stakes-cumulative-testing-strategy.md)

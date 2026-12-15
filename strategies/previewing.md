@@ -59,6 +59,9 @@ Previewing works by orienting attention and reducing uncertainty: learners who k
 5. State expectations and success criteria explicitly ([Clear Structure Presentation](../principles/clear-structure.md)).
 6. Follow through: deliver the task as previewed, and revisit the preview's guiding questions during or after the task.
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Objectives
+
 ## Related Strategies
 
 - [Activating prior knowledge](activating-prior-knowledge.md) — previewing often includes this step; both prepare the ground before new content

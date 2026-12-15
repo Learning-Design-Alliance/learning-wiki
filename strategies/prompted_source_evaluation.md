@@ -57,6 +57,9 @@ Explicit prompting converts an otherwise tacit expert practice into a learnable 
 4. Debrief in [Class Discussion](../elements/class-discussion.md), surfacing disagreements about credibility and their grounds.
 5. Fade the prompts across successive tasks, moving from full guides to a single self-generated question ([Fading](../elements/fading.md), [Practice](../elements/practice.md)).
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a companion framework for locating and verifying factual claims
 - [Three-Source Rule](3-source_rule.md) — the cross-checking protocol that operationalizes corroboration

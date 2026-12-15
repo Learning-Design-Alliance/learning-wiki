@@ -36,6 +36,9 @@ The article recommends that government, schools, and families jointly intervene 
 ### Target Learning Goals
 - increasing sports participation to support academic performance and cognitive development
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Allocate school-aged children to cognitively challenging physical activities such as tag games, team games, or coordinative exercises](cognitively-challenging-physical-activities-recommendation.md)

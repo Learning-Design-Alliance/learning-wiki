@@ -46,6 +46,9 @@ The authors recommend using e-learning alongside in-person instruction rather th
 - [Students with a GPA below 14 showed larger score increments under e-learning, with GPA category significantly moderating the teaching-method effect](../claims/gpa-below-14-larger-e-learning-gains.md) [~W]
 - [Students’ learning outcomes did not differ significantly in their pre-test-to-post-test changes by gender, age, admission type, or residency status across the two teaching methods in one study without a comparison group](../claims/background-characteristics-not-moderating-e-learning-outcomes.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)

@@ -43,6 +43,9 @@ The article proposes concrete instructional strategies to strengthen students' s
 - [Neuroticism and self-efficacy are substantially negatively correlated](../claims/neuroticism-self-efficacy-negative-correlation.md) [+W]
 - [Comfort in group learning settings is positively associated with general self-efficacy in medical students](../claims/comfort-group-learning-positive-self-efficacy-correlation.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner (motivate)
+
 ## Related Strategies
 
 - [Design introductory educational technology courses around the four sources of self-efficacy, prioritizing mastery experiences](design-edtech-courses-around-self-efficacy-sources.md)

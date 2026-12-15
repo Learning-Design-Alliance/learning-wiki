@@ -55,6 +55,9 @@ Music and movement are not decorative add-ons; their benefit comes from well-est
 4. Apply the content in a non-musical format — written work, discussion, or problem solving — to break dependence on the melodic cue ([Application](../elements/application.md))
 5. Optionally, have learners compose their own songs or choreography, which forces them to analyze the content's structure to map it onto rhythm and movement
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Dual coding](../theories/dual-coding-theory.md) — music and dance are a multi-channel instantiation of combining verbal and nonverbal codes

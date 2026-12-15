@@ -47,6 +47,9 @@ Arguing that socio-cognitive conflicts and productive friction are indispensable
 - [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](../claims/ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) [+W]
 - [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Prevent closely knit homogeneous-attitude communities to reduce bias by increasing productive friction](prevent-homogeneous-communities-increase-productive-friction.md)

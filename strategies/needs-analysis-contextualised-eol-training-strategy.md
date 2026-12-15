@@ -43,6 +43,9 @@ The article recommends that nurse educators begin with a local needs assessment,
 - [A targeted end-of-life care training programme raised the EOL proficiency pass rate among medical ward nurses from 15% to 53% three months post-intervention](../claims/eol-training-pass-rate-15-to-53-percent.md) [+W]
 - [Nurses substantially overestimated their end-of-life care competence: about 80% rated themselves competent or confident while only 15% passed the knowledge quiz](../claims/nurses-overestimate-eol-competence.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Contextualise international digital-health competency frameworks for India and deliver them through modularised blended learning for working professionals](contextualised-blended-competency-frameworks-india.md)

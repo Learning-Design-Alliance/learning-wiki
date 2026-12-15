@@ -44,6 +44,9 @@ Classroom-based physical activity is an approach of providing physical activity 
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 - [Preliminary evidence from a small number of experimental studies suggests motor skill interventions in primary school settings may positively impact mathematics and/or reading performance](../claims/motor-skill-interventions-preliminary-academic-impact.md) [+W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons](add-pa-to-school-day-math.md)

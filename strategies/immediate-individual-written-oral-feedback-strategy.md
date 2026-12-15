@@ -47,6 +47,9 @@ In this study, each experimental-group student was called individually, revised 
 - [Grammatical accuracy gains from written corrective feedback are retained at delayed post-test, but lexical accuracy gains are not](../claims/wcf-retention-grammar-lexical-split.md) [+W]
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](../claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) [+M]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md)

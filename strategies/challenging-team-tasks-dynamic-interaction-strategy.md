@@ -45,6 +45,9 @@ The article recommends that professors set the difficulty level of team tasks so
 - [Freshman medical students form business-like relationships in team activities, maintaining distance from teammates or using activities to accumulate social capital](../claims/freshmen-interest-based-team-relationships.md) [+W]
 - [Freshman medical students in team-based learning passively self-disclose, actively conforming to team opinions and self-censoring SNS communication](../claims/freshmen-passive-self-disclosure-team-learning.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Cooperative Learning](cooperative-learning.md)

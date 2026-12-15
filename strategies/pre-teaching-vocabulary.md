@@ -103,6 +103,9 @@ Pre-teaching reduces the extraneous cognitive load of decoding unfamiliar words 
 4. **Check** quickly that learners can recognize or use the words before reading begins.
 5. **Revisit** the words during and after reading through discussion and writing, so learners meet them repeatedly in context.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the companion preparation move; vocabulary pre-teaching is often its lexical subset

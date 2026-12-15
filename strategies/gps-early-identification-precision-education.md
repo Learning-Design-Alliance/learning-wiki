@@ -47,6 +47,9 @@ The authors propose that polygenic scores could serve as an early-warning tool i
 - [Genetic factors account for most of the longitudinal stability of educational achievement (70% in the common pathway model; 63–79% of bivariate phenotypic correlations)](../claims/genetic-factors-account-for-most-achievement-stability.md) [+M]
 - [A polygenic score for educational attainment positively predicts reading and speaking skills in early childhood, later scholastic achievement, and adult economic security](../claims/pgs-predicts-skills-across-life-course.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Multi-Tiered System of Supports (MTSS)](multi-tiered-system-of-supports-mtss.md)

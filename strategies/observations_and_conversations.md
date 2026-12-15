@@ -57,6 +57,9 @@ Observation and conversation are core moves of formative assessment, and formati
 4. Hold short conferences with individual students on their work in progress ([Assess Performance](../elements/assess-performance.md)).
 5. Use the same day's evidence to adjust instruction — regroup, reteach, or raise challenge — and close the loop with [Feedback](../elements/feedback.md).
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Active Listening](active-listening.md) — the conversational skill that makes student talk diagnostic rather than performative

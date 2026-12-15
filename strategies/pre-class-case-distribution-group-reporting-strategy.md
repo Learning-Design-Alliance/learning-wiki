@@ -46,6 +46,9 @@ An implementable recipe the authors describe for FC+CBL: send classic cases to s
 - [All FC+CBL students perceived blended learning as beneficial for the course](../claims/mph-unanimous-blended-learning-beneficial.md) [+W]
 - [Students preferred face-to-face tutoring and online answering as guidance methods in the blended course](../claims/students-prefer-face-to-face-and-online-guidance-mix.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Before/during/after CBL session recipe: pre-class case distribution and student-led preparation, student-facilitated in-class discussion, and post-class self-assessment and homework](three-phase-student-led-cbl-session-strategy.md)

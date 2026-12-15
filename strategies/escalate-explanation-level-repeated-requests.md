@@ -39,6 +39,9 @@ The article recommends a two-tier escalation recipe: if the first explanation is
 ### Affordances
 - [Huh Button Method Llm Video Clarification](../designs/huh-button-method-llm-video-clarification.md)
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Immediate clarification
+
 ## Related Strategies
 
 - [Use impasse depth and type as real-time learning-analytics signals to trigger graduated escalation of tutor support](impasse-depth-type-analytics-escalation-signals.md)

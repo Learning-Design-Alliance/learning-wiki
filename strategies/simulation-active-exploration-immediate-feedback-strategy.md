@@ -43,6 +43,9 @@ The authors argue the strongest future use of a simulation is exploratory: stude
 - [Replacing one week of a physical biology lab with an accurate computer simulation raises posttest scores by about 1.59 SD over a control lab in undergraduate enzyme-kinetics instruction](../claims/simulation-week-raises-biology-lab-posttest-1-59-sd.md) [+W]
 - [Placing the simulation week after the physical experiment week (E-to-S) shows a slightly larger posttest effect (d = 1.46) than simulation first (S-to-E, d = 1.11), a small 0.35 difference of uncertain meaning](../claims/simulation-order-e-to-s-slightly-larger-effect.md) [~W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Simulation Based Learning](simulation-based-learning.md)

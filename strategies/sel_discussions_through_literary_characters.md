@@ -59,6 +59,9 @@ Literature functions as a [Case Study](../elements/case-study.md) of human socia
 5. Bridge to personal application through optional [Individual Response](../elements/individual-response.md) or [Reflection](../elements/reflection.md), letting students choose whether and how to connect the character's experience to their own.
 6. Close with [Whole-Class Sharing](../elements/whole-class-sharing.md) of strategies generated, and revisit the same characters in later discussions to track how conflict and resolution changed them.
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Guided narrative analysis
+
 ## Related Strategies
 
 - [Acting/Role-Play](../strategies/acting-role-play.md) — enacting character dilemmas deepens perspective-taking beyond discussion

@@ -44,6 +44,9 @@ Based on the finding that self-regulated jigsaw IV increased achievement, the au
 - [Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit](../claims/self-regulated-jigsaw-iv-achievement-gains.md) [+W]
 - [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](../claims/jigsaw-iv-significant-pre-post-gain.md) [+W]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Task Force Teams of Inquiry](task_force_teams_of_inquiry.md)

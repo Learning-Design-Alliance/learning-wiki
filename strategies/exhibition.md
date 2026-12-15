@@ -60,6 +60,9 @@ Exhibitions work because an authentic audience raises the quality bar and gives 
 5. Hold the exhibition; brief the audience on asking substantive questions.
 6. Debrief afterward: learners reflect on what the audience's questions revealed about gaps in their work.
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Present the product to an audience for evaluation
+
 ## Related Strategies
 
 - Project-based learning — exhibition is the standard culminating structure for PBL

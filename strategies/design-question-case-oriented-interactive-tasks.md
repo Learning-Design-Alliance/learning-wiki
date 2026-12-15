@@ -48,6 +48,9 @@ The article recommends that course development teams "carefully design interacti
 - [Online real-time teaching interaction and deep learning jointly account for 18.5% of variance in teaching effect](../claims/interaction-deep-learning-explain-teaching-effect-variance.md) [+W]
 - [Online real-time teaching interaction is positively correlated with teaching effect among undergraduate nursing students (r = 0.398)](../claims/online-interaction-correlates-teaching-effect-nursing.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Authentic trigger
+
 ## Related Strategies
 
 - [Design future pedagogical interventions aligned with the integrative model: case discussions requiring epistemological/ontological reflection, debriefings stimulating emotional and psychomotor awareness, and triangulated multi-dimensional assessment](model-aligned-mr-pedagogical-interventions-pt.md)

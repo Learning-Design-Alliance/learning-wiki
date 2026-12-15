@@ -56,6 +56,9 @@ The three-word constraint is the design's engine. By limiting each turn, it prev
 4. Debrief: collect two or three pairs' best three-word phrases on the board.
 5. Transition into reading, asking learners to check their phrases against the text ([Advance Organizers](../elements/advance-organizers.md) can frame what to look for).
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the broader family this strategy belongs to; short conversations are a constrained, social variant
 - [Anticipation Guides](../strategies/anticipation-guides.md) — another pre-reading routine that primes claims before text evidence is available

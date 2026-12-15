@@ -46,6 +46,9 @@ The authors' forward-looking recommendations for closing the gap between residen
 - [Patients' distrust and residents' lack of confidence were the primary factors limiting resident trainees' clinical reception in oral and maxillofacial surgery outpatient clinics](../claims/resident-reception-barriers-distrust-and-confidence.md) [+W]
 - [Residents most often identified increased clinical patient reception as the most effective route to better diagnostic and treatment abilities, and preferred operating independently with the teacher observing and summarizing afterward](../claims/residents-prefer-independent-operation-with-post-hoc-teacher-summary.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Prioritise adequately powered multicentre comparative studies linked to objective metrics and clinical correlation, and develop standardised competency assessment frameworks](multicentre-objective-metrics-studies-robotic-training.md)

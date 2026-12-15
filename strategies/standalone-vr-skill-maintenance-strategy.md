@@ -46,6 +46,9 @@ The article recommends scalable, self-directed VR practice to support skill main
 - [Participants rated NCPR-VR highly useful and were willing to recommend it (median 5 of 5 on both)](../claims/ncpr-vr-usefulness-recommend-medians.md) [+W]
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Embed recurrent, context-aligned ALS rehearsal with feedback supported by protected training time, accessible infrastructure, and ongoing performance monitoring](embed-recurrent-als-rehearsal-with-organisational-support.md)

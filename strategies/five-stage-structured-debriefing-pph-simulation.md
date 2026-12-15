@@ -39,6 +39,9 @@ After the simulated scenario, the facilitator conducted a debriefing focused on 
 ### Affordances
 - [Jeffries Simulation Framework Nursing](../products/jeffriesnational-league-for-nursing-framework-for-designing-implementing-and-evaluating-si.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use structured SENSE-model debriefing to consolidate VR simulation learning](sense-model-debriefing-vr-simulation.md)

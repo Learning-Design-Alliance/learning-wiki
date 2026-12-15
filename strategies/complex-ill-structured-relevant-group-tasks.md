@@ -43,6 +43,9 @@ The guide recommends tasks that "challenge groups to solve highly complex or ill
 - [Task complexity moderates relative gains: groups outperform individuals on complex, ill-defined tasks, while individuals outperform groups on simple recall tasks.](../claims/task-complexity-moderates-group-versus-individual-gains.md) [+W]
 - [Groups that are gender balanced, ethnically diverse, and mixed in problem-solving approaches exhibit enhanced collaboration.](../claims/diverse-group-composition-enhances-collaboration.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Promote quality group experiences by monitoring groups, setting norms, using peer evaluation, assigning roles, and prompting elaborated explanations.](monitor-groups-set-norms-roles-elaborated-explanations.md)

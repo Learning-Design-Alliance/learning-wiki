@@ -42,6 +42,9 @@ To convert the course to remote teaching, the instructors used a Slack workspace
 
 - [Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region](../claims/tan-q-online-mentoring-sustainability.md) [+W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins
+
 ## Related Strategies
 
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)

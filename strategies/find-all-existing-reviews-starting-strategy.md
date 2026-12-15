@@ -41,6 +41,9 @@ The starting point of the course was to have students find all existing reviews 
 
 - [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](../claims/publication-goal-graduate-course-learning-outcomes.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Teach students systematic ways to find their own research paper topics rather than assigning topics](topic-finding-condition-removal-strategy.md)

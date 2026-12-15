@@ -42,6 +42,9 @@ A concrete session-management recipe: depending on the event type and number of 
 
 - [Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways, team sizes of four to six, and 60-minute time limits](../claims/eer-format-survey-52-studies.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Three Station Messenger Escape Room

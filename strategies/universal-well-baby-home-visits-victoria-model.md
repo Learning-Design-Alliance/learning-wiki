@@ -37,6 +37,9 @@ The article recommends early and regular health screening and well-baby care to 
 ### Target Learning Goals
 - early identification and mitigation of health and developmental issues affecting learning
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Home Visits](home-visits.md)

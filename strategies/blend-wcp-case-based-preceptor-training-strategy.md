@@ -50,6 +50,9 @@ The article recommends that health care organizations and course developers prep
 - [Nurse preceptors' self-rated self-efficacy scores in clinical teaching and assessment rose significantly from pre-test to post-test after the CTBL program, in one uncontrolled pre-post study](../claims/ctbl-increased-preceptor-self-efficacy.md) [+W]
 - [Disagreement with receiving too much online feedback rose from baseline to postintervention among learners in a single-group pre-post study of the CTBL program, with a significant change on feedback-related LEQ item 3](../claims/ctbl-provided-sufficient-quality-feedback.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Ctbl Program Nurse Preceptors

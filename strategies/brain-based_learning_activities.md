@@ -57,6 +57,9 @@ The defensible core of this strategy is dual-channel encoding: presenting verbal
 4. Return to [Practice](../elements/practice.md) on the content itself — the multisensory activity is the encoding event, not the assessment
 5. Keep guidance explicit during novel or complex tasks; reduce support as expertise grows [Expertise reversal effect.](../claims/expertise-reversal-effect.md) [~S]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Active Learning](../principles/active-learning.md) — the broader evidence base that multisensory activities draw on; peer talk and production are active-learning moves

@@ -43,6 +43,9 @@ The authors recommend that medical educators "incorporate formative active learn
 - [Novel clerkship students articulate established clinical reasoning strategies in TBL discussions without labelling them, but do not describe heuristics](../claims/students-articulate-clinical-reasoning-strategies-unlabelled.md) [+W]
 - [Co-learning with peers in TBL helps students identify knowledge gaps and practise establishing consensus](../claims/co-learning-peers-knowledge-gaps-consensus.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Incorporate TBL, or increase its percentage, in the undergraduate medical curriculum](increase-tbl-percentage-medical-curriculum.md)

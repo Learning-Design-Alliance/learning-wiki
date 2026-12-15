@@ -47,6 +47,9 @@ The article recommends IVR headset training as an adjunct for teaching operating
 - [With current technology, IVR is a barrier to training sensorimotor skills and non-verbal teamwork skills, while verbal communication goals remain feasible](../claims/ivr-limits-sensorimotor-and-nonverbal-teamwork-skills.md) [-W]
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](../claims/vr-challenges-cost-headsets-wifi.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Deploy 360° VR videos as a self-directed learning tool where instructor access is limited or content is hard to demonstrate](360-vr-self-directed-deployment.md)

@@ -57,6 +57,9 @@ Source evaluation is most effective when taught as *lateral reading* — leaving
 4. Hold a [Class Discussion](../elements/class-discussion.md) to resolve disagreements, focusing on *why* a signal counts as evidence of accountability.
 5. Transfer check: give learners an unfamiliar source a week later and assess whether they investigate laterally without prompting.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [3-Source Rule](3-source_rule.md) — corroborating a claim across multiple sources complements evaluating any single source

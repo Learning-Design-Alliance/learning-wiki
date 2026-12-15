@@ -41,6 +41,9 @@ Within dialogic reading, the adult progressively reduces their own reading and i
 ### Affordances
 - [Dialogic Reading Practice Crowd Peer](../elements/dialogic-reading-practice-crowd-peer.md)
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Dialogic Reading](dialogic_reading.md)

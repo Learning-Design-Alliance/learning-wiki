@@ -42,6 +42,9 @@ The review recommends replacing passive lectures with participatory models like 
 - [Active learning methods significantly improve safety motivation and internal locus of control compared to traditional passive instruction.](../claims/active-learning-improves-safety-motivation-locus-of-control.md) [+W]
 - [Active methodologies show no definitive superiority over traditional teaching in undergraduate dentistry](../claims/no-definitive-superiority-active-methods-dentistry.md) [-W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Replace passive theoretical IT instruction with hands-on active technological creation and algorithmic troubleshooting](hands-on-active-technological-creation-curriculum.md)

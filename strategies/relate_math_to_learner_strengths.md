@@ -57,6 +57,9 @@ Connecting content to personal interest raises situational interest, which suppo
 5. **Return via [Application](../elements/application.md)**: close with a task where learners apply the math back in their own or a peer's interest domain.
 6. **Rotate contexts** across the class's interest profile so no learner is always on the margins.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — interest-based contexts work by activating what learners already know

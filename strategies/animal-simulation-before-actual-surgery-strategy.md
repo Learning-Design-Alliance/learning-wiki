@@ -43,6 +43,9 @@ The article's tested training sequence: trainees first undergo animal-based simu
 - [Simulation-platform trainees rated their theoretical knowledge acquisition and operational-skill improvement more favorably than controls](../claims/simulation-platform-higher-self-assessed-knowledge-and-skills.md) [+W]
 - [Simulation-platform trainees outperformed controls on specialized thyroid theory scores (d = 0.85) and surgeon-rated surgical proficiency (d = 0.82)](../claims/simulation-platform-higher-theory-and-surgical-proficiency.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Animal Experiment Simulation Platform Endoscopic Thyroidectomy

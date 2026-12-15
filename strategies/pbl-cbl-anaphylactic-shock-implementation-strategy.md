@@ -49,6 +49,9 @@ The article's lessons for practice state that "Combined PBL-CBL can be applied t
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](../claims/pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) [+W]
 - [The PBL-CBL method consumed more student learning time than traditional LBL](../claims/pbl-cbl-more-learning-time.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Exercise caution when selecting a single teaching method; consider disciplinary characteristics and student demographics, and weigh combined approaches](caution-single-method-selection-neurology.md)

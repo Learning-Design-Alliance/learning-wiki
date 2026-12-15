@@ -41,6 +41,9 @@ The article recommends that policymakers "provide teachers with relaxation-based
 
 - [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](../claims/lpp-relaxation-increase-positive-emotion-expression.md) [+W]
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Implement contemplative meditation practices across educational settings, including disadvantaged ones](implement-contemplative-practices-in-schools.md)

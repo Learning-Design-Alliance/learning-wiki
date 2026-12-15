@@ -58,6 +58,9 @@ Self talk logging converts private, fleeting cognition into an inspectable artif
 4. Have learners review their own logs after several sessions to identify recurring patterns and reframe negative self-statements into instructional ones.
 5. Close the loop with [Check-ins](../elements/check-in.md) or instructor feedback on log entries, and use entries as [Assessment for Learning](../principles/assessment-for-learning.md) data to adjust instruction.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](think-aloud-modeling.md) — the oral, transient counterpart; logging adds persistence and reviewability

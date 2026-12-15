@@ -62,6 +62,9 @@ Inquiry can produce strong conceptual gains, but only when it is scaffolded: ung
 5. Require learners to construct claims supported by evidence ([Evidence-Based Reasoning](../elements/evidence-based-reasoning.md)) and argue from data in [Class Discussion](../elements/class-discussion.md)
 6. Close the cycle with [Model Revision](../elements/model-revision.md) — learners explicitly compare their revised explanation to their initial one, and the instructor consolidates the canonical science
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — inquiry applied to rich, realistic scenarios rather than laboratory phenomena

@@ -44,6 +44,9 @@ The article recommends that "Occupational therapy educators and clinical mentors
 - [Professional identity total scores did not change significantly after OSCE, although most professional identity items increased significantly (P < .05)](../claims/osce-pi-total-no-change-items-increase.md) [~W]
 - [The correlation between professional identity and self-efficacy increased from before (r = .354) to after OSCE (r = .581)](../claims/pi-self-efficacy-correlation-increased-after-osce.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - Osce Simulation Learning Course Ot

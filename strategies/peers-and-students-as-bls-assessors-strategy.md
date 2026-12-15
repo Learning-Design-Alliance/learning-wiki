@@ -45,6 +45,9 @@ The article recommends including trained school children and medical students al
 - [Peers judged more examinations as failed than professionals (43 vs 22 of 339 ratings)](../claims/peers-fail-more-bls-examinations-than-professionals.md) [~W]
 - [Peers rate school children more strictly than professionals on three specific BLS items](../claims/peers-rate-bls-items-more-strictly-than-professionals.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 - 
 

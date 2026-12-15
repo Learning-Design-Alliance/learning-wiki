@@ -46,6 +46,9 @@ The article recommends making peer feedback and exemplar analysis core curriculu
 - [Providing peer feedback can be more beneficial than receiving it because it is more cognitively engaging](../claims/providing-peer-feedback-more-cognitively-engaging.md) [+W]
 - [Students report awareness of feedback-acting strategies but experience difficulty carrying them out](../claims/students-aware-of-strategies-but-fail-to-act.md) [+W]
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out Exemplar examination, Feature identification
+
 ## Related Strategies
 
 - [Embed feedback literacy programme-wide and extend LMSs for feedback storage, retrieval and loop-closing](programme-wide-embedding-and-lms-feedback-repository.md)

@@ -50,6 +50,9 @@ The intervention combined several instructional methods: an online inquiry task 
 - [Task topic order was associated with sourcing performance and with individual change during the intervention](../claims/topic-order-associated-with-sourcing-performance.md) [~W]
 - [Students with the weakest pre-intervention sourcing skills showed the clearest positive change during the intervention](../claims/weakest-sourcing-skills-benefited-most.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structuring Group Work](structuring-group-work.md)

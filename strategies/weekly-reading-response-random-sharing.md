@@ -43,6 +43,9 @@ A recurring active-reading routine: students write a thoughtful weekly response 
 - [Post-course, NE290 students reported gains toward the ethical-responsibility and new-knowledge ABET outcomes but rated the teamwork outcome lowest](../claims/ne290-abet-outcomes-survey-results.md) [+W]
 - [Students indicated an average self-rated jump of about 3.67 points in their understanding of nuclear history after completing NE290](../claims/ne290-nuclear-history-understanding-jump.md) [+W]
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Read and respond
+
 ## Related Strategies
 
 - [Weekly Student Reflection](weekly_student_reflection.md)

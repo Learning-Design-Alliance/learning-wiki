@@ -58,6 +58,9 @@ Strengths-based differentiation works because it pairs compensatory access with 
 5. **Build self-regulation routines.** Have learners plan with their strengths, monitor progress, and reflect — moving responsibility from teacher to student over time.
 6. **Review and revise.** Reassess profiles periodically; strengths and challenges shift with content and development.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — a strength is often existing knowledge; surfacing it is the first move in leveraging it

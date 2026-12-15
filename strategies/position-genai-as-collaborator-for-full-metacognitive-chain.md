@@ -41,6 +41,9 @@ The article's findings motivate designing tasks in which students exchange ideas
 ### Affordances
 - [Genai Role Four Category Taxonomy](../research-methods/four-role-taxonomy-of-genai-roles-instructor-enhancement-tool-replacement-tool-collaborato.md)
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

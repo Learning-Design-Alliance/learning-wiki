@@ -58,6 +58,9 @@ Asset-based framing changes the diagnostic starting point of instruction: assess
 4. Structure contribution: use [Collaborative Learning](../principles/collaborative-learning.md) and [Class Discussion](../elements/class-discussion.md) formats in which every learner holds knowledge others need.
 5. Give strengths-first feedback: sequence [Assessment for Learning](../principles/assessment-for-learning.md) feedback to name demonstrated capability before next steps.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the core instructional move that operationalizes asset framing at the start of a lesson

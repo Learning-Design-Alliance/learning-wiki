@@ -43,6 +43,9 @@ This strategy implements the Maintain step of the LSPPDM framework as an additio
 
 - [Nursing students taught neonatal resuscitation through the 6-step LSPPDM pedagogy achieved significantly higher technical skill score gains than students taught through the traditional 2-step method](../claims/lsppdm-higher-technical-skill-gain.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)

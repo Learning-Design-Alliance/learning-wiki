@@ -36,6 +36,9 @@ This strategy specifies how to prompt AI during prototyping: name the specific d
 ### Target Learning Goals
 - Producing targeted, useful AI outputs for prototype design
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Maintain shared logs of decisions, feedback, and AI inputs to make design decisions visible](shared-logs-decisions-feedback-ai-inputs.md)

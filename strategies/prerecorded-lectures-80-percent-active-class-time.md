@@ -47,6 +47,9 @@ This is the concrete recipe the article used in its blended learning semester. A
 - [83% of students in the blended semester preferred the blended format over a traditional lecture format when given the option](../claims/students-prefer-blended-format-83-percent.md) [+W]
 - [Most surveyed medical students preferred pre-class online videos with in-class case discussion over traditional lecture](../claims/students-prefer-flipped-video-case-format.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use pre-recorded sub-lectures of roughly 10 minutes with interspersed graded assessments, and use synchronous time for active engagement](short-prerecorded-sublectures-interspersed-assessments.md)

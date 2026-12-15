@@ -42,6 +42,9 @@ Because getting Grade 9 students to ask and research their own physics questions
 
 - [Student performance-task artifacts (research reports and Tracker *.TRZ files) suggest students behaved like scientists in classroom context](../claims/tracker-artifacts-indicate-scientist-like-behaviour.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Three recommendations for improving Tracker-based kinematics instruction](tracker-improvement-recommendations-strategy.md)

@@ -103,6 +103,9 @@ Racial identity work functions as a form of [Scaffolding](../principles/scaffold
 - [Belonging](../elements/belonging.md) — teachers who understand racial identity dynamics are better positioned to signal that students' identities are valued, supporting belonging interventions [Belonging interventions improve outcomes.](../claims/belonging-interventions-improve-outcomes.md) [+S]
 - [Considering the Opposite](../principles/considering-the-opposite.md) — a concrete reflection technique: deliberately entertaining alternative interpretations of a disciplinary decision or low expectation reduces biased judgment [Considering the opposite reduces bias.](../claims/considering-the-opposite-reduces-bias.md) [+M]
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Building Empathy](../principles/building-empathy.md) — perspective-taking exercises that complement identity reflection with structured empathy practice

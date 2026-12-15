@@ -58,6 +58,9 @@ Corroboration tasks push students beyond single-source reading and toward evalua
 5. Where sources disagree, require students to explain the discrepancy and judge which source is more reliable ([Case Studies](../elements/case-studies.md) work well for this).
 6. Fade the rule: replace the count with a lateral-reading check — "What do other sites say about *this* source?" — as students gain experience.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a broader fact-checking framework the 3-source rule can sit inside

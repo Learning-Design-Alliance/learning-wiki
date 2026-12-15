@@ -57,6 +57,9 @@ Classroom pride strategies work primarily through social-affective mechanisms: p
 5. Extend recognition to families through newsletters, conferences, and back-to-school events, converting classroom pride into family pride.
 6. Periodically hand recognition over to learners (peer nominations, class celebrations) to build autonomy and shared ownership [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M].
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — regular emotional temperature-taking sustains the positive climate that pride strategies depend on

@@ -36,6 +36,9 @@ Before completing a communicative task, learners watch short subtitled videos of
 ### Target Learning Goals
 - task familiarity with useful vocabulary and sentence structures; increased negotiation of meaning during task completion
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Videos](videos.md)

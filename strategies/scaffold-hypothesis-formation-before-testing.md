@@ -43,6 +43,9 @@ Based on the finding that confusion after scan outcomes reflected disconfirmed h
 - [Students experienced less confusion after positive scan results than after negative scan results](../claims/less-confusion-after-positive-scan.md) [+W]
 - [Joy during relevant book reading and confusion after positive scans positively predicted overall game score, while total worksheet submissions negatively predicted it](../claims/regression-contextual-emotions-predict-game-score.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Predict
+
 ## Related Strategies
 
 - [Embed the ReACT reasoning-acting-observing-reflecting cycle in tutoring systems to mirror inquiry-based learning](react-cycle-inquiry-based-learning.md)

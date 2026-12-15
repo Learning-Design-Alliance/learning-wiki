@@ -57,6 +57,9 @@ Time on task only pays off when it is *active* and *focused*: passive seat time 
 5. [Assess performance](../elements/assess-performance.md) frequently and redistribute time toward skills with low success rates
 6. Schedule repeated, spaced encounters with the same content across sessions [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Direct Instruction](../patterns/direct-instruction.md) — the scripted high-response-rate teaching model this strategy most often accompanies

@@ -47,6 +47,9 @@ This implementable activity recipe comes from the paper's worked example: in a c
 - [PBL case vignettes cast trainee-physicians as problem-solvers of individual biomedical problems abstracted from social circumstances](../claims/pbl-case-vignettes-cast-problem-solvers.md) [+W]
 - [Review reports that PBL curriculum cases seldom articulated patient race unless tied to racialized genetic risk factors](../claims/pbl-cases-seldom-articulate-patient-race.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

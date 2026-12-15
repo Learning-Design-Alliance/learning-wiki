@@ -44,6 +44,9 @@ The article's stated purpose is measuring dynamic forces players apply to frets 
 - [Sensor-based force measurement discriminates skill levels, with experts suturing faster and with lower applied force than novices](../claims/force-sensing-discriminates-surgical-skill.md) [+W]
 - [Novice surgeons show significant pre- to post-training decreases in mean axial port force, mean torque, and mean tissue interaction force during TaTME purse-string suturing](../claims/force-torque-decrease-after-tatme-training.md) [+W]
 
+## Related Patterns
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): carries out Capture and display
+
 ## Related Strategies
 
 - [Provide real-time multimodal feedback during early training, then withdraw guidance for unassisted assessment to prevent over-reliance](guided-practice-then-unassisted-assessment.md)

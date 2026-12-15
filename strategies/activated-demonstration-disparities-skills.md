@@ -41,6 +41,9 @@ For skill gaps, the article recommends bedside teaching, demonstration, and acti
 ### Affordances
 - [Test Model Teaching Health Care Disparities](../products/the-test-model.md)
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Structured mentorship system in which trained nurse mentors deliver EBP education, bedside teaching and ongoing monitoring](nurse-mentor-ebp-monitoring-strategy.md)

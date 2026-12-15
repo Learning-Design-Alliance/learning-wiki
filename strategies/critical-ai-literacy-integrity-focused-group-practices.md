@@ -38,6 +38,9 @@ The review frames responsible GenAI use in group work as a matter of academic in
 - academic integrity in collaborative work
 - critical evaluation of AI-generated outputs
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Renew writing assessment and integrity practice through AI-literacy instruction, process-focused assessment design, and contextual detector training](genai-literacy-and-process-focused-assessment-renewal.md)

@@ -42,6 +42,9 @@ During outdoor data acquisition the article recommends that students be prompted
 - [Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps](../claims/faculty-stimulate-thinking-on-competence-gaps.md) [+W]
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](../claims/sbl-collaborative-learning-reflection-questioning.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Predict
+
 ## Related Strategies
 
 - [Field Journals](field-journals.md)

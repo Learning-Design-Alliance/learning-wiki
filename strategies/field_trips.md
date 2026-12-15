@@ -59,6 +59,9 @@ Field trips work as learning events when they are integrated into instruction ra
 4. Immediately after, consolidate through [Class Discussion](../elements/class-discussion.md), reflective writing, or artifact creation.
 5. Apply the experience back to classroom content through an [Application](../elements/application.md) task that requires learners to use what they observed.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Experience
+
 ## Related Strategies
 
 - Activating prior knowledge — the pre-visit phase is a high-leverage instance of this strategy

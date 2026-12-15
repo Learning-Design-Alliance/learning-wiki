@@ -45,6 +45,9 @@ The strategy promotes learner responsibility during bedside teaching to enhance 
 
 - [Students engage more and retain greater knowledge through active participation than lecture-based teaching, per trials the article cites](../claims/active-participation-beats-didactic-bedside.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 
 - [Structured tutor-guided debriefing to drive reflective observation and abstract conceptualisation](structured-debriefing-reflection-bedside.md)

@@ -42,6 +42,9 @@ For scaling and sustaining the intervention when trainees are scattered at dista
 - [Community midwives' OSCE B (bag-mask ventilation and decision-making) pass rates rose from pre-test to post-test after each of three simulation-based high-frequency HBB training sessions, in one uncontrolled pre-post study](../claims/hbb-osce-b-improved-each-training.md) [+M]
 - [HBB knowledge and OSCE A pass rates rose significantly from pre-test to post-test after trainings one and two only, with no significant change after the third session, in one uncontrolled pre-post study](../claims/hbb-knowledge-osce-a-improved-first-two-trainings.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Deliver periodic, structured, precise HBB trainings as short one-day sessions at two-month intervals with ongoing quality monitoring through blended learning modalities.](periodic-structured-hbb-blended-training-strategy.md)

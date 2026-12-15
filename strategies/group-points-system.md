@@ -57,6 +57,9 @@ Group points operationalize [Behaviorism](../theories/behaviorism.md) at the gro
 4. Convert points into rewards every team can plausibly earn — privileges, choice time, recognition — rather than a single winner-take-all prize.
 5. Rotate team membership periodically and debrief what helped teams succeed, converting the point system into explicit instruction on collaboration.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Good Behavior Game](../products/good-behavior-game.md) — a behavior-focused variant of the same group contingency mechanism

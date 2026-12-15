@@ -40,6 +40,9 @@ Because both instructional groups showed significant competency decline at least
 
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](../claims/spinal-manipulation-skills-decline-six-months.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

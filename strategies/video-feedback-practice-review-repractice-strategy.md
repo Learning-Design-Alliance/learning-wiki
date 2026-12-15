@@ -44,6 +44,9 @@ The video feedback intervention gave each nursing student three minutes to pract
 - [Before training, the two groups showed no significant differences in CPR knowledge, skill scores, or technique performance](../claims/no-pre-training-differences-between-groups.md) [+W]
 - [Post-training BLS knowledge scores are significantly higher in the infographic group than in the video feedback group, though the article questions the practical relevance of the small difference](../claims/infographic-group-higher-post-training-bls-knowledge.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Deliver infographic-based CPR education through a messaging group with scheduled nightly content and discussion time](telegram-infographic-delivery-strategy.md)

@@ -68,6 +68,9 @@ Blended designs outperform either mode alone when the two components are deliber
 4. **Close the loop.** Use pre-class quiz data to focus the live session; use live-session observations to adjust the next online module ([Supportive Information](../elements/supportive-information.md)).
 5. **Assess and report.** Track participation and performance across both strands; gather learner feedback each cycle.
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Flipped Classroom](../principles/flipped-learning.md) — the most researched blended variant; inverts the content/practice split

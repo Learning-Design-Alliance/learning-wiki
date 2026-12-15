@@ -51,6 +51,9 @@ Across all three purposes, the article's moderator analyses point to the same de
 - [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+W]
 - [Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases](../claims/student-pressure-shifts-ai-toward-answers.md) [~W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Calibrate assistant support forms to preserve users' cognitive participation rather than making every interaction tutor-like](calibrate-llm-support-forms-for-cognitive-participation.md)

@@ -47,6 +47,9 @@ Because most residents rarely appraise the evidence behind online materials, the
 - [ChatGPT users differentiated information less (never by credibility) and rarely verified information compared to Google users](../claims/chatgpt-reduced-differentiation-verification.md) [+W]
 - [GPs prefer pre-appraised evidence sources over independently searching and appraising primary research](../claims/gps-prefer-pre-appraised-evidence-sources.md) [~W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Use expert-defined topics and topic modeling to prioritize and organize FOAM resources for residency curricula](nlp-prioritize-organize-foam-resources.md)

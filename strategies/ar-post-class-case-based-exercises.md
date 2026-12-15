@@ -41,6 +41,9 @@ The authors recommend using AR after class rather than before, since students pr
 
 - [Students preferred post-class AR-assisted learning over pre-class use (73.68% vs. 26.32%)](../claims/ar-obgy-post-class-preference.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

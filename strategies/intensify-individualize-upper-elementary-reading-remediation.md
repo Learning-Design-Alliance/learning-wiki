@@ -46,6 +46,9 @@ Based on null treatment effects despite substantial growth in both conditions, t
 - [Neither implementation fidelity nor amount of researcher-provided intervention time predicted differential reading outcomes in the treatment group](../claims/fidelity-and-intervention-time-not-related-to-outcomes.md) [+M]
 - [School-provided additional reading intervention (ARI) was negatively related to decoding and fluency outcomes in exploratory covariate models](../claims/ari-negatively-related-to-reading-outcomes.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Intensive Individual Intervention
+
 ## Related Strategies
 
 - [Individualize intervention component time and intensity for students at the lowest achievement levels rather than relying on a standardized protocol](individualize-component-time-lowest-achievers.md)

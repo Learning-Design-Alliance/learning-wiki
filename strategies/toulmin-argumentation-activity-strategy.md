@@ -43,6 +43,9 @@ The study employed seven scientific argumentation-based activity types — devel
 
 - [Interviewed students named competing theories, news and concept cartoons as their favourite argumentation activities, giving reasons that differed by activity, chiefly easier argument creation and better expression of ideas](../claims/absl-favorite-activities-ranking.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement ABSL lessons through structured argumentation activities sequenced within the 5E instructional model](absl-5e-argumentation-activity-sequence-strategy.md)

@@ -72,6 +72,9 @@ Generating questions is a form of generative processing: learners must select co
 4. Require learners to answer their own or a partner's questions — closing the loop is what converts asking into learning.
 5. Gradually fade the stems as learners internalize the question types ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - Reciprocal Teaching — pairs question generation with summarizing, clarifying, and predicting in a role-exchange format

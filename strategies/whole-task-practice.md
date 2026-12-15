@@ -57,6 +57,9 @@ Whole task practice supports schema construction by letting learners experience 
 4. Have learners perform whole tasks with [Scaffolding](../elements/scaffolding.md) (performance constraints, prompts, checklists), fading support across tasks within the class ([Fading](../elements/fading.md)).
 5. Provide [Practice](../elements/practice.md) on multiple varied tasks per class, then move to the next complexity class; embed brief part-task drills only for subskills that need automation.
 
+## Related Patterns
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Part-Task Practice](../elements/part-task-practice.md) — the complementary strategy for automating subskills; whole task practice provides integration, part-task practice provides fluency

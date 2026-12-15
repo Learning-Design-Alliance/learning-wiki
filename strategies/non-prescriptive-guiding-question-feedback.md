@@ -38,6 +38,9 @@ The article recommends that instead of offering direct answers or evaluation out
 - independent framework construction
 - deep reflective engagement
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Question-based eLearning Design](question-based_elearning_design.md)

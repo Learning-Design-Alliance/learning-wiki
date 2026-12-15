@@ -43,6 +43,9 @@ The article describes an integrated teaching method in which "an modified Mini-C
 
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](../claims/mini-cex-sbar-improves-clinical-skills-not-theory.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use an SBAR-inspired observation grid to structure and assess nurse-patient communication during simulation](sbar-grid-assess-patient-communication-simulation.md)

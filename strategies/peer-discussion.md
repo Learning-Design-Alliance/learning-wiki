@@ -58,6 +58,9 @@ Discussion works because articulating ideas to a peer forces retrieval and elabo
 4. Circulate and listen, intervening with questions rather than answers ([Coaching](../elements/coaching.md)).
 5. Reconvene for whole-group synthesis in which the instructor names the key ideas and resolves remaining misconceptions ([Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Peer discussion
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md) — a tightly scripted vote-discuss-revote implementation of peer discussion

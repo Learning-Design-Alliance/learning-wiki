@@ -59,6 +59,9 @@ Jigsaw converts passive content coverage into active peer teaching, with each le
 4. **Teach-back:** students return to home groups and teach their segment; teammates take notes on each segment using a shared organizer.
 5. **Synthesize and assess:** the group or individual integrates all segments (timeline, concept map, solution to a problem requiring all pieces), followed by individual accountability such as a quiz covering every segment.
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Form research groups
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a lighter-weight peer-interaction structure; jigsaw adds interdependence and expert specialization

@@ -43,6 +43,9 @@ The article concludes that "the blend itself will focus on optimizing the mix of
 ## Claims
 
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Select technology-based learning elements intentionally across four design considerations, chosen to align with stakeholders and learning theory](intentional-selection-four-design-considerations.md)

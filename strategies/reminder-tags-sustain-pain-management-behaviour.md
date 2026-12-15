@@ -43,6 +43,9 @@ To maintain possible positive behaviour following the intervention, the article 
 
 - [Nurses wanted more opportunity to learn how colleagues manage Teach-Back and more visual reminders to maintain use](../claims/nurses-wanted-peer-learning-and-visual-reminders.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Supplement game-based learning with reinforcement strategies such as periodic refresher sessions and adaptive difficulty to sustain patient safety competency](gbl-reinforcement-refresher-strategy.md)

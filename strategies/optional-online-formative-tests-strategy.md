@@ -46,6 +46,9 @@ The article recommends exploring repeated online formative MCQ tests with automa
 - [Online formative test scores correlated positively and significantly with summative scores in the online group (r2 = +0.328, p = 0.008)](../claims/online-formative-summative-correlation.md) [+M]
 - [Paper-based formative test scores showed a weaker, non-significant correlation with summative scores in the control group (r2 = +0.176, p = 0.076)](../claims/paper-formative-summative-correlation-weak.md) [~M]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 - 
 

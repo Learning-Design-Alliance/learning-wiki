@@ -38,6 +38,9 @@ The authors recommend that advanced simulation-based scenarios be embedded into 
 - teamwork development
 - communication and decision-making under pressure
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Incorporate clinical simulation with structured debriefing into nursing education planning for biosafety and emotional management](simulation-debriefing-biosafety-planning-strategy.md)

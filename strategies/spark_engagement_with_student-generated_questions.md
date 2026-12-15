@@ -79,6 +79,9 @@ Student question generation increases engagement and investment because learners
 4. **Investigate** — students pursue answers through research, experiments, text study, or structured [class discussion](../elements/class-discussion.md), with the teacher providing scaffolds and [assessment](../elements/assessment.md) checkpoints rather than answers.
 5. **Report and reflect** — students share findings, evaluate which questions were answered and which remain open, and generate new questions, making the cycle recursive.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — surfacing what students know sharpens the questions they can ask

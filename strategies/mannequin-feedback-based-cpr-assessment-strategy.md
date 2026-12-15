@@ -44,6 +44,9 @@ The article's method combines a theoretical questionnaire with practical mannequ
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](../claims/feedback-based-cpr-training-improves-compression-performance.md) [+W]
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](../claims/real-time-feedback-improves-cpr-quality-simulation.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)

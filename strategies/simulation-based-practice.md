@@ -60,6 +60,9 @@ Simulation works because it enables high-volume, low-stakes [practice](../elemen
 5. Repeat with varied scenarios and increasing difficulty, fading support as competence grows ([Fading](../elements/fading.md))
 6. Assess transfer on a *different* scenario than those practiced
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Deliberate Practice](../principles/deliberate-practice.md) — simulation is the delivery vehicle; deliberate practice defines the effortful, feedback-rich quality bar

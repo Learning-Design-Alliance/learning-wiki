@@ -45,6 +45,9 @@ The review recommends that educators encourage students to engage in activities 
 - [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](../claims/autonomous-motivation-behavioural-outcomes.md) [+W]
 - [Self-determined motivation is positively associated with cognitive outcomes including reflection and psychosocial beliefs](../claims/autonomous-motivation-cognitive-outcomes.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 - 
 

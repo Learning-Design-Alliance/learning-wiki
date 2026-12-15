@@ -42,6 +42,9 @@ The article catalogs methods for improving peer-review quality, including "calib
 - [Holding participants accountable for critique quality (not evaluation accuracy) improves review outcomes](../claims/accountability-for-critique-quality-improves-reviews.md) [+W]
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](../claims/peer-assessment-structured-criteria-improve-learning.md) [~W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Calibrate on an anchor draft
+
 ## Related Strategies
 
 - [Peer Assessment](peer_assessment.md)

@@ -49,6 +49,9 @@ This strategy adds an IVR-based training simulation focused on a specific proced
 - [IVR training does not significantly reduce procedure time (prescan or tip tracking) compared to e-learning alone](../claims/ivr-training-no-procedure-time-difference.md) [-W]
 - [IVR training significantly reduces the proportion of surface punctures relative to successful cannulations compared to e-learning alone](../claims/ivr-training-reduces-surface-punctures.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)

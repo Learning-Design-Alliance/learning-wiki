@@ -46,6 +46,9 @@ The video production strategy highlights essential assessment aspects through sp
 - [Fusing pose information from multiple camera views makes the model's pose-related ratings more robust than single-view human judgements, which are limited by participant angle and initial posture.](../claims/multiview-fusion-robust-pose-ratings.md) [+W]
 - [Recording angle alone does not affect self-reported cognitive load during video observation or task execution](../claims/recording-angle-no-cognitive-load-effect.md) [-W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Remotely delivered hands-on suturing workshop using multi-angle streaming and peer review via video conferencing](remote-hands-on-suturing-workshop-strategy.md)

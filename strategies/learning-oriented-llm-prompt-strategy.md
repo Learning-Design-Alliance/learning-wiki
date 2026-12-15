@@ -43,6 +43,9 @@ Drawing on the discourse of the learning- and skill-oriented creator groups, the
 
 - [Viewers of learning-oriented content describe ChatGPT as a tutor or thinking partner, while viewers of output-oriented content raise over-reliance and cognitive-offloading concerns](../claims/viewer-comments-diverge-by-framing.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Questioning Techniques to Address Errors](questioning_techniques_to_address_errors.md)

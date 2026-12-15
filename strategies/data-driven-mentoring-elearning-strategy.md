@@ -43,6 +43,9 @@ The article's concluding recommendations for improving clinical skills of CDSA u
 - [Retrospective analysis of CDSA data patterns across 20,085 pediatric consultations identified 10 of 16 health centers with irregular data patterns signaling potential clinical skill gaps](../claims/cdsa-data-patterns-flag-skill-gap-health-centers.md) [+W]
 - [More complex measures done by healthcare workers in the consultation room were often skipped: respiratory rate (43%), heart rate (37%), blood oxygen saturation (33%)](../claims/complex-vital-signs-frequently-skipped.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Targeted training emphasizing the importance of each measurement, case-based training on real scenarios, and revised contextual alerts with mandatory justifications for skipped measurements](targeted-training-measurement-relevance-strategy.md)

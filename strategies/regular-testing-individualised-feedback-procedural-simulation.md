@@ -45,6 +45,9 @@ The article recommends testing procedural skills throughout a learning program i
 - [TEL does not change the speed of timed laparoscopic task performance compared with a standard simulation program](../claims/tel-no-difference-task-completion-times.md) [~W]
 - [Both TEL and control groups improved significantly in thread transfer time from beginning to end of the program, with no between-group difference](../claims/thread-transfer-improvement-both-groups.md) [~W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Provide regular simulation training for all providers, with additional individualised training for those lacking competency](regular-simulation-training-all-providers-strategy.md)

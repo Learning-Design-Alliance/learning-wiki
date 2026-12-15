@@ -36,6 +36,9 @@ The program's recommended implementation involves "a dedicated 30- to 60-minute 
 ### Target Learning Goals
 - Reading practice quantity and quality, reading comprehension, and progress monitoring toward individual reading goals
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Independent Reading](independent-reading-time.md)

@@ -42,6 +42,9 @@ The article recommends that educators adopt ICT-based alternative assessments co
 - [Undergraduates using the PROMPTa ICT-based alternative assessment platform outperformed a traditionally assessed control group on writing post-test scores](../claims/prompta-raises-undergraduate-writing-posttest.md) [+M]
 - [Rubric-based scoring in the PROMPTa study showed strong intra-rater and moderate-to-strong inter-rater reliability](../claims/prompta-rater-reliability-estimates.md) [+M]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Plan multifaceted feedback combining corrective and cognitive feedback, expert worksheet models, and peer observation under rubrics](planned-corrective-cognitive-feedback-case-flipped.md)

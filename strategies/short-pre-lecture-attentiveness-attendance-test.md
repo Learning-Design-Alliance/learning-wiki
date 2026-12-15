@@ -37,6 +37,9 @@ Because variable questions can be created quickly and manipulated conveniently, 
 ### Target Learning Goals
 - checking attentiveness and knowledge of the lecture topic; registering attendance
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Use Single and Multiple Choice variable tests as a repeated-practice simulator and for individualized review tests](variable-test-simulator-repeated-practice.md)

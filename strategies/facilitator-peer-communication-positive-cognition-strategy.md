@@ -36,6 +36,9 @@ The article recommends that facilitators actively manage communication among pee
 ### Target Learning Goals
 - Postoperative patient assessment and vital sign measurement skills
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Use debriefing to enable multiple viewpoints, shared cognitive resources, and challenge students' assumptions to foster critical thinking](debriefing-multiple-viewpoints-critical-thinking.md)

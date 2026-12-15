@@ -49,6 +49,9 @@ The review recommends integrating retrieval practice into educational practice, 
 - [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]
 - [Spaced Retrieval Improves Retention](../claims/spaced-retrieval-improves-retention.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

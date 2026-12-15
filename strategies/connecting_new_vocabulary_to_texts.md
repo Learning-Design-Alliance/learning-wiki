@@ -58,6 +58,9 @@ Vocabulary learned in context is more durable because the surrounding text suppl
 4. After reading, engage learners in using the words — discussion, writing, or [Analogies](../elements/analogies.md) to familiar concepts ([Practice](../elements/practice.md))
 5. Revisit the words in spaced, varied contexts over subsequent lessons [~S]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — word explanations land better when connected to what learners already know

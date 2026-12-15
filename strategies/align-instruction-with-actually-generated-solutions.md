@@ -41,6 +41,9 @@ The authors' second design recommendation is that "the explicit instruction phas
 - [Students' generated solutions rarely matched the erroneous solutions included in the explicit instruction phase](../claims/mismatch-generated-instructed-solutions-bayesian.md) [-W]
 - [Including typical student solutions in explicit instruction showed no significant effect on conceptual knowledge in the Bayesian-reasoning replication](../claims/typical-solutions-instruction-no-effect-bayesian.md) [-W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Provide feedback in the problem-solving phase to foster negative knowledge and multiple solution attempts](feedback-in-problem-solving-phase-negative-knowledge.md)

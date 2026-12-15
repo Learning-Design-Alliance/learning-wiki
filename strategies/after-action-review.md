@@ -58,6 +58,9 @@ AARs work because they force comparison between expected and observed outcomes, 
 5. Ask: *What will we do differently?* — commit to specific, testable adjustments for the next cycle.
 6. Record lessons and revisit them at the start of the next attempt, closing the loop with [Practice](../elements/practice.md).
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - Structured debriefing in simulation-based education — the clinical adaptation of the same four-question protocol

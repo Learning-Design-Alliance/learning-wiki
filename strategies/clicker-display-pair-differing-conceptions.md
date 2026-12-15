@@ -40,6 +40,9 @@ Two-way clickers with LCD displays let students both send and receive data, such
 ### Affordances
 - [Peer Instruction Vote Threshold Cycle](../designs/peer-instruction-vote-threshold-cycle.md)
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Peer discussion
+
 ## Related Strategies
 
 - [Classroom Response Systems](classroom-response-systems.md)

@@ -45,6 +45,9 @@ Based on the trial's treatment outcomes, the authors recommend that computer edu
 - [Computer anxiety scores among teachers do not significantly differ by working experience at posttest or follow-up](../claims/computer-anxiety-no-working-experience-difference.md) [~W]
 - [No significant interaction effects of group with gender or with working experience on computer anxiety](../claims/no-group-interactions-computer-anxiety.md) [~W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Provide in-service training, workshops, seminars and conferences on ICT utilization for teachers](in-service-ict-training-for-teachers.md)

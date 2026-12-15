@@ -41,6 +41,9 @@ The article describes forming mutual learning teams by distributing students acc
 - [Homogeneous grouping for reading instruction and heterogeneous grouping for discussion groups each serve distinct purposes](../claims/mixed-homogeneous-heterogeneous-grouping.md) [~W]
 - [A practice-framework article, quoting Johnston and Wildy (2016), reports that the literature generally finds attainment grouping (streaming) harms learning outcomes, while noting the research is contested](../claims/streaming-impacts-negatively-on-learning-outcomes.md) [-W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out Set the course frame
+
 ## Related Strategies
 
 - [Heterogeneous team grouping with peer tutoring within CBI lessons](heterogeneous-team-grouping-peer-tutoring-cbi.md)

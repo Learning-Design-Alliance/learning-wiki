@@ -50,6 +50,9 @@ The article recommends transferring prediction models of the kind it validated i
 - [The most important kindergarten predictors of Grade 6 MD are RAN, spatial relations, arithmetic skills, number concepts, attention-orientation, and counting](../claims/top-predictors-md-ran-spatial-attention.md) [+M]
 - [Only four screeners demonstrated acceptable diagnostic accuracy for distinguishing children with or at-risk of mathematical learning difficulties](../claims/four-screeners-acceptable-diagnostic-accuracy.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use the SYMP Test as a quick screening measure to identify children at risk for mathematical difficulties or dyscalculia](symp-screening-at-risk-children-strategy.md)

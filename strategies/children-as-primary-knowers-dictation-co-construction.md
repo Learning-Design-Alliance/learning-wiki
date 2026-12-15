@@ -40,6 +40,9 @@ In the Modena project, five-year-olds work collaboratively to co-construct texts
 ### Affordances
 - [Anatomy Of Autonomy In Early Literacy](../theories/anatomy-of-autonomy-in-early-literacy.md)
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Joint construction
+
 ## Related Strategies
 
 - [Shared Writing](shared-writing.md)

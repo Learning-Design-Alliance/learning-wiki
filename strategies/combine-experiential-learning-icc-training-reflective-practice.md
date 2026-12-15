@@ -48,6 +48,9 @@ The article recommends that achieving awareness of intercultural communication b
 - [Watching one's own videotaped consultations made doctors aware of generic communication behaviour but did not prompt deeper reflection on intercultural communication](../claims/videotape-reflection-generic-awareness-only.md) [+W]
 - [Language barriers are the main critical incidence in intercultural medical communication, degrading nuance and empathy and prompting communication-style adaptations](../claims/language-barriers-main-critical-incidence.md) [+W]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Reflect
+
 ## Related Strategies
 
 - [Experiential intercultural training: create ambiguity, behavioural experimentation and reflection rather than centralising cultural knowledge](experiential-intercultural-training-ambiguity-reflection.md)

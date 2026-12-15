@@ -61,6 +61,9 @@ Phonemic awareness is a causal contributor to reading acquisition, and explicit 
 6. **Bridge to print.** Once segmentation is secure, attach letters to sounds so the skill transfers to decoding.
 7. **Monitor and regroup.** Progress-monitor every 1–2 weeks; exit learners who reach benchmark and regroup the rest [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S].
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Explicit Systematic Phonics Instruction](explicit-systematic-phonics-instruction.md) — the natural successor; phonemic awareness training transfers to reading only when connected to letters

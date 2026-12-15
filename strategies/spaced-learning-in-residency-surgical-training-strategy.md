@@ -43,6 +43,9 @@ Based on the trial's finding that spaced training significantly enhanced both sh
 - [Spaced training yields a significantly higher suture technique score than concentrated training at post-training](../claims/spaced-training-higher-posttraining-suture-technique.md) [+M]
 - [Spaced training produces a significantly higher total suturing score than concentrated training immediately after training](../claims/spaced-training-higher-posttraining-total-score-suturing.md) [+M]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -44,6 +44,9 @@ The IAVSE course paired real-time 3D model manipulation and anatomical jigsaw pu
 - [Students who took the IAVSE course achieved higher fourth-year medical imaging theory, practical testing, and total scores than the control group](../claims/iavse-higher-medical-imaging-scores.md) [+W]
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](../claims/vr-anatomy-teaching-improves-test-scores.md) [+W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Level check
+
 ## Related Strategies
 - Iavse Vr Course Element
 

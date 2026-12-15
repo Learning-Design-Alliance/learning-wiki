@@ -36,6 +36,9 @@ Noise exploration assignments introduce students to quantum noise and the differ
 ### Target Learning Goals
 - understanding quantum noise and its effect on program results
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Quantum hardware exploration assignments balancing authentic device access with simulator substitutes](quantum-hardware-exploration-assignments-strategy.md)

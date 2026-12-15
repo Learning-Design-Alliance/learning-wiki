@@ -49,6 +49,9 @@ Building on participants' perspectives, the article's Table 1 pairs each identif
 - [Physicians in a six-participant qualitative study reported perceived lack of preparedness before their first patient CVC placement despite prior observation and manikin training](../claims/physicians-perceive-cvc-training-insufficient-preparation.md) [+W]
 - [Design features such as straightforward access, mobile-ready platforms, self-paced modular formats, and scenario-based content are reported facilitators of e-learning implementation](../claims/e-learning-design-features-facilitators-accessibility-self-paced-scenario.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Address ethics and privacy considerations — transparency, security, student control, accountability, and informed consent — at the initial stages of MMLA design in simulation-based training](ethics-privacy-principles-mmla-simulator-design.md)

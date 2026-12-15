@@ -44,6 +44,9 @@ The study employed a modified "Seven Jump" PBL process consisting of six steps: 
 
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](../claims/bpbl-higher-academic-achievement-than-pbl-and-lecture.md) [+M]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

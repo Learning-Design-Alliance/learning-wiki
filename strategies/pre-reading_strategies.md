@@ -59,6 +59,10 @@ Pre-reading activities work primarily by supplying or activating the schema that
 5. During reading, have learners mark evidence and revisit predictions ([Annotating](../principles/annotating.md))
 6. After reading, close the loop: revisit the anticipation guide or question to consolidate and correct
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the core mechanism most pre-reading activities enact

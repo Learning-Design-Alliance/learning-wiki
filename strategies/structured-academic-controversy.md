@@ -79,6 +79,9 @@ The procedure operationalizes the finding that structured argumentation improves
 5. **Synthesize**: drop all advocacy; the four students reach a consensus position supported by the best evidence from both sides, and write a joint report ([Collaborative Learning](../elements/collaborative-learning.md)).
 6. **Debrief**: whole-class discussion of what changed in students' thinking and which evidence proved decisive ([Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Structured Academic Controversy](../patterns/structured-academic-controversy.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Debate](debate.md) — the competitive cousin; SAC differs by mandating perspective reversal and consensus rather than adjudication

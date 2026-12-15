@@ -49,6 +49,9 @@ The article recommends that instructors "modify new teaching methods by includin
 - [Combined virtual-then-jaw (V-J) training yields higher second theoretical examination scores than single-method training in preclinical implant education](../claims/vj-combined-training-higher-second-theory-scores.md) [+W]
 - [The V-J order may outperform the J-V order on theoretical scores, but not on operation scores or implant accuracy](../claims/vj-order-better-than-jv-for-theory-only.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Apply the jaw model prior to virtual reality in preclinical periodontal training](jaw-model-before-vr-periodontal-training-strategy.md)

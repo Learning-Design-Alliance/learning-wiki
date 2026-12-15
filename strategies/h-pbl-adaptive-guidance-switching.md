@@ -42,6 +42,9 @@ The review recommends that within an h-PBL course the facilitator gauge how much
 ### Affordances
 - [Hybrid Pbl Eclectic Format](../designs/hybrid-pbl-eclectic-format.md)
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Choose guidance level
+
 ## Related Strategies
 
 - [Support tutorless PBL with ongoing formative assessment and daily feedback](formative-assessment-support-tutorless-pbl.md)

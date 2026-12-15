@@ -43,6 +43,9 @@ Instructors prepare students for the conceptually and technically complex single
 - [Students overgeneralize classical optics of light beams to single photons, treating a single photon incident on a polarizer as partly transmitted and partly absorbed](../claims/single-photon-polarizer-classical-overgeneralization.md) [+W]
 - [Setting up and manipulating optics and taking and analyzing data are the most common student actions in single-photon experiment courses](../claims/single-photon-experiment-student-actions.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Ground in theory
+
 ## Related Strategies
 
 - [Balance optical-alignment practice with completing experiments through sequencing, shared setups, and instructor realignment](balance-alignment-practice-with-completion-strategy.md)

@@ -42,6 +42,9 @@ Because PPE and certain medical equipment are in actual or anticipated short sup
 - [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W]
 - [Medical students almost universally fail a proficiency standard for PPE donning and doffing after standard hospital training, including mandatory CDC video viewing.](../claims/standard-ppe-training-insufficient-procedural-proficiency.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use mental practice as a low-resource adjunct for maintaining procedural competency when clinical opportunities are scarce](mental-practice-low-resource-competency-maintenance.md)

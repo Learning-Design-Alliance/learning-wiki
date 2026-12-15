@@ -43,6 +43,9 @@ The article recommends a decisive, discontinuous response to AI capability growt
 - [GPT-5 Thinking scores 27/30 and 25/30 on the author's two comprehensive physics final exams, with errors clustered on ray tracing and circuit interpretation](../claims/gpt5-final-exam-scores-27-25-of-30.md) [+W]
 - [GPT-5 Thinking scores 24/26 (92.3%) on the TUG-K v4.0 test of understanding graphs in kinematics](../claims/gpt5-thinking-tug-k-92-percent.md) [+W]
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Documented drafting
+
 ## Related Strategies
 
 - [Rebuild problem types around modeling, authentic labs, multi-representation translation, and peer learning that AI cannot substitute for](rebuild-problem-types-modeling-labs-peer-learning.md)

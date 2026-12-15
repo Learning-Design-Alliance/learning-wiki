@@ -46,6 +46,9 @@ A discussion-section recommendation grounded in self-determination theory, achie
 - [Formative assessment is theorized to foster motivation by supporting autonomy, competence, and relatedness](../claims/formative-assessment-fosters-motivation-autonomy-competence-relatedness.md) [+W]
 - [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students do poorly compared to autonomous students](../claims/autonomy-support-versus-controlling-teaching.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Utility Value Connections](utility-value-connections.md)

@@ -42,6 +42,9 @@ The review recommends that health professionals critically assess AI technologie
 - [AI systems can produce biased or inaccurate diagnostic outputs, requiring critical teacher evaluation before integration](../claims/ai-biased-inaccurate-outputs-require-critical-evaluation.md) [+W]
 - [Regulatory oversight by bodies such as the US FDA is presented as critical for fostering trust in AI among clinicians and patients](../claims/regulatory-oversight-fosters-trust-in-ai.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Adopt unified KPIs and rigorously assess learner diversity, recommender fairness, and long-term engagement when evaluating ITS](unified-kpis-longitudinal-its-evaluation.md)

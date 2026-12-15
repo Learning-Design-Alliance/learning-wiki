@@ -60,6 +60,9 @@ Effective questioning converts passive reception into generative processing: ans
 6. **Act on the answers** — treat responses as formative data; reteach or re-sequence when answers reveal misconceptions [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S].
 7. **Close with consolidation questions** — ask learners to summarize, generate their own questions about the material, or predict applications.
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Class Discussion](../elements/class-discussion.md) — questioning is the primary engine that drives productive discussion

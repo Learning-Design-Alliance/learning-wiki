@@ -110,6 +110,9 @@ Exit tickets enact [Assessment for Learning](../principles/assessment-for-learni
 5. Open the next lesson by addressing the most common gap, and tell learners you did so; visible follow-through sustains the routine
 6. For learners whose tickets reveal persistent confusion, follow up individually ([Check-In](../elements/check-in.md))
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Post-assessment
+
 ## Related Strategies
 
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — a deeper, individualized follow-up channel for what tickets surface

@@ -43,6 +43,9 @@ The article recommends embedding assessment into the teaching cycle: "Before res
 - [Residents taught with BOPPPS combined with flipped classroom achieve significantly higher PTA clinical thinking ability scores than traditionally taught residents across all eight PTA dimensions](../claims/boppps-flipped-higher-pta-clinical-thinking.md) [+W]
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](../claims/boppps-flipped-higher-teaching-satisfaction.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Simulation-based assessment gate requiring three passed assessments before clinical intubation practice](simulation-assessment-gate-clinical-practice.md)

@@ -43,6 +43,9 @@ The study used a required online reflective discussion post after day one of sim
 - [Nervousness is the main emotion students identify after their first simulation day, and students link nerves to detrimentally influenced client interactions](../claims/nervousness-main-emotion-simulation-reflection.md) [+W]
 - [SLT student reflections are mostly similar across telehealth and in-person simulation formats, differing in four subthemes (two in client-centred communication, one in working collaboratively, one in therapeutic approaches)](../claims/reflection-similar-telehealth-in-person-four-differing-subthemes.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured debriefing session after simulation scenarios to consolidate learning points.](structured-debriefing-after-simulation.md)

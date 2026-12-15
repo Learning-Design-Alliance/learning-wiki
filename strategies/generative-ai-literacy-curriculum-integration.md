@@ -41,6 +41,9 @@ The authors recommend that educational programs treat Generative AI literacy —
 
 - [Prompt quality was significantly correlated with the effectiveness of CodeTutor's responses](../claims/prompt-quality-correlates-response-effectiveness.md) [+M]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt, Evaluate
+
 ## Related Strategies
 
 - [Integrate generative AI into PBL under educator supervision, teaching students to formulate clinical questions and critically evaluate AI responses](supervised-critical-ai-integration-pbl-strategy.md)

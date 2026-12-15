@@ -38,6 +38,9 @@ The review's synthesis of the teacher professional development and accompaniment
 - integration of digital technologies into teaching practice
 - transfer of professional learning to classroom practice
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design AI-related teacher professional development as practice-oriented, case-based and connected to teachers' real pedagogical decisions](practice-oriented-case-based-ai-professional-development.md)

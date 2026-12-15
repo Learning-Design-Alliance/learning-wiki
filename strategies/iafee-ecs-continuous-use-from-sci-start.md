@@ -42,6 +42,9 @@ The article recommends that IAFEE-ECS® "not be used only at the end of the asse
 - [IAFEE-ECS® achieved content validity with S-CVI of 0.89 in round one and 0.92 in round two](../claims/iafee-ecs-content-validity-s-cvi-rounds.md) [+W]
 - [IAFEE-ECS® demonstrated high internal consistency with Cronbach's alpha of 0.993](../claims/iafee-ecs-cronbach-alpha-reliability.md) [+W]
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use a mixed-methods assessment sequence: diagnostic inventory, structured verification tasks, and discipline-specific critique or workflow-design assignments](mixed-methods-ai-literacy-assessment-sequence.md)

@@ -47,6 +47,9 @@ The article concludes that PE teachers should take up Sport Education as a pedag
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](../claims/se-sportsmanship-no-gender-afterschool-effects.md) [~W]
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](../claims/se-within-group-gains-four-orientations-tt-null.md) [+W]
 
+## Related Patterns
+- [Season Format with Persisting Teams and Culminating Event](../patterns/season-format-with-persisting-teams-and-culminating-event.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement Sport Education as a phased season with persisting teams, non-playing roles, and a culminating event](se-phased-season-implementation-strategy.md)

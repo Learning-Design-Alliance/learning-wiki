@@ -41,6 +41,9 @@ The article recommends embedding simulator practice into residency training rath
 
 - [Participants recommend embedding simulation in curricula with structured goals, protected time and tailored facilitator feedback](../claims/simulation-curriculum-integration-protected-time-feedback.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate SSL into the nursing curriculum by blocking out dedicated time slots and attaching credits to its utilisation](integrate-ssl-curriculum-time-slots-credits.md)

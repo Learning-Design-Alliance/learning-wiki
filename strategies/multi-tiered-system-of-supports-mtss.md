@@ -79,6 +79,9 @@ MTSS operationalizes prevention over remediation: the goal is to catch strugglin
 - [Data-based decision making is the least-met full-implementation criterion while universal screening is the most-met](../claims/kansas-mtss-data-decision-making-least-met-criterion.md) [~W]
 - [Ivy Elementary staff jointly monitor progress toward goals in team meetings and organize tiered supports for students](../claims/ivy-progress-monitoring-tiered-supports.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Formative Assessment](../patterns/formative-assessment.md) — MTSS is essentially formative assessment institutionalized at the school level

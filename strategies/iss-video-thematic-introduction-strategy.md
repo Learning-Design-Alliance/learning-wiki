@@ -36,6 +36,9 @@ Die vorgeschlagene thematische Einführung zeigt ein stimmungsvolles ISS-Erdbeob
 ### Target Learning Goals
 - Verstehen, warum die ISS in der Umlaufbahn bleibt und warum ihre Geschwindigkeit gewählt wird
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Post-viewing response
+
 ## Related Strategies
 
 - [Thematische Einführung über Videos und Alltagsvorstellungen vor dem Experiment](video-einfuehrung-vor-auftriebsexperiment.md)

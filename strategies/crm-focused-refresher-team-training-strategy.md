@@ -44,6 +44,9 @@ The authors recommend follow-up training that specifically targets Crew Resource
 - [In one single-group pre-post study, physicians' total primary assessment performance was significantly better immediately after the course and at 3–4 months follow-up than before the course](../claims/simulation-course-improves-abcde-primary-assessment.md) [+W]
 - [Crisis resource management training improved NTS at follow-up in some studies, but other studies do not show retention](../claims/crm-training-nts-retention-mixed.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Include regular refresher or booster courses to maintain and advance resuscitation and teamwork competencies](regular-refresher-courses-resuscitation-skills.md)

@@ -41,6 +41,9 @@ The article's core strategy is to shift assessment from a punctual standardized 
 - [A proposed three-part process-evidence submission (deliverable, AI interaction logs, video reflection) shifts displacement upstream rather than eliminating it](../claims/three-part-process-evidence-submission.md) [+W]
 - [The article argues that a continuous portfolio of practice-related work samples gives a more comprehensive overview of student achievement than point-based assessment by exams and final theses](../claims/continuous-portfolio-comprehensive-overview.md) [+W]
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 
 - [Redesign assessment so fluency is not enough: process logs, staged drafts, in-class composition, and oral defences](assessment-redesign-visible-thinking-process.md)

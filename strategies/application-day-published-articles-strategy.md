@@ -41,6 +41,9 @@ In each module the final lecture day is devoted to examining how the technique w
 
 - [Most students reported the per-module application day examining published articles was beneficial, while a minority did not find it helpful](../claims/application-day-beneficial-majority.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - 
 

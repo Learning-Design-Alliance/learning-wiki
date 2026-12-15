@@ -40,6 +40,9 @@ The district began providing real-time early warning data reports and credit rec
 
 - [Students off track for graduation after ninth grade are less than half as likely to graduate than their on-track peers](../claims/off-track-ninth-grade-graduation-odds.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Focus school improvement efforts on the ninth-grade transition using real-time data to monitor and support at-risk freshmen](ninth-grade-on-track-data-strategy.md)

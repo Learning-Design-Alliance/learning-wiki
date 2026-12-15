@@ -43,6 +43,9 @@ SPOT gives presenters a six-point recipe for making difficult topics such as bla
 - [In WV SPOT's 2018-2019 presenter evaluation, nearly all of 80 responding ambassadors agreed or strongly agreed that K-12 students were engaged by the presentations](../claims/wv-spot-presenter-evaluations-student-engagement.md) [+M]
 - [From 2015-2019, NANOGrav SPOT ambassadors gave 150 presentations reaching 8,792 ± 1127 students in 10 states and Puerto Rico, with yearly numbers steadily increasing](../claims/nanograv-spot-reach-2015-2019.md) [+M]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Use a frontier science facility's detector search as a platform for multi-audience outreach programs](ligo-observatory-outreach-programs.md)

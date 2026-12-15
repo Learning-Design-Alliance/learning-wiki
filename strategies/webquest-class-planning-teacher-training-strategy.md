@@ -41,6 +41,9 @@ The authors recommend, in light of their results, that technologies such as WebQ
 
 - [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](../claims/webquest-enhances-spiritual-intelligence-experimental.md) [+W]
 
+## Related Patterns
+- [WebQuest](../patterns/webquest.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt Web Quest Strategy in geography teaching and train teachers in its use](adopt-web-quest-geography-teaching-strategy.md)

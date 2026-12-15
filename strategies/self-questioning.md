@@ -56,6 +56,9 @@ Self questioning works because answering a question requires retrieval and elabo
 4. Require learners to check answers against the source or feedback, and to flag unresolved questions for discussion ([Check-In](../elements/check-in.md)).
 5. Fade the stems as learners internalize the questioning routine, moving toward unprompted self-generated questions.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 - [Self-Explanation](../elements/self-explanation.md) — the complementary generative act: explaining to oneself rather than interrogating the material
 - [Retrieval Practice](retrieval-practice-activities.md) — answering questions (self-generated or otherwise) is retrieval; questioning adds the generation step

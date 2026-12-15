@@ -56,6 +56,9 @@ Morphology instruction works because it converts thousands of arbitrary word-lea
 4. Use [Analogies](../elements/analogies.md) to connect new morphemes to known words and, for English learners, to cognates in the home language.
 5. Have learners generate their own word families and test hypotheses about spelling-meaning connections, then apply analysis during connected-text reading ([Practice](../elements/practice.md)).
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Vocabulary Instruction](explicit-vocabulary-instruction.md) — morphology is the generative complement to definitional vocabulary teaching

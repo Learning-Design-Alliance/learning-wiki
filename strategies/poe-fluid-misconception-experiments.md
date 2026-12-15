@@ -45,6 +45,9 @@ The authors recommend experimental activities that confront students' ideas: "re
 - [After instruction on ideal-fluid dynamics, many students extrapolate the idea that higher speed implies lower pressure to contexts where it is not valid](../claims/students-extrapolate-higher-speed-lower-pressure.md) [+W]
 - [An important set of students maintains the everyday prior idea that greater fluid velocity implies greater pressure, which competes with the taught inverse relation](../claims/students-maintain-higher-pressure-higher-velocity-prior-idea.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use PDEODE tasks (Predict-Discuss-Explain-Observe-Discuss-Explain) to facilitate conceptual change in chemistry topics](pdeode-six-step-teaching-strategy.md)

@@ -77,6 +77,9 @@ Spacing produces substantially better long-term retention than massed study of t
 5. Adjust interval length to the retention interval: the longer until the final use of the material, the wider the gaps should be [+S].
 6. Monitor item difficulty and retire or rework items that repeatedly fail, to prevent the schedule from filling with poorly encoded material.
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Retrieval Practice](retrieval-practice-activities.md) — the active-recall mechanism that makes each spaced review effective; spacing without retrieval (mere rereading) yields much smaller gains

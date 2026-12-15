@@ -56,6 +56,9 @@ Letter strategies convert unstructured lists into a single retrieval cue, which 
 5. Schedule retrieval practice with the cue removed, spaced over time [Spaced repetition improves retention of mnemonic-cued material.](../claims/spaced-practice-improves-retention.md) [+S].
 6. Fade the mnemonic once recall is automatic, shifting learners to direct retrieval.
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Memorize it
+
 ## Related Strategies
 - [Acronyms and Acrostics](acronyms_and_acrostics.md) — the two core sub-techniques of the letter strategy
 - [Keyword Method](keyword-method.md) — imagery-based mnemonic that pairs naturally with letter cues for vocabulary

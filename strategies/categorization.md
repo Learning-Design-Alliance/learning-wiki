@@ -56,6 +56,9 @@ Expertise research shows that what distinguishes experts is not only richer know
 4. Deliver instruction that names the expert categories and explains the discriminating features — the "time for telling."
 5. Ask learners to re-sort the original set, then apply the categories to new cases ([Application](../elements/application.md)).
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Comparing cases](../elements/comparing-cases.md) — the pairwise comparison that categorization generalizes to whole sets

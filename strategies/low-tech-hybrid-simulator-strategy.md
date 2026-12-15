@@ -45,6 +45,9 @@ The article describes a concrete recipe for affordable simulation in limited-res
 - [PRONTO simulation training significantly improved provider knowledge scores in all obstetric and neonatal emergency topic areas](../claims/pronto-knowledge-gains-all-topics.md) [+W]
 - [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](../claims/pronto-provider-acceptance-ratings.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Use transportable low-technology simulation kits and in-situ simulation with locally available supplies to keep training costs low and setup simple](in-situ-low-tech-simulation-low-resource-strategy.md)

@@ -43,6 +43,9 @@ The review recommends that OSS be combined with didactic prebriefing, experienti
 - [No included study reported long-term follow-up, leaving durability of OSS effects unclear](../claims/oss-no-long-term-follow-up.md) [~W]
 - [Evidence on obesity simulation suits in healthcare education is limited and heterogeneous, with mixed effects on attitudes and empathy](../claims/oss-scoping-review-mixed-evidence.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

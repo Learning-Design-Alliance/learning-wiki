@@ -44,6 +44,9 @@ The article recommends deploying digital evaluation systems as a supplement to, 
 - [Repeated practice with the Aizhixing digital real-time evaluation system significantly reduced Class II cavity preparation operation time across four examinations](../claims/aizhixing-practice-reduces-operation-time.md) [+W]
 - [Result scores on the Aizhixing system tended to increase from earlier to later examinations after practice repetitions in one group with no comparison group, but the trend was not statistically significant](../claims/aizhixing-score-trend-not-significant.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)

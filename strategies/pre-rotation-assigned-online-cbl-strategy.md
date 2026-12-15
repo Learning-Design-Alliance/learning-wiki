@@ -44,6 +44,9 @@ The authors directed residents by email "to complete five self-directed online C
 - [Residents self-report high knowledge acquisition from online pediatric endocrinology CBL modules](../claims/online-cbl-self-reported-knowledge-gain-endocrinology.md) [+W]
 - [Kruskal-Wallis testing showed statistically significant differences between the three module categories for most survey items, driven by more strongly positive responses in the pediatric endocrinology module, but not for perceived improvement in performance](../claims/espe-cme-module-differences-kruskal-wallis.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Deploy email-based case curricula early in training to prime learners before relevant rotations](email-case-curriculum-early-in-training-priming.md)

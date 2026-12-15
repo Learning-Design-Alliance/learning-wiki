@@ -55,6 +55,9 @@ The article demonstrates that adding a VR dental implant training system to conv
 - [The article reports, citing prior systematic review evidence, that haptic-enhanced VR simulation is significantly more effective than simulation without haptics for surgical skill training, particularly in novices](../claims/haptic-enhanced-vr-more-effective-skill-training.md) [+W]
 - [VR-based surgical simulation addresses the non-reusable and expensive nature of physical oral implant training materials](../claims/vr-simulation-avoids-physical-material-waste.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)

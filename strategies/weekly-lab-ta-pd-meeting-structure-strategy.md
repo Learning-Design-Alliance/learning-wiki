@@ -47,6 +47,9 @@ This strategy describes the concrete meeting structure the article used to build
 - [Lab TAs' written reflections shifted from a traditional transmission model of education toward a student-centered view of learning across the professional development program](../claims/ta-reflections-shift-from-transmission-to-student-centered.md) [+W]
 - [Without TA engagement with the nature-of-science module, most TAs did not use the proposed strategies and their students regressed more on NoS-related E-CLASS items than on other items](../claims/without-ta-nos-engagement-students-regress-on-nos-items.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

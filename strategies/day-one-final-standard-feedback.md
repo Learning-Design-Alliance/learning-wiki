@@ -41,6 +41,9 @@ Rather than grading easy-to-hard across the semester, all feedback from day one 
 
 - [A learning-outcome-oriented programmatic assessment project shows increased student activity, measurable advancement and enhanced team communication](../claims/lo-project-increased-activity-and-communication.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Embedding safeguards: LO workshops, feedback phrased in LO terms, weekly teacher meetings, and management briefings](embedding-safeguards-lo-programmatic-assessment.md)

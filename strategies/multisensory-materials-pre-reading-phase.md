@@ -41,6 +41,9 @@ Elementary school English teachers can use colorful, attractive, and purposeful 
 - [Multisensory language teaching improves post-test reading achievement in young English learners compared with mainstream coursebook instruction.](../claims/mslt-improves-post-test-reading-achievement.md) [+M]
 - [Multisensory language teaching improves reading retention in young English learners a month after treatment, with a large effect size.](../claims/mslt-improves-reading-retention.md) [+M]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Practicing language should be face-to-face through touching, doing, and experiencing with manipulative rather than technological materials.](manipulative-over-technological-materials.md)

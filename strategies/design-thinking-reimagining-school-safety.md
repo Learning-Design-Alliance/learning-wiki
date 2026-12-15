@@ -42,6 +42,9 @@ The guide recommends design thinking as a human-centered, recursive framework fo
 ### Affordances
 - School Safety Complex Adaptive System
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design Thinking](design-thinking.md)

@@ -39,6 +39,9 @@ The review highlights Civil's (1996) work with elementary, working-class, langua
 ### Affordances
 - [Contextual Systems Model Csm](../theories/contextual-systems-model-csm.md)
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Funds of Knowledge Household Interviews](funds-of-knowledge-household-interviews.md)

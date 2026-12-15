@@ -45,6 +45,9 @@ Under the neuroqueer embodied invention theme, the article recommends that educa
 
 - [Gesturing during learning improves retention and reduces cognitive load](../claims/gesturing-during-learning-retention-load.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Mathematical Dance](mathematical_dance.md)

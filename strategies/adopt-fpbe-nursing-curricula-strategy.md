@@ -47,6 +47,9 @@ Based on its findings, the article calls on institutions to embed problem-based 
 - [FPBE students scored significantly higher on all five regulation-of-cognition aspects at post-test, with the largest gap in information management strategies](../claims/fpbe-regulation-subdomains-higher.md) [+W]
 - [FPBE students scored higher on regulation of cognition, while control students scored higher on knowledge-about-cognition subdomains](../claims/fpbe-regulation-versus-knowledge-cognition.md) [~W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

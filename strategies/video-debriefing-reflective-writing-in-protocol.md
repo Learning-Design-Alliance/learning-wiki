@@ -44,6 +44,9 @@ The protocol incorporates two concrete techniques drawn from prior studies: revi
 - [Seven undergraduate nursing students reported improved reasoning competency and understanding of the reasoning flow after using the debriefing protocol](../claims/debriefing-protocol-feasibility-focus-groups.md) [+W]
 - [Simulation education experts raised feasibility concerns about question load and learner case experience, leading to modification of the metacognition questions](../claims/expert-interviews-protocol-modification.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

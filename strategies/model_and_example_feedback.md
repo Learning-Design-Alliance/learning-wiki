@@ -57,6 +57,9 @@ Exemplars work because they convert abstract rubric language into perceptual, co
 4. Have learners apply the criteria to a sample draft or their own work before submitting ([Provide Feedback](../elements/provide-feedback.md))
 5. Repeat with new exemplars as task complexity grows, fading annotation over time
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out Exemplar examination
+
 ## Related Strategies
 - [Use Worked Examples](worked-examples-first.md) — the problem-solving analogue: models of solutions rather than models of finished products
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — makes the *evaluation* reasoning visible, not just the product

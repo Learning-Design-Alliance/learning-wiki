@@ -43,6 +43,9 @@ The article recommends that after standardised practical CPR training, students 
 - [Adding structured reflection to CPR training with test and feedback does not further improve seventh grade students' practical CPR skills](../claims/cpr-reflection-no-additional-skill-benefit.md) [+W]
 - [Neither test-with-feedback nor reflection added to CPR training affects long-term willingness to make a life-saving effort at 6-month follow-up](../claims/cpr-interventions-no-willingness-effect-six-months.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 - 
 

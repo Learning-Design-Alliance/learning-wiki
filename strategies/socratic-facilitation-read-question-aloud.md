@@ -42,6 +42,9 @@ When groups ask for help, the instructor's first move is to have students "read 
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](../claims/socratic-dialogue-needs-efficiency-and-summaries.md) [~W]
 - [Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Facilitate sessions with a welcoming environment, probing questions, and structured pauses](facilitation-protocol-probing-questions.md)

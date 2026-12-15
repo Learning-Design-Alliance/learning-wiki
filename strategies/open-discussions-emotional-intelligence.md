@@ -44,6 +44,9 @@ The article recommends that "the learning opportunities need to be followed by o
 - [Experiential learning material triggered emotional experiences of loss and bereavement, and some nursing students felt guilty about becoming emotionally involved](../claims/emotional-experiences-eol-experiential-learning.md) [+M]
 - [After experiential learning, most nursing students related the learning to clinical practice and verbalised feeling more competent to deal with death and dying](../claims/perceived-competency-eol-care-students.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Co-operative learning group presentations on death and dying themes using student-chosen stimulus material](cooperative-group-presentations-eol-themes.md)

@@ -47,6 +47,9 @@ The authors recommend establishing a dedicated TBL teaching team including exper
 - [TBL students show significantly higher knowledge retention than LBL students](../claims/tbl-higher-knowledge-retention-than-lbl.md) [+W]
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](../claims/tbl-higher-post-test-scores-than-lbl.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Team Based Learning](team-based-learning.md)

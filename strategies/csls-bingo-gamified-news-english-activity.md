@@ -49,6 +49,9 @@ This strategy implements the CSLS model as a newspaper terminology bingo game. G
 - [Lecture-based instruction alone produced no significant pretest-to-post-test gain in News English learning performance](../claims/lecture-only-no-significant-news-english-gain.md) [-W]
 - [No significant gender differences in News English learning performance were found in either group at pretest or post-test](../claims/no-gender-difference-in-news-english-performance.md) [~W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 - 
 

@@ -57,6 +57,9 @@ Authentic, purposeful tasks improve engagement and help learners see the value o
 4. En route, have the child track progress at checkpoints — road signs, mile markers, or odometer readings — and update the estimate.
 5. After the trip, compare predictions with actual outcomes and discuss why estimates were off ([Assess Performance](../elements/assess-performance.md)); feedback should target the estimation strategy, not just the answer [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - [Estimation Activities](estimation-activities.md) — the prediction-check cycle at the core of route tracking is a general estimation routine
 - [Real-World Math Connections](real-world_math_applications.md) — Map It Out! is a specific instance of situating computation in family life

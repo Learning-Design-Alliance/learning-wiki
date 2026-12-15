@@ -41,6 +41,9 @@ The article recommends, as the rationale for its LX design, using immersive VR s
 
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](../claims/immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 
 - [Virtual Reality Simulations](virtual-reality-simulations.md)

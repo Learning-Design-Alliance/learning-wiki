@@ -45,6 +45,9 @@ The authors argue that because long-term retention of simulation-learned abiliti
 - [Evidence on long-term retention and transfer of clinical communication skills to clinical practice remained inconsistent or lacking across included reviews](../claims/vp-communication-long-term-retention-transfer-inconsistent.md) [+W]
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](../claims/short-term-training-challenges-long-term-skill-retention.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Offer recurring evidence-based suturing workshops, including through ACNM state affiliates, to support confidence and skill retention](recurring-suturing-workshops-recommendation.md)

@@ -45,6 +45,9 @@ Because students may not recognize the value of constructing their own knowledge
 - [Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course](../claims/prediction-activities-largest-learning-gains-genetics.md) [+W]
 - [Students perceive no difference in effort among prediction, worked example, and tell-then-practice activities](../claims/equal-perceived-effort-across-problem-solving-pedagogies.md) [~W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Recognizing the Value of Learning from Mistakes](recognizing_the_value_of_learning_from_mistakes.md)

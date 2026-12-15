@@ -77,6 +77,9 @@ Peer feedback works when it functions as formative assessment in the hands of le
 5. Revise: receivers produce a new draft, closing the loop so feedback demonstrably matters
 6. Debrief the feedback itself: which comments were most useful and why, building reviewers' skill for the next cycle
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Formative assessment](../patterns/formative-assessment.md) — peer feedback is formative assessment distributed among learners

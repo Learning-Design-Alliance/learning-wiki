@@ -76,6 +76,9 @@ Exhibitions leverage authentic audiences and purposes to raise the stakes and re
 4. Recruit an audience with genuine interest or expertise; brief them to ask probing questions
 5. Follow the exhibition with structured reflection on audience feedback and next steps
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Present the product
+
 ## Related Strategies
 
 - Portfolio assessment — exhibitions frequently draw on a curated body of work assembled over time

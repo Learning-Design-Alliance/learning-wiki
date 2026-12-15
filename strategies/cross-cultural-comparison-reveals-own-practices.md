@@ -36,6 +36,9 @@ A professional-learning rationale the report offers for comparative study of tea
 ### Target Learning Goals
 - Improving classroom mathematics teaching by revealing and re-examining taken-for-granted practices
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Compare
+
 ## Related Strategies
 
 - [Support international implementation by adapting the model locally, relying on local leaders, and providing long-term job-embedded professional development](international-implementation-adaptability-leadership.md)

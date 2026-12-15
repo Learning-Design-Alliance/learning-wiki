@@ -56,6 +56,9 @@ Video's power comes from combining spoken narration with dynamic visuals, exploi
 4. Embed generative activities: embedded questions, note-taking prompts, or immediate [Practice](../elements/practice.md) Video without generative processing yields weaker learning than video plus prompts or practice.
 5. Provide a mechanism for questions and feedback ([Check-In](../elements/check-in.md), discussion, or [Assessment for Learning](../principles/assessment-for-learning.md))
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Flipped Classroom](flipped-classroom.md) — video as the pre-class content delivery mechanism

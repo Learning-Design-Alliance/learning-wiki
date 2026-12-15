@@ -55,6 +55,9 @@ Expressed confidence works primarily through self-efficacy and expectation effec
 4. Follow up with [Coaching](../elements/coaching.md) and feedback that confirms the expectation; treat early progress as further evidence to cite.
 5. Avoid ability-labeled praise; frame confidence around effort, strategy, and improvability.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — confidence statements gain credibility when attached to actionable next steps

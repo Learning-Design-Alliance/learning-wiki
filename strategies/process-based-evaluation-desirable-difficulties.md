@@ -37,6 +37,9 @@ Drawing on Bjork and Bjork, the article advocates "desirable difficulties, such 
 - demonstrable cognitive labor and reasoning process
 - accurate representation of student understanding
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Documented drafting
+
 ## Related Strategies
 
 - [Critique And Revision](critique-and-revision.md)

@@ -48,6 +48,9 @@ The article recommends that training in knowledge-rich domains focus on developi
 - [Hypotheses sharing relates positively to diagnostic justification and diagnostic efficiency](../claims/hypotheses-sharing-relates-justification-efficiency.md) [+W]
 - [Social skills are positively related only to evidence elicitation quality, with inconsistent support across studies](../claims/social-skills-relate-evidence-elicitation-only.md) [~W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Combine scripting with awareness measures to tailor collaboration scripts to the dyad](tailor-scripts-from-awareness-measures.md)

@@ -39,6 +39,9 @@ The article's forward-looking design recommendations channel generative-AI use t
 ### Affordances
 - [Domain Tool Mastery Tension Model](../theories/cognitive-load-theory.md)
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Critique
+
 ## Related Strategies
 
 - [Integrate AI-driven scaffolding with teacher-led offloading and refine feedback granularity to prevent over-scaffolding](ai-scaffolding-teacher-offloading-strategy.md)

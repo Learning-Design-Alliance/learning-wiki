@@ -46,6 +46,9 @@ The review recommends adapting pedagogy to meet the needs of Black and Latine ad
 - [Racial/ethnic composition of classrooms and schools shapes Black and Latine students' sense of belonging in mathematics](../claims/racial-ethnic-composition-shapes-math-belonging.md) [+W]
 - [Sense of belonging in learning contexts is robustly associated with psychological well-being, academic motivation, and academic performance](../claims/belonging-associated-wellbeing-motivation-performance.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Maintaining an Inclusive Curriculum](maintaining_an_inclusive_curriculum.md)

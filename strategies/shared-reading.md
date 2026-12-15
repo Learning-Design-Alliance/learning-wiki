@@ -81,6 +81,9 @@ Shared reading works because it makes expert reading behavior observable and imi
 6. Reread over multiple sessions, shifting more of the reading and questioning to learners — a fading of adult support consistent with [fading-support-promotes-transfer-of-responsibility](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 7. Extend with writing connections, e.g., the child dictates a sentence about the story that the adult writes down.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Dialogic Reading](../elements/dialogic-reading.md) — the child-led interactive variant; the strongest-evidenced form of shared reading

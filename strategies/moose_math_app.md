@@ -55,6 +55,9 @@ The app exemplifies game-based practice: short problem sequences with immediate 
 4. Follow screen time with an offline task on the same skill — drawing the problem, writing the equation, or solving with counters — to connect game performance to symbolic mathematics.
 5. Revisit skills across days rather than in one long session to gain spacing benefits [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Attempt-feedback-retry
+
 ## Related Strategies
 
 - [Khan Academy](https://www.khanacademy.org) — Moose Math's parent platform; extends the same mastery-based progression to older learners

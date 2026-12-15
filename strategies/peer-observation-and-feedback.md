@@ -59,6 +59,9 @@ Peer feedback operationalizes [Assessment for Learning](../principles/assessment
 5. Recipients revise or re-perform based on the feedback ([Coaching](../elements/coaching.md))
 6. Debrief: discuss the feedback itself — what was useful, what was missing — to build evaluative judgment
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 - [Instructor Feedback](../strategies/instructor-feedback.md) — the expert alternative; peer feedback supplements rather than replaces it
 - [Self-Assessment](../elements/self-assessment.md) — the evaluative judgment built by observing peers transfers to judging one's own work

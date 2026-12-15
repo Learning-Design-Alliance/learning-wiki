@@ -56,6 +56,9 @@ Multisensory presentation works because separate processing channels for visual 
 4. Add a learner activity that requires integrating the modalities, such as labeling a diagram or explaining the visual in words ([Annotating](../principles/annotating.md))
 5. Check total load; remove any channel that duplicates rather than complements [Redundant on-screen text with narration impairs learning.](../claims/redundancy-principle.md) [-M]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Dual Coding](../theories/dual-coding-theory.md) — the theoretical account of why verbal-plus-visual encoding improves retrieval

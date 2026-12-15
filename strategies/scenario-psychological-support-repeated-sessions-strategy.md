@@ -45,6 +45,9 @@ The authors' forward-looking recommendations from the discussion and conclusion:
 - [Psychological support self-confidence increased significantly only in the simulation group, while the control group showed no significant change](../claims/hfs-psychological-support-increase-simulation-only.md) [+W]
 - [No statistically significant between-group difference in posttest total self-confidence or perceived stress after high-fidelity simulation versus theoretical instruction](../claims/hfs-no-posttest-between-group-difference-confidence-stress.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Spread simulation scenarios across multiple sessions, provide preparatory materials in advance, assign structured observer roles, and increase direct participation](ccs-session-design-improvement-strategy.md)

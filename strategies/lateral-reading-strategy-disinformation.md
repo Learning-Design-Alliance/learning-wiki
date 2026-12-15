@@ -39,6 +39,9 @@ The review reports that several articles (n = 12) suggested teaching lateral rea
 - evaluating source credibility
 - verifying claims through external sources
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Evaluating Online Sources](evaluating_online_sources.md)

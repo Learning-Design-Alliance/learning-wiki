@@ -42,6 +42,9 @@ The article recommends that universities run their own clinical exercise service
 - [Clinical placements are identified as the most important source of knowledge and skill attainment for student clinical exercise physiologists](../claims/clinical-placements-optimal-cep-competency.md) [+W]
 - [Peer-to-peer simulated tasks are identified as lacking effectiveness for developing CEP practical competencies](../claims/peer-simulation-lacking-effectiveness-cep.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic application
+
 ## Related Strategies
 
 - [Develop a standardised and accredited training pathway from undergraduate through to postgraduate level for CEP competency](standardised-undergraduate-postgraduate-cep-pathway.md)

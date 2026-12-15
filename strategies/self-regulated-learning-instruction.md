@@ -94,6 +94,9 @@ SRL instruction works best when strategy teaching is embedded in authentic subje
 5. **Support self-evaluation against standards:** have learners compare their work to criteria and expert examples, with [Feedback](../elements/feedback.md) calibrating their judgments.
 6. **Fade external scaffolds:** progressively remove templates and prompts as learners demonstrate independent regulation, transferring control to the student.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../strategies/reciprocal_teaching.md) — a canonical SRL intervention: students take turns leading comprehension-fostering strategies

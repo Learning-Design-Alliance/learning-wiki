@@ -45,6 +45,9 @@ The article recommends a preclinical at-home training curriculum in which reside
 - [Novices reached expert-set proficiency levels for all six tasks within about two weeks of at-home training](../claims/proficiency-reached-two-weeks-home-training.md) [+W]
 - [Trainees reported improved skills and self-confidence and supported making the at-home curriculum part of regular residency training](../claims/questionnaire-supports-curriculum-adoption.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Sequence laparoscopic training from box trainers and simulators with preset proficiency benchmarks before cadaver training](simulator-benchmarks-before-cadaver-training.md)

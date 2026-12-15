@@ -40,6 +40,9 @@ The article recommends that when a surgeon is not familiar with a procedure and 
 
 - [Cognitive training enhances surgeons' knowledge of a procedure, operational flow, preparedness, and technical performance, including when used before performing a procedure](../claims/cognitive-training-enhances-surgical-performance.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use subvocal imagery and ideomotoric training, with novices rehearsing systematically and experts focusing on difficult steps](subvocal-ideomotoric-imagery-strategies.md)

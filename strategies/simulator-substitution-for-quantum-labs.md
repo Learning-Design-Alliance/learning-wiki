@@ -36,6 +36,9 @@ Because real single-photon experiments require apparatus unavailable to schools,
 ### Target Learning Goals
 - observing single-photon superposition and interference behavior that cannot be demonstrated classically
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Prepare students for single-photon experiments with pre-lab resources and prior classical experiments](prepare-students-single-photon-experiments-strategy.md)

@@ -38,6 +38,9 @@ Each simulation ends with a debriefing structured on the Promoting Excellence an
 - teamwork and communication during resuscitation
 - consolidating pathophysiology learning points
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured debriefing session after simulation scenarios to consolidate learning points.](structured-debriefing-after-simulation.md)

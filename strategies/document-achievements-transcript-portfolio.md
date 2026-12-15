@@ -36,6 +36,9 @@ Rule 9 advises learners to "take concrete steps from the outset to document this
 ### Target Learning Goals
 - demonstrating competencies and seriousness of study to employers or admissions offices without a formal diploma
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 
 - [Portfolio Development](portfolio_development.md)

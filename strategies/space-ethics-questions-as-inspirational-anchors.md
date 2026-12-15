@@ -37,6 +37,9 @@ The course anchors student engagement in open questions that go beyond scientifi
 - Ethical reasoning about scientific and technological activity
 - Understanding the importance of ethical practices in scientific research
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Frame the dilemma
+
 ## Related Strategies
 
 - [Incorporate the finer possibility-oriented question taxonomy into the Question Formulation Technique](possibility-taxonomy-in-question-formulation-technique.md)

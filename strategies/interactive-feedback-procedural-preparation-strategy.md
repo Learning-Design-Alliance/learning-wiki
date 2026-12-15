@@ -46,6 +46,9 @@ The article recommends designing immersive simulations that embed goal-oriented,
 - [Head motion during the gamified VR session is strongly negatively correlated with preparedness scores (Spearman's ρ ≈ −0.75)](../claims/head-motion-preparedness-correlation.md) [+W]
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](../claims/vr-workload-usability-tradeoff.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)

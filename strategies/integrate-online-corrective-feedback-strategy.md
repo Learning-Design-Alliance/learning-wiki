@@ -44,6 +44,9 @@ The article recommends adopting email-based corrective feedback as an alternativ
 - [Tertiary L1 Malay learners given online corrective feedback via email outperformed the conventional corrective feedback control group on the final draft](../claims/ocf-outperforms-ccf-final-draft.md) [+M]
 - [Most students preferred receiving corrective feedback online via email, with ease of submission and time saving the leading reasons](../claims/students-prefer-online-corrective-feedback.md) [+M]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Future studies should use larger samples and test online social networking sites like Facebook or blogs for academic writing feedback](future-ocf-larger-samples-social-networks.md)

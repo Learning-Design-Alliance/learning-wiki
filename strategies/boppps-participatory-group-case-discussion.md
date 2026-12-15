@@ -42,6 +42,9 @@ A concrete participatory-learning recipe for clinical courses: "Firstly, the stu
 ### Affordances
 - [Boppps Six Stage Instructional Model](../products/boppps-six-step-teaching-model.md)
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Run online PBL by uploading micro clinical cases 3 days before class, having students present via video conferencing, and quizzing after each class](wechat-pbl-case-upload-and-quiz-strategy.md)

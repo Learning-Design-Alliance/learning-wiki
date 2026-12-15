@@ -43,6 +43,9 @@ Because engagement declined as the term progressed and seminar-linked videos wer
 - [Seminar-linked videos and earlier release timing are associated with higher video viewing, viewing index and question response, and lower non-access](../claims/seminar-status-and-early-release-drive-engagement.md) [+W]
 - [Earlier participation relative to project deadlines (higher APTTD) predicts higher project grades](../claims/early-posting-apttd-predicts-grades.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Post-viewing response
+
 ## Related Strategies
 
 - [Sequence self-directed e-learning before interactive PBL case seminars so seminars build on an established theoretical foundation](elearning-before-pbl-case-seminars-sequence.md)

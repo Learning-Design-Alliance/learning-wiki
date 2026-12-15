@@ -42,6 +42,9 @@ The article recommends that groups making perceptual or collective decisions per
 ### Affordances
 - [Explicit Metacognition Uniquely Human Collaboration](../theories/metacognition.md)
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Pair exchange
+
 ## Related Strategies
 - 
 

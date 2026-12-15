@@ -48,6 +48,9 @@ The article recommends that dental institutions integrate blended learning — "
 - [Parents of dental students reported maintained interaction and focus during online classes and mostly favored blended learning](../claims/parents-perceptions-tbl-blended-preference.md) [+W]
 - [Most teaching staff easily adapted to TBL and preferred blended learning after the pandemic, but few favored TBL for all activities](../claims/staff-adapted-tbl-prefer-blended.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

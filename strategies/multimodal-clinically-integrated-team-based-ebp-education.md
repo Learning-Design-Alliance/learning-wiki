@@ -41,6 +41,9 @@ Drawing on studies cited in its discussion, the review highlights that EBP educa
 
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](../claims/resource-mismatch-and-support-discontinuity-constrain-transfer.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Build supportive organizational structures — clear career pathways, mentorship programs, and leadership development — to enhance nurses' EBHC competence](organizational-structures-care-pathways-mentorship-leadership-ebhc.md)

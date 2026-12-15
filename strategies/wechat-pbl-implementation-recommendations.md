@@ -49,6 +49,9 @@ The authors' recommendations for implementing WeChat-based PBL, drawn from their
 - [Students in the WeChat-based PBL group reported more favorable perceptions of motivation, knowledge acquisition, communication, self-learning, clinical thinking, and problem-solving than traditional-teaching students](../claims/wechat-pbl-student-perceptions-favorable.md) [+W]
 - [Total examination scores did not differ significantly between WeChat-based PBL and traditional teaching groups](../claims/wechat-pbl-total-exam-score-no-difference.md) [~W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Build structured feedback mechanisms, explicit team formation and clear workload expectations into active learning environments in public health education](structured-feedback-team-formation-workload-expectations.md)

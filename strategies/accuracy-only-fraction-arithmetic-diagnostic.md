@@ -44,6 +44,9 @@ The article proposes that children's fraction arithmetic behavior can be classif
 - [Math achievement differs among the four fraction arithmetic behavior patterns: Correct Strategies and Addition/Subtraction Perseveration children outperform Whole Number Perseveration and Variable Strategies children](../claims/achievement-differs-fraction-arithmetic-patterns.md) [+M]
 - [Within-subject strategy variability on near-identical problems is concentrated in the Variable Strategies pattern (78%) compared with the other three patterns (16–36%)](../claims/strategy-variability-concentrated-variable-pattern.md) [+M]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Classify adult readers by automatically collected behavioral data rather than requiring extra tests](behavioral-log-classification-no-extra-tests.md)

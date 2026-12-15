@@ -37,6 +37,9 @@ The authors created predefined debriefing questions focused on medical expertise
 ### Target Learning Goals
 - Ensure specific discussion points are addressed and objectives are met during debriefing
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Blend the PEARLS debrief with CHAT-guided facilitation to extend debriefing from the individual to the team and system](blended-pearls-chat-debrief-strategy.md)

@@ -46,6 +46,9 @@ The review's first recommendation for instructors blending introductory programm
 - [Online-heavy models (flipped, flex, online-practicing) pose challenges for first-year programming students](../claims/online-heavy-models-first-year-challenge.md) [~W]
 - [The supplemental model risks students skipping online work and course overload](../claims/supplemental-model-challenges.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use short, narrowly focused instructional videos tailored for online learning](short-tailored-instructional-videos.md)

@@ -48,6 +48,9 @@ The article concludes that "These findings support the inclusion of near-peer te
 - [Age, gender, previous interest in surgery, and video game exposure were not significantly associated with laparoscopic performance](../claims/demographics-not-associated-laparoscopic-performance.md) [~W]
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](../claims/simulation-training-should-be-incorporated-into-curricula.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate surgical simulator training into the undergraduate medical curriculum before residency](integrate-surgical-simulation-before-residency.md)

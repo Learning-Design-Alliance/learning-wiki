@@ -41,6 +41,9 @@ The curriculum places simulator training as the first step so trainees can begin
 - [Trainees disagreed that simulator training prepared them for possible complications and technical difficulties of thrombectomy](../claims/simulator-training-inadequate-complication-preparation.md) [-W]
 - [Trainees rate simulator-based virtual thrombectomy training as highly beneficial for learning mechanical thrombectomy and for building confidence before treating patients](../claims/simulator-vt-training-learning-benefit-confidence-gain.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Three Step Thrombectomy Training Curriculum

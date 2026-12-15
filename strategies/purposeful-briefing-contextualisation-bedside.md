@@ -42,6 +42,9 @@ Before the encounter, tutors conduct a purposeful briefing to activate learners'
 ### Affordances
 - [Kolb Experiential Cycle Bedside Teaching](../theories/experiential-learning-theory.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Promote learner responsibility and supervised independence to optimise the concrete experience](learner-responsibility-bedside-concrete-experience.md)

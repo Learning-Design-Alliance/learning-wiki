@@ -48,6 +48,9 @@ After the simulation, the entire teaching session is reviewed on video with resi
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](../claims/debriefing-peer-observation-reflection.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use video recording and post-session video review to support skill retention and self-directed review](video-recording-review-for-skill-retention.md)

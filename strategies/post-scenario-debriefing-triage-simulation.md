@@ -40,6 +40,9 @@ After each scenario, small groups reconvene for a facilitator-guided debrief rev
 ### Affordances
 - [Kolb Experiential Learning Flipped Learning Simulation Framework](../theories/experiential-learning-theory.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured debriefing session after simulation scenarios to consolidate learning points.](structured-debriefing-after-simulation.md)

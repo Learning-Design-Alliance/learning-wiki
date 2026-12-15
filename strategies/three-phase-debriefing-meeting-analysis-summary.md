@@ -41,6 +41,9 @@ After the scene, debriefing was structured "according to the emotional, behavior
 ### Affordances
 - [Jeffries Framework Inacsl Scenario Development](../products/jeffriesnational-league-for-nursing-framework-for-designing-implementing-and-evaluating-si.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Three-phase debriefing (reaction, analysis, summary) with formative critical-actions feedback](three-phase-debriefing-ecpr-simulation-strategy.md)

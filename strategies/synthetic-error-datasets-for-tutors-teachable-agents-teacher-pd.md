@@ -41,6 +41,9 @@ The article recommends three deployments of large-scale synthetic error datasets
 ### Affordances
 - [Diversity Alignment Tradeoff Llm Error Simulation](../research-methods/multi-dimensional-fidelity-framework-for-llm-student-simulation.md)
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Use knowledge distillation with deliberately limited synthetic data to expand scarce labeled evaluation datasets](limited-distillation-for-scarce-evaluation-labels.md)

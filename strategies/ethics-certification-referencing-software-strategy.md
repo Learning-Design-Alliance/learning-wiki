@@ -44,6 +44,9 @@ To facilitate the final original-research paper, the course required two activit
 
 - [Most students chose to re-analyse existing data rather than collect their own for final projects](../claims/students-reanalyse-existing-data-final-projects.md) [~W]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Independent research production
+
 ## Related Strategies
 
 - [Student research project: topic selection, scaffolded reading of related Astrobites articles, and a paper or presentation](method2-student-research-project-astrobites.md)

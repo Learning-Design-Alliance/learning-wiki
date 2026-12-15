@@ -44,6 +44,9 @@ After Y1 showed that a broad design challenge made it difficult for teachers to 
 - [The Y1 curriculum's engineering design goals were too extensive for an integrated project](../claims/y1-ed-goals-too-extensive-for-integration.md) [+W]
 - [In Year 1, an open-ended biomimetic robot design task led to a wide range of implementation outcomes, with some groups not completing the task or not integrating biology](../claims/y1-open-ended-design-task-wide-range-outcomes.md) [+W]
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Design challenge
+
 ## Related Strategies
 
 - [Use explicit CT-framed worksheets and templates (storyboards, decomposition, abstraction) to integrate computational thinking into biology and engineering activities](ct-worksheets-storyboards-abstraction-supports.md)

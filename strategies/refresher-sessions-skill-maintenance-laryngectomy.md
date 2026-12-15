@@ -45,6 +45,9 @@ The article recommends that future programmes address skill decay by building in
 - [Trainees rated the training highly, with 69% perceiving the simulation scenarios and debrief as the most useful aspects and the resuscitation scenario particularly valued](../claims/trainees-value-simulation-debrief-most.md) [+W]
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](../claims/refresher-training-needed-for-muac-accuracy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule periodic refresher modules to maintain point-of-care EEG skills after initial e-learning](periodic-refresher-modules-poceeg-skills.md)

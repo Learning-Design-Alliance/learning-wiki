@@ -40,6 +40,9 @@ Across all activities the teachers used concept-focused discussion prompts and s
 ### Affordances
 - [Metaconceptual Processes Three Categories](../theories/metacognition.md)
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Pose the prompt
+
 ## Related Strategies
 - 
 

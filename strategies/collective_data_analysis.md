@@ -61,6 +61,9 @@ Collective analysis converts interpretation from a private expert task into a [c
 5. **Synthesize**: converge on shared themes and tensions, distinguishing well-supported findings from speculation.
 6. **Act**: connect conclusions to an action plan, completing the inquiry cycle; revisit the data after action to close the loop.
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out Analyze data
+
 ## Related Strategies
 
 - [Action Research](action-research.md) — collective data analysis is the interpretive engine of the action research cycle

@@ -47,6 +47,9 @@ The article advocates that "simulation training has become widely available, we 
 - [Time since last performing or supervising an intubation correlates poorly with intubation skill assessment scores](../claims/time-since-last-eti-poor-correlation-skill.md) [+W]
 - [Years of experience show a weak negative correlation with intubation skill assessment scores among attending physicians](../claims/years-experience-weak-negative-correlation-eti-skill.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule refresher sessions and repeated practice opportunities to maintain urgent laryngectomy skills over time](refresher-sessions-skill-maintenance-laryngectomy.md)

@@ -47,6 +47,9 @@ The article describes a concrete implementation recipe: prepare an activities li
 - [Students exposed to the layered curriculum chose activities they believed would reinforce learning and reported increased motivation and responsibility](../claims/layered-curriculum-student-activity-choice-motivation.md) [+W]
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](../claims/students-choose-enjoyable-feasible-activities.md) [+W]
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Apply Layered Curriculum in subjects students find difficult to learn](apply-layered-curriculum-in-difficult-subjects.md)

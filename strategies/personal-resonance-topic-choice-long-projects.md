@@ -42,6 +42,9 @@ In a months-long project, the authors chose to highlight elements relevant both 
 - [Letting students choose their simulation scenario topic from real-world sources increases interest, motivation, and felt responsibility for learning CPR](../claims/student-chosen-scenario-increases-motivation-responsibility.md) [+W]
 - [Students perceive wellness course content as immediately applicable to daily life, which they describe as heightening motivation and sustained engagement](../claims/perceived-relevance-heightens-engagement.md) [+W]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Autonomy](../principles/autonomy.md)

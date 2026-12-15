@@ -38,6 +38,9 @@ The article describes experiencing centre of mass bodily: shifting it left-to-ri
 ### Target Learning Goals
 - centre of mass and balance
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Invite students to feel physics in their bodies through guided everyday-movement activities](embodying-physics-body-feeling-activities.md)

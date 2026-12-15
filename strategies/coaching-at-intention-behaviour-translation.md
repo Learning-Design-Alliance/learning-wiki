@@ -39,6 +39,9 @@ Derived from hypothesis H12 (capability moderates the intention–behaviour link
 ### Affordances
 - [Cdm Air Capability Decision Model](../theories/tpack.md)
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Sustain educator learning through schoolwide, network, and districtwide approaches that embed professional learning across the system](systemic-support-educator-learning.md)

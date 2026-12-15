@@ -39,6 +39,9 @@ The article derives practical design recommendations for reducing deskilling ris
 ### Affordances
 - Cognitive Offloading Llm Assisted Learning Answer Offloading
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [AI-assisted learning systems should scaffold cognitive development rather than replace it, and require active student contribution to preserve ownership](genai-systems-scaffold-not-replace-cognitive-development.md)

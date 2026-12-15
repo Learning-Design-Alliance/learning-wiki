@@ -42,6 +42,9 @@ A concrete lesson recipe: run inquiry learning through the stages of "problem or
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](../claims/structured-inquiry-improves-analyzing-competence.md) [+W]
 - [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](../claims/three-levels-inquiry-more-effective-than-conventional.md) [+W]
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured inquiry session sequence: introduction, questioning, investigation, presentations, and synthesis](inquiry-session-sequence-questioning-investigation-presentation-synthesis.md)

@@ -43,6 +43,9 @@ The article implements an interim assessment as seven validated multiple-choice 
 - [A second interim assessment taken within the same session adds no measurable benefit over a single interim assessment](../claims/second-interim-assessment-no-added-value.md) [+W]
 - [Testing effect operates in a realistic ongoing medical curriculum even without explicit feedback](../claims/testing-effect-in-ongoing-medical-curriculum.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [In future test-enhanced learning studies, give the control group an interim assessment using cross-over designs and add feedback with spaced repeat testing](cross-over-feedback-follow-up-strategy.md)

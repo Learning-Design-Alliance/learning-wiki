@@ -50,6 +50,9 @@ The article recommends assessing graduating residents with previously validated 
 - [Senior emergency medicine residents scored an average of 85.7% on image acquisition of core POC ultrasound skills in an OSCE assessment](../claims/senior-residents-85-7-percent-core-pocus-acquisition.md) [+W]
 - [OSCEs provide standardized, objective practical assessment but carry high organizational effort and scenario-preparation risks](../claims/osce-advantages-limitations-ultrasound.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 - 
 

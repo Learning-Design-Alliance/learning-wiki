@@ -43,6 +43,9 @@ The article recommends opening a youth entrepreneurship curriculum with cultural
 
 - [Personal finance/business planning knowledge improved in both study groups with no significant between-group trajectory differences](../claims/abg-personal-finance-knowledge-no-between-group-difference.md) [~W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Year-round integration of Black history, culture, and contributions across curriculum, environment, and programming](year-round-black-history-culture-integration.md)

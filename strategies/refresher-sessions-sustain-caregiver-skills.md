@@ -46,6 +46,9 @@ The article recommends that to sustain and extend the benefits of simulation-bas
 - [Regular ISS over longer periods was reported for complex practices and patient outcomes, while one to three sessions were reported effective for more easily defined or isolated tasks](../claims/iss-frequency-matches-task-complexity.md) [+W]
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](../claims/refresher-training-needed-for-muac-accuracy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

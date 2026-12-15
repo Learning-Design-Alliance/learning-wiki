@@ -41,6 +41,9 @@ Design probes are simple mockups or samples given to the customer so they can tr
 
 - [Working with a customer led teams to prioritize customer needs over demonstrating technical skills, as in the light-up fidget cube case](../claims/customer-needs-over-technical-display.md) [+W]
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Build
+
 ## Related Strategies
 
 - [Use Kano Analysis surveys with the customer plus a broader audience survey to contextualize tailored solutions](kano-analysis-customer-requirements-strategy.md)

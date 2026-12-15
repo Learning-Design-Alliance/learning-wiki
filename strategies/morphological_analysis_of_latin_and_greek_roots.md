@@ -60,6 +60,9 @@ Morphological awareness is one of the strongest predictors of vocabulary growth 
 5. Have learners collect and share new words containing the taught morphemes from their own reading ([Annotating](../principles/annotating.md) as they read).
 6. Revisit morphemes cumulatively across units with spaced retrieval ([Chunking](../principles/chunking.md) morpheme sets into manageable clusters).
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — morphological analysis works by connecting unfamiliar words to known words sharing a root

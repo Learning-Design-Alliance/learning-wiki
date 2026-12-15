@@ -56,6 +56,9 @@ Icebreakers work by accelerating the interpersonal familiarity that would otherw
 3. Keep it short — 5–10 minutes — and end with a quick whole-group harvest (one share-out per pair) rather than individual introductions.
 4. Debrief into the first substantive task, and plan recurring low-stakes interaction ([check-in](../elements/check-in.md), [think-pair-share](../elements/class-discussion.md)) so the initial connection is maintained.
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Check-in](../elements/check-in.md) — the recurring, lighter-weight descendant of the icebreaker; sustains what a one-off icebreaker starts

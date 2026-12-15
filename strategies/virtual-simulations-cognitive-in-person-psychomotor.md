@@ -41,6 +41,9 @@ The review's concluding recommendation for a balanced instructional approach: "t
 - [The greatest impact of virtual or blended laboratories is in the cognitive domain and the least in the psychomotor domain](../claims/virtual-labs-greatest-cognitive-least-psychomotor-impact.md) [+W]
 - [The review concludes that low-cost simulation methods' ability to fully replace high-fidelity methods remains uncertain, as some critical psychomotor or situational skills may require more immersive training](../claims/low-cost-simulation-cannot-fully-replace-high-fidelity-uncertain.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt hierarchical hybrid teaching in vocational education: prioritize hands-on training with step-by-step instructional videos, and use industry-standard operational videos with virtual simulation for complicated tasks](hierarchical-hybrid-teaching-vocational-skills.md)

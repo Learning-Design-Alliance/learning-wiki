@@ -42,6 +42,9 @@ The authors recommend extending the unconventional-context approach beyond telep
 
 - [A reported study found all three surveyed high school physics teachers struggled to enthuse their students about quantum physics](../claims/teachers-struggled-to-enthuse-students-quantum.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Extend the game with a state-measurement operation to introduce simple quantum algorithms](measurement-operation-future-extension.md)

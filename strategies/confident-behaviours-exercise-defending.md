@@ -37,6 +37,9 @@ Because children who bully tend to pick on children with low status in the socia
 ### Target Learning Goals
 - Displaying confident behaviours when defending peers
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Structured rehearsal
+
 ## Related Strategies
 
 - [Cast a popular child in the defender role-play](popular-child-as-defender-roleplay.md)

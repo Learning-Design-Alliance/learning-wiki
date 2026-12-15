@@ -42,6 +42,9 @@ The authors recommend that AI tutoring systems analyze the causes of student err
 - [Physics-STAR LLM tutoring produced higher post-test scores on information-based physics questions than generic LLM tutoring or teacher lecture](../claims/physics-star-higher-information-question-scores.md) [+W]
 - [Physics-STAR tutoring reduced time spent on information-based questions relative to the other two tutoring methods](../claims/physics-star-reduced-information-question-time.md) [+W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Questioning Techniques to Address Errors](questioning_techniques_to_address_errors.md)

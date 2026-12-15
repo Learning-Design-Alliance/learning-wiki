@@ -59,6 +59,9 @@ Structured dilemma discussions work because they require learners to articulate 
 5. Optionally assign students to argue positions they did not choose ([Assigned Positions](../elements/assigned-positions.md), [Argumentation](../elements/argumentation.md))
 6. Close with individual commitment: students state a reasoned decision and one thing that would change their mind ([Class Discussion](../elements/class-discussion.md) → [Act](../elements/act.md))
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Construct arguments
+
 ## Related Strategies
 
 - [Case-based learning](../patterns/case-based-learning.md) — dilemmas are a moral-reasoning variant of the case discussion method

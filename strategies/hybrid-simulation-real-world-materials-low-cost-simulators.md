@@ -47,6 +47,9 @@ The review recommends hybrid simulation approaches that combine different low-co
 - [The review concludes that low-cost simulation methods' ability to fully replace high-fidelity methods remains uncertain, as some critical psychomotor or situational skills may require more immersive training](../claims/low-cost-simulation-cannot-fully-replace-high-fidelity-uncertain.md) [+W]
 - [Among 39 included studies of low-cost simulation in nursing education, hybrid forms were the most common strategy (48.8%), followed by computer-based tools (17.9%)](../claims/scoping-review-low-cost-simulation-nursing-strategy-distribution.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Interactive Scenarios](interactive_scenarios.md)

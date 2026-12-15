@@ -43,6 +43,9 @@ The authors recommend that instructors counter students' performance-driven inte
 
 - [Students predominantly evaluated team success as fast gameplay, equating efficiency and victory with good teamwork despite prior instructions](../claims/students-equate-team-success-with-speed.md) [+W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out closing debrief
+
 ## Related Strategies
 - 
 

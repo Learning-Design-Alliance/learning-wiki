@@ -45,6 +45,9 @@ The article recommends that adaptive tutoring systems detect students fitting th
 - [Strategic profile predicts both delayed post-test learning gain and pre-test score, but the stubborn profile's pre-test scores do not differ from the rest of the population.](../claims/strategy-predicts-outcome-and-pretest.md) [+M]
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](../claims/ai-fallibility-warning-increases-help-seeking.md) [+M]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Early tutored practice
+
 ## Related Strategies
 
 - [Design adaptive LLM tutors that detect help-seeking situation and state and select response strategies accordingly](adaptive-context-sensitive-response-selection-strategy.md)

@@ -44,6 +44,9 @@ The article's concluding recommendation is that "Potential trial participants ca
 - [In the preceding empirical assessment, the majority of microbicide trial participants (61.1%; n=124) scored below 75% on understanding of randomisation, double-blinding and placebo use](../claims/low-baseline-understanding-trial-concepts.md) [+W]
 - [Matched-pair analysis showed large within-person score gains in the intervention arm and score losses in most control participants over the eight-month interval](../claims/matched-pair-gains-intervention-arm.md) [+W]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Narrative exemplar
+
 ## Related Strategies
 - Tailored Narrative Consent Intervention Pattern
 

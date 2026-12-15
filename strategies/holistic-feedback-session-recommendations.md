@@ -46,6 +46,9 @@ Box 1 sets out what the teacher can do to make feedback a success: "Providing a 
 - [Balancing honest feedback with empathy was a challenge: students' feedback to peers was biased towards positivity despite expecting constructive criticism themselves](../claims/peer-feedback-positivity-bias-dilemma.md) [+W]
 - [The teacher played a vital role in the session's success by providing guidance, expert comments and a supportive environment](../claims/teacher-guidance-vital-holistic-feedback-session.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Run history-taking sessions with individual reflection, group discussion, and Pendleton-rule peer feedback supported by instructor probing questions](rp-feedback-history-taking-session-recipe.md)

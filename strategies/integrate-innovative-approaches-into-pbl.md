@@ -44,6 +44,9 @@ Based on the finding that integrated PBL variants showed descriptively higher ef
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](../claims/vr-ar-advantages-achievement-motivation-with-null-contrast.md) [+M]
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](../claims/ai-stem-higher-order-thinking-effects.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design guidelines for game-based and gamified robotics education: balance approaches across contexts, integrate hardware-software skills, and extend study horizons](robotics-gbl-gamification-design-guidelines.md)

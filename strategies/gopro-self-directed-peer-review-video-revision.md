@@ -41,6 +41,9 @@ To gain more practice without consuming tutor time, the authors suggest letting 
 - [Qualitative themes: GoPro footage enabled improved assessment, surfaced small details otherwise missed, and improved understanding via the learner's point of view, including tutor-free self-evaluation](../claims/gopro-qualitative-themes-improved-assessment.md) [+W]
 - [Almost all participants rated GoPro-led feedback as effective for their learning and favored its wider adoption in teaching](../claims/gopro-participant-survey-positive.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Support students at the peer-evaluation stage with training and tutoring so all can participate and benefit](training-support-peer-evaluation-stage.md)

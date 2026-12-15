@@ -40,6 +40,9 @@ When learners can consult the text while answering practice questions, they rece
 
 - [Making the text available during practice improves later comprehension, but the multiple-choice advantage over true—false remains regardless of text availability (Experiment 4)](../claims/text-availability-improves-comprehension-mc-advantage-remains.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 - 
 

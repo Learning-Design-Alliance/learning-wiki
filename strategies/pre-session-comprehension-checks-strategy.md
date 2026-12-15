@@ -37,6 +37,9 @@ Instructors reported that "Most students did not read the materials before the f
 - pre-class preparation
 - readiness for interactive in-person sessions
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Use pre-session readiness materials and MCQ self-assessment to shift content acquisition out of class time](cbcl-pre-session-readiness-strategy.md)

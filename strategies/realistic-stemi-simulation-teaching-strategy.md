@@ -48,6 +48,9 @@ The authors recommend developing a realistic simulation standard scenario of STE
 - [Diagnosis recognition, transfer persistence and communication are the weakest checklist items in simulated STEMI care](../claims/stemi-checklist-diagnosis-transfer-communication-gaps.md) [+W]
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](../claims/chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)

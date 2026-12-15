@@ -40,6 +40,9 @@ Given the strong association of self-efficacy with achievement, the authors reco
 
 - [Academic self-efficacy and intention are positively associated with high academic achievement, with self-efficacy showing the most prominent effect](../claims/self-efficacy-intention-academic-achievement-lebanon.md) [+M]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Design educational strategies that foster self-regulation and self-efficacy to support academic success](foster-self-regulation-and-self-efficacy-strategies.md)

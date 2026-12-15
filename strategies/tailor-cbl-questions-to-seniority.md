@@ -46,6 +46,9 @@ The module's thirty questions are organized so facilitators can adapt the sessio
 - [Validity evidence for the CBL module was gathered across six domains, with internal structure supported by significant quiz gains](../claims/cbl-meningitis-six-domain-validity.md) [+M]
 - [Facilitators reported reduced preparation time using the CBL module compared with preparing didactic teaching materials de novo](../claims/cbl-pediatric-meningitis-facilitator-prep-time.md) [+M]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Administer the participation style scale before organizing online discussion environments to tailor facilitation to learner styles](assess-participation-styles-before-designing-discussions.md)

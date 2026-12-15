@@ -57,6 +57,9 @@ OG operationalizes several well-supported principles: systematic [explicit instr
 5. Dictate words and sentences for spelling, giving immediate corrective feedback.
 6. Read connected decodable text containing only taught elements, then assign review for distributed practice.
 
+## Related Patterns
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activate background knowledge](../strategies/activate_background_knowledge.md) — OG lessons open by activating what the learner already knows about sounds and letters before adding new content

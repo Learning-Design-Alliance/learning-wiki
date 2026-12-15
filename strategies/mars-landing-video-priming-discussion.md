@@ -37,6 +37,9 @@ The lesson opens with two Mars landing animations, "Curiosity has landed" and "I
 - activating prior knowledge about air resistance and braking
 - connecting everyday parachute experience to planetary landings
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Open the lesson with a guided question-and-answer sequence connecting life, liquid water and stellar heat](guided-qa-life-water-heat-discussion.md)

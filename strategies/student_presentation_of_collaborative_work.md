@@ -59,6 +59,9 @@ Presenting group work requires learners to reconstruct and verbalize their reaso
 5. Debrief as a class: compare approaches, surface errors respectfully, and highlight transferable strategies
 6. Close with brief individual reflection on what the group would do differently ([Articulation](../elements/articulation.md))
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Present the product
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a lower-stakes precursor that builds the same explain-to-peers skill in pairs before whole-class presentation

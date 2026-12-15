@@ -44,6 +44,9 @@ The article recommends that online SR/MA courses integrate real learner-performe
 - [Proposed model course surpasses existing courses in duration and unique real-project feature](../claims/proposed-course-surpasses-existing-in-duration-and-real-project.md) [+W]
 - [Available online SR/MA courses lack self-paced, experiential, expert-feedback features](../claims/available-online-srma-courses-lack-key-features.md) [+W]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

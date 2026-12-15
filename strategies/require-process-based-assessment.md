@@ -39,6 +39,9 @@ The third framework component shifts assessment from final products to process. 
 - verification of final output
 - metacognitive reflection
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Critique
+
 ## Related Strategies
 
 - [Realign: deploy Socratic withholding protocols that delay direct answers for conceptual or diagnostic queries](realign-socratic-withholding-protocol.md)

@@ -43,6 +43,9 @@ Each station reserves 5 of its 20 minutes for feedback delivered by the embedded
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](../claims/osce-high-acceptance-interns-valuable-continue.md) [+W]
 - [A post-rotation formative OSCE increased interns' satisfaction with direct observation and feedback for calling consults, obtaining informed consent, and responding to nursing pages, but not for providing sign-out](../claims/osce-increased-satisfaction-observation-feedback-three-of-four-skills.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate OSCE results into coaching or mentoring programs to target coaching and enable early identification of struggling interns](integrate-osce-results-into-coaching-mentoring.md)

@@ -40,6 +40,9 @@ Because the smartphone records the simulation view, trainees can capture their p
 
 - [Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training](../claims/home-microsurgery-training-similar-outcomes-cited.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Provide remote surgical feedback and virtual didactics when in-person training is restricted](remote-surgical-feedback-virtual-didactics-strategy.md)

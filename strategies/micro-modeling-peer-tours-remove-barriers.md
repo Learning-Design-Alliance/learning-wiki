@@ -39,6 +39,9 @@ Coaches supported teachers through mini demonstrations and modeling of Coursemoj
 - reducing technological anxiety
 - building pedagogical fluency with AI tools
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out modelled
+
 ## Related Strategies
 
 - [Use expert-led Tours and student Tour creation with facilitation as a strategy for astronomy teaching](wwt-tour-creation-teaching-strategy.md)

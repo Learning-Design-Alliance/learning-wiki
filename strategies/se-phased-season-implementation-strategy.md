@@ -45,6 +45,9 @@ This strategy operationalizes SE in a basketball unit. The article states: "The 
 - [No significant Country X Group X Time differences emerged between Kuwaiti and American SE groups in interest-enjoyment, perceived competence, or pressure/tension](../claims/se-country-comparison-null-three-dimensions.md) [~W]
 - [Country moderated the effort/importance outcome: a significant three-way interaction arose even though the Kuwaiti and American SE groups did not differ at post-test, while the control groups did (higher American scores)](../claims/se-effort-importance-country-interaction.md) [~W]
 
+## Related Patterns
+- [Season Format with Persisting Teams and Culminating Event](../patterns/season-format-with-persisting-teams-and-culminating-event.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use Sport Education seasons to promote sportsmanship in high school physical education](use-se-seasons-for-high-school-sportsmanship.md)

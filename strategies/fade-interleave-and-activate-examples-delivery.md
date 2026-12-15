@@ -48,6 +48,9 @@ The review's design and delivery recommendations: use completion problems with i
 - [Expertise reversal: high-guidance worked examples become ineffective or detrimental once learners have developed cognitive schemata](../claims/expertise-reversal-worked-examples-review.md) [~W]
 - [Erroneous examples benefit learners with more prior knowledge, while correct-only solutions better serve low-prior-knowledge learners](../claims/erroneous-examples-prior-knowledge-interaction.md) [~W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation
+
 ## Related Strategies
 
 - [Extending game-based worked examples with practice problems, fading, self-explanation, verbal instruction and subgoals](extending-game-based-worked-examples-for-greater-improvement.md)

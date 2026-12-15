@@ -47,6 +47,9 @@ The authors recommend CBL sessions as an efficient modality for easing students'
 - [Postsession quiz scores improved significantly after the integrated CBL session (p < .001)](../claims/cbl-session-significant-quiz-score-improvement.md) [+W]
 - [Students uniformly agreed the CBL session improved understanding, integrated anatomy content, and was well organized](../claims/cbl-session-survey-agreement-understanding-integration.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Implement faculty development programs, systematic curriculum integration, and student orientation to maximize case-based learning benefits](cbl-structured-implementation-strategy.md)

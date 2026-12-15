@@ -43,6 +43,9 @@ The article's intervention had students set an achievement goal for multiplicati
 
 - [Goal setting with progress monitoring increased multiplication fact fluency and accuracy in elementary students](../claims/goal-setting-increases-elementary-math-fact-fluency.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Timed Practice With Progress Monitoring](timed-practice-with-progress-monitoring.md)

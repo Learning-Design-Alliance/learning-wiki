@@ -47,6 +47,9 @@ The article recommends making exercise VP cases with feedback available to stude
 - [VP exam grades correlate only minimally with bedside oral exam grades (r = 0.101), suggesting the two modalities assess different skills](../claims/vp-oral-exam-grade-correlation-minimal.md) [+W]
 - [Within VP cases, history and treatment section scores were consistently lower than lab and imaging scores, and first-two-year final grades were lower than later years](../claims/vp-section-score-differences.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Incorporate virtual patient cases into continuous professional development of nurses at primary health centers](vp-cases-cpd-primary-health-nurses-strategy.md)

@@ -43,6 +43,9 @@ The authors propose that each student "must successfully complete a defined numb
 - [Only 36.3% of surveyed students had a dedicated supervisor during clinical training](../claims/only-36-percent-dedicated-supervisor-clinical-training.md) [+W]
 - [Integration into the clinical team and supervision are the worst-rated aspects of clinical training, while improvement of clinical knowledge is the best rated](../claims/team-integration-and-supervision-worst-rated-subcategories.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Map the competencies
+
 ## Related Strategies
 
 - [Use a two-round modified Delphi process with specialty Scientific Committees and a predefined consensus threshold to build national competency catalogs](modified-delphi-national-competency-catalog-strategy.md)

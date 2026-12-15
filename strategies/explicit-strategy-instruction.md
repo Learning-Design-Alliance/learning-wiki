@@ -73,6 +73,9 @@ Explicit strategy instruction works because it converts tacit expert processes i
 4. **Teach conditional knowledge.** Discuss when the strategy fits, when it doesn't, and what alternatives exist; use contrasting cases to sharpen the boundaries.
 5. **Fade support.** Shift to independent application with decreasing prompts [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M], then revisit across new content to consolidate transfer.
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - **Reciprocal Teaching** — a canonical implementation: learners alternate leading comprehension strategies in dialogue, combining modeling with practice

@@ -42,6 +42,9 @@ Participants' free-text responses and the follow-up survey repeatedly recommende
 - [More than 70% of participants advocated for structured, mandatory, and simulation-based pediatric training](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
 - [Ten months after training, most follow-up respondents reported real emergency involvement and perceived benefits from the training in emergencies and in daily routines](../claims/follow-up-perceived-benefits-emergencies-and-routines.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Design CPR education as an ongoing, reinforcement-based process combining spaced intervals, feedback, and cognitive components](cpr-education-reinforcement-based-design-strategy.md)

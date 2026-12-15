@@ -60,6 +60,9 @@ Infographics exploit the capacity of the visual channel to carry information in 
 5. Pair the infographic with an activity — prediction, [Self-Explanation](../elements/self-explanation.md), or learner annotation — rather than passive viewing [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 6. Optionally, have learners create their own infographic to demonstrate synthesis ([Demonstration](../elements/demonstration.md) in reverse: learners produce the model).
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Advance Organizers](../elements/advance-organizers.md) — an infographic can serve as a visual advance organizer presented before instruction

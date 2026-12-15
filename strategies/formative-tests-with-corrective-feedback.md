@@ -37,6 +37,9 @@ An implementable teaching activity: structure instruction so that frequent forma
 ### Target Learning Goals
 - increasing student achievement and course outcomes
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Low Stakes Quizzing](low-stakes-quizzing.md)

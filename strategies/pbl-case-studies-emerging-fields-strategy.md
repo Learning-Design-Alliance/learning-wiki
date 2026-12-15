@@ -44,6 +44,9 @@ The courses used case studies and problem-based learning as teaching methods, ch
 - [Students in the introductory NSNT courses showed no significant decrease from beginning to end of course in plans to engage in nanotechnology-related activities](../claims/nsnt-intro-course-no-motivation-decrease.md) [+W]
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use cooperative or problem-based learning to convey the nursing methodology instead of traditional lectures](pbl-cooperative-learning-nursing-methodology-strategy.md)

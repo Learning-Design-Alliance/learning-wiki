@@ -47,6 +47,9 @@ The authors propose that if ANS skills are predictive of later school mathematic
 - [Preschool ANS precision selectively predicts numerical outcomes, not non-numerical cognitive abilities](../claims/ans-prediction-specific-to-numerical-outcomes.md) [+W]
 - [A Weber fraction index of preschool ANS precision shows a non-significant trend toward predicting later TEMA-3 performance](../claims/weber-fraction-tema-nonsignificant-trend.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

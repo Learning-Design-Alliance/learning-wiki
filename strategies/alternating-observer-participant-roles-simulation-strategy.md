@@ -38,6 +38,9 @@ Divide learners into 2 groups of 3-6; one group participates in the first case w
 - Post-ROSC clinical management
 - Teamwork and communication during resuscitation
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Fishbowl Discussion](fishbowl_discussion.md)

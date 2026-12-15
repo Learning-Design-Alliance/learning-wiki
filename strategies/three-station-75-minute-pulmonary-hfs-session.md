@@ -44,6 +44,9 @@ The session placed students in three sequential 25-minute stations simulating ph
 - [First-year medical students reported that the simulation session increased their knowledge of the pulmonary system](../claims/students-report-increased-pulmonary-knowledge-from-sbe.md) [+W]
 - [The difference on items directly taught in the simulation session was smaller and only marginally significant](../claims/hfs-taught-items-smaller-significant-difference.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Multi-station investigation with a hands-on wavefront-correction engineering challenge](ao-multi-station-correction-challenge.md)

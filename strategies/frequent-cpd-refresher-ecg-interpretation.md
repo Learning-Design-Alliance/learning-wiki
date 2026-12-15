@@ -44,6 +44,9 @@ The article recommends ongoing professional development to address the documente
 - [No correlation between years in practice and ECG interpretation competence, with performance slightly lower among practitioners with more than 15 years' experience](../claims/ecg-competence-no-correlation-years-practice.md) [+M]
 - [Practitioners' poor self-ratings corresponded with their actual number of correct answers](../claims/ecg-self-rating-corresponds-performance.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Tailor ECG education by experience level and schedule regular refresher courses](tailor-ecg-education-by-experience-and-refreshers.md)

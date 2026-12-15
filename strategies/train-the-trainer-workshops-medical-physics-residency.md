@@ -37,6 +37,9 @@ To support adoption in medical physics residency programs, the authors "propose 
 ### Target Learning Goals
 - patient communication training program implementation
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out Train first-tier trainers
+
 ## Related Strategies
 
 - [Case-Based Treatment Toxicity Course run monthly over a year](case-based-treatment-toxicity-course-strategy.md)

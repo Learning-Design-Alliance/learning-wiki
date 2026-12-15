@@ -46,6 +46,9 @@ Because the justification task alone produced superficial engagement and did not
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](../claims/written-justification-reduces-flawed-suggestion-acceptance.md) [+M]
 - [Friction-based interventions may widen gaps because justification helps students apply domain knowledge they already have but does not support what they lack](../claims/friction-may-widen-domain-knowledge-gaps.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Critique
+
 ## Related Strategies
 
 - [Leverage students' partial metacognitive self-awareness of overreliance through reflection prompts, acceptance-rate feedback, and required justifications](metacognitive-reflection-prompts-ai-reliance.md)

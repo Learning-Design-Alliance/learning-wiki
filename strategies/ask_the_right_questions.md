@@ -54,6 +54,9 @@ Teaching learners to ask structured provenance questions converts an amorphous d
 4. Convene a [Class Discussion](../elements/class-discussion.md) to compare verdicts on ambiguous sources and surface disagreements about what counts as a sufficient answer.
 5. Ask learners to write a one-paragraph verdict (share / don't share / needs verification) with justification, transferring the protocol to independent judgment.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - Lateral Reading — the expert fact-checking move that complements on-page questioning; teach them together

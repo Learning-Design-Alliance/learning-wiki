@@ -56,6 +56,9 @@ The strategy works by pairing explicit category instruction with application to 
 5. Extend with reflection on medium effects: how do hyperlinks, personalization, or native-ad formats change the technique's power?
 6. Follow with [Practice](../elements/practice.md) on novel ads, fading the template as learners gain fluency.
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](../strategies/a_finders_guide_to_facts.md) — complementary evaluation heuristic for judging the credibility of online information sources

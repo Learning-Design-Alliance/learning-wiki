@@ -57,6 +57,9 @@ Disciplinary literacy works because it makes the hidden conventions of expert te
 4. Have students apply the practice collaboratively, then independently ([Practice](../elements/practice.md), [Collaborative Learning](../principles/collaborative-learning.md)).
 5. Give process-focused [feedback](../elements/feedback.md) and fade supports as competence grows [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — disciplinary comprehension depends heavily on relevant prior knowledge being retrieved before reading
 - [Annotating](../principles/annotating.md) — a core disciplinary reading routine (e.g., sourcing and annotating in history)

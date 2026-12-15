@@ -48,6 +48,9 @@ The article recommends implementing clinical debriefing with a structured approa
 - [No recorded incidents of participant harm resulted from structured clinical debriefing, and 37 of 71 teams documented it as useful](../claims/clinical-debriefing-no-recorded-harm.md) [+W]
 - [Only 31% of reported cardiac arrests were debriefed, highlighting a missed educational opportunity](../claims/low-cardiac-arrest-debriefing-rate.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Enhance poverty simulations with structured debriefings, trained volunteers, and psychological safety guidelines](enhance-simulations-debriefing-volunteer-training.md)

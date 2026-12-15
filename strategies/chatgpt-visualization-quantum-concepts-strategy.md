@@ -40,6 +40,9 @@ The paper recommends having students request ChatGPT to solve a quantum problem,
 
 - [Teachers perceive that AI tools lower cognitive barriers and deepen students' conceptual understanding of abstract science content](../claims/ai-lowers-cognitive-barriers-conceptual-understanding.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 
 - [Use computer simulations and software visualizations extensively to build students' visualization of quantum mechanics concepts](computer-simulations-visualize-quantum-concepts.md)

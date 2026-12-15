@@ -45,6 +45,9 @@ The article prescribes a recurring student workflow across its modules: "Develop
 
 - [The author argues that combining simulations with experiments helps students see the connection between them and understand their limitations](../claims/simulation-experiment-combination-builds-connection-awareness.md) [+W]
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Submit lab work in a 'lab article' format modeled on a research paper](lab-article-submission-format.md)

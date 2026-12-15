@@ -36,6 +36,9 @@ The program's staffing model has teachers review student performance data genera
 ### Target Learning Goals
 - Oral language development
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Deliver PLL as small-group Tier 2 instruction with one teacher per 4-5 students](pll-small-group-tier2-strategy.md)

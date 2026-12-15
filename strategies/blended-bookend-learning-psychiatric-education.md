@@ -45,6 +45,9 @@ The review describes a blended learning model in which "there was self-paced vir
 - [Online CBT training satisfaction was noninferior to in-person training](../claims/online-cbt-training-noninferior-satisfaction.md) [+W]
 - [Remote psychotherapy supervision showed comparable skill quality to face-to-face supervision but was less preferred](../claims/remote-psychotherapy-supervision-comparable-quality-less-preferred.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)

@@ -44,6 +44,9 @@ The implementation philosophy held that students learn computation by writing a 
 - [Updating momentum with Newton's second law was rarely the fatal difficulty: 69.7% of students with erroneous programs wrote the second law update correctly.](../claims/newton-second-law-update-rarely-the-error.md) [+W]
 - [Prior programming experience did not predict success on the proctored computational evaluation.](../claims/prior-programming-experience-no-advantage.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Include a fully solved test case before the graded case in computational homework to support debugging and build confidence](test-case-before-grading-case-homework.md)

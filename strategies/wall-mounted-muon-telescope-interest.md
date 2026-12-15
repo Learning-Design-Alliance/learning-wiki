@@ -37,6 +37,9 @@ A small, permanently running detector hung in a school physics lab makes invisib
 ### Target Learning Goals
 - interest in physics and science in general
 
+## Related Patterns
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): carries out Capture and display
+
 ## Related Strategies
 
 - [Use long-term school-scientist collaborations with shared detector hardware to sustain cosmic ray engagement](ippo-long-term-school-cosmic-ray-collaborations.md)

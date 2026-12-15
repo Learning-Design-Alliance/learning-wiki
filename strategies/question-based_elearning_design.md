@@ -58,6 +58,9 @@ Questions function as prequestions and retrieval prompts that direct attention a
 4. Give feedback on answers, explaining why alternatives are wrong ([Assess Performance](../elements/assess-performance.md))
 5. Close with a reflective question that prompts learners to articulate what they learned ([Individual Reflection](../elements/individual-reflection.md))
 
+## Related Patterns
+- [WebQuest](../patterns/webquest.md): carries out Investigate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — prequestions serve this function by surfacing what learners already know before new content

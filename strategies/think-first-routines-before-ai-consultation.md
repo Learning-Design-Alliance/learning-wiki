@@ -39,6 +39,9 @@ The authors suggest teachers make explicit which parts of a task students want A
 ### Affordances
 - [Epistemic Proactivity Framework](../theories/self-regulated-learning.md)
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Scenario A: designing and deconstructing AI prompts as an epistemic practice](scenario-prompt-design-deconstruction.md)

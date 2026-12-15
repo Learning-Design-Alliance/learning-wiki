@@ -43,6 +43,9 @@ The article's practitioner recommendations split into two strands matched to the
 - [In an exam-oriented Chinese EFL sample, POE was associated with more enjoyment and less boredom, while COI was associated with more boredom and had no significant adjusted path to enjoyment](../claims/poe-coi-divergent-emotional-pathways.md) [+W]
 - [A two-factor grit structure (COI and POE as distinct factors) fits Chinese senior high school students better than a one-factor model](../claims/two-factor-grit-structure-chinese-senior-high.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Cultivate positive academic mindsets through instructional practices aligned with students' psychological needs](mindset-cultivation-practices-list.md)

@@ -42,6 +42,9 @@ This strategy cultivates emotional bonds among team members through mutual compr
 ### Affordances
 - Ai Chatbot Collective Efficacy Design Framework
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Support group cohesion by cultivating belongingness and interdependence through the chatbot](chatbot-group-cohesion-belongingness-interdependence.md)

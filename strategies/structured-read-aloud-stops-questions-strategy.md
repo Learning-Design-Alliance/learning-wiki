@@ -45,6 +45,9 @@ The article's intervention procedure is a structured read-aloud routine: teacher
 - [Read-Aloud instruction produced a significant main effect on comprehension but not on vocabulary in middle school students](../claims/read-aloud-significant-comprehension-not-vocabulary-effect.md) [+W]
 - [A year-long Structured Read-Aloud intervention produced significantly greater overall DORA gains than traditional middle-school reading instruction](../claims/read-aloud-significant-overall-dora-gains-middle-school.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Read Aloud Routines](read-aloud-routines.md)

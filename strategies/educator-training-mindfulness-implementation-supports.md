@@ -40,6 +40,9 @@ The brief recommends training teachers to directly facilitate mindfulness activi
 - classroom management strategies
 - prosocial student behavior
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Select evidence-based mindfulness programs matched to school needs assessment data](select-evidence-based-mindfulness-programs-needs-assessment.md)

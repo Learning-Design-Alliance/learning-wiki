@@ -41,6 +41,9 @@ Because training alone did not translate into deployed actions, the article reco
 - [Planned change-agent actions fail to materialize: over 75% intend to act immediately after training, but actual deployment drops significantly within six months](../claims/ca-intentions-not-materialized-six-months.md) [+W]
 - [Six months after training, perceived competence and specific skills decline, but none of these declines is statistically significant](../claims/ca-training-six-month-nonsignificant-declines.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Supplement game-based learning with reinforcement strategies such as periodic refresher sessions and adaptive difficulty to sustain patient safety competency](gbl-reinforcement-refresher-strategy.md)

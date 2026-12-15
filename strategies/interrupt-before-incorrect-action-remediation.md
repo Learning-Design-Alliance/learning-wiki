@@ -44,6 +44,9 @@ Because a mal-rule runs in place of the original impasse, a teacher who interrup
 - [Bug migration arises from applying different repairs to a stable, underlying impasse rather than from an unstable procedure](../claims/bug-migration-varying-repairs.md) [+W]
 - [Bugs regress after remediation: 60% of students reverted to buggy procedures about four weeks later despite thorough remediation](../claims/bug-regression-after-remediation.md) [+W]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+
 ## Related Strategies
 
 - [Timely Feedback](timely-feedback.md)

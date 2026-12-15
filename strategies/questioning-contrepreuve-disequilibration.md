@@ -39,6 +39,9 @@ The handbook recommends turning children's "Why?" questions back on them ("Why d
 ### Affordances
 - [Piaget Four Factors Stage Progression](../theories/piaget-four-factors-stage-progression.md)
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors
+
 ## Related Strategies
 
 - [Introduce Piagetian activities simply, one variable at a time, with ample time and repetition](one-variable-at-a-time-activity-introduction.md)

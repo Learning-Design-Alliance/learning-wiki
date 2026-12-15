@@ -39,6 +39,9 @@ The authors used the PEARLS (Promoting Excellence And Reflective Learning in Sim
 - reflection on clinical decision-making
 - consolidation of scenario-specific science concepts
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured debrief based on PEARLS covering teamwork, communication, and clinical reasoning](pearls-structured-debrief-strategy.md)

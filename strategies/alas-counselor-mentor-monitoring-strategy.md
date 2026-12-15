@@ -38,6 +38,9 @@ ALAS assigns each student a counselor/mentor who monitors attendance, behavior, 
 - school persistence
 - classroom behavior and homework completion
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins, Triggered outreach
+
 ## Related Strategies
 
 - [Trainee-selected, program-screened and trained mentors sustained through monthly staff contact after residential programming](trainee-selected-screened-trained-mentors.md)

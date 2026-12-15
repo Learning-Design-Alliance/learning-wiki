@@ -49,6 +49,9 @@ The article recommends that where structured guidance is needed, educators permi
 - [Students prioritise speed and specificity of answers over depth when under workbook-completion pressure, favouring ChatGPT over multi-resource searching](../claims/efficiency-prioritised-over-depth-cbl.md) [+W]
 - [Students rarely cross-check ChatGPT outputs, and use it most on topics where they have least knowledge, increasing risk of absorbing errors](../claims/students-rarely-cross-check-chatgpt-errors.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Three-Phase Lesson](three-phase_lesson.md)

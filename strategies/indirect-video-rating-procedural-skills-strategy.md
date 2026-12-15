@@ -42,6 +42,9 @@ The article evaluates rating trainees' performances via video recordings instead
 - [The scale demonstrates construct validity under both 'direct' and 'indirect' rating, distinguishing students with prior chest tube insertion exposure from those with none](../claims/cti-osats-scale-construct-validity.md) [+W]
 - [The OSATS-based chest tube insertion scale shows moderate-to-good intermethod reliability between 'direct' on-site and 'indirect' video ratings](../claims/cti-osats-scale-intermethod-reliability.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Deliver simulation-based training of high-acuity low-occurrence procedures remotely via a mobile telesimulation unit with off-site mentor guidance](mobile-telesimulation-remote-mentor-strategy.md)

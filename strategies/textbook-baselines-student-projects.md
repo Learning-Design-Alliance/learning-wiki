@@ -40,6 +40,9 @@ The article recommends that undergraduates entering a research topic build on ac
 
 - [A research topic at the forefront of active neutron-star research can be tractable for an undergraduate student](../claims/frontier-research-tractable-undergrad-level.md) [+W]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Foundations
+
 ## Related Strategies
 
 - [Run a three-month guided research project for undergraduates on a topic at the research frontier](three-month-undergrad-compact-star-research-project.md)

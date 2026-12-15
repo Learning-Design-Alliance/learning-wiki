@@ -41,6 +41,9 @@ Based on the finding that inequality in help networks is associated with lower a
 - [Higher inequality in the distribution of help relations in a classroom is associated with lower academic achievement](../claims/classroom-help-inequality-lower-achievement.md) [+M]
 - [Classroom help networks that are theoretically most beneficial for achievement are highly uncommon in practice](../claims/beneficial-help-networks-highly-uncommon.md) [+W]
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out Form pairs
+
 ## Related Strategies
 - 
 

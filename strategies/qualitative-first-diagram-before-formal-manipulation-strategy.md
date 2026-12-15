@@ -41,6 +41,9 @@ The instructional strategy opens problem solving with visualizing the physical s
 ### Affordances
 - [Four Frame Epistemic Framing Model Cp Ap Am Cm](../research-methods/camp-framework-of-four-epistemic-frames-for-upper-division-physics-problem-solving.md)
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Provide specific instruction on drawing diagrams to increase students' use of diagrams in problem solving](specific-diagram-instruction-strategy.md)

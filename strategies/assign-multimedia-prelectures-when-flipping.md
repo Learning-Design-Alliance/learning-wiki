@@ -46,6 +46,9 @@ The article recommends that instructors moving lectures outside the classroom as
 - [The benefit of multimedia pre-lectures depends on cognitive level of the question, largest for understanding (Level-2) and analyzing (Level-4)](../claims/prelecture-benefit-depends-cognitive-level.md) [+W]
 - [Video-group students self-reported better understanding of the material than textbook-group students (44% vs 36% felt they understood well or very well)](../claims/video-group-higher-self-reported-understanding.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Standard Inverted Classroom](standard_inverted_classroom.md)

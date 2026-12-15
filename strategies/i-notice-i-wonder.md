@@ -77,6 +77,9 @@ The routine works by having learners explore a problem space before receiving ex
 4. **Collect wonderings.** Shift the frame to "I wonder…"; record questions on a visible chart. These become the lesson's driving questions.
 5. **Bridge to instruction.** Explicitly connect the upcoming explanation, reading, or [Demonstration](../elements/demonstration.md) to the recorded wonderings ("we'll be able to answer three of these by the end of class"), and return to the chart afterward to resolve or revise them.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — I Notice I Wonder is a concrete routine for doing so at the start of a lesson

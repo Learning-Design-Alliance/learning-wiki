@@ -56,6 +56,9 @@ Spacing exploits the fact that memory strengthens when retrieval is required aft
 4. Open the next chunk with a short retrieval activity on prior material — spacing works through retrieval, so pair the schedule with [Practice](../elements/practice.md) in recall form [+S].
 5. At the curriculum level, revisit each topic in successive sessions at expanding intervals rather than covering it once in a single block.
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Retrieval practice — the mechanism that converts spacing time into memory strength; spacing without retrieval yields far smaller gains

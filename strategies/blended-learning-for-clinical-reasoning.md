@@ -43,6 +43,9 @@ Because e-learning alone did not improve clinical reasoning, the authors recomme
 - [Interactive e-learning does not improve clinical reasoning measured by script concordance test compared with passive e-learning](../claims/e-learning-no-sct-clinical-reasoning-gain.md) [+W]
 - [Interactive e-learning yields significantly greater theoretical clinical knowledge gains than passive e-learning in anesthesia residents](../claims/interactive-e-learning-beats-passive-knowledge-gains.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)

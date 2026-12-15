@@ -42,6 +42,9 @@ The article recommends incorporating instructional design features shown to favo
 - [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](../claims/web-simulation-improves-nurse-clinical-performance-within-group.md) [+W]
 - [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](../claims/web-simulation-outperforms-control-ancova.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Repeat the scenario
+
 ## Related Strategies
 
 - [Enrich patient presentation, embed provoked errors with feedback, and individualize management decisions in VPs; assess clinical reasoning as a multi-step process with varied methods](vp-patient-centeredness-errors-assessment-strategy.md)

@@ -61,6 +61,9 @@ The game leverages embodied cognition: bodily states and postures feed back into
 5. **Debrief:** ask "What did your body do? How did you know what to change?" and have learners name the emotion–body links they noticed ([Articulation](../elements/articulation.md)).
 6. **Assess informally:** note accuracy and range of portrayal over time ([Assessment](../elements/assessment.md)).
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - ['What's My Emotion?' Game Check-In](whats_my_emotion_game_check-in.md) — a seated sibling activity using the same emotion-labeling goal

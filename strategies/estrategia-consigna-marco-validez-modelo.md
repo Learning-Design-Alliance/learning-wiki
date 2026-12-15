@@ -36,6 +36,9 @@ Estrategia para explotar la 'modelización de la realidad' que los protocolos om
 ### Target Learning Goals
 - Reconocer los rangos de validez de los modelos y comprender que la física trabaja con modelos simplificados de la realidad
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out Comparison
+
 ## Related Strategies
 
 - [Secuencia de actividades previas con imanes y brújula para introducir el uso de la brújula como sensor de campo magnético antes de la práctica del conductor recto](estrategia-brujula-imanes-introduccion-campo.md)

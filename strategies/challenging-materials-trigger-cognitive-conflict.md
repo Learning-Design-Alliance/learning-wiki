@@ -41,6 +41,9 @@ In its recommendation section the article states that "problem-based learning sh
 
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](../claims/pbl-higher-critical-thinking-than-conventional.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Socialize PBL with teachers and provide easy guidance before using PBL-based teaching material](socialize-pbl-and-teacher-guidance-strategy.md)

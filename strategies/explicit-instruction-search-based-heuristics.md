@@ -44,6 +44,9 @@ The article recommends teaching general problem-solving heuristics and metacogni
 - [General problem-solving heuristics used in controlled conscious problem solving are biologically secondary skills requiring explicit learning](../claims/secondary-heuristics-require-explicit-learning.md) [+W]
 - [Strategy Instruction Improves Learning](../claims/strategy-instruction-improves-learning.md) [+S]
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out Demonstrate the stages
+
 ## Related Strategies
 
 - [Evaluate proposed instructional approaches with controlled experiments measuring far-transfer problem solving](experimental-tests-functional-intelligence-effects.md)

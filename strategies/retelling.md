@@ -61,6 +61,9 @@ Retelling is a generative task: reconstructing a text from memory requires the l
 5. Learner rereads the specific sections where gaps occurred, then re-retells — the gap, not the whole text, drives the second pass.
 6. Extend with [Class Discussion](../elements/class-discussion.md) on interpretive questions once the literal retell is secure.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Retell and check
+
 ## Related Strategies
 
 - [Dialogic Reading](../elements/dialogic-reading.md) — the adult-prompting counterpart for pre-readers; PEER sequences and CROWD prompts scaffold early retells

@@ -83,6 +83,9 @@ Well-run OJT is essentially [Cognitive Apprenticeship](cognitive-apprenticeship.
 6. **Fade.** Reduce supervision in planned steps: trainer alongside → trainer in the area → trainer on call → independent ([Fading](../elements/fading.md), [Scaffolding](../elements/scaffolding.md)).
 7. **Check and sign off.** Assess against the written standard on a task the learner has not just been walked through, and record which tasks remain uncovered.
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md) — the instructional model structured OJT implements: modeling, coaching, scaffolding, fading

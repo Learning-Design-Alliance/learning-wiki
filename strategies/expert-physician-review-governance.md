@@ -42,6 +42,9 @@ The article recommends that AI-generated educational content undergo rigorous in
 
 - [Expert physician review excluded 23 of 100 LLM-generated MCQs, yielding a validated set of 77 questions](../claims/physician-validation-77-mcqs.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out the phase where humans critically evaluate every AI output against the criteria and a human makes the final decision
+
 ## Related Strategies
 
 - [Deploy AI as an auxiliary tool supplemented by structured measures including transparent auditing of algorithmic bias and data-processing privacy protocols](ai-auxiliary-tool-structured-safeguards-strategy.md)

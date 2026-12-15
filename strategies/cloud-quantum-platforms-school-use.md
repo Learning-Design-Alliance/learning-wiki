@@ -36,6 +36,9 @@ At a symbolic, language-based level, the article describes platforms offering fr
 ### Target Learning Goals
 - quantum computing systems, quantum algorithms, error mitigation and correction
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Authenticate
+
 ## Related Strategies
 
 - [Quantum hardware exploration assignments balancing authentic device access with simulator substitutes](quantum-hardware-exploration-assignments-strategy.md)

@@ -46,6 +46,9 @@ The authors recommend that tissue handling be measured objectively during roboti
 - [Subjective gentleness ratings correlate negatively with objectively measured force on tissue during robotic suturing](../claims/gentleness-negatively-correlated-with-force.md) [+W]
 - [Novice surgeons using force feedback apply significantly less force to tissue during robotic-assisted suturing tasks](../claims/ffb-reduces-applied-force-robotic-suturing.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Develop universal objective assessment and feedback methods that go beyond time and motion to capture tissue handling and interaction forces](universal-objective-assessment-tissue-force-feedback.md)

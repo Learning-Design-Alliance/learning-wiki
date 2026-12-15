@@ -45,6 +45,9 @@ The VP case embeds video films of a patient encounter produced in an authentic c
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](../claims/ward-setting-realism-video-supervision.md) [+W]
 - [Participants perceived video as well-suited to displaying clinical procedures, though this was not tested by the intervention](../claims/vp-pbl-video-suited-procedures-perception.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

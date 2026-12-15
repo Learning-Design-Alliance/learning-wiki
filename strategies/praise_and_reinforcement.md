@@ -58,6 +58,9 @@ Praise works as a reinforcer only when learners perceive it as informative and s
 4. Pair reinforcement with informative follow-up ([Feedback](../principles/assessment-for-learning.md)) so praise leads into next-step guidance rather than closing the exchange.
 5. Fade extrinsic reinforcement as the behavior becomes established, shifting toward natural consequences of the work itself and learner self-evaluation.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Action-oriented feedback](action-oriented-feedback.md) — the informational counterpart; praise signals success, feedback specifies what to do next

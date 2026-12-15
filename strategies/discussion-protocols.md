@@ -76,6 +76,9 @@ Protocols work because they convert discussion from a social performance into a 
 4. Monitor and collect evidence of reasoning on a visible record rather than evaluating individual contributions mid-round.
 5. Debrief both the content and the process — what claims held up, and what made the talk productive — so norms improve over time.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Class Discussion](../elements/class-discussion.md) — the unstructured baseline that protocols formalize

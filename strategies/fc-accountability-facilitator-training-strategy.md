@@ -44,6 +44,9 @@ The review recommends addressing the student-centered FC's main caveats — inad
 
 - [Medical students raise caveats about the flipped classroom: time-intensive pre-class material, misaligned resource difficulty, inadequate student preparation, and insufficient structure and faculty direction in active learning sessions](../claims/fc-student-caveats-preparation-structure.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Use closed-book pre-class specimen quizzes as retrieval practice to activate prior anatomical knowledge](pre-class-specimen-quiz-retrieval-strategy.md)

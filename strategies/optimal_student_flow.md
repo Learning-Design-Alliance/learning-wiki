@@ -58,6 +58,9 @@ Flow design works by reducing the extraneous cognitive load imposed by the envir
 5. Use visual cues (timers, posted sequences, floor paths) so students can self-manage movement rather than waiting for verbal direction.
 6. Review flow data — transition duration, off-task incidents, student feedback — and adjust the layout each term as needs change.
 
+## Related Patterns
+- [Station Rotation Cycle](../patterns/station-rotation-cycle.md): carries out Timed rotation
+
 ## Related Strategies
 - [Classroom Routines and Procedures](classroom-routines-and-procedures.md) — the behavioral counterpart; flow is layout plus taught routines
 - [Learning Centers](learning-centers.md) — the primary structural context in which flow design operates

@@ -36,6 +36,9 @@ Recommendation 4 has teachers offer students instructional choices during learni
 ### Target Learning Goals
 - Increasing engagement and agency
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Offer high-interest text alternatives and choice alongside short stories to sustain engagement during strategy instruction](high-interest-text-alternatives-and-choice-strategy-instruction.md)

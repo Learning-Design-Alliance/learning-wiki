@@ -58,6 +58,9 @@ Physical activity breaks leverage the link between aerobic movement and subseque
 4. Return with a rapid re-entry cue — a two-minute warm-up task or [Advance Organizers](../elements/advance-organizers.md) for the next segment — so momentum carries into instruction.
 5. Periodically offer student choice of activity to sustain motivation [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M], and evaluate timing against on-task behavior afterward ([Assessment](../elements/assessment.md) of the routine itself).
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Active Transitions](../strategies/active-transitions.md) — embeds the same movement principle into the transition itself rather than a separate break

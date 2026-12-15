@@ -58,6 +58,9 @@ Role assignment operationalizes the positive interdependence and individual acco
 5. Build in individual accountability: random reporter selection or individually submitted artifacts
 6. Rotate roles across sessions and debrief briefly on how the roles functioned
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a minimal-participation structure that complements role assignment in larger groups

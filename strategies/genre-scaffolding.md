@@ -58,6 +58,9 @@ Genre scaffolding reduces the cognitive burden of composing by giving learners a
 5. **Independent writing:** learners draft using a fading checklist rather than a full template; support with [Annotating](../principles/annotating.md) exemplars of their own drafts against the genre stages.
 6. **Review and revise:** evaluate drafts against the genre's purpose and audience, not just its parts.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Self-Regulated Strategy Development](../products/self-regulated-strategy-development-srsd.md) — complements genre knowledge with process self-regulation

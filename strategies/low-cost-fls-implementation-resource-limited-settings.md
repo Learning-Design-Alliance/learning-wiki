@@ -45,6 +45,9 @@ The authors recommend that countries with limited resources implement the fundam
 - [Test-retest reliability of the modified MISTELS score with a low-cost trainer box is excellent (ICC = 0.95)](../claims/modified-mistels-low-cost-box-test-retest-reliability.md) [+W]
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](../claims/laparoscopic-simulation-implementation-barriers.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use low-cost homemade box trainers to expand access to laparoscopic training in resource-limited settings](low-cost-homemade-box-trainers-resource-limited-settings.md)

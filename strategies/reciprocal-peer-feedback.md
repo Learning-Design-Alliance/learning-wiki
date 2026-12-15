@@ -59,6 +59,10 @@ Peer feedback works because both roles generate learning: reviewing exposes lear
 5. Deliver feedback, then require a revision plan or revised draft — closing the loop is where the learning gains occur.
 6. Rotate roles across cycles so every learner reviews and is reviewed; debrief on feedback quality, not just work quality.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md) — peers explaining to peers during concept questions; complements feedback on products with feedback on reasoning

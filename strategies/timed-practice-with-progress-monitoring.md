@@ -58,6 +58,9 @@ Timed practice targets the shift from accurate to *fluent* performance: automati
 5. Give immediate corrective feedback on errors, then brief targeted re-practice of missed items.
 6. Review the chart weekly: if celeration is flat, change the instructional method, not just the goal; if the aim is met, fade timing and move to application.
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Spaced retrieval practice](../strategies/spaced-retrieval-practice.md) — distributes the timed trials over time for retention

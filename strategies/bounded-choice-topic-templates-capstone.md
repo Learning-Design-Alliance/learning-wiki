@@ -40,6 +40,9 @@ Students select a research topic through a small set of objective questions and 
 - selecting a feasible research topic and methodology
 - exercising autonomy in project choice
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Offer students a range of professor-suggested research topics to choose from when selecting their own proves frustrating](professor-suggested-topic-options-strategy.md)

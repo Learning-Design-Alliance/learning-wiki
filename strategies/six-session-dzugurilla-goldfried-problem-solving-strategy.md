@@ -47,6 +47,9 @@ The article's implementable training recipe: a course "based on Dezorilla and Go
 - [Teaching problem solving skills significantly decreased nursing students' self-handicapping scores within the intervention group, while the control group showed no significant change](../claims/problem-solving-training-decreases-self-handicapping-nursing-students.md) [+W]
 - [Between-group difference in self-handicapping after problem solving training emerged one month after the intervention (p = 0.014) but not immediately after it (p = 0.761)](../claims/self-handicapping-group-difference-delayed-one-month.md) [+W]
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

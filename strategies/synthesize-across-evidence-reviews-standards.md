@@ -37,6 +37,9 @@ Because reviews differ in how they assess elements such as attrition and in how 
 ### Target Learning Goals
 - Using evidence reviews to select and implement evidence-based programs
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Educational leaders should examine demographic shifts in the tested student population before making growth and recovery support decisions](consider-demographic-shifts-in-tested-students-decisions.md)

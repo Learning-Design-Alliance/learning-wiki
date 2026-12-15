@@ -46,6 +46,9 @@ The study recommends employing drama in science teaching, specifically physical-
 - [Drama-based science teaching improved students' attitudes towards science learning compared with traditional teaching](../claims/drama-teaching-improved-attitudes-towards-science.md) [+W]
 - [Drama-based science teaching improved seventh-grade students' understanding of scientific concepts compared with traditional teaching](../claims/drama-teaching-improved-scientific-concept-understanding.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 - 
 

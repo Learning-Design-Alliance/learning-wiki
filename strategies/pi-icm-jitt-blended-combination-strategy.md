@@ -44,6 +44,10 @@ Die Strategie kombiniert drei Ansätze zu einem flexiblen Blended-Learning-Veran
 - [Perturbation (Irritation der eigenen Denkmuster) ist aus konstruktivistischer Sicht Voraussetzung für Lernerfolg; das Auslassen der ersten Abstimmung weist keinen gleichen Lernerfolg auf](../claims/perturbation-precondition-conceptual-change.md) [+W]
 - [Eine zweite Abstimmung nach der Peer-Diskussion zeigt meist einen deutlichen Zuwachs richtiger Antworten, auch wenn ursprünglich niemand richtig lag](../claims/second-vote-gain-after-peer-discussion.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

@@ -36,6 +36,9 @@ The article recommends combining traditional teaching with computer-assisted lea
 ### Target Learning Goals
 - practical clinical skills and theoretical knowledge in dental education
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)

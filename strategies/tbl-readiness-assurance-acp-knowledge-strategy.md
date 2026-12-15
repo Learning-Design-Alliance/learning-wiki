@@ -40,6 +40,9 @@ The article recommends structuring the knowledge phase of communication training
 
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](../claims/team-rat-scores-higher-than-individual-rat.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate TBL readiness testing with peer-taught clinical skill practice in dental residency training](tbl-pt-integrated-residency-strategy.md)

@@ -47,6 +47,9 @@ The article recommends that "Nurse educators are recommended to use group discus
 - [Educational booklets may affect knowledge but are limited for changing practice because learners are passive and reading is uncontrolled](../claims/booklet-limits-for-practice-change.md) [+W]
 - [Nursing students show low baseline attitude and practice scores regarding patient privacy before any targeted education](../claims/low-baseline-privacy-attitude-practice.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Use scenario-based case-based learning with small-group discussion to teach patient safety to ICU and emergency nurses](cbl-scenario-strategy-patient-safety-nurses.md)

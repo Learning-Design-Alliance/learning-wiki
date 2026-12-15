@@ -49,6 +49,9 @@ The article concludes that MOOC-based medical education is a promising way to de
 - [Survey respondents' benefit reports did not differ significantly across the three course sessions](../claims/no-session-differences-in-responses.md) [+W]
 - [Course non-completers report similar educational and professional benefits to completers](../claims/non-completers-report-similar-benefits.md) [+W]
 
+## Related Patterns
+- [Massive Open Online Course (MOOC)](../patterns/massive-open-online-course.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use MOOCs mainly as elective courses and for educating massive audiences, with multidisciplinary design and implementation](mooc-elective-and-massive-audience-strategy.md)

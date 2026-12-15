@@ -37,6 +37,9 @@ The article describes opening the convening with an equity-related icebreaker an
 ### Target Learning Goals
 - Building shared language and commitment around equity to support collaborative agenda-setting
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Convene cross-sector stakeholders in a structured eight-step process to co-develop practice-driven, equity-centered R&D agendas](eight-step-practice-driven-equity-centered-rd-agenda-convening.md)

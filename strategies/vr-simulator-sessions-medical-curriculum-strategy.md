@@ -52,6 +52,9 @@ The authors recommend raising students' exposure to interventional radiology thr
 - [A participant with prior radiology internship experience showed a below-average fluoroscopy-time reduction](../claims/prior-radiology-internship-below-average-improvement.md) [~W]
 - [Video gaming experience is tentatively associated with greater fluoroscopy-time reduction in simulator training](../claims/video-gaming-experience-tentative-fluoroscopy-reduction-association.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)

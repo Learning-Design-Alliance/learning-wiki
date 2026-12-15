@@ -43,6 +43,9 @@ The article recommends that because novices often have no plans and underuse hel
 - [In 38% of help episodes students never asked for help, and these episodes usually ended poorly](../claims/help-episode-outcomes-andes-protocols.md) [+W]
 - [Unsolicited hints and meta-hints raised first-attempt correctness by d=0.682 and problem completion by d=0.727](../claims/unsolicited-meta-hints-effect-sizes.md) [+W]
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Fade support
+
 ## Related Strategies
 
 - [Scaffolded Practice Sequences](scaffolded-practice-sequences.md)

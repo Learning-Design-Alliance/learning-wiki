@@ -42,6 +42,9 @@ After each scenario's closure, the researcher-facilitator asks participants two 
 ### Affordances
 - Five Phase Realistic Simulation Pi Program
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

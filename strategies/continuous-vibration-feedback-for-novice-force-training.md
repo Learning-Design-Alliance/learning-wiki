@@ -46,6 +46,9 @@ The article recommends vibration feedback integrated into laparoscopic instrumen
 - [Feedback modality does not significantly affect the occurrence of predefined laparoscopic task errors](../claims/vibration-feedback-no-error-rate-effect.md) [~W]
 - [Vibration feedback modality does not significantly affect laparoscopic task completion time](../claims/vibration-feedback-no-task-time-effect.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 - 
 

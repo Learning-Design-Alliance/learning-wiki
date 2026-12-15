@@ -76,6 +76,9 @@ Extended wait-time after questions shifts classroom discourse from rapid recall 
 4. Invite responses, then extend a second wait-time after a learner answers before evaluating or calling on someone else.
 5. Build re-reading into [Practice](../elements/practice.md) cycles rather than treating it as remediation.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Think alone
+
 ## Related Strategies
 
 - [Activating Background Knowledge](activate_background_knowledge.md) — a purposeful first-pass re-read often serves to connect new text to prior knowledge

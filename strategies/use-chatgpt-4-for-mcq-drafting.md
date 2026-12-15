@@ -48,6 +48,9 @@ Based on the network meta-analysis findings, the article states that "ChatGPT 4 
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](../claims/genai-assessment-items-draft-generator-quality-assurance.md) [~W]
 - [Faculty-generated SBMCQs showed superior discrimination indices and distractor effectiveness compared with ChatGPT-generated SBMCQs](../claims/faculty-sbmcqs-superior-discrimination.md) [-W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Constrained AI output
+
 ## Related Strategies
 - 
 

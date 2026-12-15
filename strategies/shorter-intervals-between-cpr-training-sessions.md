@@ -40,6 +40,9 @@ Because simulated pediatric CPR performance deteriorated after a 5-6-week washou
 
 - [Simulated pediatric CPR performance deteriorated after a 5-6-week washout in both groups](../claims/cpr-performance-decay-after-5-week-washout.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Include regular refresher or booster courses to maintain and advance resuscitation and teamwork competencies](regular-refresher-courses-resuscitation-skills.md)

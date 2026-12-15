@@ -41,6 +41,9 @@ A classroom demonstration script used to "quickly show a class some tour making 
 
 - [Students create planetarium tours that show well in the dome provided they avoid projecting text, which is hard to read in the mobile planetarium](../claims/student-wwt-tours-avoid-text.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Use expert-led Tours and student Tour creation with facilitation as a strategy for astronomy teaching](wwt-tour-creation-teaching-strategy.md)

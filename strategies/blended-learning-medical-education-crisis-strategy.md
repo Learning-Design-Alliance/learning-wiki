@@ -40,6 +40,9 @@ The article's practical recommendation is that "policymakers in higher education
 
 - [Blended-teaching students reported positive perceptions, with a majority preferring it to traditional offline teaching and willing to adopt it in other courses](../claims/blended-teaching-positive-student-perceptions.md) [+M]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Combine online and offline teaching (blended learning) to maximize benefits in undergraduate medical education](blended-learning-ume-recommendation.md)

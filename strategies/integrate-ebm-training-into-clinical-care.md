@@ -47,6 +47,9 @@ Based on the null workshop effect, the authors recommend broader, longitudinally
 - [Workshop participants used the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3](../claims/workshop-increased-cdsr-use-pgy2.md) [+W]
 - [Residents rated the EBM workshop very positively and reported perceived knowledge gains, but these perceptions were not associated with measured skill increases](../claims/workshop-satisfaction-not-linked-to-gains.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate EBM teaching with clinical practice rather than standalone instruction](clinically-based-ebm-teaching-strategy.md)

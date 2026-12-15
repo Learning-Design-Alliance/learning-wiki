@@ -47,6 +47,9 @@ The authors recommend extending one-off teaching of structured reasoning tools i
 - [Interns' antibiotic selection on five clinical vignettes did not significantly differ from pre-test to post-test in a single-group pre-post study of a one-hour PEST teaching session (null result; equivalence not tested)](../claims/pest-teaching-no-significant-antibiotic-selection-change.md) [+W]
 - [Therapeutic reasoning (using at least three of four PEST criteria) rose from pre-test to post-test among interns after a PEST teaching session, but the change was not statistically significant, in one uncontrolled pre-post study](../claims/pest-teaching-therapeutic-reasoning-nonsignificant-improvement.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use free-response clinical vignettes rather than multiple-choice questions to simulate real-life antibiotic decision making](free-response-clinical-vignettes-antibiotic-reasoning.md)

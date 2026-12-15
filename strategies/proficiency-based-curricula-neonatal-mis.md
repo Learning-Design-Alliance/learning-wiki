@@ -48,6 +48,9 @@ The review recommends integrating cost-effective simulation into pediatric MIS t
 - [Weisser et al. 3D-printed pediatric MIS curriculum: expert surgeons outperformed residents on all tasks with high interrater reliability](../claims/susiped1-experts-outperform-residents.md) [+W]
 - [Prior basic SuSiPed training significantly increases performance on the more advanced pediatric MIS simulator (SuSiPed 2.0)](../claims/susiped2-prior-basic-training-improves-advanced-performance.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Design high-quality simulation and metaverse content with alignment to learning objectives, interactivity, and developmentally integrated deliberate practice from basic to advanced skills](metaverse-content-quality-design-strategy.md)

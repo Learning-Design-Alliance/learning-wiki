@@ -46,6 +46,9 @@ Drawn from the athletes' recommendation dimension, future MAIC delivery should i
 - [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](../claims/maic-improves-coach-rated-training-performance.md) [+M]
 - [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](../claims/maic-improves-self-rated-training-performance.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Improvements to online assessment and MPL drawn from student feedback: equation editors, detailed quiz feedback, pre-posted video lectures and more project guidance](online-assessment-mpl-improvement-suggestions.md)

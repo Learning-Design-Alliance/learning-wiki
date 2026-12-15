@@ -57,6 +57,9 @@ The strategy operationalizes active participation for all learners rather than t
 4. Facilitate whole-class sharing ([Whole-Class Sharing](../elements/whole-class-sharing.md)), strategically selecting responses that expose contrasting conceptions ([Class Discussion](../elements/class-discussion.md)).
 5. Ask learners to revise their written responses ([Reassessment](../elements/reassessment.md)) and treat the revision as evidence of conceptual change.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Wait Time](wait-time.md) — the silent think phase enacts extended wait time, increasing response quality and participation

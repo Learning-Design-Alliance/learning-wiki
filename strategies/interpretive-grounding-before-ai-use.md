@@ -43,6 +43,9 @@ A pedagogical implication the article draws for SSH education in AI-mediated con
 ### Affordances
 - [Developmental Critical Model Ai Ssh](../designs/developmental-critical-model-ai-ssh.md)
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 - 
 

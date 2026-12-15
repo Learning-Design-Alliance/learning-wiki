@@ -42,6 +42,9 @@ The article recommends two implementable practices to counter students' passive,
 
 - [Output-verification support is the least covered scenario in policy guidance](../claims/output-verification-thinnest-scenario.md) [~W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Embed verification routines and cognitive forcing functions into AI-supported learning tasks](verification-routines-cognitive-forcing-ai-tasks.md)

@@ -49,6 +49,9 @@ The implementable teaching recipe the article used: after a baseline pre-test, "
 - [The study's medical-student skills scores rose from pre-test to post-test in one uncontrolled pre-post study; its post-test effect size (2.79) exceeded the mastery SBME effect sizes Cook's review reports for skills overall and for its medical-student subgroup](../claims/effect-size-exceeds-cook-review-benchmark.md) [+W]
 - [Mastery learning is feasible for USG-PVC training without extra time, and overtraining beyond mastery criteria does not improve performance](../claims/mastery-learning-feasible-usg-pvc-no-extra-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 - 
 

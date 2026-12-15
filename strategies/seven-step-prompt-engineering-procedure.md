@@ -45,6 +45,9 @@ The review synthesises the common elements of the frameworks it examined into a 
 - [Prompt engineering is widely framed in the higher education literature as a learnable, and therefore teachable, skill](../claims/prompt-engineering-learnable-skill-review.md) [+W]
 - [Assigning explicit roles, active-voice verb sentences and stacked synonyms strongly increased chatbot response alignment with goal fidelity, cognitive guidance and social-emotional support indicators](../claims/role-personification-prompts-improve-alignment.md) [+W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Provide sample keywords and prompt guidance so students ask short, simple questions to the AI tool](sample-keywords-short-simple-prompts-strategy.md)

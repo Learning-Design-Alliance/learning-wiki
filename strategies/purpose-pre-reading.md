@@ -54,6 +54,9 @@ Pre-reading purpose questions function as a form of [Activation](../principles/a
 4. Learners answer the questions and discuss with a partner ([Class Discussion](../elements/class-discussion.md))
 5. Debrief whole-class, resolving discrepancies between answers and pressing for textual evidence
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the broader family; purpose questions are one enactment of it

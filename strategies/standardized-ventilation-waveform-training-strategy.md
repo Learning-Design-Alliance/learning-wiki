@@ -47,6 +47,9 @@ The article recommends structured training in mechanical ventilation as the acti
 - [Residents perform well on lower-order factual competencies but poorly on complex applied skills such as asynchrony correction (27.2% correct) and setting initial parameters in obstructive lung disease (25.9% correct)](../claims/complex-mv-competencies-low-performance.md) [+M]
 - [Resident confidence in mechanical ventilation skills increased after the course for all skills except setting parameters for patients with obstructive lung disease](../claims/confidence-increase-mv-skills-course.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Expand deliberate practice with periodic feedback on a virtual simulator to target higher-order mechanical ventilation skills](deliberate-practice-feedback-higher-order-mv-skills.md)

@@ -41,6 +41,9 @@ The authors recommend applying the same low-cost homemade simulator principle to
 
 - [A 3D-printed baseboard variant costs $10 USD, is more durable, and could afford more practice repetitions](../claims/three-d-printed-baseboard-variant-cost-durability.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate cost-effective simulation with structured, proficiency-based curricula into pediatric MIS training](proficiency-based-curricula-neonatal-mis.md)

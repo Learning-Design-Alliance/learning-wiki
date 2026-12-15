@@ -43,6 +43,9 @@ The article recommends embedding carefully elaborated learning algorithms in sim
 - [91% of hybrid-group learners performed more than 76–100% of intubation actions correctly, versus 32% of the conventional group](../claims/hybridlab-distribution-correct-actions.md) [+W]
 - [Medical students and residents trained with the hybrid learning method completed significantly more endotracheal intubation steps correctly on real patients than the conventional simulation group](../claims/hybridlab-higher-eti-step-completion.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate Peyton's structured four-step approach into CPR training programs, particularly for critical procedural skills, and consider combining it with Kolb's experiential cycle](integrate-peyton-structured-approach-in-cpr-training.md)

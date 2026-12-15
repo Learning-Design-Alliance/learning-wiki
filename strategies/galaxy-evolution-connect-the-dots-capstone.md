@@ -42,6 +42,9 @@ Module 7 closes the semester with a capstone in which each team studies one gala
 
 - [Former capstone students' team-formation priorities centered on interesting topics, preferred teammates, and skill or career alignment](../claims/student-team-formation-priorities-survey.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Sustained inquiry
+
 ## Related Strategies
 
 - [Milestone structure for team innovation projects with early team formation and provisional patent filing](am-project-milestone-structure.md)

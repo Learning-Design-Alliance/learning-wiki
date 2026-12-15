@@ -38,6 +38,9 @@ Before the course, the authors predefined five mandatory core elements per scena
 ### Target Learning Goals
 - scenario-specific emergency management knowledge and skills
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use weekly scenario simulation with structured debriefing and operational skills training to develop new graduate nurses' competence](weekly-scenario-simulation-debriefing-skills-training-strategy.md)

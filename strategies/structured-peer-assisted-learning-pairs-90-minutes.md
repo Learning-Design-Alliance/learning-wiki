@@ -37,6 +37,9 @@ The guide's fifth recommendation, graded Strong, asks teachers of English learne
 ### Target Learning Goals
 - Reading and language arts content, and English language development
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Partner Reading](partner-reading.md)

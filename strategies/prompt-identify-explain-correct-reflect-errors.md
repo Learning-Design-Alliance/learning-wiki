@@ -47,6 +47,9 @@ The review finds that prompts requiring learners to engage actively with embedde
 - [Learning with erroneous examples often imposed higher cognitive load than correct examples or problem-solving](../claims/errex-higher-cognitive-load.md) [~W]
 - [Erroneous examples show no general learning benefit over correct examples in most comparisons, but outperform them for negative knowledge in some studies](../claims/errexs-vs-correx-mixed-benefit.md) [~W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Erroneous Examples](erroneous_examples.md)

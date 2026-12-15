@@ -57,6 +57,9 @@ Fading operationalizes the [Scaffolding](../principles/scaffolding.md) principle
 5. Add [Self-Explanation](../elements/self-explanation.md) prompts at fade points so learners articulate why the omitted steps work
 6. Fade to unsupported problem solving and verify with [Assessment](../elements/assessment.md) that performance holds without support
 
+## Related Patterns
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): carries out Task class with fading support
+
 ## Related Strategies
 
 - [Worked Examples](worked-examples-first.md) — the fully guided starting point of a fade sequence

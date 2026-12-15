@@ -57,6 +57,9 @@ Formative feedback loops operationalize [Assessment for Learning](../principles/
 4. Require a revision or re-attempt that applies the feedback ([Practice](../elements/practice.md))
 5. Re-assess against the same criteria and repeat, fading support as accuracy grows
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback message design that makes loops actionable

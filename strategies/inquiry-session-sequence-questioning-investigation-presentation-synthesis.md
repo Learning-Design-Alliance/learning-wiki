@@ -45,6 +45,9 @@ The activity runs as timed segments: a 25-minute introduction with slideshow, a 
 - [No statistically significant difference between inquiry and pre-inquiry semesters on survey constructs, with only two inquiry activities among 18 labs](../claims/no-semester-difference-inquiry-survey-outcomes.md) [~W]
 - [Students responded positively to the transiting-planet inquiry activity, with 90% writing positive post-activity survey responses](../claims/transiting-planets-inquiry-90-percent-positive-feedback.md) [+W]
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Learning Cycles](learning-cycles.md)

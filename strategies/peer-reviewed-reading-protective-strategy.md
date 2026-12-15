@@ -42,6 +42,9 @@ The review recommends that educator training emphasize reading peer-reviewed jou
 - [Abundant non-peer-reviewed literature appears to endorse the meshing hypothesis without testing it](../claims/eric-literature-appears-to-endorse-meshing.md) [+W]
 - [Reviewed experimental studies provide no empirical support for the meshing hypothesis](../claims/learning-styles-matching-does-not-improve-learning.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Study the learning
+
 ## Related Strategies
 - 
 

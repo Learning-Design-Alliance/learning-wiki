@@ -40,6 +40,9 @@ The article recommends enhancing asynchronous virtual care CPD modules by adding
 - Clinical knowledge application
 - Professional confidence in telemedicine
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Incorporate telelactation standardized patient cases into primary care medical curricula](incorporate-telelactation-cases-into-curricula.md)

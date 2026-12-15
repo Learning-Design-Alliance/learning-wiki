@@ -50,6 +50,9 @@ In BCLT, a training session is devoted to youth generating additional interview 
 - [The BCLT program did not significantly improve youth participants' self-esteem compared to controls](../claims/bclt-self-esteem-not-significant.md) [-W]
 - [Youth participants' subjective evaluations of the BCLT program were overwhelmingly positive](../claims/bclt-subjective-evaluations-positive.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 - 
 

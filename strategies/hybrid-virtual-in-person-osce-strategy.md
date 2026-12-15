@@ -49,6 +49,9 @@ The authors recommend that "A hybrid model combining virtual and in-person compo
 - [Mean scores differed significantly among the three student groups in stations 2 and 7 of the virtual OSCE](../claims/virtual-osce-between-group-differences-stations-2-7.md) [+W]
 - [Students reported the virtual OSCE felt less stressful and a majority recommended keeping virtual telehealth stations in future OSCEs](../claims/virtual-osce-student-feedback-telehealth-stations.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Phased adoption pathway: practice pilots, mock OSCEs with A/B comparisons, then limited high-stakes use](phased-ai-osce-adoption-pathway.md)

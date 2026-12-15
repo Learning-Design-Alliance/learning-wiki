@@ -45,6 +45,9 @@ A practical recommendation drawn from the study's findings: physical education t
 - [The time-of-day × treatment interaction on game performance is non-significant, indicating the format and time-of-day effects operated independently](../claims/cl-tod-treatment-interaction-non-significant.md) [+W]
 - [Video produces higher game comprehension than both static picture formats at both times of day](../claims/cl-video-superiority-game-comprehension-both-tod.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

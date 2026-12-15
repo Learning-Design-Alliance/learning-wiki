@@ -48,6 +48,9 @@ NPE and TNE guidelines recommend that learners first acquire basic echocardiogra
 - [The review reports that simulator training was not inferior to live training for beginners without prior transthoracic echocardiography experience](../claims/simulator-training-not-inferior-to-live-training-beginners.md) [+W]
 - [The review reports randomized evidence in adults that transthoracic echocardiography simulation training improved anesthesiology residents' skills versus control](../claims/ttee-simulation-improves-adult-trainee-skills.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)

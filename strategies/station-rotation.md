@@ -76,6 +76,9 @@ Station rotation operationalizes [Active Learning](../principles/active-learning
 5. Run the rotation, keeping the teacher station focused on targeted small-group teaching with feedback at the process level [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 6. Collect station products as formative evidence and regroup learners accordingly [Formative Assessment](../patterns/formative-assessment.md).
 
+## Related Patterns
+- [Station Rotation Cycle](../patterns/station-rotation-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Flipped Classroom](../principles/flipped-learning.md) — the whole-class-to-home variant of the same logic: relocate direct instruction so class time is interactive

@@ -59,6 +59,9 @@ Cooperative teaching works because explanation requires learners to retrieve, or
 5. Hold each student individually accountable through a brief individual product or explanation check
 6. Gradually reduce instructor scaffolding as groups learn to self-monitor their explanations ([Fading](../elements/fading.md))
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — a formalized turn-taking structure in which students alternate teaching roles on comprehension strategies

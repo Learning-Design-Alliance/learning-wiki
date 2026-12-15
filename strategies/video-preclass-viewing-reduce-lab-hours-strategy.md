@@ -46,6 +46,9 @@ The article recommends that nursing educators use interactive educational videos
 - [FCCL students showed high engagement with pre-class videos (average 2.8 of 3 videos viewed weekly; 78.5% average viewing proportion)](../claims/fccl-high-pre-class-video-engagement.md) [+M]
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](../claims/flipped-learning-affordances-constraints-perceptions.md) [~M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Adopt interactive educational videos when face-to-face meetings are not possible](interactive-video-contingency-lockdown-strategy.md)

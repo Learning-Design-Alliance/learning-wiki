@@ -59,6 +59,9 @@ Comparing multiple accounts of the same event is a form of multiple-document ana
 5. Facilitate [Class Discussion](../elements/class-discussion.md) in which learners explain what each account assumes and emphasize, supporting claims with evidence.
 6. Close with reflection: what makes an account trustworthy, and how would the learner verify it? Connect to lateral-reading practice.
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case Studies](../elements/case-studies.md) — a news event analyzed from multiple accounts functions as a live case; the comparison logic is the same

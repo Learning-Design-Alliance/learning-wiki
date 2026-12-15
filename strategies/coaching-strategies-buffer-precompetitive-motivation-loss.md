@@ -42,6 +42,9 @@ The article urges coaches, physical trainers and sport professionals to sustain 
 - [U16 soccer players show significantly lower intrinsic motivation and higher demotivation in the precompetitive context than at baseline training](../claims/precompetition-lowers-intrinsic-motivation-u16-soccer.md) [+W]
 - [Motivation does not differ by sports success, but both successful and non-successful players show lower precompetitive motivation](../claims/sports-success-no-motivation-difference.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 - 
 

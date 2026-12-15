@@ -58,6 +58,9 @@ Reading authentic quantitative texts builds the connection between abstract math
 5. **Discuss and compare.** Learners share summaries; contrasting interpretations across readers of the same text supports abstraction [Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+M].
 6. **Connect back.** Close by linking the article's mathematics to a related classroom problem or [Application](../elements/application.md) task.
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Read and respond
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — articles function as miniature cases; full case discussion extends the same logic

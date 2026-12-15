@@ -41,6 +41,9 @@ The intervention standardized the type of information exchanged with the AI with
 ### Affordances
 - [Ai Supported E Mentoring Model Ismael 2026](../designs/ai-supported-e-mentoring-model-ismael-2026.md)
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [SEL Questioning](sel_questioning.md)

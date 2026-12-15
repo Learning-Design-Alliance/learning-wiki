@@ -50,6 +50,9 @@ The article presents CLT-derived design recommendations for medical education, d
 - [Working memory resources can be exhausted during learning, decreasing performance, and restored through a break](../claims/working-memory-exhaustion-restored-by-break.md) [+W]
 - [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [+W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Use strategic (intermittent) instructor presentation to guide attention and reduce cognitive load](strategic-instructor-presentation-strategy.md)

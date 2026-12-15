@@ -58,6 +58,9 @@ Activating relevant prior knowledge is one of the most consistently supported co
 4. Have students apply the content to their own contexts ([Application](../elements/application.md)), producing work that draws on both new learning and cultural knowledge
 5. Structure opportunities for students to teach the class about their expertise, with [Coaching](../elements/coaching.md) on academic language for the presentation
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the general-case activation routine this strategy specializes for ELLs

@@ -41,6 +41,9 @@ The article describes a session structure where the teacher gives a short introd
 
 - [Simulator-based VET instruction in this study centres on volume training of routine tasks rather than rehearsing specific high-stakes, risky situations.](../claims/vet-simulator-instruction-volume-training-not-high-stakes.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)

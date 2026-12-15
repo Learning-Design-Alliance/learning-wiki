@@ -45,6 +45,9 @@ The article recommends that fundamentals needed frequently in physics and chemis
 - [Working memory holds only about 3-5 novel data chunks for roughly 30 seconds or less during problem solving](../claims/working-memory-3-5-slots-30-seconds.md) [+W]
 - [Arithmetic and algebra fundamentals must be over-learned to automaticity for well-structured science problem solving, and calculator-free computational fluency predicts general chemistry success](../claims/computation-automaticity-overlearning-required-science-problem-solving.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Educator experiments: pre-lecture fundamentals quizzes, mental math, and prerequisite mathematics assessment](educator-experiments-lecture-preparation.md)

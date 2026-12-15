@@ -56,6 +56,9 @@ Generic praise is processed as social evaluation; specific praise functions as i
 4. Keep praise proportionate; reserve it for genuine accomplishment to preserve credibility.
 5. Follow with a next step or question to keep the focus on the work, not the evaluation ([Action-oriented Feedback](../strategies/action-oriented-feedback.md)).
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Action-oriented Feedback](action-oriented-feedback.md) — the broader category; specific praise is its positive-affect subset

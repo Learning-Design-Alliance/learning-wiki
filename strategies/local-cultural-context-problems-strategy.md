@@ -41,6 +41,9 @@ The authors recommend grounding the model's contextual problems in students' loc
 - [Experts judged the contextual mathematical thinking learning model valid, with an average evaluation score of 4.23](../claims/cmtl-model-expert-validation.md) [+W]
 - [Students taught with the contextual mathematical thinking learning model showed significantly higher enhancement of higher-order thinking ability than the control group](../claims/cmtl-model-higher-gain-than-control.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Real World Math Applications](real-world_math_applications.md)

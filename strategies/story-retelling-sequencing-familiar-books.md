@@ -37,6 +37,9 @@ Students put a story in the correct order using an enclosed worksheet, with sugg
 - Sequencing events in order
 - Understanding that order affects outcome
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Retell and check
+
 ## Related Strategies
 
 - [Sequencing familiar everyday tasks to teach order of instructions](sequencing-everyday-tasks-k2.md)

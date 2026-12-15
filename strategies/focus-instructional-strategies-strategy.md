@@ -43,6 +43,9 @@ FOCUS lesson plans deploy jigsaw grouping, discovery-based learning, the Concret
 ## Claims
 
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Form research groups
+
 ## Related Strategies
 
 - [Three-part learning support: contextualized real-world problems, hot topics, and question-and-answer](three-part-learning-support-strategy.md)

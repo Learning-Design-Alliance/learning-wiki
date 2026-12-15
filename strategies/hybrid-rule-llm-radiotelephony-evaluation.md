@@ -39,6 +39,9 @@ ASTRA's evaluation workflow assesses each trainee command through a hybrid of de
 - ICAO-standard radiotelephony phraseology and structure
 - Safety-compliant, route-consistent control instructions
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Adaptive scenario generation: introduce training scenarios targeting weaknesses identified from real-time performance metrics](astra-adaptive-scenario-generation.md)

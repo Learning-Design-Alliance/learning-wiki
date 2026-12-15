@@ -37,6 +37,9 @@ In this modified flipped classroom, all course content is presented as online mo
 - preparation for in-class problem solving
 - self-directed study skills
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)

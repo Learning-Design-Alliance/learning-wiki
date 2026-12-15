@@ -56,6 +56,9 @@ The strategy converts an abstract symbolic comparison (magnitude relative to a b
 4. After each round, briefly [Provide guidance](../elements/provide-guidance.md): ask one student to justify a posture ("Why did you shrink for 7?") before the next call
 5. Increase the benchmark or expression complexity once most students respond correctly and immediately
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 - [Act It Out](act_it_out.md) — the broader family of dramatization strategies this game belongs to
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — a fast round works as a lesson warm-up that surfaces comparison fluency before new content

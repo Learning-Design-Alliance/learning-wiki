@@ -42,6 +42,9 @@ This strategy specifies how qualified physicians maintain competence over time. 
 
 - [Trial evidence rests on experienced neurointerventionalists: none of the five thrombectomy trials allowed physicians without previous mechanical thrombectomy experience to enroll patients](../claims/trials-used-experienced-neurointerventionalists.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Structured stroke nurse training program with mandatory certification, annual training hours, and mixed educational formats](stroke-nurse-training-program-luh.md)

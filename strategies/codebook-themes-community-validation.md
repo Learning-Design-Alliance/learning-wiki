@@ -43,6 +43,9 @@ Phase 3 analysis guidance has teams familiarize themselves with transcripts, cre
 
 - [GPT-5 used as a third coder introduced a calculation_check category absent from the human codebook, covering 28% of messages and exposing an unnamed recurring request type](../claims/gpt5-introduced-calculation-check-category.md) [~W]
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out Analyze data
+
 ## Related Strategies
 
 - [Collective Data Analysis](collective_data_analysis.md)

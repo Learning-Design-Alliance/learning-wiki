@@ -45,6 +45,9 @@ The article recommends deploying LAs in inquiry-based group work so that groups 
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](../claims/curricular-knowledge-enables-responsive-instructional-moves.md) [+W]
 - [Student scientific reasoning gains on the CTSR remained the same when classes moved from two faculty instructors to one faculty instructor plus a Learning Assistant](../claims/la-model-maintains-ctsr-gains.md) [~W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Give Hints and Clues to Help Students Answer Questions](give_hints_and_clues_to_help_students_answer_questions.md)

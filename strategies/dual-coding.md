@@ -57,6 +57,9 @@ Combining words and pictures consistently outperforms words alone for transfer a
 5. Remove all decorative imagery and background music that does not serve the objective.
 6. Check for redundancy: if narrating, do not display the full narration text on screen.
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Worked Examples](worked-examples-first.md) — worked examples typically pair solution steps (verbal) with annotated problem states (visual), enacting dual coding

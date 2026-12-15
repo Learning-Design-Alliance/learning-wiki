@@ -60,6 +60,9 @@ Reflection converts experience into usable knowledge: unexamined experience rare
 5. Respond to entries at the process level — naming effective strategies and probing vague claims ([Check-in](../elements/check-in.md)).
 6. Periodically ask students to reread earlier entries and write a synthesis entry identifying patterns and revised plans.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 - [Exam Wrappers](exam-wrappers.md) — a tightly scoped journal reflection tied to an assessment event
 - [Self-Assessment](../elements/self-assessment.md) — reflection directed at evaluating one's own work against criteria

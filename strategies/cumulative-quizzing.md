@@ -61,6 +61,9 @@ Cumulative quizzing combines two of the most robust findings in learning science
 6. **Grow the intervals** — later quizzes should reach back further, so retrieval delays lengthen across the term.
 7. **Teach learners why** — a brief explanation of the testing and spacing effects improves buy-in and reduces quiz anxiety.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Spaced repetition scheduling — the item-level algorithmic version of the same principle

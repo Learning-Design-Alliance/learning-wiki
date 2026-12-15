@@ -45,6 +45,9 @@ A curriculum strategy in which students receive standardised digital preparation
 - [The performance advantage of handheld practice appears across all five modified OSAUS subdomains](../claims/osaus-subdomain-advantage-handheld-practice.md) [+W]
 - [Intervention students spent more preparation time and control students more often felt disadvantaged, while other feedback items did not differ](../claims/student-feedback-prep-time-and-allocation-fairness.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Use brief task-specific training with handheld ultrasound devices to enable rapid procedural skill acquisition in novices within limited rotations](brief-task-specific-us-training-strategy.md)

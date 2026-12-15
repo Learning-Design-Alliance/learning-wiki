@@ -42,6 +42,9 @@ The authors' practice recommendation is for curriculum designers and educators "
 
 - [Knowledge test scores rose from pre-test median 6 to post-test median 8 after RCDP-within-TeamSTEPPS interprofessional simulation, in one uncontrolled pre-post study](../claims/ipstar-mcq-knowledge-gain.md) [+W]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate simulation-based learning into interprofessional curricula to cultivate collaboration early in training](integrate-sbl-into-interprofessional-curricula.md)

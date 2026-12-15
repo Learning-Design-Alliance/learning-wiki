@@ -57,6 +57,10 @@ Pre-reading activities work because comprehension depends on connecting new text
 4. **Purpose** (1 min): set one or two specific questions or goals for the reading; use them to guide attention during reading. Supports: [Goal Setting](../elements/goal-setting.md)
 5. After reading, revisit predictions and the purpose question to consolidate learning — this closing loop is where much of the benefit is realized
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the Prior Knowledge P in depth

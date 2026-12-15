@@ -43,6 +43,9 @@ Based on converging correlational evidence that goal setting and strategic plann
 - [Planning prompts increase payment for certificates in MOOCs by 40%](../claims/planning-prompts-increase-certificate-payment.md) [+W]
 - [Open-ended planning prompts at the start of a MOOC increase course completion by 29%](../claims/planning-prompts-increase-mooc-completion.md) [+W]
 
+## Related Patterns
+- [Massive Open Online Course (MOOC)](../patterns/massive-open-online-course.md): carries out Plan
+
 ## Related Strategies
 
 - [Diagnose self-regulation at semester start and provide scaffolding or self-regulation instruction for online learners](diagnose-scaffold-self-regulation-online.md)

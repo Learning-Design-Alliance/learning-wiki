@@ -78,6 +78,9 @@ High expectations function as a motivational signal: students infer their own ca
 
 - [Large majorities believe most students are capable of high achievement, but only 19 to 29 percent say most students currently reach high levels, producing gaps of 46 to 61 points](../claims/capability-belief-achievement-gap-survey.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - Growth mindset framing — high expectations only motivate when learners believe ability is developable

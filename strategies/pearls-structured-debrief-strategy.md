@@ -38,6 +38,9 @@ After each simulation case, a faculty facilitator leads a structured debrief bas
 - Teamwork and communication skills
 - Clinical reasoning and medical knowledge application
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Alternate learners between participant and observer roles across two simulation cases with a teaching talk between them](alternating-observer-participant-roles-simulation-strategy.md)

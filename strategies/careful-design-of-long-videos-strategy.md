@@ -42,6 +42,9 @@ Because both completion-rate measures negatively correlate with average video le
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](../claims/video-length-mooc-engagement-declines.md) [+W]
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](../claims/mooc-engagement-declines-with-video-length.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 - 
 

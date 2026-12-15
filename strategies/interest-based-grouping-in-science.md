@@ -36,6 +36,9 @@ Interest groups can work well in science teaching 'if learners perceive value in
 ### Target Learning Goals
 - Engagement in collaborative science activities and a challenging science curriculum
 
+## Related Patterns
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): carries out Form working groups
+
 ## Related Strategies
 
 - [Use Flexible Discussion Groups for Science Content Analysis](flexible-discussion-groups-in-science.md)

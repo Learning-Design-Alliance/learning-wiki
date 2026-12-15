@@ -59,6 +59,9 @@ Product testing operationalizes [Authentic Audiences & Purposes](../principles/a
 5. Revise and re-test at least once; the second cycle is where learners discover that their first fix often fails too.
 6. Close with reflection connecting test evidence to design principles, so the lesson generalizes beyond this product.
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Test
+
 ## Related Strategies
 
 - [Peer Review](../elements/peer-review.md) — a feedback mechanism on work-in-progress; product testing adds real users and observed behavior to peer judgment

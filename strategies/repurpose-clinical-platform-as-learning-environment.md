@@ -52,6 +52,9 @@ The article recommends integrating a digital chronic disease management platform
 - [Self-directed learning partially mediated the association between iHEC teaching model and educational performance, accounting for 51.4% of the total association](../claims/sdl-partial-mediation-ihec-performance.md) [+M]
 - [The review attributes implementation-strategies effectiveness to experiential, interactive, and patient-centered learning methods alongside traditional lectures](../claims/interactive-patient-centered-methods-attributed-effectiveness.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 
 - Ihec Digital Platform Element

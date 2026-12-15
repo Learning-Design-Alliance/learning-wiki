@@ -43,6 +43,9 @@ As a feasible alternative to relying on administrative records that reflect uneq
 - [The HSIS baseline special needs imbalance was concentrated in informal care settings and among higher-incidence disabilities, supporting an access-to-diagnosis mechanism](../claims/hs-imbalance-informal-care-higher-incidence.md) [+W]
 - [Estimated intent-to-treat effects of Head Start for children with special needs are sensitive to how the subgroup is defined, with consistently larger cognitive effects under the IEP definition](../claims/hs-itt-effects-sensitive-subgroup-definition.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

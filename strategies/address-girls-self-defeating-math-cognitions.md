@@ -36,6 +36,9 @@ The authors recommend that "Educators could help girls improve their well-being 
 ### Target Learning Goals
 - reduce unfounded trait math anxiety; improve well-being, motivation, and engagement in math-related domains; support persistence in math-intensive STEM paths
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Identify highly anxious adolescent girls and provide graduated coping supports, from lifestyle regulation to psychotherapy](identify-anxious-girls-coping-support-strategy.md)

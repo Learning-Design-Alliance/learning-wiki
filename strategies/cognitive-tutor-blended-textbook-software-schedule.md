@@ -38,6 +38,9 @@ The curriculum's blended implementation splits weekly instruction between collab
 - algebraic and geometric reasoning
 - connecting verbal, numeric, graphic, and algebraic representations
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Lab Rotation](lab-rotation.md)

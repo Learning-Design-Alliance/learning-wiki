@@ -47,6 +47,9 @@ The article suggests the training intervention using the Snaid® extrication dev
 - [Simulation-based training with the Snaid® extrication device significantly reduces extrication time from the Leopard 2E tank](../claims/snaid-simulation-training-reduces-extrication-time.md) [+W]
 - [All participating students completed 100% of simulation checklist items, supporting feasibility of the program.](../claims/simulation-checklist-completion-feasibility.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Extend simulator-assisted breastfeeding training to hospitals, NICUs, and antenatal classes](extend-simulator-breastfeeding-training-clinical-settings.md)

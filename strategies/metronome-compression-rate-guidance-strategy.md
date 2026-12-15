@@ -47,6 +47,9 @@ Because chest compression rates exceeded guideline recommendations under both te
 - [Chest compression depth was adequate in a majority (55% in 40–50 mm) while compression rate exceeded the guideline maximum in half of providers](../claims/rural-ems-compression-depth-rate.md) [+W]
 - [Only a small minority of students met criteria for correct rate, depth, and hand placement, with no difference between teaching techniques](../claims/minority-students-all-compression-variables-correct.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use real-time feedback devices during CPR skills training to correct compression quality in real time](real-time-feedback-devices-cpr-training-strategy.md)

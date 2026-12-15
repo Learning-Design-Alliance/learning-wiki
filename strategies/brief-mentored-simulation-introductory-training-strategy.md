@@ -45,6 +45,9 @@ The article recommends embedding its simulation methodology as introductory trai
 - [Cardiology fellows showed no apparent benefit from the simulation session, consistent with prior attainment of the tested competency](../claims/simulation-no-benefit-for-advanced-fellows.md) [+M]
 - [A brief mentored simulation session added to didactic teaching improves coronary angiographic interpretation test scores more than didactic teaching alone](../claims/simulation-plus-didactic-improves-angiographic-interpretation.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)

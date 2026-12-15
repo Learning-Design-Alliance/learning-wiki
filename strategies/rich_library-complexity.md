@@ -56,6 +56,9 @@ Complex, ill-structured domains (medicine, history, literary interpretation, man
 4. Assign tasks that require synthesizing across cases — diagnosis, comparison, argument — rather than single-case recall ([Application of Knowledge](../elements/application-of-knowledge.md)).
 5. Manage load by sequencing: begin with fewer, more scaffolded cases and expand library complexity as expertise grows ([Cognitive Load Management](../principles/cognitive-load-management.md)).
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — the case corpus that supplies the library's content

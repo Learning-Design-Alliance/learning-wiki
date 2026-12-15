@@ -60,6 +60,9 @@ Formative assessment is among the most consistently supported instructional prac
 5. Adjust instruction — re-teach, regroup, or accelerate — and give students a chance to act on the feedback ([Practice](../elements/practice.md))
 6. Re-check after the adjustment to close the loop ([Check-ins](../principles/check-ins.md))
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [5-minute writing conferences](../strategies/5-minute_writing_conferences.md) — a high-touch, low-volume formative check in writing-intensive courses

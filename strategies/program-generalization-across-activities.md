@@ -41,6 +41,9 @@ Because teachers did not consistently use targeted practices in untrained activi
 - [Generalization of coached Pyramid Model practices to untrained activities was mixed across the three teachers](../claims/mixed-generalization-of-coached-practices.md) [+W]
 - [Training and coaching with performance feedback increased three preschool teachers' use of targeted Pyramid Model practices, establishing a functional relation](../claims/coaching-performance-feedback-increases-pyramid-model-practices.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out coaching cycles
+
 ## Related Strategies
 
 - [Include explicit transfer instructions discussing how trained strategies could apply to new tasks to promote transfer of metacognitive training](explicit-transfer-discussion-strategy.md)

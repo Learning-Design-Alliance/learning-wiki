@@ -44,6 +44,9 @@ The 2022 Santé publique France synthesis documents list factors associated with
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](../claims/school-mental-health-promotion-varied-positive-outcomes.md) [+W]
 - [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](../claims/persistence-in-intensive-environmental-and-clinical-interventions.md) [+W]
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

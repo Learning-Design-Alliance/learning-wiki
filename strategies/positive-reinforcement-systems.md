@@ -59,6 +59,9 @@ Reinforcement works because contingent consequences increase the future frequenc
 5. Shift from continuous to intermittent reinforcement as the behavior stabilizes, then fade tangible rewards entirely.
 6. Monitor behavior data; if the target behavior is not increasing, re-select the reinforcer rather than escalating the reward.
 
+## Related Patterns
+- [Positive Behavioral Interventions And Supports](../patterns/positive-behavioral-interventions-and-supports.md): carries out the phase that acknowledges and reinforces the positively stated expectations (contingent, specific acknowledgment of target behaviors)
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — regular one-to-one contact provides natural opportunities for contingent, specific reinforcement

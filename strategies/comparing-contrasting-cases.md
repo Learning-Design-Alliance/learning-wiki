@@ -77,6 +77,9 @@ Comparison is one of the most consistently supported learning strategies: contra
 5. Follow with practice on new cases, asking learners to predict outcomes using the discriminated feature ([Practice](../elements/practice.md)).
 6. Fade the scaffolds: move from guided comparison prompts to independent case analysis as expertise grows ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Non-Examples](../elements/non-examples.md) — a two-case comparison where one case is deliberately wrong; the minimal contrast form

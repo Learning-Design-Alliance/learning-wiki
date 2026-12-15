@@ -46,6 +46,9 @@ The article derives concrete questioning recommendations for CBL from its tree a
 - [Initial reasoning questions in CBL are associated with high student non-response (61%)](../claims/initial-reasoning-questions-high-non-response.md) [+W]
 - [Open reproduction questions yield fewer reproductive answers but more elaborative answers and more non-response than closed reproduction questions](../claims/open-vs-closed-reproduction-question-response-patterns.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 - 
 

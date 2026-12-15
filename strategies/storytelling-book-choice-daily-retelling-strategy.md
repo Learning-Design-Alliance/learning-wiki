@@ -45,6 +45,9 @@ A classroom program in which a teacher trained for 4 hours tells a story to chil
 - [Ten weekly extra classes of massage or storytelling reduce teacher-recorded aggressive behaviors in 6–8-year-old elementary school children compared with extra classes of random subjects](../claims/massage-storytelling-reduce-aggression-elementary.md) [+W]
 - [Teacher diary records show per-student aggressive-behavior reductions after massage and storytelling interventions, with teacher records but not coordinator records reaching statistical significance](../claims/teacher-diary-aggression-reduction-descriptive.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud, Retell and check
+
 ## Related Strategies
 
 - [Peer massage program: weekly 50-minute massage classes plus daily 10-minute peer massage before snack break](peer-massage-weekly-class-daily-pair-strategy.md)

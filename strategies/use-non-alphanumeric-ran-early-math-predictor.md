@@ -43,6 +43,9 @@ Because the meta-analysis found no significant difference between alphanumeric a
 - [RAN stimulus type (numeric vs. non-numeric; alphanumeric vs. non-alphanumeric) largely does not moderate the RAN–mathematics correlation](../claims/ran-stimulus-type-weak-moderator.md) [+M]
 - [RAN is significantly and substantially correlated with mathematics (r = .37) across studies](../claims/ran-mathematics-correlation-meta-analysis.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

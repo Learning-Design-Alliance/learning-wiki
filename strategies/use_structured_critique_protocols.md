@@ -60,6 +60,9 @@ Structure converts critique from opinion exchange into criterion-referenced anal
 5. Schedule immediate revision time so critique converts into action ([Practice](../elements/practice.md)).
 6. Debrief the critique itself — which comments were most useful and why — to build evaluative skill over time ([Articulation](../elements/articulation.md)).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Peer Review / Peer Feedback strategies](../elements/peer-feedback.md) — structured critique is the protocol layer over peer feedback

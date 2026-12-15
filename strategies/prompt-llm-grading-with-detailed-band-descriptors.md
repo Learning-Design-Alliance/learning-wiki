@@ -46,6 +46,9 @@ The study used a three-stage incremental prompt design: Prompt 1 instructed the 
 - [The best prompt showed excellent test-retest reliability (intrarater consistency ICC = 0.89) when rerun in ChatGPT 3.5](../claims/llm-grading-excellent-intrarater-consistency.md) [+W]
 - [A teacher without IELTS-specific training showed poorer grading consistency than the best LLM prompt condition](../claims/teacher-grading-poorer-consistency-than-llm.md) [+W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Provide LLM graders with the full human rubric, accepted solutions, and common-mistake penalties in the prompt (rubric-enhanced prompting)](rubric-enhanced-llm-grading-prompt.md)

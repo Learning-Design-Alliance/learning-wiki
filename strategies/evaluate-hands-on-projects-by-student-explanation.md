@@ -40,6 +40,9 @@ The article adopts the evaluation approach it cites from ref. [3]: hands-on proj
 
 - [Eight ADHD elementary students who built battery circuits and a quiz board for a science fair demonstrated solid knowledge of energy storage and transformation when explaining to the public](../claims/adhd-students-science-fair-solid-energy-knowledge.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Present the product
+
 ## Related Strategies
 
 - [Metacognitive Reflection](metacognitive_reflection.md)

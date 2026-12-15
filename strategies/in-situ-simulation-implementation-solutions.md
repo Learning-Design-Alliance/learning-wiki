@@ -48,6 +48,9 @@ The article documents six challenges to running in situ interprofessional simula
 - [Proportions of feeding-rate and IV-infiltration errors decreased significantly in the year after simulation implementation, while other targeted errors did not](../claims/targeted-errors-decreased-post-simulation.md) [+W]
 - [A single-day in situ simulation training significantly increases total teamwork-related shared mental model similarity in interprofessional trauma teams](../claims/simulation-training-increases-total-smm-similarity-trauma-teams.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [In-situ simulation case with three consecutive crisis elements and GAS-model debriefing for bronchoscopy team training](in-situ-bronchoscopy-crisis-simulation-case-strategy.md)

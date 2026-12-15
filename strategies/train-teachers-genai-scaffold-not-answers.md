@@ -41,6 +41,9 @@ The article recommends that mathematics teacher education prepare teachers to de
 ### Affordances
 - [Genai Scaffold Vanhiele Clt Framework](../theories/cognitive-load-theory.md)
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)

@@ -40,6 +40,9 @@ For large classes with limited teaching staff, the article recommends a mixed as
 
 - [Enforced rubric use in gradetools supports consistent, fair grading across students and questions](../claims/rubric-enforcement-consistent-fair-grading.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Frequent, Low-Stakes Quizzes](frequent-low-stakes-quizzes.md)

@@ -59,6 +59,9 @@ Story mapping works because it externalizes the *schema* of narrative text, givi
 4. Move learners to independent mapping, then fade the template entirely — retelling from memory.
 5. Use completed maps for retelling, comparison across texts, or as planning tools for students' own narrative writing ([Annotating](../principles/annotating.md)).
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Retell and check
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — story maps work best when learners first activate what they know about narrative structure and the story's topic

@@ -42,6 +42,9 @@ The research team designed a peer group evaluation in which nurses completed a f
 
 - [Nurses' job satisfaction increased significantly after the PAR interventions.](../claims/par-increased-nurse-job-satisfaction.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Use family recognition and weekly ranked scoring to incentivize intern motivation](family-recognition-incentive-mechanism.md)

@@ -37,6 +37,9 @@ A design recommendation from the article's discussion: merely asking students to
 - higher-order thinking
 - critical evaluation of AI output
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Discussions to Guide Reflection](discussions_to_guide_reflection.md)

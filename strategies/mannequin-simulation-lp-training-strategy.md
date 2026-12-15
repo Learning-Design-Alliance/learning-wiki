@@ -46,6 +46,9 @@ The article recommends that supervisors revise how lumbar puncture is taught dur
 - [About 10% of surveyed trainees had never learned lumbar puncture and 22% had learned it without senior-doctor supervision](../claims/lp-learning-gaps-unsupervised-training.md) [+W]
 - [The 2025 framework recommends simulation-based training as a means of maintaining procedural knowledge and skills](../claims/shm-2025-recommends-simulation-based-training-procedural-maintenance.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Deliver empirically-supported simulation-based education to train key procedural skills such as lumbar puncture where clinical opportunities are few](simulation-precision-teaching-for-scarce-clinical-opportunities.md)

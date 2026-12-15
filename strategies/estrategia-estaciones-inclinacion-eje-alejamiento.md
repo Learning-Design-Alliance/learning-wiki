@@ -42,6 +42,9 @@ La segunda actividad pide a los alumnos desplazar la Tierra a lo largo de su ór
 
 - [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](../claims/estaciones-causalidad-inversa-teoria-alejamiento.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 - 
 

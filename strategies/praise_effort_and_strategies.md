@@ -71,6 +71,9 @@ Praise functions as attributional feedback: it shapes what learners believe caus
 4. When effort was unproductive, redirect rather than praise: acknowledge effort, then coach a better strategy.
 5. Pair praise with actionable next steps, consistent with [Action-Oriented Feedback](action-oriented-feedback.md) and [Assessment for Learning](../principles/assessment-for-learning.md).
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — process-praise is a form of feedback that points to what to do next

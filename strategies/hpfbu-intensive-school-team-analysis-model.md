@@ -50,6 +50,9 @@ The school used a one-intensive-week format: three days of lectures and exercise
 - [Three of 23 web-questionnaire responders had joined a research group using skills acquired at the school](../claims/cutlang-school-participants-joined-research-groups.md) [+W]
 - [Student teams in the 2020 school reproduced assigned ATLAS and CMS analyses with CutLang, with 5 of 8 teams producing final discriminant histograms and 2 performing fits](../claims/cutlang-school-teams-reproduce-lhc-analyses.md) [+W]
 
+## Related Patterns
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structure analysis schools as short lectures followed by group implementation of a real ATLAS or CMS analysis](adl-cutlang-school-group-analysis-exercises.md)

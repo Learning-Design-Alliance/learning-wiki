@@ -46,6 +46,9 @@ The authors recommend that learners use a CTA tool such as IFINCTA before attend
 - [Novice users rated the IFINCTA tool positively on all five Likert parameters, with unanimous agreement that it made the procedure easy to understand](../claims/ifincta-user-ratings-likert.md) [+W]
 - [Cognitive training enhances surgeons' knowledge of a procedure, operational flow, preparedness, and technical performance, including when used before performing a procedure](../claims/cognitive-training-enhances-surgical-performance.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Train for fetoscopic OSB repair on a high-fidelity simulator before animal models to reduce animals needed and improve efficiency](simulator-before-animal-model-frostraining.md)

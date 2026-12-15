@@ -45,6 +45,9 @@ Assign the e-learning programme as pre-course preparation before the face-to-fac
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](../claims/high-satisfaction-blended-local-anaesthesia-course.md) [+W]
 - [All three groups report significant self-assessed gains in theoretical knowledge and practical skills after the seminar, with no differences between groups](../claims/self-assessed-gains-similar-across-groups.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Sequence self-directed e-learning before interactive PBL case seminars so seminars build on an established theoretical foundation](elearning-before-pbl-case-seminars-sequence.md)

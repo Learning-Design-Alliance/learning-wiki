@@ -49,6 +49,9 @@ The article translates mutual alignment into instruction: present two analogous 
 - [Causal relevance ratings of scenario descriptions showed a predicted but non-significant trend across conditions](../claims/description-rating-trend-nonsignificant.md) [~W]
 - [Joint presentation alone, without explicit comparison instructions, still showed some potential for analogical encoding but was not consistently effective](../claims/joint-presentation-alone-partial-effect.md) [~W]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Have learners compare and contrast two worked examples, writing out the similarities and differences between them](nokes-vanlehn-compare-contrast-worked-examples.md)

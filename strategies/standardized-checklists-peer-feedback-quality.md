@@ -42,6 +42,9 @@ Because peer evaluation is subjective and peers may show leniency bias in high-s
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](../claims/rubrics-improve-peer-feedback-quality.md) [~M]
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](../claims/peer-assessment-structured-criteria-improve-learning.md) [-W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Use clear assessment criteria and consider anonymity carefully when designing peer feedback interventions to reduce friendship bias](clear-criteria-and-careful-anonymity-against-friendship-bias.md)

@@ -47,6 +47,9 @@ The article recommends that students unfamiliar with laparoscopy first train on 
 - [All 51 students agreed the simulator trained motor coordination and 2D perception, improved understanding, consolidated learning, and should be used before real surgery](../claims/unanimous-student-endorsement-of-simulator-skills-training.md) [+M]
 - [After using the low-cost laparoscopy simulator, 76.4% of medical students reported acquired confidence in performing video-surgical procedures, up from 2% initially feeling safe (p<0.0001)](../claims/low-cost-laparoscopy-simulator-increased-student-confidence.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [In resource-limited settings, begin simulation training with standardized patients and part-task simulators, progressing to high-fidelity simulation centers as funding becomes available](staged-sbme-implementation-low-resource.md)

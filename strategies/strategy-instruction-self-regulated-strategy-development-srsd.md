@@ -60,6 +60,9 @@ SRSD is among the best-supported interventions in writing research: meta-analyse
 5. **Support it** — collaborative and guided [Practice](../elements/practice.md) with instructor [Scaffolding](../principles/scaffolding.md), gradually [Fading](../elements/fading.md) prompts as learners take over [Contingent scaffolding improves learning.](../claims/contingent-scaffolding-improves-learning.md) [+M]
 6. **Independent performance** — learners use the strategy alone, set goals, self-monitor, and self-reinforce; instructor provides [Feedback](../elements/feedback.md) and reinforces maintenance.
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — same model-release pattern applied to reading comprehension strategies

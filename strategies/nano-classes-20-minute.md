@@ -43,6 +43,9 @@ Nano-classes are short instructional modules of 20 minute teaching followed by a
 ### Affordances
 - Teaching Hackathon Modality
 
+## Related Patterns
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): carries out Skill leveling
+
 ## Related Strategies
 
 - [Mini Lessons](mini-lessons.md)

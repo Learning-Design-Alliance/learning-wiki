@@ -61,6 +61,9 @@ Explicit modeling gives novices a complete expert performance to study, reducing
 5. **Guide practice.** Students perform the skill with prompts and immediate feedback ([Practice](../elements/practice.md), [Provide Feedback](../elements/provide-feedback.md)).
 6. **Fade support.** Shift to independent practice as accuracy stabilizes ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](think-aloud-modeling.md) — the narration technique at the core of explicit modeling

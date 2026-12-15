@@ -43,6 +43,9 @@ An implementable teaching activity: offer an extra-credit assignment inviting st
 - [In algebra-based introductory physics courses, instructors can use creative projects to foster creativity and critical thinking while students connect physics with humanities, social sciences, and everyday life](../claims/intro-physics-courses-opportunity-connect-humanities-everyday-life.md) [+W]
 - [Student feedback on extra-credit creative physics projects was overwhelmingly positive, with students reporting enjoyment and deeper physics thinking](../claims/positive-feedback-extra-credit-physics-humanities-projects.md) [+W]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Connect Math to Student Strengths](connect_math_to_student_strengths.md)

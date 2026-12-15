@@ -42,6 +42,9 @@ The article proposes online competency training in sleep medicine as an avenue f
 
 - [Physicians with sleep-medicine instruction more often ask about sleep than uninstructed peers, who frequently record no sleep history](../claims/sleep-instruction-increases-sleep-history-taking.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Multifaceted approach combining environmental prompts, professional development, and brief interventions to improve insomnia recognition](multifaceted-insomnia-recognition-strategy.md)

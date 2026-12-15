@@ -59,6 +59,9 @@ Culturally responsive practice improves engagement and achievement when it conne
 5. Use varied participation structures — discussion, collaborative work, oral rehearsal before writing — so that cultural communication norms become entry points rather than barriers.
 6. Maintain rigorous academic demands with scaffolding ([Accommodations](../elements/accommodations.md), [Cognitive Load Management](../principles/cognitive-load-management.md)); cultural responsiveness and explicit instruction are complements, not alternatives.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Background Knowledge](activate_background_knowledge.md) — the general mechanism by which culturally responsive content connections improve comprehension

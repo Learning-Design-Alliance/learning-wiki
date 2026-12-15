@@ -58,6 +58,9 @@ The strategy combines two well-supported mechanisms: individual think time befor
 5. Pairs rehearse telling their story ([Practice](../elements/practice.md)), with the teacher circulating to [Coach](../elements/coaching.md) narrative elements and language use.
 6. Pairs present to another small group; peers respond with feedback at the task level — what worked in the story, what was unclear [Feedback is most effective when directed at the task and process rather than the person.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the underlying participation routine; collaborative storytelling extends it across a full product cycle

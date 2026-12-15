@@ -45,6 +45,9 @@ The authors recommend adding structured Nintendo Wii training to standard surgic
 - [Four weeks of structured Nintendo Wii training produced significantly greater improvement than no training on 13 of 16 laparoscopic simulator performance metrics in surgical residents](../claims/wii-training-improves-laparoscopic-simulator-performance.md) [+W]
 - [In the full virtual cholecystectomy task, Wii training reduced perforations and unsafe cautery compared with controls](../claims/wii-training-reduces-cholecystectomy-errors.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Adapt the progressive laparoscopic program to resource-limited settings by grouping trainees per animal, expanding lower-cost ex vivo practice, and retaining core box trainer and VR modules](resource-adaptive-laparoscopic-training-strategy.md)

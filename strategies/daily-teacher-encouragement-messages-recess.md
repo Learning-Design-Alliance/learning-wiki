@@ -42,6 +42,9 @@ The encouragement treatment had classroom teachers deliver "a brief message, enc
 
 - [Teacher's encouragement is more effective than modeling by a competent adult at raising children's adult encouragement barrier self-efficacy for recess physical activity](../claims/teacher-encouragement-beats-modeling-adult-encouragement-barrier-self-efficacy.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 - 
 

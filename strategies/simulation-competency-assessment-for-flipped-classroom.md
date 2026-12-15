@@ -45,6 +45,9 @@ The authors argue that research demonstrating flipped-classroom efficacy has mos
 - [Evidence on flipped-classroom effects in medical education is mixed, with several studies showing no difference in test scores or satisfaction](../claims/flipped-classroom-medical-education-mixed-evidence.md) [~W]
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](../claims/blended-learning-higher-laboratory-ospe-immunohematology.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 - 
 

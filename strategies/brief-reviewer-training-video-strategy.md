@@ -44,6 +44,9 @@ The authors recommend specialized peer reviewer training delivered as a brief vi
 - [A brief training video increases grant reviewers' correct selection of NIH rating scale values compared to no training](../claims/training-video-increases-rating-scale-accuracy.md) [+W]
 - [Trained reviewers spend more time reading the grant review criteria than untrained reviewers](../claims/training-video-increases-criteria-reading-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 - 
 

@@ -46,6 +46,9 @@ The intervention was a 90-min lesson that "included (1) a brief introduction to 
 - [A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals](../claims/semantic-radical-teaching-trained-inference-gain.md) [+W]
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](../claims/teaching-effect-exceeds-transfer-effect-cloze.md) [+W]
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

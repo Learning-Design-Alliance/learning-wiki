@@ -73,6 +73,9 @@ Multiple representations support abstraction and transfer because identifying th
 5. Require learners to generate translations between representations themselves; producing the mapping drives deeper processing than reading it.
 6. Fade representational support as expertise develops, converging on the most efficient form for the domain.
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out Linked representations
+
 ## Related Strategies
 
 - [Use Analogies](use-analogies.md) — an analogy is a representation drawn from prior knowledge; mapping it to the target concept is a translation exercise

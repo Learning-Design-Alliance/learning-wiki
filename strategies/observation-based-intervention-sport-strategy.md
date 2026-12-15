@@ -47,6 +47,9 @@ The review recommends observation delivered through digital video as an implemen
 
 - [Observation-based techniques offer greater control over the modifiers of neural activity than imagery](../claims/observation-greater-control-than-imagery.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Remotely delivered hands-on suturing workshop using multi-angle streaming and peer review via video conferencing](remote-hands-on-suturing-workshop-strategy.md)

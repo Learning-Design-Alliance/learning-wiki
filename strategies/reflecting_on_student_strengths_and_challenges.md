@@ -57,6 +57,9 @@ Strengths-based reflection shifts instruction from deficit remediation toward as
 4. Check in with the student about the plan and their own perception of their strengths ([Check-In](../elements/check-in.md)); co-reflection builds self-awareness.
 5. Re-examine evidence after a defined interval; revise the profile and strategies based on what changed.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — strengths reflection identifies the prior knowledge worth activating

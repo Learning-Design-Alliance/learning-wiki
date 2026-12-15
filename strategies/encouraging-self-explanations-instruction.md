@@ -43,6 +43,9 @@ The chapter uses encouragement to generate self-explanations as its illustrative
 
 - [Microgenetic methods can reveal how instructional approaches exercise their effects](../claims/microgenetic-methods-reveal-instructional-effects.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Explain
+
 ## Related Strategies
 
 - [Encourage Active Learning](encourage_active_learning.md)

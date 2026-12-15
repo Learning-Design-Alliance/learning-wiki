@@ -48,6 +48,9 @@ The article recommends teaching listening through captioned films, with full cap
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](../claims/keyword-captions-improve-listening-comprehension.md) [+W]
 - [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](../claims/captioning-second-language-videos-large-benefits.md) [+M]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Select keywords for partial captions by expert-teacher consensus on script importance](keyword-determination-expert-consensus-strategy.md)

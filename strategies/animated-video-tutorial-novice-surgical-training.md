@@ -36,6 +36,9 @@ The article used a manufacturer-produced training video that demonstrated the st
 ### Target Learning Goals
 - performing a fully guided implant placement protocol with a static navigation system
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Blend video-based instruction with hands-on skill demonstration in nursing skills education](blend-video-with-hands-on-demonstration.md)

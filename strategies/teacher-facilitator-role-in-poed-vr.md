@@ -44,6 +44,9 @@ The article describes a facilitative rather than directive teacher role in the P
 - [Interviewed POED students reported the two-tier test fostered deep learning, self-checking, and reflection on misconceptions](../claims/poed-interviews-deep-learning-reflection.md) [+W]
 - [Debriefing description phase enacts conversational remembering that turns private recollections into a public, shared epistemic artifact](../claims/debriefing-conversational-remembering-public-artifact.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

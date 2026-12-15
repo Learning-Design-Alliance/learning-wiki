@@ -37,6 +37,9 @@ In lieu of a final exam, student groups create a simple choreography, record and
 - scientific process skills
 - creative and analytical integration
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Independent research production
+
 ## Related Strategies
 
 - [Music & Dance](music-dance.md)

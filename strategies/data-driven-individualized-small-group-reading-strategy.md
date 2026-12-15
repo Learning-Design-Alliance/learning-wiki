@@ -48,6 +48,9 @@ A specific implementable recipe drawn from the intervention: teachers organize l
 - [No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction](../claims/grade8-reading-no-significant-differences-other-outcomes.md) [~W]
 - [The treatment advantage in Grade 8 largely reflects maintained relative standing in treated students versus declining performance in comparison students, not accelerated growth](../claims/maintained-standing-versus-comparison-decline.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

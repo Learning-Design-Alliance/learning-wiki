@@ -35,6 +35,9 @@ For computing educators, the paper recommends creating "structured opportunities
 ### Target Learning Goals
 - Epistemic calibration of AI claims against community knowledge and shared values
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Critically evaluate AI outputs against the criteria
+
 ## Related Strategies
 
 - [Design PjBL projects so students must evaluate, critique, and improve AI-generated outputs rather than prohibiting AI use](design-projects-for-evaluating-ai-outputs.md)

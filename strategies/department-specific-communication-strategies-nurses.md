@@ -41,6 +41,9 @@ Because communication demands differ across departments, the article recommends 
 - [Department, nursing years, and caring ability are independent predictors of nurses' clinic communication competency, explaining 30.2% of variance](../claims/regression-predictors-ncccs-department-years-cai.md) [+W]
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](../claims/immersive-vr-training-improved-preparedness-self-efficacy.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 - 
 

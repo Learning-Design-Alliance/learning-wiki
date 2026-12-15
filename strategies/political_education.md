@@ -59,6 +59,9 @@ Political education front-loads contextual and conceptual knowledge so that late
 5. Have learners practice defending and revising positions through [Argumentation](../elements/argumentation.md) or a [Debate](../patterns/debate.md) format.
 6. Consolidate understanding through [Individual Reflection](../elements/individual-reflection.md) connecting content to learners' own positionality and intended action.
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out Develop expertise
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — the source-evaluation skills learners need to assess political claims critically

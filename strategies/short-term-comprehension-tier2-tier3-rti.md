@@ -45,6 +45,9 @@ The article recommends short-term, targeted comprehension interventions for uppe
 - [Initial reading fluency was not a consistent predictor of response to the comprehension intervention](../claims/initial-fluency-not-consistent-response-predictor.md) [~W]
 - [Some students showed strong standardized-score response while others remained below 90 on WIAT Reading Comprehension](../claims/wiat-standard-score-responder-patterns.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

@@ -40,6 +40,9 @@ The article prescribes a three-step production process for short videos covering
 
 - [Students rated the microlearning videos, Moodle exercise format, and online availability of material positively, with all mean ratings above 3.8 on a 1-to-5 scale and online material availability highest at 4.47](../claims/student-feedback-positive-online-physics-materials.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Use ChatGPT to break case scripts into scenes, prompt Midjourney for animation, and generate and place question-bank items in scenario simulation videos](chatgpt-midjourney-scenario-video-production-strategy.md)

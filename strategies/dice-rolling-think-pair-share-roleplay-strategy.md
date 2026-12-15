@@ -49,6 +49,9 @@ The course uses active learning "as much as possible, including dice-rolling whe
 - [Posttest QRQ scores correlated highly with course grades (r = 0.5), and learning gains were not correlated with pretest scores, indicating students at all levels benefited](../claims/qrq-grade-alignment-and-uniform-gains.md) [+W]
 - [Specific QRQ subscores improved — including distinguishing correlation from causation — while several misconception subscores decreased, but equiprobability bias was a consistent underperformer](../claims/qrq-subscore-and-misconception-changes.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Teach Bayes' theorem with natural frequency trees and dot diagrams rather than the equation, introduced late in the semester](natural-frequency-trees-bayes-strategy.md)

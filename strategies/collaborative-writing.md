@@ -77,6 +77,9 @@ Collaborative writing improves text quality because co-authors must articulate a
 4. Hold a revision conference in which members must justify accepting or rejecting each suggestion aloud ([Articulation](../elements/articulation.md)).
 5. Publish to a real audience where feasible; authentic readers raise the stakes of revision ([Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md)).
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Peer Feedback](../elements/peer-feedback.md) — the feedback mechanism that drives most of the quality gains in collaborative writing

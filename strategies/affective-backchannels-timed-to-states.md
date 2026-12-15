@@ -46,6 +46,9 @@ This strategy prescribes deploying four categories of affective backchannels at 
 - [The CS+AB agent version produced significantly higher expected confidence than the CS-only version](../claims/cs-ab-higher-expected-confidence-than-cs.md) [+W]
 - [The CS+AB agent version produced lower expected anxiety than the CS-only version, with only a trend towards significance](../claims/cs-ab-lower-expected-anxiety-trend.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 - 
 

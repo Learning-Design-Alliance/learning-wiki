@@ -44,6 +44,9 @@ The article recommends virtual reality resectoscopic systems as a way to let nov
 - [Experts resect a greater percentage of the virtual myoma than novices at baseline in the Myoma Resection Module](../claims/vrhs-myoma-resection-experts-outperform-novices.md) [+W]
 - [Novice myoma resection improves from about 65% to 89% after practice, approaching significance but remaining below expert performance](../claims/vrhs-myoma-resection-novice-improvement-mixed.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate virtual reality training as an adjunct into surgical training curricula for junior trainees](integrate-vrt-adjunct-surgical-curricula.md)

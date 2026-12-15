@@ -44,6 +44,9 @@ The article proposes repurposing social and epistemic networks, traditionally us
 - [Social networks were comprehensible to learners, but epistemic networks presented interpretation challenges for some learners](../claims/epistemic-networks-interpretation-challenges-learners.md) [~M]
 - [Learners and educators perceived social and epistemic networks as useful for supporting reflective activities on team communication](../claims/perceived-usefulness-networks-reflection.md) [+M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Treat debriefing models as designable curricular artefacts that coordinate remembering, analysis, and planning](debriefing-as-epistemic-engineering-strategy.md)

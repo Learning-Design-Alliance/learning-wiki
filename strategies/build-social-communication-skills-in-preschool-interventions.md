@@ -47,6 +47,9 @@ The authors recommend that "strategies to build social communication skills be i
 - [Social communication skills uniquely predict kindergarten executive functions after accounting for vocabulary, which does not predict EF](../claims/social-communication-uniquely-predicts-kindergarten-executive-functions.md) [+W]
 - [Social communication skills uniquely predict teacher-rated kindergarten learning behaviors after accounting for vocabulary](../claims/social-communication-uniquely-predicts-kindergarten-learning-behaviors.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Include attention difficulties and social skills in preschool academic screening, and consider prosocial components and feelings about school in early interventions](preschool-screening-attention-and-social-skills.md)

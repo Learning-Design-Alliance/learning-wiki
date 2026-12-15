@@ -42,6 +42,9 @@ The article recommends continuing skills training after an intensive boot camp, 
 - [After a year of repetitive practice, the boot camp cohort showed significantly higher confidence than the routine-training cohort on six surgical tasks, including acute abdomen management, trauma management, and laparoscopic camera navigation.](../claims/repetitive-practice-confidence-exceeds-controls-six-tasks.md) [+W]
 - [Residents' self-rated confidence scores rose from post-boot-camp levels to the one-year follow-up after repetitive practice, in a within-group pre-post comparison, with significantly higher scores on all surveyed items.](../claims/repetitive-practice-further-raises-confidence.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 - 
 

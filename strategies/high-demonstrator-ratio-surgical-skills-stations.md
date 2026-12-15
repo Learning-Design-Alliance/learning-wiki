@@ -42,6 +42,9 @@ The article states that "There is a high tutor to student ratio in each station 
 
 - [Thematic analysis identified six major themes in student feedback, including specimen experiences, course timing, demonstrator supervision, educational value, cost, and suggestions.](../claims/anzmsc-six-thematic-feedback-themes.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

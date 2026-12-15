@@ -59,6 +59,9 @@ Hands-on circuit tasks support conceptual change because learners' intuitive mod
 5. Discuss results as a group, contrasting naive and scientific models ([Class Discussion](../elements/class-discussion.md))
 6. Increase complexity — series vs. parallel, switches, unknown conductors — as models stabilize ([Fading](../elements/fading.md))
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - [Predict-Observe-Explain](predict-observe-explain.md) — the prediction-explanation cycle that makes circuit tasks conceptually productive
 - [Learning Cycles](learning-cycles.md) — the explore-then-explain sequence these tasks fit within

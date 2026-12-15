@@ -47,6 +47,9 @@ This strategy delivers a local culture-based storybook through "dialogic reading
 - [The effect size of local culture-based storybook instruction on reading competence is medium (Cohen's d = 0.72)](../claims/storybook-medium-effect-size-d-072.md) [+M]
 - [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](../claims/storybook-significant-effect-reading-competence.md) [+M]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Text Talk](text-talk.md)

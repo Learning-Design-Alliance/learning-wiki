@@ -46,6 +46,9 @@ The article recommends that schools adopt a multistage screening model in which 
 
 - [A second stage of screening improves accurate identification of students needing supplemental reading or mathematics intervention](../claims/multistage-screening-accurate-identification.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

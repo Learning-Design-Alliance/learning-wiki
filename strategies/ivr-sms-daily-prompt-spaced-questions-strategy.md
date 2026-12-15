@@ -49,6 +49,9 @@ An implementable recipe: send a daily SMS prompt asking if the learner is ready;
 - [Poor cellular network reception was the most common problem, with 30% of participants reporting dropped IVR calls](../claims/network-reception-dropped-calls-limitation.md) [-W]
 - [Participants found the IVR mLearning course acceptable, with 90% reporting they learned the same or more than in a conventional course](../claims/participant-acceptance-ivr-mlearning.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate IVR as warmup or refresher training with self-guided or peer-to-peer debriefs followed by facilitated large-group debriefing](ivr-warmup-refresher-self-guided-debrief-strategy.md)

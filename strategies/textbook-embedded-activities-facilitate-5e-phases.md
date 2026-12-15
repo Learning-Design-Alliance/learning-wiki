@@ -45,6 +45,9 @@ This strategy pairs a learning cycle with a textbook whose embedded activities m
 
 - [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Assign a language function to each 5E phase (describe, compare and contrast, classify, classify with justification) and align language objectives with science objectives](language-function-per-5e-phase.md)

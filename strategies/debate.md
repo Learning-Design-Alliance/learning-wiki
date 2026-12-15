@@ -61,6 +61,9 @@ Debate is a high-intensity form of [Active Learning](../principles/active-learni
 5. Debrief: evaluate argument quality against the rubric, surface what changed in learners' thinking, and have learners articulate the strongest point from the *opposing* side
 6. Follow with individual synthesis writing to consolidate ([Articulation](../elements/articulation.md))
 
+## Related Patterns
+- [Debate](../patterns/debate.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured Academic Controversy](structured-academic-controversy.md) — the cooperative-learning variant that switches sides and synthesizes

@@ -39,6 +39,9 @@ The authors propose five automated, affect-aware Reddit bots aligned with the fi
 ### Affordances
 - Lce Framework Eight Emotions
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 - 
 

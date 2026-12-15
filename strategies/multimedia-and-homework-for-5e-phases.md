@@ -43,6 +43,9 @@ In the Suggestions section the author recommends that teachers use "multimedia c
 
 - [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](../claims/voice-media-outperform-picture-text-overall.md) [+W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Embed ICT-supported short narratives in the engagement, exploration, and evaluation phases of the 5E learning cycle](ict-narratives-in-5e-cycle-phases.md)

@@ -45,6 +45,9 @@ The article recommends exploiting two features of computer-based activities in y
 - [Practice defined as meaningful language use plus effortful practice of difficult features is beneficial and even essential for second language acquisition](../claims/meaningful-effortful-practice-beneficial-essential-l2.md) [+W]
 - [Automatization of L2 skills requires extensive practice in a consistent environment, not repetition of grammar rules as in traditional exercises](../claims/automatization-requires-practice-consistent-environment.md) [+W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Attempt-feedback-retry
+
 ## Related Strategies
 - 
 

@@ -53,6 +53,9 @@ The review recommends HMD VR as a way to expand simulation capacity for surgical
 - [VR simulation training reduced learning time and improved procedure accuracy in African and UK studies](../claims/vr-training-learning-curve-reductions.md) [+W]
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](../claims/ivr-procedural-skill-advantage.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use VR surgical simulators to expand training opportunities when operative exposure is reduced, as during the COVID-19 pandemic](vr-simulation-training-during-reduced-operative-exposure.md)

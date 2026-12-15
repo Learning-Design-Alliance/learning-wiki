@@ -42,6 +42,9 @@ The article recommends giving students opportunities for kinesthetic exploration
 - [The magnitude of acceleration is difficult to gauge visually while speed is readily perceived, but the human body senses acceleration directly, giving learners a felt intuition for its magnitude and direction](../claims/acceleration-hard-to-see-easy-to-feel.md) [+W]
 - [In a pilot with 29 introductory radiation physics students, students reported that the pinch-and-spread gesture helped them feel wavelength and amplitude, with amplitude receiving the highest mean rating of 4.59](../claims/ar-pinch-gesture-students-feel-wavelength-amplitude-pilot.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Have participants write, draw, and physically enact their own imagined situations to deepen imagery](magid-2014-imagery-enhancement-recommendations.md)

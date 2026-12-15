@@ -72,6 +72,9 @@ Attention is the scarcest resource in learning: learners attend to what is salie
 4. Signal critical features consistently (color-coding, annotation, [Analogies](../elements/analogies.md) that map new structure onto familiar structure).
 5. Prompt learners to state the pattern and how cases relate ([Self-Explanation](../elements/self-explanation.md)); have them generate their own example or non-example to check that the abstraction stuck.
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Advance Organizers](use-advance-organizers.md) — a front-loaded form of signaling that frames what to look for before study begins

@@ -46,6 +46,9 @@ The article prescribes concrete classroom uses for its videos. For the viscosity
 - [A video-executed laboratory lesson enabled discussion of more issues than traditional execution, but few students found it more beneficial](../claims/video-lesson-more-discussion-issues-less-benefit.md) [~W]
 - [Students see video-recorded measurements as useful for very time-consuming experiments](../claims/video-measurements-useful-time-consuming-experiments.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Six motivations for adding online video to lectures: impractical demonstrations, controlling time, visualisations, question setters, back-up for live demonstrations, and humour and interest](six-motivations-online-video-lectures.md)

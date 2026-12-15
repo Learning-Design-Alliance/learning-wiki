@@ -58,6 +58,9 @@ Goal setting is one of the most robust findings in organizational and educationa
 5. Schedule progress monitoring with feedback ([Check-In](../elements/check-in.md), [Coaching](../elements/coaching.md))
 6. Adjust difficulty upward as competence grows, shifting from process goals to outcome goals
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - [Achievable Micro-Goals](achievable_micro-goals.md) — the proximal-subgoal mechanism applied at session scale

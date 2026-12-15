@@ -42,6 +42,9 @@ The article's recommendation for maintaining intubating LMA skills in doctors wh
 - [Time to successful ventilation for both intubating LMAs prolonged significantly at 90-day reevaluation without retraining](../claims/ttv-prolonged-90-days-without-retraining.md) [+W]
 - [Novice doctors rated i-gel significantly easier to manipulate than Aura-i, and both devices harder to insert at the 90-day reassessment](../claims/igel-rated-easier-than-aura-i.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule refresher sessions and repeated practice opportunities to maintain urgent laryngectomy skills over time](refresher-sessions-skill-maintenance-laryngectomy.md)

@@ -44,6 +44,9 @@ The article proposes a set of eight student investigation activities on cooling 
 
 - [Reviewed authentic settings typically implemented more than four design elements (never all eight), relied most on inquiry/investigation, and were usually compared to conventional teacher-led instruction](../claims/design-elements-implemented-reviewed-studies.md) [+W]
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out Investigate
+
 ## Related Strategies
 
 - [Rice Tables And Sandboxes Science Through Inquiry](rice_tables_and_sandboxes-science_through_inquiry.md)

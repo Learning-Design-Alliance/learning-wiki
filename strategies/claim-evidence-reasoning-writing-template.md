@@ -39,6 +39,9 @@ The guide recommends the common science-classroom practice of writing claims usi
 ### Affordances
 - [Four Key Components Literacy Science Integration](../theories/four-key-components-literacy-science-integration.md)
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Construct arguments
+
 ## Related Strategies
 - 
 

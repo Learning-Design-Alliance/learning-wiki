@@ -43,6 +43,9 @@ The article presents EyelearnMR as a mid-rotation consolidation session that can
 - [All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students](../claims/eyelearnmr-full-marks-technique-portion.md) [+W]
 - [No statistically significant difference between EyelearnMR and control groups on the examination-signs and pathology portions of the assessment](../claims/eyelearnmr-no-difference-examination-pathology.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)

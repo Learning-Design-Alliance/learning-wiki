@@ -40,6 +40,9 @@ The article recommends viewing high-quality surgical videos to help make up for 
 - operative and technical knowledge
 - compensating for decreased operative case volume
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Provide remote surgical feedback and virtual didactics when in-person training is restricted](remote-surgical-feedback-virtual-didactics-strategy.md)

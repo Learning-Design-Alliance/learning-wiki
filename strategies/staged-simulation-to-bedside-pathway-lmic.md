@@ -51,6 +51,9 @@ The authors propose a pragmatic reform model in which simulation is an "on-ramp"
 - [Faculty endorsed a multimodal, scaffolded teaching structure—skills lab, tutorials, case-based learning, wards and outpatient departments—while favouring a bedside-heavy time split](../claims/multimodal-clinical-teaching-structure-faculty-preferences.md) [+W]
 - [Bedside teaching faces practical limitations of group size, patient burden and clinical unpredictability requiring a pragmatic approach](../claims/bedside-teaching-practical-limitations.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)

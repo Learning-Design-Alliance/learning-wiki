@@ -44,6 +44,9 @@ PDEODE is a six-step variant of the Predict-Observe-Explain technique proposed b
 - [Responses classified as sound understanding on open-ended condensation items rose after the intervention and were still above pre-test levels at delayed post-test](../claims/pdeode-sound-understanding-increase-open-ended-items.md) [+W]
 - [A PDEODE teaching activity reduced first-year students' alternative conceptions about condensation from pre-test to post-test](../claims/pdeode-teaching-reduces-condensation-alternative-conceptions.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Predict Observe Explain](predict-observe-explain.md)

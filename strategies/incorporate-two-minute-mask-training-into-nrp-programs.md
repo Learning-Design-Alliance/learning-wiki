@@ -45,6 +45,9 @@ The authors recommend embedding the short, simple key-point training into every 
 - [Inexperienced caregivers' mask leak decreased from before to after a two-minute key-point training during self-inflating bag ventilation on a manikin, in a single-group pre-post study](../claims/two-minute-training-reduces-mask-leak-inexperienced-caregivers.md) [+W]
 - [Median PIP decreased from before to after the two-minute training in experienced caregivers but not in inexperienced caregivers; pressure dispersion did not change from before to after in either group, in single-group pre-post measurements with no comparison group](../claims/two-minute-training-pressure-effects-mixed.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Pair initial newborn-care coaching with complementary quality-improvement and refresher strategies to sustain resuscitation skills](complementary-strategies-sustain-resuscitation-skills.md)

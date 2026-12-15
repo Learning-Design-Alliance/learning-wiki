@@ -40,6 +40,9 @@ The article's relational co-agency recommendation: assignment prompts, not indiv
 ### Affordances
 - Ecological Co Agency Framework
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Set criteria and AI role
+
 ## Related Strategies
 
 - [Institutions should define generative-AI prohibitions by function, distinguish generation from format conversion, and require validated evidential methods before sanctions](function-based-policy-design-recommendations.md)

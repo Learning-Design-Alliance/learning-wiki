@@ -44,6 +44,9 @@ Teachers pose open-ended probe questions during or after free exploration to foc
 - [An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with non-randomised control classes](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W]
 - [Percentage of uninformative explorations decreased in experimental but not control children](../claims/inquiry-preschool-science-uninformative-decrease.md) [+W]
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out Explore
+
 ## Related Strategies
 
 - [Guided Play](guided-play.md)

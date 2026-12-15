@@ -46,6 +46,9 @@ The strategy is to organize a small competition in which one student draws a cur
 - [Once students communicate concepts pictorially, they move beyond definitions and use everyday examples to convey terms to their group](../claims/pictorial-communication-prompts-everyday-examples.md) [+W]
 - [Terms not initially recognized by some group members are quickly taken in, as shown by later recognition of those and similar terms](../claims/unrecognized-terms-quickly-taken-in.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Pictionary (Pre-Reading)](pictionary-pre-reading.md)

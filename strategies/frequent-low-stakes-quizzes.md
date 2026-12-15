@@ -97,6 +97,9 @@ Retrieval practice produces substantially more durable retention than restudying
 5. Make quizzes cumulative so earlier material is retrieved again across the term
 6. Periodically explain *why* you quiz this way — the testing effect — to sustain student effort and trust
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Spaced retrieval scheduling — cumulative quizzing is the classroom vehicle for distributed practice

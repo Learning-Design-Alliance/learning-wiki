@@ -36,6 +36,9 @@ The brief recommends that systems "use students' home language in primary, build
 ### Target Learning Goals
 - Foundational literacy in a language students understand; differentiated numeracy and literacy instruction
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adapt DL2F to local context by aligning with the national curriculum, using authentic local materials, multilingual approaches, and pragmatic low-bandwidth technology integration](dl2f-philippine-contextual-adaptation-strategy.md)

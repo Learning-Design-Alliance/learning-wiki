@@ -81,6 +81,9 @@ Authenticity gives writing a genuine communicative function, which increases eng
 5. Build in peer or audience feedback focused on communicative effect [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 6. Deliver the text to its audience where possible, and debrief the audience's response to close the rhetorical loop.
 
+## Related Patterns
+- [Authentic Assessment](../patterns/authentic-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Writing to Learn](writing-to-learn.md) — uses writing primarily to consolidate domain knowledge; authentic tasks add a communicative purpose on top

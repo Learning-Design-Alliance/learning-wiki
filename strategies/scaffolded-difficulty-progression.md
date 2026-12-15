@@ -59,6 +59,9 @@ Tasks pitched too high overload working memory and produce failure-driven diseng
 6. Fade support in step with rising difficulty ([Fading](../elements/fading.md)), moving from worked examples to completion problems to independent [Practice](../elements/practice.md).
 7. Allow learners who demonstrate mastery early to skip ahead ([Adaptive Difficulty](../elements/adaptive-difficulty.md)).
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Fading](../elements/fading.md) — the support-removal half of the progression; difficulty rises as scaffolds withdraw

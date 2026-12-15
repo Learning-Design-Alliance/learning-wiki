@@ -49,6 +49,9 @@ Based on eight semesters of implementation and assessment, the authors enumerate
 - [SGM attendance correlated with grades in Biology 2 (r = 0.18) but not in Biology 1](../claims/sgm-attendance-grade-correlation-bio2-only.md) [+W]
 - [URM students attended voluntary SGM workshops more frequently than non-URM students](../claims/sgm-attendance-urm-higher.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 - 
 

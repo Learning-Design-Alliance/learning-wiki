@@ -41,6 +41,9 @@ The article defines two methods of blended teaching with E-textbooks/EEGR: in cl
 ### Affordances
 - [Smart Kids Technology Framework](../products/smart-kids-technology.md)
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Six-stage gradual introduction of Smart Kids technology from fragmentary e-textbook use to blended teaching](smart-kids-six-introduction-stages.md)

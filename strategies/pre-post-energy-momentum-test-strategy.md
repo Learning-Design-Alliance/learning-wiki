@@ -46,6 +46,9 @@ The article recommends using the developed 25-item test both before and after in
 - [Instruction improved student performance on all test items except the ballistic-pendulum item that required both energy and momentum concepts](../claims/multi-concept-item-no-improvement.md) [+W]
 - [Upper-quartile students show significantly higher normalized gains than lower-quartile students on the energy and momentum test](../claims/upper-quartile-higher-normalized-gains.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Pretest
+
 ## Related Strategies
 - Energy Momentum Conceptual Test
 

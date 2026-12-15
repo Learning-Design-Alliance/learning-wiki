@@ -43,6 +43,9 @@ The article suggests that training student teachers to use more reappraisal and 
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](../claims/meditation-small-wellbeing-gains-negative-outcomes.md) [+W]
 - [After training, better professional vision and reasoning are correlated with more learning-centered conception changes and fewer misconceptions](../claims/posttest-correlations-vision-conceptions.md) [+W]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Reflect
+
 ## Related Strategies
 
 - [Design training videos that utilize experts' ways of seeing and thinking to develop novices' professional vision](expert-viewpoint-training-videos-professional-vision.md)

@@ -40,6 +40,9 @@ Based on lessons learned, the article suggests nine guidelines for educators: pa
 
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](../claims/escape-room-teamwork-best-aspect.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Deliver escape room hints only after teams pass a self-assessed quiz on the subject matter](quiz-based-hint-delivery-strategy.md)

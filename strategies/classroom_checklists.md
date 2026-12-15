@@ -58,6 +58,9 @@ Checklists work by offloading procedural memory onto an external artifact, reduc
 5. Support [Cognitive Load Management](../principles/cognitive-load-management.md) by keeping the visible checklist short; move secondary detail to a reference page
 6. Fade the checklist as learners internalize the routine, shifting from full checklists to partial prompts to independent execution
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — checklists can prompt retrieval of previously learned procedures before application

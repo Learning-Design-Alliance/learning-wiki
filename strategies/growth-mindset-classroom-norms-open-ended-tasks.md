@@ -46,6 +46,9 @@ The review's discussion recommends teachers convey mathematical mindset norms su
 - [Perceived fixed-mindset teacher climates are associated with greater stereotype threat and mathematics anxiety](../claims/fixed-teacher-climate-stereotype-threat-math-anxiety.md) [~W]
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](../claims/teacher-mindset-climate-moderates-student-gains.md) [+M]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Promote a Growth Mindset](promote_a_growth_mindset.md)

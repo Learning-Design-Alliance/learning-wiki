@@ -44,6 +44,9 @@ This strategy captures the review's core design recommendation: residents-as-tea
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](../claims/confidence-gains-not-translate-performance.md) [+W]
 - [Residents across specialties and regions consistently request structured teaching training with explicit objectives](../claims/residents-request-structured-teaching-training.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adapt RaT curricula to local cultural, institutional, and workforce characteristics rather than directly adopting Western-designed programs](contextually-adapted-rat-program-design.md)

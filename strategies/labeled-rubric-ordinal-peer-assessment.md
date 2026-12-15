@@ -42,6 +42,9 @@ Instructors define a set of labeled aspects (e.g., 'Quality of the composition',
 - [A matrix factorization model trained on sparse peer assessment data can predict grades for answers from students who did not participate in grading, reducing the grading burden on students.](../claims/matrix-factorization-predicts-grades-for-nongrading-students.md) [+W]
 - [In peer-assessment data from three courses, a multitask matrix factorization approach that jointly learns grades across assessment labels had lower error than a single-task (binary relevance) baseline in 8 of 10 comparisons.](../claims/multitask-matrix-factorization-outperforms-single-task-baseline.md) [+W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Checklists & Rubrics](checklists-rubrics.md)

@@ -38,6 +38,9 @@ The report's fourth lesson holds that lasting pedagogical change is more likely 
 - Implementation of new instructional strategies
 - Lasting change in pedagogy
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Provide various forms of follow-up to sustain new practices learned in PD](follow-up-supports-sustain-pd-practices.md)

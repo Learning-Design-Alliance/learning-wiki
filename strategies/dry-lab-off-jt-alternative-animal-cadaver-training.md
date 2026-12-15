@@ -46,6 +46,9 @@ The article recommends structured off-the-job training via dry laboratories to r
 - [Evidence on surgical console simulators for skill development is mixed, with some studies showing no benefit or inferior performance versus dry lab or cadaveric training](../claims/simulator-training-effectiveness-mixed-evidence.md) [~W]
 - [In a randomized trial of robotic mitral annuloplasty training, wet-laboratory, dry-laboratory and control groups improved on time-based scores while the virtual reality group did not](../claims/valdis-robotic-sbt-group-differences.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Colomaster Rhc Training Simulator

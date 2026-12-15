@@ -46,6 +46,9 @@ The article recommends combining Physics blocks 2–3 (Gravitational and Electro
 - [Infomap community structure matches the curriculum's block organization exactly for Mathematics and partially for Physics and the integrated network](../claims/infomap-communities-match-curriculum-blocks.md) [+W]
 - [Integrating Physics and Mathematics into one network raises average degree (22.58) while lowering density relative to either subject alone](../claims/integrated-network-higher-degree-lower-density.md) [+W]
 
+## Related Patterns
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): carries out Organize around themes
+
 ## Related Strategies
 - 
 

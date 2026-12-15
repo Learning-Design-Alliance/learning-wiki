@@ -60,6 +60,10 @@ Peer review works because giving feedback forces learners to articulate quality 
 5. **Revise.** Authors triage feedback, decide what to act on, and produce a revised draft ([Coaching](../elements/coaching.md) from the teacher during this phase).
 6. **Reflect.** Brief [Check-In](../elements/check-in.md) on which feedback was used and why, building evaluative judgment for the next cycle.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [Writing Conferences](5-minute_writing_conferences.md) — teacher-led one-to-one feedback that complements peer review with expert judgment

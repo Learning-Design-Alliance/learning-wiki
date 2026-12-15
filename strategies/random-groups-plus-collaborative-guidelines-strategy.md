@@ -43,6 +43,9 @@ The article draws two managerial and instructional recommendations from its quas
 - [In hybrid teaching, strong-tie collaboration effects on physics grades start negative and turn positive by year end](../claims/strong-tie-effects-turn-positive-over-year-hybrid.md) [~W]
 - [During remote teaching, overall collaboration degree centrality positively predicts high-school physics grades](../claims/collaboration-centrality-positive-remote-physics-grades.md) [~W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Configure collaborative groups of two to four students, assign roles, and still collect answers individually](a2l-collaborative-group-configuration.md)

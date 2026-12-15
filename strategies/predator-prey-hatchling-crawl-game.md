@@ -38,6 +38,9 @@ An on-site activity in which "Students will play a predator/prey game on the bea
 - Endangered wildlife
 - Human impact on wildlife
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out Enact the system
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

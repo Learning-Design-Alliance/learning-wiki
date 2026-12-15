@@ -40,6 +40,9 @@ A third-generation vocabulary strategy in which, after the teacher gives a word'
 ### Affordances
 - [Experience With Languaging Activities](../patterns/experience-with-languaging-activities.md)
 
+## Related Patterns
+- [Experience with Languaging Activities (ELAs) guided by a sequence of experience-based questions](../patterns/experience-with-languaging-activities.md): carries out What do you feel or think about it?
+
 ## Related Strategies
 
 - [Dynamically Introduce Academic Vocabulary](dynamically_introduce_academic_vocabulary.md)

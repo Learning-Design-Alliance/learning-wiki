@@ -71,6 +71,9 @@ Multimedia works when the combination reduces extraneous load and enables refere
 4. Follow with [Application](../elements/application.md) or [Practice](../elements/practice.md) in a different medium than the presentation, forcing learners to translate between representations
 5. Use [Assessment](../elements/assessment.md) items that require learners to interpret or produce the visual representation, not just restate the narration
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - Worked examples — the multimedia version is a narrated video demonstration; same example–practice logic

@@ -45,6 +45,9 @@ Tell students up front that good questions they author may be used to set part o
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](../claims/student-mcq-repository-quality.md) [+W]
 - [Students surveyed reported highly positive attitudes toward the MCQ-authoring method and perceived benefits for understanding and problem-solving](../claims/survey-positive-attitudes-mcq-authoring.md) [+W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - [Run the PhysioPursuit review game with instructor-balanced teams, chapter-grouped question decks, and exam-linked incentives in the last week of class](physiopursuit-team-game-run-recipe.md)

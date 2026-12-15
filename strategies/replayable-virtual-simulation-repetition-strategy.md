@@ -41,6 +41,9 @@ Because two trainings were not enough for retention, the authors propose that "l
 - [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](../claims/virtual-simulation-knowledge-no-difference-pph.md) [~W]
 - [Student midwives report significantly higher satisfaction with virtual simulation than with usual supervised work for learning PPH management](../claims/virtual-simulation-higher-satisfaction-pph.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Design high-investment surgical training pathways as modular programs so low-cost metric-based simulations, virtual/augmented reality, and remote-learning alternatives can substitute when resources are constrained](modular-low-cost-adaptations-constrained-settings.md)

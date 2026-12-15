@@ -37,6 +37,9 @@ The primer offers concrete activities mapped to characteristics of collaborative
 - Effective teamwork and communication
 - Equitable participation
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Structured Peer Discussion Roles](structured-peer-discussion-roles.md)

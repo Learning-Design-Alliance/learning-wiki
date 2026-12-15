@@ -47,6 +47,9 @@ The article describes an implementable activity: students are invited in a first
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](../claims/mcq-writers-outperform-non-writers.md) [~W]
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](../claims/mcq-writing-immunopathology-exam-gain.md) [+W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 - 
 

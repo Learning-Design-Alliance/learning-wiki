@@ -46,6 +46,9 @@ The article's method achieves automated problem generation, scoring, and feedbac
 
 - [A task-specific prompt with explicit guidance about correct-answer cases significantly outperforms literature-based PedCoT prompting on TM test cases (84% vs 59% accuracy)](../claims/task-specific-prompt-beats-pedcot-prompting.md) [~W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Set criteria and AI role
+
 ## Related Strategies
 
 - [Automated assessment outputs must retain human monitoring and never serve as official grades or sole decision bases](human-monitoring-automated-assessment.md)

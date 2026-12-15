@@ -46,6 +46,9 @@ The article recommends prompting strategies that make LLMs show their reasoning 
 - [Chain-of-thought prompting yields higher-quality GenAI feedback on argumentative essays than Zero-shot prompting and teacher feedback](../claims/cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher.md) [+M]
 - [Hallucination, fabrication and reduced explanation accuracy limit ChatGPT's potential as a medical learning tool](../claims/hallucination-and-explanation-accuracy-limit-chatgpt-learning-tool.md) [+M]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Incorporate pre-delivery LLM-based evaluation approaches into GenAI-powered personalised SRL scaffolding systems to mitigate hallucinations](pre-delivery-llm-evaluation-mitigate-hallucinations.md)

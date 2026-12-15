@@ -109,6 +109,9 @@ Self-regulatory skill is learnable: strategy instruction embedded in subject-mat
 6. **Fade support deliberately.** Remove prompts and check-ins as learners demonstrate independent use, shifting to periodic spot-checks ([Fading](../elements/fading.md)).
 7. **Assess transfer.** Look for unprompted strategy use in new tasks, not just compliance during scaffolded ones.
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Gradual Release of Responsibility](../strategies/gradual-release-of-responsibility.md) — the general I-do/we-do/you-do arc that self-regulation scaffolding follows

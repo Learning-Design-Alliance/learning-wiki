@@ -36,6 +36,9 @@ The authors' third recommendation is to hold students accountable at team and in
 ### Target Learning Goals
 - Sustained engagement and high-quality team discussion
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Share outward
+
 ## Related Strategies
 
 - [Clicker Questions](clicker-questions.md)

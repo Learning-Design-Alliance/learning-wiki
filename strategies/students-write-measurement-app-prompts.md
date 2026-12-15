@@ -36,6 +36,9 @@ The authors propose a natural extension in which students write and refine the p
 ### Target Learning Goals
 - identifying relevant variables and expected functional dependences before measurement
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Ai Nocode Lab Software Development](ai-nocode-lab-software-development.md)

@@ -58,6 +58,9 @@ Clicker questions are a core implementation of [Active Learning](../principles/a
 5. Debrief: have a student explain the reasoning, then confirm or correct with a brief instructor explanation.
 6. Adjust subsequent instruction based on the final distribution — high error rates signal the need for reteaching rather than moving on.
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the same discuss-then-commit structure without the response technology

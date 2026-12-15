@@ -36,6 +36,9 @@ This implementable teacher move comes from the guide's critical-thinking section
 ### Target Learning Goals
 - Critical evaluation of AI outputs and accountable use of AI in coursework
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Critique
+
 ## Related Strategies
 
 - [Build in stop-and-reflect moments asking students what thinking they are doing versus what thinking the AI is doing](stop-and-reflect-moments-ai-thinking.md)

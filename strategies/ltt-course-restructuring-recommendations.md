@@ -52,6 +52,9 @@ The article's Table 5 sets out phase-by-phase recommendations (preparing, briefi
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [Group reflection and debriefing after VR simulation is perceived by students as the aspect providing the most learning benefits](../claims/group-reflection-debriefing-most-learning-benefit-students.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reserve cadaveric simulation for later-stage masterclasses rather than novice training](cadaveric-masterclasses-later-stage-training.md)

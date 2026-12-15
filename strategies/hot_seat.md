@@ -78,6 +78,9 @@ Hot seat is a form of structured role-play that converts passive content review 
 4. Debrief out of role: ask the seated learner what was hard to answer, and ask questioners what evidence was missing — this converts performance into reflection ([Articulation](../elements/articulation.md)).
 5. Rotate roles across sessions or use small-group/panel variants so many learners experience both roles.
 
+## Related Patterns
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): carries out Improvisation
+
 ## Related Strategies
 
 - [Acting-Role-Play](acting-role-play.md) — the broader family of in-role activities; hot seat is its question-driven, interview format

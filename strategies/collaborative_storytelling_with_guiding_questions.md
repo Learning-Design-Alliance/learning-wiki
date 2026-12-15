@@ -59,6 +59,9 @@ The strategy combines two well-supported mechanisms: structured collaboration, i
 5. Students draft a simple illustrated version of their story, applying the negotiated content ([Application](../elements/application.md))
 6. Pairs rehearse telling the story, then present it to another small group; peers offer feedback on clarity and story elements ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the underlying individual-then-pair structure applied to discussion rather than story creation

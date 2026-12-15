@@ -45,6 +45,9 @@ This implementable strategy operationalizes adaptive external support: when a sc
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](../claims/adaptive-fading-beats-fixed-regimes-short-term.md) [+W]
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](../claims/fading-collaborative-argumentation-mixed-results.md) [~W]
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Coach and scaffold contingently
+
 ## Related Strategies
 
 - [Use adaptable collaboration scripts that fade structure in or out over time according to students' needs](fade-peer-assessment-structure-over-time.md)

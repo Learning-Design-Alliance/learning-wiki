@@ -58,6 +58,9 @@ Group work improves outcomes when it creates genuine interdependence and individ
 4. Monitor groups, listening for explanation and questioning rather than answer-sharing; intervene with questions, not answers.
 5. Close with individual synthesis and brief group processing ([Check-In](../elements/check-in.md)) on collaboration quality.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md) — a tightly structured pair-discussion protocol with individual voting accountability

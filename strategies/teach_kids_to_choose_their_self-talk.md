@@ -58,6 +58,9 @@ The strategy operationalizes cognitive-behavioral principles for young learners:
 5. Contrast unproductive negative self-talk (repeated self-berating) with constructive self-talk (planning how to address the problem; reminding oneself that mistakes are normal), using [Cognitive Conflict](../elements/cognitive-conflict.md) to challenge the assumption that harsh self-criticism is motivating.
 6. Have students practice rewriting one negative thought from the chart into a constructive alternative, then set a personal cue for catching negative self-talk in future work.
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 - [Achievable Micro-Goals](achievable_micro-goals.md) — constructive self-talk naturally pairs with breaking tasks into steps the inner dialogue can reference
 - [Check-Ins](../principles/check-ins.md) — recurring emotional check-ins normalize attention to internal states, making the self-talk observation feel routine rather than exposing

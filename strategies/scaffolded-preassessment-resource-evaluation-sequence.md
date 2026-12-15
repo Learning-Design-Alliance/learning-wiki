@@ -49,6 +49,9 @@ The article's most successful design sequence embeds short digital literacy acti
 - [The percentage of assignments listing references rose from 55% in Runs 1-2 to 64% in Run 7 and 71% in Run 8, though the Run 1 versus Runs 7/8 comparison did not reach significance (P=.11)](../claims/referencing-proportion-trend-not-significant.md) [+W]
 - [The Run 7 preassessment digital literacy poll task alone was associated with a significant increase in average references per summary (2.9 vs 1.8 in Run 1, P=.049)](../claims/run7-poll-task-references-increase.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)

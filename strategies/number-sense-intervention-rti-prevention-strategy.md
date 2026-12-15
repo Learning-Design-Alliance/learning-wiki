@@ -47,6 +47,9 @@ The article recommends deploying its intervention within school RTI service deli
 - [Intervention effects transfer to the WJ Calculation subtest at immediate posttest but not delayed posttest, with no group differences on Applied Problems](../claims/wj-calculation-transfer-immediate-posttest-only.md) [+W]
 - [Counting-skills and counting-principles NSB subareas showed no reliable intervention effect due to ceiling performance and a U-shaped developmental trend](../claims/counting-subareas-ceiling-no-reliable-growth.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

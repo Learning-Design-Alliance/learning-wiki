@@ -57,6 +57,9 @@ Activation works because comprehension depends on linking new information to exi
 4. Bridge to the new content with an [Advance Organizer](../elements/advance-organizers.md) or [Analogies](../elements/analogies.md) linking elicited knowledge to the task.
 5. Require learners to use the activated knowledge immediately in discussion or writing ([Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the general-purpose version of this strategy across domains

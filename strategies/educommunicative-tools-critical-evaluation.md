@@ -44,6 +44,9 @@ The article recommends specific educommunicative tools for the classroom: the Cr
 ### Affordances
 - [Integrated Participatory Critical Media Education Framework](../theories/critical-pedagogy.md)
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Media Literacy Education](media-literacy-education.md)

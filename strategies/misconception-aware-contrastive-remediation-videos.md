@@ -38,6 +38,9 @@ When a learner answers a quiz question incorrectly, the system generates "a targ
 - Correcting specific misconceptions
 - Reinforcing conceptual understanding after instruction
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Immediate clarification
+
 ## Related Strategies
 
 - [Interactive Video Quizzing](interactive-video-quizzing.md)

@@ -59,6 +59,9 @@ Jigsaw enforces positive interdependence — each member holds information the o
 5. Return to home groups; each expert (or pair) teaches their subtopic while listeners take structured notes covering all subtopics.
 6. Assess individually over *all* subtopics and debrief on both content and collaboration quality ([Check-In](../elements/check-in.md) or exit ticket).
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Assign expertise
+
 ## Related Strategies
 
 - [Peer Tutoring](peer-tutoring.md) — the modified jigsaw embeds tutoring pairs within the cooperative structure

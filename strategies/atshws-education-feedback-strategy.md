@@ -45,6 +45,9 @@ The article recommends integrating the ATSHWS into nursing education to assess c
 - [Two independent observers show high agreement when scoring the ATSHWS (total-score ICC 0.951)](../claims/atshws-inter-observer-reliability-icc-0-951.md) [+W]
 - [ATSHWS scores are temporally stable over a 15-day test-retest interval (ICC 0.900; r 0.951)](../claims/atshws-test-retest-stability-15-day.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - Atshws 13 Item Surgical Handwashing Rubric

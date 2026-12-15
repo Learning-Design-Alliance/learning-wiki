@@ -44,6 +44,9 @@ The CML condition followed a hybrid cooperative-plus-mastery routine. Students l
 - [Concept mapping produced significantly higher photosynthesis achievement scores than cooperative mastery learning in lower secondary classes](../claims/cm-beats-cml-photosynthesis-achievement.md) [-W]
 - [Concept mapping produced significantly higher delayed-test knowledge retention of photosynthesis than cooperative mastery learning](../claims/cm-beats-cml-photosynthesis-retention.md) [-W]
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt concept mapping and cooperative mastery learning in biology teaching and train prospective teachers in them](adopt-cm-cml-and-train-trainee-teachers.md)

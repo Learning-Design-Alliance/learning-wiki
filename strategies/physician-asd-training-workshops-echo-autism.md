@@ -50,6 +50,9 @@ The article recommends changing undergraduate and postgraduate training to addre
 - [Physicians in training showed higher general ASD knowledge than certified specialists](../claims/physicians-in-training-higher-asd-knowledge.md) [+W]
 - [The evidence that ECHO improves physician preparedness for OUD rests almost entirely on self-report, so actual preparedness gains remain untested](../claims/echo-oud-evidence-self-report-limitation.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

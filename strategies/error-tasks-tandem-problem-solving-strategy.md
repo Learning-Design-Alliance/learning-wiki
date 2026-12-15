@@ -47,6 +47,9 @@ The authors recommend pairing error-identification tasks with conventional probl
 - [Approximately 5-15% of exam responses project r (or r2) rather than the entire vector when finding components, occurring in 16% of PHYS 115, 9% of PHYS 118, and 6% of PHYS 119 responses](../claims/students-project-r-not-entire-vector.md) [+W]
 - [Participants detected 55-63% of the four embedded opioid administration errors, with wrong-patient identification missed by 40% of pairs](../claims/opioid-roh-error-detection-rates.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Limit support during self-diagnosis (final answer only, with notes and textbooks) before providing the detailed solution, to promote productive struggle](struggle-first-self-diagnosis-final-answer-only.md)

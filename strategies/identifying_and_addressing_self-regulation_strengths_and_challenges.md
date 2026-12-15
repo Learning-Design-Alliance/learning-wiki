@@ -59,6 +59,9 @@ Self-regulation capacities — inhibitory control, working memory, and attention
 5. **Scaffold and fade.** Provide [Coaching](../elements/coaching.md) and external structure initially, then progressively transfer monitoring to the student as competence grows.
 6. **Review and adjust.** Revisit the profile periodically; regulation demands and capacities change with content, context, and development.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — a lightweight routine for surfacing emotional states that feed the identification step

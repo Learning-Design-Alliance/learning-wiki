@@ -40,6 +40,9 @@ The article recommends that health professionals use the virtual simulations fre
 
 - [BVM ventilation performance at 6 months is higher with increasing self-reported app use, and self-reported activity correlates only modestly with logged app activity](../claims/venc-dose-response-self-reported-use.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Integrate frequent in situ self-regulated simulation training with in-facility champions into routine health systems as continuous quality improvement](in-situ-self-regulated-simulation-cqi-strategy.md)

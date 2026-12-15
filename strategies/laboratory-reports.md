@@ -59,6 +59,9 @@ Writing a lab report requires learners to transform raw experience into organize
 5. Provide rubric-based feedback prioritizing interpretation, and allow revision ([Assess Performance](../elements/assess-performance.md))
 6. Optionally, run structured peer review between drafting and submission
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Explain
+
 ## Related Strategies
 
 - [Case-Based Learning](../strategies/case-based-learning.md) — reports on real datasets or published studies share the same evidence-to-claim reasoning structure

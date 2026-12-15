@@ -41,6 +41,9 @@ The article's discussion recommends that synchronous online time be used for int
 ## Claims
 
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Cognitive Activation](../principles/cognitive-activation.md)

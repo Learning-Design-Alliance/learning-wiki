@@ -41,6 +41,9 @@ The authors recommend offering digital self-management programs as a way to deli
 
 - [Training consolidated and refined existing OA management skills and enabled a rapid switch to telehealth when COVID-19 affected in-person care](../claims/broader-practice-impact-covid-switch.md) [+W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Offer a digital PBL programme to improve uptake among coronary heart disease patients](digital-pbl-programme-strategy.md)

@@ -49,6 +49,9 @@ The article proposes a learning method for health professions education in which
 - [Instructor worksheet intervention during discussion shows no significant main effect on learning outcomes](../claims/no-main-effect-instructor-intervention.md) [~W]
 - [Prior knowledge of the law-related learning topic was low and did not differ between the four experimental groups](../claims/prior-knowledge-low-and-equivalent-across-groups.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Design online health-professions curricula with efficient learning strategies that foster self-directed learning while valuing active learning](design-online-curricula-active-learning-strategy.md)

@@ -46,6 +46,9 @@ BioLEd students experience cooperative learning, whose characteristics include "
 
 - [The inquiry- and research-based BioLEd curriculum yields improved student performance and confidence as assessed by multiple metrics](../claims/bioled-improves-performance-confidence.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Cooperative Classroom Activities](cooperative_classroom_activities.md)

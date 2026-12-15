@@ -59,6 +59,9 @@ The choice of worked example type should track learner expertise: high guidance 
 5. Once procedures are secure, introduce erroneous examples for learners to diagnose, deepening conceptual understanding [Erroneous examples build conceptual knowledge when learners can engage the error productively.](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M].
 6. Monitor expertise and drop example support as soon as learners solve problems efficiently — continuing examples past this point wastes time [Guidance that helps novices becomes less effective or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~S].
 
+## Related Patterns
+- [Worked Examples](../patterns/worked-examples.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Fading](../elements/fading.md) — the mechanism by which example types progress from full support to independence

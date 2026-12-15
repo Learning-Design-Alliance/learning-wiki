@@ -58,6 +58,9 @@ Warm ups exploit the testing effect: recalling information strengthens its memor
 5. Transition into new instruction by linking the warm up content to today's topic ([Activation](../elements/activation.md)).
 6. Rotate question sources across the term so all major content is revisited on a spaced schedule.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Cumulative retrieval
+
 ## Related Strategies
 
 - [Exit Tickets](exit-ticket.md) — the end-of-lesson counterpart; exit ticket responses supply the material for the next day's warm up

@@ -39,6 +39,9 @@ Within the deliberate practice sessions, instructors assessed each student's rea
 ### Affordances
 - Deliberate Practice Framework Ericsson
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Exit Ticket](exit-ticket.md)

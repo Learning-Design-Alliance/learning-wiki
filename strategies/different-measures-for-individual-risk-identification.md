@@ -40,6 +40,9 @@ Because the KEI threshold produced many individual-level misclassifications, the
 
 - [The KEI threshold was accurate for the cohort despite large individual-level prediction errors (53% of proficient and 73% of non-proficient students correctly classified)](../claims/kei-threshold-individual-prediction-errors-large.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Apply the established KEI threshold to future kindergarten cohorts to track changes in the percentage of students on-track for grade 3 reading proficiency](apply-kei-threshold-cohort-tracking.md)

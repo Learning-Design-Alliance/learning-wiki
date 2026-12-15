@@ -47,6 +47,9 @@ The authors recommend integrating well-designed VSGs into nursing education as p
 - [VSG students took longer on some procedures at post-test, which the authors interpret as more thorough execution rather than reduced performance](../claims/vsg-longer-procedure-times-thoroughness.md) [+M]
 - [VSG students reported predominantly positive views of the game, with technical glitches the most common criticism](../claims/vsg-student-opinions-positive-with-technical-glitches.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)

@@ -47,6 +47,9 @@ The authors recommend extending their procedure beyond the study: "we suggest th
 - [Peripheral temperature showed a significant Condition × Time interaction, with temperature significantly higher after biofeedback training in both stress and recovery phases](../claims/bf-temperature-condition-time-interaction.md) [+M]
 - [Skin conductance level showed no significant condition effect after biofeedback training, although a significant Time effect emerged and the authors judged the direction of change positive](../claims/scl-no-significant-condition-effect.md) [~M]
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Teach athletes, especially elite players in sports with the lowest effects, to independently plan specific, achievable training goals and use self-talk, breathing, or meditation to regulate arousal](teach-elite-athletes-goal-planning-and-arousal-regulation-strategies.md)

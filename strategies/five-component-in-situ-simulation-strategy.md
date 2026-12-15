@@ -44,6 +44,9 @@ The article prescribes an implementable recipe for simulation aimed at systems i
 - [Iterative simulation allowed guideline modifications and workflow improvements to be fully evaluated and implemented within 2 days](../claims/simulation-rapid-guideline-improvement-two-days.md) [+W]
 - [Observed safety threats during simulated COVID-19 intubation clustered in six domains: PPE donning/doffing, intubation preparation, circuit setup, environmental protection, communication, and drug/equipment access](../claims/simulation-safety-threat-domains-covid-intubation.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario, Debrief
+
 ## Related Strategies
 - 
 

@@ -42,6 +42,9 @@ The panel's top-priority improvement actions target prebriefing quality: setting
 - [An expert panel prioritized nine of 23 improvement actions, grouped into program competitiveness, prebriefing, and debriefing categories](../claims/expert-panel-nine-prioritized-actions.md) [+W]
 - [Students in a postgraduate Sim-IPE program identified six SWOT themes: competence acquisition, prebriefing, debriefing, fidelity, resources, and teaching team](../claims/students-six-swot-themes-sim-ipe.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Gender-sensitive pre-briefing and debriefing practices to support psychological safety in simulation-based assessment](gender-sensitive-prebriefing-debriefing-strategy.md)

@@ -45,6 +45,9 @@ Because the study found no micro-lecture advantage for communication-related ski
 - [The BOPPPS-based micro-lecture group outperformed controls on eight of eleven DOPS clinical skills indicators (p < 0.005), with preoperative preparation at the significance threshold and no differences on informed consent or patient communication](../claims/boppps-microlecture-dops-clinical-skills.md) [+W]
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](../claims/peer-roleplay-improves-nontechnical-clinical-competencies.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Introduce structured communication protocols (I-PASS, SBAR) early as foundational patient-safety skills rather than advanced competencies](early-structured-communication-protocols.md)

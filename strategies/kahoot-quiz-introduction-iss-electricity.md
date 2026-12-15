@@ -37,6 +37,9 @@ Die Handreichung schlägt vor, die Aktivität mit einem Mehrfachantwort-Quiz dar
 - Aktivierung von Vorwissen über Stromversorgung der ISS
 - Anregung eigener Recherchen und Diskussion
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Schülerinnen und Schüler lesen Echtzeit-Telemetrie der ISS über die SPARTAN-Konsole mit Offline-Fallback](real-time-iss-telemetry-data-task.md)

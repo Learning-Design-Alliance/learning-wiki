@@ -58,6 +58,9 @@ Applicable reflection converts experience into transferable self-knowledge by pr
 4. At the start of the next task, have students reread their reflection and revise their plan ([Assessment](../elements/assessment.md) as forward-looking, not just evaluative)
 5. Periodically review reflections yourself to identify class-wide misconceptions and adjust instruction
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - Error analysis and revision cycles — applicable reflection is the bridge between receiving feedback and acting on it

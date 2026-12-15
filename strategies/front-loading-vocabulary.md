@@ -58,6 +58,9 @@ Pre-teaching vocabulary reduces the extraneous cognitive load of decoding unfami
 4. **Process actively** — have learners sort, match, use in sentences, or contrast words with [Non-Examples](../elements/non-examples.md); keep this under 10 minutes.
 5. **Revisit in context** — flag the words when they appear in the main text or task, and schedule at least one later encounter (discussion, writing, [Assessment](../elements/assessment.md)) to consolidate.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — front loading vocabulary is often paired with activation of related concepts; both prepare the knowledge base the main task will draw on

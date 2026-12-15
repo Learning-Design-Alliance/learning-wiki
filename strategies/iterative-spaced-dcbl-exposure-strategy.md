@@ -43,6 +43,9 @@ The authors argue that the mixed individual response profile "argues for iterati
 - [In one single-group pre-post study with no comparison group, UTI SCT scores rose significantly from pre-test to post-test, while URTI and diarrhoea SCT scores did not change significantly](../claims/uti-case-significant-sct-improvement.md) [+W]
 - [Case-wise risk differences in appropriate treatment decisions at Node-2 did not reach statistical significance for any case](../claims/node2-treatment-decision-risk-differences-null.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Pair DCBL modules for URTI and diarrhoea stewardship with complementary strategies such as communication skills training, shared decision-making simulations, or reflective debriefing](complementary-strategies-urti-diarrhoea-dcbl.md)

@@ -47,6 +47,9 @@ The implementation had students discuss the upcoming lesson topic on Moodle for 
 - [Teacher candidates most frequently reported critical thinking among personal-development benefits of the online argumentation implementation](../claims/candidates-report-critical-thinking-benefit.md) [+W]
 - [Internet and computer access problems limited participation in the online argumentation implementation](../claims/internet-access-limits-online-argumentation.md) [-W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Just In Time Teaching](just-in-time-teaching.md)

@@ -58,6 +58,9 @@ Argumentation quality improves when the skill is modeled and scaffolded rather t
 5. Require explicit treatment of counterarguments and rebuttals
 6. Deliver [feedback](../elements/assess-performance.md) targeting the quality of evidence–claim links and the handling of opposing views
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Construct arguments
+
 ## Related Strategies
 - Structured academic controversy — assigns positions so learners must argue both sides
 - Peer critique protocols — operationalize evidence standards in review of others' arguments

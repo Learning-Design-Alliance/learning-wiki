@@ -43,6 +43,9 @@ A design recommendation grounded in the study's findings: the authors concluded 
 - [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](../claims/virtual-pbl-improves-cpr-performance-nursing-students.md) [+W]
 - [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](../claims/virtual-pbl-raises-teaching-satisfaction.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Incorporate PBL and concept mapping into the curriculum to enhance students' knowledge structures](combine-pbl-and-concept-mapping-strategy.md)

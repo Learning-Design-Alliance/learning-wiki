@@ -42,6 +42,9 @@ The article recommends using multimedia materials alongside case review sessions
 - [Students in the CBL group report higher satisfaction across all evaluated domains than the LBL group](../claims/cbl-higher-student-satisfaction.md) [+W]
 - [CBL is associated with improved learning interest and self-directed learning ability](../claims/cbl-improves-interest-self-directed-learning.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Integrate expert-narrated videos as pre-session material within a blended neuroangiography curriculum combining case-based learning, discussion, and simulation practice](blended-video-neuroangiography-curriculum.md)

@@ -57,6 +57,9 @@ Relevance raises situational and individual interest, which supports attention, 
 5. Offer context choice where feasible ([Choice Boards](../elements/choice-boards.md)) and connect products to [Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md).
 6. Check that the connection carried the intended meaning — assess whether students can transfer the concept to an *unfamiliar* context as well.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the cognitive mechanism relevance connections rely on; relevance without activation is decoration

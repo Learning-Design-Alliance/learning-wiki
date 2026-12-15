@@ -41,6 +41,9 @@ Based on its review of experimentally evaluated voluntary summer reading program
 
 - [The BELL summer program increases the extent to which parents encourage their children to read during the subsequent school year](../claims/bell-summer-program-increases-parent-reading-encouragement.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Prefer subsidizing targeted summer programs or low-income families' program tuition over modified year-round school calendars](subsidize-targeted-summer-programs-low-income.md)

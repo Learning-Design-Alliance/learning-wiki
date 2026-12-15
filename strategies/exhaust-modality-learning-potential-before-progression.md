@@ -36,6 +36,9 @@ The authors recommend that "the learning potential of one modality should be exh
 ### Target Learning Goals
 - acquisition of basic surgical drilling skills
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)

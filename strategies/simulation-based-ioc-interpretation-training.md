@@ -47,6 +47,9 @@ The authors recommend demonstrating bile duct injury and IOC findings "in a low-
 - [PGY1-3 residents perform worse than attendings on bile duct injury recognition questions](../claims/pgy1-3-worse-than-attendings-bdi-recognition.md) [+W]
 - [Residents are least confident identifying aberrant ducts, followed by bile duct injuries, on cholangiograms](../claims/residents-least-confident-aberrant-ducts-bdi.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Combine standardized theoretical training with high-fidelity simulation-based practical skills training](combine-theoretical-training-with-simulation-phtls.md)

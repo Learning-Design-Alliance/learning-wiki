@@ -43,6 +43,9 @@ The article recommends embedding structured non-technical skills training in sim
 - [Students viewed the debrief and structured reflection following the group simulation assessment as beneficial to their professional development](../claims/debrief-reflection-benefited-professional-development.md) [+W]
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](../claims/nts-training-improves-ed-team-behaviours.md) [+M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)

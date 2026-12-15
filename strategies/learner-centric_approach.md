@@ -60,6 +60,9 @@ Learner-centric designs draw on constructivist and self-determination research: 
 5. Debrief outcomes — both successes and failures — to consolidate principles learners can transfer ([Class Discussion](../elements/class-discussion.md))
 6. Assess both the solution quality and the reasoning process ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Contrast with instructor-centered sequencing: [Direct Instruction](../patterns/direct-instruction.md) — the structured alternative that better serves novices; the two are complements across a learning sequence, not rivals

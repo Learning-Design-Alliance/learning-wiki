@@ -97,6 +97,9 @@ The routine makes thinking visible and separates observation from interpretation
 5. **Share** — [peer discussion](../elements/class-discussion.md) of chosen entries, then whole-class sharing that surfaces [cognitive conflict](../elements/cognitive-conflict.md) between differing interpretations
 6. **Bridge** — connect the class's wonderings to the upcoming content or inquiry investigation
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — See, Think, Wonder serves this function by surfacing what learners already know and believe before instruction

@@ -36,6 +36,9 @@ The assessment component produces reports for teachers: "Teachers receive inform
 ### Target Learning Goals
 - Targeted reading intervention informed by assessment data
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Implement Istation as a supplemental curriculum at the recommended 30–40 minutes of weekly use](istation-30-40-minutes-weekly-supplemental-use.md)

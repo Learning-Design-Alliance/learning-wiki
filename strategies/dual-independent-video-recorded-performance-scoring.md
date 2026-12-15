@@ -46,6 +46,9 @@ To ensure reliable performance assessment in simulation-based training evaluatio
 - [Two independent observers showed excellent interrater agreement when assessing nursing students' VAP prevention skill performance in simulation](../claims/excellent-interrater-agreement-vap-checklist.md) [+W]
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](../claims/osats-assessor-reliability-iccs.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Two-session evaluator workshop with video scoring and consensus discussion to establish inter-rater reliability](evaluator-workshop-consensus-video-scoring-strategy.md)

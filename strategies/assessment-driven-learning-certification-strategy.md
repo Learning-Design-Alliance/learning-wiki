@@ -44,6 +44,9 @@ The article describes the certification system as a faculty development mechanis
 - [Certified preceptors reported high satisfaction with the certification system, with every questionnaire item scoring above 4.7 on a 5-point scale (Cronbach's α = 0.936)](../claims/preceptor-certification-satisfaction-above-4-7.md) [+W]
 - [The teaching ward rounds component had a lower pass rate (83.9%) than the theoretical teaching component (93.3%), indicating interactive teaching skills as a weakness among preceptors](../claims/ward-rounds-pass-rate-lower-than-theoretical.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Sustain certification through dynamic renewal, multi-channel feedback, and a training–certification–motivation–development cycle](dynamic-certification-renewal-cycle-strategy.md)

@@ -59,6 +59,9 @@ Guided Math operationalizes [formative assessment](../patterns/formative-assessm
 4. In the guided group, begin with a [demonstration](../elements/demonstration.md), move to guided practice with prompts, then release students to independent problems within the group.
 5. Use observation notes from group time to re-form groups and plan the next cycle.
 
+## Related Patterns
+- [Station Rotation Cycle](../patterns/station-rotation-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Cognitively Guided Instruction](cognitively-guided-instruction.md) — a research program informing how teachers elicit and build on student strategies in small groups

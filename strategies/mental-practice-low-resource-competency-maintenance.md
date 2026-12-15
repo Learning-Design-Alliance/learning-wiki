@@ -48,6 +48,9 @@ The authors recommend that faculty deliberately use mental practice — mental r
 - [Academic PCCM faculty use mental practice primarily to rehearse strategies for anticipating and troubleshooting problems during procedures](../claims/faculty-mental-practice-strategy-rehearsal.md) [+W]
 - [Mental practice for strategy rehearsal or task execution was reported to increase self-confidence and reduce anxiety](../claims/mental-practice-confidence-anxiety.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Mental skills training (mental imagery rehearsal of procedural steps) as a component of training for high-stakes clinical procedures](mental-skills-training-rehearses-procedural-steps.md)

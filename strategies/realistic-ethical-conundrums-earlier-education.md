@@ -37,6 +37,9 @@ The article recommends that educators "present[] them more realistic ethical con
 - applying ethical reasoning to real employment decisions
 - recognizing flawed rationalization such as moral disengagement
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Frame the dilemma
+
 ## Related Strategies
 
 - [Responsible Decision-Making Practice](practice_responsible_decision-making.md)

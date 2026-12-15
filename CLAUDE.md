@@ -313,7 +313,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   and `## Principles Applied` where the page says so (`scripts/sequence_designs.py --new`). Audited 2026-12-15: element
   links 98/100 correct, pattern links 86/100 (`eval/design-links-audit/`). A pattern mined
   from designs (`mine_patterns.py`, `write_mined_patterns.py`) names a wiki element per phase under `## Phases and
-  elements`, never a Lazuli pack.
+  elements`, never a Lazuli pack. Strategies link to the patterns whose phase they carry out (`link_design_patterns.py --strategies`, two
+  models agreeing; written to the strategy's `## Related Patterns` only, 2026-12-15). Design-pattern links only a third model
+  accepted were pruned (audit 14/19 correct); a settling model's link is not written.
 - **Claims about a learner characteristic link into its `learner-variables/` page and back**
   (`scripts/link_learner_variables.py`, `--new` in every batch): learning-design-spec's learner
   dimensions reach the research only through those pages. The model names the role (predictor,

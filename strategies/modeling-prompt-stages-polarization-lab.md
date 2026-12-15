@@ -44,6 +44,9 @@ The paper implements modeling learning goals through example prompts aligned wit
 
 - [An explicit emphasis on modeling gives labs a natural way to integrate systematic-error analysis through model assumptions, idealizations, and refinement](../claims/modeling-integrates-systematic-error-analysis.md) [+W]
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured inquiry session sequence: introduction, questioning, investigation, presentations, and synthesis](inquiry-session-sequence-questioning-investigation-presentation-synthesis.md)

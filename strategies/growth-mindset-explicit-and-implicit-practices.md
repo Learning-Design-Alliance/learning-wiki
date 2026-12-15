@@ -38,6 +38,9 @@ Teachers encouraged growth mindsets both explicitly and implicitly. Explicitly, 
 - growth mindset toward math learning
 - persistence through mathematical struggle
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Promote a Growth Mindset](promote_a_growth_mindset.md)

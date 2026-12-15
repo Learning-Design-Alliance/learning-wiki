@@ -57,6 +57,9 @@ Feedback improves learning when it answers "Where am I going, how am I doing, an
 4. Require an action on the feedback: revise, re-solve, or explain what was changed ([Coaching](../elements/coaching.md))
 5. Repeat on a predictable cadence so learners come to expect and rely on the cycle ([Check-In](../elements/check-in.md))
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback design principle this routine operationalizes
 - [Check-Ins](../principles/check-ins.md) — lightweight recurring touchpoints that can carry formative feedback

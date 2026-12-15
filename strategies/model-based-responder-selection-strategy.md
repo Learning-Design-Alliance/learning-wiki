@@ -47,6 +47,9 @@ Before training, collect pre-test reading speed and one training-session lexical
 - [LCM-related features, especially lexical categorization uncertainty, are the most important word-characteristic predictors of training success](../claims/lcm-features-essential-prediction.md) [+W]
 - [Training response times rise with lexical categorization uncertainty and fall across sessions, but a reduction of the uncertainty effect across sessions appears only in Experiment 1](../claims/uncertainty-effect-training-sessions-mixed.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

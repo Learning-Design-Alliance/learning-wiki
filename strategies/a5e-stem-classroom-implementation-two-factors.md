@@ -48,6 +48,9 @@ The article recommends teachers use A-5E-STEM rather than 5E-STEM, attending to 
 - [A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](../claims/a5e-stem-greater-learning-interest.md) [+W]
 - [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](../claims/a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) [+W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Learning Cycles](learning-cycles.md)

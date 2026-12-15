@@ -36,6 +36,9 @@ As students use the program, teachers monitor progress through data dashboards a
 ### Target Learning Goals
 - Timely teacher-led intervention for students struggling with math concepts
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Pair online practice with offline Guided Practice materials for small group or 1:1 sessions](offline-guided-practice-pairing.md)

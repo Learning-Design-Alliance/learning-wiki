@@ -43,6 +43,9 @@ The authors recommend that lab activities on induced EMF explicitly guide studen
 - [Earlier LLM generations failed spatial-geometry steps in Electromagnetism, such as deducing induced-current direction with the right-hand rule](../claims/llm-spatial-geometry-em-bottleneck.md) [+W]
 - [Right-hand-rule tasks are especially difficult for ChatGPT-4o, which states the rule correctly but applies it incorrectly in most cases](../claims/right-hand-rule-application-failure-chatgpt-4o.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Have students encounter varied situations in which magnetic flux, not just magnetic field, changes](varied-flux-change-situations-strategy.md)

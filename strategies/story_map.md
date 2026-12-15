@@ -59,6 +59,9 @@ Story maps work by externalizing narrative structure, reducing the working-memor
 4. Fade support: shift to partially completed maps, then blank maps completed independently ([Fading](../elements/fading.md)).
 5. Use the completed map as a scaffold for retelling or summarizing ([Summarization](summarizing.md)), then remove it to check whether the structure has been internalized.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Retell and check
+
 ## Related Strategies
 - [Advance Organizers](../elements/advance-organizers.md) — the story map is a domain-specific advance organizer presented before or during text processing
 - [Annotating](../principles/annotating.md) — a complementary text-marking practice; mapping organizes across the whole text while annotating works line-by-line

@@ -56,6 +56,9 @@ Brief bouts of moderate-to-vigorous physical activity acutely improve attention 
 4. Follow the break immediately with focused instruction while the attention benefit is active [Acute exercise timing affects memory.](../claims/acute-exercise-timing-memory.md) [~M].
 5. Use calming activities as a recurring [Check-In](../elements/check-in.md) routine to build self-regulation habits over the year.
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Active Recess](active-recess.md) — unstructured physical activity serving the same attention-regulation function without screens

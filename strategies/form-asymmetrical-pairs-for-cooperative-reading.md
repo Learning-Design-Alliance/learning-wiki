@@ -43,6 +43,9 @@ Based on their findings, the authors recommend that teachers form asymmetrical p
 
 - [Asymmetrical scaffolding produced higher EFL reading comprehension post-test scores than symmetrical scaffolding](../claims/asymmetrical-scaffolding-outperforms-symmetrical-reading-comprehension.md) [+W]
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out Form pairs
+
 ## Related Strategies
 
 - [Speed Chatting (Pre-Reading)](speed-chatting-pre-reading.md)

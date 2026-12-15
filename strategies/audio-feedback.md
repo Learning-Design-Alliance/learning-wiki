@@ -56,6 +56,9 @@ Audio feedback increases feedback richness and perceived instructor presence, an
 4. Require a revision or reflection response so the feedback is used, not just received ([Assessment for Learning](../principles/assessment-for-learning.md)).
 5. Offer transcripts or captions as an alternative access path.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - Written margin comments — the comparison baseline; hybrid audio-plus-text approaches capture the benefits of both channels

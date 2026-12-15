@@ -43,6 +43,9 @@ The article's first design principle recommends the use-modify-create approach a
 - [The create-stage was the only stage where evidence of PSTs' TPACK was found](../claims/create-stage-only-evidence-of-tpack.md) [~W]
 - [The authors conclude Path 1 for TPACK development is more effective than Path 3 for PSTs unacquainted with programming](../claims/path1-more-effective-than-path3-for-pst-tpack.md) [~W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use coding cards to scaffold the modify-stage toward modeling-based inquiry](coding-cards-scaffold-modeling-based-inquiry.md)

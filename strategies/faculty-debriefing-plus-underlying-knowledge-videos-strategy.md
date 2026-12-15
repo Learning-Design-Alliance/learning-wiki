@@ -42,6 +42,9 @@ The article recommends two design and use changes for e-learning in clinical ski
 - [OSCE scores were below national average scores at pre-test and above national average scores at post-test in one uncontrolled pre-post study](../claims/post-osce-scores-exceeded-national-average.md) [+W]
 - [Third-year medical students' OSCE scores improved significantly in all assessed domains after a six-month self-directed e-learning course](../claims/e-learning-course-improved-osce-scores-all-domains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Blend video-based instruction with hands-on skill demonstration in nursing skills education](blend-video-with-hands-on-demonstration.md)

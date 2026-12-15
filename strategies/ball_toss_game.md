@@ -58,6 +58,9 @@ The strategy pairs gross-motor activity with academic content, drawing on eviden
 4. Run short, brisk rounds (3–5 minutes) with frequent turns, and rotate the content set across days to distribute retrieval [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S]
 5. Follow the game with a brief seated [practice](../elements/practice.md) or [assessment](../elements/assessment.md) check to confirm the content transferred beyond the game context
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Content-linked movement
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — a sibling embodied strategy that uses whole-body dramatization rather than tossing to encode content

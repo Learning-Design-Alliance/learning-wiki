@@ -59,6 +59,9 @@ Exemplars give novices a concrete reference model, reducing unguided search duri
 5. Support learners in stating explicit criteria extracted from the analysis — a rubric or checklist they generate or co-construct.
 6. Move immediately to a production task ([Practice](../elements/practice.md)) where learners apply the criteria, followed by self- or peer-assessment against them ([Assessment](../elements/assessment.md)).
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out Exemplar examination, Feature identification
+
 ## Related Strategies
 - [Worked Examples](worked-examples-first.md) — exemplar analysis applied to problem solving; the analysis prompts add the elaboration that plain worked examples often lack
 - [Comparing Cases](../elements/comparing-cases.md) — the multi-exemplar variant that drives abstraction of general principles

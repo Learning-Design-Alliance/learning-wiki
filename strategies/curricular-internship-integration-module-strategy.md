@@ -49,6 +49,9 @@ A concrete implementation of interprofessional education in which multidisciplin
 - [Undergraduate health students initially experience discomfort in multiprofessional IPE teams, which diminishes over the integrated internship experience](../claims/ipe-initial-discomfort-diminishes-over-integration-module.md) [+W]
 - [Shared construction of integrated care plans in multiprofessional student teams develops the interprofessional teamwork competency progressively](../claims/ipe-shared-care-plans-develop-teamwork-competency.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic application
+
 ## Related Strategies
 
 - [Integrate structured team-based IPE training programs and community-based placements in healthcare curricula](integrate-structured-team-based-ipe-training.md)

@@ -45,6 +45,9 @@ This strategy sequences vocabulary work before and during storytelling: learners
 - [Storytelling instruction was followed by an interest-rate boost for nearly all experimental-group learners](../claims/storytelling-boosts-young-efl-learner-interest-rate.md) [+W]
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](../claims/storytelling-experimental-group-prepost-vocabulary-gain.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Story Telling (Pre-Reading)](story-telling-pre-reading.md)

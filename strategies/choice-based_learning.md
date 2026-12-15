@@ -58,6 +58,9 @@ Choice supports motivation primarily by satisfying the basic psychological need 
 4. Provide [Practice](../elements/practice.md) and feedback on the chosen path, holding criteria constant across options.
 5. Debrief the choice itself: what learners selected, why, and whether they would choose differently next time — this builds transferable decision-making.
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+
 ## Related Strategies
 - [Academic Choice (planning, working, reflecting)](academic-choice-planning-working-reflecting.md) — a structured planning–working–reflecting cycle that operationalizes choice for younger learners
 - [Project-Based Learning](project-based-learning-pbl.md) — typically embeds topic and product choice within an extended authentic task

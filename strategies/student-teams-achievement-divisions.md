@@ -39,6 +39,9 @@ Student-Teams Achievement Divisions (STAD; Slavin, 1994) is a cooperative-learni
 4. Test all students individually on the material.
 5. Score individuals partly on their own improvement relative to their own baseline, and partly on the team's collective improvement — not solely on absolute performance level.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Elicit individually first, Set interdependence and accountability
+
 ## Related Strategies
 
 - [Jigsaw Method](../patterns/fostering-communities-of-learning-fcl.md) — another 4-6-student cooperative structure, but organized around expert specialization on subtopics rather than shared study of the same whole-class content

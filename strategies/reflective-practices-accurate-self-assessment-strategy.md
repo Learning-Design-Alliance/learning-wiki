@@ -41,6 +41,9 @@ To address the gap between perceived and actual knowledge, the authors urge educ
 - [Healthcare professionals who rate themselves as very knowledgeable tend to overestimate their actual Alzheimer's disease knowledge](../claims/self-rated-ad-knowledge-overestimation.md) [+W]
 - [Informal dementia learning experiences, but not formal dementia training, are associated with higher ADKS scores](../claims/informal-dementia-learning-higher-adks-formal-training-null.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-Assessment
+
 ## Related Strategies
 
 - [Use innovative, flexible dementia-learning formats (short app-based modules, interactive e-learning, monthly workshops, tele-mentoring) instead of conventional formal training](flexible-dementia-learning-formats-strategy.md)

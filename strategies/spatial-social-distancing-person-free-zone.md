@@ -36,6 +36,9 @@ Spatial social distancing maintains a 2-metre separation between simulation part
 ### Target Learning Goals
 - team-based emergency management under infection control constraints
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Temporal social distancing with video recording: run participants sequentially, record scenarios, and combine into a shared debrief to build a shared mental model](temporal-social-distancing-video-recording-debrief.md)

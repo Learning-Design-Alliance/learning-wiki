@@ -58,6 +58,9 @@ Consulting expert fact-checkers is a form of "lateral reading": leaving an unfam
 4. Have learners [Apply](../elements/application.md) the routine: verify 2–3 claims of their choosing and document the verdict, evidence, and residual uncertainty.
 5. Close with [Class Discussion](../elements/class-discussion.md) on edge cases — claims no fact-checker has covered — and what to do when professional verification is unavailable.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — companion framework for evaluating sources when no fact-check exists
 - [Lateral Reading](lateral-reading.md) — the underlying reading behavior this strategy operationalizes

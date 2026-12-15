@@ -44,6 +44,9 @@ The authors recommend that educational programmes be continued regularly for hea
 - [In a mixed-effects model, intervention group, baseline knowledge and midline health assessment skill positively predicted endline competency, while age was negatively associated](../claims/mixed-model-predictors-of-cadre-competency.md) [+W]
 - [The education programme significantly improved health assessment, communication and attitude skill scores, which the intervention group maintained at endline](../claims/scenario-training-improved-cadre-skills-domains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use learning notes, regular outcome analysis, and improvement identification to strengthen nurses' self-evaluation capacity](learning-notes-self-evaluation-nurses.md)

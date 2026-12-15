@@ -43,6 +43,9 @@ Parallel Sowing is a parallel-thinking–oriented questioning strategy that init
 
 - [Ablations show Parallel Sowing drives exploration of more strategies while Multi-Path Adaptive Guidance maintains solution quality](../claims/tost-ablation-ps-mpag.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Probing Questions](probing_questions.md)

@@ -42,6 +42,9 @@ The authors propose simulation training strategies targeting the errors identifi
 - [In Critical Care simulation sessions, knowledge-based mistakes and lapses (Reason) and communication breakdown and poor team performance (Round) were the most commonly observed errors, while violations and sloths were least frequent](../claims/simulation-error-frequency-reason-round.md) [+W]
 - [A literature review up to 2024 revealed a knowledge gap: no existing medical error taxonomy adequately addresses the needs of simulation-based medical education, particularly in Critical Care](../claims/taxonomy-gap-simulation-based-education.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Develop a pilot simulation course combining Reason's and Round's taxonomies to validate the blended framework](pilot-course-combined-taxonomies.md)

@@ -57,6 +57,11 @@ Modeling reduces the unguided search that overwhelms novices by supplying a refe
 4. Transition immediately to guided practice with [Coaching](../elements/coaching.md), fading support as competence grows.
 5. Have learners articulate their own reasoning back ([Articulation](../elements/articulation.md)) to confirm the modeled strategies transferred.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — prepares learners to extract the right features from a model before they observe it

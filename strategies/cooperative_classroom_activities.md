@@ -57,6 +57,9 @@ Cooperative activities outperform purely competitive or individualistic structur
 4. Monitor groups during work, intervening with [coaching](../elements/coaching.md) on both content and collaboration.
 5. Close with [group processing](../elements/group-processing.md): a brief structured reflection on what the team did well and what to change next time.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Jigsaw classroom](jigsaw-classroom.md) — the canonical task-interdependence design

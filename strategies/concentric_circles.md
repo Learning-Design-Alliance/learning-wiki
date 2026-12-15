@@ -59,6 +59,9 @@ Concentric Circles converts whole-class discussion into many simultaneous, low-s
 5. Circulate and listen during rounds; adjust question difficulty or add a prompt based on what you hear ([Coaching](../elements/coaching.md)).
 6. Close with a whole-group synthesis in which several learners share the strongest idea they heard from a partner ([Collaboration](../elements/collaboration.md)).
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Pair exchange
+
 ## Related Strategies
 - Think-Pair-Share — the same pairing logic without rotation; a good precursor for classes new to structured talk
 - Jigsaw — the peer-teaching variant of Concentric Circles generalizes into full jigsaw interdependence

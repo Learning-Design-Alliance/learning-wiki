@@ -39,6 +39,9 @@ The article describes a method of creating epistemic doubt in large introductory
 - problem-solving strategies for ill-structured, multifaceted problems
 - epistemological beliefs about problem-solving
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Structure AI-assisted grading to shift TA effort from routine low-judgment decisions toward conceptually rich responses](shift-ta-effort-to-conceptually-rich-responses.md)

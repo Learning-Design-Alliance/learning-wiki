@@ -47,6 +47,9 @@ The article's PBL workflow for mathematics has five phases: "The main steps to d
 - [The two PBL experimental groups (A and B) did not differ significantly in Project/Test scores](../claims/pbl-experimental-groups-no-difference.md) [+W]
 - [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](../claims/student-perceptions-pbl-biotech-math.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

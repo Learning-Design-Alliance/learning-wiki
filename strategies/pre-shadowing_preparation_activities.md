@@ -56,6 +56,9 @@ Preparation works because it directs limited attention: a full school day contai
 4. **Question assumptions.** List what you currently believe about this student's experience and commit to testing each belief rather than confirming it — [Cognitive Conflict](../elements/cognitive-conflict.md)
 5. **Plan the debrief.** Schedule immediate post-shadow [Individual Reflection](../elements/individual-reflection.md) while observations are fresh
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out Surface beliefs
+
 ## Related Strategies
 - [Empathy Walks](empathy-walks.md) — the broader family of structured observation experiences this prepares for
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the assumption-listing step is a deliberate activation-and-suspension of prior knowledge

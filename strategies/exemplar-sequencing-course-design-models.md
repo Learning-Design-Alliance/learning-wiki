@@ -45,6 +45,9 @@ The article proposes three course designs for combining ordinary and extraordina
 - [Peer-exemplar effects on service engagement were domain-specific: significant for youth, religion-related, and art organizations but not general charities](../claims/peer-exemplar-domain-specific-engagement.md) [~M]
 - [The peer-exemplar intervention did not significantly change students' service intention during the intervention period](../claims/peer-exemplars-no-service-intention-effect.md) [-M]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Narrative exemplar
+
 ## Related Strategies
 
 - [Sequence concrete, observation-based content first and gradually increase hypothetical and theoretical content as reasoning develops](concrete-first-topic-sequence-for-reasoning-development.md)

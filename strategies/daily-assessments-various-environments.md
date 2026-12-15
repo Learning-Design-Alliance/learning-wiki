@@ -43,6 +43,9 @@ The article states that daily assessment can be applied in various environments 
 - [Daily assessments improved final exam performance on five of eight topics](../claims/daily-assessments-improved-final-exam-topics.md) [+W]
 - [Daily assessments increased satisfactory completion rates compared to daily homework](../claims/daily-assessments-increased-satisfactory-completion.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 - 
 

@@ -40,6 +40,9 @@ The curriculum opens each section with fictional dialogues between archetypal st
 
 - [General-education astronomy students hold widespread misconceptions about the size, structure and age of the Universe before instruction](../claims/ge-students-cosmology-misconceptions-scale-age.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 
 - [Accessing Students’ Background Knowledge](accessing_students_background_knowledge.md)

@@ -46,6 +46,9 @@ Based on their finding that direct instruction decreased interest and increased 
 - [Direct instruction increases boredom toward ELA essay content, while authentic 5E instruction produces no change in boredom](../claims/direct-instruction-increases-boredom-ela.md) [+W]
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](../claims/perceived-authenticity-affects-triggered-not-maintained-interest.md) [~W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teachers should prepare active learning environments and create 5E-based techniques across subjects](prepare-active-5e-learning-environments.md)

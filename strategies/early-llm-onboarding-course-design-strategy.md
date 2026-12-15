@@ -49,6 +49,9 @@ Reflecting on the first implementation of semester-long LLM-assisted research in
 - [LLM assistance can enhance employees' creativity, especially for those with skills to reflect on AI use](../claims/llm-assistance-enhances-employee-creativity.md) [+W]
 - [Students predominantly recommended future students use office hours and formal course staff, with LLMs positioned as a supplement](../claims/students-recommend-office-hours-over-llms.md) [+W]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Foundations
+
 ## Related Strategies
 
 - [Use staged problem-solving reflection assignments to build metacognition around LLM use and surface student help-seeking perspectives](staged-problem-solving-reflections-llm-use.md)

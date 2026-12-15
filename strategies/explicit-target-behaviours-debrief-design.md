@@ -43,6 +43,9 @@ The article recommends that simulation trainers be explicit about what each trai
 
 - [Facilitated post-scenario debrief was the key agent supporting both clinical and non-clinical skill learning in the simulation programme](../claims/debrief-key-behaviour-change-agent.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Trainer education for SBL should explicitly include building trust and giving feedback](trainer-education-trust-feedback-strategy.md)

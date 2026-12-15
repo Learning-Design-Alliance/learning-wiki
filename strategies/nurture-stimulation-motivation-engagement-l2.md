@@ -46,6 +46,9 @@ Because ACE in L2 classrooms is stronger among students high in stimulation-orie
 - [Emotional engagement significantly strengthens the achievement composition effect in L2 classrooms](../claims/emotional-engagement-moderates-ace.md) [+W]
 - [Intrinsic motivation to experience stimulation significantly strengthens the achievement composition effect in L2 classrooms](../claims/im-experience-stimulation-moderates-ace.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Enhance learners' motivation, especially intrinsic motivation, to raise L2 willingness to communicate](enhance-motivation-to-raise-l2-wtc.md)

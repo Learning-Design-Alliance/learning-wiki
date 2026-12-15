@@ -47,6 +47,9 @@ The article recommends building early warning systems that integrate cognitive, 
 - [Combining cognitive, affective, and metacognitive data from digital workbooks predicts middle-school students' learning productivity with accuracy rising from about 60% to 100% as an inquiry unit progresses](../claims/cam-data-predict-learning-productivity-early-warning.md) [+W]
 - [Machine-learning analysis of multimodal classroom indicators can predict student productivity, and prior knowledge becomes relevant later in the regulation process](../claims/kubsch-multimodal-prediction-prior-knowledge-timing.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Implement early-warning systems in real classrooms using easily accessible data and transparent machine learning techniques](early-warning-systems-accessible-data-transparent-ml.md)

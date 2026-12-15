@@ -41,6 +41,9 @@ Before the simulation session, both groups were instructed on the methodology an
 
 - [Residents who watched a video of the simulated procedure before simulation scored higher on global performance, execution and quality than residents who did not](../claims/presimulation-video-higher-appendectomy-performance.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use a training video adapted from military source material before simulated WFWB procedures](training-video-before-simulated-wfwb-procedures.md)

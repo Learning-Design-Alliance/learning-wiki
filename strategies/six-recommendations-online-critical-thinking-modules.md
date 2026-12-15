@@ -45,6 +45,9 @@ Based on their study findings, the authors recommend that faculty using an onlin
 
 - [An interactive online case-based malaria vignette tool improves medical trainees' overall pre- to post-test scores, including open-ended questions requiring critical thinking](../claims/mvp-improves-trainee-scores-overall.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Incorporate case-based learning and interactive components into asynchronous virtual care CPD modules](strategy-case-based-learning-virtual-care-cpd.md)

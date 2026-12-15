@@ -61,6 +61,9 @@ Mentor texts function as worked examples for writing: they reduce the search pro
 5. **Try the move**: learners draft an imitation or adaptation in their own piece immediately, while the model is fresh.
 6. **Compare and revise**: students check their attempts against the mentor (and each other's), revising toward the effect rather than the exact wording.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 - [Annotating](../principles/annotating.md) — the marking routine that operationalizes close analysis of the mentor text
 - [Case Studies / Case-Based Learning](../patterns/case-based-learning.md) — the same model-then-apply logic applied to problems and scenarios rather than prose craft

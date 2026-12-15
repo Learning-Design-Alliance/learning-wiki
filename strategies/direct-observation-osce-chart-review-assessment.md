@@ -42,6 +42,9 @@ Because self-reported questionnaires may overestimate competence through recall 
 - [Questioning learners prompts and may distort retrospective self-reports of strategy use](../claims/prompting-effect-distorts-retrospective-self-reports.md) [+W]
 - [Students report satisfactory self-reported practice (94.89%) in burn fluid monitoring, with rule-of-nines assessment the lowest-performed item (85.7%)](../claims/students-satisfactory-self-reported-practice-rule-of-nines-lowest.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Assess social and group flow in real time through non-intrusive observation instead of interrupting learners with self-report surveys](real-time-observational-flow-assessment-in-dgbl.md)

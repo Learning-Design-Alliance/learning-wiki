@@ -56,6 +56,9 @@ The core evidence comes from productive failure studies: learners who explore co
 3. Consolidate: have learners compare their methods with each other and with the canonical solution, making the deep features that distinguish them explicit ([Class Discussion](../elements/class-discussion.md)).
 4. Follow with structured practice that fades support as competence grows ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 
 - [Worked Examples](../principles/worked-examples.md) — the instruct-first alternative; the two trade off according to learner expertise

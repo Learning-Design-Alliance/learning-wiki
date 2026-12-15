@@ -43,6 +43,9 @@ The article holds that observer learning "pivots on the effectiveness of the deb
 - [Participants and faculty responded positively to the observer-inclusive simulation activity for bowel preparation counselling](../claims/observer-role-positive-perceptions-bowel-prep.md) [+W]
 - [Self-efficacy gains from directed observer participation matched those of active participation in bowel preparation counselling training](../claims/observer-role-self-efficacy-gains-equivalent-rct.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Prep Activities for Shadowing](prep_activities_for_shadowing.md)

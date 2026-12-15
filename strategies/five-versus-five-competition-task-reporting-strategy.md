@@ -50,6 +50,9 @@ The article's implementable recipe: divide trainees into subgroups, then into tw
 - [Group competition training yields significantly higher Match-Board-2 scores and higher scoring efficiency than independent self-training in robotic-naive medical students](../claims/group-competition-higher-mb-scores-scoring-efficiency.md) [+W]
 - [On the harder Thread-the-Rings-1 task the competition group ended with significantly higher scores, but its scoring-efficiency advantage was only slight and not statistically significant](../claims/tr-end-scores-higher-efficiency-not-significant.md) [+W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Extend competition benefits beyond participants by sharing excellent works, videos, and operational guidance through open online registration](open-resource-sharing-extend-competition-benefits.md)

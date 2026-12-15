@@ -44,6 +44,9 @@ The article recommends that introduction of new endoscopic techniques be managed
 - [The proficiency gain curve for elective re-intervention after cancer EMR is substantially longer than for mortality, with a change point at 43 cases](../claims/emr-reintervention-longer-proficiency-gain-curve.md) [+W]
 - [Low-volume and high-volume endoscopists learned at a similar rate, with low-volume endoscopists' early-case outcomes equivalent to high-volume endoscopists' over the first eight cases](../claims/similar-learning-rate-low-high-volume-endoscopists.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Stepwise progression pathway integrating theoretical instruction, simulation, and supervised clinical practice](stepwise-progression-theory-simulation-supervised-practice.md)

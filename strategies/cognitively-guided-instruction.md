@@ -56,6 +56,9 @@ CGI rests on the constructivist premise that learners arrive with informal, mean
 4. Facilitate a strategy-sharing discussion in which students explain their methods; sequence sharing from concrete to efficient.
 5. Pose follow-up problems chosen to nudge students toward the next strategy in the progression — the teacher's knowledge of student thinking drives problem selection, not a fixed script.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Elicit
+
 ## Related Strategies
 
 - [Problem-Based Learning](problem-based-learning.md) — shares the structure of learning driven by problems rather than by prior explanation

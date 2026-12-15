@@ -36,6 +36,9 @@ Because CQS questions build on one another, the authors recommend that instructo
 ### Target Learning Goals
 - basics of two-state quantum systems including Hilbert space, basis, and matrix representation
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Design clicker questions as multiple choice, starting with simple factual review questions and ending with application problems](clicker-multiple-choice-question-design-sequence.md)

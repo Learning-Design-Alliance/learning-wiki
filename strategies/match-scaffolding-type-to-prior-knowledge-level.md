@@ -40,6 +40,9 @@ The article recommends organizing learning environments for diagnostic competenc
 
 - [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novices marginally higher scores (p < .10) and lower score variance, with a marginal benefit concentrated among low-AIC novices](../claims/conceptual-map-scaffolding-reduces-novice-variance.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Match personalization strategy to learners' prior knowledge: give low prior knowledge learners system-decided support and reserve learner control for advanced learners](match-personalization-to-prior-knowledge.md)

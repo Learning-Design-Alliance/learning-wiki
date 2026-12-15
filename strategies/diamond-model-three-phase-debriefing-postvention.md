@@ -36,6 +36,9 @@ The scenario's debriefing stage follows "The Diamond" model, developed "through 
 ### Target Learning Goals
 - Reflection, feedback and self-analysis after simulated postvention practice; transfer of learning to professional practice
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - Suicide Postvention High Fidelity Simulation Scenario

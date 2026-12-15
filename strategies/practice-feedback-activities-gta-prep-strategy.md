@@ -48,6 +48,9 @@ The article's assessment data indicate GTAs value practical, interactive activit
 - [Given practice-based training, GTAs implemented drilled evidence-based techniques at high frequency and most classrooms reached high student participation levels](../claims/gta-practice-training-high-adoption-drilled-techniques.md) [+W]
 - [Coaching feedback was associated with transient increases in right is right and active circulation, but cold-call use was unresponsive to any feedback type](../claims/coaching-feedback-effects-technique-specific.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills](role-play-dialogue-corner-group-procedure.md)

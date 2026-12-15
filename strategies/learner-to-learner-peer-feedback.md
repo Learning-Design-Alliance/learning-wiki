@@ -57,6 +57,9 @@ Peer feedback benefits learning on both sides of the exchange: giving feedback d
 4. Have receivers read the feedback, ask clarifying questions, and plan revisions.
 5. Close the loop: students revise and optionally reflect on which feedback they used and why.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 - Instructor feedback — peer feedback supplements but does not replace expert feedback, especially for novices
 - Self-assessment — giving peer feedback builds the evaluative skills self-assessment requires

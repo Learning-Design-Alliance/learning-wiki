@@ -60,6 +60,9 @@ Question generation activates prior knowledge and creates an information gap tha
 6. **Revisit and revise questions** — build in structured checkpoints ([Class Discussion](../elements/class-discussion.md)) where questions are refined as understanding grows.
 7. **Close the loop** — students answer their original questions in a public product and reflect on how their questions changed.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 - **Driving-question design (teacher-posed)** — the complementary approach; a hybrid gives the teacher the frame and students the sub-questions
 - **Case-based learning** — cases supply the rich context from which student questions emerge ([Case-Based Learning](../patterns/case-based-learning.md))

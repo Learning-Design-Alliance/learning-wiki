@@ -45,6 +45,9 @@ A grading-and-assignment recipe for team-based learning: classes were “divided
 - [Scores on all four SDL dimensions rose from pre-survey to post-survey after Tronclass combined with team-based learning, in one uncontrolled pre-post study](../claims/tronclass-tbl-improved-four-sdl-subscales.md) [+W]
 - [Total SDL ability scores increased after a pediatric nursing course taught with Tronclass combined with team-based learning](../claims/tronclass-tbl-increased-sdl-ability-pre-post.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out Set the course frame
+
 ## Related Strategies
 
 - [Run a team-based answer-until-correct scratch-off review before exams](team-ifat-consensus-review-strategy.md)

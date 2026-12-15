@@ -59,6 +59,9 @@ Action planning operationalizes the forethought and performance phases of [Self-
 5. **Schedule monitoring.** Build in regular [Check-In](../elements/check-in.md) points or a progress log where learners compare actual against planned progress [Self-monitoring improves self-regulation.](../claims/self-monitoring-improves-self-regulation.md) [+M]
 6. **Review and revise.** At each check-in, treat slippage as information: adjust the plan, the sub-goal size, or the cues — not just the effort
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - [Action Planning](action_planning.md) — the broader practice of planning action; this page specifies the goal-to-monitoring loop in detail

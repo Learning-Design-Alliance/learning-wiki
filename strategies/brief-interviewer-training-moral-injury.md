@@ -37,6 +37,9 @@ Based on feasibility feedback, the authors recommend preparing interviewers with
 - distinguishing genuinely morally injurious experiences from other events
 - administering the CIMI-M according to its structure
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Cimi M Clinical Interview](../products/clinical-interview-for-moral-injurymilitary-version.md)

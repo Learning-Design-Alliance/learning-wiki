@@ -47,6 +47,9 @@ The article recommends using the test for both formative (feedback) and summativ
 - [All 12 cases had excellent discriminatory ability (item analysis: 0.31–0.84)](../claims/foi-test-all-12-cases-excellent-discrimination.md) [+W]
 - [The pass/fail standard produced false positives and a false negative, possibly because the simulator recognizes a specific fixed pathway](../claims/foi-test-false-positives-fixed-pathway-limitation.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Use AI-based assessment periodically for formative feedback while avoiding AI in summative assessment](ai-formative-not-summative-assessment-strategy.md)

@@ -44,6 +44,9 @@ As an alternative to OSCE-style examinations, the article points to workplace-ba
 - [Assessment of undergraduate US skills was mostly non-standardized; only a minority used OSCE or DOPS](../claims/us-assessment-mostly-nonstandardized.md) [+W]
 - [Workplace-based assessments such as 360-degree evaluations and mini-CEX are less frequently used than written examinations for assessing psychosomatic competency in Chinese GP residency programs.](../claims/workplace-based-assessment-less-frequent-than-written.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 - 
 

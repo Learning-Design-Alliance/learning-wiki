@@ -57,6 +57,9 @@ Jigsaw converts the accountability problem of group work into a structural featu
 4. Assess individual mastery of the *whole* material so that listening is as consequential as teaching.
 5. Debrief on both content gaps and group process.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a lighter-weight interdependence structure for shorter exchanges

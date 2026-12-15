@@ -45,6 +45,9 @@ The article recommends that universities use depressive symptom trajectory findi
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](../claims/distress-predicts-poorer-academic-outcomes-university-students.md) [+W]
 - [Gender, ethnicity, international student status, and first-generation status are not associated with depressive symptom trajectory group membership among first-year students](../claims/sociodemographics-not-associated-trajectory-groups.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Integrate academic and health support services rather than delivering them independently, targeting psychological distress in particular](integrate-academic-health-support-services.md)

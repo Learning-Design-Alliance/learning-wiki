@@ -43,6 +43,9 @@ The authors recommend structured simulator-based practice as a low-risk adjunct 
 - [Within the mikoto group, cecal intubation rate rose significantly from 60.0% to 80.0% after simulator training](../claims/mikoto-within-group-cir-improvement.md) [+W]
 - [Cecal intubation time decreased significantly within the mikoto group but not between groups](../claims/mikoto-within-group-cit-reduction.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate virtual reality training as an adjunct into surgical training curricula for junior trainees](integrate-vrt-adjunct-surgical-curricula.md)

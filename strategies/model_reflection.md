@@ -74,6 +74,9 @@ Reflection is a skill that must be demonstrated before it can be internalized; o
 4. Invite students to practice the same moves in structured [Class Discussion](../elements/class-discussion.md) or journals, with the teacher [Coaching](../elements/coaching.md) and giving feedback.
 5. Gradually fade the model: shift from teacher-modeled to student-led reflective conversations, then to private reflection.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the general mechanism; model reflection applies it to metacognitive and professional practice

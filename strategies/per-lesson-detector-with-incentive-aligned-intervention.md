@@ -46,6 +46,9 @@ The article proposes that rather than requiring a single generalizable detector,
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](../claims/sensor-free-disengagement-detectors-accuracy.md) [+M]
 - [The gaming detector transfers to tutor lessons it was not trained on with only mild, non-statistically significant degradation](../claims/detector-transfers-to-untrained-lessons.md) [~W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Early tutored practice
+
 ## Related Strategies
 
 - [Use shallow-learning detectors to route students to conceptual-grounding remediation and real-time metacognitive feedback](shallow-detector-remediation-strategy.md)

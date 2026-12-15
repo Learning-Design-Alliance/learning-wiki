@@ -44,6 +44,9 @@ The study assessed every selected provider's resuscitation skills by observing p
 - [Training on newborn resuscitation is associated with both providers' knowledge and clinical skills in a multivariable model, while provider type and years of experience are associated with neither](../claims/newborn-resuscitation-training-associated-knowledge-skills-afghanistan.md) [+W]
 - [Only 11.2% of midwives and nurses in Eastern Ethiopia public health facilities demonstrated good retention of basic neonatal resuscitation skills](../claims/low-nr-skill-retention-eastern-ethiopia.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 - 
 

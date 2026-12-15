@@ -73,6 +73,9 @@ GRR operationalizes [Scaffolding](../principles/scaffolding.md) as a temporal se
 4. **Collaborate ("You do together"):** Have pairs or small groups apply the skill with peer support ([Collaborative Learning](../principles/collaborative-learning.md)).
 5. **Release ("You do"):** Assign independent application on tasks isomorphic to the modeled ones ([Practice](../elements/practice.md)), and monitor to decide whether to re-model.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct, Joint construction, Independent construction
+
 ## Related Strategies
 
 - [Direct Instruction](direct-instruction.md) — shares the model–guide–independent structure; GRR adds an explicit emphasis on the transfer of responsibility as the outcome

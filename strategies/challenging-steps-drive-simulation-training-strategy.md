@@ -41,6 +41,9 @@ The authors recommend that step-level proficiency findings from real-life superv
 - [In challenging procedures, identifying the appendix is the procedural step with the lowest trainee proficiency](../claims/identifying-appendix-lowest-proficiency-challenging-cases.md) [+W]
 - [Procedures rated difficult by the trainer are inversely associated with trainee achievement of proficiency](../claims/difficult-procedures-lower-trainee-proficiency.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Use fidelity-aware simulated patients as a low-risk complement to supervision for deliberate psychotherapy practice](fidelity-aware-simulated-patients-deliberate-practice.md)

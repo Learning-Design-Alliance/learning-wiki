@@ -43,6 +43,9 @@ The authors recommend that training and co-design phases, which until the Offici
 - [Teachers predominantly integrated tinkering into language, expression and storytelling rather than science, despite a science-centred resource library](../claims/teachers-prefer-humanities-integration-of-tinkering.md) [+W]
 - [Tinkering surfaced an authentic physics research question (additive vs subtractive colour mixing) that the documenting teacher felt unprepared to address](../claims/tinkering-surfaces-questions-teachers-unprepared.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Learn the subject
+
 ## Related Strategies
 - 
 

@@ -42,6 +42,9 @@ Graduates proposed innovative course-organisation changes enabling students to e
 
 - [Over 65% and 90% of graduates agreed mentorship programs and practical exposures would improve MPH programs; over 90% agreed on problem solving skills](../claims/graduates-recommend-mentorship-practical-exposure-problem-solving.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic application
+
 ## Related Strategies
 - 
 

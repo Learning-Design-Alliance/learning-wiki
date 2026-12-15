@@ -41,6 +41,9 @@ The article recommends treating AI access as a configurable dial rather than a b
 ### Affordances
 - [Three Views Product Process Interaction Writing](../research-methods/three-complementary-views-of-ai-integrated-writing-product-process-and-interaction.md)
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Set criteria and AI role
+
 ## Related Strategies
 
 - [Evaluate LLM-supported learning beyond binary access by measuring enacted interaction and preserving no-help assessments](evaluate-llm-learning-beyond-access.md)

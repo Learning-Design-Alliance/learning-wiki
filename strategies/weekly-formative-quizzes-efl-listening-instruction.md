@@ -49,6 +49,9 @@ The article recommends that teachers embed frequent low-stakes testing in listen
 - [Formative assessment during listening instruction produced a significantly higher post-test score than traditional instruction in Iranian EFL learners](../claims/formative-assessment-improves-efl-listening-posttest.md) [+W]
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](../claims/formative-group-pre-post-gain-significant-control-not.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Low Stakes Quizzing](low-stakes-quizzing.md)

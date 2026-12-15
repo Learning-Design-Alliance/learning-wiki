@@ -45,6 +45,9 @@ The article recommends that middle-school teachers use students' ILS-derived sty
 - [No participating student had the R-I-Vi-G (Reflective-Intuitive-Visual-Global) learning-style combination, so its recommendations are inferred from similar combinations](../claims/no-rivi-g-participants.md) [+W]
 - [Preferred strategies and media differ across Felder-Silverman learning-style combinations, with A-S-Vi-Se students favouring games and simulations plus visual media](../claims/style-combination-strategy-media-mapping.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Survey students' learning-style distribution to choose between flipped and face-to-face classroom formats](survey-learning-styles-to-select-classroom-format.md)

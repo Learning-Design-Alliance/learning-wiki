@@ -36,6 +36,9 @@ The authors advise building enough pre-briefing and feedback time into simulatio
 ### Target Learning Goals
 - critical thinking and learning transfer of nursing knowledge, skills, and attitudes
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Structure simulation training in four sequential phases: video instruction, expert demonstration, supervised practice, and formative feedback](four-phase-ldsrs-simulation-training-protocol.md)

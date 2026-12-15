@@ -45,6 +45,9 @@ The authors recommend extending PBL beyond medical psychology as a way of testin
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](../claims/cbl-highest-ranked-theoretical-test-scores-nma.md) [+W]
 - [Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random effects model](../claims/cbl-psychology-exam-scores-pooled-effect.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Problem Based Learning](problem-based-learning.md)

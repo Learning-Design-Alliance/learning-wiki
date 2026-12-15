@@ -43,6 +43,9 @@ The article proposes interactive educational videos as a contingency strategy fo
 - [Interactive educational video is as effective as traditional demonstration for nursing students' skill competency in oral medication administration](../claims/interactive-video-as-effective-as-demonstration-skill.md) [+W]
 - [Interactive video learning saves face-to-face laboratory time compared with traditional demonstration](../claims/interactive-video-saves-laboratory-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Assign interactive video pre-class viewing to reduce in-person laboratory hours](video-preclass-viewing-reduce-lab-hours-strategy.md)

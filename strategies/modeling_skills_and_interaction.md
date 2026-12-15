@@ -56,6 +56,9 @@ Modeling draws on social learning theory: learners acquire behaviors and standar
 4. Follow immediately with structured learner practice — [Coaching](../elements/coaching.md) during [Application](../elements/application.md) — while fading support as competence grows.
 5. Debrief: name the moves that were modeled so learners can label and transfer them.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the core narration technique for making expert reasoning visible
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — prepares learners to extract relevant features from the model

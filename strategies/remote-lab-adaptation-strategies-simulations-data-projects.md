@@ -44,6 +44,9 @@ The article documents a set of strategies instructors used successfully during e
 - [Some instructors found remote-era practices so successful—including open-ended project-based labs and simulations—that they planned to retain them after returning to in-person instruction](../claims/instructors-retain-remote-practices-post-pandemic.md) [+W]
 - [A larger percentage of remote courses with concept-focused learning goals used PhET simulations (47.5%) than courses focused on lab skills (20.5%)](../claims/phet-use-higher-concept-focused-courses.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Use OER-based simulations and video analysis to simulate in-person physics labs remotely](oer-simulation-video-analysis-virtual-labs-strategy.md)

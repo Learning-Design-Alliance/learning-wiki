@@ -43,6 +43,9 @@ This strategy modifies standard team-based learning for clinical reasoning instr
 - [A supplementary team-based learning class improved fourth- and fifth-year medical students' key-feature problem examination performance in neurology](../claims/supplementary-tbl-improves-key-feature-examination-neurology.md) [+M]
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](../claims/supplementary-tbl-no-mcq-knowledge-difference.md) [+M]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt a hybrid TBL-PBL approach that extends TBL duration and adds clinical reasoning prompts](hybrid-tbl-pbl-implementation-strategy.md)

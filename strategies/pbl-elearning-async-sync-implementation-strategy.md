@@ -47,6 +47,9 @@ The authors recommend PBL through e-learning for online settings "by focusing on
 - [PBL delivered through e-learning produced higher post-test creative thinking scores and a higher normalized gain than e-learning without PBL in grade 12 biology during COVID-19](../claims/pbl-elearning-higher-creative-thinking-posttest.md) [+W]
 - [Originality gains were higher under PBL through e-learning (n-gain 0,5, effective) than under e-learning without PBL (n-gain 0,27, less effective)](../claims/pbl-elearning-originality-gain-higher.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Begin web-based distance education with asynchronous delivery (prerecorded lectures, presentations, or SMS text messages) before attempting synchronous forms](asynchronous-first-distance-education-rollout.md)

@@ -58,6 +58,9 @@ Text Talk converts a passive listening activity into an active, dialogic one: ch
 5. **Teach 2–3 vocabulary words** with child-friendly definitions, examples in varied contexts, and interactive questions ("Have you ever felt *reluctant*? When?").
 6. **Revisit words across the week** in new contexts to build the multiple encounters vocabulary acquisition requires.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - Dialogic Reading — the closest sibling protocol; differs in picture use, prompt structure, and typical age range

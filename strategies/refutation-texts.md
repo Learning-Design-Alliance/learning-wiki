@@ -56,6 +56,9 @@ Refutation texts work by surfacing and directly challenging misconceptions rathe
 4. Immediately present the correct conception with a coherent causal explanation, not just a corrected fact.
 5. Follow with [Comparing Cases](../elements/comparing-cases.md) or application tasks that require learners to use the corrected model, so it competes with the old one in use.
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Conceptual Change](../strategies/conceptual-change.md) — the broader family; refutation text is its most studied text-based form

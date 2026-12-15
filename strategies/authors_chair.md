@@ -58,6 +58,9 @@ The Authors' Chair builds an authentic audience into the writing cycle, which ra
 4. The author notes feedback and returns to revision, closing the loop between audience response and [Revision](../elements/revision.md) of the text.
 5. Rotate authorship so all students eventually share; keep sessions short (2–3 authors per sitting) to protect engagement.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [5-minute writing conferences](5-minute_writing_conferences.md) — the one-to-one counterpart; conferences prepare writers to make use of Authors' Chair feedback

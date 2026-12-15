@@ -45,6 +45,9 @@ The article recommends that, given observed force levels exceeding safety thresh
 - [Excessive tissue handling forces can cause severe complications, with reported safety thresholds between 1.3 and 11.4 Newton depending on tissue type and task](../claims/force-thresholds-tissue-damage-1-3-to-11-4-newton.md) [+W]
 - [Novice surgeons using force feedback apply significantly less force to tissue during robotic-assisted suturing tasks](../claims/ffb-reduces-applied-force-robotic-suturing.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Provide real-time visual warnings when grip force exceeds a threshold during instrument practice](real-time-grip-force-warning-strategy.md)

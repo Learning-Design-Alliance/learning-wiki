@@ -57,6 +57,9 @@ Contextual introduction leverages the fact that word meanings are learned increm
 4. Have learners use the word in a new sentence or situation tied to the text's ideas ([Application of Knowledge](../elements/application-of-knowledge.md))
 5. Re-encounter the words in later lessons, discussions, and writing tasks across the following weeks
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — connecting new words to known concepts and experiences strengthens encoding

@@ -47,6 +47,9 @@ The authors recommend specific refinements to improve HBOPPPS efficiency while r
 - [Students' online activity score on the mobile app showed a weak but significantly positive correlation with their final examination score](../claims/online-score-weak-positive-correlation-final-exam.md) [+W]
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+M]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implementation recommendations for WeChat-based PBL: small teams, 1-week advance materials, active facilitation, and workload refinements](wechat-pbl-implementation-recommendations.md)

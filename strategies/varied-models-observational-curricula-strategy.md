@@ -42,6 +42,9 @@ The article's forward-looking recommendation is that training curricula should e
 - [Observation condition had no effect on either transfer task (knot tying and ball drop), with Bayes evidence of equivalence across groups](../claims/no-transfer-task-group-effects.md) [~M]
 - [No clear group differences in ring-carrying performance at one-week retention: novice and expert groups were Bayes-equivalent, and the mixed group did not differ from control](../claims/no-clear-retention-differences-one-week.md) [~M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Incorporate formal video-based education curricula and structured video-based education programs into surgical training](structured-video-based-surgical-education-programs.md)

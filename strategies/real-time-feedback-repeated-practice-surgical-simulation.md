@@ -44,6 +44,9 @@ The article's training sequence has instructors demonstrate procedures, then let
 - [Students trained with the DVRS scored significantly higher in the dental surgery course than students trained with traditional manikins](../claims/dvrs-higher-dental-surgery-scores-than-manikin.md) [+W]
 - [DVRS students rated the simulator as user-friendly, with clear automatic scoring and timely, effective feedback](../claims/dvrs-students-rate-usability-and-feedback-positively.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure simulation training in four sequential phases: video instruction, expert demonstration, supervised practice, and formative feedback](four-phase-ldsrs-simulation-training-protocol.md)

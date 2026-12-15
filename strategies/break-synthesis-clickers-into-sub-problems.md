@@ -41,6 +41,9 @@ The authors recommend that multiple-choice synthesis problems, which combine mat
 - [Students improved on most questions after peer interaction but did not improve on a synthesis question about electron probability, and reached ceiling on simple-application questions](../claims/qm-clicker-no-improvement-synthesis-question.md) [+W]
 - [A case-study student solved an estimation problem by breaking it into smaller sub-problems and combining the pieces](../claims/ava-breaks-estimation-into-sub-problems.md) [+W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Provide explicit guidance and sustained practice on decomposing multi-step problems and connecting sub-problems when using solved examples for analogical reasoning](explicit-guidance-decompose-connect-subproblems.md)

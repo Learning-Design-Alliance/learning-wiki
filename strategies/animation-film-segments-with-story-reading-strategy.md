@@ -49,6 +49,9 @@ The article's implemented recipe: teach story-book chapters twice weekly over th
 - [The authors selected the animation film using criteria of soundtrack, animated character, short duration, age-appropriate content, and depiction of planetary motion](../claims/animation-film-selection-criteria.md) [~W]
 - [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](../claims/animation-information-density-single-viewing.md) [-W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 - 
 

@@ -43,6 +43,9 @@ The article's design implications hold that "agent roles should be adaptive to l
 - [High prior knowledge students engaged more in co-regulation behaviors while low prior knowledge students relied more on question-raising and idea-confirming sequences](../claims/prior-knowledge-differentiates-co-regulation-co-construction.md) [+W]
 - [Students with low prior knowledge achieved the greatest learning gains in the multi-agent AI course, with a significant main effect of prior knowledge on gain](../claims/low-prior-knowledge-greatest-gains-multi-agent.md) [+W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Adaptive systems should deliver prior-knowledge-tailored discrepancy prompts and regular self-assessment calibration prompts](pk-tailored-discrepancy-prompts.md)

@@ -42,6 +42,9 @@ After observing that only one participant completed the image portfolio, the aut
 
 - [Passing the one-year hands-on test correlated with number of clip uploads (r = 0.85), attendance at hands-on teaching sessions (r = 0.7), and attendance at monthly conferences (r = 0.5)](../claims/iscan-clip-uploads-hands-on-attendance-correlate-success.md) [+M]
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 - 
 

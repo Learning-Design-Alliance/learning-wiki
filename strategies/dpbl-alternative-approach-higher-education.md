@@ -49,6 +49,9 @@ The article recommends DPBL as an alternative to pure direct instruction in high
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+W]
 - [Lecturers rated DPBL activities as appropriate and effective for improving creative thinking and teamwork skills](../claims/lecturers-rated-dpbl-appropriate-and-effective.md) [+W]
 
+## Related Patterns
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

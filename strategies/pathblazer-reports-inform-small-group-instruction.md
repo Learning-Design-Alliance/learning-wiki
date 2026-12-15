@@ -37,6 +37,9 @@ Pathblazer produces intervention reports that "track student progress toward sta
 - standards mastery in reading and mathematics
 - targeted small-group and one-on-one support
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Data Driven Instruction](data-driven-instruction.md)

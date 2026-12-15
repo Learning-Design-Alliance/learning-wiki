@@ -40,6 +40,9 @@ Drawing on the "hidden talents" literature, the article proposes that classroom 
 - [Contrary to the hidden-talents hypothesis, low-SES students scored 18% lower on mathematics items of real-world importance](../claims/real-world-math-items-lower-low-ses-scores.md) [-W]
 - [The expected performance advantage of ecologically relevant content for low-SES students, predicted by the hidden talents approach, was not found; the opposite pattern emerged](../claims/hidden-talents-prediction-contradicted-by-item-content-findings.md) [-W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Apply
+
 ## Related Strategies
 
 - Poverty Related Stress Framework

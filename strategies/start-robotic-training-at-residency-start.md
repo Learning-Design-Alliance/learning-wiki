@@ -44,6 +44,9 @@ The authors read their Generation Z precision finding as a training-sequencing r
 - [Age at first smartphone and video game use was not associated with simulator performance](../claims/early-device-exposure-no-link-simulator.md) [~W]
 - [Frequency of playing video games was not confirmed to be associated with Da Vinci Skills Simulator performance](../claims/gaming-frequency-no-association.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Integrate robotic surgery training into the education of young professionals](integrate-robotics-into-surgical-curriculum.md)

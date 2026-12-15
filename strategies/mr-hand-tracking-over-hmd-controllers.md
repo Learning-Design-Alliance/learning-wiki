@@ -43,6 +43,9 @@ The review recommends developing mixed reality environments using hand tracking 
 - [XR gesture-simulation interventions reduce anxiety in most included midwifery and nursing education studies](../claims/xr-gesture-simulation-reduces-nursing-anxiety.md) [+W]
 - [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](../claims/physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use immersive VR with virtual agents and eye-tracking to isolate and manipulate specific social factors (gaze, feedback, embodiment, multimodality) in L2 learning experiments](immersive-vr-social-l2-experiments.md)

@@ -36,6 +36,9 @@ Postsession debriefing uses a reflective model structured according to the PEARL
 ### Target Learning Goals
 - Analyzing team actions and identifying opportunities for improvement after rare emergency scenarios
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Blend the PEARLS debrief with CHAT-guided facilitation to extend debriefing from the individual to the team and system](blended-pearls-chat-debrief-strategy.md)

@@ -46,6 +46,9 @@ Based on video analysis showing the reflecting phase and the anxiety domain were
 - [Video analysis of the UGIB simulations found the education domain most frequently performed and the anxiety domain least frequently performed](../claims/video-analysis-education-most-anxiety-least.md) [+W]
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](../claims/debriefing-peer-observation-reflection.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Design recommendations for inclusive-pedagogy simulations: nuanced options, emotion-surfacing prompts, structured feedback](simulation-design-recommendations-inclusive-pedagogy.md)

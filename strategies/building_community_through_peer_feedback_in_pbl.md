@@ -58,6 +58,9 @@ Peer feedback improves achievement when it is structured and criterion-reference
 5. **Repeat across the project.** Multiple cycles turn critique into a classroom routine and let students witness each other's trajectories.
 6. **Close the loop publicly.** In final presentations, students credit peers whose feedback shaped the work, reinforcing reciprocity as a community norm.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Critique Protocols](critique-protocol.md) — the specific feedback structures (e.g., "kind, specific, helpful") that make peer feedback safe and useful

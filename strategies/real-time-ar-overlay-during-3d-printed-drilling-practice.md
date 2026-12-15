@@ -45,6 +45,9 @@ The article's implementable recipe: give novices the standard briefing (anatomic
 - [After one drilling session, AR‐trained novices scored 19.5 on the Welling Scale, above the novice group score of 13.9 reported by Frithioff et al.](../claims/ar-group-19-5-exceeds-frithioff-novice-13-9.md) [+W]
 - [The 3D‐printed temporal bone training model is inexpensive to produce (about 4 USD per model; printers from 300 USD)](../claims/3d-printed-temporal-bone-model-cost-4-usd.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate 3D-printed temporal bone models into surgical training programs to accelerate the learning curve](3d-printed-temporal-bone-training-programs.md)

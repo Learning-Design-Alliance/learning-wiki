@@ -42,6 +42,9 @@ The article recommends that intelligent game-based learning environments use ind
 ## Claims
 
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Coach and scaffold contingently
+
 ## Related Strategies
 
 - [Use dynamic user models to recognize non-optimal learning behaviors and redirect students toward more effective behaviors](dynamic-user-models-redirect-non-optimal-behaviors.md)

@@ -41,6 +41,9 @@ The active feedback intervention develops an in situ simulation training program
 - [In situ simulation training was associated with a statistically significant and persistent 37% improvement in perinatal morbidity, while didactic-only and control hospitals showed no significant change](../claims/in-situ-simulation-perinatal-morbidity-improvement.md) [+M]
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](../claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) [-M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

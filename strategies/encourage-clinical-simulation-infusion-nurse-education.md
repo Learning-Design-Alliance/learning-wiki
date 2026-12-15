@@ -43,6 +43,9 @@ The authors recommend that institutions adopt the validated scenarios and simula
 - [On the Simulation Design Scale, Scenario 1 scored 4.73 (SD=0.07) agreement and Scenario 2 scored 4.80 (SD=0.05), with importance scores of 4.81 and 4.86](../claims/sds-scores-both-scenarios-pilot.md) [+W]
 - [A constructed in-situ simulation scenario for pediatric emergency sedation obtained a Content Validity Index greater than 80% on all items in a 12-expert Delphi validation](../claims/pediatric-sedation-insitu-scenario-cvi-above-80.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate validated virtual simulation scenarios into nursing curricula and continuing education for Standard Precautions training](integrate-validated-virtual-scenarios-nursing-curricula-strategy.md)

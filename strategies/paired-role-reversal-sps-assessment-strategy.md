@@ -45,6 +45,9 @@ This strategy replaces paper-based assessment with role reversal combined with s
 - [The authors report role reversal cultivates flexible problem-solving compared with one-way traditional teaching](../claims/role-reversal-flexible-problem-solving-claim.md) [+W]
 - [New nurses trained with role reversal and SPS report higher training satisfaction than routinely trained nurses](../claims/role-reversal-sps-higher-training-satisfaction.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Role Play](role-play.md)

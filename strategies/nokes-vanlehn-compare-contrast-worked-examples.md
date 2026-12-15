@@ -42,6 +42,9 @@ After reading worked examples, students are asked to "compare and contrast the t
 - [Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics](../claims/self-explanation-analogy-conceptual-gains-classroom-physics.md) [+W]
 - [Problem-solving transfer showed a mixed pattern: the reading and explanation groups held an advantage over the analogy group on one transfer problem, while the explanation and analogy groups performed better on the other](../claims/mixed-problem-solving-transfer-worked-example-conditions.md) [~M]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Invite learners to jointly interpret analogous cases and articulate full correspondences](joint-interpretation-correspondence-strategy.md)

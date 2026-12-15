@@ -38,6 +38,9 @@ Frequent classroom quizzing implements retrieval practice within courses. "Click
 - Improved classroom exam performance
 - Long-lasting retention of course content
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Clicker Questions](clicker-questions.md)

@@ -44,6 +44,9 @@ The authors propose applying person-centered clustering as an ongoing educationa
 - [A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students](../claims/online-education-not-better-for-low-baseline-cluster.md) [+W]
 - [Female sex, baseline reading skills, and baseline medical terminology each predicted final exam scores, while writing, speaking, and listening skills did not](../claims/sex-reading-terminology-predict-final-exam-scores.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Cluster-specific engagement and personalization strategies for the six learner profiles](cluster-specific-engagement-strategies.md)

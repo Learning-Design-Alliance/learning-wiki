@@ -76,6 +76,9 @@ Cumulative review works because each retrieval strengthens memory and slows forg
 5. Provide immediate [Feedback](../elements/feedback.md) and re-teach items that a majority miss.
 6. Track item-level performance and weight future review toward material learners are still forgetting.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Spaced Practice](../principles/spaced-learning.md) — the scheduling principle cumulative review operationalizes

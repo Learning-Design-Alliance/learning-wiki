@@ -43,6 +43,9 @@ The WRT strategy structures pre-class online self-learning as "action video watc
 - [Chinese PE students gave overall positive evaluations of a blended online/offline PET course across online self-learning, offline group-learning, and overall learning outcomes](../claims/positive-student-evaluation-blended-pet-course.md) [+W]
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](../claims/high-online-self-learning-satisfaction-blended-pet.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Flipped Learning](flipped-learning.md)

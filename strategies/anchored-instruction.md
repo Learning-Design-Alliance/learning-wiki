@@ -58,6 +58,9 @@ Anchors give knowledge a context of use, supporting transfer and making abstract
 5. Have learners apply the instruction to solve the anchor's problem ([Application of Knowledge](../elements/application-of-knowledge.md))
 6. Debrief: compare solutions across groups and abstract the generalizable principles ([Class Discussion](../elements/class-discussion.md))
 
+## Related Patterns
+- [Anchored Instruction](../patterns/anchored-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — the closest relative; anchors are extended, media-rich cases with embedded data rather than completed narratives

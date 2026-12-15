@@ -47,6 +47,9 @@ The strategy is to take weekly low-stakes quizzes that already count for credit 
 - [Students who were more successful in General Chemistry I were more likely to participate in delayed re-quizzing](../claims/prior-chem-success-predicts-requizzing.md) [~W]
 - [Re-quizzing benefits differ by question type: significant for closed-response items regardless of preparation, and for free-response items mainly among lower prior performers](../claims/question-type-moderation-requizzing.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Cumulative retrieval (spaced review)
+
 ## Related Strategies
 
 - [Low Stakes Quizzing](low-stakes-quizzing.md)

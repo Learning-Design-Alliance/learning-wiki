@@ -41,6 +41,9 @@ The protocol operationalizes the Peyton 4-step approach for PPE doffing training
 
 - [The Peyton 4-step teaching approach has been shown to increase knowledge and skill retention compared to standard training in procedural-skills acquisition](../claims/peyton-4step-increases-knowledge-skill-retention.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Combine the gamified e-learning module with other training modalities such as live simulation for complex PPE procedures](combine-elearning-with-live-simulation-ppe.md)

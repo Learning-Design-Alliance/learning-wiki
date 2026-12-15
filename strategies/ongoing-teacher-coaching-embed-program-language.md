@@ -40,6 +40,9 @@ Because teacher-rated behavior improvements were not maintained at follow-up, th
 
 - [Teacher-rated disruptive behavior problem ratings decreased significantly post-intervention but rose significantly above baseline at follow-up](../claims/sesbi-problem-post-decrease-followup-increase.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out coaching cycles
+
 ## Related Strategies
 
 - [Provide coaching and performance feedback to teachers after initial training to sustain knowledge and skills](post-training-coaching-and-performance-feedback.md)

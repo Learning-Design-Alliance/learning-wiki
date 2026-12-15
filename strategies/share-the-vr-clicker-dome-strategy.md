@@ -42,6 +42,9 @@ The article recommends using a fullsphere movie (VR360) in a planetarium dome ra
 - [Most students' number of magnetism concepts they could explain more than doubled from pre-test to post-test after one viewing of the dome show, with further gains after a second viewing, in one group with no comparison group](../claims/dome-magnetism-show-doubles-concept-explanations.md) [+M]
 - [Science teachers' multiple-choice magnetism test scores rose from pre-test to post-test after one viewing of the dome show, in one single-group pre-post study](../claims/science-teachers-gain-magnetism-concepts-dome.md) [+M]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt, Immediate clarification
+
 ## Related Strategies
 
 - [Teach observer-position effects explicitly and show the allocentric perspective in the planetarium dome](teach-observer-position-and-allocentric-view-strategy.md)

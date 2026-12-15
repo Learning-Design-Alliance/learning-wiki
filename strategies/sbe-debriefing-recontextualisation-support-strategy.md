@@ -46,6 +46,9 @@ The article recommends that SBE build in, assess and use teaching strategies to 
 - [A mixed-methods evaluation found SBE is a distinct learning environment with little or no support for students navigating between environments](../claims/sims-week-little-navigation-support.md) [+W]
 - [Introducing SBE as a third learning site may increase the theory-practice split for student nurses](../claims/sbe-may-increase-theory-practice-split.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use debriefing to enable multiple viewpoints, shared cognitive resources, and challenge students' assumptions to foster critical thinking](debriefing-multiple-viewpoints-critical-thinking.md)

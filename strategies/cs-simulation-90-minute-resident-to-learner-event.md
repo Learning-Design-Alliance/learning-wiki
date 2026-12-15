@@ -50,6 +50,9 @@ A specific teaching recipe: learners receive an instrument-review PowerPoint and
 - [Only third-year medical students showed a statistically significant increase in comfort performing a cesarean section after the simulation](../claims/only-ms3-significant-comfort-gain-performing-cs.md) [+W]
 - [Live video streaming engaged a wider audience but poor lighting and audio limited its efficacy](../claims/video-streaming-engaged-audience-limited-by-audio-lighting.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

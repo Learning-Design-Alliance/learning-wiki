@@ -43,6 +43,9 @@ To address uneven workload, social conflict, and unintegrated "Frankenstein prod
 - [Group work that promotes collaboration toward shared learning goals increases student achievement, persistence, and attitudes toward science.](../claims/group-work-increases-achievement-persistence-attitudes.md) [+W]
 - [Task complexity moderates relative gains: groups outperform individuals on complex, ill-defined tasks, while individuals outperform groups on simple recall tasks.](../claims/task-complexity-moderates-group-versus-individual-gains.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Design group tasks that are complex and ill-structured, engage interest through relevant issues and authentic audiences, and align explicitly with shared learning goals.](complex-ill-structured-relevant-group-tasks.md)

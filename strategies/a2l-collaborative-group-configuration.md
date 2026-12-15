@@ -43,6 +43,9 @@ For collaborative work, the report recommends groups "as small as two students" 
 
 - [Collaborative tasks should be complex enough that joint effort is worthwhile, engaging the collective working memory effect](../claims/collective-working-memory-effect-task-complexity.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - A2L Question Cycle

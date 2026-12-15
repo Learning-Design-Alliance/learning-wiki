@@ -57,6 +57,9 @@ Structured prompts raise the specificity and actionability of peer feedback; ung
 4. Run the review; monitor early submissions and intervene on low-quality reviews ([Provide Feedback](../elements/provide-feedback.md)).
 5. Return reviews and require a revision memo stating which comments the writer acted on and why — closing the loop makes feedback consequential ([Formative Assessment](../elements/formative-assessment.md)).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [5-minute_writing_conferences](5-minute_writing_conferences.md) — instructor-led alternative when peer feedback quality is insufficient

@@ -37,6 +37,9 @@ The visit and follow-up model building were carried out "as a part of a multidis
 - connecting physics content to history, geography and social-environmental issues
 - seeing science as a human activity
 
+## Related Patterns
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): carries out Disciplinary lenses
+
 ## Related Strategies
 
 - [Field Trips](field_trips.md)

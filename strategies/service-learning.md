@@ -76,6 +76,9 @@ Service learning works because it situates learning in an authentic context with
 4. Build in recurring, prompted reflection that forces analysis through course concepts — not just description ([Articulation](../elements/articulation.md)).
 5. Close with a synthesis product and assessment that evaluates the learning, and debrief with the partner to sustain the relationship.
 
+## Related Patterns
+- [Service-Learning](../patterns/service-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Community-Based Learning](../principles/community-based-learning.md) — the broader principle; service learning is its most structured curricular form

@@ -48,6 +48,9 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [The positive effect of ECE holds in both randomised and nonrandomised study designs](../claims/ece-effect-both-rct-and-nrsi.md) [+M]
 - [Live simulations with real patients showed the greatest effects among simulation types (g = 2.27, medical education only)](../claims/simulation-type-moderates-effectiveness.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)

@@ -41,6 +41,9 @@ The comment recommends formative assessment as the practical alternative to judg
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](../claims/overt-behavior-unreliable-proxy-engagement.md) [+W]
 - [Identical overt behaviors can reflect different engagement modes: a video-watching example](../claims/identical-overt-behavior-different-modes.md) [+W]
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Interpolate metacognitive judgments or covert retrieval attempts during extended study sessions](interpolate-jols-covert-retrieval-during-study.md)

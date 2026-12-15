@@ -38,6 +38,9 @@ The author's recommendations after the groups' disappointing performance: introd
 ### Target Learning Goals
 - qualitative kinematics graphing and dynamics reasoning
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Design chatbots that begin with guided inquiry and progressively provide explicit guidance when students remain stuck](chatbots-guided-inquiry-then-explicit-guidance.md)

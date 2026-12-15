@@ -42,6 +42,9 @@ The authors recommend blended learning as the instructional method for teaching 
 ## Claims
 
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -72,6 +72,9 @@ Social awareness develops through the same mechanisms as other complex skills: o
 4. **Practice.** Provide role-play and collaborative tasks where students apply perspective-taking with peers ([Acting-Role-Play](../strategies/acting-role-play.md), [Collaborative Learning](../principles/collaborative-learning.md)).
 5. **Reflect and adjust.** Collect student reflections and observe interactions; use formative evidence to tailor support to individual students' profiles.
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Building Empathy](../principles/building-empathy.md) — the broader principle this strategy operationalizes through explicit diagnosis and aligned instruction

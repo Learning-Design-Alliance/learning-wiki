@@ -42,6 +42,9 @@ Because RCDP improved immediate but not one-year forceps skill performance, the 
 - [RCDP and traditional teaching show no significant difference in forceps skill scores one year after training](../claims/rcdp-no-one-year-retention-advantage.md) [+W]
 - [The RCDP group exhibits significantly greater skill decay over one year than the traditional teaching group](../claims/rcdp-greater-skill-decay-than-ttm.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Sustain doctoral methodological competence through continued practice, feedback, and authentic application rather than isolated short courses](sustained-practice-for-doctoral-methodological-skills.md)

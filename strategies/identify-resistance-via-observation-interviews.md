@@ -42,6 +42,9 @@ The article's method combines qualitative and quantitative data collection: "dat
 - [7th-grade students exhibited resistance behaviors including not participating, not being interested, not taking care of friends, seeking attention, not respecting the teacher, and providing suggestions to the teacher](../claims/seventh-grade-resistance-behavior-types.md) [+W]
 - [Positive changes in resistance behaviors were not permanent after the experimental process ended](../claims/resistance-changes-not-permanent.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Preliminary Data Collection](preliminary_data_collection.md)

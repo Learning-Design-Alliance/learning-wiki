@@ -37,6 +37,9 @@ At the end of the experience, D-UDA publishes the hyperlinks and descriptions of
 ### Target Learning Goals
 - Creativity, technological development, learning-unit design skills
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create
+
 ## Related Strategies
 
 - [Student Game Design](student_game_design.md)

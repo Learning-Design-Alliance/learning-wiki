@@ -59,6 +59,9 @@ Choice boards operationalize autonomy support: providing meaningful choices with
 5. [Assess performance](../elements/assess-performance.md) with the shared rubric, then [provide feedback](../elements/provide-feedback.md) at the task and process level [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 6. Debrief: ask learners whether their choice served their learning, building the metacognitive judgment that makes future choices better.
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — the broader planning–working–reflecting cycle that choice boards fit into

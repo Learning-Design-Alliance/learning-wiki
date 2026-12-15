@@ -42,6 +42,9 @@ The authors recommend that school- and community-based programs "prioritize targ
 - [Learning difficulties during the pandemic partially mediated the association between school readiness vulnerability and lower post-crisis academic achievement](../claims/learning-difficulties-mediate-vulnerability-achievement-link.md) [+W]
 - [Children with school readiness vulnerabilities experienced greater learning difficulties during the COVID-19 pandemic](../claims/school-readiness-vulnerability-predicts-pandemic-learning-difficulties.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Focus intervention and monitoring on abilities with the strongest coupling strengths, not only on outcomes below a desired threshold](monitor-strongest-coupling-abilities.md)

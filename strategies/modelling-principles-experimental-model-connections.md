@@ -47,6 +47,9 @@ The occultation sequence is based on modelling principles (Halloun & Hestenes, 1
 - [Enacting overtaking led learners to connect overtaking with planetary speed: Mars never overtakes and Mercury overtakes all inner planets](../claims/mars-never-overtakes-speed-connection.md) [+W]
 - [In prior Human Orrery sequences, 16-year-old students showed significant improvement in understanding and use of change of reference frames](../claims/orrery-frames-significant-improvement-16yo.md) [+W]
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Simulations + Structured Activity](simulations-structured-activity.md)

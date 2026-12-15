@@ -46,6 +46,9 @@ After the lockdowns ended, the department attempted to "reshape the curriculum t
 - [Theoretical examination performance varied less across cohorts than practical performance, with a mixed pattern of per-unit increases and decreases](../claims/theoretical-scores-varied-less-than-practical.md) [~W]
 - [Image-based quizzes with multiple choice questions and formative feedback for self-evaluation were the most frequently reported assessment methods in digital and blended histology and pathology education](../claims/quizzes-formative-feedback-dominant-assessment.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt blended teaching strategies that combine face-to-face and virtual-world modes.](blended-face-to-face-and-vw-teaching-strategy.md)

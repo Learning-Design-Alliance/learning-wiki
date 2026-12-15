@@ -55,6 +55,9 @@ AR's principal learning-science advantage is making invisible, three-dimensional
 3. Move to guided [Practice](../elements/practice.md) on virtual patients or manikins with system- or instructor-delivered feedback [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 4. Consolidate through [Application](../elements/application.md) — case-based tasks or supervised real procedures — so AR learning connects to clinical reasoning ([Situated Learning](../theories/situated-learning.md))
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Simulation-Based Medical Training](simulation-based-medical-training.md) — AR is one modality within the broader simulation family; VR and manikin simulation offer complementary fidelity trade-offs

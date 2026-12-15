@@ -42,6 +42,9 @@ The article recommends concrete supports for the linguistic demands of SBL: pre-
 - [Language barriers impose internal translation, delayed responses and hesitation to speak for CALD students in simulation-based learning](../claims/language-barriers-delayed-translation-sbl.md) [+W]
 - [Linguistic and cultural barriers are the most frequently mentioned challenges CALD students face in SBL](../claims/linguistic-cultural-barriers-sbl-cald-students.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Allocate simulation groups so CALD students receive peer support while interacting with domestic students](group-allocation-supporting-cald-peers-sbl.md)

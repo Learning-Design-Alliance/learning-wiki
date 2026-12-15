@@ -61,6 +61,9 @@ Coaching applies the same learning science that governs novice skill acquisition
 6. **Debrief and refine** — a structured conversation reviews evidence against the goal; the teacher, not the coach, names adjustments.
 7. **Repeat the cycle** — iterate until the practice is fluent, then fade support, mirroring [fading](../elements/fading.md) in scaffolded instruction.
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Lesson Study — a group-based variant of the same observe–refine cycle, trading individualization for collective analysis

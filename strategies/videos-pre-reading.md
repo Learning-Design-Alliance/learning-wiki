@@ -56,6 +56,9 @@ Video pre-reading works because it activates relevant prior knowledge before lea
 4. Have learners discuss the questions with a partner, verbalizing predictions and questions they hope the reading will answer ([Peer Discussion](../elements/peer-discussion.md))
 5. Briefly collect one prediction or question per pair to frame the reading task, then assign the reading ([Advance Organizers](../elements/advance-organizers.md))
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Post-viewing response
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the general principle this strategy enacts through video

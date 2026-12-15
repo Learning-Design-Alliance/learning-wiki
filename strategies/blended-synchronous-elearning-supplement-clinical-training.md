@@ -42,6 +42,9 @@ The authors recommend that "practice based training can be supplemented by synch
 
 - [Overall e-learning satisfaction among nursing students in synchronous virtual learning is relatively low](../claims/low-elearning-satisfaction-synchronous-nursing.md) [-W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)

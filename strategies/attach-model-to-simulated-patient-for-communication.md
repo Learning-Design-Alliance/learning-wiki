@@ -42,6 +42,9 @@ A specific implementable design choice: wrap the training model around the forea
 - [Performance scores on IV injection models correlate only weakly with performance on real patients](../claims/low-correlation-model-real-patient-assessment.md) [+W]
 - [First-year nursing students in class groups trained on a teacher-made IV injection model improved as much as those trained on a commercial model, with no significant difference in post-practice scores](../claims/teacher-made-model-equals-commercial-model-iv-training.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Embed technical skills practice in a full clinical encounter simulation with preoperative and postoperative tasks](full-clinical-encounter-simulation-strategy.md)

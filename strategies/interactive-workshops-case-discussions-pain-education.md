@@ -43,6 +43,9 @@ The intervention's educational component consists of workshops defined as "an in
 
 - [An interactive workshop produced higher post-test knowledge scores than an e-learning course of equivalent content among nurses](../claims/interactive-workshop-outperforms-elearning-nurse-knowledge.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Design continuing professional development as interactive blended programmes with multiple teaching strategies and self-set quality improvement targets](interactive-blended-multiple-strategies-cpd.md)

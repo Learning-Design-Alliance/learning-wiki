@@ -48,6 +48,9 @@ The review supports showing complex dynamic visualizations in segments with paus
 - [Temporal cueing of event boundaries, such as adding key frames to dynamic visualizations, improves posttest performance](../claims/temporal-cueing-event-boundaries-improves-learning.md) [+W]
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 - 
 

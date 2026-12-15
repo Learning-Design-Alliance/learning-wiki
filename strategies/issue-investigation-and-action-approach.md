@@ -38,6 +38,9 @@ Issue Investigation and Action is the second school-level approach the newslette
 - autonomous issue resolution
 - lifelong application of environmental action skills
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Extended Case Study approach: teacher-directed analysis of an environmental issue using primary and secondary sources](extended-case-study-ee-issue-analysis.md)

@@ -39,6 +39,9 @@ In the second half of the year, weekly journal club meetings have each student p
 ### Affordances
 - [Social Construction Multidisciplinary Conversion](../theories/social-constructionism-in-composition.md)
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Peer assessment of student research presentations to teach assessment criteria](peer-assessment-research-presentations.md)

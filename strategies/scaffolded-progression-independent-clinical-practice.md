@@ -44,6 +44,9 @@ Preceptors in this study described deliberately moving learners from observation
 - [Quantitative and qualitative findings converged on role modelling, structured teaching, scaffolded learning, feedback and communication, but diverged on personalised support](../claims/mixed-methods-convergence-divergence-preceptor-ctb.md) [+W]
 - [Interviews with 14 Pakistani preceptors identified six categories of clinical teaching practice, from commitment to teaching to supportive behaviour](../claims/preceptor-interview-six-teaching-categories.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Mastery Learning](mastery-learning.md)

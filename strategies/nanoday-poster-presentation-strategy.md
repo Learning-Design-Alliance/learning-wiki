@@ -39,6 +39,9 @@ As a planned future development, students display their final course project in 
 - answering technical questions one-to-one
 - sharing researched information with the public and greater community
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out present the product to an audience for evaluation
+
 ## Related Strategies
 
 - [Student presentations plus instructor-peer-reviewed term papers to build technical writing, reviewing skills, and academic-honesty awareness](student-presentation-peer-reviewed-term-paper-strategy.md)

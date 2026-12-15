@@ -59,6 +59,9 @@ Morphological instruction works because it converts vocabulary learning from rot
 5. Provide corrective feedback, especially on allomorphs and spelling changes at morpheme boundaries ([Provide Feedback](../elements/provide-feedback.md)).
 6. Revisit taught morphemes across weeks in new words and connected text ([Spaced Repetition](../elements/spaced-repetition.md) improves long-term retention).
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Greek and Latin Number Prefixes](greek-and-latin-number-prefixes.md) — a focused subset of morpheme instruction targeting quantity words

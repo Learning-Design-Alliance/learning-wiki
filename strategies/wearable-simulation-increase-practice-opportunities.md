@@ -44,6 +44,9 @@ The article recommends using simulation tools combined with operating videos and
 - [Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge](../claims/simulation-training-higher-injection-skill-scores.md) [+W]
 - [Subcutaneous fat hyperplasia incidence is lower with simulation-tool training (3.3%) than traditional training (15.0%)](../claims/simulation-training-lower-fat-hyperplasia.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Provide orthopaedic interns with personal low-cost module sets for year-long at-home practice as a complement to clinical training](at-home-module-access-strategy-interns.md)

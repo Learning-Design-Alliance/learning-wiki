@@ -43,6 +43,9 @@ Share short, accessible digital materials — videos under five minutes includin
 
 - [Simulated participants judged prepared students as performing better in simulations](../claims/sp-reflections-prepared-students-perform-better.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)

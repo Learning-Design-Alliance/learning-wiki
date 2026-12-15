@@ -61,6 +61,9 @@ Learning centers operationalize small-group, active participation at scale: inst
 5. **Run the teacher-led center** as targeted small-group instruction, adjusting scaffolding to each group's responses [Contingent scaffolding — support responsive to the learner's current understanding — improves learning outcomes.](../claims/contingent-scaffolding-improves-learning.md) [+M].
 6. **Collect and review accountability products** after each rotation to verify that independent centers produced learning, not just activity, and to plan the next cycle.
 
+## Related Patterns
+- [Station Rotation Cycle](../patterns/station-rotation-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - **Small-Group Instruction** — the teacher-led center is the delivery vehicle; centers exist largely to make it possible
 - **Differentiated Instruction** — centers are the structural mechanism for running differentiated tasks simultaneously

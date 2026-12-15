@@ -40,6 +40,9 @@ The article's discussion proposes that adaptive feedback systems adjust tone in 
 
 - [Challenging feedback is easier to read than other tones for easy questions but converges with them at hard difficulty](../claims/challenging-tone-readability-interaction.md) [~W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Attempt-feedback-retry
+
 ## Related Strategies
 - 
 

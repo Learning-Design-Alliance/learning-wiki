@@ -45,6 +45,9 @@ The article recommends integrating telenursing education into nursing curricula 
 - [Before training, self-efficacy in telenursing was predicted by awareness and knowledge; improvement in self-efficacy was predicted by change in perceived required skills and attitudes](../claims/self-efficacy-predictors-shift-after-training.md) [+W]
 - [In one uncontrolled pre-post study, nursing students' awareness, knowledge, skills, attitudes, and self-efficacy scores rose and perceived barriers fell from pre-test to post-test after simulation-based telenursing training, with moderate to high effect sizes](../claims/telenursing-simulation-training-improves-all-outcomes.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Integrate validated virtual simulation scenarios into nursing curricula and continuing education for Standard Precautions training](integrate-validated-virtual-scenarios-nursing-curricula-strategy.md)

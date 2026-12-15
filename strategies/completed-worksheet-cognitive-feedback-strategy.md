@@ -43,6 +43,9 @@ After each group presents its worksheet, the professor delivers a mini-lecture s
 - [An eight-week illness script worksheet approach in flipped learning significantly improved preclinical students' total diagnostic thinking inventory scores](../claims/illness-script-worksheet-flipped-learning-improved-total-dti.md) [+W]
 - [Flexibility in thinking scores rose significantly from pre-test to post-test, while structure in memory subscale scores did not change significantly, in one group with no comparison group](../claims/ft-improved-sm-did-not-illness-script-flipped.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Compare
+
 ## Related Strategies
 
 - [Plan multifaceted feedback combining corrective and cognitive feedback, expert worksheet models, and peer observation under rubrics](planned-corrective-cognitive-feedback-case-flipped.md)

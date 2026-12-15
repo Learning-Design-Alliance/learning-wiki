@@ -45,6 +45,9 @@ The article recommends entrusting surgical residents with breast-conserving surg
 - [Residents achieved significantly better calculated resection ratios than attending surgeons in ROLL procedures](../claims/residents-better-crr-roll.md) [+W]
 - [Stepwise CBME training significantly shortens operative time for supervised breast-conserving surgery compared to conventional training](../claims/stepwise-cbme-shortens-bcs-operative-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 - 
 

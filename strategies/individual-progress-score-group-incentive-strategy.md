@@ -43,6 +43,9 @@ The article notes that in terms of CL techniques to improve performance in accou
 - [Achievement effects do not differ significantly across cooperative learning techniques; unstructured and STAD show the highest point estimates](../claims/cooperative-learning-technique-moderator.md) [+W]
 - [In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](../claims/secondary-cooperative-learning-newmann-thompson.md) [+W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Student-Teams Achievement Divisions (STAD)](student-teams-achievement-divisions.md)

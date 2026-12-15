@@ -44,6 +44,9 @@ Performances at each test were filmed and anonymously viewed by a surgical educa
 - [Global rating scores correlate strongly positively with checklist scores (r = 0.78)](../claims/global-rating-checklist-correlation-cvc.md) [+W]
 - [Structured grading rubrics such as OSATS and GEARS are validated to reliably distinguish levels of surgical expertise and remain the standard approach to surgical skill assessment](../claims/structured-rubrics-standard-surgical-skill-assessment.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Use validated global rating scales with trained, expert raters and consensus sessions when generating ground truth for surgical AI skill assessment](trained-rater-consensus-sessions-ai-ground-truth.md)

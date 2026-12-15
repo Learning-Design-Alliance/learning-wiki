@@ -77,6 +77,9 @@ Retrieval of relevant prior knowledge at the start of instruction improves compr
 4. Where misconceptions emerge, confront them directly with evidence or [Cognitive Conflict](../elements/cognitive-conflict.md) rather than ignoring them.
 5. Proceed into new content while continuing to make explicit links back to the activated knowledge.
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 
 - [Retrieval Practice](retrieval-practice-activities.md) — activation is a retrieval event; spaced retrieval of prior units doubles as review

@@ -47,6 +47,9 @@ Within GIReSiMCo, reading is scheduled after students finish their investigation
 - [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](../claims/giresimco-significant-effect-cognitive-learning-outcomes.md) [+W]
 - [The GIReSiMCo learning model had a significant effect on students' science process skills, with the GIReSiMCo group scoring higher than guided inquiry, RMS, and conventional groups](../claims/giresimco-significant-effect-science-process-skills.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Implement inquiry lessons through the stages of problem orientation, formulation, exploration, investigation, and conclusion](inquiry-syntax-five-stages-strategy.md)

@@ -50,6 +50,9 @@ The article's implementation strategy organizes ABSL teaching as a weekly plan o
 - [Students reported difficulties with the ABSL implementation, most commonly problems in the discussion process and difficulties creating arguments in concept cartoon and migration story activities](../claims/absl-student-views-difficulties.md) [~W]
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](../claims/absl-student-views-positive-outcomes.md) [+W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use Toulmin-based argumentation activities (developing arguments, competing theories, predict-observe-explain, expression tables, concept maps) with small-group techniques to teach science units.](toulmin-argumentation-activity-strategy.md)

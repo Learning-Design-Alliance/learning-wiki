@@ -43,6 +43,9 @@ The authors recommend broad, nationwide introduction of ex vivo laparoscopic bas
 - [The GOALS domain depth perception improved significantly more after simulation training, while the other four domains did not differ significantly](../claims/depth-perception-domain-significant-gain.md) [+W]
 - [Naïve surgical residents show a wide baseline range of laparoscopic skill, and a single repeated cholecystectomy alone yields minimal improvement](../claims/wide-baseline-skill-range-minimal-control-gain.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate virtual reality training as an adjunct into surgical training curricula for junior trainees](integrate-vrt-adjunct-surgical-curricula.md)

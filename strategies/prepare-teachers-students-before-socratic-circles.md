@@ -39,6 +39,9 @@ Post-implementation debrief sessions in the RCS pilot yielded iteration learning
 - Facilitating healthy open dialogue on racial equity
 - Participating and leading structured discourse at individual comfort levels
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Build disciplinary grounding
+
 ## Related Strategies
 
 - [Prepare the Ground](prepare_the_ground.md)

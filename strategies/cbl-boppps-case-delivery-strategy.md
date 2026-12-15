@@ -47,6 +47,9 @@ This strategy implements CBL within the BOPPPS phases for clinical postgraduate 
 - [Adopting CBL combined with BOPPPS raises teachers' Personal Teaching Efficiency and Sense of Teaching Efficiency scores](../claims/cbl-boppps-raises-teacher-teaching-efficacy.md) [+W]
 - [Students rate CBL combined with BOPPPS as improving learning initiative, objective clarity, and clinical speculative thinking, with no significant difference in reported learning pressure](../claims/cbl-boppps-student-satisfaction-ratings.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-based ultrasound teaching sequence with pre-class case materials, in-class image progression analysis, and mind-map construction](cbl-mindmap-ultrasound-teaching-sequence.md)

@@ -40,6 +40,9 @@ Because teachers are often biased in assessing students' cognitive level and wro
 
 - [Group differentiation by students' learning strategies raises secondary school student performance by a small but significant margin](../claims/differentiation-learning-strategies-raises-performance.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Awareness of Implicit Biases](awareness_of_implicit_biases.md)

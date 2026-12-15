@@ -40,6 +40,9 @@ The article's implementable delivery model: in each classroom, the eight lowest-
 ## Claims
 
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Deliver Readable English as whole-class and small-group instruction within the regular ELA block](readable-english-ela-block-delivery.md)

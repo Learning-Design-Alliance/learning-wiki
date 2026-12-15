@@ -56,6 +56,9 @@ Kagan structures operationalize [Active Learning](../principles/active-learning.
 4. Add individual accountability: random-reporter selection, individual write-downs before sharing, or numbered heads.
 5. Debrief briefly on both content and collaboration quality ([Whole-class sharing](../elements/class-discussion.md) or Gallery Walk synthesis).
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - Think-Pair-Share — the minimal two-person analogue of Round Robin; a good entry point before full team structures

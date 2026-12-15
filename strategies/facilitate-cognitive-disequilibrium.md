@@ -37,6 +37,9 @@ This strategy directs program designers to build experiences that deliberately u
 - Identifying and questioning ethnocentric views
 - Evaluating the efficacy of other cultural perspectives
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out Challenge assumptions
+
 ## Related Strategies
 
 - [Explicitly Discuss Different Perspectives](explicitly_discuss_different_perspectives.md)

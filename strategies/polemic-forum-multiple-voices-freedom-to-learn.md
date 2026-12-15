@@ -36,6 +36,9 @@ The article recommends designing polemic web forums based on real-world problems
 ### Target Learning Goals
 - perspective-taking, ethical reasoning, and collaborative meaning-making
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Frame the dilemma
+
 ## Related Strategies
 
 - [Use discussion forums with three reflection prompts to structure students' dialogic reflection after viewing visualisations](three-prompt-reflection-forum-strategy.md)

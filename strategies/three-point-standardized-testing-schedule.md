@@ -41,6 +41,9 @@ The article advises every teacher to use standardized tests on a recurring sched
 
 - [Remote learning implemented during the spring 2020 closures achieved effects similar to no teaching at all during summer vacation](../claims/covid-remote-learning-comparable-to-summer-loss.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Summative Assessment to Measure Learning Over Time](summative_assessment_to_measure_learning_over_time.md)

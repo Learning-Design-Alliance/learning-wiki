@@ -46,6 +46,9 @@ The review recommends designing EERs to support competence, autonomy, and relate
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](../claims/competence-strongest-need-predictor-student-motivation.md) [+W]
 - [The comprehensive psychological need satisfaction configuration (competence core) has the highest coverage for high learning engagement, with GAI use unconstrained](../claims/comprehensive-need-satisfaction-configuration-principal.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design running programs to support autonomy, competence and relatedness needs](sdt-aligned-running-program-design.md)

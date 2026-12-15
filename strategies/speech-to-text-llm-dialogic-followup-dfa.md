@@ -40,6 +40,9 @@ The article proposes exploiting digital potentials to include two benefits of di
 
 - [Available DFA platforms for school mathematics focus nearly exclusively on procedural skills and shallow knowledge rather than deep conceptual learning goals](../claims/dfa-platforms-procedural-focus-shallow-knowledge.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Use log data from digital assessment to reconstruct solution processes and identify validity threats, disengagement, and technical obstacles](log-data-reconstruct-solution-processes-validity-threats.md)

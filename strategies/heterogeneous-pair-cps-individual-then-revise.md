@@ -46,6 +46,9 @@ The article recommends structuring collaborative problem-solving so that mixed-a
 - [CPS students proposed better problem-solving solutions and allocated more time to solutions, evidence-based reasoning, and simulation/data recording than IPS students](../claims/cps-more-time-and-better-ps-solutions.md) [+W]
 - [Collaborative problem-solving students significantly outperformed individual problem-solving students on the electromagnetism problem-solving posttest](../claims/cps-outperformed-ips-on-epst-posttest.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Stick-It Together (Collaborative Problem-Solving)](stick-it-together-collaborative-problem-solving.md)

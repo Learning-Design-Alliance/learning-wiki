@@ -50,6 +50,9 @@ The article recommends adopting RCDP in nursing education because it provides im
 - [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](../claims/feedback-timing-post-session-debrief-preference.md) [~W]
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](../claims/analytics-feedback-reflection-strengthen-learning-gains.md) [+M]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use timely facilitator-led debriefing, realistic scenario fidelity, and immediate feedback to enhance simulation learning](debriefing-fidelity-feedback-strategies.md)

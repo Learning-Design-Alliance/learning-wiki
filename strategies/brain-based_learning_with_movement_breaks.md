@@ -57,6 +57,9 @@ Movement breaks work primarily by counteracting the vigilance decrement — sust
 5. Reconvene with whole-class sharing or a quick [practice](../elements/practice.md) task that applies the segment's content.
 6. Distribute review of earlier segments across subsequent lessons rather than massing it at the end.
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Active Recess](active-recess.md) — a dedicated physical activity period serving the same attention-restoration function at larger scale

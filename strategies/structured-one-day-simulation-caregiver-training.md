@@ -51,6 +51,9 @@ The article describes a specific instructional sequence for caregiver emergency-
 - [The one-step checklist item for checking chest expansion showed no statistically significant change from pre-test to post-test in one group after training, with no comparison group](../claims/chest-expansion-check-not-significant.md) [-W]
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](../claims/rett-caregivers-low-baseline-pbls-proficiency.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structured pre-simulation briefing, hands-on practice, and model-based debriefing sequence](briefing-practice-debriefing-sequence-sbl.md)

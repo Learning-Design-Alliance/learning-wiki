@@ -45,6 +45,9 @@ Based on their findings, the authors recommend that educators establish an infor
 
 - [Female nursing students report lower psychological safety, particularly interpersonal risk, than male students after simulation-based assessments](../claims/female-students-lower-psychological-safety-interpersonal-risk.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief, Debrief
+
 ## Related Strategies
 
 - [Integrate anxiety management and psychological-safety practices into simulation planning](anxiety-management-in-simulation-planning.md)

@@ -46,6 +46,9 @@ The article describes simulator tooth preparation modules that "allow students t
 - [Digital group students achieved higher Class II cavity preparation exam scores than traditional group students after colored-tooth and digital-evaluation training](../claims/colored-teeth-digital-evaluation-higher-exam-scores.md) [+W]
 - [Digital group students reported significantly greater clinical confidence in mastering cavity preparation than traditional group students](../claims/digital-group-greater-clinical-confidence.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use structured VR simulator exercises progressing from simple shapes to complete tooth preparation](vr-structured-exercise-progression-dental.md)

@@ -44,6 +44,9 @@ Based on the trial's satisfaction and feedback findings, the authors recommend a
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](../claims/blended-learning-raises-communication-knowledge-rct.md) [+W]
 - [After blended learning, students more often respond to emotional patient vignettes with patient-centered techniques and less often with space-reducing responses](../claims/blended-vignette-patient-centered-responses.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design PPS training as blended learning with short, concise online modules and in-person workshops focused on role-play skills practice](blended-learning-pps-training-design.md)

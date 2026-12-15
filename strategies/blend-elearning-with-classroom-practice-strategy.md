@@ -45,6 +45,9 @@ This strategy combines e-learning tools — computers, internet lessons, lecture
 ## Claims
 
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)

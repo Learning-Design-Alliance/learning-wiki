@@ -42,6 +42,9 @@ Rather than adopting available software solutions, the students developed Python
 
 - [Students gave positive feedback on the MKID laboratory course, which became the primary student-led initiative in the new laboratory course](../claims/positive-student-feedback-mkid-course-student-led.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create
+
 ## Related Strategies
 
 - [Use generative AI as a no-code development tool so instructors can design laboratory software around their own pedagogical objectives](ai-nocode-lab-software-development.md)

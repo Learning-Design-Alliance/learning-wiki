@@ -60,6 +60,9 @@ CRS operationalize [Active Learning](../principles/active-learning.md) at scale:
 5. **Close the loop.** Have a student explain the correct reasoning, then add instructor elaboration targeting whatever the distribution revealed; adjust the remaining lesson plan accordingly ([assessment](../elements/assessment.md) feeding forward into instruction).
 6. **Keep stakes low.** Grade participation, not correctness, so the system functions as formative [assessment-for-learning](../principles/assessment-for-learning.md) rather than summative testing.
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — CRS adds anonymous aggregation and whole-class visibility to the pair-share structure

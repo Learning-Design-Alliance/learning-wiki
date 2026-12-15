@@ -45,6 +45,9 @@ The article describes configuring an off-the-shelf LLM (GPT-3.5) with a system p
 - [Self-reported mental demand did not differ significantly across conditions, with suggestive evidence of lower demand for the instructor-tuned LLM](../claims/no-significant-mental-demand-difference-suggestive-lower-tuned-llm.md) [+W]
 - [No significant differences in final SQL query quality across web search, ChatGPT, and instructor-tuned LLM conditions](../claims/no-significant-query-quality-difference-llm-conditions.md) [+W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 - 
 

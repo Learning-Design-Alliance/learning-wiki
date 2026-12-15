@@ -39,6 +39,9 @@ The article recommends administering tests like A-D early in the geometry course
 ### Affordances
 - Four Abilities Formal Geometry Proof
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 - 
 

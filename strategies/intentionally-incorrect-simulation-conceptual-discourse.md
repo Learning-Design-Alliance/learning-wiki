@@ -36,6 +36,9 @@ The article uses deliberately incorrect orbital representations as a discourse p
 ### Target Learning Goals
 - explaining why an orbit cannot be geostationary using force reasoning
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Comparative visualization of a permanent geostationary satellite to interpret non-geostationary orbits](comparative-geostationary-reference-satellite-strategy.md)

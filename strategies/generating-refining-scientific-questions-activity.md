@@ -49,6 +49,9 @@ On the first day of the course, students anonymously write questions about authe
 - [Students misinterpret what spectra indicate, including temperature, composition, and distance information](../claims/spectra-interpretation-misconceptions.md) [+W]
 - [Galaxy and spectra misconceptions persist after instruction, with similar patterns across two different classes](../claims/misconceptions-persist-after-instruction.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Making assumptions visible by reserving a dedicated notebook area during investigations](making-assumptions-visible-notebook-practice.md)

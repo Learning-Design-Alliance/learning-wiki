@@ -37,6 +37,9 @@ Module 5 applies cultural knowledge to everyday work situations. Participants an
 ### Target Learning Goals
 - Resolving workplace problems arising from cultural and language differences
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Responsible Decision-Making Practice](practice_responsible_decision-making.md)

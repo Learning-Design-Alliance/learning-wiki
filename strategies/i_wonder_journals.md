@@ -69,6 +69,9 @@ Student-generated questions are a strong predictor of engagement and a lever for
 5. **Pursue selected questions.** Turn chosen questions into structured inquiry using [case-based learning](../elements/case-based-learning.md), experiments, or research cycles, returning findings to the original questioner.
 6. **Reflect on the questions themselves.** Periodically have students reread old entries and note which wonders they can now answer and which have grown — making learning visible and sustaining the disposition.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Question Formulation Technique](question-formulation-technique-qft.md) — a structured protocol for generating, improving, and prioritizing questions; I Wonder Journals provide the ongoing capture that QFT episodes can refine

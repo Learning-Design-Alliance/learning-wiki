@@ -41,6 +41,9 @@ The fifth key principle indicates students should get the opportunity to communi
 ### Affordances
 - Integrated Stem Five Key Principles Framework
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 - 
 

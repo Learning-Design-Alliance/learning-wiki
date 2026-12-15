@@ -46,6 +46,9 @@ The article recommends that children whose behavioral problems prompt referral f
 - [Preschool First Step reduced teacher-reported ASD symptoms and problem behaviors in children at risk for ASD, with Hedges' g from -0.65 to -1.12](../claims/first-step-reduces-teacher-reported-asd-symptoms.md) [+W]
 - [In a responder analysis, 38% of intervention versus 7% of control children recovered or improved on parent-reported autism symptoms, a non-significant difference](../claims/first-step-responder-analysis-asd-risk.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Use nonresponse to generic tier-two preschool behavioral intervention as a trigger for formal ADHD diagnostic referral and more intensive tier-three intervention](nonresponse-triggers-adhd-diagnostic-referral-strategy.md)

@@ -59,6 +59,9 @@ Prediction functions as a form of pretesting: even when predictions are wrong, g
 5. Compare prediction to result and discuss discrepancies — the discussion of *why* the prediction was wrong is where much of the learning occurs.
 6. Follow with [Practice](../elements/practice.md) in which learners generate their own predictions independently, fading the prompts.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Predict
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — prediction is a specific mechanism for activation; it forces retrieval rather than merely prompting for it

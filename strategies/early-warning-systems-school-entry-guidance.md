@@ -38,6 +38,9 @@ The article recommends that decisions about flexible age of entry into compulsor
 ### Target Learning Goals
 - Informing parents and educators on whether to anticipate entry to the school system
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use routine data linkage across health and education services to identify and longitudinally support children at risk from prematurity and early school entry](routine-data-linkage-support-preterm-children.md)

@@ -36,6 +36,9 @@ For a distributed programme with student mobility across campuses, the article r
 ### Target Learning Goals
 - Maintaining coherent advanced coursework while enabling mobility and hands-on practical training
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blend asynchronous and synchronous sessions with technical support and virtual simulations when delivering flipped classrooms remotely](blend-async-sync-tech-support-virtual-simulations-remote-flipped.md)

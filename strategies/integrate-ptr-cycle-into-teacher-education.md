@@ -51,6 +51,9 @@ The article recommends using the Plan–Teach–Reflect Cycle of ePCK in teacher
 - [Including the Teach component in the Plan–Teach–Reflect Cycle strongly strengthens the effect on pre-service biology teachers' motivational orientations compared with oral presentations of lesson plans](../claims/teach-component-strengthens-motivational-effect.md) [+W]
 - [Including the Teach component (real school teaching) in the Plan–Teach–Reflect Cycle strengthens the effect on pre-service biology teachers' pPCK compared with replacing it by oral presentations of lesson plans](../claims/teach-component-strengthens-ppck-effect.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners
+
 ## Related Strategies
 - 
 

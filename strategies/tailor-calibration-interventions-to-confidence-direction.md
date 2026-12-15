@@ -41,6 +41,9 @@ The authors recommend that interventions to improve children's calibration be ma
 
 - [Grade 4 children can metacognitively monitor their working memory performance, tending to be over-confident as task difficulty increases](../claims/grade4-children-monitor-working-memory-overconfident.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [Calibration interventions for secondary school students should target subjective confidence as well as functional confidence](calibration-interventions-target-subjective-confidence-secondary.md)

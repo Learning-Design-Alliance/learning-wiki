@@ -41,6 +41,9 @@ The authors state that "This study also supports the idea of using content-based
 ## Claims
 
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

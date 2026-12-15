@@ -45,6 +45,9 @@ The authors recommend that, given the large and expanding population of children
 - [Academic performance in Setswana did not differ significantly by HIV exposure status](../claims/setswana-performance-no-difference-by-hiv-exposure.md) [~M]
 - [In unadjusted analysis, low maternal education, low caregiver income and male child sex are associated with lower overall academic performance, while depression/anxiety and poverty proxies are not](../claims/unadjusted-sociodemographic-predictors-academic-performance.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

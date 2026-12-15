@@ -44,6 +44,9 @@ The study's design and student requests support using online algorithm visualiza
 - [Online algorithm visualization treatment produced higher achievement-test scores than traditional instruction in an introduction to programming course](../claims/oav-higher-achievement-than-traditional.md) [+W]
 - [Treatment students perceived OAV as useful and effective, with algorithmic thinking the most frequent contribution theme (28%)](../claims/oav-perceived-contributions-seven-themes.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use
+
 ## Related Strategies
 - 
 
