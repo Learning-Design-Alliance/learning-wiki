@@ -43,6 +43,14 @@ A short, practice-situated course delivered over five sessions within one month,
 - [Below Baseline Hires Significant Gain Lts Modelling Course](../claims/below-baseline-hires-significant-gain-lts-modelling-course.md) [+M]
 - [High Engagement Feedback Modelling Onboarding Course](../claims/high-engagement-feedback-modelling-onboarding-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline assessment** (measure entry): [Assess performance](../elements/assess-performance.md). Starts interns with a complexity-matched pre-assessment scored against the rubric.
+2. **Conceptual input** (build understanding): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents LTS modelling concepts so learners can view software as a system model.
+3. **Hands-on practice** (apply to real code): [Application of Knowledge](../elements/application-of-knowledge.md). Works through the host company's real product modules to apply LTS modelling.
+4. **Structured articulation** (externalize understanding): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Articulates understanding of the system via a structured template scored on the rubric.
+5. **Post-assessment** (measure gain): no wiki element named. Re-assesses at the end of the five sessions to show gains for below-baseline hires.
+
 ## Related Designs
 - 
 

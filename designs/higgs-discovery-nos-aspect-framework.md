@@ -39,6 +39,12 @@ The article organizes the Higgs boson discovery story around five NoS aspects dr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the discovery story** (ground): [Assigned Readings](../elements/assigned-readings.md). Read the Higgs discovery narrative so the NoS aspects can be connected to concrete milestones.
+2. **Connect aspects to milestones** (connect): no wiki element named. Meet each NoS aspect's general principle tied to specific milestones of the discovery.
+3. **Reflect on prompts** (reflect): [Conceptual Questioning](../elements/conceptual-questioning.md). Answer classroom reflection prompts linking the story to the NoS aspects.
+
 ## Related Designs
 - 
 

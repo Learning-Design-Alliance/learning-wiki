@@ -43,6 +43,14 @@ The article's session design divides 1 hour into 50 minutes of instructional tim
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): structuring the session's 30-minute core as cycled scenario attempts that pause on incorrect actions for directive feedback, restart, and close with performance-graph feedback, after an objectives/algorithm prebrief and baseline run
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives & algorithm review** (prebrief): [Advance Organizers](../elements/advance-organizers.md). Presents the objectives, program strategy, and a punctual review of the CRA care algorithm before practice begins.
+2. **Baseline scenario** (baseline): [Simulation](../elements/simulation.md). Runs the team through an uninterrupted scenario to capture baseline performance data.
+3. **Cycled RCDP practice** (deliberate practice): no wiki element named. Cycles scenario attempts that pause on incorrect actions for directed feedback and restart.
+4. **Closing graph feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Shows each group a graph of compression quality before and after training.
+5. **Course evaluation** (evaluate): no wiki element named. Collects the participants' feedback and evaluation of the course.
+
 ## Related Designs
 - 
 

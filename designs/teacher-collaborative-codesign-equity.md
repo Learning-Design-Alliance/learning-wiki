@@ -39,6 +39,12 @@ The article argues for a "balanced co-design approach, in which teachers are emp
 ### Claims
 - [Ssibl Outperformed Bau Scientific Literacy Gains](../claims/ssibl-outperformed-bau-scientific-literacy-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Co-design group meetings** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Teachers work together in three co-design groups across hybrid face-to-face and online meetings.
+2. **Supported redesign work** (scaffold): [Provide guidance](../elements/provide-guidance.md). Researchers support the teachers as they build their redesigned learning environments.
+3. **Authoring learning environments** (create): no wiki element named. Teachers author SSIBL learning environments on the web-based platform, taking an active curriculum designer role.
+
 ## Related Designs
 - 
 

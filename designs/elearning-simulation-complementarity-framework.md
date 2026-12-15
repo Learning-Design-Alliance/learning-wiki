@@ -45,6 +45,13 @@ The editorial organizes simulation and e-learning as complementary modalities wi
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning each part of the medical curriculum to the modality that does what the other cannot—e-learning for modular, remote knowledge priming before and extension (debriefing, quizzes) after simulation, with simulation providing the controlled environment for repeated practice—under curricular planning that gives each mode distinct objectives
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **E-learning priming** (prepare): no wiki element named. Learners work through modular, remotely accessed e-learning content that primes knowledge before the simulation.
+2. **Simulation practice** (practice): [Simulation](../elements/simulation.md). Learners rehearse clinical skills in a controlled environment with opportunities for repeated practice.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Learners extend the simulation experience afterwards through structured debriefing.
+4. **Post-simulation quizzes** (extend): [Practice Testing](../elements/practice-testing.md). Learners complete quizzes that consolidate and extend the simulated learning.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,12 @@ The paper's organizing framework treats convolution and correlation as closely r
 - [The author observes that convolution and correlation are better appreciated with two-dimensional spatial signals than with one-dimensional time signals](../claims/2d-spatial-signals-clearer-for-convolution-teaching.md) [+W]
 - [Only 51% answered the inner product/Fourier transform question correctly, with responses inconsistent with their correct answers to the preceding question](../claims/dirac-question2-inconsistency-inner-product.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame the two operations** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the organizing framework in which correlation is convolution with the functionally inverted signal, both realized via the Fourier transform.
+2. **Grating simulation** (simulate): [Simulation](../elements/simulation.md). Demonstrates the convolution theorem of the Fourier transform with a grating simulation on 2D spatial signals.
+3. **Optical correlation demo** (demonstrate): [Demonstration](../elements/demonstration.md). Shows the correlation peak for a random screen, revealing correlation as the inverted-signal convolution in 2D.
+
 ## Related Designs
 
 - [Lecture demonstration combining simulation and hands-on optical experiments for teaching signal-processing mathematics](simulation-plus-optical-demonstration-pattern.md)

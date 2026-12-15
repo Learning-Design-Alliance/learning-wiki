@@ -44,6 +44,12 @@ The conceptual change method is a science-instruction framework the article adop
 ## Patterns Used
 - [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): the guided-reflection stage, where after simulation evidence contradicts their naïve conceptions, students are led through reflective dialogue that probes their errors with questions and counterexamples and fades support 'just enough' until they generate the accurate conception themselves
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Confront misconceptions** (provoke conflict): [Simulation](../elements/simulation.md). Present simulation exercises whose unavoidable evidence explicitly contradicts students' existing naïve conceptions.
+2. **Guided reflective dialogue** (guide reflection): [Structured Questioning](../elements/structured-questioning.md). Lead students through Socratic dialogue that probes their errors with questions and counterexamples.
+3. **Generate accurate conception** (rebuild understanding): no wiki element named. With support faded 'just enough', students generate an accurate new conceptualization of electricity themselves.
+
 ## Related Designs
 - 
 

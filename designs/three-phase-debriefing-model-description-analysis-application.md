@@ -41,6 +41,16 @@ The investigated debriefings were organized around "a specific model for debrief
 
 - [Debriefing description phase enacts conversational remembering that turns private recollections into a public, shared epistemic artifact](../claims/debriefing-conversational-remembering-public-artifact.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Description** (Surface feelings and facts): no wiki element named. Opens with a 'blow out' where each participant names one prominent feeling, then moves to factual description of the scenario.
+2. **Analysis** (Jointly examine conduct): [Debrief](../elements/debrief.md). Hosts the most extensive joint discussion and analysis of students' conduct, supported by video clips of key events.
+3. **Application** (Consolidate learning): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Has students summarize what they learned from the simulation and discussion.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Video Replay Analysis](../principles/video-replay-analysis.md)
+
 ## Related Designs
 
 - [DCog model of debriefing as a coordination device for conversational remembering and distributed metacognition](debriefing-coordination-device-dcog-model.md)

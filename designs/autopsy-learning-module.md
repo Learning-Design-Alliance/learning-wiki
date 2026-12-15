@@ -42,6 +42,14 @@ The Autopsy Learning Module is a standardized residency resource combining pre-r
 ### Claims
 - [Residents Lack Autopsy Requisition Skills](../claims/residents-lack-autopsy-requisition-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-rotation online training** (prepare): no wiki element named. Complete online training covering coroner cases, consent conversations, and breaking bad news before starting the ICU rotation.
+2. **Autopsy performance** (apply): no wiki element named. Perform autopsies during the ICU rotation, applying the consent and communication skills covered in training.
+3. **Self-reflection form** (reflect): [Individual Reflection](../elements/individual-reflection.md). Fill out an Autopsy Self-Reflection Form documenting learning points and what could have been done differently.
+4. **Portfolio submission** (submit): [Submission](../elements/submission.md). Place the completed form in the resident's portfolio.
+5. **Year-end evaluation** (assess): [Assess performance](../elements/assess-performance.md). Have the forms evaluated by the program director at year's end for practice-based learning and improvement competency.
+
 ## Related Designs
 - 
 

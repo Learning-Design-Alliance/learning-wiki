@@ -39,6 +39,14 @@ The model organizes evidence-based practice competency development across the fu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Evidence-based awareness** (Introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Establishes evidence-based awareness through a mandatory course introducing EBP concepts, literature retrieval, and critical thinking.
+2. **Competency building** (Build): [Competency-Based Learning](../elements/competency-based-learning.md). Builds competency through guideline-integrated courses and practice platforms.
+3. **Appraisal methods** (Deepen): [Inquiry and Research](../elements/inquiry-and-research.md). Advances learners into systematic review methods and critical appraisal of evidence.
+4. **Clinical application** (Apply): [Application](../elements/application.md). Concentrates on comprehensive application through an evidence-based nursing round practicum during clinical internships.
+5. **Outcome demonstration** (Demonstrate): no wiki element named. Demonstrates outcomes through the practicum and evidence-based graduation thesis options.
+
 ## Related Designs
 
 - [Ecological education model for evidence-based practice competency integrates educational ecology theory with the IEO framework](ecological-education-model-ebp-nursing.md)

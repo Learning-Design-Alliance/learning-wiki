@@ -42,6 +42,13 @@ A course-design pattern in which lecture material is chosen and organized along 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Timescale orientation** (orient): no wiki element named. Learners take up the logarithmic scale of experimentally accessible sub-second timescales as the frame that organizes all course material.
+2. **Interval-by-interval descent** (present): no wiki element named. Learners move down the axis through successive time intervals, each lecture interval adding new protagonists and analysis techniques.
+3. **Cross-domain connections** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Learners connect the physics areas to one another through the timescale-driven links the course emphasizes.
+4. **Coherent story line** (integrate): no wiki element named. Learners bind the intervals into one coherent educational story line rather than isolated numbers and curious facts.
+
 ## Related Designs
 - 
 

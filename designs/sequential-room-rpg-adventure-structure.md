@@ -44,6 +44,13 @@ The complete adventure O Efeito FotoNewtoniano is organized as "4 salas sequenci
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): running its photoelectric-effect RPG as a narrative-briefed sequence of content-puzzle rooms whose solutions gate advancement, ending in a Master-led debrief room
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial room** (orient): [Provide guidance](../elements/provide-guidance.md). An introductory narration opens the game and Room 1 walks the group through wave-particle duality as a tutorial.
+2. **Intensity challenge room** (apply): [Problem Scenario](../elements/problem-scenario.md). The group must solve the room's problem to advance, targeting that light intensity does not change the energy needed to stop the electron flow.
+3. **Frequency challenge room** (extend): [Problem Scenario](../elements/problem-scenario.md). Drawing on knowledge gained in the earlier rooms, the group solves the next gating puzzle to find that light frequency (color) does change the energy needed.
+4. **Debriefing room** (debrief): no wiki element named. In the final room that encerramento da partida takes place, the Master leads closing considerations over what the rooms taught.
+
 ## Related Designs
 - Vinganca De Newton Rpg Game
 

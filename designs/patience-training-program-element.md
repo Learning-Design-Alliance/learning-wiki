@@ -42,6 +42,13 @@ An activity-based, participatory training program developed from the literature 
 - [Patience Training Raises Patience Scores](../claims/patience-training-raises-patience-scores.md) [+M]
 - [Patience Training No Wellbeing Effect](../claims/patience-training-no-wellbeing-effect.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Participatory activities** (train): no wiki element named. Take part in the program's 110 participatory activities across five weeks to build patience.
+2. **Share impressions** (reflect): no wiki element named. Close each session by sharing impressions of the experience.
+3. **Plan application** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Form plans to apply the session's outcomes in daily life.
+4. **Homework application** (apply): [Application](../elements/application.md). Apply the outcomes between sessions through homework.
+
 ## Related Designs
 - 
 

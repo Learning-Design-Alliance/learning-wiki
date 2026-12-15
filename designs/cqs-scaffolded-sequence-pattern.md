@@ -43,6 +43,15 @@ A lesson-level instructional pattern in which research-validated multiple-choice
 - [Cqs Improves Measurement Uncertainty Posttest](../claims/cqs-improves-measurement-uncertainty-posttest.md) [+M]
 - [S2 Scaffolding Improved Q5E](../claims/s2-scaffolding-improved-q5e.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vote on clicker question** (respond): [ConcepTest](../elements/conceptest.md). Answers a research-validated multiple-choice question targeting a common difficulty and casts a vote.
+2. **Whole-class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Sees the vote results and joins the instructor-led class discussion that supplies immediate feedback and scaffolding.
+3. **Next scaffolded question** (progress): [Structured Questioning](../elements/structured-questioning.md). Moves on to the next question in the sequence, which builds on the one just discussed.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

@@ -48,6 +48,13 @@ A 1-h training session delivered directly after a general feedback-preparation s
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the session's core as role-plays introduced via a detailed roadmap (prebrief), enacted in groups of six (enact), and consolidated in an open class discussion summarized into a mind map (debrief)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-survey** (measure): no wiki element named. Students complete a survey on an interactive platform a week before the session.
+2. **Roadmap prebrief** (prepare): [Provide guidance](../elements/provide-guidance.md). The role-plays are introduced to the groups via a detailed roadmap.
+3. **Group role-plays** (practice): [Role-Playing](../elements/role-playing.md). Students take part in role-plays and discussions in groups of six.
+4. **Open class discussion** (debrief): [Class Discussion](../elements/class-discussion.md). The class discusses openly and the discussion is summarized in a mind map sent to students afterwards.
+
 ## Related Designs
 - 
 

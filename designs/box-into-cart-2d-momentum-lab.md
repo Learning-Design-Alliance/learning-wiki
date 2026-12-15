@@ -41,6 +41,12 @@ A laboratory activity in which a sliding mass (a 'box') slides down an incline a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Friction prerequisite** (prepare): no wiki element named. Establish the ramp/box coefficient of sliding friction in a previous lab before running the collision.
+2. **Collision measurement** (measure): [Experimentation](../elements/experimentation.md). Run the box down the incline into the cart, timing and measuring with stopwatch, ruler, and balance.
+3. **2D momentum analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Resolve the momentum vector into components to analyze the perfectly inelastic collision.
+
 ## Related Designs
 
 - [Three-method projectile launcher measurement activity comparing stopwatch, maximum-height, and high-speed-camera techniques](three-method-projectile-launcher-uncertainty-activity.md)

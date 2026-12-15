@@ -41,6 +41,12 @@ For didactically correct selection of foreign-language material, the article dis
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Text selection** (select): no wiki element named. Choose foreign-language texts on ecology by language feasibility and reasonability of the environmental content.
+2. **Reading problem texts** (read): [Assigned Readings](../elements/assigned-readings.md). Read pre-selected foreign-language texts, favoring those that define a problem without giving its solution.
+3. **Text work** (process): no wiki element named. Work through the articles with tasks such as paragraphing, formulating the main idea, and annotating.
+
 ## Related Designs
 
 - [Six pedagogical conditions for environmental education of senior pupils through a foreign language](six-pedagogical-conditions-environmental-education-fl.md)

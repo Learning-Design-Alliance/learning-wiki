@@ -42,6 +42,16 @@ The Devon Air Ambulance Trust programme is a bundle of educational and organisat
 ### Claims
 - [Ccp Eti Two Attempt Success Improved After Education Programme](../claims/ccp-eti-two-attempt-success-improved-after-education-programme.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite postgraduate study** (Prepare): no wiki element named. Complete formal postgraduate study in pre-hospital critical care, retrieval and transfer before independent practice.
+2. **Theatre placement intubations** (Supervised practice): [Guided Practice](../elements/guided-practice.md). Undertake supervised intubations during a designated three-week theatre placement, with at least 25 in a controlled setting.
+3. **Cadaveric skills training** (Controlled practice): [Simulation](../elements/simulation.md). Practise surgical airway skills on cadavers in a controlled setting.
+4. **30-second drill training** (Drill): [Drill & Practice](../elements/drill-practice.md). Learn a rapid drill to optimise the laryngoscopy view after a failed attempt.
+5. **Airway logbook review** (Track progress): [Assess performance](../elements/assess-performance.md). Record every intubation attempt in an ongoing logbook that is regularly reviewed.
+6. **Video case-review debriefs** (Reflect): [Debrief](../elements/debrief.md). Review recorded video laryngoscope attempts in formal team sessions.
+7. **Competency threshold** (Certify mastery): no wiki element named. Reach the threshold of 60 supervised intubations before being deemed competent.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ This pattern bundles the interactive learning activities the article implemented
 - [Interactive Learning Higher Caring Saudi Interns](../claims/interactive-learning-higher-caring-saudi-interns.md) [+M]
 - [Interactive Learning Higher Professional Factors](../claims/interactive-learning-higher-professional-factors.md) [+M]
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): Sequences the internship so Saudi intern nurses first build core knowledge through e-learning and flipped-classroom pre-work, then work through cases in group learning activities, then rehearse skills in simulation, and finally apply them under supervision with preceptors during the 12-month clinical placement
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flipped pre-work** (Build knowledge): [Flipped Classroom](../elements/flipped-classroom.md). Builds core knowledge through e-learning and flipped-classroom pre-work before the interactive activities.
+2. **Group case activities** (Apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Works through cases in group learning activities.
+3. **Simulation rehearsal** (Rehearse skills): [Simulation](../elements/simulation.md). Rehearses clinical skills in simulation before entering the placement.
+4. **Preceptorship** (Supervised practice): no wiki element named. Applies the skills under supervision with preceptors during the 12-month clinical placement.
+
 ## Related Designs
 - 
 

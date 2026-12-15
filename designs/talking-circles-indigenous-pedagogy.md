@@ -39,6 +39,12 @@ The article grounds its format in the tradition of talking circles, "a foundatio
 ### Claims
 - [Learning Together Session Format](learning-together-session-format.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relational listening** (foundation): no wiki element named. Learners listen relationally to one another, centring the speaker as the ground the circle is built on.
+2. **Reflective witnessing** (witnessing): no wiki element named. Participants witness one another's contributions reflectively before any structured sharing begins.
+3. **Structured sharing** (sharing): [Structured Discussion](../elements/structured-discussion.md). Community members share in structured turns about local histories and diverse worldviews, co-creating understanding.
+
 ## Related Designs
 - 
 

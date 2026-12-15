@@ -44,6 +44,12 @@ The article's intervention operationalizes a lesson model in which "Each instruc
 - [Text Processing Intervention Proximal Main Idea Gain](../claims/text-processing-intervention-proximal-main-idea-gain.md) [+M]
 - [No Transfer To Standardized Reading Comprehension](../claims/no-transfer-to-standardized-reading-comprehension.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify key words and main ideas** (identify): no wiki element named. Identify key words and main ideas through text-based discourse, with interventionists modeling via think-alouds.
+2. **Synthesize within a single text** (synthesize): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Synthesize information within a single text for summarization and making inferences.
+3. **Integrate across multiple texts** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Integrate information across multiple texts.
+
 ## Related Designs
 - 
 

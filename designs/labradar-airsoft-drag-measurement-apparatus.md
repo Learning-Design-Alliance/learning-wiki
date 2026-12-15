@@ -42,6 +42,13 @@ An affordable (~$600 US) Doppler radar device (LabRadar) paired with a spring-pr
 - Labradar 200Mg Sphere Cd 0 396 [+M]
 - Labradar 112Mg Sphere Cd 0 369 [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Launch the sphere** (generate data): [Experimentation](../elements/experimentation.md). Fire a plastic sphere downrange with the spring-propelled Airsoft launcher so it flies freely through the radar beam.
+2. **Capture velocities** (record measurements): no wiki element named. Let the LabRadar trigger on Doppler detection and record the sphere's velocity at fixed distance intervals downrange.
+3. **Download raw files** (export data): no wiki element named. Retrieve the per-shot velocity-vs-distance-and-time file from the radar over USB.
+4. **Compute drag coefficient** (analyze results): [Data Analysis](../elements/data-analysis.md). Use a spreadsheet to compute Cd for each shot from the near and far velocities.
+
 ## Related Designs
 - 
 

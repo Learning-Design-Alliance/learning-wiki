@@ -40,6 +40,13 @@ A two-representation Gauss’s law task: students write an expression for the el
 ### Claims
 - [Plots Inconsistent With Mathematical Expressions](../claims/plots-inconsistent-with-mathematical-expressions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior study and exam** (Prepare): [Summative Assessment](../elements/summative-assessment.md). Complete the study of electrostatics and be tested on it before encountering the task.
+2. **Write field expressions** (Produce): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Write an expression for the electric field in four regions of the sphere-and-shell configuration.
+3. **Plot E(r)** (Represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Plot E(r) for the configuration with charged conductor and shell.
+4. **Think-aloud interview** (Probe): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Talk through the task in interviews so researchers can probe consistency between representations.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The article recommends that "a collaborative comprehensive group project consist
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare and communicate in advance** (front-load): [Assigned Readings](../elements/assigned-readings.md). Carefully prepare project information, reading assignments and tutorials ahead of time and communicate them to students.
+2. **Work in project teams** (organize): [Group Work](../elements/group-work.md). Place undergraduate students into teams that carry the project together.
+3. **Complete collaborative sessions** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Work through seven sessions across the semester, each with predetermined objectives.
+4. **Perform delineated session tasks** (execute): [Learning Tasks](../elements/learning-tasks.md). Carry out the detailed tasks assigned to each session under the blueprint.
+5. **Consider others' ideas** (negotiate): no wiki element named. Build critical thinking by taking teammates' ideas into account while developing the marketing plan.
+
 ## Related Designs
 - 
 

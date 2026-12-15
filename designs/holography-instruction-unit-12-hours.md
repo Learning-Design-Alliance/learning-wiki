@@ -42,6 +42,12 @@ A 12-hour instruction unit on holography for upper-level physics classes, develo
 ### Claims
 - [Holography Unit Significant Knowledge Increase](../claims/holography-unit-significant-knowledge-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Holographic experiments** (hands-on experimentation): [Experimentation](../elements/experimentation.md). Learners carry out real holographic experiments.
+2. **Computer-supported work sessions** (supported practice): no wiki element named. Learners work on holography tasks with computer support.
+3. **Simulation program** (simulated exploration): [Simulation](../elements/simulation.md). Learners use a holography simulation program.
+
 ## Related Designs
 - 
 

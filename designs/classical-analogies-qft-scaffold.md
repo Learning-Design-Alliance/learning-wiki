@@ -43,6 +43,15 @@ The paper's organizing framework treats two classical systems (a body in a fluid
 - Sliding Block Mstar Not True Effective Mass [+M]
 - Perturbative Accuracy Depends On Coupling [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Read chapter 2 (especially sec. 2.3) of Griffiths to substantiate the QFT discussion.
+2. **Classical analogies** (map): [Analogies](../elements/analogies.md). Treat a body in a fluid and a sliding block with friction as analogs of self energy, coupling constants, and Feynman-diagram expansions.
+3. **Advanced evaluations** (extend): no wiki element named. Perform evaluations from Refs. [9, 10].
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

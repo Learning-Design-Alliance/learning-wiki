@@ -41,6 +41,21 @@ The PS-ASD model increased the structure and intensity of Project SEARCH learnin
 ### Claims
 - [Psasd Competitive Employment Rct](../claims/psasd-competitive-employment-rct.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Match tasks to strengths** (match): no wiki element named. Uses customized employment to match internship tasks to each intern's strengths.
+2. **Scored task analysis** (break down): no wiki element named. Teaches multistep job tasks using scored task analyses.
+3. **Structured repeated trials** (drill): [Drill & Practice](../elements/drill-practice.md). Gives learners structured repeated trials to master discrete tasks.
+4. **Behavioral rehearsal** (rehearse): [Role-Playing](../elements/role-playing.md). Rehearses specific workplace social skills through behavioral rehearsal.
+5. **Prompted transitioning** (prompt): no wiki element named. Supports transitions between activities with visual and self-directed prompting procedures.
+6. **Self-management** (self-manage): no wiki element named. Handles behavioral challenges through self-management procedures.
+7. **Reinforcement** (reinforce): no wiki element named. Reinforces appropriate behavior in classroom and internship settings.
+8. **Data review and FBA** (adjust): [Formative Assessment](../elements/formative-assessment.md). Reviews data regularly and conducts functional behavior assessment to adjust instructional and behavioral plans.
+
+## Principles Applied
+- [Functional Behavior Assessment](../principles/functional-behavior-assessment.md)
+- [Strengths-based Approach](../principles/strengths-based-approach.md)
+
 ## Related Designs
 - Psasd Intervention Model
 

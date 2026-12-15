@@ -43,6 +43,12 @@ The AMSC instructors, trained through the PDP and using the Institute for Inquir
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structures each inquiry activity as a staged cycle from puzzling phenomena that stimulate question raising (Starters), through learner-designed small-team investigations, to communicating findings and drawing conclusions with instructor synthesis (Meaning making)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Starters** (spark questions): [Question Formulation](../elements/question-formulation.md). Learners notice puzzling phenomena at three or four stations, which stimulates them to raise questions.
+2. **Investigations** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Small teams of 2-3 learners design their own way to understand the phenomena.
+3. **Meaning making** (consolidate): no wiki element named. Learners explain findings to the whole group while the instructor synthesizes, covers gaps, and summarizes.
+
 ## Related Designs
 
 - [Adaptive Optics Workbench activity: three engineering-challenge stations on a working AO system](ao-workbench-three-station-activity.md)

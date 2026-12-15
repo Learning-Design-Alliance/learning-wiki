@@ -39,6 +39,12 @@ The GoodOD guideline is a concise report on good ontology development combining 
 ### Claims
 - [No Significant Gold Standard Similarity Effect Ontology Training](../claims/no-significant-gold-standard-similarity-effect-ontology-training.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory talk** (present foundations): [Direct instruction](../elements/direct-instruction.md). Opens each instructional unit with a short classroom lecture introducing the ontology content.
+2. **Hands-on exercise** (apply skills): [Practice](../elements/practice.md). Works through brief ontology-development exercises alone or in a small group within the 105-minute unit.
+3. **Progress through modules** (build competence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves through the 22 units in an order set by module dependencies and rising complexity.
+
 ## Related Designs
 - 
 

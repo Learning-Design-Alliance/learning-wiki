@@ -43,6 +43,16 @@ A flipped-classroom pre-course module created by an educational subject matter e
 ### Claims
 - [Peer Feedback Module Improved Knowledge Confidence](../claims/peer-feedback-module-improved-knowledge-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course module review** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Work through the flipped module's recorded videos and recommended readings on peer feedback theory, TTCA-24 use, and psychological safety.
+2. **Arrival compliance check** (verify): no wiki element named. Have completion of the pre-course materials checked on arrival, with space provided to review if incomplete.
+3. **Trauma simulation event** (apply): no wiki element named. Participate in the trauma simulation event that the pre-course module prepares them for.
+4. **Debrief** (reflect): no wiki element named. Join debrief groups to deliver honest, sincere, relevant, actionable interprofessional peer feedback structured by the TTCA-24.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

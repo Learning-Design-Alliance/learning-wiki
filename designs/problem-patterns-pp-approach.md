@@ -42,6 +42,13 @@ The Problem Patterns approach is a schema-based instructional model in which stu
 - [Pp Approach Grade2 Posttest Significant](../claims/pp-approach-grade2-posttest-significant.md) [+M]
 - [Pp Approach Grade3 Posttest Significant](../claims/pp-approach-grade3-posttest-significant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify main information** (parse): no wiki element named. Break the word problem into data, units, and the desired solution, removing irrelevant information.
+2. **Relate data and unknowns** (relate): no wiki element named. Connect the known data to the unknowns the solution depends on.
+3. **Form the main path** (represent): [Representational Drawing](../elements/representational-drawing.md). Attach an operation and draw the main path as data circles, operator circles, and colored connecting lines.
+4. **Build the solution model** (model): [Concrete Modeling](../elements/concrete-modeling.md). Make the solution model with manipulatives, leaving irrelevant information as unconnected circles.
+
 ## Related Designs
 - 
 

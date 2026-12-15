@@ -44,6 +44,13 @@ The article's program arranges each teaching section across four components: cla
 - [Alternating simulation scenarios with bedside teaching lets students practice less harmful examinations on real patients and invasive or rejected items on simulators, ensuring patient safety](../claims/alternating-simulation-bedside-patient-safety.md) [+W]
 - [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom lectures** (teach theory): no wiki element named. Teaches diagnostics and internal medicine theory in classroom lectures.
+2. **Simulator training** (rehearse safely): [Simulation](../elements/simulation.md). Drills skills repeatedly on simulators before any patient contact.
+3. **Bedside practice** (verify skills): [Practice](../elements/practice.md). Practices on real patients to strengthen and verify clinical ideas.
+4. **Case-based integration** (integrate knowledge): [Case-Based Learning](../elements/case-based-learning.md). Integrates clinical information, basic medical science, and clinical skills around ward cases and scenarios.
+
 ## Related Designs
 - 
 

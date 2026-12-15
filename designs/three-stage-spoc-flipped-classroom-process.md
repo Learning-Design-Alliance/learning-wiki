@@ -40,6 +40,19 @@ The article's blended model organizes each course week into a before-during-afte
 ### Claims
 - [Spoc Flipped Higher Exam Scores Nuclear Medicine Residents](../claims/spoc-flipped-higher-exam-scores-nuclear-medicine-residents.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Residents independently view short videos before class.
+2. **Pre-class quiz** (check readiness): [Practice Testing](../elements/practice-testing.md). Residents complete a 20-question quiz before class.
+3. **Group presentation** (present): [Peer Teaching](../elements/peer-teaching.md). Each group presents an assigned question in class.
+4. **Facilitated group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The instructor facilitates group discussion of the presented question.
+5. **Reporting with evaluation** (evaluate): [Provide Feedback](../elements/provide-feedback.md). Groups report back and receive targeted teacher evaluation and mutual assessment.
+6. **After-class advanced tasks** (extend): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Learners complete one or two advanced tasks after class to reinforce learning.
+7. **Platform homework correction** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Homework is corrected and explained on the network platform.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

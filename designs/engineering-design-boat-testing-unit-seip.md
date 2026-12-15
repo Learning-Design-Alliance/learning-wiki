@@ -43,6 +43,14 @@ An instructional unit developed by the teacher Krysta and the first author, part
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the unit's core sequence runs the iterative design cycle—launching an authentic challenge (help a toy mouse cross a river), building boat/bridge prototypes, testing them in a water vat, identifying improvements, and retesting across sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Launch the challenge** (sets up the problem): [Problem Scenario](../elements/problem-scenario.md). Students read a fictional story and agree to help a mouse cross a deep river.
+2. **Build prototypes** (creates solutions): [Solution Development](../elements/solution-development.md). Groups draw and build boat or bridge prototypes for the mouse's crossing.
+3. **Predict outcomes** (commits to expectations): [Prediction](../elements/prediction.md). The whole class predicts what will happen before prototypes are tested.
+4. **Test in the vat** (tests designs): [Experimentation](../elements/experimentation.md). Students test their prototypes in a water-filled vat with a toy mouse.
+5. **Improve and retest** (iterates designs): [Model Revision](../elements/model-revision.md). Students identify improvements to their designs and retest them across sessions.
+
 ## Related Designs
 - 
 

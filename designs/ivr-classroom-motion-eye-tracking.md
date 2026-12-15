@@ -39,6 +39,10 @@ A standardized IVR classroom environment with 30 virtual student agents arranged
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersive teaching simulation** (simulate teaching): [Simulation](../elements/simulation.md). Preservice teachers teach a standardized IVR classroom of 30 virtual student agents while their movement and eye movements are tracked.
+
 ## Related Designs
 
 - [Three-group controlled study design with concurrent gameplay data streams and eye tracking](three-group-potential-penguin-study-design.md)

@@ -39,6 +39,12 @@ This pattern maps each Treffinger stage to specific RME principles and a targete
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic tools** (pose problems): [Problem Presentation](../elements/problem-presentation.md). Poses realistic problems matching students' experiences to grow fluency.
+2. **Practice with process** (group practice): no wiki element named. Has students discuss in groups of 4-5 to develop originality.
+3. **Working with problems** (flexible application): no wiki element named. Guides students working with problems to build flexibility.
+
 ## Related Designs
 - 
 

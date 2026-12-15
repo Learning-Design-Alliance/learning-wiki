@@ -43,6 +43,14 @@ GeCAA was a fully online international astronomy and astrophysics competition he
 - [Gecaa 2020 Survey Positive Impact Views](../claims/gecaa-2020-survey-positive-impact-views.md) [+M]
 - [Gecaa Model Adopted Ioaa Online Rules](../claims/gecaa-model-adopted-ioaa-online-rules.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory round** (Assess): [Assess performance](../elements/assess-performance.md). Competes individually on astronomy and astrophysics theory questions.
+2. **Data analysis round** (Assess): [Data Analysis](../elements/data-analysis.md). Works an individual round of practical data analysis.
+3. **Night-sky observation round** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrates practical night-sky observation skill in an individual round.
+4. **International team competition** (Collaborate): no wiki element named. Solves problems collaboratively with an international team over two weeks.
+5. **Online lectures** (Instruct): no wiki element named. Attends the online lectures offered alongside the competition.
+
 ## Related Designs
 - 
 

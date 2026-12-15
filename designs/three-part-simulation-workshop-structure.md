@@ -40,6 +40,12 @@ A session-level structure for simulation-based training of an invasive procedura
 ### Claims
 - [Ultrasound Cvc Workshop Confidence Competency Gains](../claims/ultrasound-cvc-workshop-confidence-competency-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Arms participants with conceptual knowledge before they practice the procedure.
+2. **Expert orientation** (demonstrate): [Demonstration](../elements/demonstration.md). An experienced ultrasound fellow orients participants on performing ultrasound-guided CVC insertion based on the model.
+3. **Hands-on practice** (practice): [Practice](../elements/practice.md). Participants practice the procedure in small groups with individual instruction so everyone gets equal practice opportunities.
+
 ## Related Designs
 - Pork Latex Cvc Simulation Model
 

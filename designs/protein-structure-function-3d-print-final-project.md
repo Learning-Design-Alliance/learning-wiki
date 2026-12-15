@@ -40,6 +40,12 @@ The course incorporates a final project in which "students, in groups, research 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group protein research** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Groups research a protein with the goal of explaining its structure-function relationship.
+2. **3D-printed model** (materialize): [Concrete Modeling](../elements/concrete-modeling.md). Groups 3D print a physical model of their protein.
+3. **Visualization comparison** (compare): no wiki element named. Groups compare the physical model's usefulness as a visualization against computational rendering in PyMol.
+
 ## Related Designs
 - 
 

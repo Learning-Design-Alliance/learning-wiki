@@ -40,6 +40,16 @@ The blended lesson was developed using Articulate 360, an e-learning authoring s
 ### Claims
 - [Si Ux Predict Engagement Regression](../claims/si-ux-predict-engagement-regression.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient with the roadmap** (orient): no wiki element named. Learners get their bearings in the standardized interface via a course roadmap before the lesson content begins.
+2. **Watch a video segment** (instruct): no wiki element named. Learners take in the proportional reasoning lesson as one of ten short video parts, able to pause but never replay or restart.
+3. **Work embedded practice problems** (practice): [Worked Examples](../elements/worked-examples.md). Learners solve the practice problems embedded in the video parts by studying worked examples.
+4. **Answer reflection questions** (reflect): no wiki element named. Learners respond in their own words to the free-response reflection questions built into the lesson.
+
+## Principles Applied
+- [Segmenting Principle](../principles/segmenting.md)
+
 ## Related Designs
 - [Lxd Framework Five Fundamentals](lxd-framework-five-fundamentals.md)
 

@@ -42,6 +42,22 @@ The article states five principles (P1-P5) describing the framework: coordinate 
 ### Claims
 - 
 
+## Patterns Used
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): Sequencing learner activity from running a worked example to controlled modification to independent decisions/creation, as stated in the design's progression principle
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared artifact orientation** (Coordinate): no wiki element named. Work across disciplines around one shared robot artifact.
+2. **Simulated exploration** (Simulate): [Simulation](../elements/simulation.md). Act in simulation before moving to physical hardware.
+3. **Gated hardware milestones** (Demonstrate): no wiki element named. Pass observable checkpoints as robot skills progress.
+4. **Worked example** (Model): [Worked Examples](../elements/worked-examples.md). Study a complete worked example of robot behavior.
+5. **Controlled modification** (Guide): no wiki element named. Modify the example within instructor-set customization limits.
+6. **Paired roles with individual evidence** (Collaborate): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Rotate operating and checking roles while recording individual reasoning.
+7. **Independent decision** (Extend): [Decision-Making](../elements/decision-making.md). Make an independent decision, with algorithm implementation as an optional extension.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 
 - [Integrated robotics course framework organizing a complete research workflow around one shared robot artifact](integrated-robotics-course-framework-shared-artifact.md)

@@ -42,6 +42,15 @@ A reusable activity pattern for research-lab visits: students execute the experi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lab experiment** (execute): [Experimentation](../elements/experimentation.md). Students take an active part in executing the experiment during the research-lab visit.
+2. **Mixed-school group work** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). During the experiment, groups often mixing students from different schools share knowledge toward the common goal.
+3. **Return-to-class report** (teach): [Peer Teaching](../elements/peer-teaching.md). Back in class, students re-elaborate and synthesize the experiment for classmates, covering theory, apparatus, execution and discussion of results.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

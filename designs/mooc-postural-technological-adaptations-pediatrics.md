@@ -42,6 +42,13 @@ A free x-MOOC hosted on MiriadaX used as an extension activity for occupational 
 - [Mooc Higher Academic Performance Related Subjects](../claims/mooc-higher-academic-performance-related-subjects.md) [+M]
 - [Mooc Prepost Empathy Increase](../claims/mooc-prepost-empathy-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch module videos** (present content): [Conceptual Overviews](../elements/conceptual-overviews.md). Watch short two-to-three-minute videos introducing the module's topic.
+2. **Analyze clinical cases** (apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Discuss, analyze and clinically reason through pediatric cases tied to the videos.
+3. **Join discussion forums** (interact): [Class Discussion](../elements/class-discussion.md). Take part in the module's discussion forums to raise engagement and interaction.
+4. **Complete module questionnaire** (assess mastery): [Assess performance](../elements/assess-performance.md). Sit the end-of-module questionnaire scored 0–100 toward the 600-point completion total.
+
 ## Related Designs
 - 
 

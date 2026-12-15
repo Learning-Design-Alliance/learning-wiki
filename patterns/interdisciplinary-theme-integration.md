@@ -132,6 +132,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Quilt Project: Six-Session Integrated STEM Unit](../designs/quilt-project-six-session-integrated-stem-unit.md)
 - [Collaborative making project pattern: multi-material, digitally enhanced, holistic, thematically anchored](../designs/school-collaborative-making-project-pattern.md)
 - [Science Scholars Learning Community: a two-course, writing-intensive, team-taught interdisciplinary cluster comparing scientific and pseudoscientific thinking](../designs/science-scholars-lc-cluster-design.md)
+- [Just-in-time education (JITE) as a framework for integrating technosciences and humanities in pre-university education](../designs/just-in-time-education-framework.md)
+- [Our Place in the Universe: an interdisciplinary common core course using astronomy history to teach rational thinking](../designs/our-place-in-universe-hku-course.md)
+- [A six-characteristic methodology for high-quality open interdisciplinary engagement between professionals and philosophers](../designs/six-characteristic-interdisciplinary-workshop-methodology.md)
 
 ## Key Sources
 - Benoit Tonnetti and Vanessa Lentillon-Kaestner. (2023). Interdisciplinarity in Physical Education: Effect on Students' Situational Interest. Educ. Sci. 13(4), 373. https://doi.org/10.3390/educsci13040373

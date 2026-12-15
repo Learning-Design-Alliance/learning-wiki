@@ -42,6 +42,12 @@ The article describes a theory of complex learning in which "knowledge acquisiti
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept learning** (Classify): [Comparing Cases](../elements/comparing-cases.md). Teach the concept explicitly through compare/contrast of dimensions that are and are not part of the concept.
+2. **Causal explanation-based learning** (Explain mechanisms): no wiki element named. Build transferable knowledge of mechanisms through explicit visual models in a causally coherent multimedia lesson.
+3. **Argument learning** (Correct misconceptions): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Correct learners' misconceptions by providing evidence in favor of correct concepts.
+
 ## Related Designs
 - 
 

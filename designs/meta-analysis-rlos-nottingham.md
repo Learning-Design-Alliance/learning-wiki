@@ -44,6 +44,13 @@ Two interactive, multimedia web-based RLOs were developed on meta-analysis for h
 - [93% of students rated usability and control as important to their learning](../claims/usability-and-control-rated-important-by-93-percent.md) [+W]
 - [A minority of students stated they needed lecturer support alongside the RLOs](../claims/minority-students-needed-lecturer-support-alongside-rlos.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to meta-analysis** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Work through the first RLO's introductory sections on pooling results, improving precision and improving power.
+2. **Detailed coverage** (Deepen): no wiki element named. Move on to the second, more detailed RLO covering effect measures, forest plots, heterogeneity and effect methods.
+3. **Interactive activities** (Practice): no wiki element named. Complete the interactive activities built into the multimedia RLOs.
+4. **Self assessment** (Check): [Self-Assessment](../elements/self-assessment.md). Complete the self assessment activity to get formative feedback on understanding.
+
 ## Related Designs
 
 - [XERTE-built Solar System Educational Resource with interactive multimedia activities](xerte-solar-system-educational-resource.md)

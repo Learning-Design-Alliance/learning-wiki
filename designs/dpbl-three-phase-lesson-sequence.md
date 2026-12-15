@@ -45,6 +45,12 @@ The DPBL classroom pattern organises a lesson into three phases. In Phase 1 the 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): organising the lesson as the DPBL phase sequence: the lecturer directly presents theory and the problem, small groups collaboratively define and solve the real-world problem with lecturer advice, and the session closes with group reports and lecturer summary
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction and identification** (introduce): [Problem Presentation](../elements/problem-presentation.md). The lecturer introduces the lesson, divides students into small groups, and presents theory and the problem while monitoring group discussion.
+2. **Application and solution** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). The groups define the real world problem and final solution and search and synthesise related data with advice from the lecturer.
+3. **Evaluation and conclusion** (evaluate): no wiki element named. Groups present their work reports and the lecturer explains and summarises the concepts and then closes the lesson.
+
 ## Related Designs
 
 - [Direct Problem-Based Learning (DPBL) integrated model](dpbl-integrated-model.md)

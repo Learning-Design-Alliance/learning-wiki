@@ -43,6 +43,17 @@ The article adopts the inquiry-based learning strategy (Aprendizaje Basado en In
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): organizing the ILS as the five-phase ABI inquiry cycle (orientation, conceptualization, investigation, conclusion, discussion) in which distance-education engineering students form hypotheses and investigate differential-equation models of physical phenomena through teacher-guided inquiry
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Orient): no wiki element named. Opens the ILS by orienting students to the inquiry on differential-equation models of physical phenomena.
+2. **Conceptualization** (Hypothesize): no wiki element named. Students formulate a hypothesis about the phenomenon being modeled.
+3. **Investigation** (Investigate): [Experimentation](../elements/experimentation.md). Students explore their answer through experiments on differential-equation models under teacher guidance.
+4. **Conclusion** (Conclude): no wiki element named. Students draw conclusions from their inquiry into the models.
+5. **Discussion** (Discuss): no wiki element named. Students discuss their findings, with permanent student participation emphasized.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - Graasp Ode Pendulum Ils

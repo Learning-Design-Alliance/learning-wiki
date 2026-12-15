@@ -42,6 +42,13 @@ A semester-long instructional pattern in which each week the instructor introduc
 - [Ethical Context Higher Ethical Sensitivity](../claims/ethical-context-higher-ethical-sensitivity.md) [+M]
 - [Ethical Context Higher Moral Reasoning Two Group](../claims/ethical-context-higher-moral-reasoning-two-group.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case introduction** (present): [Case Study](../elements/case-study.md). The instructor introduces a new case each week for learners to analyze.
+2. **Case discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students discuss the week's case together for roughly fifteen minutes.
+3. **Decision model** (apply): [Decision-Making](../elements/decision-making.md). Students complete the seven-step decision-making model for the case.
+4. **Concluding discussion** (feedback): [Class Discussion](../elements/class-discussion.md). Students present their recommendations in a closing classroom discussion that delivers corrective feedback.
+
 ## Related Designs
 - 
 

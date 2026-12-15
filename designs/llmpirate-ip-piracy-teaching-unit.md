@@ -42,6 +42,14 @@ LLMPirate teaches students how LLMs can be maliciously leveraged to obfuscate ci
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): students run an iterative prompting framework in which they craft structured prompts (with Boolean netlist representations and constraints) to an LLM, evaluate its rewritten Verilog against explicit criteria (formal-equivalence and piracy-detection tool outputs), and refine the prompt configuration before iterating, finally submitting the framework and an evaluation of which configuration worked best
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structured prompting** (prompt): no wiki element named. Craft structured prompts with Boolean netlist representations and constraints that ask the LLM to rewrite Verilog so the gate-level structure differs.
+2. **Tool-based evaluation** (evaluate): [Provide Feedback](../elements/provide-feedback.md). Check each rewritten Verilog against formal-equivalence and piracy-detection tool outputs.
+3. **Iterative refinement** (iterate): [Experimentation](../elements/experimentation.md). Adjust the prompt configuration based on the tool outputs and run the prompting cycle again.
+4. **Best-configuration analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Use the equivalence and structural similarity scores to judge which configuration best facilitated IP piracy.
+5. **Submission** (submit): [Submission](../elements/submission.md). Hand in the prompting framework, the scores, and the evaluation of the best configuration.
+
 ## Related Designs
 - 
 

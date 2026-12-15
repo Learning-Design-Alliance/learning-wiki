@@ -44,6 +44,14 @@ The intervention evaluated in the study was a two-week SDM attitude cultivation 
 - [The examiner-rated SDMA scale scores are significantly and positively correlated with SDMA global, SPS, and SPS global scores](../claims/sdma-sps-scales-positive-correlations.md) [+W]
 - [Examiner and standardized-patient evaluations in an OSCE were blinded and internally consistent, supporting the validity of the attitude assessment](../claims/blinded-osce-examiner-sp-assessment-validity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SDM concept lectures** (builds foundations): [Conceptual Overviews](../elements/conceptual-overviews.md). Attends weekly three-hour lectures on shared decision-making basic concepts.
+2. **Video-based simulation teaching** (demonstrates practice): [Simulation](../elements/simulation.md). Watches video simulations of end-of-life conversations modeled on the Three Talk model.
+3. **Contrasting versions** (compares good and poor practice): [Comparing Cases](../elements/comparing-cases.md). Sees each EOL scenario in paired appropriate and inappropriate versions to distinguish effective SDM behavior.
+4. **Three Talk scenario progression** (walks the decision process): [Scenario-Based Learning](../elements/scenario-based-learning.md). Works through choice talk, option talk, and decision talk scenarios in end-of-life care.
+5. **Faculty-led guidance** (expert facilitation): [Provide guidance](../elements/provide-guidance.md). Is led throughout by experienced faculty nurses across all phases of the program.
+
 ## Related Designs
 - 
 

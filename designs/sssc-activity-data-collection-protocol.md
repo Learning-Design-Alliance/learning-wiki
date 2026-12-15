@@ -40,6 +40,11 @@ The evaluation's activity data collection is a two-phase instrument for retrospe
 ### Claims
 - [Sssc Training Volume 2021](../claims/sssc-training-volume-2021.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Qualtrics survey** (document services): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Centers retrospectively document their calendar-year 2021 services by completing a 23-question survey across five sections.
+2. **Smartsheet workspace** (detail services): [Submission](../elements/submission.md). Each center receives a Smartsheet workspace customized from its survey responses and submits service-level detail there.
+
 ## Related Designs
 
 - [Two-phase mixed-methods study of board exam prep resources across 42 accredited COM programs](two-phase-com-board-prep-study-2026.md)

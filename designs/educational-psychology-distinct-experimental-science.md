@@ -41,6 +41,12 @@ The article argues that educational psychology deserves status as a distinct dis
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Laboratory training** (prepare): [Practice](../elements/practice.md). Trains instructors in pedagogical apparatus such as Binet tests before laboratory work is attempted.
+2. **Experimental study** (investigate): [Experimentation](../elements/experimentation.md). Studies the laws of the learning process experimentally rather than a priori.
+3. **Constant application** (apply): [Application](../elements/application.md). Applies psychological principles to school subjects and teaching methods in laboratories or schools.
+
 ## Related Designs
 - 
 

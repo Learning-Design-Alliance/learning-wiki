@@ -40,6 +40,13 @@ The CSTPP is organized around a continuous improvement cycle in which students s
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Test** (self-assess): [Self-Testing](../elements/self-testing.md). Students self-test with items from a pool where every question maps to a subject-specific weakness.
+2. **Diagnose** (diagnose weaknesses): [Provide Feedback](../elements/provide-feedback.md). Each student receives a diagnosis of subject-specific weaknesses mapped to every item in the question pool.
+3. **Remedy** (remediate weaknesses): [Provide guidance](../elements/provide-guidance.md). The student gets targeted remediation through answer explanations and short teaching videos for the diagnosed weaknesses.
+4. **Retest** (retest): [Reassessment](../elements/reassessment.md). The student retakes the test and repeats the cycle at their own pace, addressing weaknesses across cycles.
+
 ## Related Designs
 - 
 

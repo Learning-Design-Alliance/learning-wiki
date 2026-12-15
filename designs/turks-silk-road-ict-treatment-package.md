@@ -38,6 +38,14 @@ The experimental treatment was a five-week ICT-supported enactment of the 'Turks
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CD factual content** (inform): no wiki element named. Uses the CD containing factual information about Turkish states.
+2. **Drill and practice** (practice): [Drill & Practice](../elements/drill-practice.md). Works through the CD's drill and practice applications.
+3. **Digital maps and simulations** (explore): [Simulation](../elements/simulation.md). Explores digital historical maps and simple flash simulations.
+4. **Documentaries** (illustrate): no wiki element named. Watches documentaries on nomadic life style, cultural artifacts and geographical terrain.
+5. **Internet research** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carries out research using internet resources.
+
 ## Related Designs
 - 
 

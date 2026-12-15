@@ -43,6 +43,11 @@ The article proposes that two instructional variables play complementary roles i
 - [Manipulation Improves Retention Logic](../claims/manipulation-improves-retention-logic.md) [+M]
 - [Guidance Plus Manipulation Support Acquisition](../claims/guidance-plus-manipulation-support-acquisition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guidance** (exposes): [Provide guidance](../elements/provide-guidance.md). Leads students through all basic problem situations derivable from the target concept so new knowledge can develop.
+2. **Manipulation** (experiments): [Experimentation](../elements/experimentation.md). Lets students play around with objects in the domain so they systematically experience the results of their actions through feedback.
+
 ## Related Designs
 - 
 

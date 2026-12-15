@@ -41,6 +41,13 @@ A network of remote laboratories operated by partner UIS in Bucaramanga, Colombi
 ### Claims
 - [La Conga Remote Labs Low Bandwidth Proof Of Concept](../claims/la-conga-remote-labs-low-bandwidth-proof-of-concept.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the remote lab** (connect): no wiki element named. Connect to the remote laboratory facilities over SSH.
+2. **Calibrate the setup** (calibrate): no wiki element named. Remotely control acquisition parameters (gain, voltages, temperature) to emulate the calibration stage.
+3. **Take data** (measure): no wiki element named. Perform online remote measurements and take data from the detectors.
+4. **Analyse the data** (analyse): [Data Analysis](../elements/data-analysis.md). Analyse the acquired data as the data-analysis stage of the experiment.
+
 ## Related Designs
 - 
 

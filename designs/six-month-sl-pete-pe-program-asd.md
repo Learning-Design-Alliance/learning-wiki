@@ -47,6 +47,14 @@ A service-learning (SL) physical education program in which PETE students in gro
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): PETE students plan, deliver, and critically reflect on real PE sessions for children with ASD, meeting an authentic community need while building their inclusion competencies
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Session design** (apply): [Application](../elements/application.md). PETE students in groups of 4–5 apply curriculum content to design sessions for the children's motor skills.
+2. **Warm-up** (prepare): no wiki element named. Each twice-weekly 1-hour session opens with simple warm-up activities.
+3. **Motor-skills activities** (practice): [Physical Education](../elements/physical-education.md). Children spend the core of the session in activities or games focusing on motor skills.
+4. **Cool-down** (close): no wiki element named. A dynamic cool-down finishes each session.
+5. **Guided group reflection** (reflect): no wiki element named. University professors guide the PETE students' group reflections after each session.
+
 ## Related Designs
 - 
 

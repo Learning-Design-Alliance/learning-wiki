@@ -44,6 +44,14 @@ A mandatory eighth/ninth-semester OSCE at Heidelberg's Centre for Psychosocial M
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module preparation** (prepare): no wiki element named. Students complete the mandatory psychosocial module's lectures, seminars, clinical placements and communication training before the exam.
+2. **Patient encounter** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). At each station the student establishes contact and takes the history of one standardized patient for nine minutes.
+3. **Examiner scoring** (assess): [Assess performance](../elements/assess-performance.md). One examiner scores the encounter on a tablet-based global checklist covering relationship, conversation, anamnesis and psychopathology.
+4. **Station rotation** (rotate): no wiki element named. The student repeats the encounter and scoring at four stations, each covering a different disorder scenario.
+5. **Pass decision** (certify): [Summative Assessment](../elements/summative-assessment.md). Station scores of 25 points each are summed to a 100-point total with 60 needed to pass.
+
 ## Related Designs
 - 
 

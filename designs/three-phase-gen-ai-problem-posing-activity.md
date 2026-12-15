@@ -44,6 +44,12 @@ A self-study activity administered as an extra-credit assignment in which "The s
 - [Positive perceptions of training and of the technique largely co-occurred across the two themes](../claims/positive-interaction-change-co-occurs-positive-technique-attitude.md) [+W]
 - [A majority of physics students (76%) perceived a positive change in their Gen AI interactions after prompt-engineering training](../claims/prompt-engineering-training-improves-perceived-gen-ai-interactions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-training AI problem-posing** (baseline attempt): [Question Formulation](../elements/question-formulation.md). Pose a variation of a recitation problem with a Gen AI platform of their choosing and reflect on the interaction with six guided questions.
+2. **Prompt-engineering training video** (instruction): [Provide guidance](../elements/provide-guidance.md). Watch a 15-minute training video on Gen AI and prompt engineering before repeating the task.
+3. **Post-training repeat and reflection** (apply, reflect): [Practice](../elements/practice.md). Repeat the problem-posing task using what they learned and answer additional reflection questions on training and willingness to continue.
+
 ## Related Designs
 
 - [Four-phase weekly cycle for AI-based noticing practice: video, chatbot interaction, reflection, mentor feedback](four-phase-weekly-ai-simulation-cycle.md)

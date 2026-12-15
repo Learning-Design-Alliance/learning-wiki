@@ -42,6 +42,12 @@ This study embedded a 4-hour online, self-paced course, Nutrition Science for He
 - [Online Nutrition Course Knowledge Increase Residents](../claims/online-nutrition-course-knowledge-increase-residents.md) [+W]
 - Residents Endorse Mandatory Nutrition Course [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course questionnaire** (baseline assessment): [Assess performance](../elements/assess-performance.md). The resident completes a pre-course questionnaire in a protected hour of the mandatory academic half day.
+2. **Self-paced online course** (deliver instruction): no wiki element named. The resident completes the 4-hour online, self-paced Nutrition Science for Health and Longevity course within existing mandatory academic half day time.
+3. **Post-course questionnaire** (measure outcomes): [Assess performance](../elements/assess-performance.md). The resident completes a post-course questionnaire in a protected hour at a second session six weeks later.
+
 ## Related Designs
 - 
 

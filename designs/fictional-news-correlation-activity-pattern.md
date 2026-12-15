@@ -44,6 +44,14 @@ A lesson-level pattern in which students receive a fictional news report claimin
 - [Plot Type Moderates Hidden Variable Identification](../claims/plot-type-moderates-hidden-variable-identification.md) [+M]
 - [Personal connection to data supports critical data-literacy stance-taking](../claims/personal-connection-to-data-supports-critical-data-literacy-stance-taking.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive fictional report** (Present problem): [Problem Scenario](../elements/problem-scenario.md). Students are given a fictional sensationalist news article claiming a connection between two variables, along with a monthly data table.
+2. **Plot the data** (Visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Students plot the monthly data table to reveal the seasonal pattern.
+3. **Discover the hidden variable** (Analyze): [Data Analysis](../elements/data-analysis.md). Working from the plotted seasonal trend, students draw conclusions and uncover the hidden variable behind the claimed correlation.
+4. **Argue against the claim** (Refute): [Argumentation](../elements/argumentation.md). Students construct an argument against the article's sensationalist causation claim using their data-based conclusions.
+5. **Present in plenary** (Share findings): no wiki element named. Groups work up their hypotheses on whiteboards and share their findings and hypotheses with the whole class.
+
 ## Related Designs
 - 
 

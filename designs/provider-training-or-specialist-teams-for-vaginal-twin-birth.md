@@ -44,6 +44,12 @@ The article demonstrates that two provider-focused strategies—quarterly simula
 - [Vaginal Twin Birth Rate Increased After Training Interventions](../claims/vaginal-twin-birth-rate-increased-after-training-interventions.md) [+M]
 - [No Significant Change Adverse Outcomes Twin Birth Training](../claims/no-significant-change-adverse-outcomes-twin-birth-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (instruct): no wiki element named. Cover twin delivery, breech delivery, shoulder dystocia, and other obstetric emergencies.
+2. **Mannequin practice** (practice): [Simulation](../elements/simulation.md). Rehearse the deliveries hands-on on an obstetric mannequin.
+3. **Quarterly refreshers** (retain): [Spaced Repetition](../elements/spaced-repetition.md). Repeat the simulation training each quarter for all labor ward staff.
+
 ## Related Designs
 - 
 

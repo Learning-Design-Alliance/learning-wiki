@@ -41,6 +41,13 @@ The instructional element is a physical game kit: scientists prepare and measure
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play the qubit** (embody): [Role-Playing](../elements/role-playing.md). Learners act as qubit-students who are prepared and measured by scientists hitting them with a ball.
+2. **Mark the measurement axis** (situate): [Concrete Modeling](../elements/concrete-modeling.md). Compass sticks are placed on the floor to mark the measurement axis and its positive side.
+3. **Roll for outcomes** (simulate): [Simulation](../elements/simulation.md). Biased dice are rolled to reproduce the stochastic outcomes of quantum measurements.
+4. **Build the dice** (construct): no wiki element named. Learners construct biased dice matching the required probabilities as an activity in working with probabilities.
+
 ## Related Designs
 - 
 

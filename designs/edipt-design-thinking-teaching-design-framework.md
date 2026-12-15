@@ -42,6 +42,14 @@ The article applies the "EDIPT" (Empathy, Define, Ideate, Prototype and TEST) de
 - [Dt Flipped Students Report Multiple Ability Gains](../claims/dt-flipped-students-report-multiple-ability-gains.md) [+M]
 - [Dt Iteration Between Sessions Improved Student Feedback](../claims/dt-iteration-between-sessions-improved-student-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Empathy** (gather needs): no wiki element named. Gathers teacher and student needs to inform the histology and embryology teaching redesign.
+2. **Define** (set objectives): no wiki element named. Sets the reform objectives for the course teaching.
+3. **Ideate** (explore strategies): [Case-Based Learning](../elements/case-based-learning.md). Explores teaching strategies such as case-based and collaborative learning.
+4. **Prototype** (implement design): [Flipped Classroom](../elements/flipped-classroom.md). Implements the flipped classroom for the studied chapters.
+5. **Test** (evaluate impact): no wiki element named. Evaluates impact for ongoing improvement, iterating between sessions on student feedback.
+
 ## Related Designs
 - 
 

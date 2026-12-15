@@ -45,6 +45,12 @@ The instructional approach uses "juxtaposed examples that are chosen to highligh
 - [Blair2024 Student Focused Increase Teacher Flat](../claims/blair2024-student-focused-increase-teacher-flat.md) [+M]
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Compare contrasting cases** (differentiate): [Comparing Cases](../elements/comparing-cases.md). Inspect juxtaposed examples with most features held constant so key differences stand out.
+2. **Invent guiding principles** (synthesize): [Invention](../elements/invention.md). Synthesize across the multiple cases by inventing guiding principles.
+3. **Expert recap** (consolidate): [Direct instruction](../elements/direct-instruction.md). Receive an expert discussion and lecture to consolidate what was noticed.
+
 ## Related Designs
 - [Three forms of noticing required for learning to facilitate productive discussion](blair2024-three-forms-discussion-noticing.md) — the framing the intervention was designed around
 

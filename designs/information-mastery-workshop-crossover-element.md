@@ -41,6 +41,14 @@ A one-day information mastery workshop at Tehran University of Medical Sciences 
 ### Claims
 - [Uptodate Higher Answer Retrieval Than Pubmed Clinical Queries](../claims/uptodate-higher-answer-retrieval-than-pubmed-clinical-queries.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Principles lecture** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Residents receive a one-hour lecture on information mastery principles including the 5S approach.
+2. **Self-learning slide-shows** (instruct): [Procedural Information](../elements/procedural-information.md). Residents work through self-learning PowerPoint slide-shows on PICO question formulation, keyword choice, and searching UpToDate and PubMed Clinical Queries.
+3. **Resource familiarization** (familiarize): no wiki element named. Residents spend ten minutes familiarizing themselves with each resource before using it.
+4. **Clinical scenarios** (practice): [Problem Scenario](../elements/problem-scenario.md). Software presents residents randomly assigned PICO-formatted clinical scenarios to work through.
+5. **Timed retrieval** (assess): [Assess performance](../elements/assess-performance.md). The software records answers and times retrieval with a 20-minute cap per scenario.
+
 ## Related Designs
 - 
 

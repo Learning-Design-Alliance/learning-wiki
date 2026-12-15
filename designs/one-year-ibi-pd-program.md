@@ -38,6 +38,18 @@ Seventy middle school science teachers from a southeastern state were recruited 
 
 ### Claims
 
+## Patterns Used
+- [Professional Development](../patterns/professional-development.md): improving in-service middle school science teachers' implementation of inquiry-based instruction by modelling IBI lessons, having teachers collaboratively design and enact inquiry lessons in their own classrooms, and sustaining observation-with-debriefing coaching plus fading individual support across a full year
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Summer training** (model): [Modeling](../elements/modeling.md). Teachers get two weeks of training built around modeled IBI lessons.
+2. **Reflection on IBI lessons** (reflect): no wiki element named. Teachers are given structured opportunities to reflect on the IBI lessons they saw.
+3. **Collaborative lesson design** (design): no wiki element named. Teachers work together to design inquiry-based lessons they can implement in their classrooms.
+4. **Whole group follow-ups** (reinforce): no wiki element named. Teachers attend four whole group follow-up sessions spread across the academic year.
+5. **Observed teaching with debriefing** (debrief): [Feedback](../elements/feedback.md). Teachers' full classes are observed at least four times, each observation followed by debriefing.
+6. **Individual support** (coach): no wiki element named. Teachers receive numerous individual support sessions tailored to their needs.
+
 ## Related Designs
 - 
 

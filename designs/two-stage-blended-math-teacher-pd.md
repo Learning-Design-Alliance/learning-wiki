@@ -43,6 +43,12 @@ The article describes a one-year in-service blended professional development pro
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigns the knowledge-building work (mathematics content and pedagogy) to the online SPADA semester and reserves in-person time for interactive teaching practice in the residential semester
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online SPADA semester** (build knowledge): no wiki element named. Completes the online semester via SPADA Indonesia covering differential equations and pedagogy.
+2. **Residential peer teaching** (peer practice): [Peer Teaching](../elements/peer-teaching.md). Moves to the residential semester and practices teaching with peers.
+3. **Supervised real teaching** (supervised practice): [Guided Practice](../elements/guided-practice.md). Teaches real classes monitored by two senior mathematics lecturers.
+
 ## Related Designs
 - 
 

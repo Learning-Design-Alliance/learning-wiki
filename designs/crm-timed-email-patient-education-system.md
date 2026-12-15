@@ -43,6 +43,15 @@ An automated system built on the institution's customer relationship management 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing the three written education pieces as timed learning opportunities at spaced points along the care path ahead of each appointment, rather than as a single pre-treatment packet
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-consult email** (prepare): [Spaced Learning](../elements/spaced-learning.md). Receives the first of three timed education emails, delivered ahead of the consult appointment.
+2. **Pre-planning-scan email** (prepare): [Spaced Learning](../elements/spaced-learning.md). Receives the second education piece, timed to the care path ahead of the planning scan.
+3. **Pre-treatment email** (prepare): [Spaced Learning](../elements/spaced-learning.md). Receives the third education piece ahead of the first treatment, completing the spaced sequence.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

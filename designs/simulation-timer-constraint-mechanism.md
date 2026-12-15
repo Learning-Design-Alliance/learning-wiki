@@ -43,6 +43,13 @@ This account explains the simulation's advantage through one specific designed c
 - Simulation Timing More Reproducible Than Physical [+M]
 - [Simulation Better Strategy By Round Three](../claims/simulation-better-strategy-by-round-three.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Release the pendulum** (act): [Simulation](../elements/simulation.md). Start the pendulum swinging in the simulation.
+2. **Time the swing** (measure): [Simulation](../elements/simulation.md). Pick an instance to start the built-in timer and begin counting cycles.
+3. **Design the trial** (choose): [Experimentation](../elements/experimentation.md). Decide the number of cycles and trials.
+4. **Refine across rounds** (iterate): no wiki element named. Improve the measurement strategy from round to round.
+
 ## Related Designs
 - 
 

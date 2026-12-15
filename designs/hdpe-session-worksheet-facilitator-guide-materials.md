@@ -39,6 +39,14 @@ The session's released materials comprise a student worksheet, a facilitator gui
 ### Claims
 - [Hdpe Session Objective Achievement Ratings](../claims/hdpe-session-objective-achievement-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Differential-diagnosis prompt** (elicit hypotheses): no wiki element named. Students brainstorm differential diagnoses for a chief complaint on the worksheet.
+2. **Maneuver justification table** (justify selections): [Justification & Argumentation](../elements/justification-argumentation.md). Students enter brainstormed HDPE maneuvers in a table and justify the choice of each.
+3. **Exam-technique demonstrations** (model technique): [Demonstration](../elements/demonstration.md). Students study text and visual demonstrations of normal exam technique and findings.
+4. **Wrap-up** (consolidate learning): no wiki element named. Facilitators close the session with a proposed wrap-up section.
+5. **Objective-achievement survey** (assess achievement): no wiki element named. Students complete survey instruments rating achievement of the session's objectives.
+
 ## Related Designs
 - 
 

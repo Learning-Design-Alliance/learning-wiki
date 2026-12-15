@@ -41,6 +41,14 @@ The intervention is a four-week e-learning program delivered through Vesta, a le
 - [E Learning Increases Midwives Knowledge Substance Dependent Care](../claims/e-learning-increases-midwives-knowledge-substance-dependent-care.md) [+M]
 - [E Learning Improves Midwives Clinical Skills Osce](../claims/e-learning-improves-midwives-clinical-skills-osce.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the LMS** (onboard): no wiki element named. Log in to the Vesta LMS with a computer, internet access, and minimum computer skills.
+2. **Study session content** (instruct): [Provide guidance](../elements/provide-guidance.md). Work through each session's pictures, diagrams, clinical videos, and patient scenarios in Persian.
+3. **Take the gated test** (assess): [Assess performance](../elements/assess-performance.md). Complete the session's 3–6 question self-assessment test with two permitted attempts.
+4. **Pass to advance** (gate): [Mastery Progression](../elements/mastery-progression.md). Pass the self-assessment test to unlock participation in the next session.
+5. **Continue through the program** (pace): no wiki element named. Repeat the study-and-test cycle across ten sessions released every three days over four weeks.
+
 ## Related Designs
 
 - [Four standardized pregnancy sexual counseling scenarios spanning 16th- and 32nd-week concerns](four-pregnancy-sexual-counseling-scenarios.md)

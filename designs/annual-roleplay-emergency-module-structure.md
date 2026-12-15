@@ -39,6 +39,14 @@ The KAUFD module is a one-day, four-hour annual design for clinical-year dental 
 ### Claims
 - [Roleplay Emergency Module Improves Knowledge Scores](../claims/roleplay-emergency-module-improves-knowledge-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (measure baseline): [Assess performance](../elements/assess-performance.md). Measure students' baseline emergency knowledge before training begins.
+2. **Lecture** (present content): [Direct instruction](../elements/direct-instruction.md). Teach prevention and preparedness with videos, including an error-critique exercise.
+3. **Hands-on stations** (build fluency): [Part-task practice](../elements/part-task-practice.md). Practice emergency medication, crash carts, monitors, oxygen equipment, and a BLS refresher.
+4. **Role-play stations** (rehearse scenarios): [Role-Playing](../elements/role-playing.md). Rotate patient, operator, and assistant roles through six emergency scenarios with instructor-guided checklists until competency is demonstrated.
+5. **Post-test** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Test emergency knowledge again after training to show improvement.
+
 ## Related Designs
 - 
 

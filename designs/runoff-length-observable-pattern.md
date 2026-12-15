@@ -39,6 +39,12 @@ The activity's core measurement design: students record the run-off length, "def
 - Flow Velocity Reduces Teapot Runoff Length [+M]
 - Wettability Reduces Teapot Sticking [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spot the separation** (observe): [Observation](../elements/observation.md). Students locate where the water stream visibly detaches from the cup's solid surface.
+2. **Measure run-off length** (measure): no wiki element named. Students record the vertical distance from the lip to the detachment point using the millimeter scale on the cup wall.
+3. **Compare effects** (compare): [Data Analysis](../elements/data-analysis.md). Students quantitatively compare run-off lengths across velocity and wettability conditions without extracting ejection angles or modeling.
+
 ## Related Designs
 - 
 

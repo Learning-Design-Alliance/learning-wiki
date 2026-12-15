@@ -42,6 +42,13 @@ doktormitSDM is a short in-situ training module for health professionals to invo
 - [Doktormitsdm Improved Observer Rated Sdm](../claims/doktormitsdm-improved-observer-rated-sdm.md) [+M]
 - [Doktormitsdm No Patient Improvement](../claims/doktormitsdm-no-patient-improvement.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the manual** (instruct): [Assigned Readings](../elements/assigned-readings.md). Studies a 40-page manual illustrating 15 SDM skills.
+2. **Watch the video tutorial** (model): [Demonstration](../elements/demonstration.md). Watches real decision consultations edited according to the MAPPIN'SDM taxonomy.
+3. **Provide a recorded consultation** (submit): [Submission](../elements/submission.md). Provides a recorded own consultation for MAPPIN'SDM analysis.
+4. **Individual feedback session** (feedback): [Provide Feedback](../elements/provide-feedback.md). Takes a 15-minute individual feedback session on their own recorded consultation.
+
 ## Related Designs
 - 
 

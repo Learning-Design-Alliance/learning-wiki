@@ -41,6 +41,16 @@ The redesigned curriculum eliminated in-person lectures and replaced them with p
 ### Claims
 - [Integrated Curriculum Higher Item Difficulty](../claims/integrated-curriculum-higher-item-difficulty.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class videos** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch pre-recorded videos released at least two weeks before each case session.
+2. **Clinical case session** (engage): [Case-Based Learning](../elements/case-based-learning.md). Work through a twice-weekly clinical case presentation integrating all basic and clinical sciences.
+3. **Small-group discussion** (collaborate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Discuss the case in an assigned small group to answer the provided questions.
+4. **Diagnosis and regimen determination** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Determine diagnosis and medication regimen by combining prior knowledge, video content, data interpretation, and peer collaboration.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

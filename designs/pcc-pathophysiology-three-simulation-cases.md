@@ -42,6 +42,12 @@ This element is the set of three illustrative simulation cases in the curriculum
 - [Pcc Fellow Simulation Relevant Challenging Ratings](../claims/pcc-fellow-simulation-relevant-challenging-ratings.md) [+M]
 - [Status Epilepticus Case Five Of Six Strongly Agree](../claims/status-epilepticus-case-five-of-six-strongly-agree.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hepatic encephalopathy case** (practice): [Simulation](../elements/simulation.md). The fellow acutely manages an 18-year-old with hepatic encephalopathy, identifying and treating cerebral edema.
+2. **Sepsis with coagulopathy and AKI case** (practice): [Simulation](../elements/simulation.md). The fellow acutely manages an 8-year-old with sepsis, coagulopathy, and acute kidney injury, developing a differential diagnosis and treatment plan.
+3. **Status epilepticus case** (practice): [Simulation](../elements/simulation.md). The fellow acutely manages a 12-year-old with status epilepticus, managing airway, breathing, and circulation.
+
 ## Related Designs
 - 
 

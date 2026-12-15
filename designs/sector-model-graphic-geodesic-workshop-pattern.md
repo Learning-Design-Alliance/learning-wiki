@@ -46,6 +46,12 @@ This lesson-level pattern replaces solving the geodesic equation with hands-on g
 - Sector Model Parallel Geodesics Curvature Criterion [+M]
 - [Constructing timelike geodesics on a spacetime sector model shows that free-fall geodesics produce the expected up-and-down motion in space](../claims/sector-model-timelike-geodesics-free-fall.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sector worksheets** (provide materials): [Concrete Modeling](../elements/concrete-modeling.md). Learners work from sector model worksheets covering the curved region, using ruler and pencil.
+2. **Geodesic construction** (hands-on construction): [Representational Drawing](../elements/representational-drawing.md). Learners draw geodesics by joining flat paper sectors so the line remains locally straight.
+3. **Light-deflection analogy** (illustrate by analogy): no wiki element named. Gravitational light deflection is illustrated by analogy, since the constructed lines are spatial geodesics, not light rays.
+
 ## Related Designs
 
 - [Model-based general relativity course structure: step-by-step introduction from sphere to spacetime sector models](model-based-gr-course-progression.md)

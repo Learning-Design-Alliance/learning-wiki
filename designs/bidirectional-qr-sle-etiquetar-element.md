@@ -44,6 +44,14 @@ An indoor situated learning environment in which each industrial machine carries
 - [Bidirectional Sle Higher Completeness](../claims/bidirectional-sle-higher-completeness.md) [+M]
 - [Bidirectional Sle Better Impressions](../claims/bidirectional-sle-better-impressions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scan the machine's QR code** (Access): [Hypertext Navigation](../elements/hypertext-navigation.md). Students scan the bidirectional etiquetAR code on an industrial machine to open its linked learning content.
+2. **View machine media** (Present): [Visual Imagery](../elements/visual-imagery.md). Learners watch a video and inspect an image of the machine's main components.
+3. **Answer the question** (Respond): no wiki element named. Teams answer the question posed at the code via their own smartphones or teacher-provided tablets.
+4. **Leave answers for later teams** (Contribute): [Submission](../elements/submission.md). Teams' answers are deposited at the code so later scanners can see them, opening a cross-team collaboration channel.
+5. **Peer-evaluate answers** (Review): [Peer Review](../elements/peer-review.md). Students evaluate the answers classmates have left at the codes.
+
 ## Related Designs
 - 
 

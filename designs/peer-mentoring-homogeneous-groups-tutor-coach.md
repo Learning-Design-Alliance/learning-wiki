@@ -45,6 +45,14 @@ The Albion program assigns students to peer groups led by advanced undergraduate
 - [Peer Mentoring Phys167 To 168 Retention Over 90 Percent](../claims/peer-mentoring-phys167-to-168-retention-over-90-percent.md) [+M]
 - [Third Semester Physics Retention 71 Percent](../claims/third-semester-physics-retention-71-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Peer-group placement** (grouping): no wiki element named. Are placed in academically homogeneous groups of five to eight led by advanced undergraduate mentors.
+2. **Weekly mentor meetings** (tutoring): [Small-Group Instruction](../elements/small-group-instruction.md). Attend two-to-three hours of weekly meetings where mentors tutor physics and mathematics.
+3. **Expectations coaching** (coaching): [Provide guidance](../elements/provide-guidance.md). Are coached on what their classes expect of them.
+4. **Normalizing struggle** (normalizing): no wiki element named. Hear that struggling with the transition to college work is a normal part of learning.
+5. **Mentor-faculty communication** (communicating): no wiki element named. Have their mentors report meeting summaries and concerns to faculty, keeping two-way communication flowing.
+
 ## Related Designs
 
 - [Albion College low-cost peer-mentoring program (~$1500 per semester) blending mentoring, advising, and active-learning teaching](albion-peer-mentoring-program-element.md)

@@ -45,6 +45,12 @@ A service learning elective in a Hong Kong university's General Education progra
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): running its phases as a six-month elective in which student groups prepare through pre-employment workshops, carry out 80+ hours of real service to vulnerable community groups under teacher supervision, and close with reflection via oral presentation and reflective essay
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (prepare): [Provide guidance](../elements/provide-guidance.md). Students get ready for their service placements through pre-employment workshops.
+2. **Service execution** (apply): [Application](../elements/application.md). In groups of four under course-teacher supervision, students carry out at least 80 hours of assigned service to vulnerable community groups, applying class knowledge.
+3. **Feedback and review** (reflect): [Review](../elements/review.md). Students close the programme with an oral presentation and a reflective essay on their service.
+
 ## Related Designs
 - 
 

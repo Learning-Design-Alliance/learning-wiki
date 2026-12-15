@@ -41,6 +41,14 @@ The study adapts a Peer Education Framework as the implementation guide for Phas
 ### Claims
 - [Peer Led Workshop Improved Medication Disposal Knowledge](../claims/peer-led-workshop-improved-medication-disposal-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experiential engagement** (prepare): no wiki element named. Student ambassadors first complete experiential engagement as learners before they are allowed to facilitate peer workshops.
+2. **Transition to peer educator** (transition): no wiki element named. Trained ambassadors shift from the learner role into the peer educator role for Phase 2.
+3. **Peer-led workshops** (facilitate): [Peer Teaching](../elements/peer-teaching.md). Ambassadors facilitate interactive workshops for undergraduate pharmacy students, building advocacy confidence and fostering collaboration.
+4. **Workshop activities** (engage): [Peer Discussion](../elements/peer-discussion.md). Workshop sessions are built from student-led discussions, scenario-based teaching, and collaborative knowledge sharing.
+5. **Continuous advocacy** (sustain): no wiki element named. The sustainability dimension pushes ambassadors to keep advocating for safe disposal in the pharmacy community, creating a cascading effect.
+
 ## Related Designs
 - 
 

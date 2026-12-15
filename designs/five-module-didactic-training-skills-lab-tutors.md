@@ -43,6 +43,15 @@ A one-day didactic training conducted in parallel groups of no more than 8 parti
 - [Presentation Module Highest Didactic Qualification Rating](../claims/presentation-module-highest-didactic-qualification-rating.md) [+M]
 - [Peyton Method Most Difficult To Transfer Time Concerns](../claims/peyton-method-most-difficult-to-transfer-time-concerns.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Presentation module** (Present and analyze): [Peer Review](../elements/peer-review.md). Learners practice presentation techniques and receive structured peer feedback based on 1:1 video analysis.
+2. **Precise explanation** (Explain precisely): no wiki element named. Learners practice explaining practical skills precisely by describing geometric figures.
+3. **Explain on impulse** (Practice spontaneously): [Practice](../elements/practice.md). Learners deliver spontaneous explanations on impulse without preparation.
+4. **Peyton's 4-Step Approach** (Learn skills methodically): no wiki element named. Learners acquire and explain practical skills through Peyton's four-step approach.
+5. **Critical incidents** (Analyze group dynamics): no wiki element named. Learners handle difficult group situations by analyzing critical incidents and group dynamics.
+6. **Transfer to tutorials** (Transfer learning): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Tutors work learning by doing and transfer the new information to their own tutorial setting.
+
 ## Related Designs
 - 
 

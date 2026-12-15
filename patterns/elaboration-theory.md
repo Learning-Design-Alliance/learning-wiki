@@ -281,6 +281,7 @@ It is especially useful for curriculum-scale design where content complexity is 
 - Programming instruction that introduces a simple whole workflow before layering abstractions and advanced structures.
 - Corporate onboarding that starts with the organization's big picture before drilling into team-specific processes.
 - [Describe and model age-appropriate writing strategies, sequencing basic strategies before complex ones](../strategies/age-appropriate-writing-strategies-pow-outlining.md)
+- [Spiral curriculum with consecutive concept construction as preparation for future learning](../designs/spiral-curriculum-consecutive-concept-construction.md)
 
 ## Impact
 - Helps preserve coherence across long-form instruction in complex domains.

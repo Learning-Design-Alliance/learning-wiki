@@ -41,6 +41,14 @@ Two gamified question formats constrain the information available to the learner
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Constrained image view** (present): no wiki element named. See only a curated image isolating a defining diagnostic feature at high or low power, with clinical features and other cues excluded.
+2. **Open-text diagnosis** (assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Type their diagnosis with no multiple-choice options, forcing recognition and interpretation of the microscopic features.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 
 - [The SIAPeC Quiz: a gamified, case-based pathology quiz session for junior pathologists](siapec-quiz-gamified-pathology-session.md)

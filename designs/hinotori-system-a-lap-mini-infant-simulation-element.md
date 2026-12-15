@@ -41,6 +41,11 @@ The hinotori™ Surgical Robot System (Medicaroid Inc., Kobe, Japan) comprises "
 - [Hinotori Robotic Suturing Precision Infant Model](../claims/hinotori-robotic-suturing-precision-infant-model.md) [+M]
 - [Hinotori Fewer Internal Collisions](../claims/hinotori-fewer-internal-collisions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated infant-abdomen practice** (practice): [Simulation](../elements/simulation.md). Perform robotic and conventional laparoscopic suturing and peg-transfer tasks in a training box simulating a 6-month-old infant's abdominal cavity.
+2. **A-Lap Mini scoring** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have suturing accuracy automatically quantified by the A-Lap Mini device across five scored components.
+
 ## Related Designs
 - 
 

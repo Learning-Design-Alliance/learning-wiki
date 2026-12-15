@@ -46,6 +46,16 @@ The article's Figure 2 framework models how semantic radical teaching works: "Se
 ## Patterns Used
 - [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): teaching a selected set of high-yield semantic radicals and having learners decompose unfamiliar characters into those parts to infer meanings in context, with transfer to untaught radicals as support fades
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Old-character activation** (Activate prior knowledge): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Links familiar characters the learner already knows to the new material as the anchor for the radical category.
+2. **Semantic categories acquisition** (Teach radical categories): [Direct instruction](../elements/direct-instruction.md). Explicitly teaches a selected set of high-yield semantic radicals so learners acquire the categories.
+3. **Lexical inference in context** (Guided application): no wiki element named. Has learners decompose unfamiliar characters into taught radicals and infer their meanings while reading sentences.
+4. **Transfer to untaught radicals** (Transfer and fade): [Transfer Tasks](../elements/transfer-tasks.md). Applies the strategy and acquired radical knowledge to characters with untaught radicals as support is withdrawn.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - 
 

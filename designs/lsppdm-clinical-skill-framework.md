@@ -43,6 +43,18 @@ The LSPPDM model is "a framework for teaching clinical skills" that sequences si
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its basic clinical skills course for medical residents through the Learn–See–Practice–Prove–Do–Maintain phases: advance study of videos and rating tables, teacher demonstration, peer-feedback practice, video assessment, real-patient performance on rotation, and ongoing maintenance via constant practice and staged examinations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (advance study): no wiki element named. Studies online courses, videos and rating tables in advance.
+2. **See** (observe demonstration): [Demonstration](../elements/demonstration.md). Watches the teacher demonstrate the skill.
+3. **Practice** (peer practice): [Practice](../elements/practice.md). Practices in small groups with rotating roles and peer checklist feedback.
+4. **Prove** (demonstrate mastery): [Performance-Based Assessment](../elements/performance-based-assessment.md). Is video-assessed and scored by teachers and peers.
+5. **Do** (real performance): no wiki element named. Operates on real patients during clinical rotation.
+6. **Maintain** (sustain skill): [Drill & Practice](../elements/drill-practice.md). Maintains skill level through constant practice and staged examinations.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

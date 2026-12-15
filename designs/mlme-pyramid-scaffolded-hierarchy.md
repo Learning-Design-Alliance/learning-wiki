@@ -39,6 +39,17 @@ The MLME course is organized as a pyramid representing scaffolded instruction, i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curiosity foundation** (Motivate): no wiki element named. Establish curiosity and self-motivation as the base attitude of the pyramid.
+2. **Foundational STEM knowledge** (Orient): [Procedural Information](../elements/procedural-information.md). Provide basic matrix operations and programming syntax in the first project, with later material given just-in-time.
+3. **Introduction level** (Instruct): [Provide guidance](../elements/provide-guidance.md). Teach core ML theories and techniques with full guidance at the base of mastery.
+4. **Application level** (Practice): [Practice](../elements/practice.md). Practice algorithms on publicly available datasets as guidance begins to reduce.
+5. **Advanced level** (Integrate): no wiki element named. Cover thermal theory topics and complete the four integrative projects with reduced guidance.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 
 - [Persona progression model: a four-stage AI-instructor persona (Guide→Collaborator→Peer→Launcher) operationalizing the Gradual Release of Responsibility framework for AI-mediated instruction](persona-progression-model-ai-instruction.md)

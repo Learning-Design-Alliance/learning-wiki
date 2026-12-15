@@ -42,6 +42,13 @@ A created complex of teachware comprising the course program and lecture course 
 - [High Tech Lab Equipment Higher Concept Acquisition](../claims/high-tech-lab-equipment-higher-concept-acquisition.md) [+M]
 - [Forming Stage Integration Design Creative Gains](../claims/forming-stage-integration-design-creative-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture course** (teach fundamentals): [Conceptual Overviews](../elements/conceptual-overviews.md). Delivers the lecture course on the bases of electrophysical and electrochemical methods of processing of materials.
+2. **Guided lab workshop** (guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Works through methodical-recommendation tasks explaining production processes from the point of view of Physics and Chemistry.
+3. **Research experiments** (experiment): [Experimentation](../elements/experimentation.md). Conducts educational and research experiments on the laboratory installations to find optimum processing modes.
+4. **Mastery tests** (assess mastery): [Assess performance](../elements/assess-performance.md). Takes educational tests determining the level of mastering basic concepts.
+
 ## Related Designs
 - 
 

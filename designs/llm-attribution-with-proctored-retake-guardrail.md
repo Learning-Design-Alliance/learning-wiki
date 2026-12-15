@@ -44,6 +44,13 @@ Rather than banning or unconditionally allowing LLMs, the course permits their u
 - [Dura Updates Higher Music Caring Perception](../claims/dura-updates-higher-music-caring-perception.md) [+W]
 - [Help Seeking Decline Then Rise Dura Semester](../claims/help-seeking-decline-then-rise-dura-semester.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **LLM-assisted assignments** (produce): [Submission](../elements/submission.md). Complete programming assignments with permitted LLM use, attaching the required attribution statement to every code file.
+2. **Proctored test** (assess): [Assess performance](../elements/assess-performance.md). Take the proctored assessment that now carries the increased grade weight.
+3. **Office-hours review** (feedback): [Provide Feedback](../elements/provide-feedback.md). Review the first test attempt with a TA or instructor in office hours.
+4. **Proctored retake** (reassess): [Reassessment](../elements/reassessment.md). Retake the test in class to demonstrate mastery of the assignment-aligned skills without assistance.
+
 ## Related Designs
 - 
 

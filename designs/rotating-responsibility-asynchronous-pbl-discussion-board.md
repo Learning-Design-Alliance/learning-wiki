@@ -43,6 +43,14 @@ This pattern operationalises the PBL responsibility principle online: each week 
 - [Online Pbl Statistics Similar Exam Outcomes](../claims/online-pbl-statistics-similar-exam-outcomes.md) [+M]
 - [Online Group Higher Motivation Interaction Elaboration](../claims/online-group-higher-motivation-interaction-elaboration.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rotating responsibility** (rotate responsibility): no wiki element named. A different group of 2–4 students takes responsibility for the weekly task each week.
+2. **First answer** (answer first): no wiki element named. The responsible group posts a first answer within 3–4 days of the discussion board opening.
+3. **Open discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Other students join the discussion on the board.
+4. **Summary to tutor** (summarise): [Submission](../elements/submission.md). Those responsible summarise solutions for the tutor by a deadline.
+5. **Tutor feedback** (give feedback): [Feedback](../elements/feedback.md). The tutor reviews the summary and delivers recorded audiovisual feedback via Blackboard, adding illustrations or additional reading where needed.
+
 ## Related Designs
 - 
 

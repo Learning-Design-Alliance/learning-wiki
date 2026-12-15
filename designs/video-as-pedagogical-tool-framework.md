@@ -39,6 +39,13 @@ The article grounds its work in a framework assuming people learn best when acti
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study video of student reasoning** (analyze): [Video-Based Reflection](../elements/video-based-reflection.md). In a facilitated context, teachers study videos of student reasoning.
+2. **Rewind and re-watch** (review): [Reflection](../elements/reflection.md). Because video is not live, teachers rewind, re-watch, review, and reflect for analytic thinking.
+3. **Discern what is important** (notice): no wiki element named. Teachers discern what is important in the student reasoning shown.
+4. **Compare with lived experience** (connect): no wiki element named. Teachers compare the video's reasoning with their own lived experiences.
+
 ## Related Designs
 - 
 

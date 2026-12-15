@@ -46,6 +46,12 @@ A training course for medical and nursing staff at a tertiary pediatric center b
 ## Patterns Used
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing pediatric emergency management and interprofessional teamwork by having physicians and nurses work through profession-specific virtual patient encounters with feedback as preparation, then enact team scenarios on manikin-simulated patients with debriefing from physician–nurse tutor tandems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual patient preparation** (individual rehearsal): [Simulation](../elements/simulation.md). Work through mandatory profession-specific virtual patient emergency encounters with questions and feedback.
+2. **Hands-on team training** (team practice): [Simulation](../elements/simulation.md). Enact pediatric emergency scenarios on manikins in interprofessional teams of two physicians and two nurses.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Review the team scenario with a physician–nurse tutor tandem.
+
 ## Related Designs
 
 - [Online-only eight-week competency-based medical course with virtual patient encounters (Microsoft Teams, BYOD)](online-only-competency-course-teams-virtual-patients.md)

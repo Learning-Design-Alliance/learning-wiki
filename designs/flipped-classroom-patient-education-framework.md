@@ -42,6 +42,16 @@ The article applies the flipped classroom—an approach that transfers didactic 
 - [Flipped Classroom Increased Daily Treatment Understanding](../claims/flipped-classroom-increased-daily-treatment-understanding.md) [+M]
 - [Flipped Classroom Patient Education Reduced Anxiety](../claims/flipped-classroom-patient-education-reduced-anxiety.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content in advance** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). The patient receives the didactic treatment content before the appointment, generally as a pre-recorded lecture.
+2. **Digest and formulate questions** (self-paced study): no wiki element named. The patient digests the information and formulates questions at their own pace before the appointment.
+3. **Understanding check** (assess understanding): no wiki element named. The educator gains awareness of the patient's understanding to shape the session.
+4. **Collaborative appointment** (apply learning): [Class Discussion](../elements/class-discussion.md). Appointment time is repurposed for collaborative, question-based learning at a higher order.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

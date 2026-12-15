@@ -43,6 +43,16 @@ The article describes jigsaw as a cooperative learning structure in which "stude
 - [Jigsaw Higher Material Recognition Posttest](../claims/jigsaw-higher-material-recognition-posttest.md) [+M]
 - [Jigsaw Positive Student Opinions](../claims/jigsaw-positive-student-opinions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Portion assignment** (assign): no wiki element named. Each member is assigned a distinct portion of the material to learn and later teach.
+2. **Responsibility briefing** (orient): no wiki element named. Members are informed about their responsibilities for the group work.
+3. **Expert-group learning** (learn): [Expert Groups](../elements/expert-groups.md). Students learn their assigned portion as experts in jigsaw groups with peers from other home groups.
+4. **Home-group teaching** (teach): [Peer Teaching](../elements/peer-teaching.md). Students return to their home groups and teach their portion to the group.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - Cooperative Learning

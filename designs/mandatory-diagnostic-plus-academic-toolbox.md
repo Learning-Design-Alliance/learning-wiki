@@ -43,6 +43,14 @@ The authors attribute the SSC's success to three design characteristics: compuls
 - [Ssc Improved Gpa And Removed Probation](../claims/ssc-improved-gpa-and-removed-probation.md) [+M]
 - [Ssc Motivation Changes Test Anxiety Self Efficacy](../claims/ssc-motivation-changes-test-anxiety-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mandatory registration** (enroll): no wiki element named. At-risk students are required to register for the student success course rather than opting in voluntarily.
+2. **Diagnostic assessment** (diagnose): [Assess performance](../elements/assess-performance.md). Students take a diagnostic assessment that measures their learning-strategy strengths and weaknesses.
+3. **Individual feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Students receive individual feedback on their results, framed as performance that effort can change.
+4. **Academic toolbox** (skill-building): [Provide guidance](../elements/provide-guidance.md). The course develops an academic toolbox of cognitive, metacognitive, and self-governance skills.
+5. **Repeated application** (practice): [Drill & Practice](../elements/drill-practice.md). Students hone those toolbox skills by applying them repeatedly across opportunities.
+
 ## Related Designs
 - [Student Success Course Msvu](student-success-course-msvu.md)
 

@@ -41,6 +41,15 @@ The article's footprinting pedagogy is "a cyclical process of defining, calculat
 ### Claims
 - [Classroom Footprinting Activity Sequence](classroom-footprinting-activity-sequence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define the footprint problem** (frames scope): no wiki element named. Students define the footprint problem and the scope choices that will shape their results.
+2. **Calculate and measure** (computes): [Data Analysis](../elements/data-analysis.md). Students carry out the footprint computations transparently, with full access to what is done.
+3. **Reflect on results** (surfaces decisions): [Reflection](../elements/reflection.md). Students reflect on how their definitional decisions produced the result, not just the answer.
+4. **Instructor pushes on assumptions** (challenges): [Structured Questioning](../elements/structured-questioning.md). When a preliminary footprint is unrealistic, the instructor surfaces the unstated assumptions behind it.
+5. **Return to quantitative discussion** (re-examines): [Class Discussion](../elements/class-discussion.md). Students go back into discussion of the quantities, sharing tips, work, and sources.
+6. **Refine definition and computation** (revises): [Model Revision](../elements/model-revision.md). Students rework the problem definition and recompute a more realistic footprint.
+
 ## Related Designs
 - 
 

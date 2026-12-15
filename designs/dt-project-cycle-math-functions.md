@@ -40,6 +40,22 @@ A unit-level instructional pattern combining direct instruction with a project c
 ### Claims
 - [Dt Tl Questionnaire Workshop Project Differences](../claims/dt-tl-questionnaire-workshop-project-differences.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its five-phase design thinking cycle (empathize, define, ideate, prototype, test) as an iterative design cycle in which student teams generate, build, and test prototype solutions that apply mathematical functions to real local and national problems
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project setup** (prepare): no wiki element named. The teacher gives the project rules and forms random work teams before the project starts.
+2. **Direct instruction** (teach): [Direct instruction](../elements/direct-instruction.md). The teacher provides direct instruction on the relevant mathematical function concepts before projects begin.
+3. **Empathize** (understand): no wiki element named. Students start the DT project cycle by empathizing, yielding an assessment artifact.
+4. **Define** (frame): no wiki element named. Students define the problem in the second DT phase, yielding an assessment artifact.
+5. **Ideate** (generate): no wiki element named. Students generate ideas in the third DT phase, yielding an assessment artifact.
+6. **Prototype** (build): no wiki element named. Students build prototypes scored by rubric in the fourth DT phase.
+7. **Testing** (test): no wiki element named. Students test their solutions in the final DT phase, yielding an assessment artifact.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

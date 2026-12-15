@@ -42,6 +42,13 @@ The study's central framework for improving simulation training for non-operatin
 - [Evt Simulation Did Not Capture Clinical Challenges](../claims/evt-simulation-did-not-capture-clinical-challenges.md) [+M]
 - [Clinical Evt Disorganised Teamwork](../claims/clinical-evt-disorganised-teamwork.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Inclusive scenario design** (co-design): [Problem Scenario](../elements/problem-scenario.md). All professional groups, particularly anaesthesia, give active input to designing NORA scenarios from the outset.
+2. **NORA team simulation** (practice): [Simulation](../elements/simulation.md). Multidisciplinary emergency teams run scenarios that train realistic task interactions and haemodynamic challenges.
+3. **Multidisciplinary debrief** (reflection): [Debrief](../elements/debrief.md). The whole team debriefs with active input from every professional group, not just one discipline.
+4. **Iterative improvement** (refine): no wiki element named. Engagement of all disciplines continues as an ongoing, iterative improvement of the training.
+
 ## Related Designs
 - 
 

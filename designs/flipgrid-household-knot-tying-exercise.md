@@ -40,6 +40,14 @@ A remote skills-training element in which final-year medical students view a sur
 - [Adapted Osats Good Interrater Reliability](../claims/adapted-osats-good-interrater-reliability.md) [+M]
 - [Positive Experiential Social Online Skills Learning](../claims/positive-experiential-social-online-skills-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch demonstration** (model): [Demonstration](../elements/demonstration.md). Students view a surgeon's video demonstration of one-handed knot-tying on Flipgrid.
+2. **Home practice** (practice): [Practice](../elements/practice.md). Students practice one-handed knot-tying at home using household items like string or a shoelace.
+3. **Record and upload** (submit): [Submission](../elements/submission.md). Students record video attempts and upload them for blinded scoring.
+4. **Blinded scoring** (assess): [Assess performance](../elements/assess-performance.md). Uploaded attempts are scored blind with an adapted OSATS rubric.
+5. **Instructor response** (acknowledge): no wiki element named. The instructor views, likes, and briefly comments on each submission within 24–48 hours without formal feedback.
+
 ## Related Designs
 - 
 

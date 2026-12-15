@@ -43,6 +43,14 @@ PsychCare Quest is a newly developed, non-commercial board game created for this
 - [Gbl Improves Self Directed Learning Nursing](../claims/gbl-improves-self-directed-learning-nursing.md) [+M]
 - [Gbl Improves Academic Self Efficacy Nursing](../claims/gbl-improves-academic-self-efficacy-nursing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group play** (organize): no wiki element named. Students play the spiral board game together in groups of four.
+2. **Answer by difficulty** (retrieve): [Practice Testing](../elements/practice-testing.md). The group answers multiple-choice questions from the difficulty set the Easy/Medium/Hard die indicates.
+3. **Advance six spaces** (reinforce): no wiki element named. Correct answers advance the group six spaces along the spiral board.
+4. **Obstacle scenario** (apply): [Problem Scenario](../elements/problem-scenario.md). At the obstacles at squares 18, 36, 54, and 72 the group faces open-ended scenario questions from the scenario cards.
+5. **Guided hints** (scaffold): [Provide guidance](../elements/provide-guidance.md). The group may draw on up to three guided hints per session.
+
 ## Related Designs
 
 - [Custom Python board game for hypertension pharmacotherapy with three difficulty levels](python-board-game-hypertension-gbl.md)

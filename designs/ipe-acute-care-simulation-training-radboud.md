@@ -47,6 +47,11 @@ A three-hour high-fidelity simulation training in which four nursing and four me
 - [No Iccas Difference Interprofessional Vs Uniprofessional Simulation](../claims/no-iccas-difference-interprofessional-vs-uniprofessional-simulation.md) [+M]
 - [Four Qualitative Ipe Simulation Themes](../claims/four-qualitative-ipe-simulation-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interprofessional scenario simulation** (practice): [Simulation](../elements/simulation.md). In interprofessional pairs, work through three deteriorating-patient scenarios applying the ABCDE-method.
+2. **Plenary debriefing** (reflect): [Debrief](../elements/debrief.md). Debrief as a whole group, focusing on interprofessional collaboration and communication.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,14 @@ The framework fuses science, technology, art, and math modules into Shaolin Staf
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): teaching science, technology, art, and math in separate focused modules (kinematics/mechanics, video analysis, culture/choreography, angles-speed-acceleration) that are then combined in the shared Shaolin Staff movement-analysis and performance work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Science module** (Introduce principles): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the principles of human kinematics and mechanics underlying Shaolin Staff movement.
+2. **Technology module** (Quantify movement): [Data Analysis](../elements/data-analysis.md). Has learners quantitatively improve their movements using video analysis software.
+3. **Art module** (Cultural grounding): no wiki element named. Engages learners with Shaolin culture and choreography.
+4. **Mathematics module** (Quantify motion): no wiki element named. Teaches angles, speed, and acceleration as applied to staff movement.
+5. **Integrated performance work** (Combine disciplines): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Combines the separate modules in shared Shaolin Staff movement-analysis and performance work.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ A required Level I core course in the Medical Library Association's Systematic R
 - [Srss Course Pre Post Knowledge Gains](../claims/srss-course-pre-post-knowledge-gains.md) [+W]
 - [Srss Course Feedback Iterative Adjustment](../claims/srss-course-feedback-iterative-adjustment.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access setup** (onboard): no wiki element named. Adds participants to a Slack channel and gives them access to the OSF course site.
+2. **Pre-test** (diagnose): [Assess performance](../elements/assess-performance.md). Gauges entering searching knowledge with a five-question pre-test.
+3. **Four modules** (instruct): no wiki element named. Teach comprehensive search strategy development, controlled vocabulary use, PRESS peer review, and PRISMA-S reporting via the course site's readings, handouts, and slides.
+4. **Breakout search-building** (apply): [Practice](../elements/practice.md). Has breakout groups build an abbreviated three-concept search rather than a full systematic review search.
+5. **Post-test** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Gives the identical post-test at the end of the course to capture knowledge gains.
+
 ## Related Designs
 - 
 

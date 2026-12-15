@@ -39,6 +39,11 @@ An instructional element consisting of three 20-minute classroom sessions (appro
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit lesson on request strategies** (present): [Direct instruction](../elements/direct-instruction.md). Displays typical request strategies by level of imposition and explains the hearer-oriented nature of Spanish requests.
+2. **Implicit sessions with film clips** (practice): [Practice](../elements/practice.md). Categorizes request clips from popular Spanish films in a more implicit approach.
+
 ## Related Designs
 
 - [Three-lesson explicit pragmatic intervention sequence on compliment sequences](three-lesson-compliment-pragmatic-intervention.md)

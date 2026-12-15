@@ -41,6 +41,13 @@ A proposed undergraduate course built on physics but connected to chemistry, mat
 ### Claims
 - [Multidisciplinary Curriculum Stem Retention](../claims/multidisciplinary-curriculum-stem-retention.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (Builds underlying science): [Conceptual Overviews](../elements/conceptual-overviews.md). Learn the basic sciences behind each widely used technique.
+2. **Laboratory practice** (Develops hands-on skill): [Practice](../elements/practice.md). Use the technique in laboratories.
+3. **Data analysis** (Interprets results): [Data Analysis](../elements/data-analysis.md). Analyze data produced with the technique.
+4. **Real-world application** (Applies to authentic problems): [Application of Knowledge](../elements/application-of-knowledge.md). Apply the technique to real problems in fields like medicine and clean energy.
+
 ## Related Designs
 
 - Three Mode Multidisciplinary Course Delivery

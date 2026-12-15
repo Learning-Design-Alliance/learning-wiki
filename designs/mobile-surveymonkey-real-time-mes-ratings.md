@@ -39,6 +39,13 @@ A real-time data-collection setup in which, 'Using a mobile device (e.g., PDA; i
 ### Claims
 - Within Day Variance Dominates Motivation Engagement [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly reminder** (prompt): no wiki element named. Students receive reminders and encouragement at the start of each week to keep reporting.
+2. **Mobile self-rating** (record): [Self-Monitoring](../elements/self-monitoring.md). Students rate their own motivation and engagement into SurveyMonkey from a mobile device.
+3. **Repeated daily ratings** (repeat): no wiki element named. Learners repeat the ratings up to three times each school day across four weeks.
+4. **Individualized re-prompt** (sustain): no wiki element named. Students whose response rates decline receive individualized reminders to resume reporting.
+
 ## Related Designs
 - 
 

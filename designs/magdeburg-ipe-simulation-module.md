@@ -46,6 +46,14 @@ A newly developed IPE module at the University Medical Center Magdeburg spanning
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its seminar as prebriefing students on roles and feedback rules, enacting the SBAR handover and interprofessional ward-round scenarios, and closing with structured instructor-led debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (instruct): no wiki element named. Deliver foundational interprofessional content in two lectures totalling 135 minutes.
+2. **Prebrief** (prepare): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Prebrief students on roles and feedback rules, including Belbin team-role reflection.
+3. **SBAR handover scenario** (practice): [Simulation](../elements/simulation.md). Enact an SBAR emergency handover scenario.
+4. **Ward-round role-play** (practice): [Role-Playing](../elements/role-playing.md). Enact an interprofessional ward-round scenario, taking the roles of physician, medical student, nurse, social worker and patient.
+5. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Close the scenarios with structured debriefing led by experienced instructors.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ sources:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient in the virtual space** (Guide): [Provide guidance](../elements/provide-guidance.md). Visitors find their position in the 3D galaxy space with a mediator's help.
+2. **Explore the galaxy point cloud** (Explore): [Simulation](../elements/simulation.md). Manipulate the 100 Mpc cloud of ~10,000 galaxies as a 3D object in the planetarium.
+3. **Discover gravitation's role** (Discover): no wiki element named. See how gravity shapes matter distribution, including the Local Group's fall toward Virgo.
+
 ## Related Designs
 - 
 

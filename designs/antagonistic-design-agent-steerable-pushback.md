@@ -44,6 +44,13 @@ An LLM-powered agent built in Miro (Next.js, Miro SDK, GPT-4.1, Whisper, GPT-4o)
 - [Antagonistic Agent Broadens Stakeholder Coverage](../claims/antagonistic-agent-broadens-stakeholder-coverage.md) [+M]
 - [Idea Deletion Requires Stakeholder Friction](../claims/idea-deletion-requires-stakeholder-friction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual exploration** (anchor): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The designer explores and expresses the design context through text, visuals, and think-aloud so pushback can be anchored in it.
+2. **First pushback round** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). The agent generates four pushback points, each pairing a stakeholder perspective with a specific challenge, anchored in the designer's current proposal.
+3. **Steering** (steer): no wiki element named. The designer tags each point useful, not useful, or custom and sets Consensus or Command frames to steer the design direction.
+4. **Second pushback round** (adapt): [Cognitive Conflict](../elements/cognitive-conflict.md). The agent generates a second round of stakeholder pushback informed by the designer's steering.
+
 ## Related Designs
 - 
 

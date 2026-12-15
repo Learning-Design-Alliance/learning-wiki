@@ -45,6 +45,9 @@ This framework teaches Markov Chain Monte Carlo through an analogy between popul
 - Ergodicity Balance Guarantee Convergence [+M]
 - Correlated Mcmc Data Effective Sample Size [+M]
 
+## Patterns Used
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): teaching MCMC by running the analogy sequence: anchoring on the abstract target (Markov chain sampling), reviewing the familiar analog of population flow between cities, mapping its features onto MCMC concepts (population equilibrium to stationary sampling, flow balance to the Metropolis heat-bath balance condition, convergence to ergodicity), and having students apply the mapping by designing random walk rules that satisfy ergodicity and balance
+
 ## Related Designs
 - 
 

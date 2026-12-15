@@ -42,6 +42,16 @@ STAR Lite is a one-semester advising intervention for undergraduate students on 
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Invitation into program** (Recruit): no wiki element named. Identifies eligible probation students with undeclared majors and invites them into the one-semester intervention.
+2. **Recurring advisor meetings** (Guide): [Provide guidance](../elements/provide-guidance.md). Meets with an assigned advisor at least three times during the semester, with support tailored to individual student needs.
+3. **Cohort peer support** (Connect): [Peer Interaction](../elements/peer-interaction.md). Works together with a cohort of peers to share experiences and build community support.
+
+## Principles Applied
+- [Strengths-based Approach](../principles/strengths-based-approach.md)
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

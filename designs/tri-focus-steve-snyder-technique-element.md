@@ -39,6 +39,11 @@ TFSST is the comparison technique in this study. The article states it "is a tec
 ### Claims
 - [Ht More Effective Than Tfsst Reading Comprehension](../claims/ht-more-effective-than-tfsst-reading-comprehension.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explain the technique** (instruct): [Direct instruction](../elements/direct-instruction.md). Teachers explain the TFSST technique as clearly as possible before the teaching and learning process begins.
+2. **Fun peripheral reading** (practice): no wiki element named. Students do fun reading activities that train tri-focus peripheral reading of more than one word at a time, with no direct correction of mistakes.
+
 ## Related Designs
 - 
 

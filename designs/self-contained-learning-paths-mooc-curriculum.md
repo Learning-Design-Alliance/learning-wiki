@@ -39,6 +39,13 @@ The nine-course quantum curriculum is organized into three pillars (introduction
 ### Claims
 - [Openhpi Quantum Mooc Recommended Learning Paths Followed](../claims/openhpi-quantum-mooc-recommended-learning-paths-followed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a learning path** (choose): [Learner Choice](../elements/learner-choice.md). Participants pick the self-contained path that matches their interests and prior knowledge.
+2. **Orient to the structure** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners watch the first video of each course for information on the structure.
+3. **Follow the prerequisite path** (progress): no wiki element named. Learners take courses in an order where each builds on the knowledge of its predecessors.
+4. **Revisit topics from new perspectives** (reinforce): no wiki element named. Learners meet key topics again from different perspectives across the courses.
+
 ## Related Designs
 - 
 

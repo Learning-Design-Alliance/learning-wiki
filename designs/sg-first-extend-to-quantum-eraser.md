@@ -44,6 +44,13 @@ The article recommends that instructors in the Stern-Gerlach-first paradigm go b
 - Quantum Eraser Filters Half The Atoms [+M]
 - Analyzer Loop No Measurement State Unchanged [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stern-Gerlach foundation** (prerequisite): no wiki element named. Enter with prerequisite knowledge from current textbook coverage of the Stern-Gerlach experiment.
+2. **Quantum-eraser extension** (extension): no wiki element named. Goes beyond textbook coverage by adding the delayed-choice quantum-eraser variant early, extending the analyzer-loop treatment to a new context.
+3. **Reinforce core notions** (reinforce): no wiki element named. Reinforces notions of changes of basis functions, quantum superpositions, quantum measurement, and complementarity via which-way information.
+4. **Dispel measurement misconceptions** (confront): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Dispels common misconceptions about when a measurement occurs and when a system is in a superposition of states.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,14 @@ The project's model supports teachers during a "planetarium presentations unit" 
 - [Student Wwt Tours Avoid Text](../claims/student-wwt-tours-avoid-text.md) [+M]
 - [Uw Mobile Planetarium Six Month Reach](../claims/uw-mobile-planetarium-six-month-reach.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **WWT demo visit** (demonstrate): [Demonstration](../elements/demonstration.md). The team demonstrates WWT tour creation and checks in with each student group when the teacher is not trained.
+2. **Topic selection** (choose): no wiki element named. Small groups choose an astronomy topic for their tour.
+3. **Storyboarding** (plan): [Creating Visual Representations](../elements/creating-visual-representations.md). Each group storyboards a short 3-5 minute presentation using WWT imagery.
+4. **Tour build** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Groups build the tour together, recording a voiceover or memorizing narration instead of reading from scripts.
+5. **Dome presentation day** (present): [Public Display](../elements/public-display.md). Groups present their finished tours to peers inside the mobile planetarium.
+
 ## Related Designs
 - 
 

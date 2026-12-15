@@ -42,6 +42,13 @@ DR-TA, created by Stauffer (1969) and adapted by Tierney et al. (1995), is a stu
 - [Dr Ta Higher English Reading Comprehension Than Traditional](../claims/dr-ta-higher-english-reading-comprehension-than-traditional.md) [+M]
 - [Dr Ta Pretest Posttest Reading Gain](../claims/dr-ta-pretest-posttest-reading-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (anticipate): [Prediction](../elements/prediction.md). Guess the overall content of the text before starting to read.
+2. **Set objectives** (set purpose): [Pre-Reading Activities](../elements/pre-reading-activities.md). Turn their guesses into objectives that guide the reading.
+3. **Read silently** (read): [Assigned Readings](../elements/assigned-readings.md). Read the teacher-selected segmented text on their own.
+4. **Prove** (verify): no wiki element named. Answer proof questions that check their predictions against the text, repeating the cycle.
+
 ## Related Designs
 - 
 

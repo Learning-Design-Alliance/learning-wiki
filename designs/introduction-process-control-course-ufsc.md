@@ -40,6 +40,13 @@ The course sequences conceptual process notions (process, actuators and sensors,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Process notions** (establish foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts the sequence with the basic conceptual notions of processes, variables, disturbances and open- and closed-loop operation before any modelling.
+2. **First-order modelling** (build models): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves from the basic notions to first-order modelling and system characteristics once foundational concepts are in place.
+3. **Control techniques** (introduce techniques): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Then takes up the industrial control techniques in rising sophistication, from on-off through proportional and PI to PID.
+4. **Practical topics** (add refinements): no wiki element named. Extends the control techniques with practical topics such as set-point weighting, anti-windup and noise filtering.
+
 ## Related Designs
 - 
 

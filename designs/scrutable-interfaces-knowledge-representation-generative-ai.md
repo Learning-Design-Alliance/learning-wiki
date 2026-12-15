@@ -43,6 +43,16 @@ Scrutable interfaces use a knowledge representation, such as a concept map, to s
 - [Concept Catalyst Concept Map Supports Teacher Reflection](../claims/concept-catalyst-concept-map-supports-teacher-reflection.md) [+M]
 - [Concept Catalyst Outputs Inspire Practice Reflection](../claims/concept-catalyst-outputs-inspire-practice-reflection.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build concept map** (externalize): [Concept Map](../elements/concept-map.md). The teacher creates a concept map of their curriculum that feeds the AI's inputs.
+2. **Generate outputs** (produce): no wiki element named. The GPT model produces outputs that change in response to the map, with no need to understand its internals.
+3. **Scrutinize and edit inputs** (iterate): no wiki element named. The teacher reflects on and directly edits the map's inputs to steer outputs toward desired outcomes.
+4. **Reflect on practice** (reflect): no wiki element named. The concept map and model outputs prompt the teacher to reflect on their curriculum and scaffold design.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Four-model ITS architecture with inner and outer loop pedagogical model](script-four-model-architecture-inner-outer-loop.md)

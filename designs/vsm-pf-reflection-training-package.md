@@ -41,6 +41,19 @@ The article describes an experiential learning teacher/educator training package
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Videotaped instruction** (perform): no wiki element named. Teachers of children with autism instruct a student (learn unit implementation) while the interaction is videotaped.
+2. **Checklist self-scoring** (self-assess): [Self-Assessment](../elements/self-assessment.md). Teachers score their own videotaped performance using the TPRA Abbreviated Version procedural checklist.
+3. **Performance feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Teachers receive corrective feedback on their scored performance in a performance feedback session.
+4. **Written reflection journal** (reflect): [Individual Reflection](../elements/individual-reflection.md). Teachers independently complete a written reflection journal after the performance feedback session.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Self-monitoring](../principles/self-monitoring.md)
+- [Reflection](../principles/reflection.md)
+- [Journaling](../principles/journaling.md)
+
 ## Related Designs
 - 
 

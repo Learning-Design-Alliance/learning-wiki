@@ -44,6 +44,16 @@ The article presents a didactic model that is "a selection of aspects from diffe
 - [Didactic Model Reading Writing Delayed Gains](../claims/didactic-model-reading-writing-delayed-gains.md) [+M]
 - [Didactic Model Vocabulary Delayed Gains](../claims/didactic-model-vocabulary-delayed-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reception and Assimilation** (Comprehend input): [Practice](../elements/practice.md). Learners take in the English temporal system through comprehension-based exercises.
+2. **Accommodation** (Raise awareness): no wiki element named. Learners consciously attend to tense and aspect forms and translate to adjust their understanding of the temporal system.
+3. **Production** (Produce language): [Practice](../elements/practice.md). Learners reconstruct texts and write freely to use the temporal system in their own English.
+4. **Self-Assessment** (Self-evaluate): [Self-Assessment](../elements/self-assessment.md). Learners keep an ongoing journal to judge their own progress through the model.
+
+## Principles Applied
+- [Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale](../principles/harmonize-opposites-in-educational-change.md)
+
 ## Related Designs
 - 
 

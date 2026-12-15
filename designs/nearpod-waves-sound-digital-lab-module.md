@@ -41,6 +41,15 @@ A digital learning module for the topic "Waves, Sound, and Sound Propagation" bu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content delivery** (Deliver content): no wiki element named. Receives waves-and-sound instruction through interactive slides in the Nearpod environment.
+2. **Hands-on investigation** (Demonstrate): [Demonstration](../elements/demonstration.md). Explores wave behavior through a slinky demonstration and rubber-band vibration investigations.
+3. **Embedded simulation** (Explore): [Simulation](../elements/simulation.md). Interacts with embedded simulations of waves and sound.
+4. **Embedded questions** (Assess): [Formative Assessment](../elements/formative-assessment.md). Answers embedded questions that formatively assess physics concepts.
+5. **Real-time feedback** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). Receives teacher feedback while the teacher monitors progress in real time.
+6. **Student-paced mode** (Self-pace): no wiki element named. Works through the module at their own pace.
+
 ## Related Designs
 - 
 

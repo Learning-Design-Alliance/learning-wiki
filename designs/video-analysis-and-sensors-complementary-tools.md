@@ -43,6 +43,13 @@ The article proposes that video analysis and smartphone sensors are two compleme
 ### Claims
 - Video Analysis Double Differentiation Noisier Than Gyroscope [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Record the experiment** (capture): no wiki element named. Film the experiment digitally while an app communicates with the smartphone hardware sensors and logs readings.
+2. **Extract quantities with each tool** (measure): no wiki element named. Derive distances or angular variables from the video in Tracker and velocity or acceleration from the sensors.
+3. **Corroborate across tools** (cross-check): no wiki element named. Use both technologies together in a setup to check that their different measures cohere or to obtain different physical quantities.
+4. **Compare techniques in class** (discuss): [Comparing Cases](../elements/comparing-cases.md). Compare the video-based and sensor-based measures side by side to discuss the experimental and numerical pros and cons of each.
+
 ## Related Designs
 - 
 

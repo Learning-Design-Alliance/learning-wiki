@@ -41,6 +41,13 @@ A semester-long sequence of five assignments that progresses "through the steps 
 ### Claims
 - [High Stakes Tree Construction Performance](../claims/high-stakes-tree-construction-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Character-by-taxon matrix** (Build foundation): [Data Analysis](../elements/data-analysis.md). Build a character-by-taxon matrix as the first basic skill.
+2. **Trait mapping on skeleton tree** (Apply traits): [Representational Drawing](../elements/representational-drawing.md). Map traits onto a skeleton tree.
+3. **Hand-construction techniques** (Learn techniques): [Practice](../elements/practice.md). Learn two hand-construction techniques, base-to-tips and tips-to-base, as homoplasy and polytomies are introduced.
+4. **Full tree construction** (Culminating performance): [Whole-task performance](../elements/whole-task-performance.md). Construct a large tree from a matrix of 25 hypothetical DNA sequence positions for 13 taxa.
+
 ## Related Designs
 - 
 

@@ -50,6 +50,14 @@ The Guanghua Cup was organized as two sections with seven stations: six operativ
 - [Participating schools invested substantial non-working-time precompetition training, averaging 44.76 ± 8.09 hours per participating student](../claims/guanghua-cup-precompetition-training-44-76-hours.md) [~W]
 - [Panel ratings track item difficulty strongly in five dental disciplines but weakly in prosthodontics and moderately in orofacial medicine](../claims/angoff-rating-item-difficulty-discipline-variation.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Precompetition training** (Build skills): [Drill & Practice](../elements/drill-practice.md). Students put in substantial hours of precompetition training in operative skills before the event.
+2. **Operative-skill stations** (Perform and assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams rotate through six hands-on dental skill stations, performing procedures under expert referees.
+3. **Knowledge competition** (Test knowledge): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). After the stations, teams compete in a multiple-choice test of oral disease theory.
+4. **Expert refereeing** (Score performance): [Assess performance](../elements/assess-performance.md). Referees trained on the announced standards score each team at every station.
+5. **Digital scoring** (Objectify results): [Self-Assessment](../elements/self-assessment.md). Digital objective evaluation systems reduce subjective bias and let students critically assess themselves.
+
 ## Related Designs
 
 - [Multi‐station OSCE design with dual raters, 4‐point rubrics and a piloted rating scale](multi-station-osce-rubric-assessment-design.md)

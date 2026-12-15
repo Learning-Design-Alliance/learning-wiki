@@ -41,6 +41,13 @@ The authors developed a didactic model whose target is to form students' creativ
 ### Claims
 - Experimental Groups Exceed Control Creative Independence [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnose creative potential** (baseline diagnosis): no wiki element named. Diagnose each student's level of creative potential, initial opportunities, cognitive activity and motivation before instruction begins.
+2. **Plan lessons** (prepare instruction): no wiki element named. The teacher plans lessons in compliance with the problems of forming students' creative independence.
+3. **Creative tasks and language situations** (creative practice): no wiki element named. Students work through frontal, collective, group and individual creative tasks and created creative language situations.
+4. **Correct formation level** (corrective adjustment): [Formative Assessment](../elements/formative-assessment.md). The teacher corrects the level of formation of students' creative independence as lessons proceed.
+
 ## Related Designs
 
 - [Methodic recommendations on English-language material for forming creative independence](methodic-recommendations-creative-independence-english.md)

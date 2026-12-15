@@ -47,6 +47,20 @@ LoIRQA is described as "an active, student-centred learning model" combining the
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its lesson sequence as a staged inquiry that moves eleventh-grade biology students from home-reading orientation through discovery, interactive demonstration, guided inquiry lesson and laboratory investigation, to answering, real-world application and hypothetical inquiry, with the inquiry levels providing progressively deeper stages toward critical and creative thinking
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Home reading** (Prepare): [Assigned Readings](../elements/assigned-readings.md). Read the biology material at home before class and produce a summary or mind map before the inquiry stages begin.
+2. **Discovery learning** (Explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Encounter the phenomenon through discovery learning as the first inquiry level after home reading.
+3. **Interactive demonstration and questioning** (Question): [Structured Questioning](../elements/structured-questioning.md). Take part in an interactive demonstration and pose questions on the material being studied.
+4. **Inquiry lesson** (Investigate): [Guided Inquiry](../elements/guided-inquiry.md). Work through a guided inquiry lesson as the next, deeper level of inquiry.
+5. **Inquiry laboratory** (Experiment): [Experimentation](../elements/experimentation.md). Carry out a laboratory investigation within the staged inquiry sequence.
+6. **Answering** (Respond): no wiki element named. Answer the questions raised from reading and questioning as the RQA strategy concludes.
+7. **Real-world application** (Apply): no wiki element named. Apply what was learned to real-world contexts as a later level of inquiry.
+8. **Hypothetical inquiry** (Extend): [Inquiry](../elements/inquiry.md). Pursue hypothetical inquiry, the deepest level, to develop critical and creative thinking.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - Rqa Reading Questioning Answering Strategy
 - Levels Of Inquiry Six Level Model

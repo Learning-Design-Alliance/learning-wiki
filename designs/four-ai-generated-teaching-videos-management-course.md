@@ -41,6 +41,12 @@ The study's materials are "four short teaching videos for a management course" d
 - [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](../claims/students-oppose-ai-videos-replacing-instructors.md) [-W]
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](../claims/human-made-videos-small-advantage-learning-experience.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch teaching video** (Deliver instruction): no wiki element named. Views one of four AI-generated short teaching videos covering management course content.
+2. **Rate learning experience** (Reflect on experience): no wiki element named. Rates their learning experience after each video.
+3. **Take final exam** (Assess learning): [Summative Assessment](../elements/summative-assessment.md). Completes a multiple-choice exam at the end covering the video content.
+
 ## Related Designs
 - 
 

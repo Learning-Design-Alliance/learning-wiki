@@ -45,6 +45,17 @@ The revised module pairs remote and in-person components: students watch pre-rec
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): The module assigns each component to a mode by what it does best—pre-recorded lectures and synchronous online problem-solving online, and small-group teaching, clinical skills practice and patient-centred sessions in person—under a course-level blend policy adopted for the ophthalmology module
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video lectures** (Prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students watch pre-recorded video lectures before the live online sessions.
+2. **Synchronous online sessions** (Apply): [Problem Scenario](../elements/problem-scenario.md). Students join live Blackboard Collaborate sessions working through problem solving, clinical vignettes and MCQs.
+3. **Small-group teaching** (Discuss): no wiki element named. Students attend in-person small-group teaching on the clinical attachment.
+4. **Clinical skills practice** (Practise): no wiki element named. Students practise clinical skills hands-on in practical in-person sessions.
+5. **Patient-led teaching** (Connect): no wiki element named. Students attend patient-led, patient-centred teaching sessions.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

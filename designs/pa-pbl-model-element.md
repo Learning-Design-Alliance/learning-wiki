@@ -51,6 +51,16 @@ PA-PBL is a blended model in which problem-based learning sessions are facilitat
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): its core sequence runs problem-centred rounds—problem-first exploration of department-approved cases, then self-directed learning and knowledge sharing—adapted to clinical history-taking with peer-tutor facilitation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case preparation** (framing): [Problem Scenario](../elements/problem-scenario.md). Groups prepare for the round with a department-approved case.
+2. **Problem exploration** (exploration): [Simulation](../elements/simulation.md). Students explore the problem for about 90 minutes by simulating clinical consultations and questioning the peer tutor as a patient.
+3. **Self-directed learning** (independent study): no wiki element named. Students spend a week in self-directed learning.
+4. **Knowledge sharing** (sharing): no wiki element named. Students share knowledge for about 60 minutes through whiteboard presentations reviewed by researchers.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,12 @@ The article describes a complete set of laboratory classes for a 1-year calculus
 
 - [The author argues that combining simulations with experiments helps students see the connection between them and understand their limitations](../claims/simulation-experiment-combination-builds-connection-awareness.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulate** (Model the phenomenon): [Simulation](../elements/simulation.md). Perform computer simulations of the module's physical phenomenon in Wolfram Mathematica.
+2. **Experiment** (Test in the lab): [Experimentation](../elements/experimentation.md). Design and conduct real laboratory experiments with equipment students can use and extend.
+3. **Compare** (Connect the two): [Data Analysis](../elements/data-analysis.md). Compare simulation predictions against experimental data to see each approach's connection and limitations.
+
 ## Related Designs
 - 
 

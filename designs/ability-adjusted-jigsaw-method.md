@@ -47,6 +47,18 @@ The ability-adjusted jigsaw method unites learning by design, learning together,
 ## Patterns Used
 - [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): its core research-and-teach jigsaw cycle, adapted so children become expert on one topic in ability-matched expert groups and then teach and integrate that knowledge in heterogeneous design groups
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design group with topic assignment** (distribute expertise): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Join a heterogeneous design group working on a complex, open-ended problem, with each child responsible for one topic assigned by ability level.
+2. **Expert group formation** (group by ability): [Expert Groups](../elements/expert-groups.md). Split into homogeneous expert groups of similar ability, each responsible for becoming expert on its topic.
+3. **Level-matched inquiry** (build expertise): no wiki element named. Work through inquiry assignments matched to the group's ability level to become experts on the topic.
+4. **Teach back in design group** (share knowledge): [Peer Teaching](../elements/peer-teaching.md). Return to the heterogeneous design group and share the topic expertise with peers.
+5. **Knowledge integration** (integrate knowledge): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Combine the separately learned topics into shared knowledge for the design, with worksheet support for sharing and integration.
+6. **Design and justify solution** (apply knowledge): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work together in the design group to design and justify a solution to the authentic problem.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - Be Cool Learning Environment
 

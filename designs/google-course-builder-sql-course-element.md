@@ -40,6 +40,15 @@ An introductory level SQL Course designed using Google Course Builder's infrastr
 
 - [The blended learning group showed a slight but statistically significant improvement in SQL test scores from the first-week mid-test to the final test](../claims/blended-group-slight-significant-gain-mid-to-final.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform orientation** (orient): [Provide guidance](../elements/provide-guidance.md). Watch an introductory video explaining how to use the platform and how to answer questions.
+2. **Level 1: database foundations** (foundations): [Conceptual Overviews](../elements/conceptual-overviews.md). Cover the database concept, design principles, database types, management systems, and an introduction to SQL.
+3. **Levels 2-3: SQL statements** (practice): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Learn and practice writing SQL statements progressing from simple to complex.
+4. **End-of-section editor exercises** (apply): [Practice](../elements/practice.md). Write SQL statements in the W3 SQL Tryit Editor at the end of each section.
+5. **Forum discussion** (discuss): no wiki element named. Take part in the discussion forums included on the platform.
+6. **Mid and final tests** (assess): [Assess performance](../elements/assess-performance.md). Take a first-week mid-test and a final SQL test.
+
 ## Related Designs
 - 
 

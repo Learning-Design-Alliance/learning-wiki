@@ -40,6 +40,16 @@ The Edu-Board Game is a complete physical, rule-based educational game containin
 - [N Gain Significantly Higher Edu Board Game Stad](../claims/n-gain-significantly-higher-edu-board-game-stad.md) [+M]
 - [Adjusted Posttest Difference Not Significant Stad Pbl](../claims/adjusted-posttest-difference-not-significant-stad-pbl.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join a STAD team** (team formation): [Cooperative Learning](../elements/cooperative-learning.md). Form small groups of three to five members within the STAD team-study stage.
+2. **Roll and move** (board progression): no wiki element named. Roll a die and advance along the zigzag pathway from START toward FINISH.
+3. **Solve the task space** (collaborative solving): [Learning Mechanic](../elements/learning-mechanic.md). Take a card from the LCM, GCF, or Bonus set and solve the task-space problem together.
+4. **Score or fall back** (consequence feedback): [Provide Feedback](../elements/provide-feedback.md). Earn 10 points for a correct answer or move the group two spaces backward for an incorrect one.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

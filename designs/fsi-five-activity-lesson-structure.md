@@ -40,6 +40,21 @@ Each FSI lesson follows five predictable activities: Sprint (~3 min) multiplicat
 ### Claims
 - 
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): runs each recurring intervention lesson as the same fixed routine — a warm-up reviewing familiar material, explicit whole-class teaching of targeted fraction content, guided game-based practice, and an independent Cool Down whose performance data informs subsequent lessons
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sprint** (build fluency): [Drill & Practice](../elements/drill-practice.md). Students complete rapid multiplication fluency practice.
+2. **Warm Up** (review): no wiki element named. Students review content from prior lessons.
+3. **Huddle** (deliver instruction): [Direct instruction](../elements/direct-instruction.md). The teacher delivers main instruction on new content with slides and manipulatives.
+4. **Game-based Practice** (practice retrieval): [Retrieval Practice](../elements/retrieval-practice.md). Students play retrieval-based games using individual whiteboards.
+5. **Cool Down** (assess learning): [Formative Assessment](../elements/formative-assessment.md). Students independently solve interleaved problems that serve as formative assessment.
+
+## Principles Applied
+- [Interleaving](../principles/interleaving.md)
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - [Concreteness Fading](../principles/concreteness-fading.md)
 

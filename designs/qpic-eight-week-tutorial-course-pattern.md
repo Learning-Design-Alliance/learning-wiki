@@ -40,6 +40,12 @@ The course structure was based roughly on that of an Oxford University postgradu
 ### Claims
 - [Qpic High Schoolers 82 Percent Pass Graduate Exam](../claims/qpic-high-schoolers-82-percent-pass-graduate-exam.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly video lecture** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Watch one video lecture per week in preparation for the tutorial.
+2. **Small-group tutorial** (discuss): [Discussion Sections](../elements/discussion-sections.md). Attend an hour-long tutorial of up to 15 students where a tutor facilitates discussion and exercise work.
+3. **Take-home exam** (assess): [Summative Assessment](../elements/summative-assessment.md). Complete the take-home exam over three weeks, double-marked like an Oxford postgraduate examination.
+
 ## Related Designs
 - 
 

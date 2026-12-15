@@ -45,6 +45,13 @@ The curriculum introduces quantum mechanics in its axiomatic structure restricte
 ## Patterns Used
 - [Analog Enactment Game](../patterns/analog-enactment-game.md): the curriculum opens with a CHSH card game whose rules reproduce quantum correlations, letting upper-secondary students experience Bell-inequality violation as a playable game before the two-state formalism and polarization implementation are mapped onto it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CHSH card game** (enact): [Learning Mechanic](../elements/learning-mechanic.md). Starting from classical states, play a CHSH card game whose rules reproduce quantum correlations, experiencing Bell-inequality violation as a playable game before any formalism.
+2. **Two-state formalism** (formalize): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Teach state vectors, superposition, measurement, and unitary evolution restricted to two-dimensional Hilbert spaces using only elementary linear algebra.
+3. **Polarization implementation** (embody): [Concrete Modeling](../elements/concrete-modeling.md). Map the qubit formalism onto light polarization, with wave plates as unitary transformations and polarizers as projective measurements.
+4. **Entanglement and Bell violation** (extend): no wiki element named. Carry the two-state formalism and its polarization implementation through entanglement to Bell-inequality violation.
+
 ## Related Designs
 - 
 

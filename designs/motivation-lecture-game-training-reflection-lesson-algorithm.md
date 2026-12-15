@@ -40,6 +40,13 @@ Classes held by tutors within the two courses followed a repeated four-step algo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivation** (spark interest): [Gain attention](../elements/gain-attention.md). Generates interest in the topic under discussion.
+2. **Lecture** (inform): [Direct instruction](../elements/direct-instruction.md). Informs the student through the lecture/workshop component.
+3. **Game training** (practice): [Practice](../elements/practice.md). Develops the material practically in the training workshop.
+4. **Reflection** (consolidate): [Reflection](../elements/reflection.md). Fixes and analyzes the information received.
+
 ## Related Designs
 
 - [Highly structured scripted tutoring lesson pattern: sequenced phonics routines, leveled book reading with prediction routines, immediate corrective feedback, and motivational games and points](structured-scripted-tutoring-lesson-pattern.md)

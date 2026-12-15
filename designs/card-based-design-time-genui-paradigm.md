@@ -41,6 +41,17 @@ The paper proposes organizing educational content as bounded, modality-agnostic 
 ### Claims
 - [Runtime Genui Too Late Costly Inequitable](../claims/runtime-genui-too-late-costly-inequitable.md) [+W]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): its authoring workflow runs the gated sequence in an instructor-facing setting: the instructor first sets criteria and the AI's role by defining the bounded card with its learning objective and allowed representation set, the GenAI engine then generates only within that constrained role (the defined variant set), and the instructor critically reviews and approves every generated variant before it is stored for deployment, keeping the final decision human
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive approved variant** (deliver): no wiki element named. The learner is served a pre-approved card representation (interactive, audio, simplified text, or low-bandwidth) from the repository, with no generation at runtime.
+2. **Runtime AI support** (assist): [Provide Feedback](../elements/provide-feedback.md). The client may invoke runtime AI to answer the learner's questions or provide feedback.
+
+## Principles Applied
+- [Universal Design For Learning](../principles/universal-design-for-learning.md)
+
 ## Related Designs
 - 
 

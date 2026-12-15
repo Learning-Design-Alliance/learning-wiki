@@ -42,6 +42,13 @@ The FSTT® is a force-sensing table used with a human analogue mannikin to teach
 ## Patterns Used
 - [Real-Time Data Representation](../patterns/real-time-data-representation.md): During SMT practice on the FSTT® mannikin, the table captures force–time data live and displays it as quantified measures (preload, peak force, time to peak force), giving students real-time visual feedback that links their thrust technique to its biomechanical formalism and lets them check performance against the trace
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practice SMT on the mannikin** (practice): [Practice](../elements/practice.md). Deliver spinal manipulative therapy thrusts on the FSTT® human analogue mannikin during lab practice.
+2. **See live force data** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive real-time visual feedback as quantified measures of preload, peak force and time to peak force.
+3. **Check against the trace** (self-check): [Self-Assessment](../elements/self-assessment.md). Check their thrust technique's biomechanics against the displayed force–time trace.
+4. **Automated force–time assessment** (assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have SMT force–time outcomes automatically analysed by standardized algorithms to measure performance.
+
 ## Related Designs
 - 
 

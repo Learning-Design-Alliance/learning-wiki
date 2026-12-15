@@ -41,6 +41,14 @@ A declarative memory task in which subjects viewed "a series of 60 unrelated Ger
 ### Claims
 - [Acute Cortisone Impaired Retrieval Declarative Memory](../claims/acute-cortisone-impaired-retrieval-declarative-memory.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task instruction** (instruct): no wiki element named. Learners are told explicitly to learn the words for immediate and delayed recall.
+2. **Study the word list** (encode): no wiki element named. Learners view 60 unrelated German nouns, each presented for 4 seconds on screen.
+3. **Immediate free recall** (assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Learners write down all the words they remember from the list.
+4. **Immediate recognition** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Learners identify the original words from a larger list with 60 additional distractors.
+5. **24-hour delayed test** (assess retention): no wiki element named. Learners retake free recall and recognition 24 hours after learning.
+
 ## Related Designs
 - 
 

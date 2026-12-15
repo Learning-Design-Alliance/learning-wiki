@@ -40,6 +40,12 @@ The article's instructional pattern moves from the plane mirror question, to the
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mirror question** (provoke): no wiki element named. Pose the plane mirror question to learners before any demonstration.
+2. **Glove demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Show that turning a left-handed glove inside-out makes it right-handed.
+3. **Knots** (concretize): no wiki element named. Use knots as tangible objects whose chirality is visually apparent.
+
 ## Related Designs
 - 
 

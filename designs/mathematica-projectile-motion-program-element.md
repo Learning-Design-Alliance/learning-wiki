@@ -39,6 +39,13 @@ A set of Mathematica worksheets the authors used as the experimental instruction
 ### Claims
 - [Mathematica Program Higher Projectile Achievement](../claims/mathematica-program-higher-projectile-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Symbolic solution** (model): no wiki element named. Study worksheets that solve the equations of motion symbolically with DSolve.
+2. **Parameter substitution and plotting** (visualize): [Simulation](../elements/simulation.md). Substitute parameter values such as x1=350 and g=9.8 and observe plotted trajectories.
+3. **Individual experimentation** (explore): [Experimentation](../elements/experimentation.md). Experiment individually with flight times and launch angles at home or at university.
+4. **Revise at any time** (consolidate): no wiki element named. Return to the program to learn and revise projectile motion whenever needed.
+
 ## Related Designs
 - 
 

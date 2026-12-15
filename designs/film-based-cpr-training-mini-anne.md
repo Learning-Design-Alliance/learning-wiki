@@ -39,6 +39,12 @@ A standardised whole-class CPR training method advocated by the Swedish Resuscit
 ### Claims
 - [Snl Students Higher Cpr Skill Scores Than Onl After Film Training](../claims/snl-students-higher-cpr-skill-scores-than-onl-after-film-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitated introduction** (Orient): [Provide guidance](../elements/provide-guidance.md). The teacher introduces the lesson and then facilitates, starting and pausing the film, giving advice and answering questions.
+2. **Film-guided manikin practice** (Practise): [Guided Practice](../elements/guided-practice.md). Each student follows the 31-minute Swedish instruction film on an individual Mini Anne manikin to practise the full CPR sequence.
+3. **Skills test** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Skills are measured with the modified Cardiff test performed on a Resusci Anne manikin.
+
 ## Related Designs
 - 
 

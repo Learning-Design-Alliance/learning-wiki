@@ -44,6 +44,19 @@ M-TBL is "TBL without the peer evaluation step, which is the final step in the o
 - [Mtbl Flipped Increases Critical Thinking Disposition](../claims/mtbl-flipped-increases-critical-thinking-disposition.md) [+M]
 - [Mtbl Flipped Increases Self Learning Time](../claims/mtbl-flipped-increases-self-learning-time.md) [+M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): runs the readiness-assurance-then-team-application sequence—pre-class videos gated by an individual readiness test followed by group work on simulated cases in permanent five-member teams—adapted by dropping peer evaluation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). View 30–45 min teacher-made lecture videos on demand one to two weeks before class.
+2. **Individual readiness test** (assess readiness): [Individual Response](../elements/individual-response.md). Take an individual readiness assurance test of about five questions worth 30% of the grade, which gates participation in class.
+3. **Team case work** (apply): [Team-Based Inquiry](../elements/team-based-inquiry.md). Work in randomly allocated groups of five through three paper-based simulated cases, developing a nursing plan.
+4. **Present and scoring** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present the nursing plan for three teachers to score the group work with unified rubrics worth 20% of the grade.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

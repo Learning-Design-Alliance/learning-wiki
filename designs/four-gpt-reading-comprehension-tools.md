@@ -42,6 +42,14 @@ The study developed and tested four GPT-based AI tools for reading comprehension
 - Ai Tools Improve Quiz Accuracy Low Performers [+M]
 - [Ai Tools Worsen Quiz Accuracy High Performers](../claims/ai-tools-worsen-quiz-accuracy-high-performers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the passage** (present content): [Assigned Readings](../elements/assigned-readings.md). Read the standardized ACT passage in the web portal, or the AI-generated summary that replaces it in one condition.
+2. **Navigate the AI outline** (structure content): [Advance Organizers](../elements/advance-organizers.md). Work through the passage grouped into hierarchical collapsible sections.
+3. **Ask the Q&A tutor** (support inquiry): [Question Formulation](../elements/question-formulation.md). Ask open-ended questions about the passage and get tutor answers.
+4. **Socratic dialogue** (deepen understanding): [Structured Questioning](../elements/structured-questioning.md). Discuss the passage in back-and-forth dialogue with the Socratic chatbot alongside the full text.
+5. **Take the comprehension quiz** (assess learning): [Assess performance](../elements/assess-performance.md). Complete the comprehension quiz administered after working with the passage and tool.
+
 ## Related Designs
 - 
 

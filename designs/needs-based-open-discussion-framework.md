@@ -42,6 +42,12 @@ The article offers a framework with techniques and procedures for teaching speak
 - [Speaking Needs Priorities Saudi Efl Majors](../claims/speaking-needs-priorities-saudi-efl-majors.md) [+M]
 - [Open Discussion Sessions Significant Speaking Gains](../claims/open-discussion-sessions-significant-speaking-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs assessment** (diagnose): no wiki element named. Gather learners' communicative needs from both student and instructor perspectives before planning the speaking course.
+2. **Open discussion sessions** (practice): [Open-Ended Discussion](../elements/open-ended-discussion.md). Learners build speaking skill and confidence by communicating in relaxed extracurricular open discussions.
+3. **Speaking in exams** (assess): [Summative Assessment](../elements/summative-assessment.md). Include speaking in exams to drive emphasis and participation.
+
 ## Related Designs
 - 
 

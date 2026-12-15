@@ -46,6 +46,14 @@ A two-hour skills-laboratory training session for small groups of 3-4 students p
 - [Ippi Ratings Improve Simulated To Clinical](../claims/ippi-ratings-improve-simulated-to-clinical.md) [+M]
 - [Student Satisfaction Sbpt Venipuncture](../claims/student-satisfaction-sbpt-venipuncture.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Four-Step instruction** (Demonstrate): no wiki element named. Learn the venipuncture procedure through Rodney Peyton's Four-Step Approach.
+2. **Part-task technical practice** (Drill technique): [Part-task practice](../elements/part-task-practice.md). Practice the technical venipuncture skills on the part-task trainer.
+3. **Standardized-patient role-play** (Rehearse communication): [Role-Playing](../elements/role-playing.md). Role-play doctor-patient communication during the procedure with standardized patients, drawing on the ALOBA scheme.
+4. **Repeated practice** (Repeat procedure): [Practice](../elements/practice.md). Practice the procedure as many times as desired.
+5. **Mastery feedback loop** (Iterate feedback): [Provide Feedback](../elements/provide-feedback.md). Receive direct feedback and targeted practice on unachieved steps until independently completing the entire procedure.
+
 ## Related Designs
 - 
 

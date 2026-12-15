@@ -45,6 +45,16 @@ The article recommends keeping the established PbL process intact and changing o
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running the established PbL small-group sequence on a metabolic-syndrome pharmacology case — problem analysis in the first meeting, self-directed study between meetings, synthesis in the second
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Get the case** (Orient): [Problem Scenario](../elements/problem-scenario.md). Read the metabolic-syndrome pharmacology case separately as a PDF on the learning platform.
+2. **Chat problem analysis** (Analyze): [Problem-Based Learning](../elements/problem-based-learning.md). Analyze the problem together in the first group meeting, run as a written online chat.
+3. **Self-directed study** (Investigate): no wiki element named. Study independently between the two meetings, using asynchronous electronic communication.
+4. **On-site synthesis** (Synthesize): no wiki element named. Meet on site for the second group meeting to synthesize learning from the case.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 - Problem Based Learning

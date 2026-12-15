@@ -46,6 +46,16 @@ The SIAPeC Quiz was an interactive session at the 2024 SIAPeC annual congress de
 - [The SIAPeC Quiz revealed a gap in digital resource literacy among trainees](../claims/siapec-quiz-digital-resource-literacy-gap.md) [+W]
 - [Participant performance in the SIAPeC Quiz varied widely, with correct response rates ranging from 0% to 100% across questions](../claims/siapec-quiz-performance-variation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case challenge** (pose scenario): [Case-Based Learning](../elements/case-based-learning.md). Takes a case-based challenge simulating a real-world diagnostic scenario.
+2. **Answer questions** (elicit diagnoses): [Quizzes](../elements/quizzes.md). Answers multiple-choice and open-text questions spanning histology, general pathology, and subspecialties.
+3. **Immediate feedback** (give feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives feedback right after each answer.
+4. **Learn from errors** (consolidate learning): [Simulation](../elements/simulation.md). Encounters and learns from errors safely in the simulated diagnostic environment.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 
 - [Information-constrained question formats (#TooCloseToDiagnose and #TooFarToDiagnose) force diagnosis from minimal information](too-close-too-far-to-diagnose-formats.md)

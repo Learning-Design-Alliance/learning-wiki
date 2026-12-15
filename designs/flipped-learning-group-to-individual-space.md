@@ -39,6 +39,14 @@ Flipped learning, as defined in Talbert's 2017 book quoted by the report, is "a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class first contact** (expose): [Pre-Class Preparation](../elements/pre-class-preparation.md). Encounters new concepts before class through carefully curated sources such as Nuclear Regulatory Commission videos and regulation pointers.
+2. **In-class application** (apply): [In-Class Activities](../elements/in-class-activities.md). Applies concepts in a dynamic, interactive class session guided by the educator rather than re-lecture.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

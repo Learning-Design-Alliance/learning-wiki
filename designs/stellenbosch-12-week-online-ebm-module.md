@@ -47,6 +47,14 @@ A 12-week, completely online EBM module within the Family Medicine division at S
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): organizing the module's themes as the EBM cycle, where registrars phrase an answerable question from their own practice, search the literature, appraise it with GATE, and apply the evidence in a final assignment on a real knowledge gap
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask** (frame question): [Question Formulation](../elements/question-formulation.md). Registrars phrase an answerable clinical question from a knowledge gap in their own practice.
+2. **Acquire** (search): [Inquiry and Research](../elements/inquiry-and-research.md). They search the literature for evidence to answer their question.
+3. **Appraise** (appraise): [Resource Evaluation](../elements/resource-evaluation.md). They critically appraise the retrieved evidence using the GATE framework.
+4. **Formative practice** (practice & feedback): [Formative Assessment](../elements/formative-assessment.md). They complete formative individual assessments and group work in tutor-facilitated forum discussions.
+5. **Apply** (apply): [Performance-Based Assessment](../elements/performance-based-assessment.md). They apply the evidence in a final assignment on a real knowledge gap from their own practice.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,16 @@ A lesson-level design pattern within SRSD for narrative writing: students are fi
 ### Claims
 - [Planning Skill Gains Mediate Srsd Writing Quality](../claims/planning-skill-gains-mediate-srsd-writing-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story-part training** (build schema): no wiki element named. Learn to identify the important parts of a story across multiple texts.
+2. **Strategy building** (construct strategy): no wiki element named. Use story-part knowledge to build a schema-driven planning strategy for their own stories.
+3. **Graphic-organizer planning** (plan): [Graphic Organizers](../elements/graphic-organizers.md). Generate and organize story ideas on a planning sheet whose subgoals support retrieving ideas from long-term memory.
+4. **Story writing** (compose): no wiki element named. Write their stories from the organized plan.
+
+## Principles Applied
+- [Graphic Organizers](../principles/graphic-organizers.md)
+
 ## Related Designs
 - 
 

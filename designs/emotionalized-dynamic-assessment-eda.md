@@ -40,6 +40,14 @@ EDA is the article's central construct: a form of dynamic assessment, grounded i
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Completes a reading test to establish the starting point before mediation begins.
+2. **Elaborated feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receives the instructor's elaborated feedback after each reading test.
+3. **Guiding questions** (guide involvement): [Provide guidance](../elements/provide-guidance.md). Answers the instructor's guiding questions and engages with the reading task.
+4. **Emotional focusing** (regulate emotion): no wiki element named. Attends to the emotional aspects of the task while working with emotionally themed texts.
+5. **Posttest** (measure gain): [Assess performance](../elements/assess-performance.md). Retakes reading tests across the DA cycle, culminating in the posttest.
+
 ## Related Designs
 - 
 

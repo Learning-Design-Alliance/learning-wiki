@@ -42,6 +42,13 @@ The article describes a modular AI intervention system for university students c
 - [Ai Personalized Larger Gpa Improvements](../claims/ai-personalized-larger-gpa-improvements.md) [+M]
 - [Ai Personalized Stress Reduction Pss](../claims/ai-personalized-stress-reduction-pss.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Data Collection** (Monitor): no wiki element named. Continuously gathers each student's physiological, behavioral, psychological, and academic metrics through wearables, smartphone assessments, and LMS integration.
+2. **AI Analysis** (Analyze): no wiki element named. Runs ensemble models over the collected metrics to infer each student's state and needs.
+3. **Personalized Recommendation** (Personalize): [Adaptive Learning](../elements/adaptive-learning.md). Delivers weekly exercise and mindfulness schedules with daily adaptations tuned to each student.
+4. **Feedback Evaluation** (Optimize): no wiki element named. Collects user ratings and engagement data to keep optimizing the recommendations.
+
 ## Related Designs
 - 
 

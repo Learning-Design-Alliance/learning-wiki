@@ -43,6 +43,11 @@ The article proposes a theoretical model (Fig. 1) linking assignment-level epist
 - [Sound Structure Keywords Strongest Integrators](../claims/sound-structure-keywords-strongest-integrators.md) [+M]
 - [Students leveraged existing disciplinary computational literacy to engage with computational literature and began epistemic negotiation when defining projects](../claims/case-students-engage-computational-literature-epistemic-negotiation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physics of Music lab activity** (experiment): no wiki element named. Students carry out lab activities in the Physics of Music course that vary in how predisposed they are to disciplinary integration.
+2. **High-agency post-lab writing** (integrate): [Integration](../elements/integration.md). Students complete a post-lab writing assignment with high epistemic agency, communicating to a designated audience so new physics knowledge integrates with prior knowledge from their music domain.
+
 ## Related Designs
 - 
 

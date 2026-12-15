@@ -42,6 +42,12 @@ In an upper-level course nurturing creativity in undergraduate and graduate phys
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anonymous ideation** (generate ideas): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students simultaneously submit unrestrained ideas and questions anonymously via digital ink, blind to peers but visible to the instructor.
+2. **Critical commentary** (critique): [Peer Review](../elements/peer-review.md). Students submit positive and negative critical comments on the organized ideas.
+3. **Metric construction** (evaluate & select): [Criteria Development](../elements/criteria-development.md). Groups construct and submit a metric to choose the final group solution.
+
 ## Related Designs
 - 
 

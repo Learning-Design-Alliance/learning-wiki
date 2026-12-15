@@ -40,6 +40,23 @@ NS1's instructional framework applies explicit instruction principles drawn from
 ### Claims
 - [Nsl1 Significant Proximal Whole Number Effects](../claims/nsl1-significant-proximal-whole-number-effects.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): running its first-grade whole-number lessons as explicit teaching—presenting new content clearly, guiding practice with immediate specific feedback and review, and fading scaffolds as students demonstrate understanding
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **New content** (explain): [Explicit Teaching](../elements/explicit-teaching.md). Presents new whole-number content so it is unambiguous and easy to understand.
+2. **Simple to complex** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts learners on simpler examples and moves to complex ones as they show conceptual understanding.
+3. **Fading scaffolds** (support): [Fading Scaffolding](../elements/fading-scaffolding.md). Supports learners with scaffolds whose supports are progressively faded.
+4. **Guided practice** (practice): [Guided Practice](../elements/guided-practice.md). Has learners practice whole-number concepts and skills under guidance.
+5. **Specific feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Gives learners immediate, highly specific academic feedback during practice.
+6. **Review** (consolidate): no wiki element named. Has learners review to consolidate whole-number concepts and skills.
+
+## Principles Applied
+- [Explicit Instruction: Math Strategies](../principles/explicit-instruction-math-strategies.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+- [Guided Practice](../principles/guided-practice.md)
+
 ## Related Designs
 - Numbershire Level 1 Intervention
 - Nsl1 Differentiated Learning Pathway

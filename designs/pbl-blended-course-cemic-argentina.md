@@ -45,6 +45,14 @@ This element is the four-week, non-mandatory PBL course reported by the article,
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): splitting the four-week course between in-person tutor-led lessons built on health vignettes, where group interaction happens, and online group discussion forums on the learning platform between meetings
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Face-to-face vignette lesson** (present problem): [Problem Scenario](../elements/problem-scenario.md). Meet tutors twice a week for in-person lessons built on contextualized health vignettes, where group interaction happens.
+2. **Online group forum** (sustain discussion): [Peer Discussion](../elements/peer-discussion.md). Between meetings, intervene in groups in discussion forums on the learning platform.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

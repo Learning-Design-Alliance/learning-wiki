@@ -39,6 +39,12 @@ The study's organizing framework is Fink's (2013) Integrated Course Design, whic
 ### Claims
 - [Misalignment Dispositions Goals Assessment Fink](../claims/misalignment-dispositions-goals-assessment-fink.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning Goals** (orient): [Learning Goals](../elements/learning-goals.md). Establishes dispositions such as attitudes, beliefs, and values alongside knowledge and skills as the course's learning goals.
+2. **Teaching and Learning Activities** (engage): no wiki element named. Engages higher education students in teaching and learning activities aimed at significant learning rather than simple content delivery.
+3. **Feedback and Assessment** (assess): no wiki element named. Closes the loop with feedback and assessment that must stay integrated with the goals and activities so the course does not become a 'broken course'.
+
 ## Related Designs
 
 - [Dual-process (Geneplore) creative writing instruction design framework with Schacter's five creative teaching areas](geneplore-schacter-creative-writing-design-framework.md)

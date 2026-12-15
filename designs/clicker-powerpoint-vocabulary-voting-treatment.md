@@ -41,6 +41,13 @@ An instructional setup in which the teacher projects vocabulary questions create
 - [Clickers No Significant Time Group Interaction L2 Vocabulary](../claims/clickers-no-significant-time-group-interaction-l2-vocabulary.md) [+M]
 - Clicker Group Higher Motivation Perceived Learning [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Question projected** (pose question): no wiki element named. The teacher projects a vocabulary question created in PowerPoint on the board.
+2. **Clicker vote** (answer individually): [Individual Response](../elements/individual-response.md). Each student presses the button matching their answer on a hand-held clicker that wirelessly transmits the response.
+3. **Results displayed** (show feedback): no wiki element named. After polling closes, the statistical results of the class vote are shown on the board.
+4. **Repeat treatments** (distribute practice): no wiki element named. Learners go through this voting cycle again on questions about 30 target words across five roughly 30-minute treatments over two months.
+
 ## Related Designs
 - 
 

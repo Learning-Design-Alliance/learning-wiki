@@ -42,6 +42,16 @@ A 4-week structured training program combining "Learning, Thinking & Conveying" 
 ### Claims
 - [Ltc Training No Clinical Skills Difference](../claims/ltc-training-no-clinical-skills-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Thematic case engagement** (Anchor learning): [Case Study](../elements/case-study.md). Work through randomly selected thematic medical records drawn from emergency department practice.
+2. **Group PPT production** (Synthesize and present): [Creating Visual Representations](../elements/creating-visual-representations.md). Produce a group PPT presentation on the assigned thematic record under teacher guidance.
+3. **Nursing rounds and bedside supervision** (Guided practice): [Guided Practice](../elements/guided-practice.md). Practice at the bedside during nursing rounds with one-on-one teacher supervision.
+4. **Written reflection journal** (Consolidate learning): [Individual Reflection](../elements/individual-reflection.md). Close each week's five steps by writing a personal reflection journal.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

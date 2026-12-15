@@ -39,6 +39,12 @@ This pattern delivers ecology content through puppetry performances as an arts-i
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (Baseline): no wiki element named. Learners complete the CLASS survey before instruction to establish their starting understanding of the ecological concepts.
+2. **Puppetry lessons** (Deliver content): [Act It Out](../elements/act-it-out.md). Learners encounter ecology concepts such as ecosystem balance, conservation, and feeding relationships through puppetry performances facilitated by professional puppeteers.
+3. **Post-test** (Measure learning): no wiki element named. Learners complete the CLASS survey again after the puppetry lessons to assess gains in conceptual understanding and engagement.
+
 ## Related Designs
 
 - [A 5-day active learning based science camp curriculum organized around 15 nature-based activity titles](five-day-science-camp-15-activity-titles.md)

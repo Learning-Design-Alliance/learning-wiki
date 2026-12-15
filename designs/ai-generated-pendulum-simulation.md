@@ -42,6 +42,15 @@ An LLM-generated interactive pendulum simulation (Figure 1) with sliders for mas
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adjust parameters** (configure): [Simulation](../elements/simulation.md). Set mass, length, initial angle, and angular velocity with sliders.
+2. **Observe the motion** (observe): [Simulation](../elements/simulation.md). Watch angle and angular velocity over time as graphs reset on each parameter change.
+3. **Compare with theory** (compare): [Comparing Cases](../elements/comparing-cases.md). See where the small-angle analytical overlay diverges from the numerical solution at larger initial angles.
+4. **Explore large angles** (explore): [Simulation](../elements/simulation.md). Use the enhanced version to see full rotations and non-periodic trajectories.
+5. **Demonstrate damping** (demonstrate): [Simulation](../elements/simulation.md). Move the friction slider to show damping.
+6. **Track energy** (interpret): [Data Analysis](../elements/data-analysis.md). Watch pendulum tension over time and energy distribution bars.
+
 ## Related Designs
 
 - [Three pedagogical design considerations for physics simulations: consistent world view, multiple representations, and game for concept testing](three-pedagogical-simulation-design-considerations.md)

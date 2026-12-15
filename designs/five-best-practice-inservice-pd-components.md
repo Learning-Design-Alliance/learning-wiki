@@ -43,6 +43,14 @@ The professional development was engineered around five recommendations the auth
 - [Inservice Training Increases Nutrition Teaching Self Efficacy](../claims/inservice-training-increases-nutrition-teaching-self-efficacy.md) [+M]
 - [Teachers' intentions to teach nutrition content rose from pre to post after in-service nutrition training, on six of eight measures, but no group-by-time difference from controls was reported](../claims/inservice-training-increases-intentions-to-teach-nutrition.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn actively** (build skills): [In-Class Activities](../elements/in-class-activities.md). Teachers learn the curriculum's skills through non-lecture, skill-based, active learning techniques.
+2. **Practice with peers** (apply skills): [Practice](../elements/practice.md). Teachers practice the skills they just learned with their fellow workshop participants.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

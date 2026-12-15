@@ -44,6 +44,8 @@ DECISIONS = ROOT / "eval" / "design-patterns" / "decisions.ndjson"
 MINED = ROOT / "eval" / "mine-patterns" / "joined.json"
 MODEL_A = "z-ai/glm-5.3-flash"
 MODEL_B = "openai/gpt-5.6-luna"
+MODEL_C = "google/gemini-3.6-flash"   # --rejudge: settles a link A proposes and B still rejects
+REJUDGE = ROOT / "eval" / "design-patterns" / "rejudge.ndjson"
 EMBED_MODEL = "qwen/qwen3-embedding-8b"
 K = 6
 EXAMPLES_PER_PATTERN = 30
@@ -273,8 +275,9 @@ def run(paths: list, dry: bool, workers: int):
         conf, c2 = ({}, 0.0)
         if prop:
             conf, c2 = ask(CONFIRM.format(design=design, proposed="\n".join(
-                f"- {u['pattern']}: {pdesc[u['pattern']]['title']}. {pdesc[u['pattern']]['desc']} (proposed use: {u.get('for')})"
-                for u in prop)), model=MODEL_B)
+                f"- {u['pattern']}: {pdesc[u['pattern']]['title']}. {pdesc[u['pattern']]['desc']}"
+                + (f" Phases: {pdesc[u['pattern']]['phases']}" if pdesc[u['pattern']]['phases'] else "")
+                + f" (proposed use: {u.get('for')})" for u in prop)), model=MODEL_B)
         yes = {v.get("pattern") for v in ((conf or {}).get("verdicts") or []) if isinstance(v, dict) and v.get("uses") is True}
         rec = {"key": key, "design": slug, "candidates": cand, "proposed": prop,
                "confirmed": [u for u in prop if u["pattern"] in yes], "cost": c1 + c2,
@@ -311,15 +314,92 @@ def run(paths: list, dry: bool, workers: int):
                       "patterns_linked": len(by_pattern), "designs_changed": changed, "cost_usd": round(cost, 3)}))
 
 
+def rejudge(dry: bool, workers: int):
+    """Links model A proposed and model B rejected in the first --all run (2026-12-15), when B was shown each
+    pattern's title and description but not its phases. B is asked again with the phases; where it still
+    rejects, a third model settles, so a link is written when two of the three agree."""
+    pats = {p["id"]: p for p in pattern_records()}
+    rows = [json.loads(l) for l in DECISIONS.open()] if DECISIONS.exists() else []
+    seen = {}
+    for r in rows:
+        conf = {u["pattern"] for u in r["confirmed"]}
+        for u in r["proposed"]:
+            if u["pattern"] not in conf and u["pattern"] in pats:
+                seen[(r["design"], u["pattern"])] = u
+    done = {}
+    if REJUDGE.exists():
+        for line in REJUDGE.open():
+            x = json.loads(line)
+            done[(x["design"], x["pattern"])] = x
+    todo = [(d, pid, u) for (d, pid), u in seen.items() if (d, pid) not in done
+            and (ROOT / "designs" / f"{d}.md").exists()]
+    print(f"{len(seen)} rejected proposals, {len(todo)} to re-judge", flush=True)
+    out = REJUDGE.open("a")
+
+    def one(job):
+        d, pid, u = job
+        design = page_text(ROOT / "designs" / f"{d}.md")
+        p = pats[pid]
+        prop = (f"- {pid}: {p['title']}. {p['desc']}" + (f" Phases: {p['phases']}" if p["phases"] else "")
+                + f" (proposed use: {u.get('for')})")
+        cost, verdicts = 0.0, {}
+        for m in (MODEL_B, MODEL_C):
+            v, c = ask(CONFIRM.format(design=design, proposed=prop), model=m)
+            cost += c
+            got = [x.get("uses") for x in ((v or {}).get("verdicts") or []) if isinstance(x, dict)]
+            verdicts[m] = got[0] if got else None
+            if m == MODEL_B and verdicts[m] is True:
+                break
+        ok = verdicts.get(MODEL_B) is True or (verdicts.get(MODEL_B) is False and verdicts.get(MODEL_C) is True)
+        return {"design": d, "pattern": pid, "for": u.get("for"), "verdicts": verdicts, "linked": ok,
+                "cost": cost, "complete": all(v is not None for v in verdicts.values())}
+
+    n, cost, links = 0, 0.0, []
+    with ThreadPoolExecutor(workers) as pool:
+        for rec in pool.map(one, todo):
+            n += 1
+            cost += rec["cost"]
+            if rec["complete"]:
+                out.write(json.dumps(rec) + "\n")
+                out.flush()
+                done[(rec["design"], rec["pattern"])] = rec
+            if n % 500 == 0:
+                print(f"  {n}/{len(todo)}, ${cost:.2f}", flush=True)
+    links = [x for x in done.values() if x["linked"]]
+    by_design, by_pattern = {}, {}
+    for x in links:
+        by_design.setdefault(x["design"], []).append(x)
+    changed = 0
+    if not dry:
+        for d, xs in by_design.items():
+            path = ROOT / "designs" / f"{d}.md"
+            bullets = [(x["pattern"], f"- [{pats[x['pattern']]['title']}](../patterns/{x['pattern']}.md): "
+                                      f"{str(x.get('for') or 'uses this pattern').strip().rstrip('.')}") for x in xs]
+            if add_patterns_used(path, bullets):
+                changed += 1
+            t = re.search(r'^title:\s*"?(.+?)"?\s*$', path.read_text(encoding="utf-8").split("\n---", 1)[0], re.M)
+            for x in xs:
+                by_pattern.setdefault(x["pattern"], []).append((d, t.group(1) if t else d))
+        for pid, ds in by_pattern.items():
+            add_examples(pid, sorted(ds))
+    print(json.dumps({"rejudged": len(done), "linked": len(links), "designs_changed": changed,
+                      "by_B_now": sum(1 for x in links if x["verdicts"].get(MODEL_B) is True),
+                      "by_C": sum(1 for x in links if x["verdicts"].get(MODEL_B) is False), "cost_usd": round(cost, 3)}))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("designs", nargs="*")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--new", action="store_true", help="untracked design pages")
+    ap.add_argument("--rejudge", action="store_true", help="re-ask B, with pattern phases, on links it rejected; a third model settles")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--workers", type=int, default=16)
     a = ap.parse_args()
+    if a.rejudge:
+        rejudge(a.dry_run, a.workers)
+        return
     if a.all:
         paths = sorted(p for p in (ROOT / "designs").glob("*.md") if p.stem != "index")
     elif a.new:

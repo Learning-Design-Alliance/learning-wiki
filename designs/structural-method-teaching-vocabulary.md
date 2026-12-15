@@ -41,6 +41,16 @@ The structural method of teaching vocabulary is an approach based on "the morpho
 ## Patterns Used
 - [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): teaching English vocabulary by explicitly teaching prefixes, roots and suffixes, then having students decompose words into those parts to infer meanings and generate new words from root forms, with the teacher fading to facilitator
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teach word parts** (explain): [Direct instruction](../elements/direct-instruction.md). Teach prefixes, roots and suffixes explicitly so the word parts illustrate meanings.
+2. **Decompose words** (analyze): no wiki element named. Have students break words into the taught parts to infer meanings.
+3. **Generate new words** (apply): [Generative Processing](../elements/generative-processing.md). Have students form adjectives and adverbs from root forms.
+4. **Self-managed learning** (fade): [Fading](../elements/fading.md). Shift students to managing their own learning with the teacher as facilitator.
+
+## Principles Applied
+- [Explicit Instruction: Vocabulary](../principles/explicit-instruction-vocabulary.md)
+
 ## Related Designs
 
 - [Contextual and structural approaches as two contrasting methods of vocabulary teaching](contextual-vs-structural-vocabulary-methods.md)

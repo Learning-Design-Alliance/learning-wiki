@@ -39,6 +39,14 @@ This design pattern describes how the authors revised their Tier II preschool in
 ### Claims
 - [Study2 Intensified Tier2 Significant Impacts](../claims/study2-intensified-tier2-significant-impacts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **RTI screening** (identify): no wiki element named. Enters the design after being flagged as at significant risk of reading difficulty by RTI screening.
+2. **Small-group strand lessons** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). Receives daily scripted supplemental lessons in groups of at most four, in separated phonological awareness and print knowledge strands with more time on fewer targets.
+3. **Within-group scaffolding** (scaffold): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Gets support adjusted up or down as lesson-plan scaffolding instructions differentiate instruction within the group.
+4. **Progress monitoring** (assess): [Assess performance](../elements/assess-performance.md). Is regularly assessed on the strand content to measure progress through the lessons.
+5. **Advance-or-repeat pacing** (pace): [Mastery Progression](../elements/mastery-progression.md). Either moves on to new lessons or repeats the current ones, depending on progress-monitoring results.
+
 ## Related Designs
 - 
 

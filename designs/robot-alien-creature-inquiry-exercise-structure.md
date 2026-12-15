@@ -48,6 +48,13 @@ A lesson-level pattern that emulates an ethological research situation: the teac
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): students construct a model of the robot's unknown controller, derive testable hypotheses from it, run group experiments that put predictions at risk, and iterate by discussing whether the model should be discarded or reworked
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demonstration** (demonstrates): [Demonstration](../elements/demonstration.md). Teacher presents the robot with an unknown controller and demonstrates its light-following behavior.
+2. **Group hands-on testing** (experimenting): [Experimentation](../elements/experimentation.md). Self-formed small groups run their proposed experiments on the robots.
+3. **Model test/rework discussion** (evaluating): [Model Revision](../elements/model-revision.md). Teacher visits groups to discuss whether experiments decide a model should be discarded, without correcting the models.
+4. **Closure** (closing): no wiki element named. Activity closes with teacher explanation of the controller or student reports.
+
 ## Related Designs
 
 - [Open-inquiry light-decay laboratory pattern: model proposal, measurement with accessible devices, and validity-range discussion](open-inquiry-light-decay-lab-pattern.md)

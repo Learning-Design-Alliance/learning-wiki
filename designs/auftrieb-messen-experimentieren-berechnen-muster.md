@@ -41,6 +41,12 @@ Die Handreichung strukturiert die 120-minütige Einheit über drei Lernziele: Di
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Messen** (measure): [In-Class Activities](../elements/in-class-activities.md). Schülerinnen und Schüler messen Gewicht und Volumen eines Körpers als erstes Lernziel der Einheit.
+2. **Experiment zum Schweben** (experiment): [Experimentation](../elements/experimentation.md). Im Schülerexperiment bringen die Lernenden den Körper durch geeignete Maßnahmen unter Wasser zum Schweben.
+3. **Berechnen** (calculate): [Application](../elements/application.md). Lernende berechnen Gewichts- und Auftriebskraft in verschiedenen Beispielen, gestützt auf Aufgaben zu Wasserdruck, Raumanzug und dem Archimedischen Prinzip, jeweils mit Lösungen.
+
 ## Related Designs
 - 
 

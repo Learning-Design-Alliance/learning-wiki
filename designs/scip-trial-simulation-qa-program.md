@@ -40,6 +40,14 @@ The quality assurance program built for the SCIP randomized trial combined a two
 ### Claims
 - [Sfm Error Rates Varied Across Three Actors](../claims/sfm-error-rates-varied-across-three-actors.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Audition** (Screen): [Performance-Based Assessment](../elements/performance-based-assessment.md). Prospective actors audition on their ability to take critical feedback and adapt performances before being hired.
+2. **Rehearsal training** (Rehearse): [Role-Playing](../elements/role-playing.md). Actors train through repeated video-recorded rehearsal simulations with group feedback until the team is confident in script adherence.
+3. **Live simulation** (Perform): [Immediate Feedback](../elements/immediate-feedback.md). In each trial simulation, a study team member observes in real time and gives the actor immediate feedback.
+4. **QA review** (Assess): [Assess performance](../elements/assess-performance.md). A two-person QA team reviews every simulation video and transcript, coding errors against the operations manual.
+5. **Error reports and group sessions** (Correct): [Provide Feedback](../elements/provide-feedback.md). Actors receive written QA error reports plus three 60-minute group feedback sessions on their performances.
+
 ## Related Designs
 - 
 

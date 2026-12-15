@@ -44,6 +44,16 @@ The article's intervention embodies a mixed media education approach in which "3
 - [Mixed Media Intervention Improved Sp Attitudes](../claims/mixed-media-intervention-improved-sp-attitudes.md) [+M]
 - [Mixed Media Intervention Improved Sp Compliance](../claims/mixed-media-intervention-improved-sp-compliance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (instruct): [Lectures](../elements/lectures.md). Receive didactic teaching on infection control principles and bloodborne pathogens.
+2. **Video demonstration** (model): [Demonstration](../elements/demonstration.md). Watch videos demonstrating correct procedures.
+3. **Role-play** (practice): [Role-Playing](../elements/role-playing.md). Rehearse procedures in small-group role-playing with scripts.
+4. **Online supervision** (feedback): [Provide Feedback](../elements/provide-feedback.md). Get individual online supervision and feedback following each class.
+
+## Principles Applied
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - 
 

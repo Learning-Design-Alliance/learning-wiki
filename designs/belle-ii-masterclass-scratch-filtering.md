@@ -40,6 +40,12 @@ Based on the highly successful KEK B-Lab for students, the Belle II masterclass 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study B physics** (orient): no wiki element named. Studies B physics from electron-positron collisions as the subject of the masterclass.
+2. **Filter event samples** (investigate): [Data Analysis](../elements/data-analysis.md). Uses SCRATCH-like code to filter large numbers of events rather than examining individual events.
+3. **Make plots** (analyze): [Creating Visual Representations](../elements/creating-visual-representations.md). Makes a variety of plots from the filtered B-physics data.
+
 ## Related Designs
 - 
 

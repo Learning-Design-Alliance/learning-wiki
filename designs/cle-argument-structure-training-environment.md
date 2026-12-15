@@ -43,6 +43,14 @@ A computerised training intervention conveying conceptual and procedural knowled
 - [Training Improved Warrant Identification Only](../claims/training-improved-warrant-identification-only.md) [+M]
 - [Training Increased Toulmin Confidence](../claims/training-increased-toulmin-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical introduction** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the Toulmin model with examples and learning goals.
+2. **Explanation prompts** (elicit): no wiki element named. Prompts learners to explain arguments as they move through the material.
+3. **Expert video tutorials** (model): [Expert Modeling](../elements/expert-modeling.md). Shows two tutorials in which an expert models typical and atypical arguments.
+4. **Practice texts** (practice): [Practice](../elements/practice.md). Has learners work through twelve texts of varied argument types.
+5. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Gives immediate feedback on each task with a progress table.
+
 ## Related Designs
 - 
 

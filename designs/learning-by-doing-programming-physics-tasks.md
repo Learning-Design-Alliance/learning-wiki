@@ -41,6 +41,13 @@ The authors' stated pedagogical approach is that learning a programming language
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Physics-framed task** (situate): [Problem Scenario](../elements/problem-scenario.md). Meet each programming task inside a clear physics application context.
+2. **Accompanied learning-by-doing** (practice): [Guided Practice](../elements/guided-practice.md). Learn the programming language by doing tasks with active accompaniment.
+3. **Team programming tasks** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Solve small programming tasks together in teams.
+4. **Peer exchange** (discuss): [Peer Interaction](../elements/peer-interaction.md). Talk through solutions with peers to build a solution-oriented discussion culture.
+
 ## Related Designs
 - 
 

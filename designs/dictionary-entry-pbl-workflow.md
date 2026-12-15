@@ -47,6 +47,14 @@ The article's integrated model concretizes the 'Project' in PBL into dictionary 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): structuring team work as a sustained project whose tangible product is cloud-dictionary entries, built through preparation and collaboration and revised through teacher feedback cycles until they meet established criteria
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (assign): no wiki element named. Each team is assigned dictionary entries aligned to the module.
+2. **Collaboration** (build): [Collaborative Learning](../elements/collaborative-learning.md). Teams of 5–6 members work on their assigned dictionary entries.
+3. **Evaluation** (review): [Provide Feedback](../elements/provide-feedback.md). Teachers review the team's entries and give feedback each cycle.
+4. **Iteration** (revise): [Model Revision](../elements/model-revision.md). Students revise their entries in response to feedback until they meet the established criteria.
+5. **Continued updating** (sustain): no wiki element named. Teams keep updating their entries after the course ends, fostering lifelong learning.
+
 ## Related Designs
 - 
 

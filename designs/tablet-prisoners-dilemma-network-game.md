@@ -43,6 +43,12 @@ A video game implementing a modified Prisoner's Dilemma for mapping social relat
 - [Reciprocal Relationships Faster Gpa Growth](../claims/reciprocal-relationships-faster-gpa-growth.md) [+M]
 - [Hierarchy Cooperation Friendship Moderator](../claims/hierarchy-cooperation-friendship-moderator.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Known-partner match** (pair): no wiki element named. Plays with a classmate whose identity is visible, so choices draw on the real relationship.
+2. **Token-sending decision** (decide): [Assessment Mechanic](../elements/assessment-mechanic.md). Chooses how many of ten endowed tokens to send, with doubling making cooperation the incentivized move.
+3. **Round with every classmate** (repeat): no wiki element named. Repeats the same simultaneous dilemma once with each classmate to trace the web of cooperative ties.
+
 ## Related Designs
 - 
 

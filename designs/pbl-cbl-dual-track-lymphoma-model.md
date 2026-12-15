@@ -43,6 +43,14 @@ The article proposes a dual-track teaching model in which PBL drives knowledge a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PBL track** (Acquire knowledge): [Problem-Based Learning](../elements/problem-based-learning.md). Works through carefully designed problem chains of complex clinical problems that drive knowledge acquisition.
+2. **CBL track** (Apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Analyzes selected real cases as an authentic context for applying what was learned.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ The VOC structures each virtual clinical encounter into four sequential sections
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **History taking via Conversation Navigator** (directed enquiry): [Hypertext Navigation](../elements/hypertext-navigation.md). Choose lines of enquiry through button icons and submenus in any order.
+2. **Summary and differential diagnosis checkpoint** (gates progress): [Assess performance](../elements/assess-performance.md). Summarise history findings and propose differential diagnoses before the history section is complete.
+3. **Clinical examination** (examines patient): no wiki element named. Complete the examination section, with the option to go back but not forward until it is completed.
+4. **Laboratory investigations** (investigates): no wiki element named. Work through the laboratory investigations section of the sequential encounter.
+5. **Patient management formulation** (decides management): [Decision-Making](../elements/decision-making.md). Formulate patient management as the final section of the encounter.
+6. **Record and submit for tutor feedback** (provides feedback): [Provide Feedback](../elements/provide-feedback.md). Record findings in an electronic medical record and submit them to an online tutor.
+
 ## Related Designs
 - Virtual Ophthalmology Clinic Voc
 

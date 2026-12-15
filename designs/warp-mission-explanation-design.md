@@ -39,6 +39,17 @@ Explanation functionality was moved into new "warp missions" where a game charac
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mission briefing** (frame mission): [Mission-Based Learning](../elements/mission-based-learning.md). A game character asks the student for help, framing the warp mission's objective.
+2. **Navigation challenge** (solve challenge): [Learning Mechanic](../elements/learning-mechanic.md). Students first solve the navigation challenge that sits at the heart of the warp mission.
+3. **Explanation questions** (prompt explaining): [Self-Explanation](../elements/self-explanation.md). In the full self-explanation condition, students answer three explanation questions that climb from concrete to the most generalizable physics relationship.
+4. **Score gate** (assess mastery): [Assess performance](../elements/assess-performance.md). The mission score is checked against a threshold that determines whether levels beyond the warp mission unlock.
+5. **Varied replay** (encourage transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). On replay, missions use slightly new configurations so students focus on underlying concepts rather than memorized solutions.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+
 ## Related Designs
 - Explanation After Correct Solution
 

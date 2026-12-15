@@ -46,6 +46,17 @@ QASEE is a constructivism-based learning model designed to develop pre-service t
 ## Patterns Used
 - [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): pre-service teachers individually generate their own questions about unread course material, and the subsequent phases (independent answering, group sharing, application) are structured as investigations that resolve those learner-posed questions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Questioning** (initiates inquiry): [Question Formulation](../elements/question-formulation.md). Each student individually generates questions about course material they have not yet read.
+2. **Answering** (resolves questions): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Each student independently searches for answers to their own questions before class.
+3. **Sharing** (shares findings): [Peer Teaching](../elements/peer-teaching.md). Groups share their answers with classmates through class presentations.
+4. **Extending** (transfers knowledge): [Application of Knowledge](../elements/application-of-knowledge.md). Students apply the knowledge they built to new real-world contexts.
+5. **Evaluating** (self-evaluates): [Self-Assessment](../elements/self-assessment.md). Each student independently evaluates their own learning.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

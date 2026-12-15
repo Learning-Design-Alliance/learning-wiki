@@ -44,6 +44,17 @@ The article's educational program is a six-month, 48-session clinical training d
 - [Script Strategy Reasoning Scores Above Cutoff](../claims/script-strategy-reasoning-scores-above-cutoff.md) [+M]
 - [Learner As Director Theme](../claims/learner-as-director-theme.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group scenario worksheets** (Build scripts): no wiki element named. Develop foundational and advanced illness scripts on structured worksheets in small groups.
+2. **Facilitator feedback** (Correct and reinforce): [Provide Feedback](../elements/provide-feedback.md). Receive structured feedback from facilitators moderating the worksheet sessions.
+3. **Real-patient script worksheets** (Apply to practice): [Guided Practice](../elements/guided-practice.md). Complete script worksheets for real patients under tutor supervision in the intensive unit.
+4. **Individual reflection** (Examine own thinking): [Individual Reflection](../elements/individual-reflection.md). Reflect individually on their script work using the seven-step REFLECT model.
+5. **Group reflection** (Reflect together): no wiki element named. Reflect as a group on the workplace-based script development experience.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Year-3 self-directed e-learning course combining reflective self-assessment and clinical video analysis](year3-self-directed-elearning-clinical-course.md)

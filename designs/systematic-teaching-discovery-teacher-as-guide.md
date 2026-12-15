@@ -40,6 +40,13 @@ The article describes systematic teaching as based on "discovering, making sense
 
 - [Strong guidance and repetition may be needed to discover what cannot be told (Trninic's martial arts case)](../claims/repetition-guided-discovery-martial-arts-case.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discover** (discover knowledge): [Guided Discovery](../elements/guided-discovery.md). Students discover principles themselves in settings and resources the teacher arranges.
+2. **Make sense** (comprehend knowledge): no wiki element named. Students make sense of the knowledge they discover.
+3. **Use** (apply knowledge): no wiki element named. Students use knowledge through educational games, contests, and scientific research.
+4. **Reproduce** (reproduce knowledge): no wiki element named. Students reproduce the knowledge they have discovered and used.
+
 ## Related Designs
 - 
 

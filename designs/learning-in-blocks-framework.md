@@ -45,6 +45,23 @@ Learning in Blocks is an adaptive language-learning framework that links progres
 - [Heteromad Recommendation Acceptability 90 91](../claims/heteromad-recommendation-acceptability-90-91.md) [+M]
 - [Learning In Blocks Cohort Largest Gains](../claims/learning-in-blocks-cohort-largest-gains.md) [+M]
 
+## Patterns Used
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): gating progression to the next Concept Block on passing a mastery check (≥70% on every GVC), with unmastered skills logged for review lessons and re-testing before advancing
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open-ended conversation** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Holds open-ended conversations in a Concept Block that supply the evidence for progression and review decisions.
+2. **HeteroMAD scoring** (assess): [Assess performance](../elements/assess-performance.md). Has the conversation scored by role-specialized agents that debate conflicting judgments before a judge synthesizes consensus scores.
+3. **Review recommendations** (recommend): no wiki element named. Receives targeted review topics from the recommendation stage.
+4. **Mastery gate** (gate): [Mastery Progression](../elements/mastery-progression.md). Unlocks the next Concept Block only after achieving at least 70% in every GVC of the current block.
+5. **Spaced review** (re-test): [Spaced Repetition](../elements/spaced-repetition.md). Re-tests unmastered skills logged into per-block review lesson groups at spaced intervals.
+6. **Bridge assessment** (personalize): [Adaptive Learning](../elements/adaptive-learning.md). Takes diagnostic bridge assessments that personalize subsequent blocks when untaught skills are demonstrated.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+- [Mastery Learning](../principles/mastery-learning.md)
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

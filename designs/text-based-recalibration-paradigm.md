@@ -42,6 +42,12 @@ An audio-visual perceptual-learning paradigm in which "aba"/"ada" text is combin
 - [No Mri Behavioural Recalibration](../claims/no-mri-behavioural-recalibration.md) [+M]
 - [Stg Recalibration Strength Interaction](../claims/stg-recalibration-strength-interaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ambiguous-sound calibration** (diagnose): [Assess performance](../elements/assess-performance.md). Individually pre-test each child to identify the /a?a/ token they perceive as most ambiguous.
+2. **Audio-visual exposure blocks** (expose): [Drill & Practice](../elements/drill-practice.md). Present repeated trials pairing "aba"/"ada" text with the child's ambiguous speech sound to shift perception.
+3. **Auditory-only post-test** (measure): [Summative Assessment](../elements/summative-assessment.md). Test later auditory-only perception of the ambiguous sound and its flanking sounds after exposure.
+
 ## Related Designs
 - Multimedia Learning
 

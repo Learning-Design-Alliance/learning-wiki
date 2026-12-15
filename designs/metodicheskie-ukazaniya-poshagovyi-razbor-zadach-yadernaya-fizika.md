@@ -39,6 +39,13 @@ sources:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem** (present problem): [Problem Presentation](../elements/problem-presentation.md). Takes up a practical nuclear-physics problem from the collection of tasks.
+2. **Hint («Указание»)** (guide): [Provide guidance](../elements/provide-guidance.md). Reads the «Указание» section supplying the formulas and notations needed for the solution.
+3. **Step-by-step derivation** (model solution): [Worked Examples](../elements/worked-examples.md). Follows the step-by-step derivation with numbered equations through the reference solution.
+4. **Answer («Ответ»)** (verify): no wiki element named. Checks the result against the reference answer that closes each problem.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ This lesson-level pattern organizes a first course in quantum theory around spin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spin-first start** (Introduce): no wiki element named. Begins the first quantum course with spin, taught through the Pauli-matrix apparatus instead of classical analogues.
+2. **Classical themes postponed** (Omit): no wiki element named. Holds back classical themes such as trajectories and wave–particle dualism until after spin.
+3. **EPR–gedanken experiment** (Bridge): no wiki element named. Uses the EPR–gedanken experiment as the route from spin toward the philosophical issues of quantum theory.
+4. **Philosophical questions** (Provoke): [Conceptual Questioning](../elements/conceptual-questioning.md). Leads learners to grapple with reality and objectivity in nature as open conceptual questions.
+
 ## Related Designs
 - [Pauli Matrices Introductory Spin Formalism](pauli-matrices-introductory-spin-formalism.md)
 - [Avoid Classical Concepts First Quantum Course](avoid-classical-concepts-first-quantum-course.md)

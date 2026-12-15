@@ -42,6 +42,13 @@ An 8-week preschool intervention delivered by trained class teachers three times
 - [Group Play Mvpa Improves Ef Behavioral Performance](../claims/group-play-mvpa-improves-ef-behavioral-performance.md) [+M]
 - [Group Play Mvpa Improves Motor Skills](../claims/group-play-mvpa-improves-motor-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attend sessions** (participate): no wiki element named. Join roughly 50-minute teacher-led sessions three times per week across the eight-week program.
+2. **Play EF-demand games** (practice): [Learning Mechanic](../elements/learning-mechanic.md). Play a series of physical games loading inhibitory control, working memory, and shifting.
+3. **Sustain target intensity** (exert): no wiki element named. Keep exercise intensity within the moderate-to-vigorous heart-rate range during play.
+4. **Compete in groups** (apply): no wiki element named. Play the four games in four competing groups.
+
 ## Related Designs
 - 
 

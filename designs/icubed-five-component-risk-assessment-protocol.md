@@ -40,6 +40,16 @@ The mentoring interventions use an ongoing risk assessment with five components:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quiz Zero** (Baseline screen): [Quizzes](../elements/quizzes.md). Take a first-day Quiz Zero in key math classes whose score feeds the risk assessment.
+2. **Survey signals** (Flag concerns): no wiki element named. Respond to the campus-wide First Year Initiative survey while STEM faculty report early warning signs about their students.
+3. **Self-identification** (Self-report): [Self-Assessment](../elements/self-assessment.md). Self-identify as at risk, adding their own signal to the ongoing assessment.
+4. **Fall grades** (Performance check): [Summative Assessment](../elements/summative-assessment.md). Complete fall courses whose semester grades become the fifth component of the risk assessment.
+5. **Mentor outreach** (Targeted invitation): no wiki element named. Are identified as at risk from the five components and invited to meet their mentors.
+6. **Risk-factor protocol** (Diagnose and address): [Challenge Identification](../elements/challenge-identification.md). Work through an established protocol with their mentor to assess and address their risk factors.
+7. **Group meetings** (Ongoing support): [Provide guidance](../elements/provide-guidance.md). Join the group meetings their mentors hold through fall and spring per the project protocol.
+
 ## Related Designs
 
 - [iCubed@UMBC five-arm randomized control trial of STEM student success interventions](icubed-umbc-five-arm-randomized-stem-trial.md)

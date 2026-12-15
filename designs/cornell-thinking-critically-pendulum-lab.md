@@ -41,6 +41,17 @@ The Cornell pendulum lab is a two-session activity within a stand-alone lab cour
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model framing** (present the model): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive lab instructions that present the pendulum period equation as derived from a model.
+2. **Invention task** (devise a statistic): [Invention](../elements/invention.md). Work through a contrasting-cases activity to invent the t' statistic before canonical instruction.
+3. **Guided data production** (generate evidence): [Experimentation](../elements/experimentation.md). Follow in-lab guidance to produce data that deviates from the model's prediction.
+4. **Confronting discrepancy** (provoke reasoning): [Cognitive Conflict](../elements/cognitive-conflict.md). Face the empirical-theoretical discrepancy that gives the experimental practices purpose.
+5. **Task choices** (make decisions): [Decision-Making](../elements/decision-making.md). Choose between task options such as reducing uncertainty or pushing on assumptions.
+6. **Process reflection** (reflect on process): [Formative Assessment](../elements/formative-assessment.md). Receive instructor feedback and join lecture discussion to reflect on their process.
+7. **Responsibility handoff** (fade support): [Fading](../elements/fading.md). Take up more responsibility as the specificity of instructions is scaled back over the unit.
+8. **Process assessment** (assess quality): [Performance-Based Assessment](../elements/performance-based-assessment.md). Be assessed on process and quality of work rather than on reaching the correct conclusion.
+
 ## Related Designs
 - 
 

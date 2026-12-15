@@ -39,6 +39,12 @@ The study focuses on five core ideas of the genetic learning progression: hierar
 ### Claims
 - [Genetics Construct Gains Largest B Smallest F](../claims/genetics-construct-gains-largest-b-smallest-f.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Construct-focused instruction** (target): no wiki element named. Receive instruction and assessment aimed at the five specific genetic constructs.
+2. **Growing sophistication** (progress): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move through each construct's four levels from basic toward more sophisticated understanding.
+3. **Level-mapped assessment** (assess): [Assess performance](../elements/assess-performance.md). Answer ordered multiple-choice items whose response options map onto the progression levels.
+
 ## Related Designs
 - 
 

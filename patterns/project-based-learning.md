@@ -142,6 +142,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [ECSS-based compressed project lifecycle with milestone reviews tied to assessment](../designs/tuppersat-ecss-project-lifecycle-reviews.md)
 - [TupperSat Satellite Subsystems laboratory module](../designs/tuppersat-satellite-subsystems-laboratory-module.md)
 - [Interdisciplinary online PBL 'Health Technology' project pairing dietetic and engineering students at University of Limerick](../designs/ul-interdisciplinary-online-pbl-health-technology-project.md)
+- [Hybrid PBL project design: authentic company problems delivered as four memos with driving questions, integrated into selected syllabus topics](../designs/ctkay-hybrid-pbl-memo-project-design.md)
+- [Digital Technologies project framework: semester-spanning agile Scrum projects as an integral third of a robotics-relevant CS curriculum](../designs/digital-technologies-agile-project-framework.md)
+- [Entrepreneurship Learning Model based on Construction Building Project](../designs/entrepreneurship-learning-model-construction-building-project.md)
 
 ## Key Sources
 - Chen, C.-H., & Yang, Y.-C. (2019). Revisiting the effects of project-based learning on students' academic achievement: A meta-analysis investigating moderators. *Educational Research Review, 26*, 71-81. [doi:10.1016/j.edurev.2018.11.001](https://doi.org/10.1016/j.edurev.2018.11.001)

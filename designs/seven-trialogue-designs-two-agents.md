@@ -40,6 +40,16 @@ Trialogues involve a human interacting with two agents, typically a tutor agent 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vicarious observation** (models expert dialogue): [Modeling](../elements/modeling.md). Observes a conversation between a tutor agent and a student peer agent without participating.
+2. **Limited vicarious participation** (primed minimal responding): no wiki element named. Watches the agent dialogue while contributing only yes/no or single-word prompts.
+3. **Tutored trialogue** (guides the exchange): no wiki element named. Converses with a student peer agent while a tutor agent steers the interaction.
+4. **Game competition** (motivates through contest): no wiki element named. Competes against the peer agent in a contest staged by an expert agent.
+5. **Teaching the tutee** (teaches to learn): [Peer Teaching](../elements/peer-teaching.md). Teaches a student agent, with a tutor agent facilitating the instruction.
+6. **Varied-peer dialogue** (compares peer proficiency): [Peer Discussion](../elements/peer-discussion.md). Discusses with two peer agents that differ in proficiency.
+7. **Contradiction trialogue** (provokes disequilibrium): [Cognitive Conflict](../elements/cognitive-conflict.md). Confronts conflicting views from two agents, creating productive confusion and deeper learning.
+
 ## Related Designs
 
 - [Conversational pedagogical agent with AI-driven dialogue, lip-synchronised audio and conversation memory](ai-conversational-pedagogical-agent-system.md)

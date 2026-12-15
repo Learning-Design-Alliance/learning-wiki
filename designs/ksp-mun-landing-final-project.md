@@ -40,6 +40,15 @@ An optional final course project in which students land a Kerbal on the Mün and
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the spacecraft** (construct): [Simulation](../elements/simulation.md). Design and build a craft in KSP capable of reaching the Mün and returning.
+2. **Launch to orbit** (execute): [Simulation](../elements/simulation.md). Fly the built craft from the launchpad into orbit around Kerbin.
+3. **Circularize and transfer** (navigate): [Simulation](../elements/simulation.md). Adjust the orbit and time and fly the transfer trajectory to the Mün.
+4. **Soft landing** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Land the Kerbal safely on the Mün, which is the point where mastery is judged.
+5. **Return and reentry** (recover): [Simulation](../elements/simulation.md). Fly the return trajectory and bring the Kerbal home through reentry.
+6. **Written reflection** (reflect): no wiki element named. Write about the physics concepts learned during the project.
+
 ## Related Designs
 - 
 

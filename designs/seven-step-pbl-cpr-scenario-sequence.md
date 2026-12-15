@@ -42,6 +42,18 @@ A seven-step problem-analysis sequence the experimental groups followed for each
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): structuring each CPR scenario as a problem-centred unit where the virtual group clarifies ambiguous concepts, defines and analyzes the problem, divides responsibility, studies individually, and shares reasoned solutions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clarify concepts** (clarify): [Peer Discussion](../elements/peer-discussion.md). The virtual group clarifies ambiguous concepts in the CPR scenario.
+2. **Define the problem** (define): no wiki element named. The group defines the problem the CPR scenario presents.
+3. **Analyze the problem** (analyze): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). The group analyzes the CPR problem to build clinical reasoning.
+4. **Divide responsibility** (divide labor): no wiki element named. Members divide the problem so each is responsible for answering part of it.
+5. **Study individually** (study): no wiki element named. Each student studies the scenario carefully during the week between sessions.
+6. **Share solutions** (share): [Justification & Argumentation](../elements/justification-argumentation.md). Students present prepared summaries, giving reasons for their solutions in WhatsApp.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Seven-step Maastricht PBL tutorial cycle with progressive case disclosure and group presentation](maastricht-seven-step-pbl-tutorial-cycle.md)

@@ -44,6 +44,11 @@ An e-learning course developed by the T. and F. Kitamura Foundation for clinical
 - [Elearning Improves Paper Empathic Communication](../claims/elearning-improves-paper-empathic-communication.md) [+M]
 - [Elearning Kpmha Improved Both Groups](../claims/elearning-kpmha-improved-both-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perinatal mental health assessment** (instruct): no wiki element named. Watch eight 15-min video scripts covering diagnostic criteria, epidemiology, and perinatal mood, anxiety, psychotic, abuse, bonding, and grief topics.
+2. **Empathic communication** (demonstrate): [Demonstration](../elements/demonstration.md). Watch video scripts of role-played interviews covering interview preparation, active listening, probe techniques, and a postpartum insomnia case.
+
 ## Related Designs
 - 
 

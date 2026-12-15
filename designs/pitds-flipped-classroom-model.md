@@ -46,6 +46,17 @@ The P-I-T-D-S model is a five-step extended flipped classroom framework for dent
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): its I and T steps run the loop: students complete pre-class self-learning tasks and tests, and the instructor uses the test results to target in-class teaching at the difficulties they reveal
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient and practice** (anchor): [Case-Based Learning](../elements/case-based-learning.md). Runs case-based teaching with the virtual simulation system.
+2. **Information and inspiration** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Completes pre-class self-learning tasks using textbooks, MOOCs, PubMed, and AI.
+3. **Test and teach** (target teaching): [Formative Assessment](../elements/formative-assessment.md). Takes pre-class tests whose results let the instructor target teaching at the difficulties they reveal.
+4. **Discussion and debate** (collaborative application): [Peer Discussion](../elements/peer-discussion.md). Designs cases in groups, presents them, and debates design schemes.
+5. **Summary and search** (consolidate, extend): no wiki element named. Summarizes core content and reads further on research progress.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [O-PIRTATD/S: an extended flipped-classroom model adding transfer and discussion stages](o-pirtatd-s-extended-flipped-classroom-model.md)

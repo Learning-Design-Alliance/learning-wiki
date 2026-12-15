@@ -40,6 +40,14 @@ Since 2015 the internship is embedded in an ad-hoc summer course of the Universi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enrollment** (situate): no wiki element named. Enrolls the intern as a regular local student with identification and insurance for the internship's nine weeks.
+2. **Internship** (train): no wiki element named. Carries out the informal laboratory training within the summer course's academic framework.
+3. **Final report** (document): [Submission](../elements/submission.md). Produces an accurate final report on the internship.
+4. **Oral interview** (assess): [Assess performance](../elements/assess-performance.md). Completes an oral interview upon successful completion of the internship.
+5. **Credit** (credential): no wiki element named. Is acknowledged 6 ECTS in the Diploma Supplement.
+
 ## Related Designs
 - 
 

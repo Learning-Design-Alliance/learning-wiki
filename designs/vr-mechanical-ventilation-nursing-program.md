@@ -46,6 +46,13 @@ A VR simulation program for mechanical ventilation nursing care, developed throu
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the VR session as an orientation to the scenario and equipment (prebrief), a 15-minute immersive VR simulation managing a ventilator alarm case (enact), and a 20-minute structured debriefing centered on the scenario algorithm (debrief)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-learning** (prepare): no wiki element named. Complete a pre-learning curriculum to acquire related knowledge before performing the VR simulation.
+2. **Orientation** (orient): [Provide guidance](../elements/provide-guidance.md). A trained research assistant orients students to the VR program and Oculus equipment before the simulation.
+3. **VR simulation** (enact): [Simulation](../elements/simulation.md). Spend 15 minutes at the bedside of an ARDS COVID-19 patient, checking ventilator alarms and giving nursing care such as auscultation, suction care, and doctor's notification.
+4. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Take part in a 20-minute debriefing centered on the scenario algorithm.
+
 ## Related Designs
 - 
 

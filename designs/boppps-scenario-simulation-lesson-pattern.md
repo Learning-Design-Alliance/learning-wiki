@@ -47,6 +47,14 @@ A lesson-level design pattern in which scenario simulation is embedded in the pa
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring the whole lesson as a BOPPPS closed loop, with the scenario simulation embedded in the participatory-learning phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated history taking** (simulate): [Role-Playing](../elements/role-playing.md). A student takes the medical history while the teacher acts as the standardized patient.
+2. **Group evaluation** (evaluate): [Peer Review](../elements/peer-review.md). The observing group evaluates the history-taker's content, posture, language and doctor-patient communication.
+3. **Rotated examination** (practice): [Practice](../elements/practice.md). Roles rotate so students perform the cardiac physical examination and ECG operation.
+4. **Whole-class ECG interpretation** (interpret): [Class Discussion](../elements/class-discussion.md). The whole class discusses and interprets the standardized patient's ECG shown on slides.
+5. **Teacher correction** (feedback): [Provide Feedback](../elements/provide-feedback.md). The teacher corrects the class's ECG interpretation.
+
 ## Related Designs
 
 - [Clinical-scenario simulation practice with web-based preview and teacher-guided debriefing](sbme-clinical-scenario-practice-pattern.md)

@@ -39,6 +39,12 @@ This simulation protocol has participants perform 2-min cycles of chest compress
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Metronome-paced compression cycles** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform 2-min cycles of chest compressions paced by a metronome at rates from 80 to 150 CPM in randomized order.
+2. **Parameter recording** (measure): [Assess performance](../elements/assess-performance.md). Have compression parameters recorded by the manikin's SimPad PLUS software.
+3. **Inter-cycle break** (rest): no wiki element named. Take a 20-min break between cycles before the next rate.
+
 ## Related Designs
 - 
 

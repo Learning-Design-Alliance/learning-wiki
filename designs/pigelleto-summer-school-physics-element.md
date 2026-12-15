@@ -54,6 +54,16 @@ A four-day (about 70 hours) full-immersion summer school in the Pigelleto Natura
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Morning background lessons** (builds background): [Conceptual Overviews](../elements/conceptual-overviews.md). Give background on the single physics theme through participatory lessons.
+2. **Afternoon inquiry labs** (inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Run inquiry-based laboratories in small mixed-school groups to test the scientific method.
+3. **Evening observation and problems** (extends practice): no wiki element named. Continue the day with astronomical observation or problem solving.
+4. **Sharing results** (communicates findings): no wiki element named. Each group prepares a presentation sharing its laboratory results with peers.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

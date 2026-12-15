@@ -40,6 +40,12 @@ The protocol was designed "based on the concept of mutual growth with patients":
 ### Claims
 - [Spiritual Care Training Raises Nurse Spiritual Health Competency](../claims/spiritual-care-training-raises-nurse-spiritual-health-competency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spiritual self-awareness** (entry point): no wiki element named. Nurses enhance their own spiritual health as the entry point of the training.
+2. **Cooperative growth team** (mutual growth): [Cooperative Learning](../elements/cooperative-learning.md). Nurses share feelings and review their own spiritual needs with trusted colleagues over time.
+3. **Spiritual care of patients** (application): no wiki element named. Nurses draw on their spiritual health to recognize and respond to patients' spiritual needs.
+
 ## Related Designs
 - 
 

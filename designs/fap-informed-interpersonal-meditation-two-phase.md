@@ -42,6 +42,13 @@ FAP-IM is a brief intervention that "integrates intrapersonal mindfulness medita
 - [Fap Im Lower Experiential Avoidance Short Term](../claims/fap-im-lower-experiential-avoidance-short-term.md) [+M]
 - [Meditation Groups Higher In Room Connectedness](../claims/meditation-groups-higher-in-room-connectedness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intrapersonal mindfulness** (Focus inward): [Individual Reflection](../elements/individual-reflection.md). Guides participants through body scan, breath attention, and nonjudgmental observation of their own thoughts integrated with the Relaxation Response.
+2. **Interpersonal awareness** (Expand awareness): [Attention](../elements/attention.md). Participants expand awareness to include the others in the room, iterating back and forth between awareness of others and inner stimuli.
+3. **Imaginal rehearsal** (Rehearse risk): no wiki element named. Participants mentally rehearse taking a small interpersonal risk.
+4. **In-vivo sharing** (Peer sharing): [Peer Interaction](../elements/peer-interaction.md). Participants briefly share in vivo within a small group in the room.
+
 ## Related Designs
 - 
 

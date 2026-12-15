@@ -39,6 +39,12 @@ The article proposes a staged methodology in which the role of multimedia expand
 ### Claims
 - [Multimedia Methodology Higher Integrative Cognitive Independence](../claims/multimedia-methodology-higher-integrative-cognitive-independence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical stage** (Present visually): [Multimedia Instruction](../elements/multimedia-instruction.md). Uses multimedia as a means of visually presenting educational material to future Informatics teachers in semesters 3-4.
+2. **Integrating stage** (Create tools): no wiki element named. Students learn to create multimedia tools themselves during semesters 5-6.
+3. **Practical stage** (Produce projects): [Multimedia production project](../elements/multimedia-production-project.md). Students carry out creative multimedia projects, both group and individual ones, in semesters 7-8.
+
 ## Related Designs
 
 - [Escalating role of multimedia across teacher-training stages](escalating-multimedia-role-across-stages.md)

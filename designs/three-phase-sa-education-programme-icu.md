@@ -43,6 +43,13 @@ The intervention was a two-hour, three-phase educational programme on situation 
 - [Sa Education Improved Team Total Icu Teams](../claims/sa-education-improved-team-total-icu-teams.md) [+M]
 - [Sa Education No Sagat Abcde Effect Icu Teams](../claims/sa-education-no-sagat-abcde-effect-icu-teams.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Web module (Phase I)** (teaches): no wiki element named. Works through a one-hour web-based programme on situation awareness with video lectures and reflective and multiple-choice questions.
+2. **Reflective discussion (Phase II)** (guides reflection): [Class Discussion](../elements/class-discussion.md). Joins an instructor-facilitated one-hour group discussion reflecting on situation awareness.
+3. **In situ simulation case** (practices): [Simulation](../elements/simulation.md). Runs the standard in situ simulation case as an interprofessional ICU team.
+4. **SA-focused debriefing (Phase III)** (reflects): [Debrief](../elements/debrief.md). Debriefs case 1 in a reflective conversation focused on situation awareness.
+
 ## Related Designs
 
 - [Add a brief SA-focused educational component (web module plus follow-up group discussion) to simulation-based team training to strengthen its effects](brief-sa-education-added-to-simulation-team-training.md)

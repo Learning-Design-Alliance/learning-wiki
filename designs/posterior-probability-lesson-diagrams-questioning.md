@@ -37,6 +37,14 @@ A paper-and-pencil statistics lesson adapted from Heuer (1999) with materials fr
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Solve text-only problems before the lesson, with no visuals.
+2. **Reminder** (orient): no wiki element named. Hear at the start that they will answer questions based on the lesson.
+3. **Worked examples** (present): [Worked Examples](../elements/worked-examples.md). Read two scenarios where base rate and specificity probabilities lead to a posterior probability calculated with natural frequencies.
+4. **Embedded questions** (probe): [Conceptual Questioning](../elements/conceptual-questioning.md). Answer one question after approximately every paragraph while reading.
+5. **Posttest** (assess): [Assess performance](../elements/assess-performance.md). Solve text-only problems again to demonstrate calculating posterior probability.
+
 ## Related Designs
 - 
 

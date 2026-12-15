@@ -41,6 +41,15 @@ The OTIL Model is a systematic, web-based instructional design model for English
 - [Experts rated the OTIL Model as appropriate and satisfactory (overall mean 4.92)](../claims/otil-model-expert-evaluation-appropriate-satisfactory.md) [+W]
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](../claims/otil-moodle-significant-posttest-advantage.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify setting** (Analyze context): no wiki element named. Identifies the college English listening teaching setting for second-year non-English major EFL learners.
+2. **Set instructional goals** (Define goals): no wiki element named. Sets instructional goals for English listening comprehension.
+3. **Design lessons** (Design lessons): no wiki element named. Designs task-based interactive listening lessons for the online setting.
+4. **Produce the online instructional package** (Build package): no wiki element named. Produces the online instructional package of web-based activities in Moodle.
+5. **Conduct developed lessons** (Deliver instruction): [Immediate Feedback](../elements/immediate-feedback.md). Conducts the developed lessons through Forum, Glossary, Chat, Wiki, and Quiz so interaction and immediate feedback are supported.
+6. **Evaluate** (Evaluate outcomes): [Summative Assessment](../elements/summative-assessment.md). Evaluates the instruction, as when OTIL lessons in Moodle were judged by listening post-test scores.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,18 @@ The pattern organises a four-week simulation placement as an immersive practice 
 - [Sbl Group Work Teamwork Transfer](../claims/sbl-group-work-teamwork-transfer.md) [+M]
 - [Sbl Assessment Skills Most Coded](../claims/sbl-assessment-skills-most-coded.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Station rotation** (immerse): [Simulation](../elements/simulation.md). Work through patient scenarios at five stations a day in groups of four to five.
+2. **Lead a station** (lead): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Each student takes a turn leading one station with its clinical responsibilities.
+3. **Peer discussion** (deliberate): [Peer Discussion](../elements/peer-discussion.md). Lead and join peer discussions on assessment and treatment planning.
+4. **Daily debrief** (feedback): [Debrief](../elements/debrief.md). Take part in a daily debrief led by a practice educator using Pendleton's rules.
+5. **Self-reflection** (reflect): [Individual Reflection](../elements/individual-reflection.md). Reflect on own performance as encouraged by the Pendleton's-rules feedback.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

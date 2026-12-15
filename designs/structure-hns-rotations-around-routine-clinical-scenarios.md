@@ -40,6 +40,13 @@ The article recommends that general surgery residency and fellowship programs st
 
 - [Practical teaching activities should include training in recognizing malignancy risk factors such as smoking, persistent dysphonia, and non-healing oral ulcers.](../claims/teaching-malignancy-risk-factor-recognition.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clinical scenario framing** (Orient): [Case-Based Learning](../elements/case-based-learning.md). Structure the head and neck surgery rotation around clinical scenarios and procedures surgeons routinely encounter in practice.
+2. **Didactic instruction** (Teach): [Direct instruction](../elements/direct-instruction.md). Allocate resources to didactic instruction on management approaches for prevalent pathologies.
+3. **Risk-factor recognition training** (Train recognition): [Practice](../elements/practice.md). Include practical teaching activities that train residents in recognizing malignancy risk factors.
+4. **Hands-on surgical training** (Apply): [Whole-task performance](../elements/whole-task-performance.md). Provide hands-on surgical training in interventional procedures encountered in practice.
+
 ## Related Designs
 - 
 

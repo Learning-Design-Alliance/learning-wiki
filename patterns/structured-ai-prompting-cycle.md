@@ -129,6 +129,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Multi-agent generate–validate–revise framework with four specialized validator agents for math problem personalization](../designs/multi-agent-generate-validate-revise-personalization-framework.md)
 - [Prompt Literacy Cycle: a five-stage recursive structure for daily prompting practice](../designs/prompt-literacy-cycle.md)
 - [Prompt–Reflect–Refine cycle as a model for AI-mediated dialogic learning](../designs/prompt-reflect-refine-cycle.md)
+- [Purpose-built no-code vibe-coding research platform for controlled experimentation](../designs/no-code-vibe-coding-research-platform.md)
 
 ## Key Sources
 - Brender, J., El-Hamamsy, L., Uittenhove, K., Mondada, F., Bumbacher, E. (2025). Structured Prompts, Better Outcomes? Exploring the Effects of a Structured Interface with ChatGPT in a Graduate Robotics Course. [doi:10.1007/978-3-032-03870-8_7](https://doi.org/10.1007/978-3-032-03870-8_7)

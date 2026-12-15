@@ -39,6 +39,12 @@ The article operationalizes metacognitive strategy instruction in listening comp
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (Prepare and focus): [Advance Organizers](../elements/advance-organizers.md). Uses planning and directed attention with pre-questioning advance organizers before listening.
+2. **Listening** (Practice with strategies): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Students hear the task three times in pairs while applying selective attention, monitoring, problem solving and self-management.
+3. **Post-listening** (Reflect and evaluate): [Self-Assessment](../elements/self-assessment.md). Learners self-assess through class discussion, a check back system, learning logs and reflection and evaluation strategies.
+
 ## Related Designs
 
 - [Three-stage listening lesson: pre-listening, while-listening, post-listening](three-stage-listening-lesson.md)

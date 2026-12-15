@@ -40,6 +40,13 @@ The CDBRC is a lesson/program-level design that makes basic research education c
 - [Cdbrc No Added Course Pressure](../claims/cdbrc-no-added-course-pressure.md) [+M]
 - [Cdbrc Higher Research Knowledge Understanding](../claims/cdbrc-higher-research-knowledge-understanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Compulsory theory and experiments** (build foundations): [Experimentation](../elements/experimentation.md). Takes the fixed compulsory theoretical and experimental courses in basic research.
+2. **Elective online courses** (extend): no wiki element named. Chooses elective online courses that are regularly updated.
+3. **Tiered mentor-guided research** (research practice): [Guided Inquiry](../elements/guided-inquiry.md). Engages in mentor-guided research practice at a tier matching interest and ability.
+4. **Elective extracurricular research** (deepen): [Research](../elements/research.md). Joins elective extracurricular research activities beyond the required modules.
+
 ## Related Designs
 - 
 

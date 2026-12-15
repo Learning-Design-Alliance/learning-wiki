@@ -39,6 +39,13 @@ The article argues the jump model's pedagogical value lies in its algebraic acce
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early model introduction** (introduce): no wiki element named. Introduces the jump model early in the course, before collisions are taught, because it needs only constant-acceleration algebra.
+2. **Jump scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Engages learners with a realistic biomechanical jumping scenario to analyze with Newton's 3rd law and kinematics.
+3. **Algebra-only calculation** (calculate): no wiki element named. Calculates the motion using only the constant-acceleration equations, with no differential equations required.
+4. **Locking velocity via impulse** (rederive): no wiki element named. Obtains the locking velocity through a constant force impulse approximation instead of collision equations.
+
 ## Related Designs
 - 
 

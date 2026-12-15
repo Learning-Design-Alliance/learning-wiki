@@ -44,6 +44,12 @@ The article organizes its three Context-Rich Problems as a sequence: Problem 1 b
 - Video Analysis Energy Estimate Beirut [+W]
 - Wavefront Arrival Time Linear Fit [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the fireball model** (Model construction): [Problem Scenario](../elements/problem-scenario.md). Works a context-rich problem that builds the fireball model by dimensional analysis.
+2. **Estimate the energy from video** (Application): [Data Analysis](../elements/data-analysis.md). Applies the fireball model to real video data to estimate the energy released.
+3. **Analyze wavefront arrival times** (Analysis): [Data Analysis](../elements/data-analysis.md). Analyzes wavefront arrival times in a linear-fit problem on wave propagation.
+
 ## Related Designs
 - 
 

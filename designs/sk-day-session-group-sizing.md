@@ -40,6 +40,13 @@ The article prescribes a lesson- and group-level structure for outreach days: af
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Icebreakers** (warm-up): no wiki element named. Open the outreach day before learners are separated into smaller classrooms.
+2. **Small-group session** (core instruction): [Small-Group Instruction](../elements/small-group-instruction.md). Engage with new mathematics in 45-minute sessions in groups of 12-15 with volunteer support.
+3. **Short break** (rest): no wiki element named. Pause between sessions to restore attention.
+4. **Lunch** (midday break): no wiki element named. Take an hour lunch break within the 10:30 a.m.-3 p.m. day.
+
 ## Related Designs
 - 
 

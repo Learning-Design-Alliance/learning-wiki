@@ -40,6 +40,13 @@ The article's central mechanism account is that a tutor can improve itself by in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutoring episode** (tutor): [Adaptive Learning](../elements/adaptive-learning.md). The geometry learner is tutored with a didactic strategy selected adaptively from their current student model state.
+2. **Model state capture** (record): no wiki element named. Each episode's student model states are recorded and labelled by whether the strategy was effective.
+3. **Criterion induction** (learn): no wiki element named. Machine learning compares states from effective and non-effective episodes, learning selection criteria as concepts from examples.
+4. **Adaptive re-selection** (adapt): no wiki element named. The induced criteria, expressed as student model characteristics, choose strategies in later episodes so the tutor improves itself.
+
 ## Related Designs
 - 
 

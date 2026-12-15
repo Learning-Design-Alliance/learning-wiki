@@ -43,6 +43,15 @@ The intervention comprised a two-week in-person POCUS course followed by recurre
 - [Short-course PoCUS programs (≤4 h) show greater competency decline (median −11.8%) than long courses (>4 h; median −2.6%)](../claims/short-courses-greater-pocus-decline-than-long-courses.md) [+W]
 - [PoCUS competency declines across all I-AIM domains over 1–12 months, with Acquisition showing the most pronounced decline (median −11.8%)](../claims/pocus-acquisition-domain-most-pronounced-retention-decline.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-person POCUS course** (build foundation): no wiki element named. Complete a two-week in-person POCUS course as the necessary basis for continued remote training.
+2. **Standard operating procedure** (standardize procedure): [Procedural Information](../elements/procedural-information.md). Follow the SOP for setting up the connection and acquiring, saving and reporting POCUS images.
+3. **Telementored scanning sessions** (guided practice): [Guided Practice](../elements/guided-practice.md). Perform recurrent synchronous POCUS scans under remote mentor supervision.
+4. **Remote mentor observation** (assess performance): [Assess performance](../elements/assess-performance.md). Have hand and probe handling assessed by the mentor through the tablet camera.
+5. **Pointer-overlay feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receive instruction and feedback as the mentor overlays a pointer on the live ultrasound feed.
+6. **Cycle 2 expansion** (extend practice): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Continue fortnightly with practice expanded beyond tuberculosis and simplified standard operating procedures.
+
 ## Related Designs
 
 - [Three design principles — authentic learning, deliberate practice, and scaffolding complexity — guiding iterative design of telementoring sessions](telementoring-three-design-principles.md)

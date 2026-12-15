@@ -44,6 +44,12 @@ A multi-component instructional design for a single modern physics topic, built 
 - Photoelectric Observation Inference Reasoning Gap [+M]
 - [Photoelectric Curriculum Instructor Independent](../claims/photoelectric-curriculum-instructor-independent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background lectures** (build background): no wiki element named. Interactive lectures establish background knowledge of circuits and the classical wave model of light.
+2. **Applications lecture** (illustrate applications): no wiki element named. A third interactive lecture covers real-world applications such as photomultiplier tubes.
+3. **Simulation-centered homework** (simulation practice): [Simulation](../elements/simulation.md). Learners work conceptual and mathematical homework problems that all center on the interactive computer simulation.
+
 ## Related Designs
 - 
 

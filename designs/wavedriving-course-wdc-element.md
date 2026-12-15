@@ -44,6 +44,13 @@ The WDC is a 50–60 minute instructional course teaching the Driving to Keep In
 - [Wdc Simulator Posttest Lower Speed Variability Fuel](../claims/wdc-simulator-posttest-lower-speed-variability-fuel.md) [+M]
 - [Closed Circuit Lmm Fuel Speed Dispersion Distance](../claims/closed-circuit-lmm-fuel-speed-dispersion-distance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video tutorial** (instruct): [Direct instruction](../elements/direct-instruction.md). A facilitated video tutorial explains the specific objectives of each module.
+2. **Simulator practice** (practice): [Simulation](../elements/simulation.md). Learners practice the Driving to Keep Inertia strategy in the cloud-based driving simulator.
+3. **Pre/post evaluation** (assess): [Assess performance](../elements/assess-performance.md). Evaluations around the modules measure driving performance before and after.
+4. **ECD feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Each participant receives personalized Electro-Car-Diagrams summarizing their performance.
+
 ## Related Designs
 - 
 

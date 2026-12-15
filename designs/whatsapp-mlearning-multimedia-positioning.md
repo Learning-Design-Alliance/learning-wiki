@@ -41,6 +41,18 @@ The m-learning intervention delivered a 30-minute interactive multimedia learnin
 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing follow-up retrieval questions every 3 days across the two-week support window to sustain retention beyond the single session
+- [Multimedia Learning](../patterns/multimedia-learning.md): delivering the developmental-positioning content as an interactive Storyline resource that pairs explanatory text with images and audio narration under learner control
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive multimedia resource** (present content): no wiki element named. Delivers a 30-minute Storyline IMLR with text, images, and audio via a WhatsApp URL link.
+2. **Knowledge check quiz** (assess mastery): [Assess performance](../elements/assess-performance.md). Requires learners to pass a 10-item knowledge check quiz with a perfect score.
+3. **Videocast demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Shows practical techniques on premature infants in a 15-minute videocast.
+4. **Spaced follow-up questions** (sustain retention): [Retrieval Practice](../elements/retrieval-practice.md). Sends follow-up retrieval questions every 3 days across the two-week support window.
+5. **Ongoing support** (support learners): [Provide guidance](../elements/provide-guidance.md). Provides reminder texts, phone calls, and WhatsApp Q&A support during the intervention period.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
 
 ## Related Designs
 - 

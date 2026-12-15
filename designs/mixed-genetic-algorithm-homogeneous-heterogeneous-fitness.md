@@ -44,6 +44,13 @@ The article adapts a mixed genetic algorithm (inspired by Revelo Sanchez et al.,
 - [Group summary scores did not differ significantly between algorithm-formed and randomly formed groups on content, vocabulary, or grammar rubrics](../claims/group-summary-scores-no-significant-difference.md) [~W]
 - [Process mining of two fitness-typical groups suggests the group with more heterogeneous yellow markers and shared red markers worked more efficiently while both achieved the same summary outcome](../claims/process-mining-heterogeneous-yellow-group-more-efficient.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active reading** (generate data): no wiki element named. Students actively read and mark texts, producing the marker clusters that become their characteristic vectors.
+2. **Algorithmic grouping** (grouping): no wiki element named. The mixed genetic algorithm scores candidate groups so that formed groups minimize variance on homogeneous features while maximizing it on heterogeneous ones.
+3. **Collaborative group work** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Formed groups work together on collaborative active reading to build vocabulary and comprehend texts.
+4. **Group summary scoring** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Each group's summary work is scored on content, vocabulary, and grammar rubrics.
+
 ## Related Designs
 - 
 

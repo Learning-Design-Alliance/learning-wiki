@@ -44,6 +44,13 @@ A multi-step institutional process for acquiring educational technology, develop
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structures the institution's edtech adoption as a repeating evidence cycle: an authentic improvement need is framed as prioritized initiatives, candidate technologies are gathered from Horizon/Gartner research and a market scan, appraised through a time-boxed alpha pilot with tracked metrics and stakeholder showcases, and findings are applied to scale-or-drop decisions, with the list re-prioritized every six months
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame priorities** (Ask): no wiki element named. Frames the institution's improvement needs as a prioritized list of technology initiatives.
+2. **Market scan** (Acquire): no wiki element named. Gathers candidate technologies from Horizon and Gartner research and a market scan.
+3. **Alpha launch** (Appraise): [Assess performance](../elements/assess-performance.md). Pilots the candidate technology for six weeks while tracking five metrics and showcasing results to stakeholders.
+4. **Scale-or-drop decision** (Apply): [Decision-Making](../elements/decision-making.md). Applies pilot findings to scale-or-drop decisions and re-prioritizes the technology list every six months.
+
 ## Related Designs
 
 - [Promising county-level coordination practices: centralized eligibility lists, streamlined multi-agency collaboration, and pooled QRIS resources](county-ece-coordination-promising-practices.md)

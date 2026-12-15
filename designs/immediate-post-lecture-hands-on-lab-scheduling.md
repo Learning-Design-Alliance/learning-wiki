@@ -41,6 +41,16 @@ The course pairs each weekly topic with a 75-minute hands-on lab section carried
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly topic class session** (teach): no wiki element named. Attend the weekly class session where the topic is discussed.
+2. **Immediate hands-on lab** (apply): [Practice](../elements/practice.md). Carry out a 75-minute hands-on lab on the just-taught topic.
+3. **Real-time observation** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Observe lab results as they run and receive instant feedback.
+4. **Misconception correction** (revise): [Model Revision](../elements/model-revision.md). Use the instant feedback to identify and correct misconceptions while the topic is still fresh.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 

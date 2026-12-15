@@ -43,6 +43,14 @@ An after-school contextual English learning environment built on the LINE messag
 ### Claims
 - [Line Chatbot Speaking Listening Gains](../claims/line-chatbot-speaking-listening-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join LINE group** (join): no wiki element named. Students join their class's separate LINE group on the messaging platform.
+2. **Select sentence** (select): no wiki element named. Each student independently selects sentences from the Studio Classroom teaching materials.
+3. **Read aloud** (speak): [Speech-to-text](../elements/speech-to-text.md). The student reads the chosen sentence aloud while speech-to-text recognition identifies the spoken input.
+4. **Answer peers** (listen): no wiki element named. The student answers peers' sentences as listening exercises while remaining anonymous.
+5. **Teacher feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The teacher gives feedback on articulation, pronunciation, and tone.
+
 ## Related Designs
 - Line Chatbot Competition Scoring Mechanism
 

@@ -39,6 +39,16 @@ The learning sheets 'contained issues for group discussions during the group lea
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **System login** (access): no wiki element named. Log into the web-based teaching system with a given account.
+2. **Heterogeneous grouping** (grouping): [Cooperative Learning](../elements/cooperative-learning.md). Join a heterogeneous group with students of different competencies.
+3. **Learning-sheet discussion** (discussion): no wiki element named. Work through the issues on the learning sheets during the group learning session.
+4. **Answer release** (familiarization): no wiki element named. Check the answers released after group discussion to become familiar with the problems.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

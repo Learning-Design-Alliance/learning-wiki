@@ -39,6 +39,16 @@ SPICE (Science Projects Integrating Computing and Engineering) is "a three-week 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Schoolyard redesign challenge** (situate): [Problem Scenario](../elements/problem-scenario.md). Students redesign a schoolyard with surface materials that minimize post-rainstorm runoff while meeting cost and accessibility constraints.
+2. **Rules Task** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students demonstrate rainfall-absorption-runoff conditionals scored on a nine-subscore categorical rubric.
+3. **Debugging Task** (assess): [Erroneous Examples](../elements/erroneous-examples.md). Students identify errors in a fictional classmate's block-based code, scored on five subscores.
+4. **Engineering Task** (evaluate): no wiki element named. Students recognize unfair design comparisons caused by differing rainfall inputs, scored 0-4.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [Eight-week MI module sequence with assignments and compact assessment rubric](eight-week-mi-module-sequence-rubric.md)

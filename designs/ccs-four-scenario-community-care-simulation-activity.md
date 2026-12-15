@@ -42,6 +42,12 @@ A clinical simulation activity for a 6-ECTS second-year Health Education course.
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each 45-minute community care session as a fixed prebrief–enact–debrief arc in the high-fidelity lab, with one student enacting the primary care nurse while all students join the reflective debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebriefing** (prepare): no wiki element named. Open each 45-minute community care session with a prebriefing before the scenario is enacted.
+2. **Scenario enactment** (enact): [Simulation](../elements/simulation.md). One student enacts the primary care nurse in the faculty-designed scenario in the high-fidelity lab while peers observe.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Bring all students together in the debriefing room to reflect on the scenario afterwards.
+
 ## Related Designs
 
 - [Three-component simulation design: prebriefing, immersive scenario, and structured debriefing aligned with Healthcare Simulation Standards of Best Practice](prebriefing-scenario-debriefing-simulation-design.md)

@@ -43,6 +43,13 @@ The article's Kin-Ball intervention was adapted for individuals with intellectua
 ### Claims
 - [Kin Ball Program Improves Physical Fitness Intellectual Disabilities](../claims/kin-ball-program-improves-physical-fitness-intellectual-disabilities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarization** (Orient): no wiki element named. Begin with two initial familiarization sessions with students and support staff before the program proper.
+2. **Pictogram support** (Represent): [Visual Imagery](../elements/visual-imagery.md). Support participants with pictograms or cartoons so they can internalize the practice.
+3. **Individualized adaptation** (Adapt): [Adaptive Learning](../elements/adaptive-learning.md). Adapt exercises individually to each participant's needs.
+4. **Sequenced activities** (Practice): [Practice](../elements/practice.md). Carry out the Kin-Ball activities sequenced across the twelve one-hour sessions.
+
 ## Related Designs
 - 
 

@@ -38,6 +38,12 @@ WHS purposefully blends three evidence-based practices: positive behavior interv
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquisition** (initial teaching): [Explicit Teaching](../elements/explicit-teaching.md). Teaches expected prosocial behaviors and what they look like.
+2. **Fluency building** (builds fluency): [Drill & Practice](../elements/drill-practice.md). Gives frequent opportunities to respond and practice the skills.
+3. **Generalization** (promotes transfer): no wiki element named. Adds the generalization phase that many curricula neglect.
+
 ## Related Designs
 - 
 

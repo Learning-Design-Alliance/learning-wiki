@@ -45,6 +45,13 @@ The Academy's design runs "for three and a half days in August, followed by thre
 ## Patterns Used
 - [Professional Development](../patterns/professional-development.md): a summer institute with school-year follow-up sessions and annual reunions, customised from participants' own issues
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-program needs assessment** (customizes content): no wiki element named. Before the Academy, participants report their biggest issues and what they want addressed.
+2. **Summer institute** (core instruction): no wiki element named. Participants spend three and a half highly interactive days in August on topics customized to their stated issues.
+3. **School-year follow-ups** (sustains learning): no wiki element named. Participants return for three full-day follow-up sessions later in the school year.
+4. **Annual reunions** (renews network): [Seminar Format](../elements/seminar-format.md). Prior participants gather each year for two-day follow-up seminars that sustain peer support.
+
 ## Related Designs
 - 
 

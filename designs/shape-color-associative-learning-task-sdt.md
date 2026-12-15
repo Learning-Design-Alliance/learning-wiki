@@ -41,6 +41,12 @@ A computerized associative learning task in which 12 abstract two-dimensional sh
 - [Large Individual Differences Associative Learning Task](../claims/large-individual-differences-associative-learning-task.md) [+M]
 - [P1 Topography Precuneus Associative Learning Capacity](../claims/p1-topography-precuneus-associative-learning-capacity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trial-and-error association learning** (practice): [Drill & Practice](../elements/drill-practice.md). Repeatedly answers yes/no to target and lure shape–color pairings, learning the 12 shape–color associations through feedback on each trial.
+2. **Learning-criterion check** (assess mastery): [Assess performance](../elements/assess-performance.md). Continues until responses in the last 48 trials exceed 95% correct, or until the 504-trial maximum is reached.
+3. **Signal Detection Theory scoring** (measure): no wiki element named. Performance is scored with the d' index to assess the impact of attentional processes on perceptual sensitivity while minimizing response bias.
+
 ## Related Designs
 - 
 

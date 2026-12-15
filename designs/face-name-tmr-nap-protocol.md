@@ -45,6 +45,15 @@ A laboratory procedure in which participants learned 80 face-name pairs (40 per 
 - [Sleep Disruption Index classifies TMR responders: participants with an index below 0.13 showed a positive recall cuing effect, those above did not show a significant one](../claims/sleep-disruption-index-classifies-tmr-responders.md) [+W]
 - [The TMR cuing effect on name recall is positively correlated with the duration of stage N3 (slow-wave) sleep during the nap](../claims/tmr-recall-cuing-effect-correlates-with-n3-duration.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial learning** (present): no wiki element named. Views faces while hearing and reading each name, within one of two music-tagged history classes.
+2. **Recall training** (practice): [Drill & Practice](../elements/drill-practice.md). Practices recalling the names with corrective feedback.
+3. **Visualization practice** (encode): [Visual Imagery](../elements/visual-imagery.md). Practices visualizing to strengthen encoding of the face-name pairs.
+4. **Presleep testing** (assess): [Assess performance](../elements/assess-performance.md). Takes recognition and name-recall tests before the nap.
+5. **Nap with TMR cueing** (consolidate): no wiki element named. Sleeps while name cues are played during slow-wave sleep to reactivate the learned material.
+6. **Interference learning and postsleep tests** (assess): [Assess performance](../elements/assess-performance.md). Learns 20 new interfering pairs, then takes postsleep recognition and recall tests.
+
 ## Related Designs
 - 
 

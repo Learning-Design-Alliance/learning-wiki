@@ -40,6 +40,12 @@ A Tier 2 intervention drawn from the core reading program HMH Journeys: Strategi
 ### Claims
 - [Tier2 Stand Alone Embedded No Other Outcome Differences](../claims/tier2-stand-alone-embedded-no-other-outcome-differences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit scripted lessons** (instruct): [Direct instruction](../elements/direct-instruction.md). Delivers explicit, systematic instruction in phonemic awareness, phonics, fluency, comprehension, and vocabulary through scripted lessons aligned with Tier 1 classroom content.
+2. **Weekly vocabulary activities** (build vocabulary): [Graphic Organizers](../elements/graphic-organizers.md). Introduces eight to 12 new words weekly through read-alouds, discussion, graphic organizers, and partner activities.
+3. **Periodic skills assessment** (assess): [Assess performance](../elements/assess-performance.md). Checks skills with an assessment every 10 lessons, though the program includes no specific provisions for remediation.
+
 ## Related Designs
 
 - [Stand-alone Tier 2 intervention: Sound Partners plus Bridge of Vocabulary and Language in Motion](stand-alone-sound-partners-language-intervention.md)

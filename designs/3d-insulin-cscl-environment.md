@@ -43,6 +43,13 @@ A CSCL environment for gene technology consisting of computer-based 3D models (a
 ### Claims
 - [Website Inscriptions Procedural Only](../claims/website-inscriptions-procedural-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the problems** (orient): [Problem Scenario](../elements/problem-scenario.md). Reads the gene-technology problems presented on the supporting website, which also holds the codontable.
+2. **Decode the sequence** (decode): no wiki element named. Reads DNA sequences with the codontable, relating codons to amino acids.
+3. **Build the insulin protein** (construct): [Simulation](../elements/simulation.md). Picks up amino acids and places them in a chain at the molecular level of the cells in the shared 3D model.
+4. **Confer orally** (collaborate): [Peer Discussion](../elements/peer-discussion.md). Communicates orally with peers and the teacher over the LAN telecommunication system throughout the session, sharing the 3D models and website as shared objects.
+
 ## Related Designs
 
 - [cellVIEW VR immersive learning unit on HIV](cellview-vr-hiv-learning-unit.md)

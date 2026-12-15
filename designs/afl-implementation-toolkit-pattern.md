@@ -42,6 +42,18 @@ In the experimental condition the article implemented assessment for learning th
 - [Afl Improves Esp Achievement Premedical](../claims/afl-improves-esp-achievement-premedical.md) [+M]
 - [Afl Positive Student Attitudes Esp](../claims/afl-positive-student-attitudes-esp.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning portfolio** (collect evidence): [Assessment](../elements/assessment.md). Learners compile learning portfolios as evidence of their progress.
+2. **Exercises and quizzes** (practice): [Quizzes](../elements/quizzes.md). Learners complete after-class exercises and quizzes.
+3. **Learning notebook** (self-monitor): no wiki element named. Learners write a study summary, a plan for the next week, and suggestions to the teacher.
+4. **Weekly hand-in** (submit): [Submission](../elements/submission.md). Learners hand in their learning notebooks each week.
+5. **Grade-free marking** (receive feedback): [Feedback](../elements/feedback.md). Learners get their notebooks returned with marking that involves no grades.
+6. **Observation follow-up** (diagnose problems): [Formative Assessment](../elements/formative-assessment.md). The instructor records progress and problems during observations and communicates with students in time to solve them.
+
+## Principles Applied
+- [Assessment for Learning](../principles/assessment-for-learning.md)
+
 ## Related Designs
 - 
 

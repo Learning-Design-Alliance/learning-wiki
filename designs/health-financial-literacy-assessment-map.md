@@ -42,6 +42,11 @@ The article describes a literacy assessment composed of nine health literacy que
 - [Higher total literacy is associated with more frequent participation in cognitive, physical, and social activities in older adults without dementia](../claims/literacy-associated-health-promoting-behaviors-older-adults.md) [+W]
 - [Literacy is associated with functional status in older adults, but after full adjustment total literacy remains associated only with instrumental activities of daily living and mobility disability](../claims/literacy-associated-functional-status-older-adults.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Health literacy subtest** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answer nine multiple-choice or true/false health literacy questions on Medicare, medication instructions, and drug risk, scored correct or incorrect.
+2. **Financial literacy subtest** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answer 23 multiple-choice or true/false financial literacy questions on numeracy, compound interest, inflation, and financial terms, scored correct or incorrect.
+
 ## Related Designs
 - 
 

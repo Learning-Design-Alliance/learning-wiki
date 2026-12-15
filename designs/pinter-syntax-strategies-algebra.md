@@ -40,6 +40,14 @@ Lesson-level pattern pairing each PINTER phase with strategies: contextual probl
 ### Claims
 - [Pinter Students Multiple Solution Procedures](../claims/pinter-students-multiple-solution-procedures.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual problems** (situate): [Problem Presentation](../elements/problem-presentation.md). Opens the lesson with a contextual problem, supported by contextual teaching aids.
+2. **Concrete-Pictorial-abstract investigation** (represent): [Concrete Modeling](../elements/concrete-modeling.md). Investigates the problem through concrete and pictorial stages toward the abstract, using the Bar model.
+3. **Team work on worksheets** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Has small groups tackle non-routine, open-ended worksheets together.
+4. **Class elaboration** (elaborate): [Class Discussion](../elements/class-discussion.md). Elaborates the groups' results with the whole class.
+5. **Individual reinforcement** (reinforce): no wiki element named. Gives each student individual reinforcement work with feedback.
+
 ## Related Designs
 - 
 

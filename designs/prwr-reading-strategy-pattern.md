@@ -41,6 +41,13 @@ PRWR organizes academic reading into four phases — preview, read, write, and r
 - [Prwr Outperforms Translation Reading Aloud](../claims/prwr-outperforms-translation-reading-aloud.md) [+M]
 - [No Interaction Reading Strategy English Proficiency](../claims/no-interaction-reading-strategy-english-proficiency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preview** (activate): [Pre-Reading Questioning](../elements/pre-reading-questioning.md). Activates content and formal schemata via title, headings, and visuals.
+2. **Read** (comprehend): no wiki element named. Focuses on micro skills such as context clues, main ideas, and factual information with underlining and marking.
+3. **Write** (summarize): [Review And Summarizing](../elements/review-and-summarizing.md). Produces a summary of key points.
+4. **Recite** (recall): [Retrieval Practice](../elements/retrieval-practice.md). Restates the summary using recall words.
+
 ## Related Designs
 - 
 

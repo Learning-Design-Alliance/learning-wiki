@@ -41,6 +41,11 @@ This trial design holds the learning environment constant so instructor type is 
 ### Claims
 - [Pe Higher Psychomotor Skills Imi Nursing](../claims/pe-higher-psychomotor-skills-imi-nursing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part-task trainer practice** (practice): [Part-task practice](../elements/part-task-practice.md). Train in a laboratory on a part-task trainer hip model for intramuscular injection.
+2. **Repeat to adequate performance** (mastery check): [Assess performance](../elements/assess-performance.md). Repeat training sessions until students demonstrate adequate performance, with comparable time allocation.
+
 ## Related Designs
 - Integrate Peer Education Psychomotor Nursing
 

@@ -41,6 +41,12 @@ The article operationalizes the two teaching models as opposite instructional se
 - [Inductive Beats Deductive Grammar University Jordan](../claims/inductive-beats-deductive-grammar-university-jordan.md) [+M]
 - [Inductive Beats Deductive Grammar Elementary Jordan](../claims/inductive-beats-deductive-grammar-elementary-jordan.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Specific examples** (work examples): no wiki element named. Learners work specific examples from the level's syllabus before the rule is stated.
+2. **Practice** (apply): [Practice](../elements/practice.md). Learners practice the syllabus grammar in both the inductive and deductive programs.
+3. **General rule** (state rule): [Direct instruction](../elements/direct-instruction.md). The general rule is stated after examples and practice in the inductive program, or first in the deductive program.
+
 ## Related Designs
 - 
 

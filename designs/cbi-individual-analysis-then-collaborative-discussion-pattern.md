@@ -45,6 +45,12 @@ The article describes CBI as an instructional strategy with two components: "nar
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual case analysis** (knowledge construction): [Case-Based Learning](../elements/case-based-learning.md). Complete individual case analyses responding to prompts about stakeholders, challenges, and solutions.
+2. **Facilitated case discussion** (problem identification): [Collaborative Discussion](../elements/collaborative-discussion.md). Join two-week instructor-facilitated and student-led case discussions that begin by identifying the problem.
+3. **Collaborative solution building** (solution provision): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work together to provide solutions to the identified case problem.
+
 ## Examples
 -
 

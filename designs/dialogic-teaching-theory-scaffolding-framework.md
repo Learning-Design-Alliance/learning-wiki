@@ -40,6 +40,18 @@ The authors formulate their scaffolding framework upon dialogic teaching theory 
 ### Claims
 - 
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): SingaKids runs tutoring by software: the AI tutor calibrates how much help to give through scaffolded dialogic moves (follow-up questions, clues, elaborations, recaps) and dynamically adjusts its pedagogical approach to individual learner characteristics
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Picture description** (task): no wiki element named. The elementary language learner describes a picture as the tutoring task.
+2. **Scaffolded dialogue** (scaffold): [Provide guidance](../elements/provide-guidance.md). The learner exchanges ideas with the AI tutor, which scaffolds with follow-up questions, clues, elaborations, or recaps.
+3. **Dynamic adjustment** (adapt): no wiki element named. The tutor recognizes the individual learner's characteristics and adjusts its pedagogical approach accordingly.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

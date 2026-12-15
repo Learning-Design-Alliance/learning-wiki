@@ -45,6 +45,19 @@ The developed product is a draft of civic education teaching material for fourth
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): the material's core sequence runs the PBL syntax (Let's Observe, Think, Read, Work, Discuss, Write) with the problem presented at the start of the discussion as the medium for delivering the civic content to fourth graders
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): no wiki element named. Opens the lesson as the first of the material's three parts before the PBL steps begin.
+2. **Let's Observe** (Present problem): [Problem Presentation](../elements/problem-presentation.md). Presents the civic problem at the start of the discussion as the medium for delivering the material.
+3. **Let's Think and Let's Read** (Investigate): no wiki element named. Has learners think through and read into the problem as the material moves through the PBL syntax.
+4. **Let's Work** (Solve): no wiki element named. Has learners work on the civic problem as the core sequence continues through the PBL syntax.
+5. **Let's Discuss** (Discuss): [Class Discussion](../elements/class-discussion.md). Discusses the problem at the start of the discussion phase, using it to deliver the civic content.
+6. **Let's Write** (Produce): no wiki element named. Has learners write their solutions as the final step of the PBL syntax rubric sequence.
+7. **Closing** (Consolidate): no wiki element named. Closes the lesson as the third of the material's three parts after the content work.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ A reusable 12-week training design organizing gymnastics sessions into three pro
 - [Gymnastics Improves Static Dynamic Balance Children](../claims/gymnastics-improves-static-dynamic-balance-children.md) [+M]
 - [Gymnastics Superior Irregular Activity Balance](../claims/gymnastics-superior-irregular-activity-balance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Open each one-hour session with ten minutes of preparatory movement before the training part.
+2. **Proprioceptive training** (sensitize): no wiki element named. Build the proprioceptive base for balance in the first progressive phase.
+3. **Single-foot static balance training** (stabilize): no wiki element named. Repeat single-foot static balance exercises in 2–3 groups per session with 30 s breaks.
+4. **Dynamic balance training** (mobilize): [Practice](../elements/practice.md). Practice dynamic balance as the number and difficulty of exercises gradually increase.
+5. **Relaxation** (recover): no wiki element named. Close each session with five minutes of relaxation after the training part.
+
 ## Related Designs
 - 
 

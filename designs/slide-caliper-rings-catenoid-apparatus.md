@@ -41,6 +41,13 @@ A low-cost apparatus made from a familiar slide caliper with circular rings atta
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form the catenoid** (set up): [Concrete Modeling](../elements/concrete-modeling.md). Soapy water is introduced between the rings at h = 0 so the soap-film catenoid forms as a tangible minimal surface.
+2. **Pull to separate rings** (manipulate): [Experimentation](../elements/experimentation.md). The string on the movable part is pulled to increase ring separation and change the film.
+3. **Record the film** (observe): [Observation](../elements/observation.md). A video camera with motion capture records the film's behaviour from formation to rupture.
+4. **Measure h and a** (quantify): no wiki element named. The device measures simultaneously the distance h between the rings and the neck radius a.
+
 ## Related Designs
 - 
 

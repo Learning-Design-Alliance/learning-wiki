@@ -39,6 +39,13 @@ A golf-putting practice setup implementing the Ebbinghaus illusion to manipulate
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (baseline assessment): [Assess performance](../elements/assess-performance.md). Putts without any illusion circles so baseline radial error can be scored in centimeters.
+2. **Ball-color choice** (choice): no wiki element named. Before each practice trial, children in self-controlled groups pick a ball color while yoked children copy their partner's picks.
+3. **Illusion practice** (practice): [Practice](../elements/practice.md). Repeatedly putts at the hole surrounded by circles that make it look larger or smaller.
+4. **Retention and transfer tests** (assess): [Assess performance](../elements/assess-performance.md). Putts again with the circles removed to measure retained and transferred putting accuracy.
+
 ## Related Designs
 - 
 

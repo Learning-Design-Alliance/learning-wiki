@@ -47,6 +47,13 @@ A lightweight lesson integrating selected CS1/CS2 concepts (function structure, 
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): structuring the 45-minute session as five short (~5 min) lecture segments, each followed by an active application activity (live demos and Promptly problems) with immediate automated feedback, adapting the segmented-present-then-practice-with-feedback cycle from recorded video to live mini-lectures
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mini-lecture segment** (present): [Direct instruction](../elements/direct-instruction.md). In each of the lesson's five sections, hears a short (~5 minute) lecture segment on one learning objective.
+2. **Live demonstration** (model): [Demonstration](../elements/demonstration.md). Watches live demonstrations of the prompting strategies for that objective.
+3. **Promptly problems** (practice): [Practice](../elements/practice.md). Solves 3 Promptly practice problems applying the objective just covered.
+4. **Automated feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate automated feedback on each problem attempt before the next section begins.
+
 ## Related Designs
 - 
 

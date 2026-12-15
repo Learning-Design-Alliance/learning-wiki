@@ -44,6 +44,12 @@ A classroom activity in which students investigate which materials fall slowly t
 - [Nos Magnet Tube Activity Epistemic Assimilation](../claims/nos-magnet-tube-activity-epistemic-assimilation.md) [+M]
 - [Nos Activity Communication Creativity Ownership](../claims/nos-activity-communication-creativity-ownership.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior-knowledge mind map** (Activate): [Advance Organizers](../elements/advance-organizers.md). Students activate prior knowledge by building a mind map on "theory" before experimenting.
+2. **Magnet-in-tube investigation** (Experiment): [Experimentation](../elements/experimentation.md). Students test which of 11 materials fall slowly through a copper coil versus a PVC cylinder, timing falls with phone stopwatches and choosing what to test.
+3. **Synthesis discussion** (Synthesize): [Class Discussion](../elements/class-discussion.md). Students synthesize their findings in a discussion of how an experiment confirms a theory.
+
 ## Related Designs
 - 
 

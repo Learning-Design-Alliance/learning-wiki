@@ -42,6 +42,12 @@ A four-lesson outdoor sequence on animal survival, plant survival, food chains a
 - [Outdoor Lessons Improve Science Process Skills](../claims/outdoor-lessons-improve-science-process-skills.md) [+M]
 - [Outdoor Lessons Improve Scientific Curiosity](../claims/outdoor-lessons-improve-scientific-curiosity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **School-ground exploration** (explore): [Investigate](../elements/investigate.md). Students access the school ground to seek for and observe animals and plants.
+2. **Teacher grouping** (group): no wiki element named. The teacher groups students in the school compound after exploration.
+3. **Discuss and construct** (construct): no wiki element named. Students discuss and construct classifications, food chains or food webs.
+
 ## Related Designs
 - 
 

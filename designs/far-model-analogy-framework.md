@@ -43,6 +43,12 @@ The FAR model is an instructional framework the article uses to structure analog
 ## Patterns Used
 - [Teaching with Analogies](../patterns/teaching-with-analogies.md): structuring its atomic-structure lesson as a full analogy sequence: the Focus phase anchors the target and maps source/target features, Action has students apply the analogy to explain and predict, and Reflection states where the analogy breaks down
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Focus** (anchor and map): [Analogies](../elements/analogies.md). The teacher explicitly identifies the relevant features of the source and target domains.
+2. **Action** (apply): [Analogies](../elements/analogies.md). Students apply the analogy to explain, explore, or predict.
+3. **Reflection** (evaluate): [Reflection](../elements/reflection.md). Students critically evaluate the analogy's strengths, limits, and misconception potential.
+
 ## Related Designs
 - 
 

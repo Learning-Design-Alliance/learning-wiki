@@ -40,6 +40,13 @@ The practical is delivered as an intensive seven-day block in two stages. In the
 ### Claims
 - Quantum Practical Rated 1 5 Both Years [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recap worksheet** (reactivate prior knowledge): no wiki element named. Students work through a recap worksheet revisiting material from the introductory quantum computing lecture.
+2. **Method worksheets** (practice each method): [Practice](../elements/practice.md). Students work through one worksheet per simulation method, including pen-and-paper stabilizer and MPS worksheets.
+3. **Choose a method** (select project focus): no wiki element named. Groups of two or three pick which simulation method their project will implement.
+4. **Simulator project** (build and optimize): [Application of Knowledge](../elements/application-of-knowledge.md). Groups implement and optimize their own simulator in a language of their choice.
+
 ## Related Designs
 - 
 

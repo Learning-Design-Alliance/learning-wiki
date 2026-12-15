@@ -47,6 +47,14 @@ The 5E+AI model uses the 5E instructional model (Engage, Explore, Explain, Elabo
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): The design's entire course sequence is organized as the five-phase 5E cycle (Engage, Explore, Explain, Elaborate, Evaluate), with generative AI tools layered in to support each phase in a medical science communication course
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (hook): no wiki element named. Opens the 5E cycle as its first phase, with generative AI tools layered in as assistive support.
+2. **Explore** (investigation): no wiki element named. Carries learners through the second 5E phase with AI support provided at the phase.
+3. **Explain** (instruction): no wiki element named. Delivers the third 5E phase, backed by AI content generation among its three task types.
+4. **Elaborate** (practice): [Simulation](../elements/simulation.md). Lets learners apply and extend learning in the fourth 5E phase with simulated practice partners.
+5. **Evaluate** (assessment): [Provide Feedback](../elements/provide-feedback.md). Closes the cycle as the fifth 5E phase, with automated personalized feedback optimizing performance.
+
 ## Related Designs
 
 - [The A-5E-STEM model: the 5E instructional cycle for integrated STEM supported by Toulmin's argumentation model](a5e-stem-model.md)

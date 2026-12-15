@@ -39,6 +39,13 @@ Developed during the SARS-CoV-2 pandemic for the clinical pharmacy seminar, this
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content repetition via case collection** (Repetition): [Case-Based Learning](../elements/case-based-learning.md). Repeat communication, drug information and pharmacology content by working through an interactive web-based case collection.
+2. **Small-group medication analysis** (Analysis): [Case Study](../elements/case-study.md). Analyze the medications of two fictional patients in small groups.
+3. **Virtual ward work** (Application): [Simulation](../elements/simulation.md). Work inside a virtual ward built from screenshots of fictional patient records to develop a pharmaceutical care plan and answer a physician's medication query.
+4. **Collaborative peer assessment** (Assessment): [Peer Review](../elements/peer-review.md). Have the submitted drug information evaluated by fellow students in a collaborative peer assessment.
+
 ## Related Designs
 
 - [An online flipped classroom clinical reasoning course for emergency medicine clerkship, designed via a modified ADDIE model](ofc-emergency-medicine-clinical-reasoning-course.md)

@@ -43,6 +43,17 @@ The module follows a five-step progression taught through 13 activities: exponen
 - [Powers Ten Multiplication Needs Practice](../claims/powers-ten-multiplication-needs-practice.md) [+M]
 - [Scale Of Universe Broad Range Gain](../claims/scale-of-universe-broad-range-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Powers-of-two intuition** (build intuition): [Practice](../elements/practice.md). Learners gain exponential intuition by doubling and halving in activities.
+2. **Extreme numbers** (extend): no wiki element named. Learners extend powers-of-two doubling to extreme numbers.
+3. **Bridge to powers of ten** (connect): no wiki element named. Learners bridge from powers of two to powers of ten via the approximation 2^10 ~ 10^3.
+4. **Powers-of-ten arithmetic** (build skill): [Practice](../elements/practice.md). Learners practise approximation skills with powers of ten arithmetic.
+5. **Universe scale line** (apply): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners place the entire scale of the Universe on a logarithmic number line.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

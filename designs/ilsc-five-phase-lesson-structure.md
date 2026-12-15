@@ -39,6 +39,17 @@ The ILSC model follows a five-phase lesson syntax: (1) Introduction — organizi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orientation): no wiki element named. The teacher organizes the class, conveys group rankings and materials, and explains the tasks.
+2. **Activity or problem solving** (Practice): [In-Class Activities](../elements/in-class-activities.md). Students are reminded of prerequisite material and carry out the teacher-determined activities in their groups.
+3. **Presentation and discussion** (Discussion): [Class Discussion](../elements/class-discussion.md). Groups report their results, other groups respond, and the teacher poses questions that push critical thinking and connect models to symbolic representations.
+4. **Closing** (Consolidation): [Review](../elements/review.md). The class re-examines what students did and learned and makes summaries.
+5. **Assessment** (Measurement): no wiki element named. Assessment is conducted both before and after learning to measure enhancement.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - [Interactive Learning Setting Cooperative Model (ILSC/SSIPs) as an instructional framework for mathematical critical thinking](ilsc-interactive-learning-setting-cooperative-model.md)

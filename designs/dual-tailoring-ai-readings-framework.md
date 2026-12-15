@@ -41,6 +41,13 @@ Dual tailoring is the article's descriptive design label (explicitly "not a new 
 - [Interest Tailoring Structural In Reading Logs](../claims/interest-tailoring-structural-in-reading-logs.md) [+M]
 - [Comprehension Prompts Trigger Scaffolding Increase](../claims/comprehension-prompts-trigger-scaffolding-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Template-constrained prompt** (frame): no wiki element named. Requests the first-pass reading under the reading prompt template's instructor-controlled constraints.
+2. **Tailored first-pass reading** (read): no wiki element named. Reads a first-pass reading adapted to professional context, sector, and role through examples and cases.
+3. **Embedded comprehension checks** (check): no wiki element named. Meets definitions, stepwise structures, and check-for-understanding prompts that adjust pacing, scaffolding, and explanatory depth.
+4. **Iterative prompting** (iterate): [Question Formulation](../elements/question-formulation.md). Requests follow-ups to reframe, deepen, simplify, localize, or apply the first-pass reading.
+
 ## Related Designs
 
 - [Four-dimensional personalization framework for study planning: goals, time, pace, and path](four-dimensional-personalization-goals-time-pace-path.md)

@@ -45,6 +45,16 @@ The rat tail program structures practice as short, recurring sessions sequenced 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing graded simulation practice as short twice-weekly sessions over a month, explicitly adopting spaced repetition to improve skill retention
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Graded easy start** (baseline practice): [Simulation](../elements/simulation.md). Practice microsurgical technique on larger vessels at the proximal end of the rat tail.
+2. **Progressive difficulty** (raise complexity): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move toward finer vessels at the distal end as sessions advance.
+3. **Spaced recurring sessions** (distribute practice): [Spaced Repetition](../elements/spaced-repetition.md). Repeat short practice sessions twice weekly over one month rather than massing them.
+4. **Essential-skill repetition** (automate subskills): no wiki element named. Repeatedly practice the categorized essential skills such as coordination, positioning, dissection, and suturing.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

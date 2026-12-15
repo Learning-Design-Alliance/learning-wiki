@@ -48,6 +48,16 @@ A one-day, simulation-enhanced interprofessional training module for mixed teams
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each simulated emergency case as a prebrief on roles, self-concepts and communication barriers, real-time enactment of the prehospital–handover–ED scenario, and a structured GAS-model debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module opening** (orient): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Opens the module with an introduction to roles, professional self-concepts, misconceptions, and communication barriers.
+2. **Case prebrief** (prepare): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Prebriefs each simulated emergency case on roles, self-concepts and communication barriers.
+3. **Scenario enactment** (enact): [Simulation](../elements/simulation.md). Rotates through simulated emergency cases, enacting the prehospital–handover–ED scenario in real time in mixed interprofessional teams.
+4. **GAS-model debrief** (reflect): [Debrief](../elements/debrief.md). Examines the case in a structured three-step GAS-model debrief led by an interprofessional instructor team with a communication expert.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

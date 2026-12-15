@@ -38,6 +38,13 @@ The researcher developed a computer software instructional program in Flash vers
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explanations and examples** (instruct): [Provide guidance](../elements/provide-guidance.md). The program presents explanations and ample examples for the grammar items.
+2. **Exercises** (practice): [Practice](../elements/practice.md). The student works through exercises on lexis formation, comprehension, sentence construction and transformation of sentences.
+3. **Feedback** (reinforce): [Provide Feedback](../elements/provide-feedback.md). The student receives feedback for his achievement.
+4. **Scores** (assess): [Assess performance](../elements/assess-performance.md). The student gets his scores upon finishing an exercise.
+
 ## Related Designs
 
 - [MacroMedia Flash software program for teaching the English passive voice](flash-passive-voice-software-program.md)

@@ -39,6 +39,12 @@ The article's named artifacts are the author's five-year "ML for Physics and Ast
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discuss ensemble methods** (introduce): [Class Discussion](../elements/class-discussion.md). Learners discuss ensemble methods, in particular bagging and boosting algorithms.
+2. **Solve the redshift problem** (apply): [Problem Scenario](../elements/problem-scenario.md). Learners use bagging and boosting to determine distance (parameterized by redshift, z) to faraway galaxies.
+3. **Benchmark against published performance** (assess): [Assess performance](../elements/assess-performance.md). Learner solutions are benchmarked against the published performance of Zhou et al. (2019).
+
 ## Related Designs
 - 
 

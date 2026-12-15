@@ -46,6 +46,12 @@ The article describes a blended teaching process combining online and offline co
 - [O2O Pbl Higher Clinical Thinking Scores Nephrology](../claims/o2o-pbl-higher-clinical-thinking-scores-nephrology.md) [+M]
 - [O2O Pbl Teaching Satisfaction No Difference Nephrology](../claims/o2o-pbl-teaching-satisfaction-no-difference-nephrology.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Trainees study uploaded online teaching materials and specific clinical problems for roughly 30 minutes before class.
+2. **In-class problem-based study groups** (discuss): [Peer Discussion](../elements/peer-discussion.md). Trainees in study groups of 2 to 3 discuss the pre-class clinical problems during face-to-face teaching broadcast live on Ding Talk.
+3. **Post-class live playback** (review): no wiki element named. Trainees rewatch the recorded live broadcast after class for repeated viewing.
+
 ## Related Designs
 - 
 

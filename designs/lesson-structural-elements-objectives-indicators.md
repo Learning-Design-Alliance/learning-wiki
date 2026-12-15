@@ -41,6 +41,16 @@ As part of Stage 2, the authors formulated didactic objectives and performance i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Actualization of previous work** (prior activation): no wiki element named. Learners actualize previous work before new material is presented.
+2. **Presentation of new information** (content presentation): no wiki element named. New information is presented to assure perception and comprehension of knowledge.
+3. **Guided practice** (supported practice): [Guided Practice](../elements/guided-practice.md). Learners practice the new material with guidance under the stage's didactic objective.
+4. **Independent practice** (independent application): no wiki element named. Learners work through the material on their own to absorb knowledge and prevent mistakes.
+5. **Self-control and self-assessment** (self-evaluation): [Self-Assessment](../elements/self-assessment.md). Learners check and assess their own achievement against the performance criterion.
+6. **Summing up** (closure): no wiki element named. The lesson is summed up against the expected results.
+7. **Homework** (home practice): no wiki element named. Learners consolidate the lesson's objectives through homework.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ An instructional program of ten sessions (about eight hours total, 50 minutes pe
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-instruction writing task** (Assess baseline): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students complete a pre-instruction writing task for effect assessment.
+2. **Thematic choice sessions** (Deliver instruction): no wiki element named. Delivers ten 50-minute sessions over ten consecutive weeks targeting thematic choice, aiming to help students choose the right kind of information to place in Theme position.
+3. **Post-instruction writing task** (Measure effect): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students complete a post-instruction writing task for effect assessment.
+
 ## Related Designs
 - 
 

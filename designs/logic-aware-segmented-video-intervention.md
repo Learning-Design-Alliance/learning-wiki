@@ -43,6 +43,15 @@ A post-hoc video processing intervention for instructional programming videos: a
 
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch segmented video** (demonstrate): no wiki element named. Watches the instructional programming video that has been cut at logical action boundaries.
+2. **System-defined pause** (process): no wiki element named. Receives a fixed 4-second pause after each completed logical action, before the next explanation begins.
+3. **Follow-along build** (practice): [Guided Practice](../elements/guided-practice.md). Follows the video's steps to build a Scratch game, reducing errors and hesitations.
+
+## Principles Applied
+- [Segmenting Principle](../principles/segmenting.md)
+
 ## Related Designs
 - 
 

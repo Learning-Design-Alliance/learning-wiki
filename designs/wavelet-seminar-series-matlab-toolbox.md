@@ -41,6 +41,13 @@ A sequence of four two-hour seminars on wavelets given by the author, spanning i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory seminar** (introduce): [Seminar Format](../elements/seminar-format.md). Attend opening seminars introducing wavelet methods for scientists.
+2. **Toolbox demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Watch a computer-projector show using the Matlab Wavelet Toolbox.
+3. **Applications seminars** (apply): [Seminar Format](../elements/seminar-format.md). Attend seminars on wavelet applications in physics and astrophysics.
+4. **Documentation session** (extend): no wiki element named. Use the MR/1-MR/2 Software Packages documentation in the final seminar.
+
 ## Related Designs
 - 
 

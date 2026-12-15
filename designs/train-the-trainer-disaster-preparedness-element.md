@@ -47,6 +47,13 @@ A train-the-trainer team strategy prepares large numbers of health professionals
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): rapidly scaling Ebola preparedness training to 364 hospital professionals by training cohorts who can then cascade the standardized workshop onward
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (present content): [Direct instruction](../elements/direct-instruction.md). Learn to detect, isolate, and safely manage Ebola through 18 workshop lectures.
+2. **Practical small-group sessions** (apply skills): [Practice](../elements/practice.md). Practice screening, triage, and infection control skills in 10 practical small-group sessions.
+3. **PPE donning/doffing practice** (build fluency): no wiki element named. Repeatedly don and doff PPE under contamination simulation with red paint.
+4. **Cascade the training** (teach onward): no wiki element named. Trained cohorts deliver the standardized workshop onward to other health professionals.
+
 ## Related Designs
 
 - [Train-the-trainer model cascading simulation-based obstetric training from master trainers to local facilitators to senior house officers](train-the-trainer-obstetric-simulation-cascade.md)

@@ -41,6 +41,18 @@ The article describes a clinical teaching workflow in which WeChat group chat is
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group formation** (grouping): no wiki element named. The teacher divides the students into small WeChat groups of 3-4 students.
+2. **Pre-class case delivery** (delivery): [Problem Presentation](../elements/problem-presentation.md). The teacher delivers real patient case materials and questions to each group before class.
+3. **Individual research** (preparation): [Individual Response](../elements/individual-response.md). Each student researches the delivered case material and questions on their own.
+4. **In-group discussion** (collaboration): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students discuss the case and questions within their WeChat group to reach shared conclusions.
+5. **Classroom presentation** (presentation): [Whole-Class Sharing](../elements/whole-class-sharing.md). A group representative presents the group's conclusions to the class.
+6. **Teacher comments** (feedback): no wiki element named. The teacher comments on the group's presented conclusions.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

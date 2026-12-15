@@ -45,6 +45,18 @@ EDBL is a pedagogical approach grounded in problem-based learning and constructi
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The design's six EDBL stages (identify problem, research, propose solutions, select/develop, prototype and test, evaluate and redesign) run the iterative design cycle pattern's phases—launching an authentic design challenge, investigating, ideating, building, and testing/revising—for 6th-grade science students developing scientific understanding and STEM skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify the Problem** (Launch): [Problem Presentation](../elements/problem-presentation.md). Students are launched into an authentic design challenge by identifying the problem.
+2. **Research the Problem** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students investigate the problem to build the understanding needed for design.
+3. **Propose Solutions** (Ideate): [Solution Development](../elements/solution-development.md). Students generate possible solutions to the design challenge.
+4. **Select and Develop** (Develop): [Solution Development](../elements/solution-development.md). Students choose the best proposed solution and develop it further.
+5. **Prototype and Test** (Build and test): [Act](../elements/act.md). Students move from planning into producing and testing a prototype.
+6. **Evaluate and Redesign** (Revise): [Model Revision](../elements/model-revision.md). Students evaluate their tested design and refine it through redesign in the iterative cycle.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [CREATE: a six-strategy meta-creative pedagogy for fostering creative thinking](create-meta-creative-pedagogy.md)

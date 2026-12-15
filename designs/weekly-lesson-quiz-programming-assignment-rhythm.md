@@ -40,6 +40,14 @@ This pattern organizes an online course into a repeated weekly cycle: "each week
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction video** (Orient): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch a weekly introduction video summarizing the topics and demonstrating example code.
+2. **Lessons and readings** (Instruct): [Assigned Readings](../elements/assigned-readings.md). Work through the week's three lessons with their required and optional readings.
+3. **Lesson assessment** (Check): [Quizzes](../elements/quizzes.md). Complete a short ten-question multiple-choice assessment at the end of each lesson.
+4. **Weekly quiz** (Assess): no wiki element named. Take the comprehensive forty-question multiple-choice quiz at week's end.
+5. **Programming assignment** (Apply): [Submission](../elements/submission.md). Complete the weekly programming assignment in the Jupyter notebook template and submit it online.
+
 ## Related Designs
 - 
 

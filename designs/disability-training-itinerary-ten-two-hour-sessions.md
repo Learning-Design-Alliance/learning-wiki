@@ -42,6 +42,11 @@ A 20-hour disability training itinerary for university students delivered as ten
 ### Claims
 - [Disability Training Improves Normalised Life Experimental Group](../claims/disability-training-improves-normalised-life-experimental-group.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical sessions** (build knowledge): no wiki element named. Deliver the theoretical content of the disability training across the ten two-hour sessions.
+2. **Practical sessions** (apply): [Practice](../elements/practice.md). Run practical sessions with people with disabilities from associations, tailored to each degree's future professional practice.
+
 ## Related Designs
 - 
 

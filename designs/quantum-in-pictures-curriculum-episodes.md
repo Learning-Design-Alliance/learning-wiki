@@ -40,6 +40,13 @@ The pilot's curriculum is based on the book "Quantum in Pictures" by Coecke and 
 ### Claims
 - [Qp High School Pilot Trial Design](qp-high-school-pilot-trial-design.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the weekly episode** (instruct): [Direct instruction](../elements/direct-instruction.md). Watch the week's one-hour recorded episode introducing that week's diagrammatic content.
+2. **Self-study the text** (prepare): [Assigned Readings](../elements/assigned-readings.md). Do the half-hour self-study in the slimmed-down tutorial text before tutorials.
+3. **Attend the tutorial** (practice): no wiki element named. Join the tutorial that follows the week's episode and self-study.
+4. **Advance through the eight episodes** (progress): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move week by week from wires-and-boxes basics to measurement-based quantum computing.
+
 ## Related Designs
 - 
 

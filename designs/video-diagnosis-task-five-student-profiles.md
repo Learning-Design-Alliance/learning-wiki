@@ -41,6 +41,12 @@ The study's core element is an 11-min video of an eighth-grade introductory geom
 - [Experienced teachers can deduce student engagement profiles from visual observation, while beginning teachers struggle](../claims/experienced-teachers-deduce-engagement-profiles-visually.md) [+W]
 - [Experienced teachers diagnose underestimating, overestimating, and uninterested student profiles more accurately than novices, with partial eye-tracking support](../claims/seidel-experienced-teachers-diagnose-student-profiles.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Profile briefing** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduce participants to the student characteristics and the five profiles, and show a short trailer so they become familiar with the lesson and classroom.
+2. **Watch the lesson** (observe): [Observation](../elements/observation.md). Participants watch the 11-min video of the eighth-grade geometry lesson under eye tracking, attending to the five marked students.
+3. **Profile diagnosis** (diagnose): [Performance-Based Assessment](../elements/performance-based-assessment.md). Assign each marked student to one profile and write down the indicators used, with a second-choice option for possible confusions.
+
 ## Related Designs
 - 
 

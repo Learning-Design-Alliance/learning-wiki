@@ -40,6 +40,18 @@ The O-PIRTATD/S model extends Guo's seven-stage O-PIRTAS flipped classroom model
 ### Claims
 - [Cognitive Load No Significant Effect Learning Engagement Blended Flipped](../claims/cognitive-load-no-significant-effect-learning-engagement-blended-flipped.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives** (Orient): no wiki element named. Learners know the course learning objectives before beginning.
+2. **Pre-class preparation** (Prepare): [Flipped Classroom](../elements/flipped-classroom.md). Learners prepare before class by watching instructional videos to complete self-learning tasks.
+3. **In-class tests** (Check): [Practice Testing](../elements/practice-testing.md). Learners complete in-class tests on the self-learned content.
+4. **Group activities** (Apply): [In-Class Activities](../elements/in-class-activities.md). Learners carry out activities that require group cooperation.
+5. **Transfer** (Transfer): [Transfer Tasks](../elements/transfer-tasks.md). Knowledge is transferred to new situations.
+6. **Discussion and summary** (Consolidate): [Class Discussion](../elements/class-discussion.md). Learning is consolidated through teacher-student discussion and summary.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [P-I-T-D-S extended flipped classroom model](pitds-flipped-classroom-model.md)

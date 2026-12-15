@@ -41,6 +41,13 @@ The article's planning framework starts from desired learning outcomes and works
 - [Flowtrainer Higher Sus Complex Tasks](../claims/flowtrainer-higher-sus-complex-tasks.md) [+M]
 - [Flowtrainer Mental Workload Decreases Complexity](../claims/flowtrainer-mental-workload-decreases-complexity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (activates): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Activates prior experience and sets expectations for the learning unit.
+2. **Presentation** (presents): no wiki element named. Distinguishes and delivers the need-to-know content of the unit.
+3. **Practice** (scaffolds): [Guided Practice](../elements/guided-practice.md). Scaffolds skills with cues and feedback as learners attempt tasks.
+4. **Application** (applies): [Application](../elements/application.md). Has learners perform tasks that mimic real-world work.
+
 ## Related Designs
 - 
 

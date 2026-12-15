@@ -40,6 +40,13 @@ The instructional pattern tested in this study: both groups receive the same one
 ### Claims
 - [Simulator Practice Beats Video Review Eom Quiz Gain](../claims/simulator-practice-beats-video-review-eom-quiz-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory lecture** (present): [Direct instruction](../elements/direct-instruction.md). Teaches basic terminology, definition, and innervation to students unfamiliar with the topic before hands-on work.
+2. **Q2 quiz** (assess): [Assess performance](../elements/assess-performance.md). Checks knowledge with an equal-difficulty quiz immediately after the lecture.
+3. **Hands-on simulator session** (practice): [Simulation](../elements/simulation.md). Has learners practice extraocular muscle anatomy and function in a half-hour interactive simulator session.
+4. **Q3 quiz** (assess): [Assess performance](../elements/assess-performance.md). Measures learning gains after the practice phase with the final equal-difficulty quiz.
+
 ## Related Designs
 - 
 

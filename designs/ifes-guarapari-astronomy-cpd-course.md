@@ -41,6 +41,14 @@ A 180-hour continuing-education course offered in 2018 by Ifes Campus Guarapari 
 ### Claims
 - [Astronomy Cpd Expanded School Content 44 Percent](../claims/astronomy-cpd-expanded-school-content-44-percent.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical exposition** (present content): [Lectures](../elements/lectures.md). Cursistas attend fortnightly in-person meetings built around theoretical exposition of astronomy.
+2. **Night-sky observation** (direct observation): no wiki element named. Participants observe the night sky through loaned telescope equipment.
+3. **Participant presentations** (peer sharing): [Peer Teaching](../elements/peer-teaching.md). Cursistas deliver their own presentations to fellow participants.
+4. **Guest seminars** (expert input): [Lectures](../elements/lectures.md). Guests lead seminars for the cursistas during the fortnightly meetings.
+5. **Final board presentation** (final assessment): [Summative Assessment](../elements/summative-assessment.md). Groups deliver an experience report and an interdisciplinary teaching project to an examining board.
+
 ## Related Designs
 - Astronomy Cpd Six Module Project Pedagogy
 

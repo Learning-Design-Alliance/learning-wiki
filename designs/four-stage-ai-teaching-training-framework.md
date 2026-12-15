@@ -41,6 +41,13 @@ The article proposes a structured framework comprising baseline assessment, AI p
 ### Claims
 - [Ai Training Framework Improves Teaching Competence Prosthodontics](../claims/ai-training-framework-improves-teaching-competence-prosthodontics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline assessment** (assess starting competence): [Assess performance](../elements/assess-performance.md). Measures students' teaching competence before any training begins.
+2. **AI platform training** (train tool use): [Provide guidance](../elements/provide-guidance.md). Has experienced faculty train the graduate students on the DeepSeek platform for lesson preparation and teaching design.
+3. **AI-assisted cyclical teaching practice** (cyclical practice): [Practice](../elements/practice.md). Runs repeated rounds of AI-supported teaching practice, each two weeks long and built around a unified teaching theme.
+4. **Summative evaluation** (evaluate mastery): [Summative Assessment](../elements/summative-assessment.md). Judges final teaching competence with a standardized rubric scored by calibrated faculty evaluators.
+
 ## Related Designs
 - 
 

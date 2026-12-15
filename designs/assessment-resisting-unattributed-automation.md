@@ -43,6 +43,13 @@ This pattern rebuilds grading around tasks a language model cannot quietly ghost
 ### Claims
 - [Students Reinvented Exams In Ai Course Grading Design](../claims/students-reinvented-exams-in-ai-course-grading-design.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-class exercises** (live practice): [In-Class Activities](../elements/in-class-activities.md). Complete exercises in the room within a fixed hour, producing an artifact on the spot that is graded complete-or-incomplete.
+2. **Weekly projects** (produce): no wiki element named. Submit weekly projects, which may be reflection, programming, or a mix, for grading at each weekly checkpoint.
+3. **Reflective writing** (reflect): [Individual Reflection](../elements/individual-reflection.md). Write a first-person account of the student's own process in their own voice.
+4. **Defended team project** (capstone): [Performance-Based Assessment](../elements/performance-based-assessment.md). Produce a team project and defend it, replacing any midterm or final examination.
+
 ## Related Designs
 - 
 

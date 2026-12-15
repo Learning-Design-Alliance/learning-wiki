@@ -42,6 +42,12 @@ The COSMOS astronomy course was organized around three stated themes that drove 
 
 - [Small-group research projects with high staff-to-student ratios were among the most successful aspects of the COSMOS astronomy cluster](../claims/small-group-research-projects-successful-cosmos-cluster.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Light-theme content** (teach content): no wiki element named. Learn astronomy content — telescopes, instrumentation, properties of light, the Universe — through lectures selected to reinforce the light theme.
+2. **Investigation practice** (practice processes): [Inquiry](../elements/inquiry.md). Practice scientific processes in activities shaped by the theme that scientific investigation is an iterative, multi-step process.
+3. **Small-group research project** (conduct research): [Research](../elements/research.md). Carry out small-group research projects supported by high staff-to-student ratios.
+
 ## Related Designs
 
 - [Remote observing sessions giving students the experience of working astronomers](remote-observing-students-as-scientists.md)

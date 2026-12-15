@@ -43,6 +43,14 @@ The segmented teaching method is a student-centered strategy that "divides a spe
 - [Segmented Teaching Higher Operational Assessment Scores](../claims/segmented-teaching-higher-operational-assessment-scores.md) [+M]
 - [Segmented Teaching No Theoretical Score Difference](../claims/segmented-teaching-no-theoretical-score-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical segmentation** (present theory): no wiki element named. Presents the theory broken into manageable staged units.
+2. **Segmented training** (practice parts): [Part-task practice](../elements/part-task-practice.md). Trains the surgical procedure stage by stage, from before-operation through after-operation.
+3. **Timed segments** (build fluency): no wiki element named. Rehearses each segment under time limits.
+4. **Segmented reviews** (review progress): [Formative Assessment](../elements/formative-assessment.md). Reviews each stage so teachers can monitor progress.
+5. **Integrated reinforcement** (integrate skills): no wiki element named. Consolidates the segments into integrated whole-procedure performance.
+
 ## Related Designs
 - 
 

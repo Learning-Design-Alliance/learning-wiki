@@ -51,6 +51,14 @@ A team-based emergency nursing simulation program in which "responses in CPR sit
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each MR team CPR session as pre-briefing on roles and scenario, team enactment of the emergency case across four HoloLens devices, then individual and team debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (orients): no wiki element named. Opens the session by orienting the four-trainee team to the MR simulation setup.
+2. **Pre-briefing** (prepares): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Briefs each team on their assigned roles and the emergency scenario before practice.
+3. **AR-based pre-learning** (pre-teaches): no wiki element named. Has learners pre-learn the CPR content through AR before the team scenario.
+4. **Team scenario practice** (enacts): [Simulation](../elements/simulation.md). Has the team respond to the CPR emergency together, with content visible to all four trainees on their HoloLens devices.
+5. **Individual and team debriefing** (reflects): [Debrief](../elements/debrief.md). Reviews the enacted emergency case with each learner individually and with the team.
+
 ## Related Designs
 - 
 

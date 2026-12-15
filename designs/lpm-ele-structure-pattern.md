@@ -39,6 +39,15 @@ The environment's instructional design combined general and topic-specific compo
 ### Claims
 - [Lpm Ele Improves Cvs Knowledge Questions](../claims/lpm-ele-improves-cvs-knowledge-questions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **General introduction** (orients): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces learners to the environment's overall structure before the topic modules.
+2. **Cardiovascular physiology modules** (builds foundations): [Hypertext Navigation](../elements/hypertext-navigation.md). Learners move through the basic cardiovascular physiology modules using Back/Proceed and jump navigation.
+3. **Pathology areas** (extends content): no wiki element named. Learners study each pathology area from aetiology and epidemiology through pathophysiology and treatments.
+4. **Embedded questions** (assesses): [Structured Questioning](../elements/structured-questioning.md). Learners answer questions embedded in the text at two levels, on model parameters and on the disease itself.
+5. **Interactive model results** (explores models): [Simulation](../elements/simulation.md). Learners interact with model results, for example modelling hypertension with the LPM.
+6. **Virtual clinical cases** (applies): [Case-Based Learning](../elements/case-based-learning.md). Learners apply the physiology and pathology content in virtual clinical cases.
+
 ## Related Designs
 - 
 

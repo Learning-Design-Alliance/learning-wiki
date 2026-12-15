@@ -45,6 +45,16 @@ The article describes a blended learning intervention "structured into four sequ
 - [Real Prescriptions Engagement Rating Pilot](../claims/real-prescriptions-engagement-rating-pilot.md) [+W]
 - [Peer Discussion Lowest Rating Pilot](../claims/peer-discussion-lowest-rating-pilot.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students self-study digital materials and real de-identified prescriptions on the LMS before class.
+2. **Interactive lecture** (instruct): no wiki element named. The instructor delivers a 30-minute interactive lecture.
+3. **Think-Pair-Share** (apply): [Peer Discussion](../elements/peer-discussion.md). Students analyze novel prescriptions in a structured 60-minute Think-Pair-Share session.
+4. **Gamified motivation** (motivate): [Learning Mechanic](../elements/learning-mechanic.md). Learners are motivated through gamified public point tracking.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 
 - Flipped Classroom Pattern

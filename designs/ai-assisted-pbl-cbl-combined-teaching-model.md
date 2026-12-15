@@ -46,6 +46,16 @@ The article describes a teaching model that "combines AI-assisted PBL with CBL,"
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](../claims/ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) [+M]
 - [Ai Pbl Cbl Increases Teaching Satisfaction](../claims/ai-pbl-cbl-increases-teaching-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (preview): no wiki element named. Complete AI-supported preview tasks on distributed learning materials and core questions before class.
+2. **In-class simulated diagnosis and treatment** (simulate): [Simulation](../elements/simulation.md). Conduct simulated diagnosis and treatment in groups using teacher-verified AI-generated simulated patients based on PHN cases.
+3. **AI evaluation and teacher correction** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive AI evaluation of treatment plans and teacher correction of biases in clinical reasoning during in-class discussion.
+4. **Post-class summary** (consolidate): no wiki element named. Present group learning outcomes for teacher review.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [HI-AI collaborative framework for the AI-enhanced flipped classroom](hi-ai-collaborative-flipped-classroom-framework.md)

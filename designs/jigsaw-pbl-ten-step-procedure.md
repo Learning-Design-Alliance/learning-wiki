@@ -43,6 +43,20 @@ The article specifies a ten-step lesson procedure that merges the two models: ho
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running the problem-centred core of each lesson — posing a problem, having students read materials and identify it, then collaboratively derive the right solution in groups with an individual quiz judging individual outcomes — adapted into the jigsaw home/expert-group structure
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Home-group formation** (Organize): [Jigsaw](../elements/jigsaw.md). Form the heterogeneous home groups that anchor the jigsaw structure.
+2. **Objectives and problem** (Orient): [Problem Presentation](../elements/problem-presentation.md). Explain the learning objectives and give the case-study problem for the meeting.
+3. **Read and identify** (Investigate): [Problem Scenario](../elements/problem-scenario.md). Read the materials and identify the problem, with sub-materials assigned.
+4. **Expert groups** (Specialize): [Expert Groups](../elements/expert-groups.md). Gather in expert groups on the assigned sub-material.
+5. **Home-group solution** (Integrate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Return to the home group to derive the right solution together.
+6. **Present group work** (Share): no wiki element named. Present the group's work to the class.
+7. **Individual quiz** (Assess): [Practice Testing](../elements/practice-testing.md). Take a final individual quiz judging individual outcomes.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

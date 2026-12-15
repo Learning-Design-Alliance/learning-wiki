@@ -39,6 +39,16 @@ A student-centered Mathematics teaching material developed on Kolb's four-stage 
 ### Claims
 - [Experiential Material Improves Math Cognitive Ability](../claims/experiential-material-improves-math-cognitive-ability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete experience** (experience): [Visual Imagery](../elements/visual-imagery.md). Learners start from concrete experience with picture illustrations that clarify the material content, increase attractiveness, and reduce boredom.
+2. **Reflection** (reflect): no wiki element named. Learners reflect on the concrete experience with volume of cube and beam.
+3. **Conceptualization** (conceptualize): no wiki element named. Learners form the mathematical concepts out of their reflections on the experience.
+4. **Application** (apply): no wiki element named. Learners apply the formed concepts of cube and beam volume.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

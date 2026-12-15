@@ -39,6 +39,15 @@ The Quantum Rules! lab is a project permanently based at the Faculty of Science,
 ### Claims
 - [Quantum Rules Visit Increases Perceived Societal Importance](../claims/quantum-rules-visit-increases-perceived-societal-importance.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): structuring the visit as self-chosen experiments investigated autonomously in small pairs with near-peer support from university students, culminating in public presentations of findings
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experiment pair work** (explore): [Experimentation](../elements/experimentation.md). Work autonomously in pairs on self-chosen quantum experiments, supported by teachers and university students.
+2. **Lunch talk and lecture** (context): [Conceptual Overviews](../elements/conceptual-overviews.md). Hear a short lecture and talk over lunch around the day's quantum topic.
+3. **Findings presentations** (communicate): no wiki element named. Present their findings from the experiments to fellow students.
+
 ## Related Designs
 - 
 

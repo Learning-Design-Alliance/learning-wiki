@@ -41,6 +41,15 @@ The article reports a workshop methodology developed over a five-workshop series
 ### Claims
 - 
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): Each workshop anchors on a shared topic that exceeds one discipline, opens with matched multidisciplinary introductions giving two disciplinary points of view (the lens-modeling phase), and then integrates them in extended plenary discussion aimed at mutual understanding
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory reading** (Prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Receive reading material distributed before the event so attendees arrive ready to discuss.
+2. **Matched introductions** (Introduce): no wiki element named. Hear paired multidisciplinary introductions that open each topic from two professional perspectives.
+3. **Plenary discussion** (Discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Engage in extended plenary dialogue at the roundtable, given more time than the introductory speakers.
+
 ## Related Designs
 - 
 

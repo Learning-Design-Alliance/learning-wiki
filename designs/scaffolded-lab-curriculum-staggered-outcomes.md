@@ -40,6 +40,17 @@ The curriculum staggers the introduction of new learning outcomes in each lab ac
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided onset labs** (guided start): [Structured Questioning](../elements/structured-questioning.md). Students receive substantial guidance through probing questions while meeting a manageable number of new learning outcomes per lab.
+2. **Staggered skill practice** (builds skills): [Practice](../elements/practice.md). Students practice foundational scientific skills in lab activities that stagger new learning outcomes.
+3. **Rising complexity** (sequences complexity): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Students take on more complex cognitive tasks once foundational skills are gained.
+4. **Fading guidance** (fades support): [Fading Scaffolding](../elements/fading-scaffolding.md). Instructor guidance through probing questions tapers as students become proficient and progress through the courses.
+5. **Culminating projects** (independent work): [Independent Study](../elements/independent-study.md). Students carry out projects that foster independence and self-directed learning.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Gradual-difficulty Jupyter Notebook curriculum combining in-person introductory sessions with asynchronous application notebooks](gradual-difficulty-jn-lab-curriculum.md)

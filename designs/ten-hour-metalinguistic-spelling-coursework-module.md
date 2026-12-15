@@ -40,6 +40,14 @@ A 10-hour instructional module (5 x 2-hour lectures) delivered within a 40-hour 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Awareness lectures** (teach content): [Lectures](../elements/lectures.md). Delivers phonological, orthographic and morphological awareness content through five two-hour lectures.
+2. **Blended online study** (support study): no wiki element named. Students engage with online readings, video clips, interactive activities and lecture recordings they can access multiple times.
+3. **Spelling sample analysis** (apply knowledge): [Data Analysis](../elements/data-analysis.md). Small groups score and analyse 17 spelling samples from children aged 6-7 years.
+4. **Selecting teaching focus** (decide focus): [Decision-Making](../elements/decision-making.md). Students group the children by instructional focus to choose an appropriate teaching focus.
+5. **Reporting with feedback** (refine work): [Feedback](../elements/feedback.md). Groups report their findings and receive lecturer feedback on their analysis.
+
 ## Related Designs
 - 
 

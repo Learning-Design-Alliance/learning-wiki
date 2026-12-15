@@ -43,6 +43,12 @@ A web-based VR game built with Vite and A-Frame, hosted on Vercel, using an Ocul
 - [Llm Chatbot Higher Usability Vr Heritage](../claims/llm-chatbot-higher-usability-vr-heritage.md) [+M]
 - [Llm Chatbot Higher Engagement Vr Heritage](../claims/llm-chatbot-higher-engagement-vr-heritage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Level 1: Grand Match** (simulate): [Simulation](../elements/simulation.md). Enter the VR simulation of the Grand Match on a frozen lake.
+2. **Aim and shoot** (practice): no wiki element named. Aim and shoot a curling stone with a single button, guided by visual cues and head-tracked aiming.
+3. **Level 2: Ambassador Q&A** (converse): no wiki element named. Move indoors for a Q&A session with the ChatGPT or predefined heritage chatbot.
+
 ## Related Designs
 - 
 

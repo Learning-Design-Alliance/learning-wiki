@@ -42,6 +42,14 @@ A multimodal near-peer course in which fourth- or fifth-year tutors, trained and
 ### Claims
 - [Near Peer Addition Improves Osce Total Score](../claims/near-peer-addition-improves-osce-total-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demonstration workshop** (Show): [Demonstration](../elements/demonstration.md). Observe examination techniques demonstrated before attempting them.
+2. **Small-group teaching** (Instruct): [Direct instruction](../elements/direct-instruction.md). Learn examination content in weekly tutor-led tutorials in small groups.
+3. **Supervised peer examination** (Guided practice): [Guided Practice](../elements/guided-practice.md). Examine fellow students while a near-peer tutor supervises.
+4. **Unsupervised peer examination** (Practice independently): [Practice](../elements/practice.md). Examine each other without the tutor once supervised practice is done.
+5. **Supervised patient examination** (Perform): no wiki element named. Examine a screened real patient under tutor supervision to apply skills.
+
 ## Related Designs
 - 
 

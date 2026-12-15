@@ -45,6 +45,12 @@ An online module called "Argumentative Essay Writing" (AEW) delivered in Brights
 ## Patterns Used
 - [Structured Peer Review](../patterns/structured-peer-review.md): having students give written asynchronous feedback on peers' essay drafts against a structured prompt with evaluation criteria, then revise their own essays
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft essay** (produce): [Argument Construction](../elements/argument-construction.md). Students individually write their argumentative essay drafts.
+2. **Peer feedback** (critique): [Peer Feedback](../elements/peer-feedback.md). Randomly chosen students give written asynchronous feedback on peers' essays against a structured prompt.
+3. **Revise essay** (improve): [Revision](../elements/revision.md). Students revise their own essays based on the peer feedback received.
+
 ## Related Designs
 
 - [Two-phase online module design combining individual reflective essays with small-group peer discussion](two-phase-online-module-essay-peer-discussion.md)

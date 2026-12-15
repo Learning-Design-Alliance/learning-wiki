@@ -37,6 +37,13 @@ The article's DCP combined ten theoretical-practical activities including disabi
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Disability simulation sports** (experiential simulation): [Simulation](../elements/simulation.md). Children experience disability firsthand by playing adapted sports, such as shooting a basketball from a wheelchair.
+2. **Paralympic Games information** (information delivery): no wiki element named. Learners take in information about the Paralympic Games through lectures and videos.
+3. **Drawing activities** (creative representation): [Representational Drawing](../elements/representational-drawing.md). Children draw as one of the program's theoretical-practical activities.
+4. **End-of-day interactive discussion** (reflective discussion): [Class Discussion](../elements/class-discussion.md). Each camp day closes with interactive discussion of the day's activities.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ Table 2 lays out an eight-step adoption process: issuing a Nevada-specific Reque
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Issue Request for Quote** (Solicit): no wiki element named. Issues a Nevada-specific Request for Quote to open the adoption cycle.
+2. **Publisher submission** (Submit): [Submission](../elements/submission.md). Publishers submit their digital/online materials within the specified window.
+3. **Technical review** (Screen): [Review](../elements/review.md). Conducts an internal technical review of the submitted digital materials.
+4. **CARP evaluation** (Evaluate): [Resource Evaluation](../elements/resource-evaluation.md). CARP panels evaluate and rate the materials against criteria.
+5. **Forward recommendations** (Recommend): no wiki element named. Forwards the panel recommendations to the Cabinet.
+6. **SBE adoption** (Decide): [Decision-Making](../elements/decision-making.md). State Board of Education acts on the recommendations to adopt materials.
+7. **Publish approved list** (Publish): no wiki element named. Publishes the SBE-approved list no later than April 30.
+8. **Debrief/evaluation** (Debrief): no wiki element named. Debriefs and evaluates the adoption process at the end of the cycle.
+
 ## Related Designs
 - [Carp Content Area Review Panels Nevada](carp-content-area-review-panels-nevada.md)
 

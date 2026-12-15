@@ -41,6 +41,12 @@ An instructional environment in which "the experimental group was taught using b
 ### Claims
 - [Blended Learning Higher Motivation Attitudes Satisfaction](../claims/blended-learning-higher-motivation-attitudes-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live lectures** (instruct): no wiki element named. Attend in-person lectures for the English course, mixed with online teaching.
+2. **Online review in ATutor** (review): no wiki element named. Review lecture content online in ATutor, including after missing a class.
+3. **Pre/post surveys** (assess): [Assess performance](../elements/assess-performance.md). Complete pre- and post-test surveys of motivation, attitudes, and satisfaction.
+
 ## Related Designs
 - 
 

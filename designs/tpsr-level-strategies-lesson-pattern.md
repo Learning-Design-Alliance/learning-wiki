@@ -39,6 +39,14 @@ Table 1 of the protocol enumerates concrete PE strategies for each TPSR level: a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Respect** (sets norms): no wiki element named. Anchors each lesson in a social theme, using eye contact and not raising one's voice.
+2. **Effort and teamwork** (builds teamwork): [Cooperative Learning](../elements/cooperative-learning.md). Runs team huddles and strategy time while giving everyone a turn.
+3. **Self-direction** (builds autonomy): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Has students discuss strategy, solve problems, and propose game modifications.
+4. **Helping and leadership** (assigns responsibility): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Rotates equipment rosters, coaching and refereeing responsibilities, and a new captain each lesson.
+5. **Transfer** (extends learning): [Class Discussion](../elements/class-discussion.md). Closes with reflective class discussion and paired student discussion for transfer.
+
 ## Related Designs
 - 
 

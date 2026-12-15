@@ -41,6 +41,13 @@ The Experimental Physics Olympiad hands each participant the physical set-up the
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Competition experiment** (experiment): [Experimentation](../elements/experimentation.md). Work hands-on with the experimental set-up during the Olympiad competition.
+2. **Gift of set-up** (equip): no wiki element named. Receive the set-up they worked with as a gift from the organizers.
+3. **Repeat the experiment** (practice): [Practice](../elements/practice.md). Repeat the experiment after the competition so that learning continues.
+4. **Set-up stays at school** (sustain): no wiki element named. Keep learning with the set-up, which remains at the participant's school to raise teaching quality.
+
 ## Related Designs
 - 
 

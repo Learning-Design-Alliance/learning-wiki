@@ -43,6 +43,12 @@ A longitudinal experimental design in which "One hundred Vietnamese pre-intermed
 - [Reading Mode Affects Incidental Collocation Learning](../claims/reading-mode-affects-incidental-collocation-learning.md) [+M]
 - [Textual Input Enhancement Highest Collocation Gains](../claims/textual-input-enhancement-highest-collocation-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form recall pretest** (Baseline measurement): [Assess performance](../elements/assess-performance.md). Measures learners' form recall of the target collocations before the reading treatment begins.
+2. **Graded reader reading treatment** (Incidental learning input): [Assigned Readings](../elements/assigned-readings.md). Learners read three graded readers containing 32 target collocations, with the three reading modes counterbalanced across materials over 9 weeks.
+3. **Delayed posttest** (Gain measurement): [Assess performance](../elements/assess-performance.md). Measures learning gains in form recall after the treatment, compared against a no-treatment control group.
+
 ## Related Designs
 - 
 

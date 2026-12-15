@@ -38,6 +38,11 @@ Japan's 2022 Information I reform standardizes "Python for classroom instruction
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Python classroom instruction** (teach): no wiki element named. Learns AI literacy through Python in classroom instruction across secondary school.
+2. **DNCL entrance examination** (assess): [Summative Assessment](../elements/summative-assessment.md). Sits the national university entrance examination in DNCL pseudocode, decoupled from the instructional language.
+
 ## Related Designs
 - [Access first, then use the exam lever](../strategies/access-first-exam-lever-strategy.md) — the article's policy sequencing, for which Japan's decoupling of classroom language from exam pseudocode is a worked case
 - [Fifteen-country access and depth profile dataset](../products/fifteen-country-access-and-depth-profile-dataset-table-2.md)

@@ -42,6 +42,13 @@ A six-month quality improvement intervention implemented April 2022 at Zuckerber
 - [Em Resident Nihss Training No Stroke Metric Delay](../claims/em-resident-nihss-training-no-stroke-metric-delay.md) [+M]
 - [Em Neurology Resident Nihss Substantial Agreement](../claims/em-neurology-resident-nihss-substantial-agreement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AHA certification module** (certify): no wiki element named. Complete the required 6-part, 8-hour online American Heart Association module to earn NIHSS certification.
+2. **Independent dual scoring** (score): [Performance-Based Assessment](../elements/performance-based-assessment.md). EM and neurology residents separately perform and record an NIHSS score for each patient during the pilot.
+3. **Blinded submission** (submit): [Submission](../elements/submission.md). Enter scores into the REDCap form, kept hidden until both raters have submitted.
+4. **Side-by-side discussion** (compare): [Peer Review](../elements/peer-review.md). See both raters' scores displayed together and discuss the scoring.
+
 ## Related Designs
 
 - [Dual-use NIHSS documentation with standardized and screening checkboxes in electronic health records](nihss-dual-use-documentation-checkbox.md)

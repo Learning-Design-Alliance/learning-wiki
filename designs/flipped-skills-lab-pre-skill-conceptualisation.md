@@ -42,6 +42,14 @@ The flipped skills lab is the article's framework for simulation-based procedura
 - [Video Prep Better Nr Skill Performance](../claims/video-prep-better-nr-skill-performance.md) [+M]
 - [Pk Gain Significant Only Video Group](../claims/pk-gain-significant-only-video-group.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-skill conceptualisation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students complete pre-class material covering both conceptual and procedural knowledge before the skills session.
+2. **Skills lab practice** (practice): [Practice](../elements/practice.md). The skills session is reserved for undisturbed hands-on practice with instructor guidance and feedback.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

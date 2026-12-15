@@ -40,6 +40,17 @@ The article adapts the Taba-Tyler curriculum model into a procedure for designin
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify requirements** (diagnose): no wiki element named. Draws on expert input and analysis of the target pieces to identify the technical challenges the etude must address.
+2. **Set goal and objectives** (orient): no wiki element named. Identifies the distant goal of overcoming the technical and musical performance difficulties in the target Turkish Music pieces.
+3. **Arrange content** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Selects and arranges etude content following a known-to-unknown and simple-to-complex ordering.
+4. **Arrange learning experiences** (practice): no wiki element named. Selects and arranges piece-specific exercises isolating techniques such as détaché bowing and transitions between strings.
+5. **Explain each exercise** (guide): [Provide guidance](../elements/provide-guidance.md). Places a written explanation under each exercise describing the behaviors to be improved.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

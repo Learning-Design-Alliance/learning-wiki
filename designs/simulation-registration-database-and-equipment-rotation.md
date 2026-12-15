@@ -39,6 +39,12 @@ The intervention's data infrastructure is an online database in which "local sim
 ### Claims
 - High Frequency Insitu Simulation Program [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rotating equipment access** (provisioning): no wiki element named. The department receives the pediatric simulation mannequins and hardware for its three-week rotation slot, with servicing between cycles.
+2. **Simulation training session** (practice): [Simulation](../elements/simulation.md). Healthcare professionals in pediatric departments take part in simulation-based team training sessions built on scenario learning objectives.
+3. **Individual session registration** (tracking): no wiki element named. Local ambassadors log each session against the participant's unique identification, profession, department, and date and time.
+
 ## Related Designs
 - 
 

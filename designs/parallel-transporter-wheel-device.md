@@ -40,6 +40,13 @@ The chapter introduces an imagined instrument: a notched protractor wheel on a f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the imagined instrument** (presents device): [Concrete Modeling](../elements/concrete-modeling.md). Introduces a notched protractor wheel on a frictionless axle that keeps its orientation while its carrier walks.
+2. **Walk a closed path** (thought experiment): [Visual Imagery](../elements/visual-imagery.md). Learners imagine carrying the wheel around a closed path on an asteroid and read its final angle as the accumulated angle.
+3. **Link angle to area** (connects): no wiki element named. The chapter ties the wheel's accumulated angle to the area enclosed by the path.
+4. **Ground the Foucault pendulum** (transfers): no wiki element named. Connects the thought experiment to the Foucault pendulum as its real-Earth substitute.
+
 ## Related Designs
 - 
 

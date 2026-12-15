@@ -41,6 +41,13 @@ The article adopts Markham et al.'s (2003) characterization of project-based lea
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): the grade-seven statistics project runs the pattern's phases: launching from an authentic driving problem (a video scenario of collecting and presenting school data for a building decision), sustaining inquiry through investigating questions, proposing hypotheses and discussing ideas, and producing data-collection and graph-presentation outcomes, matching Markham et al.'s six-aspect PBL characterization the design adopts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Launch from authentic problem** (anchors): [Problem Scenario](../elements/problem-scenario.md). Launch the project from an authentic driving problem, a video scenario of collecting and presenting school data for a building decision.
+2. **Investigate questions** (inquires): [Inquiry](../elements/inquiry.md). Sustain inquiry by investigating questions about the school data.
+3. **Propose and discuss** (reasons together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Propose hypotheses and explanations and discuss ideas with others.
+4. **Produce outcomes** (creates): [Creating Visual Representations](../elements/creating-visual-representations.md). Produce data-collection and graph-presentation outcomes for the building decision.
+
 ## Related Designs
 - Problem Based Learning
 

@@ -45,6 +45,13 @@ A classroom activity in which students estimate the footprint of an everyday ite
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): students first commit to an explicit preliminary footprint estimate via a Q=mcΔT calculation, then measure the actual outcome by boiling water with timers and meters, then reflect to reconcile the initial calculation with what the measurement and the footprint definition include
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided discussion** (Launch): [Class Discussion](../elements/class-discussion.md). Open with a guided discussion question about the footprint of an everyday item.
+2. **Preliminary calculation** (Predict): [Prediction](../elements/prediction.md). Commit to an explicit preliminary footprint estimate via a Q = mcΔT calculation using carbon intensity found earlier.
+3. **Measurement** (Observe): [Experimentation](../elements/experimentation.md). Boil water with timers, stove information, and Kill-A-Watt meters to refine the initial calculations.
+4. **Scope reflection** (Explain): no wiki element named. Reflect on which processes the footprint definition includes to reconcile the estimate with the measurement.
+
 ## Related Designs
 - 
 

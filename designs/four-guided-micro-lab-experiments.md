@@ -42,6 +42,15 @@ The proposed curriculum's close-ended component consists of four newly designed 
 ### Claims
 - Stakeholder Feedback Prioritised Rpi Esp32 [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided experiment 1: Arduino gas sensor** (Guided practice): [Guided Practice](../elements/guided-practice.md). Interface an MQ2 gas sensor with Arduino and show readings on an OLED display.
+2. **Guided experiment 2: ESP32 IoT cloud** (Guided practice): [Guided Practice](../elements/guided-practice.md). Use the ESP-32's built-in Wi-Fi module for Wi-Fi communication and IoT cloud dashboards.
+3. **Guided experiment 3: Raspberry Pi ultrasonic** (Guided practice): [Guided Practice](../elements/guided-practice.md). Get introduced to the Raspberry Pi Gen 4 and measure distance with an ultrasonic sensor.
+4. **Guided experiment 4: object detection** (Guided practice): [Guided Practice](../elements/guided-practice.md). Process images and video with the Pi camera and complete object detection using TensorFlow Lite and OpenCV.
+5. **Additional lab-report tasks** (Extend and integrate): [Submission](../elements/submission.md). Complete extra lab-report tasks such as interfacing DHT11/DHT22 sensors and building IoT systems integrating both experiments.
+6. **Assessment** (Assess performance): [Assess performance](../elements/assess-performance.md). Measure performance through Class Performance, Lab Reports, Mid Exam and Final Quiz worth 40% of marks.
+
 ## Related Designs
 - 
 

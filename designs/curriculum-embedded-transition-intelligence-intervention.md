@@ -41,6 +41,11 @@ The article recommends delivering short interventions promoting an incremental v
 ### Claims
 - [One Hour Intervention Shifts Incremental Theory Short Term](../claims/one-hour-intervention-shifts-incremental-theory-short-term.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded presentation** (shift beliefs): [Direct instruction](../elements/direct-instruction.md). Presents psychological research promoting an incremental view of intelligence as a normal seminar activity.
+2. **Seminar activity** (engage): no wiki element named. Takes part in the one-hour activity delivered within existing first-year seminar sessions.
+
 ## Related Designs
 - 
 

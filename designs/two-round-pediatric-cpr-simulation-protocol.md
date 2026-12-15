@@ -40,6 +40,16 @@ The study's assessment element is a two-round simulation protocol: round 1 compr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-briefing** (prepare): no wiki element named. Establish a psychologically safe environment and confidentiality contract before scenarios begin.
+2. **Baseline scenario** (assess): [Simulation](../elements/simulation.md). Perform a 5-minute baseline pediatric CPR scenario to measure initial performance.
+3. **Training session** (practice): [Drill & Practice](../elements/drill-practice.md). Complete a 45-minute RCDP or PSD training session on CPR skills.
+4. **Post-test** (assess): [Assess performance](../elements/assess-performance.md). Perform a 5-minute post-test scenario to measure acquisition after training.
+5. **Washout** (delay): no wiki element named. Wait 5-6 weeks before returning for the retention round.
+6. **Retention scenario** (assess): [Assess performance](../elements/assess-performance.md). Perform a single retention scenario to measure skill retention.
+7. **Blinded video evaluation** (evaluate): no wiki element named. Have recorded test scenarios analyzed by four blinded evaluators using a pre-established checklist.
+
 ## Related Designs
 - 
 

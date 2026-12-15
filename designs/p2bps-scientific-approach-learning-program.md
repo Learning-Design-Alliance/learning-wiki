@@ -39,6 +39,16 @@ P2BPS is a learning program designed so that students "construct and find their 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic problem** (anchor): [Problem Scenario](../elements/problem-scenario.md). Each activity opens with an authentic real problem that students find, see and experience in everyday life.
+2. **Observation** (observe): no wiki element named. Students begin the scientific-method stages by observing the phenomenon.
+3. **Formulation** (formulate hypotheses): [Question Formulation](../elements/question-formulation.md). Students identify the problem and formulate their own questions and hypotheses.
+4. **Experimentation** (collect data): [Experimentation](../elements/experimentation.md). Groups plan and conduct experiments to collect data.
+5. **Data processing** (process data): [Data Analysis](../elements/data-analysis.md). Students process and associate the data collected in the experiments.
+6. **Conclusion** (draw conclusions): no wiki element named. Learners draw conclusions from the processed data.
+7. **Communication** (communicate results): no wiki element named. Groups report and communicate their results to the other students.
+
 ## Related Designs
 - 
 

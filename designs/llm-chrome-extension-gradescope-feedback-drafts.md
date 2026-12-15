@@ -40,6 +40,17 @@ A lightweight, LLM-backed Chrome extension integrated into the Gradescope gradin
 ### Claims
 - [Ai Drafts Increase Discretionary Feedback Provision](../claims/ai-drafts-increase-discretionary-feedback-provision.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): TAs do their own grading before any AI output appears (drafts are deliberately withheld until 'Done Grading' to curb over-reliance), the AI then generates only within its constrained role—a personalized feedback draft built from the rubric, solution, and submission—and the TA critically evaluates it and makes the final decision to send it as-is, edit it, or ignore it
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grade submission** (assess): [Assess performance](../elements/assess-performance.md). The TA grades the student's written assessment in Gradescope before any draft appears.
+2. **Done Grading click** (trigger): no wiki element named. After grading, the TA clicks the button the extension inserts to call up a feedback draft.
+3. **Draft surfaced** (surface): no wiki element named. For treatment submissions, the extension displays a personalized AI feedback draft built from the problem, solution, rubric, and submission.
+4. **Adopt draft** (adapt): [Provide Feedback](../elements/provide-feedback.md). The TA decides whether the drafted feedback reaches the student unchanged, edited, or not at all.
+5. **Log and survey** (measure): no wiki element named. The extension records draft provision, length, and time and surveys the TA in situ on usage and helpfulness.
+
 ## Related Designs
 - 
 

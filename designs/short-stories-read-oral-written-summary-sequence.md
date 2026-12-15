@@ -44,6 +44,12 @@ A lesson-level instructional pattern in which learners first read a short story 
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing each lesson around a short story that the group reads and then retells/summarizes orally, with a written summary as the follow-up task extending the story into the target skills of speaking and writing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group story reading** (input): [Assigned Readings](../elements/assigned-readings.md). Read a level-appropriate short story silently and loudly together with peers in a group.
+2. **Individual oral summary** (retell): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Give an individual oral summary of the story in front of the class.
+3. **Written summary paragraphs** (write): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Write a three-to-four-paragraph written summary of the story.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The article defines climate resilience education as an effort to prepare, antici
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand climate impacts** (prepare): no wiki element named. Build understanding of climate change and its impacts.
+2. **Shift habits and build skills** (adapt): [Practice](../elements/practice.md). Raise adaptation capacity by changing habits and developing practical skills.
+3. **Identify interventions** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Identify possible interventions with direct and long-lasting impacts.
+4. **Transfer to communities** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Carry disaster response attitudes and adaptability out to communities.
+
 ## Related Designs
 
 - [Embed climate resilience education in climatology or hydrometeorology courses based on experiential learning models](embed-climate-resilience-education-in-climatology-courses.md)

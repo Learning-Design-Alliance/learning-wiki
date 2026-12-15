@@ -51,6 +51,14 @@ El patrón organiza la enseñanza en cinco actividades encadenadas: indagación 
 ## Patterns Used
 - [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): cycling secondary students between their everyday embedded view of shadows and the Sun's apparent motion and external models (solar-arc maqueta, globe/latitude models) to reconcile the two frames and culminate in building an oriented sundial
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Indagación introductoria** (inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Students inquire into shadows and telling time without clocks, guided by the teacher's questions.
+2. **Maqueta de arcos solares** (modeling): [Concrete Modeling](../elements/concrete-modeling.md). Students design a maqueta of the solar arcs.
+3. **Debate histórico** (debate): no wiki element named. Students debate the historical geocentric and heliocentric models.
+4. **Sombras y latitud** (modeling): [Concrete Modeling](../elements/concrete-modeling.md). Students connect shadows and latitude by working with external and internal models.
+5. **Reloj de Sol** (construction): [Act](../elements/act.md). Students build and orient a horizontal sundial, culminating the sequence.
+
 ## Examples
 
 - [Ubicar el norte marcando la sombra de la punta de un gnomon sobre una circunferencia, en lugar de usar una brújula](../strategies/find-north-with-gnomon-shadow-curve.md): orientación sin brújula con la curva de la sombra de un gnomon

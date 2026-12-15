@@ -41,6 +41,12 @@ The module organized symbolic interpretation into a sequence the authors describ
 ### Claims
 - [Symbolism Module Increased Interpretive Participation](../claims/symbolism-module-increased-interpretive-participation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify symbols** (recognize): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Identify symbols through associations with familiar everyday images and pop songs.
+2. **Evidence-based interpretive claims** (interpret): [Argument Construction](../elements/argument-construction.md). Make symbolic interpretive claims grounded in textual evidence connected to characters and their worlds.
+3. **Patterns across extended texts** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Make claims from patterns of evidence across extended texts of increasing complexity.
+
 ## Related Designs
 - 
 

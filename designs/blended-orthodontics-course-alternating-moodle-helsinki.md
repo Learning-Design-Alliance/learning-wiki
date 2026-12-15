@@ -40,6 +40,14 @@ A mandatory third-year orthodontics course at the University of Helsinki deliver
 - [Remote Theory Lectures Equal Exam Outcomes Orthodontics](../claims/remote-theory-lectures-equal-exam-outcomes-orthodontics.md) [+M]
 - [Moodle Material Use Exam Score Nonsignificant Correlation](../claims/moodle-material-use-exam-score-nonsignificant-correlation.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attend lectures** (deliver content): [Lectures](../elements/lectures.md). Attend 19 theoretical lectures delivered live on Zoom, as a video recording, or in-class by the same teaching staff.
+2. **Use handouts** (summarize content): [Provide guidance](../elements/provide-guidance.md). Review handout material summarizing the main points of each lecture.
+3. **Study Moodle materials** (self-guided practice): no wiki element named. Work through additional reading material, videos, and interactive HTML5 educational game contents in Moodle with activity-completion tracking.
+4. **Make up missed lectures** (verify objectives): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Complete a written assignment verifying the learning objectives after missing a mandatory lecture.
+5. **Sit final exam** (assess mastery): [Final Exam](../elements/final-exam.md). Complete 38 newly written single-best-answer multiple-choice questions in-class under Safe Examination Browser.
+
 ## Related Designs
 - 
 

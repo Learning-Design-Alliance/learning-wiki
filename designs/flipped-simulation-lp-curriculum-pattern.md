@@ -42,6 +42,17 @@ A six-month curriculum in which "trainees completed each self-paced online pre-l
 
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](../claims/clt-aligned-e-learning-modules-improve-osce-performance.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online pre-learning module** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Trainees complete each self-paced online module before attending the corresponding in-person workshop.
+2. **Pre-test** (verify): no wiki element named. A short pre-test confirms trainees engaged with the module before the workshop.
+3. **Hands-on workshop** (practice): [Practice](../elements/practice.md). Instructor-led workshop time is reserved for hands-on deliberate practice of the lumbar puncture skills.
+4. **Coached practice with feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Instructors coach trainees at stations at a 1:6 ratio, giving immediate feedback during hands-on practice.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

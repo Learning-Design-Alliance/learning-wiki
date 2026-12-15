@@ -41,6 +41,11 @@ The authors organize their course around four stated goals: to "motivate student
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Homework film viewing** (motivate): no wiki element named. Watches assigned films at home as the motivating medium for the course.
+2. **Quantitative in-class analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyzes the physics of films quantitatively in class, integrated with lectures and demonstrations.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ An early-warning component of the Director of Learning Support role in which the
 ## Patterns Used
 - [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): proactive support outreach triggered by a progress signal: the Director of Learning Support contacts a student by SMS immediately when they miss a continuous assessment component, with mobile numbers volunteered at the start and SMS chosen to give a buffer to compose a response and submit the work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Volunteer mobile number** (opt-in): no wiki element named. Students volunteer their mobile numbers at the start so the Director of Learning Support can reach them if needed.
+2. **Miss a component** (trigger): no wiki element named. A student misses a continuous assessment component of the class, which sets off the early warning.
+3. **Immediate SMS contact** (early warning): no wiki element named. The Director of Learning Support contacts the student straight away by SMS rather than waiting until semester's end.
+4. **Respond and submit** (recovery): [Submission](../elements/submission.md). The SMS buffer lets the student compose a reasoned response and actually submit the missed work.
+
 ## Related Designs
 - 
 

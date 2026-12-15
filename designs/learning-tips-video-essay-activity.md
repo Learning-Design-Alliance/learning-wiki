@@ -39,6 +39,13 @@ A formative learning activity developed for educational psychology lectures at G
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the video** (present input): no wiki element named. Watch a video in which a high school student presents ten learning tips to be evaluated.
+2. **Write argumentative essays** (apply concepts): [Argument Construction](../elements/argument-construction.md). Write short argumentative essays judging each tip's usefulness and connecting it to lecture contents.
+3. **Submit essays** (hand in work): [Submission](../elements/submission.md). Submit the essays by the deadline, with a separate paragraph per tip and APA-cited sources.
+4. **Receive feedback** (get feedback): [Provide Feedback](../elements/provide-feedback.md). Receive feedback texts on essay quality and content areas to revisit.
+
 ## Related Designs
 
 - [Four-component NLP pipeline for essay content scoring and feedback generation](essay-content-feedback-pipeline.md)

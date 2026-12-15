@@ -39,6 +39,11 @@ Presented in the reviewed book on the basis of the New Haven survey: its results
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher referral** (identify): no wiki element named. Children suspected of mental deficiency are reported by their teachers for the program.
+2. **Individual testing** (assess): [Assess performance](../elements/assess-performance.md). Referred children are given Doll's short Binet and other tests.
+
 ## Related Designs
 - 
 

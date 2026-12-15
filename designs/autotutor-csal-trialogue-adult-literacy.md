@@ -43,6 +43,15 @@ AutoTutor for CSAL is a web-based conversation-based ITS in which two computer a
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): the entire lesson sequence is software-agent tutoring: conversational teacher and peer agents scaffold adult readers' comprehension strategies by questioning, giving feedback, and explaining answers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Strategy video** (orients): [Conceptual Overviews](../elements/conceptual-overviews.md). A short video opens the lesson by reviewing a comprehension strategy.
+2. **Agent questioning** (scaffolds): [Provide guidance](../elements/provide-guidance.md). The teacher and peer agents scaffold learning by asking questions.
+3. **Apply strategies** (practices): [Guided Practice](../elements/guided-practice.md). Adults apply the comprehension strategies to texts with agent support.
+4. **Feedback and explanation** (corrects): [Provide Feedback](../elements/provide-feedback.md). Agents give short feedback, explain answers, and provide correct responses.
+5. **Performance assessment** (assesses): [Assess performance](../elements/assess-performance.md). The trialogue assesses performance and guides computer use.
+6. **Game-like competition** (motivates): no wiki element named. The student competes with the peer agent in games rigged so the student never loses.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,16 @@ The article organises general-relativity teaching as a step-by-step learning pro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Matter curves space** (Introduce): [Simulation](../elements/simulation.md). Learners meet curved space-time as masses deform the lycra-membrane space-time simulator.
+2. **Photon trajectories** (Explore): [Simulation](../elements/simulation.md). Learners trace how light paths bend on the curved membrane through qualitative and quantitative experiments.
+3. **Lensing** (Extend): [Simulation](../elements/simulation.md). Learners observe gravitational lensing as trajectories deflect on the space-time simulator.
+4. **Newton's law** (Connect): [Simulation](../elements/simulation.md). Learners relate motion in curved space to Newton's law through experiments suited to their age group.
+5. **Kepler's law** (Apply): [Simulation](../elements/simulation.md). Learners test orbital motion against Kepler's law on the lycra membrane.
+6. **Geodetic precession** (Deepen): [Simulation](../elements/simulation.md). Learners move to the more advanced concept of geodetic precession in curved space-time.
+7. **Gravitational waves** (Culminate): [Simulation](../elements/simulation.md). Learners finish the progression with gravitational waves as ripples in the membrane's space-time.
+
 ## Related Designs
 - 
 

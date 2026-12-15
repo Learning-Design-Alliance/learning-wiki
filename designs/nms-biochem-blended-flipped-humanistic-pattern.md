@@ -45,6 +45,16 @@ A course-level instructional pattern for biochemistry and molecular biology tail
 - [Biochem Reform Higher Exam Scores Three Cohorts](../claims/biochem-reform-higher-exam-scores-three-cohorts.md) [+M]
 - [Biochem Ethics Cases Stimulate Ethical Reflection](../claims/biochem-ethics-cases-stimulate-ethical-reflection.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class online modules** (front-load foundations): no wiki element named. Students master foundations independently before in-class application sessions.
+2. **In-class application** (apply knowledge): [Application of Knowledge](../elements/application-of-knowledge.md). In-class sessions apply biochemistry knowledge to clinical scenarios.
+3. **'Little teacher' presentations** (teach peers): [Peer Teaching](../elements/peer-teaching.md). Students present key concepts while teachers coach and target gaps.
+4. **Ethical case analysis** (link science to ethics): [Case-Based Learning](../elements/case-based-learning.md). Small groups analyze cases linking biochemical content to ethical reasoning.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

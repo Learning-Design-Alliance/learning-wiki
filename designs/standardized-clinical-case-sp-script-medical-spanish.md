@@ -41,6 +41,12 @@ The authors developed a standardized clinical case "outlined by a lead instructo
 ### Claims
 - [High Aggregate Scores Medical Spanish Assessment](../claims/high-aggregate-scores-medical-spanish-assessment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardized case** (presents scenario): [Problem Scenario](../elements/problem-scenario.md). Puts the learner in a structured clinical encounter defined by chief concern, histories, medications, allergies, and health beliefs.
+2. **SP interview** (role-play): no wiki element named. Has the learner take a medical history in Spanish from a native-level standardized patient in a mock interview.
+3. **End-of-course assessment** (judges performance): [Summative Assessment](../elements/summative-assessment.md). Counts the oral interview as the end-of-course measure of the learner's Spanish communication with patients.
+
 ## Related Designs
 - 
 

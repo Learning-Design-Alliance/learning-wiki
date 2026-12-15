@@ -44,6 +44,12 @@ The Laplace applet is a homework exercise built on the fact that a solution of L
 ## Patterns Used
 - [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): students run the supplied working Laplace applet (use), alter one line of Laplace.java to implement the neighbor-averaging relaxation update (modify), and write their own Energy() function from scratch (create)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the applet** (use): [Simulation](../elements/simulation.md). Run the supplied working Laplace applet, painting boundary conditions and measuring voltage.
+2. **Modify the update** (modify): [Application](../elements/application.md). Alter one line of Laplace.java to implement the neighbor-averaging relaxation update.
+3. **Write Energy()** (create): no wiki element named. Write their own Energy() function from scratch to compute electrostatic energy.
+
 ## Related Designs
 - Physicsapplet Java Class Library
 

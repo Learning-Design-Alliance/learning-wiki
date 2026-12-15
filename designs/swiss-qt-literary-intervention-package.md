@@ -44,6 +44,13 @@ The adapted intervention is a one-year language-arts program in which students w
 - [Qt Students Higher Quality Contributions](../claims/qt-students-higher-quality-contributions.md) [+M]
 - [A QT-based literary intervention reduced teachers' monologic practices (teacher turns, turn allocation, test questions, evaluation) in small-group discussions](../claims/qt-intervention-reduces-monologic-teacher-practices.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mini-lessons** (instruct): [Provide guidance](../elements/provide-guidance.md). Students are taught through nine mini-lessons how to identify authentic questions, justify claims, and build knowledge together in discussion.
+2. **Read the books** (read): [Assigned Readings](../elements/assigned-readings.md). Students read four award-winning literary-fiction children's books with moral-dilemma themes in their small groups.
+3. **Literacy journals** (prepare): [Question Formulation](../elements/question-formulation.md). Students keep literacy journals in which they draft authentic questions and responses ahead of each discussion.
+4. **Small-group literary discussions** (discuss): [Peer Discussion](../elements/peer-discussion.md). In heterogeneous groups of three to seven, students hold 11 literary discussions under discussion rules that set expectations for a dialogic culture.
+
 ## Related Designs
 
 - [iEN lesson pages combining video clips, avatar explanations, knowledge maps, and e-books](ien-lesson-pages-multimedia-resources.md)

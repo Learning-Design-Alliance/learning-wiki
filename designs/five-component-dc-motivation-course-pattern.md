@@ -40,6 +40,18 @@ A course-level design in which five components operate together: technology-enha
 ### Claims
 - [Quasi Experimental Dc Gains Eta2 046](../claims/quasi-experimental-dc-gains-eta2-046.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Technology-enhanced learning** (deliver): [Technology Integration](../elements/technology-integration.md). Runs the course's learning through digital tools.
+2. **Microlearning modules** (build mastery): no wiki element named. Learners complete 10-15-minute modules and advance by demonstrating mastery.
+3. **Gamified progress** (motivate): [Gamification](../elements/gamification.md). Badges, leaderboards, and points reward participation and persistence.
+4. **Formative assessment** (feedback): [Formative Assessment](../elements/formative-assessment.md). Peer review, digital journals, and e-portfolios give continuous feedback.
+5. **Collaborative digital projects** (create): no wiki element named. Interdisciplinary teams build digital projects of progressive complexity.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

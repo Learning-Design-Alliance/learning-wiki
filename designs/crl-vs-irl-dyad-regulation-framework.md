@@ -41,6 +41,12 @@ The article contrasts two ways of structuring dyad training in simulation-based 
 - [Crl Significant Prepost Improvement](../claims/crl-significant-prepost-improvement.md) [+M]
 - [Instructor Vr Sufficient Crl Insufficient Alone](../claims/instructor-vr-sufficient-crl-insufficient-alone.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Peer briefing** (prepare): [Provide guidance](../elements/provide-guidance.md). Brief the supervising peer on checklist use and constructive feedback before dyad practice.
+2. **Dyad practice** (practice): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Perform RALS tasks as the active performer while the supervising peer supports, alternating roles and adjusting the task together.
+3. **Guided feedback** (feedback): [Coaching](../elements/coaching.md). Receive step-by-step guidance and structured feedback aligned with the FRS curriculum from the trained instructor.
+
 ## Related Designs
 - [Productive Struggle Before Instruction Surgery](../strategies/productive-struggle-before-instruction-surgery.md)
 

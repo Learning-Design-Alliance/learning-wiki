@@ -45,6 +45,14 @@ Deliberative Democracy emerged around 1990 as a "deliberative turn" in democrati
 ### Claims
 - [Dd Co Production Situated Knowledge](../claims/dd-co-production-situated-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Convening** (including): no wiki element named. Random or stratified selection assembles the mini-public and mitigates bias.
+2. **Briefing** (informing): no wiki element named. Balanced expert witnesses give participants access to information on the AI-ethics issues.
+3. **Deliberation** (discussing): [Open-Ended Discussion](../elements/open-ended-discussion.md). Participants explore the issues in facilitated open dialogue without predetermined answers.
+4. **Consensus** (converging): [Consensus Building](../elements/consensus-building.md). The group negotiates differing viewpoints and moves toward a shared conclusion.
+5. **Recommendation** (recommending): no wiki element named. The mini-public produces recommendations that senior leadership has committed to take seriously.
+
 ## Related Designs
 - 
 

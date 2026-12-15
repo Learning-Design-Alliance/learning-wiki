@@ -42,6 +42,13 @@ The PLC is a physical complex comprising a 1200 square foot reformed classroom w
 - [Days Per Week And Major Predict Plc Centrality](../claims/days-per-week-and-major-predict-plc-centrality.md) [+M]
 - [Plc Participation Equitably Distributed](../claims/plc-participation-equitably-distributed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeling Instruction class** (formal instruction): no wiki element named. Attend scheduled Modeling Instruction classes in the reformed classroom.
+2. **Open lab** (supported practice): no wiki element named. Use the room outside scheduled classes in open labs overseen by CHEPREO Fellows.
+3. **Society of Physics Students meetings** (community building): [Peer Interaction](../elements/peer-interaction.md). Take part in Society of Physics Students meetings with fellow physics students.
+4. **Informal study and peer help** (social integration): [Peer Collaboration](../elements/peer-collaboration.md). Study, socialize, and exchange cross-grade peer help informally in the center.
+
 ## Related Designs
 
 - [Educational Design Research Studio (EDRS) for collaborative design work](educational-design-research-studio-edrs.md)

@@ -39,6 +39,17 @@ Bauman's layered-learning model is the theoretical framework the study adopts. I
 ### Claims
 - [Kahoot Satisfaction Motivation Histology](../claims/kahoot-satisfaction-motivation-histology.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (present): [Direct instruction](../elements/direct-instruction.md). Receive the traditional didactic presentation of course materials.
+2. **Assigned reading** (read): [Assigned Readings](../elements/assigned-readings.md). Work through traditional reading assignments kept alongside the technology layer.
+3. **Faculty interaction** (guide): [Provide guidance](../elements/provide-guidance.md). Interact with faculty who now guide rather than lecture.
+4. **Kahoot quiz** (practice): [Practice Testing](../elements/practice-testing.md). Answer Kahoot® quizzes layered onto the traditional mix.
+5. **Whole-slide imaging** (explore): [Multimedia Learning](../elements/multimedia-learning.md). Study histology on the whole-slide imaging platform, available anytime and anyplace.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 - 
 

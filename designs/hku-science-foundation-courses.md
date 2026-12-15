@@ -42,6 +42,13 @@ A sequence of two one-semester courses required of all incoming science students
 ### Claims
 - [Process Over Facts Science Curriculum](../claims/process-over-facts-science-curriculum.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real-life problem start** (situate): [Problem Presentation](../elements/problem-presentation.md). Begin each course from real-life problems.
+2. **Formulation over calculation** (formulate): [Question Formulation](../elements/question-formulation.md). Learn the scientific method, reasoning and mathematics by formulating problems rather than calculating.
+3. **Unified science survey** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Survey physics, astronomy, earth sciences, chemistry and biology for unifying concepts.
+4. **New-situation exams** (assess transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Sit exams that present new situations rather than lecture tasks.
+
 ## Related Designs
 - 
 

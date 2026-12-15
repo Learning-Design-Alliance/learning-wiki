@@ -42,6 +42,15 @@ A computer-based simulation on the case-based learning platform CASUS in which l
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fiction contract & familiarization** (prepare): no wiki element named. Enter the simulation through a fiction contract and technical familiarization added to increase perceived control.
+2. **Scan the patient file** (orient): [Case-Based Learning](../elements/case-based-learning.md). Acting as the internist on the CASUS case-based platform, scan the patient file to take in the case.
+3. **Request a radiologic test** (decide): [Decision-Making](../elements/decision-making.md). Fill in the request form, choosing among 42 different combinations of methods and body parts.
+4. **Justify the request** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Appropriately justify the request, since only justified requests unlock the radiologic findings.
+5. **Share with the radiologist** (collaborate): no wiki element named. Exchange patient information or differential diagnoses with the radiologist as the collaborative, assessed information-sharing step.
+6. **Render the final diagnosis** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Deliver a final diagnosis that is individually assessed, separately from the collaborative information-sharing score.
+
 ## Related Designs
 - 
 

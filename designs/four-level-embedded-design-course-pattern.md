@@ -41,6 +41,13 @@ A course design pattern in which the pedagogies being taught are themselves used
 - [Embedded Design Higher Pck Posttest](../claims/embedded-design-higher-pck-posttest.md) [+M]
 - [Insitu Hours No Achievement Gain](../claims/insitu-hours-no-achievement-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge and awareness** (introduce): no wiki element named. First introduce each target pedagogy at a knowledge and awareness level.
+2. **Active experience** (build skill): [Practice](../elements/practice.md). Build skill by experiencing the pedagogy itself as the workshop medium, e.g., Jigsaw II.
+3. **Real-world application** (apply): [Feedback](../elements/feedback.md). Apply the practices in real-world settings while feedback lets the schema evolve as participant capacity grows.
+4. **Personal impact** (make consequential): [Summative Assessment](../elements/summative-assessment.md). Use the practices in ways that affect grades as part of the course assessment.
+
 ## Related Designs
 
 - [Five design principles for a technology-rich active-learning teacher education course](five-design-principles-active-learning-teacher-education-course.md)

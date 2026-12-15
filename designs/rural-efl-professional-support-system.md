@@ -41,6 +41,14 @@ After training, a professional support system was constructed involving an exper
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter support network** (connect): no wiki element named. After training, the ordinary teacher is linked through core EFL teachers to an expert group, specialists, bureau directors and headmasters.
+2. **Join learning community** (grouping): no wiki element named. The teacher is placed in a small learning community set up in the central school district.
+3. **Weekly teaching-research sessions** (study): [After-School Teacher Research Labs](../elements/after-school-teacher-research-labs.md). Core EFL teachers convene weekly face-to-face teaching-research activities for the community.
+4. **Use virtual platform** (access): no wiki element named. Between meetings the teacher draws on regularly-updated resources and raises problems in the online forum.
+5. **Get help in practice** (support): no wiki element named. When difficulties arise in classroom teaching, the system steps in to reduce the teacher's frustration.
+
 ## Related Designs
 
 - [Cascade training model for scaling EFL teacher development](cascade-training-model-efl-teachers.md)

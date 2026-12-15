@@ -39,6 +39,12 @@ The article adopted "Moonen’s 3-Space digital learning tool model" as the guid
 ### Claims
 - [Medifeeding Feature Ranking Friedman](../claims/medifeeding-feature-ranking-friedman.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pedagogical basis** (Ground pedagogy): [Peer Review](../elements/peer-review.md). Takes Falchikov's peer feedback marking model as the pedagogical element and structures the faculty's learning guides accordingly.
+2. **Interaction design** (Design interaction): no wiki element named. Combines classical features (emojis, likes, text and voice comments) with the innovative feature of video comments.
+3. **Technological infrastructure** (Build infrastructure): no wiki element named. Develops the tool through rapid prototyping and internal testing, culminating in release on both app stores.
+
 ## Related Designs
 - Medifeeding Peer Feedback Tool
 

@@ -41,6 +41,15 @@ A web-based education program developed by the authors to improve understanding 
 - [Web Education Program Increases Parent Help Seeking Within Week](../claims/web-education-program-increases-parent-help-seeking-within-week.md) [+M]
 - [Education Program Increases School Based Consultations](../claims/education-program-increases-school-based-consultations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the program** (deliver): no wiki element named. Parents open the program on the internet survey website.
+2. **View narrated slides** (instruct): no wiki element named. Parents view 12 slides with narration covering help-seeking, signs of progression, and consultation alternatives.
+3. **One-week follow-up** (assess): [Assess performance](../elements/assess-performance.md). Parents complete a post-viewing questionnaire measuring help-seeking a week later.
+
+## Principles Applied
+- [Help Seeking](../principles/help-seeking.md)
+
 ## Related Designs
 - 
 

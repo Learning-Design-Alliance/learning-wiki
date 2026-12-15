@@ -38,6 +38,12 @@ An instructional element the authors developed alongside their exercise sets: an
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Electronic textbook study** (explore content): no wiki element named. Learners study swimming technique and teaching methodology in the electronic textbook.
+2. **Model curriculum lessons** (instruct): no wiki element named. Learners follow the model curriculum for the discipline "Swimming with the methodology of teaching".
+3. **Practical training** (practice): [Practice](../elements/practice.md). Learners apply swimming technique and sports training through the practical training programs.
+
 ## Related Designs
 - 
 

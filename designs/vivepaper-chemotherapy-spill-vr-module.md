@@ -43,6 +43,14 @@ A course-specific immersive VR training module delivered through the VIVEPAPER p
 - [Vr And Instructor Led Increase Self Perceived Spill Outcomes](../claims/vr-and-instructor-led-increase-self-perceived-spill-outcomes.md) [+M]
 - [Post Training Perceptions Combined Instruction Preferred](../claims/post-training-perceptions-combined-instruction-preferred.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitated VR session** (deliver): no wiki element named. Learners complete a 60-minute immersive session with the same facilitator providing operational assistance throughout.
+2. **Guided sequence** (guide): [Provide guidance](../elements/provide-guidance.md). Learners progress through a predetermined, guided instructional sequence with no free navigation or object manipulation.
+3. **360-degree video instruction** (demonstrate): [Demonstration](../elements/demonstration.md). Learners watch 360-degree instructional videos showing chemotherapy spill-management procedures in the headset.
+4. **Written and visual materials** (present): [Procedural Information](../elements/procedural-information.md). Learners review written and visual materials covering spill-management procedures, PPE donning, and spill-kit contents.
+5. **Embedded knowledge checks** (check): [Immediate Feedback](../elements/immediate-feedback.md). Learners answer embedded knowledge checks and receive immediate feedback on their responses.
+
 ## Related Designs
 
 - [45-minute immersive VR training based on TeamSTEPPS principles with pre- and postdebriefing](immersive-vr-teamstepps-surgical-training.md)

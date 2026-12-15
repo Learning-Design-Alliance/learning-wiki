@@ -43,6 +43,13 @@ A training concept for dental education consisting of two parts: a lecture on th
 - [Targeted Training Simulated Patients Improved Communication Skills](../claims/targeted-training-simulated-patients-improved-communication-skills.md) [~W]
 - [Students Rated Small Group Simulated Patient Training Useful](../claims/students-rated-small-group-simulated-patient-training-useful.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Students learn the theoretical basics of communication skills before the practical sessions.
+2. **Simulated patient conversation** (practice): [Simulation](../elements/simulation.md). In each of two practical sessions, one student conducts a conversation with a trained simulation patient based on a clinical vignette.
+3. **Self-assessment** (self-assess): [Self-Assessment](../elements/self-assessment.md). The student who conducted the conversation assesses their own performance.
+4. **Sandwich feedback** (feedback): [Feedback](../elements/feedback.md). The simulation patient, the observing students and the lecturer give feedback using the sandwich technique.
+
 ## Related Designs
 - 
 

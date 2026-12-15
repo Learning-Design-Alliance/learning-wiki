@@ -44,6 +44,12 @@ The review proposes an explanatory architecture in which Johnstone's chemistry t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Presage readiness** (prepare): no wiki element named. Learners enter with sufficient prior chemistry knowledge and representational competence to verify GenAI outputs.
+2. **Process verification** (verify): [Model Revision](../elements/model-revision.md). Learners prompt GenAI and critique and revise outputs across the macroscopic, submicroscopic, and symbolic domains.
+3. **Product demonstration** (demonstrate): no wiki element named. Learners demonstrate outcomes rather than assume them.
+
 ## Related Designs
 - 
 

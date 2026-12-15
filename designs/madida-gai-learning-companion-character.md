@@ -39,6 +39,12 @@ Madida is a fictional GAI character serving Use case 2 as a learning companion f
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Backcasting exercise** (envision): [Structured Questioning](../elements/structured-questioning.md). Works through the exercise's limited set of structured backcasting questions to create a vision guided by sustainability values.
+2. **Sparring session** (challenge): no wiki element named. Engages Madida in a sparring dialogue about their backcasting exercise, with the companion offering emotional support.
+3. **Prepare presentation** (consolidate): no wiki element named. Prepares their backcasting presentation with Madida's help after the sparring session.
+
 ## Related Designs
 - Tero Gai Forest Owner Character
 

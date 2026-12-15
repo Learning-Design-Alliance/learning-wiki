@@ -40,6 +40,12 @@ The core artifact of the study's STEAM-based curriculum, designed and produced b
 ### Claims
 - [Steam Curriculum Improves Scientific Creativity Elementary](../claims/steam-curriculum-improves-scientific-creativity-elementary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the tube** (make): no wiki element named. Students mount, install, and paint their own house-shaped money-saving tubes.
+2. **Investigate conditions** (experiment): [Experimentation](../elements/experimentation.md). Students use their finished tubes to investigate outcomes under various condition settings.
+3. **Learn STEAM principles** (comprehend): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students learn lock science, technology, engineering, and mathematics principles to comprehend the tube's complexity.
+
 ## Related Designs
 - 
 

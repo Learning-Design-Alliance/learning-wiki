@@ -40,6 +40,12 @@ A digitally delivered (iPad, SoSci Survey) learning unit for upper secondary stu
 - [Bloch Sphere Higher Task Efficiency](../claims/bloch-sphere-higher-task-efficiency.md) [+M]
 - [Qubit Representation No Posttest Outcome Effect](../claims/qubit-representation-no-posttest-outcome-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Colour perception screening** (screen): no wiki element named. Complete an Ishihara colour perception screening to rule out difficulties interpreting the colour-coded Quantum Bead.
+2. **Representation-based instruction** (teach): [Visual Imagery](../elements/visual-imagery.md). Work through a digitally delivered unit introducing quantum computing concepts via one of two three-dimensional visual qubit representations.
+3. **Application tasks** (assess): [Assess performance](../elements/assess-performance.md). Solve five application-oriented multiple-choice tasks that require extracting essential information from the assigned representation, with processing times recorded.
+
 ## Related Designs
 - 
 

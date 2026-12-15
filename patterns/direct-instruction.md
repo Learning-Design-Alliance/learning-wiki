@@ -228,6 +228,9 @@ This pattern is scoped to structured targets with a definable correct performanc
 - [Schema-based instruction (SBI) for proportional problem solving](../designs/schema-based-instruction-proportional-problems.md)
 - [Synthetic phonics instruction extended to storybook reading: the trial's instructional model](../designs/synthetic-phonics-storybook-reading-trial-model.md)
 - [Virtual pipetting simulation with tutorial and test phases in four condition variants](../designs/virtual-pipetting-simulation-four-conditions.md)
+- [NS1 explicit instructional framework built on three interrelated design principles](../designs/explicit-instructional-framework-three-principles.md)
+- [Ten-session explicit metapragmatic treatment program with six instructional elements](../designs/metapragmatic-treatment-program-six-elements.md)
+- [Proactive intensive form-focused instruction (FFI)](../designs/proactive-intensive-ffi.md)
 
 ## Related Patterns
 - [Mastery Learning](mastery-learning.md) — a related but distinct term Hunter explicitly distinguishes her model from

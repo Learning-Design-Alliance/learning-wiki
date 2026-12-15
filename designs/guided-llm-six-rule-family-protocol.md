@@ -42,6 +42,15 @@ The guided-use protocol is a student-facing training and rule set delivered befo
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): operationalizing a policy for LLM-as-tutor use in which the model is framed as a fallible tutor that gives process guidance and stepwise hints rather than answers, keeps the learner doing the reasoning through concept tutoring and active practice, and pairs assisted help with verification and calibrated trust of outputs
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): [Provide guidance](../elements/provide-guidance.md). Attend a slide-based orientation with examples of productive and unproductive prompts before any LLM use begins.
+2. **Weekly reminders** (reinforce): no wiki element named. Receive weekly reminders of the six rule families after the protocol is delivered before Topic 2.
+3. **Tutor-framed help-seeking** (guide): [Guided Practice](../elements/guided-practice.md). Seek explanations and stepwise hints from the LLM, which is framed as a fallible tutor rather than an answer source.
+4. **Active practice** (practice): [Practice](../elements/practice.md). Keep doing the reasoning through concept tutoring and active practice and retrieval instead of taking answers.
+5. **Verification** (verify): no wiki element named. Check LLM outputs and calibrate trust in them rather than accepting them.
+6. **Ethical no-help use** (restrain): no wiki element named. Work without LLM help where the rules require ethical, no-help use.
+
 ## Related Designs
 - 
 

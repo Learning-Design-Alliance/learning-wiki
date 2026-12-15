@@ -45,6 +45,14 @@ A research-team-designed in situ simulation of a cardiac arrest occurring in a G
 - [In Situ Simulation Acceptable Interprofessional Primary Care](../claims/in-situ-simulation-acceptable-interprofessional-primary-care.md) [+M]
 - [Own Equipment Familiarity Fundamental Learning](../claims/own-equipment-familiarity-fundamental-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In situ cardiac arrest scenario** (simulate): [Simulation](../elements/simulation.md). Staff respond to a staged cardiac arrest in their own waiting room, using chest compressions and their own defibrillator once the collapsing actor is swapped for a high-fidelity mannequin.
+2. **Filmed debrief** (reflect): [Debrief](../elements/debrief.md). Staff examine the arrest together in a private room using 'the diamond' debriefing method, with the scenario filming tagged to support the discussion.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

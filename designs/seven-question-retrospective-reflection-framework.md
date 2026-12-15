@@ -39,6 +39,14 @@ The editors structured each invited retrospective around seven questions: motiva
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Seven-question retrospective** (structure reflection): [Reflection Activities](../elements/reflection-activities.md). Write an invited retrospective answering the seven questions on motivation, approach, contributions, impact, limitations, and future directions.
+2. **Dual-criteria review** (evaluate): [Peer Review](../elements/peer-review.md). Reviewers judge the article against regular review criteria plus whether it addressed all seven questions.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Four-aspect commentary framework: Impact/Value, Application, Limitations and Constraints, Future Suggestions](four-aspect-commentary-framework.md)

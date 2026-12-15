@@ -42,6 +42,13 @@ The article introduces a pipeline that trains tutors on research-supported "tuto
 - [Training Performance Predicts Transcript Scores 025Sd](../claims/training-performance-predicts-transcript-scores-025sd.md) [+M]
 - [Post Training Opportunity And Execution Gains](../claims/post-training-opportunity-and-execution-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario-based tutor training** (train): no wiki element named. Trains tutors on research-supported tutor moves through immersive scenario-based lessons.
+2. **Real-life tutoring** (apply): no wiki element named. Tutors apply the moves in authentic remote tutoring sessions that are transcribed.
+3. **AI transcript evaluation** (assess): [Assess performance](../elements/assess-performance.md). A two-stage prompt identifies moments where a tutor move was applicable and scores the quality of the tutor action.
+4. **Remediation loop** (remediate): no wiki element named. Tutors who fall short of proficiency self-reflect or retake lessons.
+
 ## Related Designs
 
 - [LLM-based pipeline converting unstructured application materials into structured measures, including a seven-dimension essay quality score validated against expert ratings](llm-admissions-featurization-pipeline.md)

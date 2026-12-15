@@ -40,6 +40,12 @@ The article organizes the question-generation strategy around three essential el
 - [Question Generation Improves Male Efl Reading Comprehension](../claims/question-generation-improves-male-efl-reading-comprehension.md) [+M]
 - [Question Generation Improves Female Efl Reading Comprehension](../claims/question-generation-improves-female-efl-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the passage** (read): no wiki element named. Read English passages, the content the questions must be based on.
+2. **Generate questions** (generate): [Question Formulation](../elements/question-formulation.md). Generate questions based on the reading content in multiple-choice, matching, short answer, true-false, and fill-in-the-blank formats.
+3. **Monitor comprehension** (monitor): no wiki element named. Plan, monitor, and evaluate their comprehension to become aware of gaps.
+
 ## Related Designs
 - 
 

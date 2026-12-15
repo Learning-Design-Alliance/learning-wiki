@@ -39,6 +39,13 @@ The article's MPL approach redesigns and tests a multi-course project in a four-
 ### Claims
 - [Mpl Online Assessment Higher Grades Covid Semester](../claims/mpl-online-assessment-higher-grades-covid-semester.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Review** (align outcomes): no wiki element named. Maps course learning outcomes to student learning outcomes across the two courses.
+2. **Design** (prepare materials): [Criteria Development](../elements/criteria-development.md). Produces project guidelines, grading rubrics and orientation.
+3. **Implementation** (run project): no wiki element named. Tracks student work with deadlines and training.
+4. **Analysis** (evaluate results): [Assess performance](../elements/assess-performance.md). Surveys perceptions and examines project grades.
+
 ## Related Designs
 - 
 

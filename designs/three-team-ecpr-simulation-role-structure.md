@@ -40,6 +40,11 @@ The simulation organizes participants into "three primary teams, each with speci
 
 - [The eCPR simulation significantly increased comfort with cannulation procedures, eCPR candidacy criteria, and postcannulation resuscitation](../claims/ecpr-simulation-domain-comfort-gains.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team and role assignment** (organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Assigns each participant to the airway, medical resuscitation, or cannulation team with a distinct role matched to their clinical training background.
+2. **Simulated eCPR resuscitation** (perform): no wiki element named. Teams carry out a coordinated resuscitation and cannulation, enacting their assigned roles with closed-loop communication.
+
 ## Related Designs
 - 
 

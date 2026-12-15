@@ -40,6 +40,13 @@ Nonlinear pedagogy rests on ecological dynamics foundations, viewing learners as
 - [High Pedagogic Fidelity Interventions](../claims/high-pedagogic-fidelity-interventions.md) [+M]
 - Interventions More Pa Promoting Practices [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore equipment** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Children explore equipment and movement solutions with high autonomy in representative environments.
+2. **Constraint manipulation** (channel): [Provide guidance](../elements/provide-guidance.md). Educators modify individual, task and environmental constraints via the STEP framework to channel movement skill learning.
+3. **Peer observation** (observe): no wiki element named. Children observe peers' movement attempts instead of watching demonstrations.
+4. **Questioning dialogue** (dialogue): [Guided Inquiry](../elements/guided-inquiry.md). Educators guide learning through questioning dialogue rather than corrective feedback.
+
 ## Related Designs
 - [Linear Pedagogy Information Processing](linear-pedagogy-information-processing.md)
 

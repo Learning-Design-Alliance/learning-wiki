@@ -42,6 +42,13 @@ The RUBi MSc runs over 11 months with "10 to 13 coursework modules and a researc
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the MSc sequences students from taught foundations (intensive coursework modules) through guided research-shaped work (developing the project proposal alongside first-half coursework) into independent research production (the July-December project and thesis), with coursework and research each weighted 50%
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Taught foundations** (build foundations): no wiki element named. Deliver intensive one-week modules combining lectures, computer-based tutorials and practicals.
+2. **Proposal development** (guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Develop the project proposal alongside first-half coursework.
+3. **Independent research** (produce research): [Research](../elements/research.md). Carry out the July-December project and produce the thesis.
+4. **Weighted assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Weight coursework and research equally toward the overall mark, with sub-minima per module and thesis.
+
 ## Related Designs
 - 
 

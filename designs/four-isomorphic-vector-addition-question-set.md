@@ -48,6 +48,12 @@ The article developed a set of four graphical vector addition questions, each as
 - [Students tend to choose one vector addition solution method and apply it across different representations of the question](../claims/students-stick-to-one-vector-addition-method-across-representations.md) [+W]
 - [Algebra-based students' vector addition method use did not significantly change from pre-test to post-test after a coordinate grid was added, in one uncontrolled pre-post study](../claims/grid-presence-null-effect-vector-methods.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Isomorphic variant** (assign): no wiki element named. Is randomly assigned one of the four versions of the question, which hold the same two vectors constant while varying arrangement and grid.
+2. **Draw the resultant** (solve): [Representational Drawing](../elements/representational-drawing.md). Adds vectors A and B graphically to produce the resultant vector R on the question's figure.
+3. **Explain reasoning** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Explains the reasoning behind the vector addition they performed.
+
 ## Related Designs
 - 
 

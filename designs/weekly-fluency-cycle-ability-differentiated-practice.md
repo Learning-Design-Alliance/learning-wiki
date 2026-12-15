@@ -43,6 +43,17 @@ The program organizes instruction as a five-day weekly cycle: "The first two day
 ### Claims
 - [Fluency Formula Fluency Effects Differ By Initial Ability](../claims/fluency-formula-fluency-effects-differ-by-initial-ability.md) [~M]
 
+## Patterns Used
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): running its weekly cycle as diagnose-then-differentiate: whole-class fluency instruction for all, then readiness-based variation into teacher-led small-group phonics/word-attack work for below-grade-level readers versus independent fluency practice for on-level readers, with day-5 assessment identifying strugglers and resetting goals
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Whole-class direct instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Teachers devote the first two days of each week to whole-class teaching of fluent reading, prosody, and oral comprehension.
+2. **Guided fluency practice** (practice): [Guided Practice](../elements/guided-practice.md). Teachers model fluent reading and lead the whole class in repeated, partner, and choral reading practice.
+3. **Independent fluency practice** (practice): no wiki element named. Students reading at or above grade level practice fluency on their own during the next two days.
+4. **Small-group phonics instruction** (reteach): [Small-Group Instruction](../elements/small-group-instruction.md). Below-grade-level students receive targeted small-group teaching of phonics and word attack skills.
+5. **Assessment and goal setting** (assess): [Assess performance](../elements/assess-performance.md). The fifth day uses the Fluency Formula Assessment to identify struggling students and set instructional goals.
+
 ## Related Designs
 
 - [Multicomponent middle school reading intervention: modified phonics program with ESL practices, vocabulary, fluency, and comprehension strategy instruction on a 2-day decoding/encoding cycle](multicomponent-esl-reading-intervention-2day-cycle.md)

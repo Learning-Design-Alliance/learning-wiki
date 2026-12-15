@@ -43,6 +43,15 @@ A workplace training program combining knowledge transfer on body postures in nu
 - [Geriatric nurses spent 29% less of their shift time in sagittal trunk inclinations exceeding 20° six months after a participatory ergonomics training program, in an uncontrolled pre-post pilot study](../claims/ergonomics-training-reduces-trunk-inclinations-over-20-degrees.md) [+M]
 - [Video Implementation Rates Ergonomic Work Methods](../claims/video-implementation-rates-ergonomic-work-methods.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Posture sensitization** (sensitize): [Visual Imagery](../elements/visual-imagery.md). Transfers knowledge of body postures in the basic seminar using pictorial material to sensitize participants.
+2. **Body awareness training** (exercise): no wiki element named. Combines body awareness training with physical exercises.
+3. **Compare work tasks** (compare): [Comparing Cases](../elements/comparing-cases.md). Analyses work situations interactively and compares tasks at low versus raised bed height and standing versus sitting on a stool.
+4. **Bedside practice** (practice): no wiki element named. Gives ergonomic practical instructions at the bedside and bathroom.
+5. **Environment redesign** (redesign): no wiki element named. Participates in reorganization and redesign of the work environment.
+6. **Follow-up support** (support): [Provide guidance](../elements/provide-guidance.md). Offers advice and support during an early shift, supported by telephone interviews.
+
 ## Related Designs
 - 
 

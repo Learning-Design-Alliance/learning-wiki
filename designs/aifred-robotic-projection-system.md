@@ -43,6 +43,18 @@ AIfred is a prototype combining a robotic arm with a mini projector at its end-e
 - [Aifred Higher Short Term Learning Transfer](../claims/aifred-higher-short-term-learning-transfer.md) [+M]
 - [Aifred Drawing Quality Ranked First](../claims/aifred-drawing-quality-ranked-first.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): its math-homework mode runs the software-tutoring policy in its setting: the projected AI gives scaffolding hints rather than replacing answers, keeping the learner doing the reasoning on quadratic equations
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gesture the workspace** (elicit): no wiki element named. Gestures over the desk so the system perceives the workspace and captures a screenshot.
+2. **Context-aware generation** (generate): [Provide guidance](../elements/provide-guidance.md). Receives scene-interpreted content for the active interaction mode, with math help given as scaffolding hints rather than answers.
+3. **Co-located projection** (deliver): no wiki element named. Sees the robot arm project the generated assistance directly onto the indicated desk location.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [RALL-E robot-assisted language learning prototype](ralle-robot-language-learning-prototype.md)

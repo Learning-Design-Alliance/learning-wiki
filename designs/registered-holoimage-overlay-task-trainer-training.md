@@ -39,6 +39,12 @@ A session-level instructional design in which rendered holoimages of key cervica
 ### Claims
 - [Ar Mr Pilot Session Feasibility 40 Learners](../claims/ar-mr-pilot-session-feasibility-40-learners.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Landmark registration** (setup): no wiki element named. Rendered holoimages of cervical and thoracic structures are manually scaled and registered onto the physical task trainer using surface anatomy landmarks.
+2. **Visible-human overlay** (visualize): [Concrete Modeling](../elements/concrete-modeling.md). The registered overlay gives learners a 'visible human' view of internal structures on the trainer.
+3. **Blind insertion practice** (practice): no wiki element named. Learners train central venous catheter and tube thoracostomy insertion on the task trainer and manikin with enhanced visual cues and haptic feedback.
+
 ## Related Designs
 - 
 

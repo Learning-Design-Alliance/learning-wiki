@@ -43,6 +43,15 @@ A non-discipline-based common core course developed by the author in 2010 and ta
 
 - [Extended, frequent interdisciplinary conversation surfaces tacit disciplinary assumptions about content, epistemology, and competencies that surveys or occasional discussion do not reveal.](../claims/sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) [+W]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): structuring the whole course around the rich theme 'our place in the universe', rotating through astronomy, philosophy, religion and societal perspectives on it, and having students from all faculties weigh competing theories and synthesize them into rational arguments
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Historical astronomy narrative** (frame): no wiki element named. Traces the historical development of astronomy as a running illustration of rational reasoning.
+2. **Competing-theory evaluation** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Weighs the pros and cons of competing theories rather than receiving an axiomatic presentation.
+3. **Simulated observation** (observe): [Simulation](../elements/simulation.md). Carries out simulated observations using computer labs and a mobile app.
+
 ## Related Designs
 
 - [Hku Science Foundation Courses](hku-science-foundation-courses.md)

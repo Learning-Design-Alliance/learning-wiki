@@ -45,6 +45,15 @@ A 36-session adaptive intervention delivered over 4 months combining three compo
 - [Preschoolers with autism given a multi-component communication intervention used more social communicative utterances with their caregivers than comparison children 4 months after it ended, a small difference that was not significant immediately after intervention](../claims/scu-ccx-maintained-at-follow-up.md) [+W]
 - [Caregivers Acquire Maintain Strategies](../claims/caregivers-acquire-maintain-strategies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **DTT foundational skills** (build foundations): no wiki element named. A therapist uses discrete trial training to teach the child isolated foundational skills — imitation, receptive language, and SGD use.
+2. **JASP+EMT+SGD in play** (naturalistic practice): [Guided Practice](../elements/guided-practice.md). The therapist implements JASP+EMT+SGD during play and everyday routines so the child attempts joint attention and social communication with active support.
+3. **Caregiver workshops** (train caregivers): no wiki element named. Caregivers are trained across three workshops to implement JASP+EMT+SGD with their child.
+4. **SGD access and programming** (equip and train): no wiki element named. Each family receives an iPad with Proloquo2Go and training so caregivers can program the speech-generating device.
+5. **Home-day caregiver practice** (transfer practice): no wiki element named. On the weekly home day caregivers implement the strategies with their child, with practice time growing as their skill fluency grows.
+6. **Adaptive fading of DTT** (adjust dose): [Fading](../elements/fading.md). As the child masters foundational skills, therapist-delivered DTT is decreased and the balance shifts toward naturalistic and caregiver-delivered communication practice.
+
 ## Related Designs
 - 
 

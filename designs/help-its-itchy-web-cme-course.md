@@ -40,6 +40,15 @@ The article describes "Help, it's itchy!", a Web-based asynchronous continuing m
 ### Claims
 - [Web Cme Reduced Ad Referrals](../claims/web-cme-reduced-ad-referrals.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Register for access** (enroll): no wiki element named. Register beforehand to get access during the 8-week course period.
+2. **Watch instructional videos** (instruct): no wiki element named. Study the instructional videos provided in each of the course's 3 modules.
+3. **Take self-assessment questions** (self-assess): [Self-Assessment](../elements/self-assessment.md). Answer each module's multiple choice self-assessment questions with automatic on-screen feedback.
+4. **Work clinical-case homework** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work homework assignments built on clinical cases in atopic dermatitis management.
+5. **Submit homework for credit** (submit): [Submission](../elements/submission.md). Submit and pass the homework assignments within the first 6 weeks after initial login to receive CME credits.
+6. **Join the discussion forum** (discuss): [Class Discussion](../elements/class-discussion.md). Take part in the course's discussion forum alongside the module work.
+
 ## Related Designs
 
 - [Web-based self-study modules for self-care and nonprescription drug topics](self-care-web-based-self-study-modules-pharmacy.md)

@@ -40,6 +40,14 @@ A processing pipeline that takes learner-uploaded PDF essays and produces automa
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Essay upload** (submit work): [Submission](../elements/submission.md). Uploads a German-language PDF essay on the ten learning tips as input to the pipeline.
+2. **Preprocessing** (prepare text): no wiki element named. Extracts the text from the uploaded PDF and tokenises it into sentences.
+3. **Segmentation** (classify sections): no wiki element named. Classifies the essay's sentences into learning-tip sections with a sliding-window classifier.
+4. **Analytic scoring** (assess content): [Assess performance](../elements/assess-performance.md). Predicts lecture-topic codes for each segment against the instructors' ground truth table.
+5. **Feedback generation** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Shows rule-triggered feedback texts on the learner's essay in a custom Moodle plugin.
+
 ## Related Designs
 
 - [Learning activity: evaluating ten learning tips from a video in argumentative essays](learning-tips-video-essay-activity.md)

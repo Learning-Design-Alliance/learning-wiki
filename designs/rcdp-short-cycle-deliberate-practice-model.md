@@ -44,6 +44,16 @@ RCDP is a simulation technique aligned with the principles of deliberate practic
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running ICU simulation sessions as short practice–feedback–rewind cycles in which facilitators interrupt at performance gaps, give immediate directive correction, and have residents repeat the scenario segment until adequate
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario practice** (perform): [Simulation](../elements/simulation.md). Runs a low-fidelity ICU scenario section in fellow-facilitated small-group sessions.
+2. **Gap interruption** (correct): [Immediate Feedback](../elements/immediate-feedback.md). The facilitator interrupts at a performance gap with brief, task-oriented feedback instead of waiting until the end.
+3. **Rewind and repeat** (drill): [Part-task practice](../elements/part-task-practice.md). The scenario rewinds and the same section is practiced again until performance is adequate.
+4. **Debrief** (reflect): [Debrief](../elements/debrief.md). The facilitator closes the session with the standardized debriefing script.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ The main instrument is "a package of behaviorally designed training programs to 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set objectives** (define targets): no wiki element named. Open each program with a general objective, specific objectives, and a definition of the precurrents to be built.
+2. **Pre-test** (screen baseline): [Assess performance](../elements/assess-performance.md). Check-lists and a pre-test establish the child's current level of performance and whether training is needed.
+3. **Instructions** (instruct): [Procedural Information](../elements/procedural-information.md). Deliver instructions for the target behavior as the first part of the training package.
+4. **Modeling** (demonstrate): [Modeling](../elements/modeling.md). Model the target behavior for the child to observe before practicing it.
+5. **Rehearsal** (practice): [Drill & Practice](../elements/drill-practice.md). Have the child rehearse the target behavior repeatedly within the training package.
+6. **Feedback** (correct and reinforce): [Provide Feedback](../elements/provide-feedback.md). Give the child feedback on rehearsed performance as part of the training package.
+7. **Post-test** (verify mastery): [Assess performance](../elements/assess-performance.md). Re-apply the check-lists after training and judge success by the 80% correct-response criterion.
+
 ## Related Designs
 - 
 

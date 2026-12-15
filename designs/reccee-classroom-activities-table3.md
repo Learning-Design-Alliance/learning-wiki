@@ -41,6 +41,15 @@ The essay's Table 3 compiles implementable ReCCEE activities: belief surveys, re
 ### Claims
 - [Religious Biologist Guest Halves Perceived Conflict](../claims/religious-biologist-guest-halves-perceived-conflict.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Belief survey** (Eliciting): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Learners report their beliefs about religion and evolution so the instructor knows the audience and can acknowledge them.
+2. **Reflective journals** (Reflecting): no wiki element named. Learners keep reflective journals on their personal views of religion and evolution.
+3. **Scientist biographies** (Modeling): no wiki element named. Learners encounter scientist biographies showing religious role models who accept evolution.
+4. **Viewpoint presentations** (Presenting): no wiki element named. Learners give presentations of denominational stances and the spectrum of viewpoints, matched to the denominations students identify with.
+5. **Nature-of-science group work** (Classifying): [In-Class Activities](../elements/in-class-activities.md). Learners work in groups classifying scientific versus nonscientific questions.
+6. **Guest visitor** (Modeling): [Modeling](../elements/modeling.md). Learners meet a religious-scientist guest visitor who models accepting evolution while religious.
+
 ## Related Designs
 - 
 

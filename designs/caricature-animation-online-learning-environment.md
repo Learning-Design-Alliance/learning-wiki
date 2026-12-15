@@ -40,6 +40,12 @@ An online learning environment built for the "Human and Environment" and "Sun an
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **System onboarding** (Prepare access): no wiki element named. Students are trained in using the system and given individual access credentials before starting.
+2. **Navigate the environment** (Orient to content): [Hypertext Navigation](../elements/hypertext-navigation.md). Learners move through the main page's subject titles, sub-titles, and support menus at their own pace.
+3. **Complete before advancing** (Gate progress): no wiki element named. The system checks completion of the current title's activities before allowing learners to move on.
+
 ## Related Designs
 - 
 

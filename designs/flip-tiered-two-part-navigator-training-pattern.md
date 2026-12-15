@@ -45,6 +45,17 @@ The FLiP curriculum uses a tiered experiential learning structure in which stude
 ## Patterns Used
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): Sequencing navigator training so students first build core knowledge in a didactic webinar, then work through cases with facilitated role-play, and finally apply navigation skills in the authentic setting by contacting families directly as patient navigators
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic webinar (Part I)** (build knowledge): no wiki element named. Attend a live, interactive virtual didactic webinar covering cultural humility, trauma-informed care, and community resource access.
+2. **Resource navigator service** (initial practice): [Practice](../elements/practice.md). Serve as resource navigators maintaining and regularly updating the community resource guide.
+3. **Case-based role-play (Part II)** (rehearse skills): [Role-Playing](../elements/role-playing.md). Work through cases with facilitated role-playing, plus data-collection and texting platform training and HIPAA expectations.
+4. **Patient navigator service** (authentic application): [Application](../elements/application.md). Apply navigation skills in the authentic setting by contacting families directly as patient navigators.
+5. **Quarterly continuing education** (sustain skills): no wiki element named. Attend quarterly 1.5-hour continuing education meetings with guest speakers to sustain skill development.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

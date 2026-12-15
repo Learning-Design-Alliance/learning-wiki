@@ -39,6 +39,13 @@ This protocol structures evaluation of a need-based educational intervention in 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline KAP assessment** (assess needs): [Assess performance](../elements/assess-performance.md). Measures farmers' existing knowledge, attitudes, and practices regarding pesticide safety in an analytical cross-sectional study.
+2. **Qualitative interviews** (explore context): no wiki element named. Gathers qualitative data from farmers to inform the intervention.
+3. **Module development and piloting** (build intervention): no wiki element named. Develops and pilots the educational video module based on the assessment findings.
+4. **Randomized controlled trial** (evaluate impact): no wiki element named. Tests the module's effect on KAP and quality-of-life outcomes with villages randomized 1:1.
+
 ## Related Designs
 - 
 

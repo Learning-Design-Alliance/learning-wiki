@@ -44,6 +44,13 @@ The article describes a hierarchical instruction processing pipeline in which na
 - [Natural language control requires less human operation time than manual control for all five complex tasks tested](../claims/natural-language-control-faster-than-manual-complex-tasks.md) [+W]
 - [LLM-generated robot control code succeeds on 100%, 94.4%, and 88.9% of simple, composite, and complex instructions respectively](../claims/llm-code-success-rate-declines-with-instruction-difficulty.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Natural-language command** (instruct): no wiki element named. The learner issues a natural-language instruction to the robot through the language interface.
+2. **LLM planning** (translate): no wiki element named. The LLM planner translates the directive into robot-compatible action primitives.
+3. **Simulated execution** (execute): [Simulation](../elements/simulation.md). Generated Python control code drives the robot in the CoppeliaSim simulation.
+4. **Frontend interaction** (interact): no wiki element named. The learner monitors and interacts with the running system through the user interaction frontend.
+
 ## Related Designs
 
 - Edusim Llm Platform

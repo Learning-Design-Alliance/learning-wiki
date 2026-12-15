@@ -39,6 +39,12 @@ An experimental curriculum modeled on the ACE (Activity, Classroom Discussion, E
 ### Claims
 - [Reflective Abstraction Curriculum Improves Limit Posttest](../claims/reflective-abstraction-curriculum-improves-limit-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activity** (explore): [In-Class Activities](../elements/in-class-activities.md). Work through reflective activities on limit in cooperative groups.
+2. **Classroom Discussion** (debrief): [Class Discussion](../elements/class-discussion.md). Take part in the instructor debriefing discussion of the day's activities.
+3. **Exercise** (practice): [Drill & Practice](../elements/drill-practice.md). Complete individual exercise sets on limits.
+
 ## Related Designs
 - 
 

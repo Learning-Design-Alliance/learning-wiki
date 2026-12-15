@@ -39,6 +39,12 @@ OUSD delivers college courses on high school campuses during the school day, tau
 ### Claims
 - [Students Identify Point Person Main Support](../claims/students-identify-point-person-main-support.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **College course on campus** (Deliver instruction): [Direct instruction](../elements/direct-instruction.md). Attend a college course taught by a Peralta instructor on the high school campus during the school day.
+2. **Point person present** (Support learners): no wiki element named. Rely on the familiar school-based adult for continuity, local knowledge, and classroom management support during instruction.
+3. **Shift to instructor** (Fade support): [Fading](../elements/fading.md). Move from asking the point person questions to approaching the college instructor directly as agency grows.
+
 ## Related Designs
 - 
 

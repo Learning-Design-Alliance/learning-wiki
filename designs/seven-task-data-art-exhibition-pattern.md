@@ -45,6 +45,16 @@ The pattern divides students' work into two phases with seven tasks: topic and d
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): each student frames an open-ended project around a personally chosen topic and dataset, proposes and refines a design through Five Design-Sheets sketches with tutor support, and the work culminates in a public exhibition
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic and data selection** (Frame & analyse): [Data Analysis](../elements/data-analysis.md). Each student frames an open-ended project around a personally chosen topic and dataset and analyses it.
+2. **Research and art inspiration** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students research their chosen topic and gather artistic inspiration in synchronous activities.
+3. **Design conceptualisation** (Sketch concepts): [Creating Visual Representations](../elements/creating-visual-representations.md). Students develop design concepts for their data-art piece through Five Design-Sheets sketches.
+4. **Proposed solution** (Propose): no wiki element named. Students put forward a proposed solution and refine it with tutor support.
+5. **Visualisation creation** (Produce): no wiki element named. Students build their data visualisation, exercising technical visualisation and programming skills.
+6. **Exhibition curation** (Exhibit): [Public Display](../elements/public-display.md). Students curate their visualisations for display in a prominent public exhibition space.
+7. **Reflection** (Reflect): no wiki element named. Students reflect on their project experience, bridging academic learning and professional practice.
+
 ## Related Designs
 - 
 

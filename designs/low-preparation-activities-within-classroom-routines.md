@@ -41,6 +41,13 @@ The curriculum's activity format embeds supplemental skill work into ordinary cl
 ### Claims
 - [Ladders To Literacy Potentially Positive Alphabetics](../claims/ladders-to-literacy-potentially-positive-alphabetics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Routine-fit selection** (embed): no wiki element named. The teacher picks supplemental literacy activities that slot into current classroom routines with little preparation time.
+2. **Large-group activity** (practice): [In-Class Activities](../elements/in-class-activities.md). Kindergartners take part in structured skill activities delivered in a similar format to the whole large group.
+3. **Flexible scheduling** (schedule): no wiki element named. Activities recur on a flexible timetable — weekly, monthly, or as a one-time session.
+4. **Cross-skill integration** (integrate): no wiki element named. Oral language activities cross-reference other sections so learning integrates across skills.
+
 ## Related Designs
 - 
 

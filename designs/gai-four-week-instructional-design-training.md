@@ -42,6 +42,14 @@ A training sequence in which pre-service teachers used GAI for instructional des
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): pre-service teachers craft prompts for GAI instructional-design tasks (optimizing plans, generating lesson plans, simulating dialogues), critically evaluate the AI outputs, adjust their prompts, and refine their designs based on AI feedback across the four-week sequence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Optimize existing plans** (supported practice): no wiki element named. Use GAI to improve ready-made teaching plans as the entry design task.
+2. **Generate lesson plans** (independent production): [Practice](../elements/practice.md). Create complete lesson plans on given topics with GAI.
+3. **Simulate classroom dialogue** (rehearsal): [Role-Playing](../elements/role-playing.md). Run teacher-student dialogues with GAI to try out their designs in simulated classroom practice.
+4. **Evaluate and adjust prompts** (critical evaluation): no wiki element named. Critically judge the AI outputs and adjust their prompts while reflecting on cognitive strategies.
+5. **Refine from AI feedback** (revision): [Model Revision](../elements/model-revision.md). Refine their instructional designs based on the feedback GAI generated.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The 1999-2000 fourth-grade promotion requirements combined teacher marks in four
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Subject marks** (assess coursework): [Assess performance](../elements/assess-performance.md). Earn teacher marks in reading, mathematics, science, and social studies.
+2. **SAT-9 testing** (test): [Assess performance](../elements/assess-performance.md). Take the SAT-9 to meet the test score requirement for promotion.
+3. **Citywide second chance** (retest): no wiki element named. Take the citywide tests as a second chance to meet the test score requirement.
+4. **Multidisciplinary project** (produce): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete a multidisciplinary project as one conjunctive promotion requirement.
+
 ## Related Designs
 - 
 

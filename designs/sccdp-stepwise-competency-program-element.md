@@ -45,6 +45,13 @@ The SCCDP is a structured clinical education program for newly employed nurses, 
 - [Sccdp Advanced Clinical Knowledge Improvement](../claims/sccdp-advanced-clinical-knowledge-improvement.md) [+M]
 - [Sccdp Clinical Performance Improvement](../claims/sccdp-clinical-performance-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic stage** (build foundations): no wiki element named. Attend four-hour biweekly sessions of expert-validated basic clinical content during the first eight weeks of employment, alongside preceptorship.
+2. **Practice and simulation** (apply skills): [Simulation](../elements/simulation.md). Apply the session's theoretical content through practice and simulation-based education methods.
+3. **Advanced stage** (deepen competencies): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Progress from the basic stage to four eight-hour sessions at two-month intervals on advanced clinical competencies, beginning four months after joining.
+4. **Feedback and support** (refine performance): [Provide Feedback](../elements/provide-feedback.md). Receive feedback from clinical nurse educators, supported by a Padlet bulletin board, individual interviews, and one-on-one shadowing.
+
 ## Related Designs
 - 
 

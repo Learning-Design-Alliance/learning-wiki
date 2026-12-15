@@ -39,6 +39,15 @@ An interactive, fully online e-learning course covering oxygen therapy concepts 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access** (entry): no wiki element named. Sign in to the course site with an individually assigned username and password.
+2. **Pre-test** (baseline check): [Assess performance](../elements/assess-performance.md). Answer pre-test questions on oxygen therapy before the taught sections.
+3. **Definitions** (build concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Go through the voiced "definitions" section covering oxygen therapy concepts.
+4. **Low pressure methods** (learn methods): no wiki element named. Work through the voiced online section on low pressure oxygen therapy methods.
+5. **High pressure methods** (learn methods): no wiki element named. Work through the voiced online section on high pressure oxygen therapy methods.
+6. **Post-test** (final check): [Summative Assessment](../elements/summative-assessment.md). Answer post-test questions after completing the three sections.
+
 ## Related Designs
 - 
 

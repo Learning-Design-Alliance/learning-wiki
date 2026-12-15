@@ -43,6 +43,12 @@ A social studies learning model for grade IV elementary students that integrates
 - [Local Wisdom Materials Higher Knowledge Ttest](../claims/local-wisdom-materials-higher-knowledge-ttest.md) [+M]
 - [Local Wisdom Materials Higher Social Attitude Ttest](../claims/local-wisdom-materials-higher-social-attitude-ttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Local-wisdom lessons** (instruct): no wiki element named. Students learn social studies through teaching materials and lesson plans whose content is infused with local wisdom values.
+2. **Values-guided application** (apply): [Application](../elements/application.md). Students use the local wisdom values as a guide for how they carry out life, linking school learning to real life.
+3. **Knowledge and attitude tests** (assess): [Assess performance](../elements/assess-performance.md). Learners are measured with knowledge and social-attitude tests covering the social studies content and the local-wisdom-grounded attitudes.
+
 ## Related Designs
 - 
 

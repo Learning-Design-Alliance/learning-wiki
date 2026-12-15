@@ -45,6 +45,18 @@ The article adopts a five-step conduct procedure for educational escape rooms: "
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): conducting its digital and physical escape room sessions as a sequence that runs the pattern's phases—game briefing, the puzzle/lock ER activity, and a closing debrief with assessment—adapted by adding pre- and post-activity tests for scientific evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-activity test** (Baseline assessment): [Assess performance](../elements/assess-performance.md). Administers a pre-activity test assessment before the escape room to measure learners' starting knowledge.
+2. **Game briefing** (Orientation): no wiki element named. Briefs students on the game before it begins so they do not feel confused at an unclear start.
+3. **Escape room activity** (Play): no wiki element named. Runs the escape room itself, with learners working through the puzzle/lock activity in digital or physical form.
+4. **Post-activity assessment and survey** (Measure outcomes): [Assess performance](../elements/assess-performance.md). Gives a post-activity knowledge assessment plus a perception survey to capture learning and player reactions.
+5. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Closes the session with a debriefing in which players discuss feelings, ask questions, and talk through the game.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Pretesting (Prequestions Before Study)](../principles/pretesting.md)
+
 ## Related Designs
 - Escaped Framework Six Stages
 

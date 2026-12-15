@@ -43,6 +43,15 @@ The framework formalizes context personalization of math problems as an iterativ
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): Runs the generate–evaluate–refine loop as an iterative cycle in which an agent produces a candidate problem, validators judge it against explicit criteria (solvability, realism, readability, authenticity), and refinement agents revise it using that feedback before re-evaluating, up to a fixed iteration cap
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Generate candidate problem** (produce): no wiki element named. A conversion agent generates an initial topic-aligned candidate problem personalized to a student interest topic.
+2. **Validate candidate** (evaluate): no wiki element named. Four independent validator agents check the candidate against solvability, realism, readability, and authenticity criteria, returning pass/fail and brief diagnostic feedback.
+3. **Revise candidate** (refine): [Revision](../elements/revision.md). Refinement agents revise the candidate using validator feedback until all validators pass or the maximum iteration count is reached.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 
 - [Four specialized evaluation agents for LLM-generated problems](four-specialized-evaluation-agents-llm-problems.md)

@@ -38,6 +38,17 @@ An English-taught two-year, 120 ECTS curriculum structured over four semesters, 
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the programme from taught theoretical, experimental and computational foundations through guided research practice to an independent dissertation as the authentic research artifact
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical Foundations** (Grounding): no wiki element named. Teaches core particle-physics theory from the Standard Model to BSM.
+2. **Experimental Methods** (Training): no wiki element named. Builds experimental competencies in particle detectors and data acquisition.
+3. **Computing and Data Analysis** (Skill-building): [Data Analysis](../elements/data-analysis.md). Develops computational skills through Monte Carlo simulations and computational HEP.
+4. **Research Practice** (Guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Moves learners into guided research practice applying the taught foundations.
+5. **Dissertation** (Independent research): no wiki element named. Produces an independent dissertation as the authentic research artifact.
+
 ## Related Designs
 
 - [Digital Technologies project framework: semester-spanning agile Scrum projects as an integral third of a robotics-relevant CS curriculum](digital-technologies-agile-project-framework.md)

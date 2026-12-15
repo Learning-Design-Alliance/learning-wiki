@@ -43,6 +43,13 @@ A service-learning project in the fourth-year Environmental Education subject of
 - [Sl Project Improves Asd All Dimensions](../claims/sl-project-improves-asd-all-dimensions.md) [+M]
 - [Sl Project Rubric Favorable All Items](../claims/sl-project-rubric-favorable-all-items.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form working groups** (organize): no wiki element named. Preservice teachers organize into teams charged with designing a learning scenario.
+2. **Design learning scenario** (design): [Scenario-Based Learning](../elements/scenario-based-learning.md). Each team designs an environmental education learning scenario contextualized in selected SDGs.
+3. **Develop with feedback** (refine): [Formative Assessment](../elements/formative-assessment.md). Teams develop the scenario over five two-hour sessions with continuous teacher feedback.
+4. **Implement in the field** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Teams deliver the scenario to pupils in an educational centre or association in a two-hour session.
+
 ## Related Designs
 - 
 

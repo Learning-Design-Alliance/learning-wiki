@@ -43,6 +43,11 @@ The article's central design recommendation is that a student measurement projec
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gather sunset observations** (collect data): [Experimentation](../elements/experimentation.md). Time the sunset from multiple different heights of a building overlooking water, using synchronized watches and GPS-determined altitudes and latitude.
+2. **Combine observations** (analyze data): [Data Analysis](../elements/data-analysis.md). Pool the independent observations to improve the accuracy of the measured Earth radius.
+
 ## Related Designs
 - 
 

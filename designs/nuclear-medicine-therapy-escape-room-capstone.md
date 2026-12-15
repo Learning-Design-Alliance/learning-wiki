@@ -45,6 +45,14 @@ The nuclear medicine therapy escape room is the program's capstone event, descri
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): the capstone event itself runs the escape-room sequence: teams work under a time limit to solve a chain of case-based therapy puzzles (dose calculation, radiopharmaceutical selection, workflow, safety) in a team-based format
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic foundation** (build knowledge): no wiki element named. Learners first complete the program's didactic instruction before the capstone.
+2. **Simulation practice** (rehearse skills): [Simulation](../elements/simulation.md). Learners work through simulation components that precede the capstone event.
+3. **Timed team challenge** (frame the mission): no wiki element named. Teams enter the escape-room capstone working under a time limit in a team-based format.
+4. **Solve case puzzles** (apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Teams work through a chain of case-based therapy puzzles integrating dose calculation, radiopharmaceutical selection, workflow, and safety.
+5. **Decide under pressure** (exercise judgment): [Decision-Making](../elements/decision-making.md). Learners make clinical reasoning and workflow decisions under time pressure.
+
 ## Related Designs
 - 
 

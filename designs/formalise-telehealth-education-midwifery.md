@@ -48,6 +48,15 @@ This principle holds that telehealth rapport-building should be formalised, full
 - [Educator Lack Telehealth Training Simulation](../claims/educator-lack-telehealth-training-simulation.md) [+M]
 - [Graduates Sidelined Telehealth Placements](../claims/graduates-sidelined-telehealth-placements.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardised definitions** (orient): no wiki element named. Ground learners in standardised definitions of telehealth in midwifery care.
+2. **Simulation skills training** (train): [Simulation](../elements/simulation.md). Explicitly teach rapport-building in digital environments through simulation-based learning curricula.
+3. **Placement practice** (practise): [Practice](../elements/practice.md). Let learners apply telehealth rapport-building skills during clinical placements.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

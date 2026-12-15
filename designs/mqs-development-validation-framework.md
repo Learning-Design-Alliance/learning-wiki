@@ -40,6 +40,17 @@ The article presents a framework in which a multiple-choice question sequence (M
 ### Claims
 - Lecture Mcq Quilt Quantum Measurement Quiz Scores [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draw on the validated QuILT** (grounding): [Guided Inquiry](../elements/guided-inquiry.md). Develops the MQS by drawing on the QuILT's learning objectives, guided sequences, scaffolding, and pre/posttest data.
+2. **Iterate with faculty feedback** (refine): no wiki element named. Refines the question sequence through iterative faculty feedback.
+3. **Think-aloud student interviews** (validate): no wiki element named. Validates the sequence one-on-one with students thinking aloud before classroom use.
+4. **In-class clicker implementation** (implement): no wiki element named. Implements the validated MQS in class via clickers with peer discussion.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

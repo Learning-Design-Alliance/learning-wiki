@@ -42,6 +42,14 @@ The content element of Quantum Teaching follows a five-step lesson sequence prop
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll** (capture attention): [Gain attention](../elements/gain-attention.md). The teacher enrolls students to capture their interest, curiosity, and attention.
+2. **Experience** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students experience the content through exploration rather than reading or listening.
+3. **Label** (consolidate concepts): [Class Discussion](../elements/class-discussion.md). Students discuss, verify, and label the concepts they discovered through exploration.
+4. **Demonstrate** (show mastery): no wiki element named. Students demonstrate their capability, then reflect and repeat to strengthen nerve connections.
+5. **Celebrate** (appreciate success): no wiki element named. The class celebrates to appreciate those who finished tasks successfully, providing new energy for upcoming learning.
+
 ## Related Designs
 
 - [Six-step engineering design process as the teaching and learning sequence](engineering-design-six-step-ict-sequence.md)

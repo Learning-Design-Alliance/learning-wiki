@@ -40,6 +40,12 @@ The article organises the whole educational program into intensive blocks becaus
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Block lectures** (present content): [Lectures](../elements/lectures.md). Attend the lectures a visiting lecturer delivers inside a 2-4 week intensive block.
+2. **Block exam** (assess mastery): [Final Exam](../elements/final-exam.md). Sit the exam inside the same block, so the course is fully completed before moving on.
+3. **Semester progression** (advance program): no wiki element named. Move on to the next required or elective course in the following semester.
+
 ## Related Designs
 - [Short Residency Visiting Lecturer Model](../strategies/short-residency-visiting-lecturer-model.md)
 

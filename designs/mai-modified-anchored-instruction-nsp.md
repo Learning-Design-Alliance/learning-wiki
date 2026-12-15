@@ -43,6 +43,13 @@ MAI is the article's framework combining the authenticity and story character of
 ## Patterns Used
 - [Anchored Instruction](../patterns/anchored-instruction.md): MAI's whole sequence runs the anchored-instruction phases: it builds physics lessons around an authentic narrative anchor (newspaper story problems), embeds the target concepts (kinematics, electrical energy) in the anchor's problem, connects the anchor explicitly to the concepts, and judges the unit on transfer to real-life contexts, while adapting the pattern's media and complexity requirements to its setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrative anchor** (anchors): [Anchored Instruction](../elements/anchored-instruction.md). The physics lesson is built around an authentic newspaper story problem that situates the learning.
+2. **Embedded problem** (embeds): no wiki element named. Pupils work the anchor's problem in which the target concepts are embedded.
+3. **Concept connection** (connects): no wiki element named. The newspaper story is explicitly connected to the physics concepts.
+4. **Real-life transfer** (transfers): no wiki element named. The unit is judged on pupils' transfer of the concepts to real-life contexts.
+
 ## Related Designs
 - Anchored Instruction
 

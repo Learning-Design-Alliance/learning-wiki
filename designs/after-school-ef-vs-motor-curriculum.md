@@ -42,6 +42,12 @@ A non-academic after-school curriculum for K–1 children built from increasingl
 - [After School Intervention Improves Executive Function](../claims/after-school-intervention-improves-executive-function.md) [+M]
 - [After School Intervention Improves Visuospatial Skills](../claims/after-school-intervention-improves-visuospatial-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Constructional tasks** (construct): no wiki element named. Children work through constructional tasks of increasing complexity.
+2. **Paper-and-pencil activities** (trace): [Drill & Practice](../elements/drill-practice.md). Children complete tracing and motor-precision paper-and-pencil exercises.
+3. **Gross motor games** (play): no wiki element named. Children play games such as Red Light Green Light and Simon Says to exercise impulse control.
+
 ## Related Designs
 - 
 

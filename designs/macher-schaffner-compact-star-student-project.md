@@ -41,6 +41,12 @@ The element is the research project itself: "a three–month research project fo
 ### Claims
 - [Frontier Research Tractable Undergrad Level](../claims/frontier-research-tractable-undergrad-level.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic proposal** (orient): no wiki element named. The mentor proposes the research topic on the mass-radius relation of compact stars.
+2. **Numerical research** (investigate): [Research](../elements/research.md). With mentor guidance, the student derives mass-radius relations by numerically solving the TOV equation for a parametric equation of state constrained by established crust EOSs.
+3. **Publishable report** (report): no wiki element named. The work becomes a publishable report with figures, tables and parameter-study results.
+
 ## Related Designs
 - 
 

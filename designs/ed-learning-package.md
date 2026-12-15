@@ -44,6 +44,12 @@ ED is a learning package in which three physics sections of 85 students covered 
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring its physics sessions as Predict-Observe-Explain (and Observe-Explain-Predict-Test) cycles, where students commit to predictions about misconception-prone phenomena, observe the simple experiment, and reconcile prediction with observation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (commit): [Prediction](../elements/prediction.md). Commit to predictions about misconception-prone physics phenomena before seeing the experiment.
+2. **Observe** (experiment): [Experimentation](../elements/experimentation.md). Watch and carry out the simple experiment on the phenomenon to see what actually happens.
+3. **Explain** (reconcile): no wiki element named. Reconcile their prediction with the observed outcome and revise their conceptions.
+
 ## Related Designs
 
 - [Reading, Presenting, and Questioning (RPQ) learning package](rpq-learning-package.md)

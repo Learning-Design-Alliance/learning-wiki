@@ -40,6 +40,14 @@ The article describes a Google Classroom platform built for 12 units of a clinic
 - [Playfulness Usefulness Predict Gc Intention](../claims/playfulness-usefulness-predict-gc-intention.md) [+M]
 - [Gc High Acceptance Increased Over Semester](../claims/gc-high-acceptance-increased-over-semester.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Videos** (present): no wiki element named. Watch teacher-made or YouTube videos for the unit.
+2. **News** (connect): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Link pathology knowledge to everyday life.
+3. **Games** (practice): no wiki element named. Play Quizlet, Quizizz, and Quizalize games ranked on time-based leader boards.
+4. **Quizzes** (assess): [Quizzes](../elements/quizzes.md). Work past national exam papers via Google Drive and Google Forms with instant feedback.
+5. **Arena** (discuss): [Class Discussion](../elements/class-discussion.md). Compete, discuss, and receive teacher commentary.
+
 ## Related Designs
 - 
 

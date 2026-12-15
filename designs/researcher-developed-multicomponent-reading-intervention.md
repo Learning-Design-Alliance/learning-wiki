@@ -42,6 +42,16 @@ A researcher-developed multicomponent reading intervention delivered to treatmen
 ### Claims
 - [No Main Treatment Effect Mcri Comprehension](../claims/no-main-treatment-effect-mcri-comprehension.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group lessons** (deliver): [Small-Group Instruction](../elements/small-group-instruction.md). Receive reading lessons in a group of two to five students for 25–30 min, 4 to 5 days a week across two semesters.
+2. **Word reading** (teach): [Direct instruction](../elements/direct-instruction.md). Build word reading through explicitly taught lessons.
+3. **Fluency** (practice): [Direct instruction](../elements/direct-instruction.md). Develop reading fluency through explicitly taught practice.
+4. **Comprehension with vocabulary** (teach and apply): [Direct instruction](../elements/direct-instruction.md). Work on reading comprehension with vocabulary instruction embedded within it.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

@@ -38,6 +38,13 @@ The intervention consisted of two activity types: geometry activities (sorting s
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Geometry activities** (practice): [In-Class Activities](../elements/in-class-activities.md). Work through geometry tasks of sorting shapes, examining attributes of shapes, and classifying polygons.
+2. **Definition worksheet** (elicit): [Conceptual Questioning](../elements/conceptual-questioning.md). Complete a worksheet of open-ended definition questions and 10 quadrilateral figures.
+3. **Student work analysis** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Analyze six selected elementary student worksheets in pairs and small groups using a protocol.
+4. **Pedagogical discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Discuss what the student knew, their misconceptions, and how to teach the concepts.
+
 ## Related Designs
 - 
 

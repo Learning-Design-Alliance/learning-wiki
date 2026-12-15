@@ -42,6 +42,13 @@ The FMPT program pairs functional movement training with a power/resistance trai
 - [Fmpt Improves Balance Strategies Condition6 Dcd](../claims/fmpt-improves-balance-strategies-condition6-dcd.md) [+M]
 - [Fmpt Increases Knee Extensor Peak Force 3 Months](../claims/fmpt-increases-knee-extensor-peak-force-3-months.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline strength testing** (measure starting capacity): [Assess performance](../elements/assess-performance.md). Test each child's 1 repetition maximum in the first session to set the training load.
+2. **Functional movement training** (build movement skill): [Practice](../elements/practice.md). Have children train functional movement as the first part of each paired session.
+3. **Power/resistance training** (automate fast force production): no wiki element named. Train the lower-limb postural muscles by contracting them as quickly as possible against a 70% 1RM load.
+4. **Progressive load adjustment** (reassess and progress): [Assess performance](../elements/assess-performance.md). Retest the 1 repetition maximum monthly and adjust cuff-weight loads as progression.
+
 ## Related Designs
 - 
 

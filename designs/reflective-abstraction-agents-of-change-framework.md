@@ -40,6 +40,13 @@ The article's framework combines Piaget's reflective abstraction constructs — 
 - [Agents Of Change Protocol Evidence](../claims/agents-of-change-protocol-evidence.md) [+M]
 - [Reflective Abstraction Curriculum Improves Limit Posttest](../claims/reflective-abstraction-curriculum-improves-limit-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curriculum activities** (provoke): no wiki element named. Work through curricular activities on limits that challenge students' current conceptions so the curricular agent can initiate reflective abstraction.
+2. **Peer group work** (challenge): [Peer Discussion](../elements/peer-discussion.md). Work in peer groups where a classmate challenges or questions the individual.
+3. **Instructor debriefing** (debrief): no wiki element named. Join instructor debriefing in which the instructor challenges or questions students about the activity.
+4. **Individual exercises** (practice): no wiki element named. Complete individual exercises so the individual agent can challenge or question the student on their own.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ This pattern uses recurring celebratory events to build school community and rei
 ## Patterns Used
 - [Positive Behavioral Interventions and Supports](../patterns/positive-behavioral-interventions-and-supports.md): quarterly awards for exemplary citizenship and the MVP Button recognition sit within the school's PBIS-based culture work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quarterly Awards** (Recognize achievement): [Belonging](../elements/belonging.md). Honor academic achievements and exemplary citizenship at a recurring quarterly awards event.
+2. **Bridging Ceremonies** (Mark transitions): no wiki element named. Mark grade-level transitions with community-wide participation.
+3. **MVP Button** (Recognize contributions): [Belonging](../elements/belonging.md). Recognize staff, students, and families as Most Valuable Players for their contributions to student success.
+
 ## Related Patterns
 - [TEAM Student](../products/team-student.md) — the whole-school framework these traditions belong to
 

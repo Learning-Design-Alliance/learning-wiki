@@ -39,6 +39,13 @@ The animation course used a repeating lesson-level design in which each session 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Named disposition focus** (framing): no wiki element named. Each session runs under a named metacognition focus matched to one of the 5Rs.
+2. **Goal setting** (goal-setting): no wiki element named. Families record their learning goals for the session on a goal sheet.
+3. **Animation production** (practice): no wiki element named. Families work through the animation process from story planning through filming and editing.
+4. **Reflection sheet** (reflection): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Families complete the session's reflection sheet recording their learning experiences.
+
 ## Related Designs
 - 
 

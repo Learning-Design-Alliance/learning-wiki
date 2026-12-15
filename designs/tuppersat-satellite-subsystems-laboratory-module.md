@@ -48,6 +48,16 @@ A 10-credit second-term module in UCD's 12-month MSc in Space Science & Technolo
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): teams are launched on an authentic satellite-development problem and carry it through sustained design work and milestone reviews (PDR, FRR, FAR) to a tangible product—a built, flown and recovered payload—evaluated by instructors acting as customer and launch authority
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mission launch** (frame): no wiki element named. Teams are launched on an authentic satellite-development mission with hard constraints, a starter kit and a small budget.
+2. **Design to PDR** (design): no wiki element named. Teams carry out sustained design work on their payload and take it to the Preliminary Design Review.
+3. **Build** (construct): [Act](../elements/act.md). Teams produce the payload hardware inside the required enclosure and mass limit.
+4. **Flight-readiness reviews** (gate): no wiki element named. Teams submit their system at structured checkpoints and must pass the reviews before they may fly.
+5. **Launch and operate** (fly): no wiki element named. Teams fly the payload by weather balloon and telemeter position and sensor data through the ground segment.
+6. **Recover** (close the mission): no wiki element named. Teams recover the flown payload, completing the development cycle with a tangible product.
+7. **Assessment** (evaluate): [Assess performance](../elements/assess-performance.md). Instructors acting as customer and launch authority judge deliverables, continuous assessment and the individual final report.
+
 ## Related Designs
 - 
 

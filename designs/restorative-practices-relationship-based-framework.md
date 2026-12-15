@@ -42,6 +42,12 @@ Restorative practices (RPs) are a school discipline approach centered on the bel
 - [Rp Crct No Main Effect Oss](../claims/rp-crct-no-main-effect-oss.md) [~M]
 - [Rp Reduced Oss Prior Suspension Students](../claims/rp-reduced-oss-prior-suspension-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Community-building circle** (Build community): no wiki element named. Students meet weekly in small-group circles to build the relationships and sense of community that prevent harm.
+2. **Restorative conference** (Intervene): no wiki element named. When conflict arises, those involved come together in a restorative conference to address the harm done to relationships.
+3. **Problem-solving circle** (Repair harm): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). A circle works through structured questions — "What happened?" and "What do you think you need to do to make things right?" — so students repair the damaged relationships.
+
 ## Related Designs
 - 
 

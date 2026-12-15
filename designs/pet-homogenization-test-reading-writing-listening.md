@@ -40,6 +40,11 @@ The Preliminary English Test (PET) served as the homogenization test selecting i
 
 - [The audio-visual and audio-only groups were homogeneous in general L2 proficiency before treatment](../claims/pet-homogeneity-av-a-groups.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pilot administration** (refine instrument): [Assess performance](../elements/assess-performance.md). Administer the PET to a pilot group and run item analysis to drop malfunctioning items before the main administration.
+2. **Main PET administration** (homogenize learners): [Assess performance](../elements/assess-performance.md). Administer the piloted reading, writing and listening sections to select and homogenize intermediate learners.
+
 ## Related Designs
 - 
 

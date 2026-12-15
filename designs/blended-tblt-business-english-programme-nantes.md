@@ -40,6 +40,15 @@ The programme combines one-hour plenary sessions and one-hour small-group sessio
 ### Claims
 - [Vrc Underexploited By Students](../claims/vrc-underexploited-by-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Blended sessions** (instruct): no wiki element named. Attend one-hour plenary and small-group sessions alongside computer-mediated work.
+2. **Scenario briefing** (frame): [Problem Scenario](../elements/problem-scenario.md). Take up the scenarios and instructions in the Moodle course space.
+3. **Collaborative tasks** (practice): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Complete business-oriented collaborative real-world tasks in groups of three or four.
+4. **Productions** (produce): [Submission](../elements/submission.md). Submit oral and written productions in the class space.
+5. **Corrective feedback** (refine): [Provide Feedback](../elements/provide-feedback.md). Receive teacher corrective feedback that helps them notice the gap.
+6. **VRC micro-tasks** (remediate): [Drill & Practice](../elements/drill-practice.md). Follow the feedback's advice and suggestions to post-task VRC micro-tasks.
+
 ## Related Designs
 
 - [Moodle course pattern combining resources, interactive activities, communication tools and automated evaluation for skills teaching](moodle-resource-activity-evaluation-course-pattern.md)

@@ -39,6 +39,13 @@ The article enumerates four key criteria drawn from its own previous successful 
 ### Claims
 - [Leukaemia Elearning Module Outperformed Existing Online Resources](../claims/leukaemia-elearning-module-outperformed-existing-online-resources.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic case** (situate): [Case-Based Learning](../elements/case-based-learning.md). The learner works through case-based content chosen for real-world relevance.
+2. **Interactive task** (interact): no wiki element named. The learner's input drives the task and the module responds to it.
+3. **Feedback** (remediate): [Immediate Feedback](../elements/immediate-feedback.md). Feedback remediates the misconceptions that surface during the task.
+4. **Integration** (connect): [Integration](../elements/integration.md). An overarching conceptual framework ties new content to prior learning and curriculum objectives.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The article defines levels in iMecaProf that "define a pedagogical progression":
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Level 0: Orientation** (Orient): [Simulation](../elements/simulation.md). Shows a virtual smartphone mirroring the learner's real one to establish the basic setup.
+2. **Level 1: Frames and unit vectors** (Introduce): [Simulation](../elements/simulation.md). Adds lab-frame and smartphone-frame unit vectors on top of the mirrored smartphone view.
+3. **Level 2: Projections** (Decompose): [Simulation](../elements/simulation.md). Splits the screen into four parts to show projections of the unit vectors.
+4. **Level 3: Dynamics** (Extend): [Simulation](../elements/simulation.md). Enters dynamics with acceleration and velocity vectors in both frames plus real-time energy plots.
+
 ## Related Designs
 - 
 

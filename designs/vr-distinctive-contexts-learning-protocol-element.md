@@ -41,6 +41,13 @@ The study built two custom, first-person desktop VR environments as learning con
 - [Congruent Mental Reinstatement Improved Transfer](../claims/congruent-mental-reinstatement-improved-transfer.md) [+M]
 - [Dual Context Vr Reduced Language Intrusions](../claims/dual-context-vr-reduced-language-intrusions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Navigate VR context** (situate): no wiki element named. Moves through a first-person desktop VR environment (Fairyland Garden or Moon Base) using mouse and keyboard.
+2. **Encounter objects and translations** (encode): no wiki element named. Encounters 40 concrete objects per language along predetermined paths and hears each translation three times.
+3. **Cued mental reinstatement** (reinstate): [Visual Imagery](../elements/visual-imagery.md). Imagines the specified room named by the cue before each recall trial.
+4. **Recall trial** (assess): [Retrieval](../elements/retrieval.md). Recalls the paired-associate foreign vocabulary for retention, transfer, and interference reduction.
+
 ## Related Designs
 - 
 

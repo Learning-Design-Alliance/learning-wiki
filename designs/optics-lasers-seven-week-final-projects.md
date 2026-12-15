@@ -47,6 +47,14 @@ In the Optics and Lasers courses at Bethel University, the final 7 weeks of each
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): dedicating the final seven weeks to open-ended group projects that students choose by ranking a curated portfolio, pursue autonomously in research labs with instructor mentoring instead of lab manuals, and culminate in oral presentations and journal-style reports
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rank projects** (choose): no wiki element named. Rank a portfolio of possible projects by student interest.
+2. **Group assignment** (team up): no wiki element named. Join an instructor-assigned group of 2 to 4 students matched by project preference.
+3. **Autonomous project work** (investigate): [Independent Study](../elements/independent-study.md). Pursue the open-ended project in departmental research labs with no lab manuals, coordinating their own time management and division of labor.
+4. **Oral presentation** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Deliver an oral presentation as the project culminates.
+5. **Journal-style report** (report): [Submission](../elements/submission.md). Write a journal-style report of the project.
+
 ## Related Designs
 - 
 

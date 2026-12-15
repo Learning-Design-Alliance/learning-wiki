@@ -38,6 +38,14 @@ A pattern for designing Facebook-based learning using the Isman model's five-ste
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Input** (identify): no wiki element named. Identifies needs, contents, goals-objectives, teaching methods, evaluation materials and instructional media.
+2. **Process** (test and redesign): no wiki element named. Uses an expert panel to test prototypes and redesign instruction.
+3. **Output** (implement): [Act](../elements/act.md). Implements the learning with teacher and students.
+4. **Feedback** (revise): [Feedback](../elements/feedback.md). Revises instruction based on comments from students and teacher.
+5. **Learning** (evaluate): [Summative Assessment](../elements/summative-assessment.md). Conducts pre/posttests to test effectiveness.
+
 ## Related Designs
 - 
 

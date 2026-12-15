@@ -39,6 +39,13 @@ Each experiment follows a recurring instructional pattern: formatted excel data 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formatted data tables** (scaffold): [Provide guidance](../elements/provide-guidance.md). Receive formatted excel data tables for each experiment that scaffold the analysis.
+2. **In-class excel demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Watch step-by-step calculations with excel worked through during the live class.
+3. **Full analysis chain** (analyze): [Data Analysis](../elements/data-analysis.md). Work the data from raw readings through uncertainty propagation to rounded final results with comparisons.
+4. **Detailed lab report** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Submit a detailed lab report per experiment including all excel functions below each table.
+
 ## Related Designs
 - 
 

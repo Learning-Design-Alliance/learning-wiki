@@ -40,6 +40,11 @@ The article supports using supplementary textbooks such as Gaj and Khate Sefid a
 - [Gaj Supplementary Textbook Improves Reading Comprehension](../claims/gaj-supplementary-textbook-improves-reading-comprehension.md) [+M]
 - [Khate Sefid Supplementary Textbook Improves Reading Comprehension](../claims/khate-sefid-supplementary-textbook-improves-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation to supplementary books** (Demonstrate use): [Demonstration](../elements/demonstration.md). The researcher shows learners how to correctly deploy the supplementary books before treatment begins.
+2. **Supplementary reading alongside the textbook** (Practice reading): [Assigned Readings](../elements/assigned-readings.md). Learners read selected texts from the supplementary books in addition to the normal national textbook.
+
 ## Related Designs
 - 
 

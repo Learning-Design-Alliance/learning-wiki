@@ -44,6 +44,12 @@ The unit pairs historical narrative (Minoans, Phoenicians, Pytheas) with simulat
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): students first ground in the historical/theoretical introduction (videos, story-based setup), then practise deriving circumpolar ranges and using a stellar compass on simulated reconstructions of the ancient night sky, and finally take the techniques to the real sky in the supplemental field activity to check they hold in reality
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Historical grounding** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Introductory videos and a story-based introduction set the historical context of ancient navigators before the techniques.
+2. **Simulated practice** (practise): [Simulation](../elements/simulation.md). Students reproduce Bronze Age techniques — deriving circumpolar ranges from latitude and building a stellar compass — on simulated reconstructions of the ancient night sky.
+3. **Real-sky field activity** (authenticate): [Application](../elements/application.md). Students take the techniques to the real sky in the supplemental field activity to check they hold in reality.
+
 ## Related Designs
 - 
 

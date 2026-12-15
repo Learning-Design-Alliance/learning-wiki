@@ -40,6 +40,12 @@ The authors designed seven constructed-response assessment tasks targeting the s
 - [Six Of Seven Tasks Elicited Expected Acer Evidence](../claims/six-of-seven-tasks-elicited-expected-acer-evidence.md) [+M]
 - [Symbolic Variables Task Failed To Elicited Evidence](../claims/symbolic-variables-task-failed-to-elicited-evidence.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Event or phenomenon** (situate): [Problem Scenario](../elements/problem-scenario.md). Gives the student a real-world event or phenomenon to analyze, such as reconstructing a car accident.
+2. **Calculations and representations** (produce): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Student produces an answer by performing calculations or generating mathematical representations, such as determining pre-accident speed from skid-mark data.
+3. **Interpretation in context** (conclude): no wiki element named. Student interprets the mathematical results in context and reaches a conclusion, such as judging fault against the 18 m/s speed limit.
+
 ## Related Designs
 - 
 

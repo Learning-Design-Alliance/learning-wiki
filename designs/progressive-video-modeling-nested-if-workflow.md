@@ -45,6 +45,13 @@ A lesson-level design pattern in which students analyze segmented regions of a r
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): linking the real free-fall video as a concrete world view with parabola-fit graphs and an overlaid computational model view, as students translate fitted mathematical values into nested-if model lines and compare the model against the real data and the three scientific graphs
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video analysis with parabola fits** (Analyze): [Data Analysis](../elements/data-analysis.md). Analyze segmented regions of a real video by fitting parabolas in Tracker's DataTool.
+2. **Build computational model lines** (Translate): no wiki element named. Convert the fitted mathematical values into nested if-statement computational model lines.
+3. **Compare model against real data** (Evaluate): no wiki element named. Compare the model view against the real data and the three scientific graphs.
+4. **Progress through physical scenarios** (Extend): no wiki element named. Repeat the workflow across increasingly complex phenomena, from free fall to free fall with upthrust and drag to bounce up.
+
 ## Related Designs
 - 
 

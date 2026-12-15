@@ -44,6 +44,17 @@ A semester-long course pattern in which student groups plan, conduct and record 
 - [Pbl Empathy Lower Group Improved](../claims/pbl-empathy-lower-group-improved.md) [+M]
 - [Pbl Empathy Student Reflections](../claims/pbl-empathy-student-reflections.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the semester as a team project that launches from the assigned interview task, sustains inquiry through planning and conducting the interview, and culminates in a tangible video artifact revised through weekly guidelines and formative feedback
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept lectures** (ground): [Conceptual Overviews](../elements/conceptual-overviews.md). Learn empathy concepts and communication skills in lectures running alongside the project.
+2. **Ongoing scaffolding** (support): [Formative Assessment](../elements/formative-assessment.md). Receive weekly guidelines, formative feedback and instructor consultations as scaffolding throughout the project.
+3. **Plan and arrange** (prepare): no wiki element named. Groups contact the interviewee, gain permission themselves, and plan the interview.
+4. **Conduct and record interview** (engage): [Interviews](../elements/interviews.md). Groups conduct and record an interview with a person whose background differs from their own.
+5. **Produce video artifact** (create): [Multimedia Projects](../elements/multimedia-projects.md). Produce a video artifact including the interviewee's introduction, vignettes, and the group's reflection on the empathy they shared.
+
 ## Related Designs
 - Project Based Learning
 

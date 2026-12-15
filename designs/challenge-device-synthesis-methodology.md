@@ -40,6 +40,13 @@ CDS is a pedagogical methodology for developing critical views on the social imp
 - [Cds 80 Percent Critical Appraisal](../claims/cds-80-percent-critical-appraisal.md) [+M]
 - Cds Qualitative Device Diversity [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Challenge adoption** (Frame the problem): no wiki element named. Students pick a challenge from a list designed to guarantee motivation and make the social link evident.
+2. **Device construction** (Devise a prototype): [Invention](../elements/invention.md). Students conceive an AI device prototype in response to their adopted challenge.
+3. **Synthesis development** (Integrate and write): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students produce a synthesis scientific paper analyzing the device's social transformations.
+4. **Evaluation** (Judge the work): [Summative Assessment](../elements/summative-assessment.md). The synthesis paper is assessed on depth of analysis and how genuinely it reflects the device's social transformations.
+
 ## Related Designs
 - 
 

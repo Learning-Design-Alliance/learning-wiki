@@ -41,6 +41,14 @@ The game sequences five activities so that users "focus on increasingly more com
 ### Claims
 - [Losing The Lake Item Level Gains Misconceptions](../claims/losing-the-lake-item-level-gains-misconceptions.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background-knowledge questions** (activate prior knowledge): [Retrieval](../elements/retrieval.md). Start learners answering questions on what they already know before tackling the game's systems.
+2. **Household conservation** (practice choices): [Decision-Making](../elements/decision-making.md). Have learners make conservation choices at the household scale and get feedback on the options they select.
+3. **Community conservation** (scale up choices): [Decision-Making](../elements/decision-making.md). Move learners to conservation decisions at the community scale without overwhelming them.
+4. **Extended tutorial** (connect to climate): [Provide guidance](../elements/provide-guidance.md). Walk learners through an extended tutorial linking the water problem to climate change.
+5. **Regional water-management simulation** (apply at scale): [Simulation](../elements/simulation.md). Have learners manage water in the most complex environment, the regional system.
+
 ## Related Designs
 - Losing The Lake Game Element
 

@@ -43,6 +43,13 @@ This pattern organizes a master's-level course as a combination of frontal lectu
 ### Claims
 - [Lo Attainment 85 90 Percent Hybrid Quantum Course](../claims/lo-attainment-85-90-percent-hybrid-quantum-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (instruct): no wiki element named. Deliver frontal lectures teaching quantum computing from an information systems and architecture perspective.
+2. **Hands-on exercises** (practice): [Practice](../elements/practice.md). Run practical exercises on real or simulated quantum hardware reached through a cloud frontend.
+3. **Assignments** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Evaluate learners through assignments on decomposing and implementing tasks on the hybrid continuum.
+4. **Group project** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Design hybrid applications in a group project as the course culmination.
+
 ## Related Designs
 - 
 

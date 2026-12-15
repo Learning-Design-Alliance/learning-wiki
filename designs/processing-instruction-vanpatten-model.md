@@ -42,6 +42,12 @@ Processing Instruction (PI), developed by VanPatten, is an explicit form-focused
 - [Pi Outperforms Ti Writing Posttest](../claims/pi-outperforms-ti-writing-posttest.md) [+M]
 - [Pi Significant Pre Post Writing Gain Iranian Efl](../claims/pi-significant-pre-post-writing-gain-iranian-efl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target-form information** (explain): [Explicit Teaching](../elements/explicit-teaching.md). Give learners explicit information about the target linguistic structure or form.
+2. **Processing-strategy briefing** (warn): no wiki element named. Inform learners about the processing strategy that may negatively affect pickup of the form.
+3. **Structured input** (practice): [Practice](../elements/practice.md). Push learners to process the form during structured input activities without producing it.
+
 ## Related Designs
 - 
 

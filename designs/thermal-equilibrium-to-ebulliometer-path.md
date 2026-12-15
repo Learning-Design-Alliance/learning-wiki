@@ -43,6 +43,14 @@ The path starts "by characterizing thermal equilibrium, gave some elements of ca
 - [Winery Context Increased Physics Involvement](../claims/winery-context-increased-physics-involvement.md) [+M]
 - [Ebulliometer Path Partial Conceptual Gains](../claims/ebulliometer-path-partial-conceptual-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Thermal equilibrium lab** (introduce): [Guided Practice](../elements/guided-practice.md). Characterize thermal equilibrium in a first 3-hour laboratory activity, working from a detailed worksheet.
+2. **Calorimetry lab** (practice): [Fading](../elements/fading.md). Take up the elements of calorimetry in a second lab and write a report without the worksheet.
+3. **Constant-heat lab** (experiment): [Experimentation](../elements/experimentation.md). Analyze temperature in a system where a constant amount of heat is supplied, again reporting without a worksheet.
+4. **Ebulliometer lesson** (apply): [Data Analysis](../elements/data-analysis.md). Utilize the Malligand ebulliometer in a final participated lesson, working through data analysis and guided questions.
+5. **Individual reports** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Produce an individual report on the laboratory path as the assessment.
+
 ## Related Designs
 - 
 

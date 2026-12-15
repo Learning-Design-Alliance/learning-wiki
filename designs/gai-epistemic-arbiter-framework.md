@@ -41,6 +41,15 @@ The article proposes that GAI in collaborative problem-solving functions not mer
 - [Gai Log Themes Knowledge Acquisition Dominant](../claims/gai-log-themes-knowledge-acquisition-dominant.md) [+M]
 - [GAI-supported fifth-grade groups show more social CPS behaviors (participation, conflict management) but fewer overt cognitive behaviors (task planning, solution reasoning) than control groups](../claims/gai-shifts-cps-toward-social-behaviors.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative problem-solving** (engages): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Fifth-grade groups work together on problems where disagreement can arise.
+2. **Arbitration with external evidence** (mediates): no wiki element named. GAI supplies facts and visualizations to the group as external evidence at the moment of dispute.
+3. **Solution-oriented reasoning** (resolves): no wiki element named. Students use the AI-supplied evidence to resolve disputes constructively and converge on shared reasoning.
+
+## Principles Applied
+- [Distributed Cognition](../principles/distributed-cognition.md)
+
 ## Related Designs
 
 - [Nano AI as the GAI collaboration tool in the Interstellar Navigation project-based science curriculum](nano-ai-cps-tool-element.md)

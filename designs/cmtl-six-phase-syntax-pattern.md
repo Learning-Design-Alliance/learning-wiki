@@ -41,6 +41,18 @@ A lesson-level instructional pattern with six ordered syntax steps: (1) presenta
 ### Claims
 - [Cmtl Model Higher Gain Than Control](../claims/cmtl-model-higher-gain-than-control.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running Grade VIII maths lessons as an inquiry cycle that opens with contextual problems, moves through individual and group investigation, and closes with presentation, discussion and reflection
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual problem presentation** (present): [Problem Presentation](../elements/problem-presentation.md). Present contextual problems through pictures, stories or videos.
+2. **Critical and analytical questioning** (question): [Structured Questioning](../elements/structured-questioning.md). Ask critical and analytical questions that build from lower-order toward higher-order thinking.
+3. **Individual and group investigation** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate the contextual problems individually on worksheets, then in groups.
+4. **Presentation and discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Present solutions publicly and discuss them together.
+5. **Reflection** (reflect): no wiki element named. Reflect on what the investigation and discussion revealed.
+6. **Higher-order thinking test** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit a test targeting higher-order thinking in mathematics.
+
 ## Related Designs
 
 - [Five-phase lesson structure for ILSC mathematics learning](ilsc-five-phase-lesson-structure.md)

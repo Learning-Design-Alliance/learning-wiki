@@ -44,6 +44,13 @@ The element is the kinematic analysis of the 1949 Huaso–Larraguibel jump audio
 - Huaso Jump Flight Time 4 Percent Agreement [+M]
 - Huaso Jump Impact Force Energy Power Estimates [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame selection** (prepare): no wiki element named. Select the jump segment of the 1949 recording — frames 63 to 131, 68 frames at a 0.02 s interval covering 1.36 s.
+2. **Scale calibration** (calibrate): no wiki element named. Establish the spatial scale of the recording using the known obstacle height as the reference length.
+3. **Point tracking** (extract): [Data Analysis](../elements/data-analysis.md). Track the horse muzzle, forelimb, hind limb, and the horse and rider centers of mass frame by frame in Tracker to turn the video into motion data.
+4. **Vertical-motion analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Discard horizontal displacement because of camera motion and analyze the vertical motion of the jump toward the kinematics, energy, and momentum goals.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ A seven-month pedagogical program implemented in a preschool in Larissa, Central
 - [Preschool Folktale Program Increased Critical Thinking Qualitative](../claims/preschool-folktale-program-increased-critical-thinking-qualitative.md) [+M]
 - [Folktale Program Technique Frequencies Discussion Brainstorming](../claims/folktale-program-technique-frequencies-discussion-brainstorming.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unfamiliar tale encounter** (provoke): no wiki element named. Meets a folk-tale deliberately chosen to be unfamiliar, so contact with the unknown provokes critical tendencies.
+2. **Thematic unit immersion** (immerse): no wiki element named. Stays within one tale's thematic unit for two to three weeks of work.
+3. **Discussion and brainstorming** (discuss): [Class Discussion](../elements/class-discussion.md). Talks through each tale using the program's most frequent techniques, discussion and brainstorming.
+4. **Creative activities** (express): no wiki element named. Works through multiple creative activities that foster a more critical stance and behavior.
+
 ## Related Designs
 - 
 

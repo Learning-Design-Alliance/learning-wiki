@@ -42,6 +42,13 @@ The article recommends replacing rolling spheres with LN2 droplets, which levita
 - Ln2 Trajectories Match Theory Vs Ball Bearings [+M]
 - Ln2 Droplets Robust To Initial Conditions [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Levitated droplet demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Show liquid nitrogen droplets levitating on the rotating saddle instead of rolling ball bearings.
+2. **Observe near-frictionless motion** (make visible): no wiki element named. Watch trajectories that closely approximate frictionless point-particle dynamics.
+3. **See the stability threshold** (reveal): no wiki element named. Observe the sharply defined threshold where orbits lose stability in the rotating saddle.
+4. **Confront friction misconceptions** (correct): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Eliminate misconceptions learners would otherwise form from frictional and rolling dynamics.
+
 ## Related Designs
 - 
 

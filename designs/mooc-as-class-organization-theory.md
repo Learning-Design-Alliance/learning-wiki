@@ -39,6 +39,13 @@ The article proposes that the essence of present-day MOOCs is the class, abstrac
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Registration** (Enroll): no wiki element named. Students register, which defines the class as a group.
+2. **Weekly sessions** (Pace): no wiki element named. The course runs between fixed start and end dates with weekly organization providing regularity.
+3. **Forum** (Discuss): [Peer Discussion](../elements/peer-discussion.md). Students meet on the forum as the class.
+4. **Homework correction** (Peer review): [Peer Review](../elements/peer-review.md). Students meet during mutual correction of homework.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,18 @@ The course's instructional design was explicitly "based on the theories of const
 ### Claims
 - [Web Cme Reduced Ad Referrals](../claims/web-cme-reduced-ad-referrals.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study lessons** (present content): no wiki element named. Studies the course's narrative text and audiovisual lessons.
+2. **Analyze patient cases** (apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Works through patient cases illustrating typical clinical scenarios.
+3. **Watch procedure videos** (model procedures): [Demonstration](../elements/demonstration.md). Watches videos demonstrating procedures.
+4. **Take module self-tests** (check understanding): [Self-Assessment](../elements/self-assessment.md). Completes module self-tests that give immediate automatic feedback.
+5. **Do homework with feedback** (personalize feedback): [Feedback](../elements/feedback.md). Submits homework assignments on which the instructor provides detailed personalized feedback.
+6. **Discuss in forum** (support discussion): [Class Discussion](../elements/class-discussion.md). Discusses with peers in the forum and reaches the instructor by email or MMS.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

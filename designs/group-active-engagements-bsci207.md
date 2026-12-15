@@ -41,6 +41,16 @@ Group Active Engagements are the active-learning structure adopted in BSCI 207 a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Permanent small groups discuss the target principle together.
+2. **Model building** (organize): [Generative Processing](../elements/generative-processing.md). Groups organize their knowledge into a conceptual, physical, or mathematical model of the principle.
+3. **In-class application** (apply): [Application](../elements/application.md). Students apply the model to biological phenomena during class.
+4. **Group homework problem-solving** (practice): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Groups follow up with out-of-class problem-solving sessions.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

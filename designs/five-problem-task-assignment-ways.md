@@ -44,6 +44,12 @@ Within the P&E method each problem task can be assigned in five ways, summarised
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): one of the five assignment ways runs the pattern's sequence: students first work from theory, predict results via an unfinished experiment/simulation, and the real experiment is then carried out to verify the theory in the actual lesson setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work from theory** (reason theoretically): no wiki element named. Students first work from theory on the assigned problem task.
+2. **Predict the result** (predict): [Prediction](../elements/prediction.md). Students predict the result via an unfinished experiment/video-experiment/simulation.
+3. **Verify by experiment** (verify): [Experimentation](../elements/experimentation.md). The real experiment is then carried out to verify the theory in the actual lesson setting.
+
 ## Related Designs
 - 
 

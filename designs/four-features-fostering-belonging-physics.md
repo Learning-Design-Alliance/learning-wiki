@@ -40,6 +40,13 @@ The article enumerates four features of a physics classroom that may have contri
 ### Claims
 - [Screencasting Integrity Self Expression](../claims/screencasting-integrity-self-expression.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the class rubric** (set criteria): [Criteria Development](../elements/criteria-development.md). With the teacher's guidance, students establish and agree upon the rubric that will govern assessment.
+2. **Screencast homework solutions** (create work): [Public Product](../elements/public-product.md). Students record their homework solutions as screencasts with room for creativity, self-expression, and innovation.
+3. **Share publicly** (publish work): [Public Display](../elements/public-display.md). Each student posts their homework screencasts publicly on the class website.
+4. **Assess one another** (evaluate peers): [Peer Assessment](../elements/peer-assessment.md). Students assess each other's work on the basis of the class-generated rubric.
+
 ## Related Designs
 - 
 

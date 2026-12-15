@@ -43,6 +43,13 @@ The study adopts "the 4 pillars of NLP" theory from Revell and Norman (1997) as 
 ### Claims
 - [Nlp Instruction Improves Esp Reading Comprehension](../claims/nlp-instruction-improves-esp-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clear task objective** (sets outcome): no wiki element named. States the reading task's main objective (outcome) clearly.
+2. **Cooperative reading** (builds rapport): [Peer Collaboration](../elements/peer-collaboration.md). Conducts the reading cooperatively to maximize similarities between learners.
+3. **Peer observation** (models): [Demonstration](../elements/demonstration.md). Has learners observe peers' reading techniques as possible approaches.
+4. **Flexible strategy switching** (adapts): no wiki element named. Briefs learners to move between reading strategies until the desired outcome is achieved.
+
 ## Related Designs
 - 
 

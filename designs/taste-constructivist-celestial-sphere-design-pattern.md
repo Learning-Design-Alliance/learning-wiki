@@ -46,6 +46,13 @@ The intervention is a learning sequence of an 80-minute school module, two plane
 ## Patterns Used
 - [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): cycling students between the embedded geocentric view of the sky (dome presentation, everyday Sun/star motion) and an external allocentric view built with the hands-on 3D celestial-sphere model, with explicit mapping between the two reference frames
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dome presentation** (Immerse): [Simulation](../elements/simulation.md). Shows students the embedded geocentric view of the sky in the planetarium dome.
+2. **School module** (Build): [Concrete Modeling](../elements/concrete-modeling.md). Walks students through a physical 3D celestial-sphere model step by step to build the external allocentric view.
+3. **Frame switching** (Relate): [Perspective-Taking](../elements/perspective-taking.md). Has students move between the geocentric and allocentric reference systems and map them onto each other.
+4. **Planetarium workshops** (Consolidate): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students discuss and make their mental models explicit with minimal teacher instruction.
+
 ## Related Designs
 - 
 

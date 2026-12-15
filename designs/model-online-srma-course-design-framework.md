@@ -49,6 +49,13 @@ The article proposes a model online SR/MA course that integrates self-paced and 
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structures the whole course as an ask–acquire–appraise–apply cycle in which learners formulate an answerable review question, run structured literature searches, critically appraise and quality-assess sources under PRISMA, and apply the findings in a real learner-performed systematic review/meta-analysis project
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask** (frames question): [Question Formulation](../elements/question-formulation.md). Learners formulate an answerable review question to guide their inquiry.
+2. **Acquire** (gathers evidence): no wiki element named. Learners run structured literature searches to gather sources for their review.
+3. **Appraise** (appraises sources): no wiki element named. Learners critically appraise and quality-assess the sources they retrieved, following PRISMA.
+4. **Apply** (applies findings): no wiki element named. Learners apply the findings by carrying out a real systematic review/meta-analysis project in virtual research teams.
+
 ## Related Designs
 - 
 

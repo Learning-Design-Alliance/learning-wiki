@@ -42,6 +42,13 @@ The article frames Mobile Instant Messaging as "a genuine form of mobile learnin
 - [Moderated Whatsapp Groups Higher Knowledge Nurses](../claims/moderated-whatsapp-groups-higher-knowledge-nurses.md) [+M]
 - [Moderated Whatsapp Reduced Professional Isolation](../claims/moderated-whatsapp-reduced-professional-isolation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the moderated group** (connect): [Communication Channels](../elements/communication-channels.md). Newly graduated nurses join a moderated WhatsApp group that serves as their mobile learning community during the school-to-work transition.
+2. **Moderated knowledge sharing** (share knowledge): [Moderation](../elements/moderation.md). Moderators share professional knowledge in the messaging group to address the knowledge gaps of the transition.
+3. **Professional discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Learners take part in moderator-stimulated professional discussions with peers in the group.
+4. **Transfer to work practice** (apply): [Application](../elements/application.md). Learners carry the shared professional knowledge into daily nursing practice, building professional identity and connectedness.
+
 ## Related Designs
 - 
 

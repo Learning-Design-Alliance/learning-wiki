@@ -41,6 +41,15 @@ The Do-Live-Well framework is "an evidence-based Canadian health promotion appro
 ### Claims
 - [Web Based In Person Dlw Knowledge Equivalent](../claims/web-based-in-person-dlw-knowledge-equivalent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workbook study** (study): no wiki element named. Work through the scripted Do-Live-Well content in a printed or downloaded workbook.
+2. **Case scenarios** (engage): [Problem Scenario](../elements/problem-scenario.md). Choose and work through case scenarios as the problem-based learning trigger.
+3. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the cases in groups under educator monitoring.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

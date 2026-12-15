@@ -44,6 +44,18 @@ A structured seven-week soft skills development program for gifted 15–16-year-
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-program observation** (baseline measure): [Assess performance](../elements/assess-performance.md). External experts observe the gifted students before the program to record their starting soft-skill level.
+2. **Emotional Awareness module** (builds awareness): no wiki element named. Students work through the first thematic module on emotional awareness in 45-minute after-school sessions.
+3. **Self-Regulation and Emotional Control module** (builds control): no wiki element named. Students move into the second thematic module, practicing self-regulation and emotional control through game-based and training exercises.
+4. **Empathy and Interaction module** (builds empathy): no wiki element named. Students complete the final thematic module on empathy and interaction, continuing the thrice-weekly session routine.
+5. **Post-program observation** (measures change): [Assess performance](../elements/assess-performance.md). The external experts observe the students again after the seven weeks to gauge development.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Supporting Gifted and Talented Students](../principles/supporting-gifted-and-talented-students.md)
+
 ## Related Designs
 - 
 

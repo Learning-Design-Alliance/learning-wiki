@@ -42,6 +42,16 @@ A developmental adaptation of the Dorfman et al. task in which participants choo
 ### Claims
 - [Attribution Alignment Hidden Agent Structure](../claims/attribution-alignment-hidden-agent-structure.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task instructions** (prepare): no wiki element named. Participants must understand the task instructions before the task begins.
+2. **Practice trials** (practice): [Guided Practice](../elements/guided-practice.md). Attempt practice trials with experimenter support before independent play.
+3. **Territory block** (situate): no wiki element named. Enter the territory hosting each 50-trial block and its hidden agent.
+4. **Mine choice** (choose): [Decision-Making](../elements/decision-making.md). Choose between two mines with fixed reward probabilities on each trial.
+5. **Outcome with hidden agent** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive gold or rocks while an invisible hidden agent intervenes on some trials.
+6. **Attribution judgment** (attribute): no wiki element named. Report whether the hidden agent caused the outcome just experienced.
+7. **Learning measured** (assess): [Assess performance](../elements/assess-performance.md). Learning and attribution are measured across the task for model comparison.
+
 ## Related Designs
 - 
 

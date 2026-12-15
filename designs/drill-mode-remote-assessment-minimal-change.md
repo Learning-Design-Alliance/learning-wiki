@@ -40,6 +40,12 @@ When COVID-19 forced remote assessment, the authors chose the drill-mode already
 ### Claims
 - [Tutor Web Drill Mode Final Exam Outcomes](../claims/tutor-web-drill-mode-final-exam-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Homework drill practice** (practice): [Drill & Practice](../elements/drill-practice.md). Keep working through drill items in the familiar homework system that students already know.
+2. **Transition discussion** (consult): no wiki element named. Discuss with students how the remote assessment will proceed.
+3. **Drill-mode final exam** (assess): no wiki element named. Take the final exam remotely in drill mode, requesting new drill items until their stopping criterion is satisfied.
+
 ## Related Designs
 - 
 

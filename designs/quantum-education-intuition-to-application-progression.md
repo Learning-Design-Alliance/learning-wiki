@@ -43,6 +43,14 @@ The review organizes instructional methodologies into a developmental progressio
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing the quantum learning pathway so learners first ground in conceptual explanations, then explore simplified models/simulations interactively, and finally validate their understanding through hands-on programming and real interaction with quantum hardware
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build intuition** (Grounding): [Conceptual Overviews](../elements/conceptual-overviews.md). Build intuition of quantum concepts through conceptual explanations and visual representations before formal detail.
+2. **Explore simplified models** (Exploration): [Simulation](../elements/simulation.md). Engage in interactive exploration by manipulating simplified models of quantum systems.
+3. **Construct circuits visually** (Application): [Practice](../elements/practice.md). Construct quantum circuits in visual or block-based environments.
+4. **Meet formal mathematics** (Formalization): no wiki element named. Encounter formal mathematical frameworks only after sufficient conceptual grounding.
+5. **Program real hardware** (Validation): [Experimentation](../elements/experimentation.md). Validate understanding through hands-on programming and experimental interaction with quantum hardware.
+
 ## Related Designs
 - 
 

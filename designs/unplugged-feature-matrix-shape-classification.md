@@ -40,6 +40,11 @@ This pattern has learners create explainable feature matrices to classify geomet
 ### Claims
 - [Thematic Outcomes Unplugged Ai Literacy Pd](../claims/thematic-outcomes-unplugged-ai-literacy-pd.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build feature matrix** (construct): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners create explainable feature matrices that capture the features of geometric shapes.
+2. **Classify shapes** (apply): [Data Analysis](../elements/data-analysis.md). Learners use their matrices to classify geometric shapes, making the machine-learning algorithm visible.
+
 ## Related Designs
 - 
 

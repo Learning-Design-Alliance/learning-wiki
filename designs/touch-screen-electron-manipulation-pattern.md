@@ -39,6 +39,18 @@ The pattern transfers control of learning to students through touch-screen inter
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Touch-screen multimedia** (interact): [Multimedia Learning](../elements/multimedia-learning.md). Engage with imagery, sound, and animation coordinated with student interactivity.
+2. **Electron and bond manipulation** (manipulate): [Simulation](../elements/simulation.md). Slide fingers on the screen to move electrons or atoms and form and break bonds.
+3. **Predict mechanisms** (predict): [Prediction](../elements/prediction.md). Visualize and predict the mechanistic steps of organic reaction mechanisms.
+4. **Check answers** (feedback): no wiki element named. Check their answers against the interaction's outcome.
+5. **Apply principles in practice** (apply): [Application](../elements/application.md). Work practice activities applying the principles of nucleophile, electrophile, and free radicals.
+6. **Climb Bloom's levels** (progress): no wiki element named. Move through activities from Remember up to Create.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - Ocra Mobile Prototype Element
 

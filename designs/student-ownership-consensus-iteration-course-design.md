@@ -42,6 +42,19 @@ In the Compass fall course, students have ownership over a final research projec
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): the fall course's final research project, where students choose a question personally interesting to them, refine it with graduate-student advising, and culminate in a community presentation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose project question** (choose): [Question Formulation](../elements/question-formulation.md). Students pick a final research project question personally interesting to them.
+2. **Refine with advisors** (guide): no wiki element named. Students refine the question with graduate-student advising.
+3. **Conduct research** (investigate): [Research](../elements/research.md). Students carry out their owned final research project.
+4. **Community presentation** (present): no wiki element named. The project culminates in a community presentation.
+5. **Build procedure by consensus** (decide): [Consensus Discussion](../elements/consensus-discussion.md). Students build a measurement procedure by consensus.
+6. **Revise the experiment** (iterate): no wiki element named. Students change apparatus, procedure, or data analysis after the first round.
+7. **Evaluate changes** (evaluate): [Data Analysis](../elements/data-analysis.md). Students evaluate whether the changes improve results.
+
 ## Related Designs
 - 
 

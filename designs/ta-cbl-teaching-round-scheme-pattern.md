@@ -44,6 +44,15 @@ A multi-step ward-round design in which new nurses receive three 45-minute theor
 - [Ta Cbl Rounds Higher Case Analysis Scores](../claims/ta-cbl-rounds-higher-case-analysis-scores.md) [+M]
 - [Ta Cbl Rounds Higher Critical Thinking Total](../claims/ta-cbl-rounds-higher-critical-thinking-total.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance case briefing** (prepare): [Case-Based Learning](../elements/case-based-learning.md). Receives the typical case's patient information, teaching objectives, and teaching purposes three days before the round.
+2. **Theory sessions** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attends three 45-minute theory sessions on the TA and CBL methods.
+3. **Three-step thinking path training** (coach): [Demonstration](../elements/demonstration.md). Trains the three-step path of identifying the issue and data needs, integrating case data with resources, and assessing information adequacy with instructor demonstration and face-to-face guidance.
+4. **Group role rotation** (collaborate): no wiki element named. Rotates through the roles of case reporter, language prompter, and data recorder in a group of three.
+5. **Prompted think-aloud reporting** (verbalize): [Think-Aloud](../elements/think-aloud.md). Reports the case aloud while the language prompter prompts whenever the reporter pauses for more than 30 s.
+6. **Rotating-department rounds** (practice): [Practice](../elements/practice.md). Repeats the teaching round across six rotation departments in weeks 1, 3, 5, 7, 9, and 11.
+
 ## Related Designs
 - 
 

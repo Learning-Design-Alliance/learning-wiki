@@ -42,6 +42,14 @@ A school-based PE curriculum reform in one Shanghai high school that, without ch
 - [Strengthened Pe Raises Language Scores Two Semesters](../claims/strengthened-pe-raises-language-scores-two-semesters.md) [+M]
 - [Strengthened Pe Lowers Math Scores Girls](../claims/strengthened-pe-lowers-math-scores-girls.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a sport** (select): no wiki element named. Each student picks one specialized sport of personal interest to train in across high school.
+2. **Specialized coaching** (coach): [Provide guidance](../elements/provide-guidance.md). Expert PE teachers coach the chosen sport in the 90-minute session.
+3. **Basic skills training** (drill): [Drill & Practice](../elements/drill-practice.md). Students repeatedly train the basic skills of their chosen sport.
+4. **Fitness work** (condition): no wiki element named. Students do fitness work within the specialized sports session.
+5. **Competitive games** (apply): [Practice](../elements/practice.md). Students apply their trained skills in competitive games.
+
 ## Related Designs
 - 
 

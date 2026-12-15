@@ -47,6 +47,16 @@ A one-hour-per-case simulation program for PGY-I residents, taught by volunteer 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each scenario session is structured as a fixed arc in which the case presentation and team discussion orient residents to the scenario and their roles, they enact the case in real time on the simulator with role rotation, and the session closes with a debriefing phase that is deliberately weighted longest (8 minutes) to consolidate learning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case presentation** (orient): [Problem Scenario](../elements/problem-scenario.md). Presents the clinical scenario to the team as the first step of each scenario arc.
+2. **Team discussion** (prepare): [Peer Discussion](../elements/peer-discussion.md). Has the resident team discuss the scenario and their roles before enacting it.
+3. **Simulation training** (enact): [Simulation](../elements/simulation.md). Enacts the case in real time on the simulator, repeating the arc three times with role rotation.
+4. **Debriefing** (consolidate): [Debrief](../elements/debrief.md). Closes each scenario session with the deliberately longest phase to consolidate learning.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

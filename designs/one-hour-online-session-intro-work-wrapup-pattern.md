@@ -42,6 +42,12 @@ The article's educational intervention consisted of five sessions over five hour
 ### Claims
 - [Online Course Significant Knowledge Increase Nursing](../claims/online-course-significant-knowledge-increase-nursing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orient): no wiki element named. Opens each one-hour session with warm-up activities and goal identification.
+2. **Working time** (instruct): [Lectures](../elements/lectures.md). Delivers the session's content through lectures with pictures, press releases, and videos.
+3. **Wrap-up** (consolidate): [Class Discussion](../elements/class-discussion.md). Closes each session with noting memorable points, Q&A on the LMS bulletin board, and discussion.
+
 ## Related Designs
 - 
 

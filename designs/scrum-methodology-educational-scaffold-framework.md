@@ -42,6 +42,17 @@ Scrum methodology is "a project management framework" from business and industry
 ### Claims
 - Scrum Methodology Improves Context Based Chemistry Achievement [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Backlog planning** (plan): no wiki element named. Teams structure the chemistry project using a product backlog and a scrum board with burndown chart.
+2. **Daily stand-up** (monitor): no wiki element named. Teams hold a short stand-up meeting at the start of every lesson around their scrum board.
+3. **Sprint work** (produce): no wiki element named. Teams carry out the sprint, producing intermediate products within the context-based chemistry module.
+4. **Sprint review** (inspect): [Review](../elements/review.md). Teams hold a sprint review ceremony to inspect the intermediate products they produced.
+5. **Retrospective** (adapt): no wiki element named. Teams reflect in a retrospective and adapt their way of working for the next sprint.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Digital Technologies project framework: semester-spanning agile Scrum projects as an integral third of a robotics-relevant CS curriculum](digital-technologies-agile-project-framework.md)

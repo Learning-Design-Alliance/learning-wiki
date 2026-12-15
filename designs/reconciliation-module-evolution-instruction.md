@@ -39,6 +39,15 @@ The reconciliation module is a short curricular unit whose "common focus of each
 ### Claims
 - [Reconciliation Module Evolution Acceptance Gains](../claims/reconciliation-module-evolution-acceptance-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cultural barriers** (consider barriers): no wiki element named. The module takes account of the cultural barriers religious students bring to evolutionary theory.
+2. **Respectful environment** (set climate): no wiki element named. The module establishes a respectful environment in the classroom before the reconciliation work begins.
+3. **Pre-class assignment** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students complete a pre-class assignment before class, with the module's readings drawn from their own religious sects.
+4. **Reconciliation** (integrate perspectives): [Knowledge Synthesis](../elements/knowledge-synthesis.md). The module offers compatible possibilities between religious beliefs and evolutionary theory.
+5. **Post-class follow-up** (extend learning): no wiki element named. Students complete a post-class assignment or follow-up after the class sessions.
+6. **Resources** (provide materials): no wiki element named. The module supplies resources supporting the sequence.
+
 ## Related Designs
 - 
 

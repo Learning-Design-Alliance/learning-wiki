@@ -39,6 +39,16 @@ The implementation was organised as a repeating weekly structure in which "each 
 ### Claims
 - Ai Simulation Virtual Student Mentor Chatbots [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch misconception video** (present case): [Case Study](../elements/case-study.md). Watch videos depicting a student's equal-sign misconception.
+2. **Chatbot interaction** (simulated practice): [Simulation](../elements/simulation.md). Interact with the student chatbot at their own pace.
+3. **Guided reflection** (reflect): [Review](../elements/review.md). Reflect on the conversation using three guiding questions and document comments linked to chat responses.
+4. **Mentor feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receive mentor chatbot feedback.
+
+## Principles Applied
+- [Guided Practice](../principles/guided-practice.md)
+
 ## Related Designs
 
 - [Four Phase Weekly Ai Simulation Cycle](four-phase-weekly-ai-simulation-cycle.md)

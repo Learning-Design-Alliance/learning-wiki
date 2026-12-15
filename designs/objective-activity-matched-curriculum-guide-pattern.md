@@ -45,6 +45,14 @@ The guide states six lettered performance objectives (A through F) and then orga
 
 - [Six-part section structure for FEA-based experiential learning modules](fea-module-six-part-section-structure.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stated objectives** (orient): [State objectives](../elements/state-objectives.md). Receives six lettered performance objectives that every activity must trace back to.
+2. **Background input** (prepare): no wiki element named. Works from the definitions or theories specified as input for each objective.
+3. **Investigate characteristics** (apply): no wiki element named. Investigates characteristics of the given definitions in literature, art, and music.
+4. **Infer influences** (synthesize): no wiki element named. Draws inferences about the movements' influences on contemporary American culture.
+5. **Predict developments** (transfer): no wiki element named. Predicts future developments in literature, art, and music.
+
 ## Examples
 
 - [Quinmester humanities course 'Ideas of Western Man: Expressionism and Realism' integrating literature, philosophy, art, and music](../elements/ideas-western-man-expressionism-realism-course.md)

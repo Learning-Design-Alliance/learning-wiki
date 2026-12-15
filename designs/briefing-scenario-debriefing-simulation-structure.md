@@ -45,6 +45,12 @@ The article structures simulation-based education in three sequential phases: a 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the whole session as a briefing that orients learners to objectives, roles and a psychologically safe setup, a ~15-minute enacted postpartum hemorrhage scenario with a mannequin and standardized patient, and a 35–40-minute structured reflective debrief guided by Gibbs' cycle
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (orients learners): no wiki element named. Presents the scenario, learning objectives, roles, and a psychologically safe orientation before the simulation.
+2. **Scenario** (enacts practice): [Simulation](../elements/simulation.md). Learners work a ~15-minute postpartum hemorrhage scenario with a Mama Natalia mannequin and a standardized patient.
+3. **Reflective debriefing** (guides reflection): [Debrief](../elements/debrief.md). A facilitator leads a 35–40-minute debrief through Gibbs' cycle's six stages, fostering reflective thinking and giving performance feedback.
+
 ## Related Designs
 - 
 

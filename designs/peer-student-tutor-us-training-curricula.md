@@ -39,6 +39,13 @@ Structured training programmes preparing medical-student tutors to teach basic U
 ### Claims
 - [Peer Teaching Valued For Us Skills](../claims/peer-teaching-valued-for-us-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dissecting-class tutor** (teaching practice): [Peer Teaching](../elements/peer-teaching.md). Works as a dissecting-class tutor in gross anatomy.
+2. **US-unit elective** (clinical immersion): no wiki element named. Takes a 4-week elective in the US unit.
+3. **Role-play courses** (guided rehearsal): [Role-Playing](../elements/role-playing.md). Takes role-play courses with experienced US peer-student-tutors.
+4. **Didactic seminars** (formal instruction): [Direct instruction](../elements/direct-instruction.md). Attends didactic seminars.
+
 ## Related Designs
 - 
 

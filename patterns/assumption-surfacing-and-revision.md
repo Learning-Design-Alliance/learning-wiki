@@ -113,7 +113,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Develop Understanding](../patterns/develop-understanding.md): a broader pattern for building understanding. This one is narrower, built around an assumption that is externalised, challenged, revised and acted on.
 
 ## Examples
-- Designs that use this pattern are listed here as they are linked.
+- [Four activity categories scaffold CRA learning from reflection to redesign](../designs/cra-four-activity-categories.md)
 
 ## Key Sources
 - Dishon, G., Barzilai, S., & Yanai, J. V. (2024). Grasping Psychological Evidence: Integrating Evidentiary Practices in Psychology Instruction. *Cognition and Instruction, 42*(1), 56-91. [https://doi.org/10.1080/07370008.2023.2248641](https://doi.org/10.1080/07370008.2023.2248641)

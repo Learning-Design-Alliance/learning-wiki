@@ -43,6 +43,18 @@ A puzzle board game designed around four elements of game-based pedagogy, played
 - [Gbl Higher Reasoning Patient Safety](../claims/gbl-higher-reasoning-patient-safety.md) [+M]
 - [Gbl Performance Short Term Only](../claims/gbl-performance-short-term-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class briefing** (prepare): no wiki element named. Receives patient safety scripts and info-graphics sent one week before each session.
+2. **Small-group puzzle play** (collaborative problem-solving): [Team-Based Inquiry](../elements/team-based-inquiry.md). Solves the patient-safety puzzles in small groups, taking rotating structured roles such as scenario reader and checklist verifier.
+3. **Card-sorting and matrix steps** (core gameplay): [Learning Mechanic](../elements/learning-mechanic.md). Classifies shuffled cards (e.g., into ISBAR handover structure) and completes a matrix game for each puzzle step.
+4. **Peer evaluation** (peer assessment): [Peer Review](../elements/peer-review.md). Groups evaluate one another's puzzle work between teams.
+5. **Facilitator feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives constructive feedback from the facilitator team monitoring group dynamics.
+6. **Monthly repetition** (spaced reinforcement): no wiki element named. Returns for further game sessions monthly across the four-month implementation.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

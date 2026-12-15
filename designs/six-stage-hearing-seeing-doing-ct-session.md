@@ -43,6 +43,19 @@ A lesson-level sequence that alternates motivational phases with measurement poi
 - [Forecasted Involvement Significant Group Difference](../claims/forecasted-involvement-significant-group-difference.md) [+M]
 - Perceived Challenge No Significant Group Difference [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hearing introduction** (introducing): no wiki element named. Opens the session with a verbal introduction to the sorting-algorithm topic.
+2. **Dance performance** (engaging): [Gain attention](../elements/gain-attention.md). Arouses curiosity through a dance performance of the algorithm.
+3. **Animation viewing** (abstracting): [Demonstration](../elements/demonstration.md). Supports abstracting how the algorithm works by observing an animation.
+4. **Reconstruction** (practicing): [Guided Practice](../elements/guided-practice.md). Has learners actively participate in the animations by reconstructing the algorithm, with help available.
+5. **White-box orchestration** (practicing): [Practice](../elements/practice.md). Deepens active involvement as learners orchestrate the algorithm with its workings visible.
+6. **Black-box orchestration** (practicing): [Practice](../elements/practice.md). Raises the challenge as learners orchestrate the algorithm treated as a black box.
+7. **Parallel simulation** (closing): [Simulation](../elements/simulation.md). Closes the session with a parallel simulation arousing aesthetic emotions.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [Four-phase learning progression for onboarding novice science readers into text-based explanatory modeling](readi-four-phase-science-learning-progression.md)

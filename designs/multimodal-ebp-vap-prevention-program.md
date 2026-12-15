@@ -41,6 +41,21 @@ A four-session, one-month weekly education program combining a 3-hour lecture an
 - [Ebp Training Mentoring Improves Icu Nurse Competency](../claims/ebp-training-mentoring-improves-icu-nurse-competency.md) [+M]
 - [88 Percent Nurses High Skill After Ebp Training](../claims/88-percent-nurses-high-skill-after-ebp-training.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing bundle-component lectures, a standardized skill video, simulator practice with feedback, and mentor-monitored bedside implementation to build ICU nurses' VAP-prevention skills
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bundle lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a 3-hour lecture on the CDC-based VAP prevention bundle components.
+2. **Skill video** (model): [Demonstration](../elements/demonstration.md). Watch the research team's skill-based video to standardize technique.
+3. **VR training** (simulate): [Simulation](../elements/simulation.md). Train on bundle skills in virtual reality.
+4. **Simulator skill practice** (rehearse): [Practice](../elements/practice.md). Practice bundle skills on simulators.
+5. **Case studies** (apply): [Case Study](../elements/case-study.md). Analyze case studies applying the bundle to clinical situations.
+6. **Bedside implementation** (transfer): [Guided Practice](../elements/guided-practice.md). Implement the VAP prevention bundle at the bedside while mentors monitor.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

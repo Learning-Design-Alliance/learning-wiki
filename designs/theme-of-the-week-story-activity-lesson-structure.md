@@ -41,6 +41,17 @@ The curriculum uses a recurring weekly instructional pattern: a 'theme of the we
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Story introduction** (introduce): [Assigned Readings](../elements/assigned-readings.md). The teacher introduces the week's character concept by reading stories that portray the value in action.
+2. **Targeted activities** (engage): [In-Class Activities](../elements/in-class-activities.md). Students work through targeted activities tied to the week's theme.
+3. **Class project** (apply): no wiki element named. The class carries out a project centered on the lesson's main idea.
+4. **Daily oral language** (develop): no wiki element named. Supplemental materials build students' oral language through daily practice.
+5. **Weekly writing** (consolidate): [Practice](../elements/practice.md). Students complete weekly writing assignments that deepen understanding of the week's core concept.
+
+## Principles Applied
+- [Character Education](../principles/character-education.md)
+
 ## Related Designs
 
 - [Tutor-introduces-then-cooperative-groups lesson structure with a sports theme](fraction-face-off-cooperative-lesson-structure.md)

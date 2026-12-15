@@ -38,6 +38,12 @@ Task-based language teaching treats in-class tasks as the center of second langu
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-task** (prepare): [Advance Organizers](../elements/advance-organizers.md). Learners prepare through a similar task, observing a model, non-task preparation activities, or strategic planning before the main task.
+2. **During task** (perform): [Learning Tasks](../elements/learning-tasks.md). Learners complete in-class tasks and out-of-class written assignments with meaning primary and task completion prioritized.
+3. **Post-task** (share): no wiki element named. Learners share their completed work in class, with the task outcome serving as the basis of assessment.
+
 ## Related Designs
 - 
 

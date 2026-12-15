@@ -42,6 +42,13 @@ The pattern organizes a semester of labs so that students first develop a measur
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Context-rich problem** (situate): [Problem Scenario](../elements/problem-scenario.md). Receive a context-rich problem framed as authentic scientist or engineer work, with specifications and sensor data sheets.
+2. **Develop the system** (construct): [Solution Development](../elements/solution-development.md). In small groups, develop microcontroller-driven sensor systems to perform a given measurement.
+3. **Whiteboard session** (share): no wiki element named. Present and discuss group work in whiteboarding sessions at various stages.
+4. **Deploy the system** (apply): [Application](../elements/application.md). Deploy the finished system to address a set of similar problems.
+
 ## Related Designs
 - 
 

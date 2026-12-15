@@ -39,6 +39,13 @@ An assessment system implemented at Erasmus MC in 2012 in which six clinically r
 ### Claims
 - [Broad Sampling Reduces Ethnic Grade Differences](../claims/broad-sampling-reduces-ethnic-grade-differences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Repeated clinical competency evaluation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners are formally evaluated on the six CanMeds competencies in five different assessments by at least two assessors on multiple occasions.
+2. **Computer-based knowledge assessment** (test): [Assessment](../elements/assessment.md). Learners complete a computer-based knowledge assessment as one of the graded assessments.
+3. **Algorithmic grade integration** (aggregate): no wiki element named. Partial grades from the assessments are integrated by an algorithm into a final clerkship grade.
+4. **Supervisor deviation** (adjust): no wiki element named. Supervisors may deviate from the algorithm-derived grade by a maximum of one full grade point on the 1–10 scale.
+
 ## Related Designs
 - 
 

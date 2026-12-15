@@ -39,6 +39,21 @@ This pattern describes the article's own implementation sequence for a combined 
 ### Claims
 - [Flipped Pbl Combination Higher Post Quiz Hyperthyroidism](../claims/flipped-pbl-combination-higher-post-quiz-hyperthyroidism.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (Initial exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). View instructor-prepared lecture videos and supplementary materials on their own time before class.
+2. **Pre-quiz** (Baseline check): [Practice Testing](../elements/practice-testing.md). Complete a 32-item pre-quiz at the start of class.
+3. **Topic introduction** (Framing): [Conceptual Overviews](../elements/conceptual-overviews.md). Hear a brief introduction to the topic before starting the case.
+4. **Case work-through** (Application): [Case-Based Learning](../elements/case-based-learning.md). Work through a patient case, answering questions such as what the pathogenesis of hyperthyroidism is.
+5. **Small-group discussion** (Guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Discuss the case in small groups under the supervision and guidance of the instructor and assistants.
+6. **Group presentations** (Peer explanation): no wiki element named. Present their group's case analysis to the class.
+7. **Instructor summary** (Consolidation): no wiki element named. Hear the instructor summarize and review the difficult questions.
+8. **Post-quiz and survey** (Closing assessment): [Practice Testing](../elements/practice-testing.md). Take a post-quiz identical to the pre-quiz and complete an 11-item perception survey.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [SimTO flipped-classroom simulation internship for clinical methodology](simto-flipped-simulation-internship.md)

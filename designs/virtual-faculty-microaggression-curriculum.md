@@ -42,6 +42,16 @@ A longitudinal, voluntary, virtual faculty development curriculum built with Ker
 ### Claims
 - Faculty Microaggression Workshops Confidence Gains [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each workshop's experiential arc: community agreements orient learners to ground rules (prebrief), small-group exercises enact realistic microaggression scenarios, and large-group debriefing consolidates the experience into principles
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workshop 1: Recognizing and naming** (Build foundation): no wiki element named. Attend the first workshop on recognizing and naming microaggressions.
+2. **Workshop 2: Apologizing** (Practice repair): no wiki element named. Learn to structure apologies as the source of a microaggression.
+3. **Workshop 3: Setting expectations** (Compose norms): no wiki element named. Compose expectations surrounding microaggressions for their programs.
+4. **Workshop 4: Debriefing** (Facilitate response): [Debrief](../elements/debrief.md). Learn to facilitate debriefs after witnessing or experiencing a microaggression.
+
 ## Related Designs
 - 
 

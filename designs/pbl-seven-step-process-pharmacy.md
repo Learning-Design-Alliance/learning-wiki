@@ -46,6 +46,19 @@ The article describes PBL as "a student-centered learning strategy that uses a p
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running its problem-first, small-group sequence in the Authentication of Chinese Medicines course — starting from a problem, activating prior knowledge, self-directed research, and reflection to build problem-solving and self-directed learning in third-year pharmacy students
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify the problem** (anchor): [Problem Presentation](../elements/problem-presentation.md). Students take a problem as the starting point for learning in the Authentication of Chinese Medicines course.
+2. **Explore prior knowledge** (activate): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students surface what they already know about the problem in their small groups.
+3. **Generate potential theories** (hypothesize): no wiki element named. Students generate potential theories to explain the problem.
+4. **Identify learning needs** (identify gaps): no wiki element named. Students identify the learning needs their theories leave open.
+5. **Gather research individually** (investigate): [Inquiry](../elements/inquiry.md). Students individually gather research on their identified learning needs.
+6. **Re-evaluate and apply new knowledge** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students re-evaluate their theories and apply new knowledge back to the problem.
+7. **Reflect on the learning process** (reflect): no wiki element named. Students reflect on the learning process they went through.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

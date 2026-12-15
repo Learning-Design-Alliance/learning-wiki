@@ -46,6 +46,13 @@ A 10-week upper-division course composed of "a study of physics content, reading
 ## Patterns Used
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): runs the course as three interleaved strands—studying physics content, reading research on how physics is learned and taught, and teaching real learners at school and community sites—with weekly field-notes tying the strands together through structured reflection
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study physics content** (content foundation): no wiki element named. Studies physics content as one of three roughly equal strands of the course.
+2. **Read about teaching and learning** (pedagogy foundation): [Assigned Readings](../elements/assigned-readings.md). Reads about the teaching and learning of physics as the second strand.
+3. **Teach real learners** (practice teaching): [Practice](../elements/practice.md). Gains practical experience teaching physics to less educated students at four school and community sites.
+4. **Weekly field-notes** (reflect): [Integration](../elements/integration.md). Writes weekly field-notes tying the strands together through structured reflection.
+
 ## Related Designs
 - 
 

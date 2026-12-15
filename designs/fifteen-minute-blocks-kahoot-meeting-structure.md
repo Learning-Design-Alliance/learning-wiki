@@ -40,6 +40,15 @@ Each two-hour online meeting followed a fixed structure: greetings, questions an
 ### Claims
 - [Kahoot Quiz Participation Lesson Analysis](../claims/kahoot-quiz-participation-lesson-analysis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Greetings** (welcome): no wiki element named. Open each two-hour online meeting with greetings.
+2. **Questions and curiosities** (elicit): [Question Formulation](../elements/question-formulation.md). Voice their questions and curiosities at the start of the meeting.
+3. **Topic introduction** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Meet the day's topic before the activity blocks begin.
+4. **Activity block** (practice): [In-Class Activities](../elements/in-class-activities.md). Work through theoretical and practical activities in blocks of about 15 minutes.
+5. **Short discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Hold short discussions starting from students' questions between blocks.
+6. **Kahoot! quiz** (reinforce): [Quizzes](../elements/quizzes.md). Close each block with a Kahoot! quiz.
+
 ## Related Designs
 - 
 

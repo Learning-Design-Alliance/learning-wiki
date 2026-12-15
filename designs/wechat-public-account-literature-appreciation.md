@@ -40,6 +40,14 @@ A WeChat public account created to deliver weekly supplementary articles for an 
 - [Wechat Mobile Learning Higher Midterm Scores](../claims/wechat-mobile-learning-higher-midterm-scores.md) [+M]
 - [Wechat Mobile Learning Higher Final Scores](../claims/wechat-mobile-learning-higher-final-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lead-in** (Orient): [Advance Organizers](../elements/advance-organizers.md). Opens each weekly article with a lead-in that frames the week's literature theme.
+2. **Keywords explained** (Support): [Vocabulary assistance embedded directly in the text](../elements/vocabulary-assistance-in-text.md). Explains and translates key terms, with Chinese summaries of literary figures as supplementary support.
+3. **Writers' information** (Inform): no wiki element named. Presents background information on the week's writers or poets in verbal, audio, and visual form.
+4. **Extended readings** (Extend): [Assigned Readings](../elements/assigned-readings.md). Has students read supplementary texts beyond the core material for the week.
+5. **Theme comments** (Guide): no wiki element named. Closes the weekly article with comments that guide appreciation of the week's theme.
+
 ## Related Designs
 - 
 

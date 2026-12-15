@@ -43,6 +43,15 @@ BIO 104 is a low-cost supplemental course designed and taught by graduate TAs al
 - [Supplemental Course Focal Students Improve Exam1 To Exam2](../claims/supplemental-course-focal-students-improve-exam1-to-exam2.md) [+M]
 - [Voluntary Recruitment Reaches Minority Of Target Cohort](../claims/voluntary-recruitment-reaches-minority-of-target-cohort.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Voluntary enrollment** (recruit): no wiki element named. Students scoring ≤ 77% on the first lecture exam choose to enroll in the supplemental course after that exam.
+2. **Early, frequent study bouts** (schedule): no wiki element named. Students learn to spread studying across the term in short, intensive sessions rather than cramming.
+3. **Post-lecture outline** (structure): no wiki element named. After every lecture, students make an outline organizing that lecture's content.
+4. **Concept map from memory** (self-assess): [Concept Map](../elements/concept-map.md). Students build concept maps from memory to check their own understanding of the material.
+5. **Weekly submission** (submit): [Submission](../elements/submission.md). Students hand in one outline and one concept map each week for TA grading.
+6. **Graded feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). TAs score the work on content and organization scales and return it with feedback.
+
 ## Related Designs
 - 
 

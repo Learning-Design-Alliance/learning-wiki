@@ -42,6 +42,18 @@ A 30-hour course within TFA entitled "Physics Lab Didactics", split for many act
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lessons with discussion** (Teach content): [Class Discussion](../elements/class-discussion.md). Attend lessons with discussion covering measurement, uncertainties and basic physical quantities.
+2. **Laboratory work** (Practice hands-on): [Experimentation](../elements/experimentation.md). Carry out laboratory work on measurement, uncertainties and basic physical quantities.
+3. **Write lab reports** (Produce assessed work): [Submission](../elements/submission.md). Write two lab reports with didactic analysis as required assessment.
+4. **Design a lab activity proposal** (Apply didactics): [Application](../elements/application.md). Alternatively write a proposal for an active learning lab activity for a well-defined class.
+5. **Informal discussion of reports** (Peer exchange): [Peer Discussion](../elements/peer-discussion.md). Discuss reports informally with peer readers, focusing on active learning aspects, before the exam.
+6. **Exam** (Final assessment): no wiki element named. Take the exam after the reports have been discussed.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

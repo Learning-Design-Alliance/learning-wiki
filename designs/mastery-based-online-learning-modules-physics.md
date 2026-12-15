@@ -40,6 +40,18 @@ Each module pairs an assessment component of 'just one or two questions' with an
 - [Four Student Engagement Clusters Mastery Modules](../claims/four-student-engagement-clusters-mastery-modules.md) [+M]
 - [On Ramp Modules Improve Transfer Tutorial Sequence](../claims/on-ramp-modules-improve-transfer-tutorial-sequence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First assessment attempt** (Pre-assess): [Assess performance](../elements/assess-performance.md). Attempts the module's one-or-two-question assessment before any study, as a formative self-assessment.
+2. **Study learning resources** (Instruct): no wiki element named. Studies the module's textbook content on its single topic after the first attempt.
+3. **Practice problems** (Practice): [Practice](../elements/practice.md). Works end-of-chapter problems on the module's sub-topic, with less-prepared students getting practice on basic modules.
+4. **Reattempt assessment** (Retake): [Assess performance](../elements/assess-performance.md). Retakes the assessment across five attempts until passing the module.
+5. **Advance to next module** (Progress): no wiki element named. Moves on to the next module in the 7–12 module sequence once passed.
+
+## Principles Applied
+- [Mastery Learning](../principles/mastery-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

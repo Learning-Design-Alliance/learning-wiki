@@ -42,6 +42,14 @@ A 5-phase, 3-ECTS-credit (72-hour), 2-month Web-based course hosted on the Moodl
 - [Web Course Qualitative Advantages](../claims/web-course-qualitative-advantages.md) [+M]
 - [Web Course Qualitative Disadvantages](../claims/web-course-qualitative-disadvantages.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient education methods** (content study): [Assigned Readings](../elements/assigned-readings.md). Studies the patient education methods module through presentations, reading material, and a manual.
+2. **IT in mental health care** (content study): no wiki element named. Studies initializing information technology in mental health care.
+3. **Patient education in practice** (applied study): no wiki element named. Studies patient education in practice.
+4. **MentalNet practical training** (supervised practice): no wiki element named. Completes 5 practical patient education exercise sessions with a patient using MentalNet.
+5. **Tutor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives feedback on studying and exercises from trained teachers and tutors.
+
 ## Related Designs
 - 
 

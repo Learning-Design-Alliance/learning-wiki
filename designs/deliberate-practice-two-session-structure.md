@@ -43,6 +43,16 @@ The article frames the IAD_PLSC's spaced two-session design as an instantiation 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing laparoscopic suturing training as two practical sessions separated by a five-month no-simulator interval, so that skills acquired in the first session must be improved and maintained at the second
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquisition session** (acquire): [Practice](../elements/practice.md). Acquires laparoscopic suturing skills through repeated practice of the target task under expert supervision with objective assessment.
+2. **No-simulator interval** (space): [Spaced Learning](../elements/spaced-learning.md). Spends five months without simulator access and with only variable access to laparoscopy in their departments.
+3. **Improvement-and-maintenance session** (improve & maintain): [Practice](../elements/practice.md). Returns to the simulator so that the skills acquired in the first session must be improved and maintained.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

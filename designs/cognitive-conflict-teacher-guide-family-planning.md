@@ -41,6 +41,13 @@ A teacher guide was prepared based on the cognitive conflict strategy for the Fa
 
 - [Cognitive conflict strategy modifies sex education misconceptions more than traditional teaching among intermediate second-grade students](../claims/cognitive-conflict-modifies-sex-education-misconceptions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Misconception questions** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Each tailored lesson includes questions which measure students' sex education misconceptions.
+2. **Cognitive conflict** (challenge): [Cognitive Conflict](../elements/cognitive-conflict.md). Teaching confronts learners' existing misconceptions through the cognitive conflict strategy.
+3. **Evaluation** (assess): no wiki element named. Each lesson includes evaluation of the targeted learning outcomes.
+4. **Homework** (extend): no wiki element named. Each lesson ends with homework extending the sex education concepts beyond class.
+
 ## Related Designs
 - 
 

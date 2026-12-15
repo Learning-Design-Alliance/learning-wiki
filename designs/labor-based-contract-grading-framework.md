@@ -42,6 +42,17 @@ LBCG is an assessment framework in which "the time and effort (“labor”) a st
 - [Lbcg High Core Completion Two Iterations](../claims/lbcg-high-core-completion-two-iterations.md) [+M]
 - [Lbcg Positive Student Feedback](../claims/lbcg-positive-student-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contract design** (commit): [Learning Contracts](../elements/learning-contracts.md). Designs a project contract with clearly defined goals, deliverables, and proficiencies.
+2. **Core assignments** (produce): no wiki element named. Completes core assignments that hold the baseline B, with incomplete ones decrementing the grade.
+3. **Formative feedback** (refine): [Feedback](../elements/feedback.md). Receives frequent informal formative assessment through in-class discussion and small-group work.
+4. **Extra assignments** (extend): no wiki element named. Takes on and completes extra assignments to increment the grade above the baseline.
+5. **Grade tracking** (monitor): no wiki element named. Judges standing against the binary complete/incomplete record because the final grade is always calculable.
+
+## Principles Applied
+- [Universal Design For Learning](../principles/universal-design-for-learning.md)
+
 ## Related Designs
 - [Universal Design For Learning](../principles/universal-design-for-learning.md)
 

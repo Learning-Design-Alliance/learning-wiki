@@ -47,6 +47,15 @@ A semester-long, team-based, open-ended design challenge occupies a major portio
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the semester-long team challenge as an iterative engineering design cycle — an open-ended socio-technical design challenge with explicit performance specifications and constraints that teams address by investigating, building a working prototype, and testing and revising it, scaffolded by proposals, progress reports, and a final presentation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form teams** (organize): [Cooperative Learning](../elements/cooperative-learning.md). Form teams, agree team contracts, and set goals before the design cycle begins.
+2. **Take up the challenge** (frame): no wiki element named. Take on an open-ended socio-technical design challenge governed by explicit performance specifications and constraints.
+3. **Investigate** (explore): no wiki element named. Investigate the societally relevant problem through the engineering design process.
+4. **Propose** (plan): no wiki element named. Submit a proposal, with progress reports tracking the work as the cycle unfolds.
+5. **Build and test** (create): [Act](../elements/act.md). Build a working prototype and test and revise it against the specifications.
+6. **Present** (showcase): no wiki element named. Deliver a final presentation with documentation as the closing deliverable.
+
 ## Related Designs
 - 
 

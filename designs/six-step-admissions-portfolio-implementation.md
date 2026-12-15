@@ -41,6 +41,15 @@ The report documents the process the Ross Undergraduate Admissions team used to 
 ### Claims
 - [Ross Portfolio Coincided Application Volume Drop](../claims/ross-portfolio-coincided-application-volume-drop.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Align portfolio** (alignment): [Portfolio](../elements/portfolio.md). Align the portfolio to central admission processes.
+2. **Establish technology** (infrastructure): [Submission](../elements/submission.md). Set up the platform that accepts and transfers applicant media submissions.
+3. **Develop rubrics** (criteria-setting): [Rubric Design](../elements/rubric-design.md). Create rubrics with clear criteria and detailed performance indicators for reliable qualitative review.
+4. **Build reader capacity** (preparation): no wiki element named. Hire and prepare the team of short-term contractual professional readers.
+5. **Conduct outreach** (engagement): no wiki element named. Carry out outreach to applicants and stakeholders about the portfolio review.
+6. **Iterate** (refinement): no wiki element named. Iterate on the review system while balancing efficiency with qualitative depth inside existing timelines.
+
 ## Related Designs
 - 
 

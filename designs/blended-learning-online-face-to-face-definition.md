@@ -42,6 +42,11 @@ The article defines blended learning as "a method of learning based on the combi
 - [Blended Learning Higher Motivation Attitudes Satisfaction](../claims/blended-learning-higher-motivation-attitudes-satisfaction.md) [+M]
 - [Blended Learning Pre Post Gains Control Flat](../claims/blended-learning-pre-post-gains-control-flat.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Face-to-face lecture** (instruct): no wiki element named. Delivers course content in person through lectures.
+2. **Online learning in ATutor** (teach online): [Digital Learning](../elements/digital-learning.md). Hosts course materials and lets learners review lectures in the online learning management system.
+
 ## Related Designs
 - 
 

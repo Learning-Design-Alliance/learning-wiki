@@ -40,6 +40,14 @@ The study designed four task types based on the students' book texts, identical 
 ### Claims
 - [Read Note Discuss Task Type Highest Reading Performance](../claims/read-note-discuss-task-type-highest-reading-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read and think** (Evaluate): [Resource Evaluation](../elements/resource-evaluation.md). Decide whether a visual aids comprehension of the book text.
+2. **Read, note and discuss** (Create): [Creating Visual Representations](../elements/creating-visual-representations.md). Create a visual to accompany the text.
+3. **Read and discuss** (Discuss): [Peer Discussion](../elements/peer-discussion.md). Discuss with a partner a visual's usefulness.
+4. **Read and write** (Summarize): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Summarize the main points of the text.
+5. **Scored performance** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have each session's task performance scored.
+
 ## Related Designs
 - 
 

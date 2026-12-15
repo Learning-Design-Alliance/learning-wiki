@@ -43,6 +43,14 @@ The authors' analysis of the PFP program and the Teaching and Learning Physics c
 - [Pfp Participants Teaching Career Interest](../claims/pfp-participants-teaching-career-interest.md) [+M]
 - [Pfp Per Incorporation Intentions](../claims/pfp-per-incorporation-intentions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active participation** (co-construct): no wiki element named. Students help construct the program as active, voluntary participants rather than mere observers.
+2. **Tiered engagement** (structure): no wiki element named. The program provides tiered levels of participation for graduate students.
+3. **Practical experience** (apply): [Application](../elements/application.md). Participants engage in direct, practical experiences in teaching and in education research.
+4. **Reflection** (reflect): no wiki element named. The program provides a framework for reflection on teaching and research experiences.
+5. **Community** (connect): no wiki element named. The program builds and supports a community of physicists with shared commitments to education.
+
 ## Related Designs
 - 
 

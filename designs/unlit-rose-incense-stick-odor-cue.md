@@ -41,6 +41,12 @@ The cueing tool is ordinary commercially available rose-scented incense used wit
 - [Odor Cue Learning Sleep School Vocabulary](../claims/odor-cue-learning-sleep-school-vocabulary.md) [+M]
 - [Odor Cue Learning Sleep Test Largest Effect](../claims/odor-cue-learning-sleep-test-largest-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cued study at home** (encode): no wiki element named. Places an unlit rose-scented incense stick on the desk while studying the vocabulary at home.
+2. **Cued sleep** (consolidate): no wiki element named. Keeps the stick on the nightstand for seven nights of sleep between learning and test.
+3. **Cued vocabulary test** (assess): [Assess performance](../elements/assess-performance.md). Places the stick on the desk during the vocabulary test one week after the learning unit.
+
 ## Related Designs
 - 
 

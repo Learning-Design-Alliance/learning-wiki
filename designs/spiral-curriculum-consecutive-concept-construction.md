@@ -41,6 +41,15 @@ The article combines the spiral curriculum idea with the preparation for future 
 - [Early Physics Higher Outcomes Controlling Pretest](../claims/early-physics-higher-outcomes-controlling-pretest.md) [+M]
 - [Content Specific Transfer Topically Related Units](../claims/content-specific-transfer-topically-related-units.md) [+M]
 
+## Patterns Used
+- [Elaboration Theory](../patterns/elaboration-theory.md): sequencing multi-year content so a simplified, general preconcept (an epitome) is built first and then elaborated level by level in later, more demanding units
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simplified first encounter** (introduce basics): no wiki element named. Learners first build age-appropriately simplified preconcepts of complex concepts, compatible with later scientific explanations.
+2. **Revisit at higher complexity** (deepen): [Spiral Curriculum](../elements/spiral-curriculum.md). Learners meet the same concepts again in later, more demanding instruction at more complex levels.
+3. **Refinement in advanced units** (refine): no wiki element named. Early simplified preconcepts are refined in advanced units toward full scientific concepts across multiple years of schooling.
+
 ## Related Designs
 - 
 

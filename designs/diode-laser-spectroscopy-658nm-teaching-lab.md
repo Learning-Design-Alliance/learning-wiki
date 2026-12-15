@@ -48,6 +48,12 @@ A teaching-lab experiment in which students assemble the grating and lens of a g
 - Ecdl Feedback Single Mode Linewidth [+M]
 - Dominant Mode 98 Percent Power Saturation [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assemble the spectrometer** (build): [Guided Practice](../elements/guided-practice.md). Assemble the grating and lens optics themselves in an open lab, following a detailed handout since many have no prior optics experience.
+2. **Watch the live spectrum** (observe): [Immediate Feedback](../elements/immediate-feedback.md). Read the camera's live spectrum on a large monitor, which responds in real time to alignment and tuning actions.
+3. **Run laser studies** (experiment): [Experimentation](../elements/experimentation.md). Use the real-time view for mode observation, temperature and current studies, and ECDL tuning.
+
 ## Related Designs
 - 
 

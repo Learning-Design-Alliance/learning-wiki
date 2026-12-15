@@ -39,6 +39,13 @@ The principle is to enclose the contrasting bodies (feather and stone) in a clos
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enclose the bodies** (prepare): no wiki element named. Seal the feather and stone in a closed, transparent bottle so external air cannot act on them.
+2. **Drop the system** (demonstrate): [Demonstration](../elements/demonstration.md). Drop the sealed container from a height so the fall of the bodies can be watched.
+3. **See the outcome** (observe): no wiki element named. Watch the contrasting bodies fall with external air resistance excluded from them.
+4. **Repeat the drop** (re-enact): no wiki element named. Perform the experiment themselves, since no vacuum is needed.
+
 ## Related Designs
 - 
 

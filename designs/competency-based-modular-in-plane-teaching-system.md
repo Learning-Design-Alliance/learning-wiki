@@ -46,6 +46,17 @@ The article introduces a competency-based modular teaching system structured in 
 - [Pre-test success rates differed by professional role, while puncture accuracy rose from pre-test to post-test for participants after the system, in a single-group pre-post study](../claims/background-skill-level-may-not-affect-acquired-skill.md) [~W]
 - [Procedure timing improved for probe positioning but not consistently for time to successful puncture](../claims/timing-improves-start-to-touch-not-puncture-time.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Component skill training** (Build basics): [Part-task practice](../elements/part-task-practice.md). Trains the minimum required component skills of needle and probe handling, for both hands, in isolation.
+2. **Skill integration** (Combine parts): [Whole-task performance](../elements/whole-task-performance.md). Integrates the mastered component skills into coordinated two-hand motion as a complete skill set.
+3. **Advanced simulated training** (Extend difficulty): [Simulation](../elements/simulation.md). Practices the integrated skill on simulated vessels that vary in depth, size, and direction.
+4. **Evaluation** (Check mastery): [Assess performance](../elements/assess-performance.md). Evaluates whether each component skill is mastered before allowing progression to the next step.
+5. **Feedback-loop training** (Remediate failures): [Provide Feedback](../elements/provide-feedback.md). Sends trainees who fail evaluation into feedback-loop training to acquire the necessary skill.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [Endoscope-equipped simulator with simultaneous endoscopic and ultrasound recording](endoscope-simulator-recording-system-in-plane.md)

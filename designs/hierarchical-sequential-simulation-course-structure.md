@@ -40,6 +40,20 @@ The course organises training as a hierarchy of sequential modules that build fr
 ### Claims
 - [Ecmo Simulation Confidence Increase](../claims/ecmo-simulation-confidence-increase.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing intensive-care clinicians' ECMO training from mandatory precourse reading and self-assessment (Learn), through seminar and manikin introduction with expert-led observation (See), to hands-on troubleshooting and paired scenario practice with expert debriefing (Practice), and a concluding formal assessment (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Precourse self-study** (Builds foundations): [Assigned Readings](../elements/assigned-readings.md). Complete mandatory precourse reading and self-assessment before the practical component.
+2. **Seminar** (Introduces principles): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a seminar covering simulation principles and human factors.
+3. **Manikin introduction** (Familiarises equipment): no wiki element named. Get introduced to the manikin and the simulated circuit.
+4. **Troubleshooting workshop** (Hands-on practice): [Part-task practice](../elements/part-task-practice.md). Practise hands-on troubleshooting of the circuit.
+5. **Scenario training** (Applies skills): [Simulation](../elements/simulation.md). Train in pairs on scenarios observed via live video feed.
+6. **Debriefing** (Reflects on performance): [Debrief](../elements/debrief.md). Take part in expert-led debriefing after the scenarios.
+7. **Case-based discussion** (Transfers skills): [Case-Based Learning](../elements/case-based-learning.md). Discuss cases applying acquired skills to more complex cases.
+8. **Formal assessment** (Certifies mastery): [Summative Assessment](../elements/summative-assessment.md). Complete a concluding formal assessment.
+
 ## Related Designs
 - 
 

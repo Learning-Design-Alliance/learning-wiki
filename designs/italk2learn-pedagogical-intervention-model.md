@@ -40,6 +40,13 @@ The pedagogical intervention model of iTalk2Learn specifies an exploratory-first
 - [Germany Combination Conceptual Gains](../claims/germany-combination-conceptual-gains.md) [+M]
 - [Uk Combination Conceptual Gains](../claims/uk-combination-conceptual-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploratory task first** (launch exploration): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Begin the session in the ELE by engaging with an exploratory task.
+2. **Needs assessment** (diagnose challenge): [Assess performance](../elements/assess-performance.md). Judge while students work whether they are under-, over-, or appropriately challenged.
+3. **Structured ITS practice** (consolidate procedurally): no wiki element named. Switch appropriately challenged students to a structured practice task mapped to the fine-grain goal of the completed ELE task.
+4. **Return to exploration** (cycle back): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Complete the fixed ITS sequence of up to five tasks, then return to the ELE.
+
 ## Related Designs
 - 
 

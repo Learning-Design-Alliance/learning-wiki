@@ -40,6 +40,13 @@ This end-of-semester capstone activity in the modern physics lab course had stud
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **For-loop preparation** (prepare): no wiki element named. Acquire for-loop knowledge from online references and course manuals before the workshop.
+2. **First homework** (analyze): [Data Analysis](../elements/data-analysis.md). Compute reduced chi-squared from prior fit parameters and produce 2D and 3D plots of the chi-squared surface.
+3. **In-class workshop** (apply): [In-Class Activities](../elements/in-class-activities.md). Annotate a TA-written grid search function using nested for loops.
+4. **Second homework** (extend): [Practice](../elements/practice.md). Overlay the grid search path on the 3D surface.
+
 ## Related Designs
 - 
 

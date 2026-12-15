@@ -43,6 +43,13 @@ A sample experimental problem in which an aluminum disc on a horizontal axle wit
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assemble apparatus** (setup): [Provide guidance](../elements/provide-guidance.md). Students assemble the disc-and-magnet arrangement themselves from the provided apparatus and instruction sheet.
+2. **Observe with and without field** (observe): [Experimentation](../elements/experimentation.md). Students observe the motion with and without the magnetic field.
+3. **Measure terminal velocity vs mass** (measure): [Experimentation](../elements/experimentation.md). Students study terminal velocity versus attached mass for each magnet pair.
+4. **Determine ratio and torque** (solve): [Data Analysis](../elements/data-analysis.md). Students determine the ratio of the pole strengths B1 and B2 and estimate the frictional torque at the supports.
+
 ## Related Designs
 - Electromagnetic Damping Demonstration
 

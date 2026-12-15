@@ -42,6 +42,13 @@ The module's organizing framework holds that interference quality is observable-
 - No Universally Optimal Photonic Input [+M]
 - Fock Superposition G2 Degenerate Nrf Crossing [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Framework orientation** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Encounter the module's organizing framework that interference quality is observable-dependent across three output metrics.
+2. **Metric-to-question mapping** (connect): no wiki element named. Learn which technology-facing question each output metric answers.
+3. **Side-by-side metric comparison** (compare): [Comparing Cases](../elements/comparing-cases.md). Compare the three metrics across input-state families under a common beam-splitter sweep so agreement and disagreement become visible.
+4. **Input-state selection** (apply): [Decision-Making](../elements/decision-making.md). Choose input states suited to objective-dependent applications.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,15 @@ The iBuddy session is designed in two phases: (a) a highly engaging narrative-ba
 - [Simulation Most Appreciated Part Ibuddy](../claims/simulation-most-appreciated-part-ibuddy.md) [+M]
 - [Single Privacy Session Insufficient Behavior Change](../claims/single-privacy-session-insufficient-behavior-change.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Playful narrative simulation** (engage): [Simulation](../elements/simulation.md). Learners play a highly engaging narrative-based playful simulation.
+2. **Behind-the-scenes debrief** (reflect): [Debrief](../elements/debrief.md). Learners debrief what happened in the simulation, their emotions, technical features, and data deletion.
+3. **Real-life debrief** (transfer): [Debrief](../elements/debrief.md). Learners debrief real-life modules on how the internet works, personalization, advertising, data value, profiles, terms of use, and alternatives.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

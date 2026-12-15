@@ -42,6 +42,16 @@ The CBL course is structured as three structured occasions traversing institutio
 - [Student Coauthorship Enacts Epistemic Equity](../claims/student-coauthorship-enacts-epistemic-equity.md) [+W]
 - [Community Presentation Created Accountability Pressure](../claims/community-presentation-created-accountability-pressure.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Field co-design** (generates): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students co-design with a museum partner, generating museum digital assets from field data.
+2. **Collaborative alignment** (aligns): no wiki element named. Students work with stakeholders to align project proposals with four sustainable development goals.
+3. **Mutual validation** (validates): no wiki element named. Stakeholders and students mutually validate the work against criteria they negotiate together.
+4. **Co-dissemination** (shares): [Act](../elements/act.md). Students and community partner release materials openly and students co-author the outputs.
+
+## Principles Applied
+- [Community-Based Learning](../principles/community-based-learning.md)
+
 ## Related Designs
 - 
 

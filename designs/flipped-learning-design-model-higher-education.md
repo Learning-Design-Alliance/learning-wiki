@@ -45,6 +45,14 @@ The article develops a prescriptive instructional design model for flipped learn
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigns first-exposure content to online video lectures and interactive practice to the face-to-face session, treating the two modes as complementary constituents of one flipped higher-education course
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class online lecture** (first exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Gain first exposure to content by watching the curated online video lectures before class.
+2. **Face-to-face session** (interactive practice): no wiki element named. Apply the pre-class content through interactive practice and activities in the facilitated F2F session.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Integrated flipped classroom design framework combining FL cycles, SRL cycles, and metacognitive FC orientation](shen-2025-integrated-fc-design-framework.md)

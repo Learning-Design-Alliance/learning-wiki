@@ -43,6 +43,14 @@ The M-SIGHT module organizes learning across three sequenced domains within one 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated patient encounter** (engage): [Simulation](../elements/simulation.md). Interact with a standardized patient in a scenario designed to arouse suspicion about trafficking.
+2. **SP feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive standardized patient feedback focused on communication skills and trust-building.
+3. **Documentation task** (process): no wiki element named. Document the encounter in USMLE Step 2 Clinical Skills format, including assessment, plan, and reflection.
+4. **Didactic module** (instruct): no wiki element named. Complete an online didactic module on trafficking definitions, scope, and referral resources.
+5. **Pre- and post-quizzes** (assess): [Assess performance](../elements/assess-performance.md). Take pre- and post-assessment quizzes to measure knowledge acquisition.
+
 ## Related Designs
 - 
 

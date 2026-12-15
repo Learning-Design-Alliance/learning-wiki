@@ -40,6 +40,17 @@ Each lesson in the experimental condition followed a recurring structure: lesson
 ### Claims
 - [Caeg Grammar Achievement Posttest Advantage](../claims/caeg-grammar-achievement-posttest-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attention hook** (attract attention): no wiki element named. Open each lesson with videos, animations or various visuals to draw learners in.
+2. **Implicit rule discovery** (discover rules): [Guided Inquiry](../elements/guided-inquiry.md). Questions prompt students to discover grammar rules implicitly from texts and digital examples.
+3. **Group game practice** (practice together): [Cooperative Learning](../elements/cooperative-learning.md). Students practice via smart-board applications and games in groups of 5 or 6 with rotating membership.
+4. **Joint decision and explanation** (explain decisions): [Peer Teaching](../elements/peer-teaching.md). Groups discuss and decide jointly, write decisions on cardboard, and explain them to the class.
+5. **Individual tablet play** (practice individually): [Practice](../elements/practice.md). Students play tablet games individually and receive feedback so all can feel like winners.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -38,6 +38,17 @@ The article's pedagogical model is "a 'scaffolding' model which is able to give 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Student model** (profile): no wiki element named. The system maintains a dynamically updated model of the learner's knowledge skill levels and learning records.
+2. **Scaffolded support** (support): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). The learner receives individualized support calibrated to their current level of development.
+3. **Practice exercises** (practice): no wiki element named. The learner works through summary-writing practice exercises while the system adapts its interactivity to their performance.
+4. **Adaptive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The learner receives adaptive feedback shaped by their previous learning experience.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

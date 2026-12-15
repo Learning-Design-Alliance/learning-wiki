@@ -39,6 +39,12 @@ From the finding that clerkship timing showed no consistent effect on final OSCE
 ### Claims
 - [Clerkship Timing No Significant Effect Final Osce](../claims/clerkship-timing-no-significant-effect-final-osce.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rotation scheduling** (placement): no wiki element named. Is assigned a rotation slot across the academic year according to training-center capacity, staff availability, and the applied curriculum.
+2. **Clinical rotation** (clinical practice): [Practice](../elements/practice.md). Completes the assigned rotation, building clinical skills intended for later retention and application.
+3. **Final OSCE** (final assessment): [Final Exam](../elements/final-exam.md). Takes the final examination common to all rotation groups, with rotation timing expected not to affect performance.
+
 ## Related Designs
 - 
 

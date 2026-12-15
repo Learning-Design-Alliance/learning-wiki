@@ -42,6 +42,14 @@ Each SPARK site has a parent partner who works with participating students' fami
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge school and home** (bridging): [Provide guidance](../elements/provide-guidance.md). Parent partners translate literacy concepts, educate families about literacy activities, and validate the literacy practices already happening in the home.
+2. **Stay connected** (connecting): no wiki element named. Parent partners keep in regular contact with families through a monthly newsletter, monthly family events, phone calls, and emails.
+3. **Home visits** (visiting): no wiki element named. Parent partners conduct home visits twice during the summer between the first and second year and as needed.
+4. **Connect to services** (linking): no wiki element named. Parent partners connect families to services such as energy assistance.
+5. **Build home library** (supplying): no wiki element named. Parent partners provide students with books each month to build a home library.
+
 ## Related Designs
 - 
 

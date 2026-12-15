@@ -39,6 +39,17 @@ This two-part training model combines Part I didactic and simulation sessions (l
 ### Claims
 - [Three Day Prepex Training Feasible](../claims/three-day-prepex-training-feasible.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing PrePex training as didactics, expert demonstration, dry-lab simulation practice, observed checklist-based assessment to standard, then two days of supervised real clinical performance
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic sessions** (teach): [Direct instruction](../elements/direct-instruction.md). Opens Part I with lectures and demonstrations on PrePex placement and removal.
+2. **Dry-lab simulation** (rehearse): [Simulation](../elements/simulation.md). Has trainees practice the procedure on mannequin stations before clinical work.
+3. **MCQ examination** (test): [Assess performance](../elements/assess-performance.md). Checks knowledge from the didactic sessions with an MCQ exam and feedback.
+4. **Supervised clinical practice** (apply): [Guided Practice](../elements/guided-practice.md). Moves trainees into Part II supervised clinical practice over two days.
+5. **Real-time formative assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Observes individual steps performed correctly, rates competence globally, and requires repeats of incorrectly performed steps.
+
 ## Related Designs
 - 
 

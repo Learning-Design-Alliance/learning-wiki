@@ -43,6 +43,19 @@ A five-instructional-week program (delivered across eight calendar weeks) prepar
 ### Claims
 - [Readiness Module Osce Gains Five Outcomes](../claims/readiness-module-osce-gains-five-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance materials** (prepare): no wiki element named. Distributes educational materials two weeks before training via Google Drive and a WhatsApp group.
+2. **Pretest OSCE** (baseline assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students take a pretest OSCE before the thematic training sessions begin.
+3. **Simulation skill practice** (skill practice): [Simulation](../elements/simulation.md). Students practice pediatric procedures through simulation-based skill practice on dental models.
+4. **Standardized patient role-play** (rehearse communication): [Role-Playing](../elements/role-playing.md). Students rehearse communication and teamwork through role-play with standardized patients.
+5. **Scenario analysis in small groups** (analyze scenarios): [Case-Based Learning](../elements/case-based-learning.md). Students analyze clinical scenarios together in small-group discussions.
+6. **Reflective debriefing** (reflect): [Debrief](../elements/debrief.md). Instructors lead reflective debriefing after the training activities.
+7. **Posttest OSCE** (assess gains): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students take a posttest OSCE after the thematic training sessions.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

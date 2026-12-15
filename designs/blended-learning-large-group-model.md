@@ -43,6 +43,12 @@ The article presents a model for incorporating blended learning into large group
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): splitting each topic's delivery by what each mode does best in a large university course — keeping one face-to-face overview lecture, moving remaining content into short online modules with interactive questions and quizzes, and closing each topic with an in-person integration and feedback session
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Overview lecture** (Orient): [Lectures](../elements/lectures.md). Opens each topic with a single face-to-face overview lecture.
+2. **Online modules** (Deliver): [Practice Testing](../elements/practice-testing.md). Carries the remaining content in short online modules with interactive questions and review quizzes.
+3. **Integration and feedback session** (Consolidate): [Feedback](../elements/feedback.md). Closes each topic with an interactive large-group session using in-class questions.
+
 ## Related Designs
 - 
 

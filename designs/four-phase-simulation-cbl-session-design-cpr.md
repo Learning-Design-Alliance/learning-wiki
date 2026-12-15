@@ -45,6 +45,13 @@ The article describes a reusable session structure designed in accordance with t
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each pediatric CPR session as pre-simulation preparation (including role allocation), real-time scenario facilitation with clinical decision points, and a structured debriefing with peer feedback and facilitator-guided reflection
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-simulation preparation** (prepare): no wiki element named. Starts each pediatric CPR session with pre-simulation preparation before the scenario runs.
+2. **Role allocation and team formation** (organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Forms teams and assigns distinct roles that rotate systematically across simulation cycles.
+3. **Scenario facilitation** (enact): [Simulation](../elements/simulation.md). Facilitates the real-time CPR scenario with clinical decision points embedded at key procedural steps.
+4. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Follows each simulation cycle with a structured debriefing of peer feedback and facilitator-guided reflection.
+
 ## Related Designs
 
 - [Simulation session structure pairing 20-minute hands-on CBL practice with a 20-minute DwGJ roundtable debriefing](dwgj-cbl-simulation-session-structure.md)

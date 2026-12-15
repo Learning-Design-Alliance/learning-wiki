@@ -46,6 +46,12 @@ The article defines gatekeeper training as "teaching individuals to recognize th
 - [College faculty, staff and administrators rated their preparedness to support student veterans in psychological distress significantly higher after game-based virtual-human role-play training, and still above baseline at 3-month follow-up, in a pre/post study with no control group.](../claims/voc-training-increases-gatekeeper-preparedness.md) [+W]
 - [Gatekeeper behaviors (identifying, approaching, and referring distressed student veterans) trended upward from before to after training, but did not reach statistical significance on the composite measure, in one uncontrolled pre-post study.](../claims/voc-training-gatekeeper-behavior-trend.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recognize distress** (Build recognition): [Simulation](../elements/simulation.md). Completes an online simulation that teaches the signs of psychological distress in student veterans.
+2. **Engage in conversation** (Practice conversation): [Role-Playing](../elements/role-playing.md). Role-plays approaching and talking with a distressed student veteran in supportive conversation.
+3. **Refer to services** (Prompt referral): no wiki element named. Motivates the distressed student to seek mental health support services.
+
 ## Related Designs
 - 
 

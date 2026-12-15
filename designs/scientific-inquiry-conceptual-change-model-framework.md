@@ -47,6 +47,13 @@ The scientific inquiry learning model based on conceptual change is a learning m
 ## Patterns Used
 - [Develop Understanding](../patterns/develop-understanding.md): its four inquiry phases run the elicit existing ideas → refute wrong ones via conflicting evidence → build and apply new explanations → review change in ideas sequence as a senior-high physics conceptual-change unit
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose the investigation** (elicit): no wiki element named. An area of investigation is posed to students and their current ideas are elicited and confirmed.
+2. **Structure the problem** (conflict): [Cognitive Conflict](../elements/cognitive-conflict.md). Students structure the problem by being exposed to evidence that conflicts with their current ideas.
+3. **Construct explanations** (construct): [Scientific Reasoning](../elements/scientific-reasoning.md). Students identify the problem in the investigation and construct new explanations from the evidence they gathered.
+4. **Apply and review** (apply): [Model Revision](../elements/model-revision.md). Students apply and evaluate their new explanations and review how their ideas and explanations have changed.
+
 ## Related Designs
 
 - [Inquiry as teaching science as science is done, with facilitator-guided student investigation](inquiry-as-science-is-done-with-facilitation.md)

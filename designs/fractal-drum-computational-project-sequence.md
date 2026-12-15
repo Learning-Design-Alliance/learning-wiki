@@ -42,6 +42,16 @@ The project is organized as a sequence of computational tasks: constructing the 
 ### Claims
 - Square Koch Fractal Drum Numerical Experiment [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Construct fractal boundary** (build geometry): no wiki element named. Students construct the fractal drum boundary that defines the domain.
+2. **Discretize the domain** (lattice setup): no wiki element named. Students discretize the domain so all corners fall on the lattice.
+3. **Classify lattice points** (classify points): no wiki element named. Students classify the lattice points of the discretized domain.
+4. **Assemble coefficient matrix** (assemble matrix): no wiki element named. Students assemble the sparse coefficient matrix, optimized to run within a realistic time span.
+5. **Solve the eigensystem** (solve eigensystem): no wiki element named. Students solve the eigensystem to calculate the drum's eigenmodes.
+6. **Visualize vibrational modes** (visualize modes): no wiki element named. Students map eigenvectors back onto the lattice to visualize the vibrational modes.
+7. **Explore variations** (explore variations): [Experimentation](../elements/experimentation.md). Students change boundary conditions, vary certain dimensions, and observe the results.
+
 ## Related Designs
 - 
 

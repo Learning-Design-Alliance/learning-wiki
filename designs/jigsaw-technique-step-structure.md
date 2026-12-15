@@ -40,6 +40,19 @@ The article describes the jigsaw technique as a cooperative learning procedure i
 ### Claims
 - 
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): runs FCL's expert-then-teach cycle in 6th-grade science: students become expert on one segment in expert groups, teach it to their jigsaw groups, and are individually quizzed on the whole topic
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group and segment** (distribute): [Jigsaw](../elements/jigsaw.md). Divide students into 3-7 person jigsaw groups and split the subject into segments.
+2. **Expert groups** (specialize): [Expert Groups](../elements/expert-groups.md). Students meet in expert groups to learn their assigned segment.
+3. **Teach the home team** (teach): [Peer Teaching](../elements/peer-teaching.md). Return to the jigsaw group and teach the segment to teammates.
+4. **Individual quiz** (assess): [Practice Testing](../elements/practice-testing.md). Take an individual quiz on the material.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - Cooperative Learning

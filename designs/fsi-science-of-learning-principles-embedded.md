@@ -40,6 +40,20 @@ The FSI explicitly employs principles grounded in research in the science of lea
 ### Claims
 - Fsi Teacher Delivered Overall Posttest Effect [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Color-run narrative** (anchor context): [Problem Scenario](../elements/problem-scenario.md). Anchors each lesson in the meaningful color-run race narrative.
+2. **Gesture sweep** (direct attention): [Attention](../elements/attention.md). Uses an animated gesture with an arrow sweeping from 0 to the fraction.
+3. **Concreteness fading** (fade representations): [Concrete Modeling](../elements/concrete-modeling.md). Moves learners from physical fraction bars to drawings to mental models.
+4. **Integrated visuals and text** (reduce load): no wiki element named. Places text next to visualizations to decrease memory load.
+5. **Worked example comparison** (compare examples): [Comparing Cases](../elements/comparing-cases.md). Has learners study side-by-side comparisons of worked examples.
+6. **Spiraled practice** (spiral practice): [Practice](../elements/practice.md). Spirals fraction concepts with increasingly larger denominators for distributed and interleaved practice.
+7. **Process feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Provides corrective and process-oriented feedback on performance.
+
+## Principles Applied
+- [Concreteness Fading](../principles/concreteness-fading.md)
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - [Concreteness Fading](../principles/concreteness-fading.md)
 - [Chunking](../principles/chunking.md)

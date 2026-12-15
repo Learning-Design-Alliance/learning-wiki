@@ -41,6 +41,17 @@ The study synthesizes three literatures to guide a two-year flipped SRL interven
 ### Claims
 - [Tsae Principles Feasible Regular Lessons](../claims/tsae-principles-feasible-regular-lessons.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Out-of-class eLearning** (Prepare independently): [Independent Study](../elements/independent-study.md). Work through out-of-class eLearning designed on the TSAE principles.
+2. **In-class activities** (Practice supported): [Guided Practice](../elements/guided-practice.md). Take part in in-class activities supported by teacher scaffolding and peer collaboration.
+3. **Early SRL stages** (Build with guidance): no wiki element named. In the first two SRL stages, activities place more emphasis on the T and S principles.
+4. **Later SRL stages** (Shift to independence): [Independent Study](../elements/independent-study.md). As students progress, activities give greater focus to the A and E principles to promote independent learning.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Integrated flipped classroom design framework combining FL cycles, SRL cycles, and metacognitive FC orientation](shen-2025-integrated-fc-design-framework.md)

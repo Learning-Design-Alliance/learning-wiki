@@ -45,6 +45,13 @@ A variant of Fernald et al.'s (1998) lexical processing task in which, during th
 - [Overall lexical processing latency at 36 months predicts receptive vocabulary at 60 months, but not over and above concurrent vocabulary](../claims/latency-36-months-predicts-tpvt-60-not-over-concurrent.md) [+W]
 - [Lexical processing at 36 months did not predict later school readiness over and above concurrent vocabulary, but predicted BSRA better than vocabulary at 60 months did](../claims/bsra-latency-not-over-tpvt36-but-better-than-tpvt60.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View scenes** (present): no wiki element named. Presents two side-by-side scenes, with noun referents as static images and verb referents as dynamic videos.
+2. **Fixation star** (focus): [Attention](../elements/attention.md). Removes the scenes and shows a central yellow star while the child hears the test query, centering gaze at word onset.
+3. **Target look** (respond): no wiki element named. Brings the two scenes back with a 'ding' so the child's first look to the target scene can be observed.
+4. **Latency coding** (measure): [Assess performance](../elements/assess-performance.md). Codes from video the time from the 'ding' to the child's first look to the target scene.
+
 ## Related Designs
 - 
 

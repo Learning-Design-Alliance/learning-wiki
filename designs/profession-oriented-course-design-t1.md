@@ -42,6 +42,14 @@ A reusable course-level design in which a university theoretical physics course 
 - [Interview Bonus Points Plgs Valued](../claims/interview-bonus-points-plgs-valued.md) [+M]
 - [Inertial Forces Contexts Conceptual Insights](../claims/inertial-forces-contexts-conceptual-insights.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-first start** (situate): [Problem Scenario](../elements/problem-scenario.md). Learners begin from problems to be solved rather than from formalism.
+2. **School-experience bridge** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). The course repeatedly bridges students' pre-instructional school experiences to the course content.
+3. **Rigorous content** (instruct): no wiki element named. Learners study the theoretical physics course material with full mathematical rigor.
+4. **Pupils'-questions bridge** (connect): [Integration](../elements/integration.md). Learners connect the course content to possible high-school students' questions.
+5. **Teaching-concepts bridge** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Learners link the content to empirically tested high-school teaching concepts.
+
 ## Related Designs
 - 
 

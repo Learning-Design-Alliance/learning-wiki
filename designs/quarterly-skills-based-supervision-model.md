@@ -44,6 +44,14 @@ The intervention model assigns trained District Eye Coordinators (DECs) responsi
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Scaling enhanced eye-care supervision by first training a small selected tier of District Eye Coordinators to deliver a standardized package of five primary eye care subjects, then having them deliver it to health workers at facilities, with quarterly phone monitoring by study coordinators to protect fidelity of the visits
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Two-day DEC training** (instruct): no wiki element named. Train District Eye Coordinators in enhanced supervisory methods over two days, moving from short didactic sessions into interactive practice.
+2. **Role play challenges** (rehearse): [Role-Playing](../elements/role-playing.md). Have DECs act out supervisory challenges they will face in the field.
+3. **Coached teaching demos** (coach): [Coaching](../elements/coaching.md). Coach each DEC to demonstrate how they would teach all five PEC test subjects.
+4. **Quarterly facility visits** (apply): no wiki element named. Send trained DECs to deliver quarterly skills-based supervisory visits to each facility, one subject per visit.
+5. **Quarterly phone checks** (monitor): no wiki element named. Have study coordinators phone DECs every quarter to confirm the supervisory visits actually took place.
+
 ## Related Designs
 - 
 

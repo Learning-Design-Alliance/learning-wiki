@@ -47,6 +47,12 @@ The New Education Model (NETM) is a "structured, theory-informed, and interactiv
 - [Self-rated scores for Vaccine Opposition, Strategies to Avoid Vaccination, and Legitimation of Hesitancy decreased from pre-test to post-test in one group after NETM.](../claims/netm-decreases-opposition-avoidance-legitimation.md) [+W]
 - [All NICU parents in the sample were willing to receive structured, evidence-based vaccine information](../claims/parents-willing-receive-structured-vaccine-information.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scientific foundations** (present): [Direct instruction](../elements/direct-instruction.md). Presents the scientific foundations of vaccination and the neonatal immunization schedule one-on-one with visual and written materials supported by peer-reviewed evidence.
+2. **Misconception deconstruction** (deconstruct): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Targets and deconstructs the common vaccine-related misconceptions parents hold.
+3. **Structured Q&A** (engage): no wiki element named. Actively engages parents through structured question-and-answer sessions with individualized feedback.
+
 ## Related Designs
 - 
 

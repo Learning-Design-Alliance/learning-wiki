@@ -43,6 +43,13 @@ The lab is structured in three parts: students first derive and verify Malus's l
 - Oriented Polymer Intensity Sinusoidal Maxima [+M]
 - [A polymer-film Stokes-analysis lab can be introduced to non-physics science majors in general physics, and in the authors' experience students responded positively and completed it in the allocated time.](../claims/stokes-analysis-lab-for-non-physics-majors.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Derive and verify Malus's law** (build conviction): [Experimentation](../elements/experimentation.md). Students derive and verify Malus's law in a setup without a sample to become convinced of the Stokes method's utility.
+2. **Isotropic sample measurements** (bridge): [Experimentation](../elements/experimentation.md). Students repeat intensity-versus-angle measurements with an isotropic (non-birefringent) sample.
+3. **Birefringent sample measurements** (reveal anisotropy): [Experimentation](../elements/experimentation.md). Students compare intensity with an anisotropic birefringent sample, building from known to unknown optical behavior.
+4. **Quantify birefringence** (quantify): no wiki element named. Students quantify birefringence using sample thickness and laser wavelength measurements over a two-week extension.
+
 ## Related Designs
 
 - [Stokes-analysis polymer lab apparatus: polarized laser, polarizer, polymer sample, analyzer, detector](stokes-polymer-lab-apparatus.md)

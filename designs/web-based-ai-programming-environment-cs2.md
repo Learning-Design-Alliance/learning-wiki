@@ -39,6 +39,12 @@ A web-based programming environment developed for this study in which "The syste
 ### Claims
 - [Few Question Types Dominate Student Ai Inquiries](../claims/few-question-types-dominate-student-ai-inquiries.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Log in and survey** (onboard): no wiki element named. Students log in and complete a demographic survey before starting the lab session's work.
+2. **AI-assisted assignment work** (practice): no wiki element named. Students work on C++ object-oriented programming assignments with unlimited interaction with the GPT-4 assistant in the integrated interface.
+3. **Submit by time limit** (submit): [Submission](../elements/submission.md). Students submit their assignments through the system by the session's time limit.
+
 ## Related Designs
 - 
 

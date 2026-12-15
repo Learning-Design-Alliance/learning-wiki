@@ -44,6 +44,15 @@ The article proposes that PBL and virtual simulation offer complementary educati
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](../claims/pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) [+M]
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher practical operation scores than lecture-based teaching (86.28 ± 3.18 vs. 76.52 ± 3.39, p < 0.01)](../claims/pbl-virtual-simulation-higher-practical-operation-trauma-orthopedics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-driven inquiry** (frames inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Work a clinical problem that drives identifying learning needs, seeking relevant information, analyzing scenarios, and generating solutions.
+2. **Virtual rehearsal** (applies judgment): [Simulation](../elements/simulation.md). Apply clinical judgments and rehearse procedural strategies in the interactive virtual environment.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

@@ -46,6 +46,16 @@ An integrated instructional model for vocational entrepreneurship learning. The 
 - [Simple house design planning quality is rated good by both industry and teachers](../claims/simple-house-design-planning-good-ratings.md) [+W]
 - [Final simple house design products are rated very good by both industry and teachers](../claims/simple-house-final-product-very-good-ratings.md) [+W]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): The design's sequence runs the PjBL phases—students take an authentic problem drawn from real construction business actors' needs, develop business plans, produce a tangible product or service, and present it to teachers and business actors for evaluation—explicitly stating the model was developed from the PjBL model
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic identification** (Frame problem): no wiki element named. Identify topics that construction business actors need.
+2. **Business planning** (Plan): [Solution Development](../elements/solution-development.md). Develop business plans for the identified topic.
+3. **Production** (Produce): [Application](../elements/application.md). Produce the products or services the business plan calls for.
+4. **Presentation and assessment** (Check): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present the finished products or services to teachers and business actors for assessment.
+
 ## Related Designs
 
 - [Team project method organisational cycle for integrative collaboration](team-project-integrative-collaboration-cycle.md)

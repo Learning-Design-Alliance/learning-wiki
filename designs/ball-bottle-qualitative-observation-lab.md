@@ -42,6 +42,15 @@ Groups of three to four students drop a ball with a water bottle balanced on top
 - Ball Bounce Minimum Intermediate Bottle Mass [+M]
 - [Student Groups Reveal Bounce Minimum](../claims/student-groups-reveal-bounce-minimum.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe the bounce** (observe): [Observation](../elements/observation.md). Groups drop the ball-and-bottle and describe qualitatively how the objects bounce.
+2. **Develop the method** (devise method): [Invention](../elements/invention.md). With deliberately minimal instructions, each group works out its own qualitative procedure.
+3. **Investigate water dependence** (test variables): [Experimentation](../elements/experimentation.md). Groups vary the amount of water and see how both bounce heights respond.
+4. **Keep lab notes** (record): no wiki element named. Students keep laboratory notes as the session runs.
+5. **Plot on whiteboards** (visualise data): [Creating Visual Representations](../elements/creating-visual-representations.md). Each group plots its bounce data on its whiteboard.
+6. **Plenary discussion** (discuss): [Class Discussion](../elements/class-discussion.md). A concluding plenary covers plotting practice and the underlying physics.
+
 ## Related Designs
 - 
 

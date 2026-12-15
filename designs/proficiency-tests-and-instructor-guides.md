@@ -40,6 +40,12 @@ For every tutorial the package includes a matching proficiency test and an instr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial task** (practice): no wiki element named. Performs the specific laser alignment task in each of the eight numbered tutorials.
+2. **Proficiency test** (assess): [Assess performance](../elements/assess-performance.md). Takes the proficiency test paired one-to-one with that tutorial's alignment skill.
+3. **Instructor judgment** (evaluate): [Assess performance](../elements/assess-performance.md). Instructor uses the matching guide to judge whether the student completed the task correctly.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,14 @@ The article specifies that conducting writing instruction under the hypothesis r
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reading input** (supply input): [Assigned Readings](../elements/assigned-readings.md). Learners work through varied reading materials that supply form and content for output tasks.
+2. **Guided reading** (direct attention): [Provide guidance](../elements/provide-guidance.md). Targeted questions steer learners' reading toward the grammatical, lexical and structural features the writing task needs.
+3. **Writing task assignment** (assign output): [Writing Prompts](../elements/writing-prompts.md). The teacher presents theme-based writing tasks with specific tasks and an overall plan, within learners' ability.
+4. **Writing activities** (produce output): [In-Class Activities](../elements/in-class-activities.md). Learners complete English writing output tasks using input from the reading materials.
+5. **Evaluation** (assess learning): [Assess performance](../elements/assess-performance.md). Evaluation weighs both in-class performance and the writing products.
+
 ## Examples
 
 - [Guide reading with targeted questions that direct attention to grammatical, lexical and structural features needed for the writing task](../strategies/guided-reading-questions-for-writing-tasks.md)

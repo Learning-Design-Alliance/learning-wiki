@@ -42,6 +42,14 @@ A 16-week social-emotional learning program built on the Personal and Social Res
 ### Claims
 - [Tpsr Sel Program Raises Emotional Intelligence](../claims/tpsr-sel-program-raises-emotional-intelligence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly level progression** (sequence): no wiki element named. Move through weekly levels from respecting rights and self-awareness toward social awareness.
+2. **Relational time** (connect): no wiki element named. Open each session with relational time to build the teacher-student relationship.
+3. **Awareness time** (orient): no wiki element named. Spend awareness time surfacing the session's responsibility and SEL focus.
+4. **Group meeting** (reflect): no wiki element named. Meet as a group after the physical activities to discuss the session.
+5. **Self-evaluation** (assess): [Self-Assessment](../elements/self-assessment.md). Close each session by self-evaluating against the TPSR and SEL target behaviors.
+
 ## Related Designs
 - 
 

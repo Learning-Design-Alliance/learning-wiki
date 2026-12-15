@@ -46,6 +46,12 @@ The article describes the flipped classroom as "a blended learning model that in
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning knowledge delivery to before-class online work (videos, readings) while reserving in-person time for interaction, case discussion and problem-solving, which the design itself frames as a blended learning model
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Before class: acquire content** (acquire content): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students independently acquire the course content before class by watching instructional videos and reading literature, handling the lower-order cognitive processes outside the classroom.
+2. **In class: interaction and problem-solving** (apply): [In-Class Activities](../elements/in-class-activities.md). With delivery moved out of class, classroom time is reserved for interaction, case discussion, and problem-solving, where the higher-order cognitive processes (analyzing, synthesizing, evaluating, creating) occur.
+3. **Internalization and transfer** (internalize): no wiki element named. The staged inversion of lower-order before-class and higher-order in-class work is meant to end in knowledge internalization and transfer.
+
 ## Related Designs
 
 - [Blended Learning](../patterns/blended-learning.md)

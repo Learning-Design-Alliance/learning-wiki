@@ -47,6 +47,18 @@ The article argues that a conference-style paper functions as more than an added
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): the design's sequence runs the PBL arc—launching a quantum project, sustained inquiry, and producing a tangible artifact—with the conference-style paper as the culminating authentic communication that completes it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project launch** (launch): no wiki element named. Launch a quantum project that anchors the course's established PBL arc.
+2. **Sustained inquiry** (investigate): no wiki element named. Investigate, model, and analyze within the sustained inquiry of the project.
+3. **Research narrative writing** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Organize the project work into a research narrative with problem identification, literature engagement, method justification, and interpretation.
+4. **Argument construction** (argue): [Argument Construction](../elements/argument-construction.md). Structure an argument from the synthesized research in the conference-style paper.
+5. **Culminating communication** (communicate): no wiki element named. Present the technical work as a conference-style paper that completes the pedagogical arc as authentic disciplinary communication.
+6. **Conceptual integration** (integrate): [Integration](../elements/integration.md). Use the extended writing to surface gaps hidden behind symbolic manipulation and force conceptual integration of quantum content.
+
+## Principles Applied
+- [Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md)
+
 ## Related Designs
 - 
 

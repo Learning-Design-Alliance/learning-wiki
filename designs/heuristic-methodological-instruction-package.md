@@ -47,6 +47,14 @@ A lesson-and-unit design pattern in which the teacher minimizes direct transmiss
 - [Heuristic Instruction Checking Answer Correctness](../claims/heuristic-instruction-checking-answer-correctness.md) [+M]
 - [Heuristic Instruction Singling Out Concepts](../claims/heuristic-instruction-singling-out-concepts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem situation** (Provoke): [Problem Scenario](../elements/problem-scenario.md). Teacher creates problem situations instead of giving solutions and universal rules.
+2. **Discovery work** (Explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Pupils search independently for principles and reach new information on their own.
+3. **Small-group work** (Collaborate): no wiki element named. Pupils work interactively in small groups on the heuristic tasks.
+4. **Project work** (Construct): no wiki element named. Pupils carry out project-method work with minimal teacher transmission.
+5. **Weekly Diary** (Introspect): [Individual Reflection](../elements/individual-reflection.md). Pupils keep a Weekly Diary introspection protocol to monitor their own learning.
+
 ## Related Designs
 - 
 

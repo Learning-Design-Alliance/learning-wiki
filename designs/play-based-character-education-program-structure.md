@@ -41,6 +41,16 @@ A structured, goal-oriented lesson model for 6–7-year-olds in which abstract c
 ### Claims
 - [Play Based Character Education Improves Basc Total](../claims/play-based-character-education-improves-basc-total.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening order exercises** (focus): no wiki element named. Start each session with order exercises that ground the session in physical education.
+2. **Theme games** (play): [Learning Mechanic](../elements/learning-mechanic.md). Continue with games that concretize the session's character theme, such as honesty or cooperation.
+
+## Principles Applied
+- [Character Education](../principles/character-education.md)
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 - 
 

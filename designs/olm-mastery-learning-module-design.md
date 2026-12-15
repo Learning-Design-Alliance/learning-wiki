@@ -39,6 +39,12 @@ An OLM pairs an assessment component with an instructional component: "Each OLM 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-learning quiz** (pretest gate): [Quizzes](../elements/quizzes.md). Attempt a short 1-2 problem quiz that must be completed before the instructional resources unlock.
+2. **Study instructional component** (instruct): [Immediate Feedback](../elements/immediate-feedback.md). Study optional text, figures, and practice problems that give immediate feedback.
+3. **Post-learning mastery assessment** (assess mastery): [Assess performance](../elements/assess-performance.md). Attempt problem sets and retry isomorphic versions differing only by surface features until passing for full credit.
+
 ## Related Designs
 - 
 

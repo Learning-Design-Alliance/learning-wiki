@@ -42,6 +42,17 @@ A two-part workshop bringing particle physics into the dance studio for young ch
 ### Claims
 - 
 
+## Patterns Used
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): introducing particles and their interactions formally, then having students enact them through choreographed whole-body movement in the dance studio, closing by performing and discussing the resulting creation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Particle foundations** (introduce): no wiki element named. Students learn about fundamental particles and the Higgs boson.
+2. **Particles into movement** (embody): [Act It Out](../elements/act-it-out.md). Students connect particles to dance through short choreographic movements.
+3. **Interactions** (introduce): no wiki element named. In the second part, students learn about interactions.
+4. **Team choreography** (create): no wiki element named. In teams, students produce a choreography of an interaction.
+5. **Perform and discuss** (share): no wiki element named. Students have a complete artistic creation they could perform and discuss.
+
 ## Related Designs
 - Creations Project Art Based Science Approach
 

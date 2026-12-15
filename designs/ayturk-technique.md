@@ -47,6 +47,13 @@ The Aytürk Technique, developed by Ertürkler, is an original classroom techniq
 - [Ayturk Program Pretest Posttest Creativity Gain](../claims/ayturk-program-pretest-posttest-creativity-gain.md) [+M]
 - [Ayturk Posttest Group Difference](../claims/ayturk-posttest-group-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Brainstorm & mind-map** (generate): no wiki element named. Students brainstorm and mind-map the concepts or rhymes an activity will use.
+2. **Fill the Rhythmic Table** (organize): [Graphic Organizers](../elements/graphic-organizers.md). Students arrange their concepts or rhymes across the cells of the 16-cell table.
+3. **Build rhythmic structures** (create): no wiki element named. Students turn the filled table into rhythmic or melodic structures.
+4. **Musical product** (perform): no wiki element named. Every activity ends with students producing a musical product.
+
 ## Related Designs
 - 
 

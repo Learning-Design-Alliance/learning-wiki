@@ -42,6 +42,13 @@ This pattern organizes a thermal physics unit around a computer counting microst
 - Interacting Einstein Solids Multiplicity Peak [+M]
 - [Computer Statistical Entropy Approach Student Success](../claims/computer-statistical-entropy-approach-student-success.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Count microstates** (compute): [Data Analysis](../elements/data-analysis.md). Students use a computer to count microstates and tabulate multiplicities of interacting Einstein solids.
+2. **See the probability peak** (observe): [Data Analysis](../elements/data-analysis.md). Students observe that some macrostates are overwhelmingly more probable.
+3. **Derive entropy and temperature** (derive): [Data Analysis](../elements/data-analysis.md). Students derive entropy and temperature from entropy-vs-energy graphs.
+4. **Link to the second law** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students connect the statistical definition of entropy to the second law.
+
 ## Related Designs
 - 
 

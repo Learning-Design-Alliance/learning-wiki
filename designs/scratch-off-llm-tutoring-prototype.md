@@ -44,6 +44,15 @@ An LLM-based tutoring prototype built as a design probe for studying interactive
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): running tutoring by software as an LLM chatbot whose scratch-off masking controls how much scaffolded content the tutor gives away while the learner works, with learning judged on an unaided post-phase quiz
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View target proof** (orient): no wiki element named. The learner views the target proof in the Learning Material Zone and selects a scaffolding condition.
+2. **Scratch-off tutor chat** (guide): [Provide guidance](../elements/provide-guidance.md). The learner drives question-driven interaction with the LLM chatbot tutor, actively scratching off masked scaffolded content to reveal hints and explanations.
+3. **Post-phase quiz** (assess): [Assess performance](../elements/assess-performance.md). After the learning phase, the learner's comprehension is judged on an unaided quiz.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The simulation is designed around a stance the article makes explicit: "One prin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated clinical encounter** (situate): [Simulation](../elements/simulation.md). Work a simulated patient scenario meant to arouse suspicion for trafficking without expecting to confirm it.
+2. **Trust-building communication** (practice): [Practice](../elements/practice.md). Practice disclosing confidentiality and building trust through non-judgmental, open-ended questioning per the HEEADSSS framework.
+3. **Action planning** (decide): [Decision-Making](../elements/decision-making.md). Develop an action plan that meets the patient's stated immediate needs.
+4. **SP feedback** (reflect): [Debrief](../elements/debrief.md). Receive standardized-patient feedback focused on communication skills and trust-building rather than case details.
+
 ## Related Designs
 - 
 

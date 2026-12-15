@@ -39,6 +39,16 @@ A self-regulated learning intervention program delivered to pre-service teacher 
 ### Claims
 - [Egi Five Egii Three Gains Over Control](../claims/egi-five-egii-three-gains-over-control.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (measure baseline): [Assess performance](../elements/assess-performance.md). Complete pretest measures in the first meeting.
+2. **Strategy meetings** (teach strategies): [Direct instruction](../elements/direct-instruction.md). Attend meetings on cognitive and metacognitive strategies and emotional and motivational regulation.
+3. **Self-reflective practice** (self-reflect): [Individual Reflection](../elements/individual-reflection.md). Carry out self-reflective activities and metacognitive tasks applying the content to their own learning.
+4. **Posttest** (measure outcomes): [Assess performance](../elements/assess-performance.md). Complete posttest measures in the last meeting.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

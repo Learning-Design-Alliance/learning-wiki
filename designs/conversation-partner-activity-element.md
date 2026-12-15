@@ -40,6 +40,12 @@ The conversation partner activity is an out-of-classroom Program in Intensive En
 - [Low Frequency Feedback Naturalistic Conversation Partners](../claims/low-frequency-feedback-naturalistic-conversation-partners.md) [+M]
 - [Learners Remember Feedback Targeted Language](../claims/learners-remember-feedback-targeted-language.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group conversation** (converse): [Open-Ended Discussion](../elements/open-ended-discussion.md). Meet out of class in a small group led by a proficient speaker and hold naturalistic conversations.
+2. **Interactional feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive feedback on grammar, vocabulary and pronunciation from the conversation leader during the talk.
+3. **Tailor-made review test** (review): [Practice Testing](../elements/practice-testing.md). Take a tailor-made review test of 3-5 questions after the conversations.
+
 ## Related Designs
 - 
 

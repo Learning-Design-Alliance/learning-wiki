@@ -47,6 +47,15 @@ This session pattern combines a presession critical appraisal of an EBM article 
 - [Ars Appraisal Question Performance Gaps](../claims/ars-appraisal-question-performance-gaps.md) [+M]
 - [Group Scenario Personalized Recommendations](../claims/group-scenario-personalized-recommendations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Presession EBM appraisal** (appraise): [Resource Evaluation](../elements/resource-evaluation.md). Critically appraise an EBM article before the in-class session.
+2. **ARS multiple-choice discussion** (expose gaps): [ConcepTest](../elements/conceptest.md). Answer ARS-based multiple-choice questions on the appraisal and discuss them as a class.
+3. **Group scenario problem solving** (apply): [Problem Scenario](../elements/problem-scenario.md). Solve a shared clinical scenario in small groups, each group assigned a different program, to develop personalized recommendations.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

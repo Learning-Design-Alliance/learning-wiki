@@ -42,6 +42,17 @@ Steps 0 and 1 of the exercise turn the teacher's gaze inward before any student 
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identity web** (surface identities): [Individual Reflection](../elements/individual-reflection.md). Before any student contact, teachers turn their gaze inward and complete an identity web of race, ethnicity, SES and values.
+2. **Intersection mapping** (map overlap): [Creating Visual Representations](../elements/creating-visual-representations.md). Teachers then map how their identities overlap and combine to shape advantages and disadvantages.
+3. **Values and relationships reflection** (examine experience): [Reflection](../elements/reflection.md). Teachers reflect on their computing values, memorable student relationships, challenges connecting with students, and stereotypes they have had challenged.
+4. **Blind spots and empathy actions** (surface obstacles): [Challenge Identification](../elements/challenge-identification.md). Teachers identify which empathy actions and blind spots they might pursue in their practice.
+5. **Prepare the interview** (plan contact): no wiki element named. Only after the identity and values reflection do teachers select and approach a student and set learning goals for the interview beforehand.
+6. **Student interview** (elicit student voice): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Teachers interview the student, aware that their own identity and role as teacher shape what is shared.
+7. **Reflect on teacher influence** (examine influence): [Reflection](../elements/reflection.md). In Step 4, teachers examine how their identity and role as teacher affected what the student shared.
+8. **Close and plan forward** (consolidate and apply): no wiki element named. Teachers close the empathy exercise by reflecting on surprises, systemic oppression, and short- and long-term design goals.
+
 ## Examples
 
 - [Close the empathy exercise by reflecting on surprises, systemic oppression, and short- and long-term design goals](../strategies/empathy-exercise-reflection-and-forward-planning.md)

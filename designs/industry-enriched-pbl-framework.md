@@ -40,6 +40,16 @@ The article's I-PBL framework couples active project work with sustained industr
 ### Claims
 - [Ipbl Curriculum 40 Percent Pbl Five Industry Interactions](../claims/ipbl-curriculum-40-percent-pbl-five-industry-interactions.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structures the redesigned undergraduate STEM course as team projects launched from real-world industry challenges, with sustained inquiry into those problems and industry mentorship and project review serving as the milestone feedback that drives the tangible products
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Industry challenge** (engage): [Problem Scenario](../elements/problem-scenario.md). Take on a real-world industry challenge framed as a course project.
+2. **Team project work** (collaborate): no wiki element named. Work in interdisciplinary teams to solve the problem as a project.
+3. **Industry mentorship** (mentored): no wiki element named. Carry out the project with sustained mentorship from industry professionals.
+4. **Project review** (reviewed): [Performance-Based Assessment](../elements/performance-based-assessment.md). Have the completed project reviewed by industry professionals.
+
 ## Related Designs
 - 
 

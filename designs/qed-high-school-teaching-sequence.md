@@ -41,6 +41,13 @@ The article introduces a multi-part teaching sequence that brings Particle Physi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Atomic structure and the electron** (foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Start from atomic structure and the discovery of the electron.
+2. **Electromagnetic interaction** (extension): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move through the electromagnetic interaction.
+3. **Waves, duality and photons** (bridge): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Cover electromagnetic waves, wave-particle duality and photons.
+4. **QED culmination** (culmination): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Culminate in the QED description of charges interacting through photon exchange.
+
 ## Related Designs
 - 
 

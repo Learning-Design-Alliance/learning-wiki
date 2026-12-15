@@ -41,6 +41,12 @@ An instructional treatment that draws learners' attention to selected French nou
 ### Claims
 - [Ffi Noun Endings Improves Gender Attribution](../claims/ffi-noun-endings-improves-gender-attribution.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded subject-matter lessons** (context): no wiki element named. Learners continue regular subject-matter instruction in which the treatment is embedded over approximately 9 hours across a 5-week period.
+2. **Attend to noun endings** (focus attention): [Attention](../elements/attention.md). Learners' attention is drawn to selected French noun endings that reliably predict grammatical gender.
+3. **Practice gender attribution** (practice): [Practice](../elements/practice.md). Learners practice associating noun endings with gender attribution.
+
 ## Related Designs
 - 
 

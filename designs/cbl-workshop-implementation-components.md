@@ -39,6 +39,12 @@ The article enumerates, in Table 1, the components it deems key to implementing 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-workshop preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Receive the designated case and facilitator guide one week before the workshop.
+2. **Facilitated CBL workshop** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through the designated clinical case in groups of 8 while facilitators pose questions and clarify concepts.
+3. **Post-workshop feedback** (evaluate): no wiki element named. Give feedback on the workshop one day after it ends.
+
 ## Related Designs
 - Student Led Cbl Workshop Bsmd
 

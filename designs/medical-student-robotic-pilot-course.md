@@ -41,6 +41,13 @@ A four-component course: a 1-h online module introducing "components of the da V
 ### Claims
 - [Pilot Robotic Course Implemented Senior Students](../claims/pilot-robotic-course-implemented-senior-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online module** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the da Vinci Xi platform's components, terminology, and basic features before hands-on work.
+2. **Robot overview** (Demonstrate): no wiki element named. IS-led overview of the robot with docking and instrument-exchange practice.
+3. **Console skills practice** (Drill): [Part-task practice](../elements/part-task-practice.md). Practices isolated console skills such as ring transfer, suturing, and SimNow tasks.
+4. **Bedside-assist simulation** (Simulate): [Simulation](../elements/simulation.md). Faculty-led simulation of bedside-assist tasks including instrument introduction around an obstacle, instrument exchange, and camera cleaning.
+
 ## Related Designs
 - 
 

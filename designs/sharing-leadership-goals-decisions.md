@@ -40,6 +40,13 @@ Drawing on Packard et al. and the sharing concept, the article structures the ex
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Renegotiate shared leadership** (renegotiates leadership): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Renegotiate shared team leadership at each case conference, assigning it to the profession with the greatest expertise in the patient's health issues.
+2. **Information exchange** (exchanges information): [Collaborative Discussion](../elements/collaborative-discussion.md). Exchange information across professions so that each profession's approach becomes apparent.
+3. **Prioritise objectives and decisions** (prioritises decisions): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Prioritise shared objectives and decisions together on the basis of the exchanged information.
+4. **Develop interprofessional care plan** (develops plan): no wiki element named. Develop an interprofessional care plan aligned with current evidence, with all participants contributing.
+
 ## Related Designs
 - 
 

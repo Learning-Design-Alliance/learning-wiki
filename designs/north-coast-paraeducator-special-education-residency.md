@@ -40,6 +40,13 @@ The Humboldt County Office of Education and Humboldt State University launched t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter while employed** (recruit): no wiki element named. Enrolls working special education paraeducators who keep their jobs and salaries during the residency.
+2. **Mentored classroom practice** (supervised practice): [Coaching](../elements/coaching.md). Guarantees at least 50% of every day in a class setting working with a special education mentor teacher.
+3. **Evening coursework** (instruct): no wiki element named. Has residents attend evening courses, with remotely located residents using distance learning tools.
+4. **Credential completion** (certify): no wiki element named. Prepares residents for the full special education credential and certification.
+
 ## Related Designs
 - [Reallocate Roles And Budget Lines For Residents](../strategies/reallocate-roles-and-budget-lines-for-residents.md)
 

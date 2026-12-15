@@ -47,6 +47,18 @@ A six-hour medicine education study module ('Flu'), part of the course 'Teaching
 ## Patterns Used
 - [WebQuest](../patterns/webquest.md): running the flu module as a structured inquiry in which student teachers are oriented with three teacher-provided websites on flu symptoms, home resources and self-care medicines, work through the scaffolded Scenario–Inquiry–Decision-making stages in the Google Sites presentation template, and produce an annotated presentation artifact
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial writings** (activate): no wiki element named. Write initial writings on medicine education in the shared blog before the module work begins.
+2. **Orientation on provided websites** (orient): [Hypertext Navigation](../elements/hypertext-navigation.md). Get oriented by exploring the three teacher-provided websites on flu symptoms, home resources and self-care medicines.
+3. **Scenario stage** (situate): [Problem Scenario](../elements/problem-scenario.md). Take up the flu case in the Scenario stage of the Google Sites presentation template.
+4. **Inquiry stage** (investigate): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Seek and evaluate information on flu and medicines together in the Inquiry stage.
+5. **Decision-making stage** (decide): [Argument Construction](../elements/argument-construction.md). Work through the scaffolded stages to reach and justify decisions in the Decision-making stage.
+6. **Annotate and upload presentation** (produce): no wiki element named. Annotate the completed presentation and upload it to the Google Docs environment as the module artifact.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

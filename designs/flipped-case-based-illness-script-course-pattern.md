@@ -42,6 +42,17 @@ A course-level instructional pattern in which students study pre-learning materi
 - [Preclinical Students Positive Response Flipped Clinical Reasoning](../claims/preclinical-students-positive-response-flipped-clinical-reasoning.md) [+M]
 - [Focus Group Benefits Challenges Flipped Reasoning](../claims/focus-group-benefits-challenges-flipped-reasoning.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Study pre-learning materials uploaded at least a week before class.
+2. **Pre-class quiz** (assess): [Practice Testing](../elements/practice-testing.md). Take quizzes on the pre-learning material before class.
+3. **Worksheet-guided case discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). Complete illness script worksheets through collaborative group discussion of authentic clinical cases.
+4. **Presentation and feedback** (present): no wiki element named. Present their case work and receive feedback on it.
+5. **Reflective journal** (reflect): no wiki element named. Write reflective journals afterward, supported by rubrics.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

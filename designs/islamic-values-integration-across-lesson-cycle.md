@@ -39,6 +39,13 @@ In the experimental class, integration was not a single add-on but a design wove
 ### Claims
 - [Islamic Values Integration Improves Science Learning Results](../claims/islamic-values-integration-improves-science-learning-results.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Verse opening** (orient): [Assigned Readings](../elements/assigned-readings.md). Learners begin the lesson cycle by reading Qur'an verses selected in advance for the science topic.
+2. **Values-embedded instruction** (instruct): [Provide guidance](../elements/provide-guidance.md). Learners are taught and reinforced in the science content with Islamic values embedded in the material and process.
+3. **Faith-linked conclusions** (connect): [Integration](../elements/integration.md). Learners close the lesson by linking natural events to Allah's power.
+4. **Integrated evaluation** (assess): [Assess performance](../elements/assess-performance.md). Learners are evaluated with items that integrate Qur'an or Hadith with science concepts.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,11 @@ The article organises its simulation training programme around "the main topics 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation scenario** (engage): [Simulation](../elements/simulation.md). Learners work through clinical scenarios with a patient simulator or interpersonal communication simulations in the patient's clinical environment.
+2. **Evaluate and propose solutions** (reflect): [Debrief](../elements/debrief.md). Participants and observers evaluate the session and propose solutions to the problems identified during it.
+
 ## Related Designs
 - 
 

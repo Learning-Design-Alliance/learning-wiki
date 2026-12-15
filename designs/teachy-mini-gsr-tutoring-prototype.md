@@ -43,6 +43,16 @@ Teachy Mini is a generative social robot tutoring prototype built on the open-so
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): The design is a conversational software tutor (embodied robot) that runs a tutoring session over lecture content, adapting how much it gives away through state detection and state-specific scaffolding instructions while keeping the learner reasoning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Onboarding profile** (profile): no wiki element named. Answers a seven-question onboarding conversation so the robot can build a learner profile.
+2. **Slide-grounded explanation** (explain): no wiki element named. Hears lecture content explained, grounded in the uploaded PDF lecture slides.
+3. **Socratic questioning** (question): [Structured Questioning](../elements/structured-questioning.md). Works through research-methodologies content while the robot keeps the learner reasoning via Socratic questioning.
+4. **State-sensitive scaffolding** (scaffold): no wiki element named. When frustration, confusion, or requests for depth are detected, the robot rephrases explanations with a concrete analogy.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 
 - [RALL-E robot-assisted language learning prototype](ralle-robot-language-learning-prototype.md)

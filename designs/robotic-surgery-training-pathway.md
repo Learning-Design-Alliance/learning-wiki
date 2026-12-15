@@ -45,6 +45,22 @@ The review proposes a structured, competency-based training pathway for novice r
 - [Expert Anchored Vr Benchmarks Modifiable](../claims/expert-anchored-vr-benchmarks-modifiable.md) [+M]
 - [R Osats Construct Validity Benchmark 14](../claims/r-osats-construct-validity-benchmark-14.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the novice surgeon's pathway as sequential stages—observation of experts, feedback-rich dry/wet-lab practice, competency-gated assessment, then supervised console work before independent practice
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe experts** (Observe): [Observation Shadowing](../elements/observation-shadowing.md). Start the pathway by watching expert robotic surgery before any hands-on role.
+2. **Assist live cases** (Assist): no wiki element named. Serve as patient-side assistant in real cases before console work.
+3. **Dry and wet lab skills** (Practice): [Simulation](../elements/simulation.md). Acquire basic robotic skills through hands-on practice in dry and wet lab settings.
+4. **Non-technical and team skills** (Collaborate): no wiki element named. Achieve individual and team-based non-technical skills alongside the technical curriculum.
+5. **Competency gate** (Prove): no wiki element named. Demonstrate proficiency and safety at the current level before being allowed to progress.
+6. **Supervised console training** (Perform): [Guided Practice](../elements/guided-practice.md). Train on the console in modular units under supervision.
+7. **Independent practice** (Perform): no wiki element named. Carry out robotic procedures independently after sign-off.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

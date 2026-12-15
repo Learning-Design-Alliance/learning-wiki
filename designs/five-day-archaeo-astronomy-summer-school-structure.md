@@ -43,6 +43,13 @@ The summer school followed a five-day arc: two days at Meden School introducing 
 ## Patterns Used
 - [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): structuring the five-day summer school around the archaeo-astronomy theme—rotating through disciplinary perspectives via introductory skill days, monument fieldwork, and university data analysis before students synthesize all targeted areas in their culminating presentations to parents
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill-building school days** (introduce & develop): [Experimentation](../elements/experimentation.md). Introduce the summer-school topics and develop the required skills at Meden School through practical experiments and competitions.
+2. **Monument field day** (fieldwork): [Research](../elements/research.md). Visit two ancient monuments to collect data for later analysis.
+3. **University analysis day** (analyze data): [Data Analysis](../elements/data-analysis.md). Analyse collected data in a workshop at CELS, Nottingham Trent University, including an observatory and planetarium visit.
+4. **Student-run presentation day** (synthesize & present): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Present to parents, with students in total control of the creative process, synthesizing all targeted areas.
+
 ## Related Designs
 
 - [Full-immersion day structure: morning background lectures, afternoon group laboratories, evening observation](full-immersion-lecture-lab-day-structure.md)

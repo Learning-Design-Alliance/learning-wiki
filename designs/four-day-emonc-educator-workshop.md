@@ -43,6 +43,16 @@ A four-day training (31 January – 3 February 2022, Moi University) for 30 midw
 - [Emonc Workshop Improved Educator Skills](../claims/emonc-workshop-improved-educator-skills.md) [+M]
 - [Workshop Increased Confidence Participatory Pedagogies](../claims/workshop-increased-confidence-participatory-pedagogies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (Deliver content): no wiki element named. Deliver EmONC training content through lectures as part of the participatory teaching methodologies.
+2. **Role plays** (Enact scenarios): [Role-Playing](../elements/role-playing.md). Have participants act out EmONC situations through role plays.
+3. **Plenary and small-group discussions** (Discuss together): no wiki element named. Discuss content and scenarios in plenary and small groups.
+4. **Scenarios** (Solve problems): no wiki element named. Work through structured EmONC scenarios.
+5. **Skills drills** (Practice skills): [Drill & Practice](../elements/drill-practice.md). Repeatedly practice EmONC skills on low-fidelity mannequins.
+6. **Small-group breakout practice** (Hands-on practice): [Practice](../elements/practice.md). Practice hands-on skills in small groups and give return demonstrations.
+7. **Targeted mentorship** (Support strugglers): [Provide guidance](../elements/provide-guidance.md). Give extra guidance to participants who need it.
+
 ## Related Designs
 - 
 

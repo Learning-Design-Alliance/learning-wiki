@@ -39,6 +39,14 @@ Three 70-minute corpus-assisted lesson plans, each targeting the same eight card
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Corpus handout study** (present corpus evidence): no wiki element named. Study handouts giving normalized frequencies and morphological breakdowns for each of the eight cardiovascular terms.
+2. **Concordance line analysis** (inspect patterns): [Data Analysis](../elements/data-analysis.md). In pairs, work through 10–15 concordance lines per term from the COCA Medical subcorpus, highlighting syntactic, collocational, and discourse-level patterns.
+3. **Pair pattern highlighting** (notice regularities): [Data Analysis](../elements/data-analysis.md). With a partner, mark how target terms behave syntactically, collocationally, and at the discourse level.
+4. **Collocation sentence writing** (produce language): [Practice](../elements/practice.md). Write sentences using the top-5 collocations for each term, such as treat embolism.
+5. **Post-teaching activity** (consolidate learning): no wiki element named. Complete the post-teaching activities that follow the corpus-based teaching of the eight terms.
+
 ## Related Designs
 - [Sequenced Frequency Then Concordancing Curriculum](../strategies/sequenced-frequency-then-concordancing-curriculum.md)
 

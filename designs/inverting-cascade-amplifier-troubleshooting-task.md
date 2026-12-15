@@ -39,6 +39,12 @@ A two-stage op-amp circuit designed to study both the iterative and strategic as
 ### Claims
 - [Comparison Good Enough Agreement Localizes Faults](../claims/comparison-good-enough-agreement-localizes-faults.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient on schematic** (present problem): [Problem Presentation](../elements/problem-presentation.md). Students receive the two-stage op-amp schematic with the whole-circuit gain expression but no per-stage gains.
+2. **Localize the faults** (diagnose): no wiki element named. Students apply the Split-Half strategy early to narrow both planted faults to Stage 2.
+3. **Repair the circuit** (repair): no wiki element named. Students complete the troubleshooting by diagnosing and repairing the malfunctioning circuit.
+
 ## Related Designs
 - 
 

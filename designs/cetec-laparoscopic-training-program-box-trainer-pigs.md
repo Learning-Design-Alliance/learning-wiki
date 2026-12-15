@@ -42,6 +42,11 @@ A structured laparoscopic skills program at the Centro de Experimentação e Tre
 - [Resident Self Rated Laparoscopic Skill Improved After Training](../claims/resident-self-rated-laparoscopic-skill-improved-after-training.md) [+M]
 - [Preceptor Rated Laparoscopic Skill Improved After Training](../claims/preceptor-rated-laparoscopic-skill-improved-after-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Box trainer and bench exercises** (automate basics): [Part-task practice](../elements/part-task-practice.md). Residents practice eye-hand coordination, dissection, and suturing in isolated box trainer and bench exercises.
+2. **Pig surgery** (apply skills): [Guided Practice](../elements/guided-practice.md). Residents perform surgeries in pigs with the same experienced preceptors assisting throughout.
+
 ## Related Designs
 - 
 

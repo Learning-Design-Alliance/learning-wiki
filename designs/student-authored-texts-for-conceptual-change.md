@@ -51,6 +51,15 @@ A literacy-instruction pattern in which students research a concept in voluntary
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running conceptual change as repeatable cycles where each student first commits to their own written interpretation, juxtaposes it with peers' texts and prior knowledge, questions each other's conceptions, and revises after peer and teacher feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group research** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students research a shared concept in voluntary groups.
+2. **Individual writing** (generate): [Student-Written Texts](../elements/student-written-texts.md). Each student writes an individual interpretation of the concept.
+3. **Exchange and compare** (compare): no wiki element named. Students exchange written interpretations across groups and compare them with peers' texts and their prior knowledge.
+4. **Collective concept mapping** (consolidate): [Collective Concept Mapping](../elements/collective-concept-mapping.md). Groups pool individual interpretations to build collective concept maps.
+5. **Questioning conceptions** (challenge): [Conceptual Questioning](../elements/conceptual-questioning.md). Peers question each other's conceptions of the concept.
+6. **Revision after feedback** (revise): no wiki element named. Students revise their interpretations after peer and teacher feedback.
+
 ## Examples
 
 - [Use Student-Written Texts in Literacy Instruction](../strategies/use-student-written-texts-in-literacy-instruction.md)

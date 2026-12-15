@@ -42,6 +42,17 @@ The article grounds the Quantum Dice design in four complementary accounts. The 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spin-first start** (orient): no wiki element named. Begins with simple small quantum systems, emphasising concepts while minimising early mathematics.
+2. **Hands-on dice interaction** (embody): [Concrete Modeling](../elements/concrete-modeling.md). Physically manipulates the haptic dice as material anchors for abstract quantum ideas.
+3. **Analogical mapping** (connect): [Analogies](../elements/analogies.md). Maps familiar, visible base domains onto abstract quantum concepts.
+4. **Explicit mapping guidance** (scaffold): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Has the analogy-to-quantum mapping made explicit, with the analogy's limitations discussed.
+5. **Model construction cycle** (refine): [Model Revision](../elements/model-revision.md). Constructs, tests, and refines mental models of QP phenomena.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

@@ -45,6 +45,14 @@ A reusable workshop design for specialist ethics training: a one-day, face-to-fa
 - [Data Linkage Workshop Significant Pre Post Gains](../claims/data-linkage-workshop-significant-pre-post-gains.md) [+M]
 - [Larger Group Sizes Lower Learning Gains](../claims/larger-group-sizes-lower-learning-gains.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic presentations** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners are taught the workshop content through didactic presentations.
+2. **Group work** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Participants work in small groups where feedback, guidance and reinforcement are preserved.
+3. **Case studies** (apply): [Case Study](../elements/case-study.md). Learners analyze case-studies using materials tailored to local legislation.
+4. **Problem-solving activities** (solve): no wiki element named. Learners work through problem-solving activities with data linkage unit staff on hand to answer technical questions.
+5. **Later review** (review): no wiki element named. Participants use the handout booklet in later reviews after the workshop day.
+
 ## Related Designs
 - 
 

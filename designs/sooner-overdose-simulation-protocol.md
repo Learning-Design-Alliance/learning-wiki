@@ -42,6 +42,13 @@ A three-component simulation protocol — standardized video briefing, a staged 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running the overdose training as a standardized video briefing, an enacted near-fatal overdose scenario on a manikin, and a PEARLS-adapted debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video prebrief** (Prepare): no wiki element named. Watches a standardized video briefing that sets up the overdose response before the scenario.
+2. **Overdose scenario enactment** (Enact): [Simulation](../elements/simulation.md). Responds to a near-fatal overdose on a SimMan ALS manikin in a staged bedroom, administering intranasal naloxone and performing chest compressions.
+3. **PEARLS-adapted debrief** (Reflect): [Debrief](../elements/debrief.md). Examines what happened in the enacted scenario through a PEARLS-adapted debriefing.
+4. **Scored performance review** (Assess): [Assess performance](../elements/assess-performance.md). Has the video-recorded resuscitation performance scored by two clinicians blinded to allocation.
+
 ## Related Designs
 - 
 

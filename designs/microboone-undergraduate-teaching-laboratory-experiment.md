@@ -47,6 +47,13 @@ A third-year undergraduate laboratory project, "Study of muon-neutrino oscillati
 - [Student Ml No Significant Improvement Over Sequential Selection](../claims/student-ml-no-significant-improvement-over-sequential-selection.md) [+M]
 - Toy Analysis Limited Sensitivity Lsnd Miniboone [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Derive oscillation theory** (grounding): no wiki element named. Derive the neutrino oscillation theory that the analysis rests on.
+2. **Build event selections** (selecting): [Data Analysis](../elements/data-analysis.md). Build Python event selections and optional machine-learning classifiers on the reduced-scale MicroBooNE data.
+3. **Test hypotheses** (testing): [Hypothesis Testing](../elements/hypothesis-testing.md). Apply oscillation weights and run chi-squared hypothesis tests against the data.
+4. **Visualise results** (presenting): [Creating Visual Representations](../elements/creating-visual-representations.md). Visualise the analysis results and show them to demonstrators.
+
 ## Related Designs
 - 
 

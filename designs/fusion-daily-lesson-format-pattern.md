@@ -42,6 +42,17 @@ The Daily Lesson Format is the lesson-level structure of Fusion Reading that ens
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (retrieve): [Practice Testing](../elements/practice-testing.md). Opens the session with a scored vocabulary question about the class novel.
+2. **Thinking Reading** (model): [Expert Modeling](../elements/expert-modeling.md). Has the teacher model expert reading behaviors.
+3. **Explicit Instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). Teaches the strategy through explain, model, practice, and feedback.
+4. **Vocabulary** (build vocabulary): no wiki element named. Devotes a timed block to vocabulary learning.
+5. **Wrap-up** (assess): [Formative Assessment](../elements/formative-assessment.md). Checks the main skill with an exit ticket and previews the next lesson.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 
 - Fusion Reading Program Element

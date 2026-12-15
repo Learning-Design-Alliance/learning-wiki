@@ -43,6 +43,15 @@ The inquiry lesson follows a three-step structure: generating hypotheses, conduc
 ### Claims
 - [Inquiry Lesson Improves Balance Beam Accuracy](../claims/inquiry-lesson-improves-balance-beam-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hypothesis generation** (elicits predictions): no wiki element named. Children generate hypotheses about the balance beam before experimenting.
+2. **Explicating predictions** (commits learners): [Prediction](../elements/prediction.md). Children state their predictions explicitly before gathering evidence.
+3. **Virtual-lab experimentation** (tests hypotheses): [Experimentation](../elements/experimentation.md). Children manipulate one variable in the virtual lab while keeping the other constant.
+4. **Perceiving evidence** (delivers feedback): [Immediate Feedback](../elements/immediate-feedback.md). The virtual lab shows the effect of manipulations on the beam so children perceive the evidence.
+5. **Drawing conclusions** (verifies understanding): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Children verify or falsify their understanding based on the self-generated evidence.
+6. **Explanation and quiz** (consolidates learning): [Practice Testing](../elements/practice-testing.md). A final explanation and short quiz with feedback consolidate the learned content.
+
 ## Related Designs
 - 
 

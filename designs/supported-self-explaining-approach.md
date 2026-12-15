@@ -42,6 +42,15 @@ The article distinguishes three forms of self-explaining: spontaneous, elicited,
 - [Supported Self Explaining Improves Explanation Quality](../claims/supported-self-explaining-improves-explanation-quality.md) [+M]
 - [Working Memory Compensatory Moderator Self Explaining](../claims/working-memory-compensatory-moderator-self-explaining.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model explanations** (model): [Modeling](../elements/modeling.md). Tutors model high-quality explanations for learners to process.
+2. **Analyze and apply explanations** (practice): [Self-Explanation](../elements/self-explanation.md). Learners practice analyzing and applying the explanations already created for them.
+3. **Elaborate and discuss** (elaborate): [Elaboration](../elements/elaboration.md). Tutors encourage learners to elaborate on and discuss the explanations.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

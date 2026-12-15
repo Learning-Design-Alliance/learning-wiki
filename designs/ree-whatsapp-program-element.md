@@ -42,6 +42,13 @@ The treatment condition was a weekly REE series of "duration of 10 weeks which l
 - [Ree Stress Reduction Maintained Followup](../claims/ree-stress-reduction-maintained-followup.md) [+M]
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly WhatsApp REE session** (deliver): no wiki element named. Join a 75-minute virtual REE session on WhatsApp each week for ten weeks.
+2. **Therapeutic techniques** (teach coping): no wiki element named. Are exposed to therapeutic techniques for managing stress.
+3. **ABCDE model illustration** (illustrate): [Demonstration](../elements/demonstration.md). See the ABCDE model applied to show how students can handle stress.
+4. **Homework assignment** (practice): no wiki element named. Complete the homework assignments given at the end of every session.
+
 ## Related Designs
 
 - [Structured 14-week group-based CBT-MBSR intervention program](cbt-mbsr-14-week-group-program.md)

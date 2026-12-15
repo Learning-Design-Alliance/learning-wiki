@@ -41,6 +41,12 @@ The article adopted Walker's Naturalistic Model to develop the WRD curriculum fr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform** (describe consensus): no wiki element named. Describes consensus of concepts, knowledge or learning experiences on WRD.
+2. **Deliberation** (reach consensus): [Consensus Building](../elements/consensus-building.md). Identifies which concepts or knowledge and learning experiences are needed or essential on WRD through two rounds of focus groups.
+3. **Design** (build framework): no wiki element named. Uses the seven essential learning themes to design the local curriculum framework.
+
 ## Related Designs
 - 
 

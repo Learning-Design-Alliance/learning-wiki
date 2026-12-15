@@ -41,6 +41,13 @@ The task follows "a skills-based approach to laboratory work, emphasizing the ro
 ### Claims
 - [Open Target Engagement And Data Window Pitfalls](../claims/open-target-engagement-and-data-window-pitfalls.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pick a signal** (choose focus): no wiki element named. Picks their own periodic signal at home or on campus to investigate.
+2. **Design the measurement** (plan): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Designs the measurement themselves, with the design left open for students to decide.
+3. **Collect accelerometer data** (measure): [Experimentation](../elements/experimentation.md). Collects accelerometer data from the chosen signal using phyphox.
+4. **Analyze with DFT** (analyze): [Data Analysis](../elements/data-analysis.md). Analyzes the recorded signal with a DFT in the Jupyter notebook.
+
 ## Related Designs
 - 
 

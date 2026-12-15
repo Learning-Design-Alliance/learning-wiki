@@ -43,6 +43,12 @@ A basketball teaching program implementing the HPECM with senior high school stu
 - [Hpecm Improves Physical Fitness Mixed](../claims/hpecm-improves-physical-fitness-mixed.md) [+M]
 - [Hpecm Improves Motor Cognition](../claims/hpecm-improves-motor-cognition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motor skill instruction** (instruct skills): [Practice](../elements/practice.md). Build basketball motor skills through structured instruction applied in practical and competitive scenarios.
+2. **Fitness exercises** (build fitness): [Physical Education](../elements/physical-education.md). Develop physical fitness with diversified, enjoyable, and compensatory exercises.
+3. **Motor cognition knowledge** (deliver knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Learn related motor-cognitive knowledge through PowerPoint presentations and teacher emphasis during warm-ups.
+
 ## Related Designs
 - 
 

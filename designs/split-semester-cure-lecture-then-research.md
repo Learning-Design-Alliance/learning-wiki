@@ -45,6 +45,15 @@ The course is organized as a two-phase pattern: students first build foundationa
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the semester so students first build foundational plasma-physics knowledge through lectures, homework, and a midterm, then apply it by executing an authentic unsolved research investigation in the laboratory
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational instruction** (build foundations): no wiki element named. Build foundational plasma-physics knowledge through lectures and homework in the first half of the semester.
+2. **Midterm exam** (assess foundations): [Summative Assessment](../elements/summative-assessment.md). Close the lecture-based first half with a midterm exam before the research begins.
+3. **Authentic research investigation** (apply knowledge): [Research](../elements/research.md). Apply course content by executing an authentic unsolved plasma-physics research investigation in the laboratory.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [PHYS 2150 photovoltaics CURE: a three-phase, in-person experimental physics CURE partnered with a national laboratory](phys2150-photovoltaics-cure-element.md)

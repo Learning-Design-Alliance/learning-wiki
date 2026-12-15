@@ -44,6 +44,17 @@ The course-chapter organizes two weeks of study so that lectures, interactive pr
 - [Quantum Chapter Enrollment Increase 24 Percent](../claims/quantum-chapter-enrollment-increase-24-percent.md) [+M]
 - [Quantum Chapter Approval Grades Ratings](../claims/quantum-chapter-approval-grades-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (present content): [Lectures](../elements/lectures.md). Attend 4 hours of lectures each week on the quantum topics.
+2. **Interactive problem-solving** (apply knowledge): [In-Class Activities](../elements/in-class-activities.md). Solve problems interactively in tight coupling with the lectures.
+3. **Guided first lab** (scaffold practice): [Guided Practice](../elements/guided-practice.md). Get introduced to projects, materials and simulators in a guided lab class.
+4. **Lab classes** (hands-on practice): [Simulation](../elements/simulation.md). Work hands-on with simulators in weekly 3-hour lab classes.
+5. **Autonomous project work** (independent application): [Independent Study](../elements/independent-study.md). Carry out the practical project autonomously after the guided lab.
+
+## Principles Applied
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

@@ -48,6 +48,16 @@ The writing workshop is defined in the article as "a process-based approach for 
 ## Patterns Used
 - [Workshop Model](../patterns/workshop-model.md): structuring each writing session as a mini-lesson followed by sustained writing and rewriting time with the teacher guiding and conferring, then a sharing/celebration time such as an author's chair
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mini-lesson** (instruct): no wiki element named. Opens each session with a short mini-lesson before independent writing.
+2. **Sustained writing** (produce): no wiki element named. Write for a sustained stretch while the teacher guides and confers.
+3. **Rewriting** (revise): [Revision](../elements/revision.md). Rewrite drafts as the recursive writing process loops back.
+4. **Author's chair** (share): [Whole-Class Sharing](../elements/whole-class-sharing.md). Present finished work to the class in a sharing or celebration time.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 
 - [Social-constructionist collaborative writing classroom](social-constructionist-collaborative-writing-classroom.md)

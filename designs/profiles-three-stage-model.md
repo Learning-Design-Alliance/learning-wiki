@@ -44,6 +44,15 @@ The PROFILES Three Stage Model is a science-education approach that organises le
 - [Structuring Supports Argumentation Decision Making Stage](../claims/structuring-supports-argumentation-decision-making-stage.md) [+M]
 - [Scaffolding Improves Information Seeking In Collaborative Inquiry](../claims/scaffolding-improves-information-seeking-in-collaborative-inquiry.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario Stage** (motivate): [Problem Scenario](../elements/problem-scenario.md). Arouses students’ intrinsic motivation through a student-familiar, socio-scientific context.
+2. **Inquiry Stage** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Offers a meaningful inquiry-based learning environment.
+3. **Decision-making Stage** (decide): [Decision-Making](../elements/decision-making.md). Uses science learning in deciding on socio-scientific issues.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

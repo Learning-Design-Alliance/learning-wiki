@@ -42,6 +42,13 @@ A brief faculty development session in which clinical supervisors practise givin
 - [Brief Feedback Training Raises Resident Rated Feedback Quality](../claims/brief-feedback-training-raises-resident-rated-feedback-quality.md) [+M]
 - [Training Increased Extensive Written Feedback Proportion](../claims/training-increased-extensive-written-feedback-proportion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch video fragments** (observe): [Video-Based Reflection](../elements/video-based-reflection.md). Watch video fragments of resident–patient interactions to analyse.
+2. **Prepare feedback focus** (prepare): no wiki element named. Choose a competency to focus feedback on and identify strengths and improvement points.
+3. **Role-play feedback** (practise): [Role-Playing](../elements/role-playing.md). Take turns giving feedback in simulated conversations with trainers playing the resident.
+4. **Guided group discussion** (debrief): [Debrief](../elements/debrief.md). Join group discussions from which key learning points are synthesised.
+
 ## Related Designs
 - 
 

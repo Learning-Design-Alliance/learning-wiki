@@ -38,6 +38,18 @@ The article frames VLab-HV's pedagogy as constructivist: "The pedagogical design
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Start Room** (orient): [Advance Organizers](../elements/advance-organizers.md). Students start in a Start Room with scientist biographies linked to SI units and HV laws.
+2. **Vending machine quizzes** (practice): [Practice Testing](../elements/practice-testing.md). A vending machine dispenses quizzes that reward correct answers with points.
+3. **AI robot guidance** (guide): [Guided Practice](../elements/guided-practice.md). AI-driven robots give learners procedural guidance as they interact.
+4. **Lecture zone** (instruct): no wiki element named. Learners visit a lecture zone with safety posters.
+5. **Recreation zone** (decompress): [Create a Low-Stress Environment](../elements/create-a-low-stress-environment.md). A recreation zone's calming decor mitigates cognitive overload during extended sessions.
+6. **Horror event** (anchor): [Gain attention](../elements/gain-attention.md). A scripted horror event acts as a memorable learning marker.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

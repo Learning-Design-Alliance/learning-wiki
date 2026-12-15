@@ -45,6 +45,17 @@ The article's theoretical contribution positions generative AI tools within Kolb
 - [Cognitive Partnership 6 8 Week Maturation](../claims/cognitive-partnership-6-8-week-maturation.md) [~M]
 - [Within this LMS-integrated design, personalised GPT use fell into four recurring cognitive partnership roles: conceptual tutor, co-designer, reflective mirror, and cognitive challenger](../claims/gpt-cognitive-partner-typology-four-roles.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft with AI** (draft): [Application](../elements/application.md). Learners draft their EFL/ESL writing with a personalised GPT acting as a cognitive partner and co-designer.
+2. **Ethical reflection** (reflect): [Integration](../elements/integration.md). Learners reflect on the ethics of their AI use, with the AI serving as a metacognitive mirror under the Ethical Integration Protocol.
+3. **Peer discussion** (discuss): no wiki element named. Learners discuss their drafts and AI use with peers as part of the weekly experiential cycle.
+4. **Revise writing** (revise): [Review](../elements/review.md). Learners revise their drafts in light of reflection and peer discussion, repeating the cycle weekly.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 - 
 

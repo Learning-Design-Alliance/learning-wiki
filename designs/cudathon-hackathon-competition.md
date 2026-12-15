@@ -39,6 +39,12 @@ A hackathon-format competition introduced in the 2015–2016 academic year in th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practical sessions** (build skill): [Practice](../elements/practice.md). Students learn CUDA massively parallel programming in hands-on practical sessions.
+2. **Group project** (apply): [Problem Scenario](../elements/problem-scenario.md). Groups design CUDA solutions for a given problem across three project phases.
+3. **CUDATHON day** (compete): [Performance-Based Assessment](../elements/performance-based-assessment.md). Groups compete with CUDA-implemented solutions for the best computer performance, with an extra evaluation point available.
+
 ## Related Designs
 - 
 

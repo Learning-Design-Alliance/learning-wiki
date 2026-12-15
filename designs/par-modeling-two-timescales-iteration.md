@@ -41,6 +41,16 @@ This pattern combines PAR's small-scale revision cycles with Modeling Instructio
 ### Claims
 - [Modeling Revision Prompts Assumption Change](../claims/modeling-revision-prompts-assumption-change.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open-ended inquiry lab** (launch inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Begin the modeling unit with an open-ended, phenomenological lab on the 100 m dash scenario.
+2. **PAR homework revision cycles** (revise solutions): [Revision](../elements/revision.md). Complete out-of-class PAR homework on the same scenario, revising solutions in small-scale cycles.
+3. **Model refinement arc** (refine models): [Model Revision](../elements/model-revision.md). Revisit the same scenario under constant velocity and then uniform acceleration models, iterating and revising across the course.
+
+## Principles Applied
+- [Modeling](../principles/modeling.md)
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

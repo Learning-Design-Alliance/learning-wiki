@@ -47,6 +47,13 @@ The design consists of a body-scale number line (a 20' × 4' paper roll displayi
 ## Patterns Used
 - [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): The design cycles Grade 7 students between an embedded first-person viewpoint (walking the body-scale number line, facing and moving per the operation) and an external viewpoint of the same system (the desk-scale number line with a puppy figurine re-enacting the walk), and has them reconcile the two frames when stuck on the desk-scale line by returning to the body-scale line to validate answers, achieving perspectival mutuality
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient on the body-scale line** (orient): [Act It Out](../elements/act-it-out.md). Stand on the first number in the problem and face the addition or subtraction direction.
+2. **Walk the operation** (enact): [Act It Out](../elements/act-it-out.md). Walk forwards or backwards according to the second number's sign, taking as many steps as its absolute value.
+3. **Re-enact on the desk-scale line** (external view): [Concrete Modeling](../elements/concrete-modeling.md). Move the puppy figurine along the scaled-down line to re-enact the walk from an external viewpoint.
+4. **Return to the body-scale line** (reconcile): [Self-Assessment](../elements/self-assessment.md). When stuck on the desk-scale line, go back to the body-scale line to validate the answer.
+
 ## Related Designs
 
 - [Perspectival coordination framework: egocentric-to-allocentric coordination as the cognitive process of symbol grounding in embodied mathematics designs](egocentric-allocentric-perspectival-coordination.md)

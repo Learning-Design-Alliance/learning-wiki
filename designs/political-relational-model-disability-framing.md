@@ -39,6 +39,12 @@ The study situated disability in a political/relational model influenced by femi
 ### Claims
 - [Survey Definite Growth Rethinking Disability](../claims/survey-definite-growth-rethinking-disability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reframing disability** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Situates disability in a political/relational model in place of the traditional medical model of diagnosing and fixing deficits.
+2. **Engaging with texts and movement history** (expose): [Assigned Readings](../elements/assigned-readings.md). Has educators encounter the disability rights movement and critical disability texts alongside the framing.
+3. **Reassessing deficit views** (disrupt): no wiki element named. Prompts educators to reassess their deficit views of disabled mathematics learners.
+
 ## Related Designs
 - 
 

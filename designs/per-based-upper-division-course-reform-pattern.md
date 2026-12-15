@@ -43,6 +43,9 @@ A course-level design pattern combining interactive engagement techniques (3-per
 - [Reformed Modern Physics Higher Qmcs Gains](../claims/reformed-modern-physics-higher-qmcs-gains.md) [+M]
 - [Reformed Course Eliminates Belief Decline](../claims/reformed-course-eliminates-belief-decline.md) [+M]
 
+## Patterns Used
+- [Peer Instruction](../patterns/peer-instruction.md): running conceptual questions through individual votes, 3-person consensus-group peer discussion, and revotes with clickers, about five questions per 50-minute class
+
 ## Related Designs
 - 
 

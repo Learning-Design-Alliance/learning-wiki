@@ -47,6 +47,12 @@ The article demonstrates that a targeted small-group number sense intervention f
 - [Number Sense Intervention Improves Kindergarten Math](../claims/number-sense-intervention-improves-kindergarten-math.md) [+S]
 - [Number Sense Intervention Large Effects 14 Of 20](../claims/number-sense-intervention-large-effects-14-of-20.md) [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group lessons** (instruct): [Small-Group Instruction](../elements/small-group-instruction.md). High-risk kindergartners receive targeted number sense teaching in small groups.
+2. **Compare and contrast** (compare): [Comparing Cases](../elements/comparing-cases.md). Learn number concepts through a compare and contrast approach with carefully chosen vocabulary.
+3. **Error correction** (correct): [Provide Feedback](../elements/provide-feedback.md). Have mistakes corrected by instructors trained in corrective techniques.
+
 ## Related Designs
 - 
 

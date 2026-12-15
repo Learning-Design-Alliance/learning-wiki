@@ -40,6 +40,12 @@ The article proposes that location-based augmented reality games can create a "p
 ### Claims
 - [Mad City Mystery Ar Argumentation Cases](../claims/mad-city-mystery-ar-argumentation-cases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AR investigation** (immerse): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Play a location-based augmented reality game that casts them as investigators in authentic scientific inquiry.
+2. **Narrative accounts** (develop): [Scientific Reasoning](../elements/scientific-reasoning.md). Develop narrative accounts of the scientific phenomena encountered during game play.
+3. **Scientific argumentation** (argue): [Argumentation](../elements/argumentation.md). Develop and argue scientific explanations, performing in adult scientific discourses.
+
 ## Related Designs
 - 
 

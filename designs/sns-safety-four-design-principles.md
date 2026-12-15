@@ -43,6 +43,15 @@ Through reflection on all eight studies, the authors revised their initial desig
 - [Authentic Own Profile No Added Value](../claims/authentic-own-profile-no-added-value.md) [+M]
 - [Active Parental Involvement Boys Behavior](../claims/active-parental-involvement-boys-behavior.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual reflection** (reflect): [Individual Reflection](../elements/individual-reflection.md). Learners reflect individually on SNS contact risks before any peer discussion.
+2. **Peer discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Learners discuss their individual reflections with classmates.
+3. **Homework with parents** (involve parents): no wiki element named. Learners complete a homework task in collaboration with parents.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

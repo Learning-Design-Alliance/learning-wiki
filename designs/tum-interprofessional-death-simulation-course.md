@@ -49,6 +49,15 @@ An interprofessional, simulation-based course ("Training Interprofessional Teams
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring the death simulation session as a three-phase arc: a 15-minute prebriefing on objectives and ground rules, real-time enactment of the resuscitation scenario on a high-fidelity manikin, and a two-hour structured debrief following Lederman's model to consolidate learning about death and self-care
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebriefing** (prepare): no wiki element named. Orients the interprofessional team to session objectives and ground rules while deliberately omitting any mention that the patient could die.
+2. **Resuscitation simulation** (enact): [Simulation](../elements/simulation.md). Runs the resuscitation scenario in real time on a high-fidelity manikin until a trainer delivers the patient's advance directive and participants stop resuscitation.
+3. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Examines the unexpected death, the termination of resuscitation, and self-care in a two-hour debrief following Lederman's three-stage model.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ The course augments traditional lectures, PowerPoint slides and live demonstrati
 - Physics In Films Higher Exam Scores [+M]
 - [Physics In Films Student Approval](../claims/physics-in-films-student-approval.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the assigned film** (prepare): no wiki element named. Views a full Hollywood film at home as homework before the related topics are discussed in class.
+2. **Screen the clip** (launch): [Video Prompts](../elements/video-prompts.md). Watches a short 5 to 8 minute clip from the film embedded in the class lecture.
+3. **Discuss and calculate** (analyze): [Class Discussion](../elements/class-discussion.md). Uses the clip as the scene for quantitative physics discussions and calculations.
+4. **Review the analysis** (review): no wiki element named. Studies the instructor's analysis of each clip posted on the course web site.
+
 ## Related Designs
 - 
 

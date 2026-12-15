@@ -41,6 +41,14 @@ A reusable lesson-level design in which each clinical operation is converted int
 ### Claims
 - [Procedural Pathway Informatization Nursing Training System](procedural-pathway-informatization-nursing-training-system.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quality requirements** (set standards): no wiki element named. Presents the fixed quality requirements the operation must meet.
+2. **Pre-operation preparation** (prepare): no wiki element named. Follows the pathway's step-by-step preparation instructions before the procedure.
+3. **Operation process** (perform): [Procedural Learning](../elements/procedural-learning.md). Performs the operation process as a regular stepwise routine.
+4. **Post-operation treatment** (wrap up): no wiki element named. Completes the post-operation treatment that closes out the procedure.
+5. **Effect evaluation** (assess): [Assess performance](../elements/assess-performance.md). Has the performed operation scored against detailed assessment standards.
+
 ## Related Designs
 - 
 

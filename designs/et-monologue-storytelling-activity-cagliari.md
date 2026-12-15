@@ -40,6 +40,12 @@ An informal-learning activity designed by the Educational Division of the Physic
 - [Storytelling Monologue Fosters Interest Learning Contemporary Physics](../claims/storytelling-monologue-fosters-interest-learning-contemporary-physics.md) [+M]
 - [Manova School Type Difference Monologue Poems](../claims/manova-school-type-difference-monologue-poems.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Storytelling monologue** (engage): no wiki element named. Students watch a researcher perform a 2030-set monologue with poems that introduces gravitational waves and the Einstein Telescope.
+2. **Physics explanation** (explain): no wiki element named. A researcher leads an explanation session unpacking the physics behind the story.
+3. **Debate** (argue): [Argumentation](../elements/argumentation.md). Students debate gravitational waves and the Einstein Telescope to re-elaborate the content they experienced.
+
 ## Related Designs
 - 
 

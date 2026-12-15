@@ -42,6 +42,12 @@ A preschool training pattern in which morphemes, rather than phonemes, are the w
 - [Morpheme Training Grade1 Word And Text Reading](../claims/morpheme-training-grade1-word-and-text-reading.md) [+M]
 - [Preschool Morpheme Training Grade6 Reading Comprehension](../claims/preschool-morpheme-training-grade6-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Affix identification** (recognise affixes): [Practice](../elements/practice.md). Learn to identify suffixes and prefixes in words during the play-like training sessions.
+2. **Compound recognition** (recognise compounds): [Practice](../elements/practice.md). Recognise the component words hidden inside compound words.
+3. **Morpheme manipulation** (manipulate morphemes): [Practice](../elements/practice.md). Tackle the most demanding activities by operating on morphemes themselves, such as deleting and reordering compound parts.
+
 ## Related Designs
 
 - [Word-family board-game training progressing from transparent to opaque compounds](word-family-board-game-compound-training.md)

@@ -41,6 +41,16 @@ A program of thematic immersion realized at the Taganrog institute of A. Chekhov
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquaintance training** (connect and orient): [In-Class Activities](../elements/in-class-activities.md). Students take part in a training on acquaintance, self-determination and identification of leaders.
+2. **Family tree reconstruction** (explore roots): [Creating Visual Representations](../elements/creating-visual-representations.md). Students reconstruct a family tree as part of the thematic day.
+3. **«That? Where? When?» game** (retrieve history knowledge): [Practice Testing](../elements/practice-testing.md). Students play the question game on stories of Russia.
+4. **Game elections** (practice civic choice): no wiki element named. Students act through a game election, taking on roles in a civic decision process.
+5. **Civil self-defense master class** (demonstrate skills): [Demonstration](../elements/demonstration.md). A master class shows students the bases of civil self-defense.
+6. **Film society meeting** (discuss and reflect): no wiki element named. Students meet in a film society as part of the thematic day.
+7. **Patriotic flashmob** (act publicly): [Act](../elements/act.md). Students carry out a patriotic flashmob as the culminating public action.
+
 ## Related Designs
 
 - [Three-tier system of priority forms of educational work for civil activity formation](three-tier-civil-activity-work-forms.md)

@@ -39,6 +39,13 @@ This lesson/task-level design pattern keeps the planner constantly aware of the 
 ### Claims
 - [Fieldtriporganizer Higher Usability Than Baseline](../claims/fieldtriporganizer-higher-usability-than-baseline.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Add a candidate item** (select): [Decision-Making](../elements/decision-making.md). Chooses a place or activity to include in the itinerary being built incrementally.
+2. **Regenerate the schedule** (recalculate): no wiki element named. Triggers the itinerary generator so the next feasibility estimate uses a refreshed, optimized schedule.
+3. **Read the feasibility semaphore** (signal): [Immediate Feedback](../elements/immediate-feedback.md). Sees a green or red marker and the updated spare time for the item just added.
+4. **Get the error explained** (correct): [Provide Feedback](../elements/provide-feedback.md). If the indication is disregarded and a scheduling error results, reads the application's explanation of the problem.
+
 ## Related Designs
 - 
 

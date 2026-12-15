@@ -41,6 +41,13 @@ A training program comprising "ten 40–50 min small-group sessions over five we
 - [Restructuring Training Improves Word Problem Solving](../claims/restructuring-training-improves-word-problem-solving.md) [+M]
 - [Delayed Training Effects Word Problems](../claims/delayed-training-effects-word-problems.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Difference sets** (compare): [Comparing Cases](../elements/comparing-cases.md). Learners verify and match statements about given situations, explaining differences and commonalities between them.
+2. **Dynamization Strategy** (reword): [Practice](../elements/practice.md). Learners work through structured learning activities on the Dynamization Strategy.
+3. **Inversion Strategy** (invert): [Practice](../elements/practice.md). Learners work through structured learning activities on the Inversion Strategy.
+4. **Generating descriptions** (generate): [Practice](../elements/practice.md). Learners generate different descriptions of given situations, without writing equations or calculating.
+
 ## Related Designs
 - 
 

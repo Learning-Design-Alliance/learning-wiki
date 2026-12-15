@@ -43,6 +43,13 @@ Each experiment module opens with "a short video showing an expert instructor ru
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the expert lab video** (contextualize): [Demonstration](../elements/demonstration.md). Watch an expert instructor run the real experiment in the lab to provide context for the simulator.
+2. **Take the comprehension quiz** (check): [Assess performance](../elements/assess-performance.md). Answer a short quiz testing comprehension of the video.
+3. **Measure dimensions with ImageJ** (measure): [Data Analysis](../elements/data-analysis.md). Measure critical dimensions with uncertainties from images with an embedded ruler using ImageJ.
+4. **Run the simulator** (simulate): [Simulation](../elements/simulation.md). Run the virtual experiment in the simulator, grounded in the real-lab context.
+
 ## Related Designs
 - 
 

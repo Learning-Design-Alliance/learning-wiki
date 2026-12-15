@@ -40,6 +40,12 @@ The RDS course requires only an introductory data science or computer science co
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case study** (apply concepts): [Case Study](../elements/case-study.md). Learners work through case studies within each thematic module.
+2. **Algorithmic and statistical insights** (build insight): no wiki element named. Modules develop algorithmic and statistical insights from the cases.
+3. **Hands-on exercises** (practice skills): [Data Analysis](../elements/data-analysis.md). Learners complete hands-on exercises with open-source datasets and software libraries.
+
 ## Related Designs
 - 
 

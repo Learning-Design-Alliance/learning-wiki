@@ -41,6 +41,13 @@ The article embeds social-contextual variables with equity-conflict attributes d
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded case encounter** (situate): [Case-Based Learning](../elements/case-based-learning.md). Work through a pediatric pneumonia teaching case whose composite background embeds equity-conflict social variables.
+2. **Dual-reasoning integration** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Weave biomedical and social-structural reasoning together while interpreting the case.
+3. **Obstacle-responsive planning** (decide): [Decision-Making](../elements/decision-making.md). Spot the social obstacles in the scenario and adjust the management plan to fit the context.
+4. **Anchored assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate context-sensitive care planning against assessment anchors tied to the conflict scenarios.
+
 ## Related Designs
 - 
 

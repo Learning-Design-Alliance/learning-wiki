@@ -44,6 +44,14 @@ The course project is structured as three staged deliverables: Part 1, a complet
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): structuring the semester project as staged deliverables (analysis, intermediate draft, final report) that receive faculty feedback at each stage and are revised toward the graded final
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part 1: Data analysis** (submit analysis): [Submission](../elements/submission.md). Complete a full analysis of the data with graphs, tables, and computations as the first staged deliverable.
+2. **Faculty feedback at each stage** (receive feedback): [Feedback](../elements/feedback.md). Receive regular feedback from accessible faculty mentors on each staged deliverable.
+3. **Revision between stages** (revise): [Revision](../elements/revision.md). Rework each stage's deliverable in light of that feedback toward the graded final.
+4. **Part 2: Intermediate draft** (submit draft): [Submission](../elements/submission.md). Write and submit a complete intermediate draft, abstract through bibliography, worth 20% of project points.
+5. **Part 3: Final report** (graded submission): [Summative Assessment](../elements/summative-assessment.md). Submit the final report for a grade.
+
 ## Related Designs
 - 
 

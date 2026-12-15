@@ -41,6 +41,16 @@ The article describes a model of CoCalc use to support various forms of collabor
 ### Claims
 - Cocalc Method Professional Competencies Gains [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual work** (solo practice): no wiki element named. Complete individual work in their own space of the cloud system.
+2. **Group work** (collaboration): [Peer Collaboration](../elements/peer-collaboration.md). Carry out group work of students in shared collective spaces.
+3. **Teacher cooperation** (cooperation): no wiki element named. Cooperate with teachers while working on tasks.
+4. **Active communication** (communication): [Collaborative Discussion](../elements/collaborative-discussion.md). Communicate actively through cloud tools such as the Chatroom.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,17 @@ A free-access virtual inquiry learning space (ILS) built in Graasp for teaching 
 ### Claims
 - [Hake Gain 0 37 Graasp Ils Second Order Ode](../claims/hake-gain-0-37-graasp-ils-second-order-ode.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Orient and diagnose): [Assess performance](../elements/assess-performance.md). Introduces the pendulum topic and gives a pretest before the conceptual phases.
+2. **Conceptualization** (Present content): [Simulation](../elements/simulation.md). Presents the content on homogeneous second-order equations with an embedded pendulum simulator.
+3. **Investigation** (Guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Carries out the learning activity with the teacher guiding students through synchronous sessions.
+4. **Conclusion** (Assess outcomes): [Summative Assessment](../elements/summative-assessment.md). Closes the inquiry sequence with a postest judged at the end of the space.
+5. **Discussion** (Draw conclusions): no wiki element named. Has students discuss and reach conclusions on the pendulum inquiry.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

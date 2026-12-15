@@ -40,6 +40,12 @@ A Computer Assisted Instruction package developed and validated by the investiga
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CAI session** (instruct): no wiki element named. Works through the package's teaching points on work, power and energy in each of the four equal sessions.
+2. **Embedded test** (assess progress): [Assess performance](../elements/assess-performance.md). Takes the tests embedded in the package that measure progressive achievement during the treatment.
+3. **Achievement test** (measure mastery): no wiki element named. Sits the achievement test whose criteria are the teaching points identified for the package.
+
 ## Related Designs
 - 
 

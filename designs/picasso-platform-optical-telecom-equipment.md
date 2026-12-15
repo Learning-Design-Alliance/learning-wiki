@@ -42,6 +42,11 @@ The PICASSO platform (Innovation and Design Platform for the Analysis and Simula
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance booklet study** (prepare): [Assigned Readings](../elements/assigned-readings.md). Students receive and study a compiled booklet of technical data sheets for the equipment well before the session.
+2. **Hands-on characterization** (experiment): [Experimentation](../elements/experimentation.md). Students use the standard optical telecommunications equipment hands-on to characterize optical signals in temporal and spectral domains.
+
 ## Related Designs
 - 
 

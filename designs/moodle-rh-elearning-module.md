@@ -44,6 +44,14 @@ An open-source Moodle course covering the Reproductive Health section of the Pub
 - [E Learning Module Pre Post Quiz Gains](../claims/e-learning-module-pre-post-quiz-gains.md) [+M]
 - [E Learning Higher Ceq Good Teaching Goals Workload](../claims/e-learning-higher-ceq-good-teaching-goals-workload.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module pre-quiz** (diagnose baseline): [Quizzes](../elements/quizzes.md). Takes a pre-module quiz before starting the module's lessons.
+2. **Lesson study** (present content): no wiki element named. Works through the hour-long Moodle lesson built from the required textbook with visuals, animations and interactive materials.
+3. **Lesson quiz gate** (check mastery): [Assess performance](../elements/assess-performance.md). Scores at least 70% on the lesson quiz of MCQs and extended matching questions to unlock the next lesson.
+4. **Chat and forum interaction** (discuss online): [Peer Interaction](../elements/peer-interaction.md). Talks with fellow students and facilitators in the 24-hour chat room and forum discussions while facilitators answer questions.
+5. **Module post-quiz** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Completes the post-module quiz by the facilitator-set deadline for finishing the module.
+
 ## Related Designs
 
 - [Interactive COPD e-learning module with virtual patient, quizzes, and interactive interfaces (iSpring Suite on Moodle)](interactive-copd-elearning-module-ispring-lmmu.md)

@@ -40,6 +40,12 @@ The article frames Fermi problems conceptually as a variation of the Socratic di
 ### Claims
 - Fermi Problem Decomposition Profile [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fermi problem posed** (pose problem): [Problem Presentation](../elements/problem-presentation.md). The learner is asked a Fermi Problem whose answer has to be drawn out of him rather than handed over.
+2. **Self-question generation** (generate questions): [Question Formulation](../elements/question-formulation.md). With no choice in the matter, the learner must produce his own series of sub-questions to work toward a solution.
+3. **Question-driven solution** (solve): [Problem Solving](../elements/problem-solving.md). He asks himself the questions in turn until they carry him to a solution.
+
 ## Related Designs
 - 
 

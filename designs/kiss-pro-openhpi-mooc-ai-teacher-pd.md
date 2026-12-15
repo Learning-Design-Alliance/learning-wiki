@@ -44,6 +44,12 @@ To facilitate broader dissemination of INSIGHT, central elements of the training
 ## Patterns Used
 - [Massive Open Online Course](../patterns/massive-open-online-course.md): freely accessible, self-paced video modules and practice tasks on openHPI
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access open modules** (Deliver): [Open Educational Resources (The 5Rs)](../elements/open-educational-resources.md). Provides freely accessible video-based learning modules on the openHPI platform.
+2. **Engage self-paced** (Orient): no wiki element named. Lets teachers engage with the content flexibly, at their own pace and time.
+3. **Work practice tasks** (Apply): [Application](../elements/application.md). Teachers work through practice-oriented tasks on integrating AI into lesson planning and teaching materials.
+
 ## Related Designs
 - [INSIGHT teacher PD training session](insight-teacher-pd-training-session.md) — the training whose central elements the MOOC carries
 

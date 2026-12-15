@@ -42,6 +42,16 @@ The 2015 redesign of the Earth Materials and Resources course had three componen
 
 - [Revised-section students scored significantly higher on the rock and mineral portion of the midterm exam despite identifying half as many samples](../claims/higher-inquiry-labs-improve-midterm-scores.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Faculty case studies** (Contextualize): [Case Study](../elements/case-study.md). Learn geological concepts in the context of case studies presented by the faculty.
+2. **Team case presentations** (Teach peers): no wiki element named. Teams of students give case study presentations to the class.
+3. **Active learning exercises** (Practice): [In-Class Activities](../elements/in-class-activities.md). Work through active learning exercises incorporated into class meetings.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

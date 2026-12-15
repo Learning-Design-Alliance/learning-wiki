@@ -42,6 +42,18 @@ WSLA is a flexible and scalable teaching tool for progressively integrating basi
 - [Wsla Post Test Significantly Higher Than Pre Test](../claims/wsla-post-test-significantly-higher-than-pre-test.md) [+M]
 - [Wsla Pretest Final Grade Correlation](../claims/wsla-pretest-final-grade-correlation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session content** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students study the session's topic on the virtual campus before the hands-on session.
+2. **Pre-test** (check readiness): [Assess performance](../elements/assess-performance.md). Students take a pre-test to confirm they are ready before the hands-on session.
+3. **Clinical scenario** (frame problem): [Problem Scenario](../elements/problem-scenario.md). A clinical scenario is presented to frame the topic across a series of workstations.
+4. **Workstation worksheets** (apply collaboratively): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams work through worksheet activities at each workstation, solving them as a group.
+5. **General review with assessment** (consolidate): [Formative Assessment](../elements/formative-assessment.md). The class reviews the topic generally and completes an assessment of it.
+6. **Post-test** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Students take a post-test at the end of the session to measure learning.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

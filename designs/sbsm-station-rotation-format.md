@@ -43,6 +43,12 @@ The SBSM curriculum organizes each of thirty lessons into Warm-up, Workout, and 
 ## Patterns Used
 - [Station Rotation Cycle](../patterns/station-rotation-cycle.md): running the Workout segment as small groups rotating on a timed schedule through 4–6 equipment-based physical-task stations, with the warm-up framing and cool-down closing the cycle, adapted to small-space inner-city P.E. classes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Learners open each of the thirty lessons with the Warm-up session.
+2. **Workout stations** (practice): [In-Class Activities](../elements/in-class-activities.md). Student groups rotate on a timed schedule through 4-6 equipment-based physical-task stations.
+3. **Cool Down** (close): no wiki element named. Learners close the lesson cycle with the Cool Down session.
+
 ## Related Designs
 - 
 

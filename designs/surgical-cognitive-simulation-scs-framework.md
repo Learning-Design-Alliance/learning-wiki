@@ -44,6 +44,14 @@ SCS is a training programme the authors designed for application in operating th
 - [Scs Subjective Benefits Real Theatre](../claims/scs-subjective-benefits-real-theatre.md) [+M]
 - [SCS training produced a statistically significant greater improvement in global performance score than control (+1.742 versus +0.357; P = 0.011)](../claims/scs-improves-global-performance-score.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Coach-led SCS training** (train): no wiki element named. Learns the performance-enhancing strategies from a surgical performance coach before applying them independently.
+2. **Self-study** (study): [Assigned Readings](../elements/assigned-readings.md). Works through the accompanying reading material independently.
+3. **Pre-operative cognitive simulation** (rehearse): [Cognitive Strategies](../elements/cognitive-strategies.md). Runs a focused, multi-sensory cognitive simulation the day before a procedure.
+4. **Real-theatre application** (perform): [Whole-task performance](../elements/whole-task-performance.md). Applies the routines during real operating theatre work.
+5. **Monthly feedback** (reinforce): [Provide Feedback](../elements/provide-feedback.md). Receives monthly feedback on application to sustain use.
+
 ## Related Designs
 - 
 

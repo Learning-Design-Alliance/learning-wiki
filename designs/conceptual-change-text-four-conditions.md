@@ -38,6 +38,14 @@ The article describes conceptual change texts as texts that "define what the con
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Name the error** (diagnose): no wiki element named. The conceptual change text defines the learner's conceptual errors and explains them with examples.
+2. **Refute the error** (confront): [Cognitive Conflict](../elements/cognitive-conflict.md). The text proves with explanation or examples that the learner's existing error is insufficient or wrong.
+3. **Grasp the new concept** (explain): no wiki element named. The learner perceives the replacement, scientifically correct knowledge as comprehensible.
+4. **Accept the new concept** (convince): no wiki element named. The learner comes to believe the new concept is reasonable.
+5. **Value the new concept** (transfer): no wiki element named. The learner finds the corrected concept useful for later problems, with the scripted text tied to daily life.
+
 ## Related Designs
 - 
 

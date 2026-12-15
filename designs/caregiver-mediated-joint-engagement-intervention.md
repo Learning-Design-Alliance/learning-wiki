@@ -46,6 +46,16 @@ A parent-mediated intervention adapted from an earlier therapist-delivered trial
 - [It Greater Rja Not Initiations](../claims/it-greater-rja-not-initiations.md) [+M]
 - [It More Functional Play Types](../claims/it-more-functional-play-types.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline interaction session** (Assess): [Assess performance](../elements/assess-performance.md). Observe the caregiver–child dyad to individualize where in the 10 modules the intervention begins.
+2. **Establish play routines** (Collaborate): no wiki element named. Set up the play routines to be used in coaching through joint agreement between parent and interventionist.
+3. **Direct instruction and modeling** (Instruct): [Modeling](../elements/modeling.md). Deliver roughly 30 minutes per session in which the interventionist teaches and demonstrates techniques to the dyad.
+4. **Guided practice** (Coach): [Guided Practice](../elements/guided-practice.md). Have caregivers and children attempt the play techniques with the interventionist actively supporting them.
+5. **Feedback** (Correct): [Provide Feedback](../elements/provide-feedback.md). Give caregivers corrective input from the interventionist on their practice within each session.
+6. **Handouts on module objectives** (Summarize): [Advance Organizers](../elements/advance-organizers.md). Give caregivers written summaries of what each module targets to structure their learning.
+7. **Independent technique practice** (Practice): no wiki element named. Have caregivers rehearse the techniques themselves during the final ten minutes of each session.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,11 @@ The studied program used a tiered time structure: "all students, experimental an
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core whole-group reading** (teach core): no wiki element named. Receive 90 minutes of whole-group core reading instruction from the classroom teacher.
+2. **Tier 2 small-group intervention** (supplement support): [Small-Group Instruction](../elements/small-group-instruction.md). Struggling readers get 30 minutes of supplemental Tier 2 instruction in small groups of 3-5 led by teachers or instructional assistants.
+
 ## Related Designs
 
 - [Align Tier 2 supplemental reading instruction with Tier 1 core instruction through teacher professional development and materials](align-tier2-with-tier1-core-reading-instruction.md)

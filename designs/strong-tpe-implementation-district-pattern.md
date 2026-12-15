@@ -41,6 +41,15 @@ The report characterizes the recurring design features of Maryland districts wit
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shape the SLO process** (co-design): no wiki element named. Teachers contribute input as the district develops the SLO process.
+2. **Ongoing professional development** (support): [Provide guidance](../elements/provide-guidance.md). Teachers receive ongoing professional development that helps them use SLOs to improve classroom practice.
+3. **Pre-observation conference** (prepare): no wiki element named. The teacher meets with the evaluator before the observed lesson.
+4. **Classroom observation** (assess): [Observation](../elements/observation.md). The same evaluator observes the teacher teaching in the classroom.
+5. **Post-observation conference** (feedback): [Feedback](../elements/feedback.md). The teacher and the evaluator confer about the observed lesson.
+6. **Dialogue and improvement** (reflect): no wiki element named. Teachers dialogue with evaluators and use the results for continuous instructional improvement.
+
 ## Related Designs
 
 - [Maryland SLO implementation process and state support tools](maryland-slo-process-and-msde-support-tools.md)

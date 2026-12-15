@@ -43,6 +43,12 @@ A 3-month program of "6 biweekly sessions over 3 months, each lasting around 90 
 - [Elt Ehealth Program Increases Ehealth Use](../claims/elt-ehealth-program-increases-ehealth-use.md) [+M]
 - [Elt Ehealth Program Patient Engagement Mixed](../claims/elt-ehealth-program-patient-engagement-mixed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical knowledge** (build knowledge): no wiki element named. Learn the theory behind eHealth care and self-management.
+2. **Hands-on training** (guided practice): [Guided Practice](../elements/guided-practice.md). Practise using the eHealth tools with support in session.
+3. **At-home practice** (apply independently): [Application](../elements/application.md). Use the wearables, apps, and monitors for daily self-management at home between sessions.
+
 ## Related Designs
 - 
 

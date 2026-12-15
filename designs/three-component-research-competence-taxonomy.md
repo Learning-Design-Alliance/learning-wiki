@@ -40,6 +40,13 @@ The article defines research competence as a training outcome and indicator of a
 ### Claims
 - [Research Competency Higher After Single Problem Course System](../claims/research-competency-higher-after-single-problem-course-system.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivational diagnosis** (diagnose motivation): no wiki element named. Studies the motivational component of research competence by questioning the student.
+2. **Cognitive assessment** (measure knowledge): [Assess performance](../elements/assess-performance.md). Assesses the cognitive component via an end-of-course paper test or oral questioning.
+3. **Operational assessment** (observe operations): [Performance-Based Assessment](../elements/performance-based-assessment.md). Assesses the operational component by comparative analysis of grades and observation results.
+4. **Level classification** (classify level): [Rubric Design](../elements/rubric-design.md). Grades each component high, average, or low against printed level characteristics.
+
 ## Related Designs
 - 
 

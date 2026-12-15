@@ -44,6 +44,14 @@ The article situates the flipped classroom with team-based learning model in two
 - [Blended learning (flipped classroom with team-based learning) improved nursing students' knowledge more than traditional lectures in a public healthcare course](../claims/fc-tbl-improved-knowledge-nursing.md) [+W]
 - [Learning scores for all five theory modules were higher in the flipped classroom group, averaging an 11.2% increase](../claims/flipped-classroom-module-scores-higher-all-five.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class knowledge acquisition** (acquire knowledge): [Flipped Classroom](../elements/flipped-classroom.md). Handles lower-level cognitive tasks outside class so in-class time can be devoted to higher-level tasks.
+2. **In-class TBL application** (apply collaboratively): no wiki element named. Devotes class time to knowledge application, problem analysis, and solution exploration with colleagues and instructors through team-based learning.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [Constructivist and cooperative learning theories, informed by TPACK, as the theoretical basis for integrating flipped classroom and team-based learning](constructivist-cooperative-theory-fc-tbl-integration.md)

@@ -43,6 +43,19 @@ A formative assessment activity in which students conceptualize and administer a
 ### Claims
 - [Peer Led Mock Osce Reduces State Anxiety](../claims/peer-led-mock-osce-reduces-state-anxiety.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare** (orient): no wiki element named. Work through an online course covering OSCE history, station and checklist design, and exam organization.
+2. **Design stations** (create): [Criteria Development](../elements/criteria-development.md). Spend four hours designing five stations with scenarios and checklists.
+3. **Professor correction** (correct): no wiki element named. Have a supervising professor rectify content-specific inaccuracies while leaving the station structure untouched.
+4. **Run the mock OSCE** (perform): [Simulation](../elements/simulation.md). Act as examiners for sixteen examinee peers rotating through six-minute stations before the summative exam.
+5. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Give each examinee feedback right after every six-minute station.
+6. **Summative OSCE** (assess): no wiki element named. Take the first summative OSCE after the mock experience.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

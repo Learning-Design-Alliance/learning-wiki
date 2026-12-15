@@ -42,6 +42,12 @@ The paper's organizing framework holds that the traditional deductive physics pa
 ### Claims
 - [Qualitative Qm Examples Higher Enthusiasm](../claims/qualitative-qm-examples-higher-enthusiasm.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Qualitative pattern analysis** (pattern recognition): [Comparing Cases](../elements/comparing-cases.md). Analyze multiple example 'patterns' with qualitative methods to recognize, classify, and predict.
+2. **Back-of-envelope training** (skill building): [Guided Practice](../elements/guided-practice.md). Develop order-of-magnitude estimation technique under special training and professional guidance.
+3. **Mathematical derivations** (formal rigor): no wiki element named. Follow the conceptual, qualitative treatment with the traditional class's rigorous mathematical derivations.
+
 ## Related Designs
 - 
 

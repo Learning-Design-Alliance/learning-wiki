@@ -40,6 +40,14 @@ Since Fall 2022 the laboratory has incorporated computational thinking tasks in 
 
 - [Google Colab notebooks proved a challenging coding interface for teenage learners in the bootcamp](../claims/google-colab-challenging-coding-interface-teens.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flowchart the algorithm** (outline): [Creating Visual Representations](../elements/creating-visual-representations.md). Students create flowcharts to outline the algorithms for the lab's computational thinking tasks.
+2. **Edit existing code** (apply): no wiki element named. Students apply physics concepts by editing and modifying existing Python code rather than programming from scratch.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Gradual-difficulty Jupyter Notebook curriculum combining in-person introductory sessions with asynchronous application notebooks](gradual-difficulty-jn-lab-curriculum.md)

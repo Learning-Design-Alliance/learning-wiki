@@ -39,6 +39,14 @@ The article describes a VR training platform built in Acadicus (Arch Virtual) wi
 ### Claims
 - [Vr Neonatal Resuscitation Training Feasible Vietnam](../claims/vr-neonatal-resuscitation-training-feasible-vietnam.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-scenario instructions** (guide): [Procedural Information](../elements/procedural-information.md). Orients learners through pre-recorded English-language instructions before the scenario.
+2. **Enter VR resuscitation scenario** (immerse): [Problem Scenario](../elements/problem-scenario.md). Places the learner in a fully equipped virtual resuscitation room with a 30-week neonate in respiratory distress.
+3. **Practice resuscitation skills** (practice): [Practice](../elements/practice.md). Has learners practice mask ventilation, MR. SOPA corrective steps, and post-resuscitation care.
+4. **Read dynamic vital-sign feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Shows chest rise, retractions, and vital-sign changes as real-time dynamic feedback the learner adjusts to.
+5. **Remote instructor coaching** (coach): no wiki element named. Supports the learner during the scenario through an instructor participating remotely in real time.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The article introduces the reciprocal lattice as "the most useful tool for under
 ### Claims
 - Grating Factor Form Factor Factorization Explains Peaks [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisites** (Activate prior knowledge): no wiki element named. Students arrive having already met the grating-factor peak condition and the vector phase-difference formula.
+2. **Vector derivation** (Present the general derivation): no wiki element named. Learners study a vector derivation of the phase difference valid in general 3D configurations, yielding the peak condition.
+3. **Reciprocal-lattice visualization** (Visualize the peak condition): [Visual Imagery](../elements/visual-imagery.md). The peak condition is pictured as reciprocal-lattice points on the grating line with outgoing wave vectors ending on a circle of radius k.
+4. **Numeric plots** (Supply empirical evidence): [Data Analysis](../elements/data-analysis.md). Since the delta-function limit is beyond introductory calculus, learners rely on numeric plots as the empirical evidence for the peaks.
+5. **Toward 2D, 3D, and X-ray diffraction** (Extend and transfer): no wiki element named. The 1D construction serves as a stepping stone to 2D and 3D reciprocal lattices and the Ewald sphere construction for crystals.
+
 ## Related Designs
 - 
 

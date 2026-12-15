@@ -42,6 +42,18 @@ The article's FCCL design organises each 90-minute flipped session for eight gro
 - [Fccl Higher Order Bloom Advantage](../claims/fccl-higher-order-bloom-advantage.md) [+M]
 - [Fccl Laboratory Exam Advantage Anatomy](../claims/fccl-laboratory-exam-advantage-anatomy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students watch the assigned pre-class videos before attending the session.
+2. **Pre-class specimen quiz** (check readiness): [Practice Testing](../elements/practice-testing.md). Students complete a closed-book specimen quiz before the session.
+3. **Q&A reinforcement** (reinforce): [Class Discussion](../elements/class-discussion.md). A facilitated Q&A reinforces core anatomical knowledge.
+4. **Application exercises** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Application exercises build interpretive and reasoning skills.
+5. **Clinical case discussions** (integrate): [Case-Based Learning](../elements/case-based-learning.md). Small-group case discussions integrate learning in a realistic clinical context.
+6. **Reflective journaling** (reflect): no wiki element named. Students write reflective journals after the session.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

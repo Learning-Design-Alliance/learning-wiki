@@ -41,6 +41,12 @@ The article presents an integrated instructional package for teaching experiment
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through tutorial** (instruct): [Procedural Information](../elements/procedural-information.md). Follow the tutorial's step-by-step instructions and equipment lists to learn the alignment skill, with no prior optical laboratory training assumed.
+2. **Take proficiency test** (assess): [Assess performance](../elements/assess-performance.md). Complete the proficiency test that matches the tutorial just completed, demonstrating mastery of that alignment skill.
+3. **Advance through the sequence** (sequence): no wiki element named. Repeat the tutorial-then-test cycle across the eight tutorials, moving from basic bolt-hole laser alignment up to advanced lens-to-beam-path alignment.
+
 ## Related Designs
 - 
 

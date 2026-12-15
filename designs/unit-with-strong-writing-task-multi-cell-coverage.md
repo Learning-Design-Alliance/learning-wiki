@@ -39,6 +39,13 @@ The article presents Mrs. Airasian's pre-Revolution colonial history unit, which
 ### Claims
 - [Taxonomy Table Review Missed Opportunities](../strategies/taxonomy-table-review-emphasis-alignment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recall details** (remember): [Retrieval](../elements/retrieval.md). Recall specific details of the pre-Revolution colonial history content.
+2. **Explain consequences** (understand): [Generative Processing](../elements/generative-processing.md). Explain consequences of the historical content being studied.
+3. **Persuasive essay** (create): [Writing Prompts](../elements/writing-prompts.md). Produce a persuasive essay that includes at least one supporting rationale not addressed in class.
+4. **Self- and peer-editing** (evaluate): [Review](../elements/review.md). Self- and peer-edit the persuasive essay before finalizing it.
+
 ## Related Designs
 - 
 

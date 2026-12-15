@@ -41,6 +41,12 @@ Noether's theorem, proved by Emmy (Amalie) Noether in 1905, establishes a deep c
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **State the theorem** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents Noether's theorem as the module's theoretical backbone, stated without proof.
+2. **Motivate with simple examples** (motivate): no wiki element named. Motivates the stated theorem with simple examples in place of a proof.
+3. **Symmetries to conservation laws** (present): no wiki element named. Presents momentum, energy, and angular momentum conservation as consequences of translation and rotational symmetries.
+
 ## Related Designs
 - 
 

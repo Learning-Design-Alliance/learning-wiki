@@ -39,6 +39,13 @@ A single computer-based lesson plan, built "on the commercial e-learning platfor
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (measure baseline): [Assess performance](../elements/assess-performance.md). Residents answer 10 free-text questions on HFOV concepts before the lesson.
+2. **Video lesson** (deliver instruction): no wiki element named. Residents watch a 23-minute peer-reviewed video on high frequency oscillatory ventilation.
+3. **Posttest** (measure learning): [Assess performance](../elements/assess-performance.md). Residents answer 10 different free-text questions on similar concepts after the lesson, with no feedback given.
+4. **Retention test** (measure retention): [Assess performance](../elements/assess-performance.md). Residents answer different free-text questions on similar concepts six months later.
+
 ## Related Designs
 - 
 

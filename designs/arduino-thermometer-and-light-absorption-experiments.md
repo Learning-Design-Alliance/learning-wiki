@@ -40,6 +40,12 @@ The research produced two classroom experiments. The termômetro was built "com 
 ### Claims
 - [86 Percent Experiment Contributed Significantly Learning](../claims/86-percent-experiment-contributed-significantly-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the Arduino experiment** (explore): [Experimentation](../elements/experimentation.md). Use the sensor-built apparatus to capture measurements of temperature, pressure, altitude, or light absorption.
+2. **Discuss the concepts** (discuss): [Class Discussion](../elements/class-discussion.md). Talk through the physics concepts the experiment is meant to surface, such as light absorption in different colors.
+3. **Complete the activity script** (practice): no wiki element named. Work through the written activity script that accompanied the experiment.
+
 ## Related Designs
 - 
 

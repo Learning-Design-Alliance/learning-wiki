@@ -39,6 +39,12 @@ The article's central framework is the context prompt: instructor-designed promp
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Context prompt opens the chat** (frames): [Prompts](../elements/prompts.md). The instructor-designed context prompt establishes the guidelines the Gen AI follows for the student interaction.
+2. **AI-guided exploration** (guides): [Guided Inquiry](../elements/guided-inquiry.md). The student explores introductory physics concepts through dialogue with the Gen AI, which the prompt scaffolds to stay on target.
+3. **Reflection** (reflects): no wiki element named. The student reflects on the physics content within the same prompt-guided conversation.
+
 ## Related Designs
 - 
 

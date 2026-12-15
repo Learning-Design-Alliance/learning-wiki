@@ -46,6 +46,16 @@ This lesson-level pattern opens a laboratory sequence with an exploratory exerci
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): the device-familiarization exercise anchors students in the ball-and-spring world view of the accelerometer's operation and has them predict the accelerometer graphs it would produce, translating between the instrument's internal model and its canonical graphical output before any real data collection
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploratory device familiarization** (familiarize): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students undertake an initial exploratory laboratory exercise that introduces the smartphone as a kinematic data-taking device.
+2. **Examine the device visualization** (visualize): no wiki element named. Students examine the ball-and-spring visualization, anchoring them in the world view of the accelerometer's internal operation.
+3. **Predict accelerometer graphs** (predict): [Prediction](../elements/prediction.md). Students predict the accelerometer graphs hypothetical experiments would produce, translating between the instrument's internal model and its graphical output.
+4. **Real experiments with the device** (apply): [Experimentation](../elements/experimentation.md). Only after familiarization do students use the instrument for actual experiments and data collection.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - Ncsu Mytech App

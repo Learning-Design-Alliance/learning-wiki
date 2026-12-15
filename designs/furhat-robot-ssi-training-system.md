@@ -40,6 +40,12 @@ The system uses the social robot Furhat, which "can be programmed to interact wi
 - [Robot Ssi Training Improves Duration And Post Focus F0](../claims/robot-ssi-training-improves-duration-and-post-focus-f0.md) [+M]
 - [Robot Training Effects Limited To Contrastive Focus](../claims/robot-training-effects-limited-to-contrastive-focus.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask the robot** (practice): [Simulation](../elements/simulation.md). The child asks the robot questions, producing speech with the elicited focus type and position in a simulated social interaction.
+2. **Robot answers** (respond): no wiki element named. The robot answers with synthesized speech, a back-projected face with synchronized lip movements, and synchronized image display.
+3. **Judge the answer** (judge): no wiki element named. The child judges whether the robot's answer matches the elicited focus type and position.
+
 ## Related Designs
 - 
 

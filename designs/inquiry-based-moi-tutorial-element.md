@@ -44,6 +44,17 @@ A research-based guided inquiry tutorial for upper-level E&M on the method of im
 - [Grounding Misconception Tutorial Clarification](../claims/grounding-misconception-tutorial-clarification.md) [+M]
 - [Twelve Fold Scaffolding Improved Six Fold Posttest](../claims/twelve-fold-scaffolding-improved-six-fold-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture-based instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). Receives traditional lecture-based instruction on the method of images before the tutorial.
+2. **Scaffolded pretest** (measure): [Assess performance](../elements/assess-performance.md). Answers six questions based on a problem with a charge and grounded conductor(s) before the tutorial.
+3. **Guided inquiry tutorial** (guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Works the tutorial as homework, scaffolding recognizing when the method applies, checking boundary conditions, and computing potential via superposition.
+4. **Scaffolded posttest** (assess): [Assess performance](../elements/assess-performance.md). Answers the six-question charge-and-grounded-conductor problem again after the tutorial.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

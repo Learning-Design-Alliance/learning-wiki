@@ -43,6 +43,12 @@ The program's instructional design combines daily one-to-one tutoring with conti
 ## Patterns Used
 - [Response to Intervention](../strategies/response-to-intervention.md): benchmark assessments and weekly progress monitoring decide each student's tutoring focus
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Benchmark assessment** (measure): [Assess performance](../elements/assess-performance.md). Benchmark assessments establish each student's literacy level so the tutoring focus can be set.
+2. **Weekly progress monitoring** (monitor): [Formative Assessment](../elements/formative-assessment.md). Weekly progress monitoring tracks each student's response to tutoring and keeps the focus current.
+3. **Daily tailored tutoring** (tutor): no wiki element named. Daily one-to-one 30-minute sessions address the individual literacy/language needs the data identifies.
+
 ## Related Designs
 - [Literacy First](../products/literacy-first.md) — the tutoring programme whose design this is
 

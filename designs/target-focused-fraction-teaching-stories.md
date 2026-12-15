@@ -40,6 +40,11 @@ The intervention material for the experimental group was a set of target-focused
 ### Claims
 - [Storytelling Improves Fraction Achievement Third Grade](../claims/storytelling-improves-fraction-achievement-third-grade.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the picture story** (engage): [Visual Imagery](../elements/visual-imagery.md). Watch the unit-fraction protagonist's seven-episode adventures while learning fractions and their properties.
+2. **Discuss the story's themes** (reflect): [Class Discussion](../elements/class-discussion.md). Open discussion of friendship, companionship and diversity raised by the stories.
+
 ## Related Designs
 - 
 

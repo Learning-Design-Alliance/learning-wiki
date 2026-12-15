@@ -43,6 +43,14 @@ The intervention was a 30-minute plyometric training block "consisting of 20 dif
 - [No significant between-group differences emerged for anterior posterior R, anterior posterior L or medial lateral L static balance parameters](../claims/no-between-group-difference-three-balance-parameters.md) [~W]
 - [Within the experimental group, pretest-post-test gains were significant for overall stability R, overall stability L and anterior posterior L, but not for anterior posterior R or medial lateral R](../claims/experimental-group-prepost-balance-gains-selective.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Complete a 20-minute warm-up before the training block.
+2. **Plyometric block** (drill): [Drill & Practice](../elements/drill-practice.md). Perform 20 different plyometric actions at 80-100% intensity for 30 minutes.
+3. **Full-rest intervals** (recover): no wiki element named. Take full rest between efforts so every rep stays at maximal intensity.
+4. **Volleyball practice** (apply): no wiki element named. Move into regular volleyball training after the plyometric block.
+5. **Eight-week progression** (progress): no wiki element named. Repeat the session three days a week as drill volume climbs from 2x10 to 4x10 over eight weeks.
+
 ## Related Designs
 
 - [Four-exercise circuit treatment embedded after the warm-up in physical education lessons](four-exercise-circuit-pe-lesson-treatment.md)

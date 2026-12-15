@@ -39,6 +39,12 @@ The study follows Goleman's (2005) EI framework, in which EI comprises five char
 ### Claims
 - [Ei Intervention Raises Efl Trait Ei Online](../claims/ei-intervention-raises-efl-trait-ei-online.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Know and manage feelings** (regulate emotions): [Emotion Regulation](../elements/emotion-regulation.md). Learners are helped to know and manage their own feelings.
+2. **Know others and handle relationships** (build empathy): no wiki element named. Learners are guided on strategies to know others and handle relationships.
+3. **Monitor progress through goal-setting** (self-monitor): no wiki element named. Learners are taught to monitor their progress through goal-setting.
+
 ## Related Designs
 - 
 

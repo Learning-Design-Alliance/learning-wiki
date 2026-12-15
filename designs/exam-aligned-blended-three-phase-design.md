@@ -45,6 +45,14 @@ A course-level design pattern in which online resources (courseware library, mic
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigns each course part to its mode — pre-class videos, courseware and case materials online, in-class time on instructor-led explanation and case discussion, post-class online exam-question practice — as a course-level online-offline integration policy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Learners study the videos, courseware, case analyses, and practice questions educators upload one week before class.
+2. **In-class explanation** (explain): [Concept Map](../elements/concept-map.md). The instructor elucidates critical examination components using knowledge graphs and mind maps.
+3. **Case-based discussion** (discuss): [Case-Based Learning](../elements/case-based-learning.md). Learners discuss cases tied to the critical examination components in class.
+4. **Post-class exam practice** (practice): [Practice Testing](../elements/practice-testing.md). Students work replicated examination questions after class.
+5. **Chapter tests** (assess): [Summative Assessment](../elements/summative-assessment.md). Learners sit chapter tests that integrate actual past examination questions.
+
 ## Related Designs
 
 - [Four-stage 135-minute flipped ECG unit structure with pre-class micro-videos and group work](flipped-ecg-unit-four-stage-structure.md)

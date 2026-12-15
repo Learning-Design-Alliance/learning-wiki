@@ -40,6 +40,15 @@ A circling classroom sequence appended to the article (Appendix 4, Figure 1) con
 ### Claims
 - [Students Prefer Focus On Forms Tense Teaching](../claims/students-prefer-focus-on-forms-tense-teaching.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grammar-translation teaching** (teach forms): [Direct instruction](../elements/direct-instruction.md). The teacher explicitly presents tense forms with the comprehensive charts in a grammar-translation approach.
+2. **Tic Tac Toe game** (cooperate): [In-Class Activities](../elements/in-class-activities.md). Learners work with tense forms together through the cooperative learning game.
+3. **Communicative use** (communicate): [Practice](../elements/practice.md). Learners use tense forms in communicative activities that span all four skills.
+4. **Practices/tests** (assess): [Assess performance](../elements/assess-performance.md). Learners complete the practices and tests that follow each teaching activity.
+5. **Passive-tense section** (separate session): no wiki element named. Teaching and practice restart for passive tenses in their own session.
+6. **Second round** (revisit): no wiki element named. Learners may cycle through the teaching and practice/test interchange again.
+
 ## Related Designs
 - 
 

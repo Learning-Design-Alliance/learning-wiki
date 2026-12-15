@@ -46,6 +46,14 @@ The SBT curriculum at University A comprised five components: virtual simulation
 - [Simulation-trained students significantly outperformed clinically trained peers on the radiation safety procedures OSCE station](../claims/sbt-outperforms-cbt-safety-procedures-station.md) [+W]
 - [Authors attribute SBT performance advantages to repeated structured rehearsal in a controlled learning environment](../claims/sbt-advantage-attributed-repeated-structured-rehearsal.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual simulations** (simulate procedures): [Simulation](../elements/simulation.md). Replicate PET/CT and SPECT imaging procedures and radiation safety protocols in virtual simulations.
+2. **Mannequin-based training** (train techniques): [Simulation](../elements/simulation.md). Train patient care, injection techniques, and positioning on mannequins.
+3. **Radiation-free practice** (practice safely): [Practice](../elements/practice.md). Practice dose calculation, camera operation, and image processing without real radioactive materials.
+4. **Emergency scenario training** (rehearse emergencies): [Scenario-Based Learning](../elements/scenario-based-learning.md). Train responses to radiopharmaceutical spills, adverse patient reactions, and equipment malfunctions.
+5. **AI-driven feedback and tracking** (assess individually): [Formative Assessment](../elements/formative-assessment.md). Provide real-time feedback and individualized assessment through AI-driven performance tracking.
+
 ## Related Designs
 - 
 

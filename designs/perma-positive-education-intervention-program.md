@@ -45,6 +45,17 @@ The article describes a 13-week positive psychology intervention grounded in Sel
 - [Perma Pe Intervention Reduces Class Related Boredom](../claims/perma-pe-intervention-reduces-class-related-boredom.md) [+M]
 - [Perma Pe Intervention Increases Intrinsic Motivation](../claims/perma-pe-intervention-increases-intrinsic-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening meditation** (settle attention): no wiki element named. Opens each weekly session with a short meditation to settle learners before the PERMA activities.
+2. **Positive-emotion videos** (evoke positive emotion): no wiki element named. Shows videos that trigger positive emotions as the first PERMA component of the session.
+3. **Hands-on group activities** (engage and apply): [In-Class Activities](../elements/in-class-activities.md). Has learners work through validated hands-on group activities such as the Gratitude visit, flow tasks, and growth-mindset exercises.
+4. **After-class activities** (extend practice): [Practice](../elements/practice.md). Assigns targeted after-class activities like "three good things" journaling to carry the PERMA components beyond class.
+
+## Principles Applied
+- [Mindfulness Activities](../principles/mindfulness-activities.md)
+- [Journaling](../principles/journaling.md)
+
 ## Related Designs
 - 
 

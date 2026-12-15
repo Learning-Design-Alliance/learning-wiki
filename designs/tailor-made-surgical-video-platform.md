@@ -47,6 +47,12 @@ An interactive online platform developed with the faculty's audiovisual media ce
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each topic session around the surgical case videos — students prepare by accessing the platform a week before the tutorial, the surgeons then provide shared guided viewing of the video, and the session consolidates through the exam-and-video discussion grounded in what the video showed
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Platform preparation** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students access the interactive surgical video platform one week before each online tutorial.
+2. **Multiple-choice exam** (assess): [Assess performance](../elements/assess-performance.md). Students take a ten-question multiple-choice exam before the tutorial.
+3. **Online tutorial** (discuss): [Class Discussion](../elements/class-discussion.md). Three visceral surgeons discuss the exam and lead shared guided viewing of the video.
+
 ## Related Designs
 - 
 

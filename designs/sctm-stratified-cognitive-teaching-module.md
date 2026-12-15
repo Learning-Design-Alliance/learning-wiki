@@ -52,6 +52,16 @@ The SCTM is "an innovative instructional approach that combines the differentiat
 ## Patterns Used
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): the design's core sequence runs the CAM cycle — modeling, coaching, scaffolding, fading, articulation and reflection — as the instruction delivered within each performance tier of the ninth-grade math module
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stratify by pre-test** (Group learners): [Assess performance](../elements/assess-performance.md). Administer a pre-test and split students into high- and low-performance tiers.
+2. **Modeling** (Demonstrate): [Modeling](../elements/modeling.md). Within each tier, the teacher models expert mathematical thinking as the first CAM strategy.
+3. **Coaching** (Guide practice): [Provide guidance](../elements/provide-guidance.md). Coach students as they attempt mathematics, with goals and homework tailored to the tier's level.
+4. **Scaffolding** (Support): no wiki element named. Provide tier-appropriate support structures as students work through the mathematics.
+5. **Fading** (Release support): [Fading](../elements/fading.md). Gradually withdraw support as learners in each tier gain competence.
+6. **Articulation** (Express thinking): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Have learners verbalize their mathematical reasoning and problem-solving approaches.
+7. **Reflection** (Review learning): no wiki element named. Close the CAM cycle by having learners reflect on their own problem-solving processes.
+
 ## Related Designs
 
 - Cam Six Core Strategies

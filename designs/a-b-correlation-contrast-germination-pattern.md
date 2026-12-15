@@ -41,6 +41,11 @@ Uma estrutura de nível de atividade em que duas alas do mesmo experimento são 
 - Standardized Germination Conditions Expected Concentrated Timing [+M]
 - [Bean Germination Curves Compared To Pandemic Curves](../claims/bean-germination-curves-compared-to-pandemic-curves.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the assigned wing** (experiment): [Experimentation](../elements/experimentation.md). Each learner germinates beans under their wing's protocol — Group A standardizes every condition across students while Group B varies water, light, bean type, and planting density per bean.
+2. **Pool class data** (aggregate): [Data Analysis](../elements/data-analysis.md). The class completes the same protocol so the aggregated data of groups A and B can be compared.
+
 ## Related Designs
 - 
 

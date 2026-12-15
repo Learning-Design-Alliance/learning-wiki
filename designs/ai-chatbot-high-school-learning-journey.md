@@ -41,6 +41,15 @@ The report illustrates the framework in action through a high school lesson on A
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn how chatbots work** (understand): no wiki element named. First learn how AI chatbots work.
+2. **Tinker with prompting** (explore): no wiki element named. Responsibly tinker with prompting while noting questions.
+3. **Research with evidence** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Research those noted questions with evidence.
+4. **Socratic seminar** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Center human judgment through Socratic seminar discussion.
+5. **Ethics Matrix** (evaluate): [Graphic Organizers](../elements/graphic-organizers.md). Center justice through an Ethics Matrix of stakeholders and values.
+6. **Design a chatbot** (create): no wiki element named. Optionally design a chatbot for a community problem.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,17 @@ A secret objective is defined as 'any inconsistency between the experimental rea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab information** (brief): no wiki element named. Students receive information about the experiment before starting work, which hides inconsistencies with the experimental reality.
+2. **Discrepancy hunt** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). Students are explicitly challenged to identify the hidden discrepancies between the provided information and the experimental reality.
+3. **Free exploration** (explore): [Experimentation](../elements/experimentation.md). Students are given freedom to explore and understand the experiment across several laboratory sessions.
+4. **Data versus theory** (analyse): [Data Analysis](../elements/data-analysis.md). Students critically analyse experimental data against the idealised theory to expose testable sources of discrepancy.
+5. **Inquiry-focused assessment** (assess): no wiki element named. Assessment recognises and rewards students' inquiry behaviours rather than task completion or record keeping.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

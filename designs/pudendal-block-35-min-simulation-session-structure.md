@@ -42,6 +42,13 @@ A reusable session structure for teaching a low-frequency procedural skill: a pr
 - [Pudendal Block Simulation Increases Comfort Confidence](../claims/pudendal-block-simulation-increases-comfort-confidence.md) [+M]
 - [Pudendal Block Simulation Increases Assessed Competence](../claims/pudendal-block-simulation-increases-assessed-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-evaluation** (baseline assessment): [Assess performance](../elements/assess-performance.md). Administer a preintervention survey and knowledge assessment to establish each learner's starting knowledge and comfort.
+2. **Didactic lecture** (direct instruction): [Procedural Information](../elements/procedural-information.md). Teach history, anatomy, indications, procedural steps, and medication dosing and complications.
+3. **Task-trainer practice** (hands-on practice): [Practice](../elements/practice.md). Give hands-on practice on the task trainer, scored with the validated procedural checklist.
+4. **Post-evaluation** (outcome assessment): [Assess performance](../elements/assess-performance.md). Repeat the identical evaluation plus satisfaction items to capture pre/post gains.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,11 @@ Debugging assignments deepen proficiency with course programming tools and intro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantum foundations** (prerequisite): no wiki element named. Move past basic quantum computing concepts to simple algorithms during the first weeks of the course.
+2. **Debugging assignment** (debug): [Erroneous Examples](../elements/erroneous-examples.md). Find and fix one syntax, one runtime, and one logical error in presented quantum code.
+
 ## Related Designs
 - 
 

@@ -47,6 +47,15 @@ In UBC's Physics 100, a six-step strategy (Interpret the Problem; Identify Relev
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): explicitly training students in a named six-stage problem-solving heuristic (interpret, identify, model, solve, check) through workshops, then running those stages as mandatory graded steps on context-rich problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Strategy workshops** (familiarize): [Provide guidance](../elements/provide-guidance.md). Get explicitly trained in the named six-step problem-solving strategy across five hour-long workshops, one per piece.
+2. **Small-group worksheet** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in small groups on context-rich problems with the strategy's steps run as mandatory graded worksheet steps.
+3. **Interpret and identify** (frame): no wiki element named. Interpret the real-world problem and identify the relevant physics, guided by the printed descriptive prompt.
+4. **Model** (represent): [Representational Drawing](../elements/representational-drawing.md). Identify assumptions and relationships, then construct a diagram of the situation.
+5. **Solve** (compute): [Problem Solving](../elements/problem-solving.md). Carry out and complete the quantitative solution, with the step mandatory and graded.
+6. **Error-check and sensemake** (reflect): [Self-Assessment](../elements/self-assessment.md). Check the answer and make sense of it using the sensemaking prompt printed on the worksheet.
+
 ## Related Designs
 - 
 

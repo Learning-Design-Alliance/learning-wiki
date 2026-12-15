@@ -41,6 +41,16 @@ DSECOP is organized as a community of practice whose mission is "to support phys
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the community** (Orient): no wiki element named. Physics educators join a community of practice that provides resources and like-minded peers for support.
+2. **Propose and refine** (Develop): [Peer Review](../elements/peer-review.md). Fellows propose module ideas and refine them through discussion and outside faculty feedback.
+3. **Test units** (Validate): no wiki element named. Module units are tested by other faculty before being shared.
+4. **Share and engage** (Disseminate): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). The community runs workshops and webinars where instructors interact directly with fellows and share practices.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - Dsecop Open Modules Physics
 

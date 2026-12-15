@@ -41,6 +41,13 @@ The evaluated element is a semester-long collaborative intervention: "ten sessio
 - [Collaborative Teacher Intervention Raises Academic Self Efficacy](../claims/collaborative-teacher-intervention-raises-academic-self-efficacy.md) [+M]
 - [Lassi Strategy Gains After Collaborative Intervention](../claims/lassi-strategy-gains-after-collaborative-intervention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Socialization** (build rapport): no wiki element named. Open each session with socialization between the researcher and the participating teacher.
+2. **Strategy discussion** (build knowledge): [Collaborative Discussion](../elements/collaborative-discussion.md). Discuss self-regulation and learning strategies in the weekly sessions.
+3. **Recap and reflect** (review teaching): no wiki element named. From the second session on, recapitulate and reflect on the class taught.
+4. **Co-constructed planning** (co-plan): no wiki element named. Co-construct class plans jointly with the researcher.
+
 ## Related Designs
 - 
 

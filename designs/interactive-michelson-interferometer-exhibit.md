@@ -46,6 +46,14 @@ The core element is a scaled-down working Michelson interferometer — "a scaled
 - [Interactive Gw Detector Model Increased Visitor Interest](../claims/interactive-gw-detector-model-increased-visitor-interest.md) [+M]
 - Exhibit Placement Affects Museum Engagement [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See the working detector** (hook): no wiki element named. Draw visitors in with a live ringed interference pattern from a working Michelson interferometer.
+2. **Inject a gravitational wave** (interact): [Simulation](../elements/simulation.md). Press arcade buttons to inject simulated signals and watch the interference pattern change.
+3. **Explore topics** (inform): [Hypertext Navigation](../elements/hypertext-navigation.md). Choose topics from a touchscreen menu of short videos and text pages.
+4. **Read the live signal** (observe): [Data Analysis](../elements/data-analysis.md). Inspect the photodiode signal graphed live beside a webcam feed of the pattern.
+5. **Take the quiz** (check): [Practice Testing](../elements/practice-testing.md). Answer the four-question quiz on the touchscreen.
+
 ## Related Designs
 - 
 

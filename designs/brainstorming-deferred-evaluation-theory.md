@@ -40,6 +40,14 @@ The article presents brainstorming as a teaching method in which ideas are gener
 ### Claims
 - [Brainstorming Improves English Grammar Achievement Sixth Grade](../claims/brainstorming-improves-english-grammar-achievement-sixth-grade.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Idea generation** (generate): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Learners bring ideas without consideration of their evaluation, working on the flow of ideas without criticism.
+2. **Deferred evaluation** (evaluate): [Review](../elements/review.md). Evaluation of the generated ideas is postponed to the end of the session rather than abandoned.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - 
 

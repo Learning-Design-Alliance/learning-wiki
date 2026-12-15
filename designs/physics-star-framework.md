@@ -43,6 +43,15 @@ Physics-STAR is a prompt-engineering framework that structures LLM inputs for pe
 - [Physics Star Higher Information Question Scores](../claims/physics-star-higher-information-question-scores.md) [+M]
 - [Physics Star Reduced Information Question Time](../claims/physics-star-reduced-information-question-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge explanation** (explain): [Provide guidance](../elements/provide-guidance.md). The tutor explains the target physics concept to the student in a structured, personalized session.
+2. **Question-and-answer session** (practice): [Structured Questioning](../elements/structured-questioning.md). The student works through tutor-led questions on the concept according to the structured prompts.
+3. **Error analysis and review loop** (remediate): [Provide Feedback](../elements/provide-feedback.md). The tutor analyzes the student's mistakes, suggests review, and repeats both when the student fails similar-question checks.
+
+## Principles Applied
+- [Error Analysis](../principles/error-analysis.md)
+
 ## Related Designs
 - 
 

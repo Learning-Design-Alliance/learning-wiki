@@ -41,6 +41,21 @@ The curriculum supplies pharmacology content in multiple formats so students can
 ### Claims
 - [Spaced Repetition Drugs Across Cases](spaced-repetition-drugs-across-cases.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing pharmacology self-study over time: short videos and review materials released at least two weeks before each case presentation, with drug classes revisited across successive cases rather than crammed into one session
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-case videos** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the recorded voice-over PowerPoint videos, released well before the case session and split into short 10–15-minute segments.
+2. **Multi-format self-study** (self-study): no wiki element named. Work through the same pharmacology content in whichever format they prefer, including slides with html links and written notes with mechanism-of-action diagrams.
+3. **Self-study questions** (self-test): [Practice Testing](../elements/practice-testing.md). Answer self-study questions that range from simple recall to USMLE-style vignettes.
+4. **Case presentation** (apply): no wiki element named. Bring the reviewed drug content to the case presentation and gather additional notes from it.
+5. **Editing drug summary tables** (consolidate): [Review And Summarizing](../elements/review-and-summarizing.md). Download the drug summary tables and edit them with their own additional notes from the case presentation.
+6. **Review across cases** (retain): [Spaced Repetition](../elements/spaced-repetition.md). Revisit the edited drug tables as study aids, with drugs recurring across successive cases.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

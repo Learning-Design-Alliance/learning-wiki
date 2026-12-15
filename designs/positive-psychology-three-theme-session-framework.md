@@ -41,6 +41,13 @@ The program's session content is "based on the theories of positive psychology" 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Strengths of Character** (written application): [Application](../elements/application.md). Complete written Homework 1–3 applying the Strengths of Character theme, such as introducing yourself positively in a true one-page story.
+2. **Engagement and Flow** (written application): [Application](../elements/application.md). Complete written Homework 4–7 applying the Engagement and Flow theme.
+3. **Meaning** (classroom application): [In-Class Activities](../elements/in-class-activities.md). Complete the class assignment applying the Meaning theme.
+4. **Between-session discussion** (discussion): [Class Discussion](../elements/class-discussion.md). Discuss each theme's completed homework or class assignment between sessions.
+
 ## Related Designs
 - [Eight Week Positive Thinking Group Program](eight-week-positive-thinking-group-program.md)
 

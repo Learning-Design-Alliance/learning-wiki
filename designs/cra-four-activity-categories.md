@@ -39,6 +39,16 @@ The guide organizes course activities into four categories that progress from se
 ### Claims
 - 
 
+## Patterns Used
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): sequencing the course from surfacing students' positionality, through encountering the on-the-ground assessment ecosystem that challenges those stances, to revising existing tools and designing culturally responsive assessments that embody the revised view
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Positionality & Reflection** (self-examination): [Reflection](../elements/reflection.md). Students articulate how their own identities and social positions shape assessment work.
+2. **Ecosystem Understanding** (mapping): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students map the on-the-ground ecosystem of assessment in real settings.
+3. **Critique & Adapt** (modification): [Model Revision](../elements/model-revision.md). Students critically examine and modify existing assessment tools or systems.
+4. **Designing a New Reality** (creation): no wiki element named. Students design culturally responsive assessments.
+
 ## Related Designs
 - 
 

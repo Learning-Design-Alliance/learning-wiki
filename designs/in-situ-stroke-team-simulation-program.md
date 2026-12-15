@@ -43,6 +43,12 @@ The article describes clusters of weekly in situ simulation-based team-training 
 - [Treatment Times Dropped After Simulation Training](../claims/treatment-times-dropped-after-simulation-training.md) [+M]
 - [Simulation Training Increased Stroke Mimic Proportion Ivt](../claims/simulation-training-increased-stroke-mimic-proportion-ivt.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly in situ session** (situate): [Simulation](../elements/simulation.md). Train in place as the whole stroke treatment team and on-call paramedics in recurring weekly simulation sessions.
+2. **FAST stroke case** (respond): [Scenario-Based Learning](../elements/scenario-based-learning.md). Recognize and act on a simulated acute stroke case presenting FAST symptoms.
+3. **Full-pathway response** (perform): [Whole-task performance](../elements/whole-task-performance.md). Carry the response from calling the EMS through in-hospital stroke care to administration of IVT.
+
 ## Related Designs
 - 
 

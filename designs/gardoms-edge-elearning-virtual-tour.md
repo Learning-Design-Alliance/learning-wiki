@@ -44,6 +44,13 @@ An e-learning environment envisaged to let FE/HE students and Key Stage 2-4 pupi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture-linked exploration** (explore): no wiki element named. Enter and explore the interactive ancient landscape at will alongside lectures.
+2. **Virtual walk** (experience): [Simulation](../elements/simulation.md). Take a virtual walk through a hollow way or enclosure area to complement map work.
+3. **Field trip preparation** (prepare): no wiki element named. Use the virtual environment to prepare for field trips.
+4. **Curriculum-linked tasks** (apply): no wiki element named. Carry out curriculum-linked uses such as the rock cycle at KS3, citizenship interviews, and the standing stone panoramic tool.
+
 ## Related Designs
 
 - [Archaeobotany workshop with a visual identification key and environmental categorisation table for reconstructing Neolithic landscape change](archaeobotany-workshop-identification-key.md)

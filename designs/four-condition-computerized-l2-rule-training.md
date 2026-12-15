@@ -41,6 +41,12 @@ A computerized training apparatus in which 104 adult ESL learners were randomly 
 - [Instructed learners outperform all other condition groups in learning simple second language rules](../claims/instructed-learners-outperform-others-simple-rules.md) [+W]
 - [Implicit learners do not outperform other learners on complex second language rules](../claims/implicit-not-superior-complex-rules.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Condition assignment** (Assign): no wiki element named. Learners are randomly assigned to one of the four training conditions (implicit, incidental, rule-search, or instructed).
+2. **Computerized training** (Train): no wiki element named. Learners receive training trials under their assigned attentional or instructional condition in a computerized laboratory setting.
+3. **Grammaticality judgment** (Assess): [Assess performance](../elements/assess-performance.md). Learners judge novel tokens of easy and hard rule sentence types, with speed and accuracy of judgments measured.
+
 ## Related Designs
 - 
 

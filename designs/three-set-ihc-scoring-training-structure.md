@@ -40,6 +40,17 @@ The training course organised 33 expert-consensus-scored digital cases into thre
 ### Claims
 - [Fleiss Kappa Moderate All Cut Offs](../claims/fleiss-kappa-moderate-all-cut-offs.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the PD-L1 scoring course as lecture plus expert-guided demonstration cases (Learn–See), then pre-test self-assessment with discussion as feedback-rich practice, then an 18-case competence test scored against expert consensus standards (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (teach): no wiki element named. Attend a lecture session introducing PD-L1 scoring.
+2. **Demonstration cases** (model): [Demonstration](../elements/demonstration.md). Review the demonstration set of example IHC cases with trainer guidance.
+3. **Pre-test self-assessment** (practice): [Self-Assessment](../elements/self-assessment.md). Self-assess scoring on the 5-case pre-test set.
+4. **Discussion of results** (feedback): [Class Discussion](../elements/class-discussion.md). Discuss the pre-test self-assessment results together.
+5. **Competence test** (prove): [Summative Assessment](../elements/summative-assessment.md). Self-assess the larger 18-case competence testing sample set used for outcome analysis.
+
 ## Related Designs
 - 
 

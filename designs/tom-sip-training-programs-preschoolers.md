@@ -44,6 +44,12 @@ Two short-term training programs, one targeting Theory of Mind and one targeting
 ### Claims
 - [Short Term Tom Sip Training Improves Preschoolers Eb](../claims/short-term-tom-sip-training-improves-preschoolers-eb.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline assessment): [Assess performance](../elements/assess-performance.md). Measures each child's understanding of emotions, beliefs and social problem-solving before training.
+2. **Training program** (train): no wiki element named. Delivers a short-term Theory of Mind or social information processing program to groups of three children.
+3. **Post-test** (final assessment): [Assess performance](../elements/assess-performance.md). Re-administers the cognitive and socio-cognitive measures after the training sessions.
+
 ## Related Designs
 - 
 

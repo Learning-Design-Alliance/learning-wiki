@@ -42,6 +42,12 @@ The article presents VSP teaching as a mechanism account in which "the VSP syste
 ### Claims
 - [Cl Vsp Greater Vsp System Total Score Gains](../claims/cl-vsp-greater-vsp-system-total-score-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated consultation** (practice): no wiki element named. Independently completes history collection, examination selection, and treatment planning in the human-computer consultation environment.
+2. **Instant feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives millisecond-level evaluation from intelligent algorithms at operational nodes.
+3. **Correction and improvement** (refine): no wiki element named. Closes the loop by correcting performance and improving through repeated simulation practice.
+
 ## Related Designs
 - 
 

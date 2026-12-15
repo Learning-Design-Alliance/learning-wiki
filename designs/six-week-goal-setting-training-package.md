@@ -39,6 +39,15 @@ The intervention pattern consisted of eighty minutes of training and discussion 
 ### Claims
 - [Goal Setting Training Improves English Performance Enugu](../claims/goal-setting-training-improves-english-performance-enugu.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline screening** (Select): [Assess performance](../elements/assess-performance.md). Identifies poor performers via baseline assessment for entry into the training.
+2. **Goal-setting concept** (Introduce): [Goal Setting](../elements/goal-setting.md). Covers the concept of goal-setting and the skills and special abilities involved.
+3. **SMART goal setting** (Teach): no wiki element named. Trains students in setting motivating and SMART goals.
+4. **Written goals and action plan** (Apply): [Practice](../elements/practice.md). Has students set goals in writing and make an action plan and stick to it.
+5. **Feedback and rewards** (Reinforce): no wiki element named. Trains students to accept feedback and rewards for their goals.
+6. **Weekly sessions with worksheets** (Practice): no wiki element named. Delivers eighty minutes of weekly training and discussion using goal-setting strategies and worksheets.
+
 ## Related Designs
 - 
 

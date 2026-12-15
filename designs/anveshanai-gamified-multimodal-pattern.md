@@ -39,6 +39,18 @@ The article describes a reusable platform design pattern for AI/ML practice envi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dashboard check-in** (motivates): no wiki element named. Learner lands on a personalized dashboard showing level, day streak, points, and badges.
+2. **Challenge practice** (practices): [Practice](../elements/practice.md). Learner works through challenges that are automatically evaluated in a sandbox.
+3. **Simulation lab** (applies): [Simulation](../elements/simulation.md). Learner works through scenario-driven exercises in the Simulation Lab.
+4. **Oral viva** (assesses): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learner answers LLM-driven oral questions via speech-to-text in Viva Mode.
+5. **Adaptive personalization** (personalizes): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Telemetry from all modes drives feedback, difficulty adjustments, and progress recommendations for the learner's next round.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

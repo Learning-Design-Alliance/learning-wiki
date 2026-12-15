@@ -44,6 +44,12 @@ When choosing a lab activity to meet iterative experimentation and quantitative 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): structuring the lab as an iterative cycle in which students collect data on linearly related variables, quantitatively compare two competing models' predictions against the messy data, and revise the experimental procedure until the discrepancies resolve and one model is distinguished
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collect data** (data collection): [Experimentation](../elements/experimentation.md). Collect data on two continuous, linearly related variables using simple procedures.
+2. **Compare models** (quantitative fitting): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Quantitatively compare the two competing models' predictions against the messy data.
+3. **Revise experiment** (iteration): [Iterative Learning](../elements/iterative-learning.md). Revise the experimental procedure and repeat the cycle until the discrepancies resolve and one model is distinguished.
+
 ## Related Designs
 
 - [Quantitative comparison tool set with decision tree (t′-score, weighted χ2, residual plots)](quantitative-comparison-tools-decision-tree.md)

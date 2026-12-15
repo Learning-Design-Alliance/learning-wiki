@@ -40,6 +40,11 @@ Multi-setting dialogic reading delivery arranges the same intervention across cl
 ### Claims
 - [Adr Treatment Intensity Moderates Language Literacy Outcomes](../claims/adr-treatment-intensity-moderates-language-literacy-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom ADR session** (teacher-led delivery): [Dialogic Reading](../elements/dialogic-reading.md). The teacher delivers classroom dialogic reading sessions within the same program.
+2. **Home ADR session** (parent-led delivery): [Dialogic Reading](../elements/dialogic-reading.md). The parent delivers the same dialogic reading intervention at home in various combinations with classroom sessions.
+
 ## Related Designs
 - 
 

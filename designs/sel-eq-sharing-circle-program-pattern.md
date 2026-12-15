@@ -41,6 +41,13 @@ The program is a 10-week, 40-hour SEL-oriented emotional intelligence training i
 ### Claims
 - [Eq Training Sel Ancova Large Effect](../claims/eq-training-sel-ancova-large-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated course** (embed): no wiki element named. Takes the 10-week, 40-hour emotional intelligence training inside the existing second-year course.
+2. **Skill-area weeks** (pace): no wiki element named. Moves through the eight skill areas week by week, with communication skills given two weeks.
+3. **Sharing circle** (convene): no wiki element named. Meets in sessions that follow a sharing-circle order.
+4. **Experiential activities** (practice): [In-Class Activities](../elements/in-class-activities.md). Works through 45 activities spanning role playing, creative drama, educational games, brainstorming, stations, case study, discussion, and problem solving.
+
 ## Related Designs
 - 
 

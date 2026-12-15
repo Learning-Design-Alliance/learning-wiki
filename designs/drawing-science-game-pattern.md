@@ -43,6 +43,15 @@ The pattern is a lesson-level game structure in which a player draws a scientifi
 - [Drawings Express Abstractions Guessed](../claims/drawings-express-abstractions-guessed.md) [+W]
 - [Student Reported Teamwork Inclusion Gains](../claims/student-reported-teamwork-inclusion-gains.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior class coverage** (prepare): no wiki element named. Arrives with the game's scientific content largely already covered in class.
+2. **Draw the concept** (represent): [Representational Drawing](../elements/representational-drawing.md). Draws a scientific concept, with the time limit pushing toward the simplest figurative representation.
+3. **Guess the term** (infer): no wiki element named. Infers the scientific term from the teammate's drawing.
+4. **Debate the drawing** (discuss): [Peer Discussion](../elements/peer-discussion.md). Treats each drawing as the student's cognitive structure, open to interpretation and debate among the group.
+5. **Mediate difficult words** (explain): [Provide guidance](../elements/provide-guidance.md). Has monitors and the teacher explain and contextualize difficult words during play.
+6. **Recycle failed words** (assess): [Formative Assessment](../elements/formative-assessment.md). Returns failed words to the deck so the same student may draw them again, letting the game function as an assessment tool.
+
 ## Related Designs
 - Drawing Science Board Game Element
 

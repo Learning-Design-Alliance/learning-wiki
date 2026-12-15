@@ -40,6 +40,12 @@ The method of implementing the structural-functional model for teachers' profess
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Propaedeutic stage** (prepare): [Criteria Development](../elements/criteria-development.md). Defines the targets, objectives, data-collection methods and evaluation criteria for teachers' scientific-methodical work, and provides a primary evaluation.
+2. **Activity-based stage** (train): [Practice](../elements/practice.md). Introduces the model content and has teachers take part in the training program under monitoring.
+3. **Outcome-correction stage** (correct): [Model Revision](../elements/model-revision.md). Analyzes the monitoring data and corrects the model's indicators, program content, organizational forms and monitoring tools.
+
 ## Related Designs
 
 - [Structural-functional model of managing teacher scientific-methodical work with five components](structural-functional-model-teacher-scientific-methodical-work.md)

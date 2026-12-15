@@ -41,6 +41,12 @@ CFDE is an LMS-integrated discussion environment inspired by the wiki connection
 - [Cfde Greater Usefulness Perceptions](../claims/cfde-greater-usefulness-perceptions.md) [+M]
 - [Cfde Messages Higher Contribution Quality](../claims/cfde-messages-higher-contribution-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read linked content** (engage): no wiki element named. Works through content texts in which significant concepts are marked as links and listed under the text.
+2. **Open a concept** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Clicks a marked concept to slide its discussion frame open beside the text on the same screen.
+3. **Discuss the concept** (discuss): no wiki element named. Contributes to concept-focused discussion of the course content within the opened frame.
+
 ## Related Designs
 - 
 

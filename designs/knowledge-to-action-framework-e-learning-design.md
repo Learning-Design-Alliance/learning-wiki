@@ -40,6 +40,11 @@ RAP-eL was developed within an adapted knowledge-to-action framework, which "com
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge creation** (create knowledge): no wiki element named. Learners work through the framework's first component, gaining the evidence-based chronic disease management knowledge.
+2. **Action cycle** (apply knowledge): [Application](../elements/application.md). Learners move through the action cycle, carrying out the activities that put that knowledge into applied clinical practice.
+
 ## Related Designs
 - 
 

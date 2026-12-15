@@ -41,6 +41,17 @@ The escape room is organized as three interactive stations, each focused on one 
 ### Claims
 - 
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): Runs the whole astrophysics session as a narrative-framed, team-based escape room: an immersive mission story sets up three stations of content puzzles on cosmic messengers, whose solved challenges yield coordinate clues that act as the lock check culminating in locating the event in Stellarium
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrative immersion** (immerse): [Mission-Based Learning](../elements/mission-based-learning.md). Enter the escape room framed by an immersive astrophysical narrative with the goal of identifying the event.
+2. **Cosmic-ray station** (solve): [Experimentation](../elements/experimentation.md). Complete the Pierre Auger station's three challenges, at least one hands-on, to reveal part of the celestial coordinates.
+3. **Gamma-ray station** (solve): [Experimentation](../elements/experimentation.md). Complete the MAGIC/CTAO station's challenges to reveal the next part of the coordinates.
+4. **Neutrino station** (solve): [Experimentation](../elements/experimentation.md). Complete the KM3NeT station's challenges to reveal the final part of the coordinates.
+5. **Stellarium reveal** (apply): [Simulation](../elements/simulation.md). Combine the full coordinates to identify the event's location in the planetarium software.
+
 ## Related Designs
 - [Skynet Scape Room Escape Room](skynet-scape-room-escape-room.md)
 

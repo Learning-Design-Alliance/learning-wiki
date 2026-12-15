@@ -38,6 +38,14 @@ A web-based, multimedia-supported interactive workbook for the "Power, Managemen
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sign-up** (onboarding): no wiki element named. Is signed up by the teacher, who sets the activities.
+2. **Complete activities** (practice): no wiki element named. Completes the set activities in the interactive workbook.
+3. **Auto-evaluation** (assessment): [Assess performance](../elements/assess-performance.md). Has answers auto-evaluated and student data recorded.
+4. **Revise** (revision): [Review](../elements/review.md). Revises the completed activities.
+5. **Teacher feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Sees the feedback the teacher gives after viewing answers online.
+
 ## Related Designs
 - 
 

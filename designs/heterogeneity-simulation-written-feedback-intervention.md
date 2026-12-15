@@ -42,6 +42,13 @@ A short, stand-alone online intervention in which pre-service teachers read a 30
 - [Heterogeneity Simulation School Beliefs Replication Nonsignificant](../claims/heterogeneity-simulation-school-beliefs-replication-nonsignificant.md) [~M]
 - [Both the heterogeneity simulation and the heterogeneity text increased pre-service teachers' beliefs about responding to university students' heterogeneity in both studies](../claims/simulation-and-text-increase-university-heterogeneity-beliefs.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read base text** (ground): [Assigned Readings](../elements/assigned-readings.md). Pre-service teachers read a 302-word text on learning theories as the base task.
+2. **Rate difficulty** (diagnose): [Self-Assessment](../elements/self-assessment.md). Each learner rates how difficult the text was for them.
+3. **Read simulated peer feedback** (confront): [Feedback](../elements/feedback.md). Learners read written feedback from six fictitious students whose difficulty ratings were heterogeneous.
+4. **Reflect on heterogeneity** (reflect): no wiki element named. Learners write a reflection on their own and peers' heterogeneity in prior knowledge.
+
 ## Related Designs
 - 
 

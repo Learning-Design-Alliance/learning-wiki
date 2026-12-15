@@ -45,6 +45,20 @@ An active learning methodology in which each student "chose a motor skill of the
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Students choose a personally meaningful motor skill, define their own performance goal and measures, iterate through 10 weeks of practice with instructor feedback and biweekly reflection, and culminate in a demonstration of skill level plus a written paper with recommendations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a skill** (choose): [Decision-Making](../elements/decision-making.md). Each student picks a personally meaningful motor skill to acquire and practice.
+2. **Set goal and measures** (define): no wiki element named. Students define a performance goal and choose performance measures.
+3. **Practice weekly** (practice): [Practice](../elements/practice.md). Students practice their chosen skill 3–8 h per week across the 10 weeks.
+4. **Receive instructor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The teacher offers timely feedback while students iterate on their practice.
+5. **Log and discuss** (reflect): [Reflection](../elements/reflection.md). Students keep a log and join biweekly discussions on their learning.
+6. **Write recommendations paper** (synthesize): no wiki element named. Each student writes a paper with recommendations for learning the skill.
+7. **Demonstrate skill** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students demonstrate their skill level as the culmination of the project.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

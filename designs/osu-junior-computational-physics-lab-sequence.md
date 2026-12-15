@@ -40,6 +40,12 @@ At Oregon State University the authors teach "a sequence of three 10 week single
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-class notebook assignments** (practice): [In-Class Activities](../elements/in-class-activities.md). Learn programming basics and their application to physics by completing Jupyter notebook assignments during class sessions.
+2. **Midterm mini-project** (apply): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete an individual midterm mini-project based on the structure of the computational essay.
+3. **Final group project** (synthesize): [Performance-Based Assessment](../elements/performance-based-assessment.md). Produce a final group project with teammates based on the structure of the computational essay.
+
 ## Related Designs
 - 
 

@@ -38,6 +38,15 @@ The learning task used a custom-built platform integrated with the DeepSeek Larg
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft the abstract** (produce): [Generation](../elements/generation.md). Students write an academic abstract for a research paper on the custom LLM writing platform.
+2. **Prompt the AI** (query): [Question Formulation](../elements/question-formulation.md). Students formulate their own prompts to the DeepSeek LLM within a 30-word cap.
+3. **Synthesize AI output** (integrate): [Generative Processing](../elements/generative-processing.md). Students rework AI outputs into their own text because copy-pasting is disabled.
+
+## Principles Applied
+- [Design tools so productive usage is guaranteed by affordances and constraints rather than instructions](../principles/productive-usage-guaranteed-by-design.md)
+
 ## Related Designs
 
 - [Custom LLM practice platform with validated offloading classifier for extent-of-support labeling](llm-practice-platform-offloading-classifier.md)

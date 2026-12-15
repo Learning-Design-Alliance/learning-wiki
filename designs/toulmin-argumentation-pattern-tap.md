@@ -42,6 +42,15 @@ The article presents Toulmin's Argumentation Pattern (TAP) as the model underlyi
 
 - [Argument structure training increased students' self-reported confidence with the Toulmin model](../claims/training-increased-toulmin-confidence.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (prepare): [Provide guidance](../elements/provide-guidance.md). Get preparation in how to conduct argumentation practices and use the argumentation components before instruction.
+2. **Claim from data** (claim): [Argument Construction](../elements/argument-construction.md). Begin the argument with a claim based on data.
+3. **Warrant** (reason): [Justification](../elements/justification.md). Reason between data and claim, explaining how the data is evaluated.
+4. **Backing** (support): no wiki element named. Intensify the warrant and provide the reliability of the claim.
+5. **Qualifier** (qualify): no wiki element named. State the situations in which the warrant is not valid.
+6. **Rebuttal** (counter): [Rebuttals](../elements/rebuttals.md). State the circumstances in which the claim is incorrect and invalid.
+
 ## Related Designs
 
 - [Toulmin Model of Argumentation as a framework for structuring scientific argumentation in science classrooms.](toulmin-model-argumentation-framework.md)

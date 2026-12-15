@@ -40,6 +40,12 @@ The article reports that the DRT's significance for course marks is what motivat
 - [Drt Student Questionnaire Responses](../claims/drt-student-questionnaire-responses.md) [~M]
 - [Drt Bootstrapping Peer Groups](../claims/drt-bootstrapping-peer-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advance announcement** (forewarns): no wiki element named. Announce the DRT in advance so students know it is coming at the end of term.
+2. **Sustained record-keeping** (motivates): [Attention](../elements/attention.md). Keep good laboratory records across the term, with the DRT's high weighting focusing students' minds on notebook quality.
+3. **Weighted end-of-term DRT** (assesses): [Summative Assessment](../elements/summative-assessment.md). Assess the laboratory notebook (DRT) at the end of term, weighted at 70% of course marks.
+
 ## Related Designs
 - 
 

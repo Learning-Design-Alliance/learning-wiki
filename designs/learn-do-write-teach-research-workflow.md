@@ -43,6 +43,14 @@ The Dead Stars Society co-developed a student-level research workflow centered o
 ### Claims
 - [Dss Students Analyzed 150 Datasets 800 Sources](../claims/dss-students-analyzed-150-datasets-800-sources.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn it** (initial instruction): [Direct instruction](../elements/direct-instruction.md). The professional researcher teaches the data analysis technique to two or three student researchers.
+2. **Do it** (apply technique): [Data Analysis](../elements/data-analysis.md). The trained student researchers apply the technique to real data.
+3. **Write it** (author guide): no wiki element named. The student researchers write an accessible research guide as the entry point to the project.
+4. **Teach it** (peer teaching): [Peer Teaching](../elements/peer-teaching.md). The trained student researchers use the guide to teach other student researchers.
+5. **Recycle it** (refine guide): [Review](../elements/review.md). The team discovers and fills holes in the guide, with the professional researcher via Slack if needed.
+
 ## Related Designs
 - 
 

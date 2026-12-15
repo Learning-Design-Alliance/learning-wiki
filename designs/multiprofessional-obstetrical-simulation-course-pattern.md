@@ -51,6 +51,13 @@ A reusable course design in which mixed teams of midwives and junior and senior 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): runs each of the six obstetrical emergency scenarios as a briefed simulation enactment (mixed teams with standardized patients and mannequins) followed by an immediate, video-supported reflective debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Essentials briefing** (orient): [Advance Organizers](../elements/advance-organizers.md). Tutor teams present the clinical algorithms and crisis resource management essentials the scenarios will draw on.
+2. **Scenario prebrief** (brief): no wiki element named. Each of the six emergency scenarios is set up as a briefed simulation with mixed teams, standardized patients, and mannequins.
+3. **Scenario enactment** (practice): [Simulation](../elements/simulation.md). Small mixed teams of midwives and obstetricians run the emergency in their normal professional roles at the training stations.
+4. **Video-supported debrief** (reflect): [Debrief](../elements/debrief.md). After each scenario the tutor team leads an immediate debrief, showing video extracts where applicable.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,11 @@ A parent-delivered early childhood development programme developed for this stud
 - [Numbers In Nappies Between Group Cognitive Advantage](../claims/numbers-in-nappies-between-group-cognitive-advantage.md) [+M]
 - [Numbers In Nappies No Language Motor Effect](../claims/numbers-in-nappies-no-language-motor-effect.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Parent training** (prepare delivery): [Provide guidance](../elements/provide-guidance.md). Trains the parent or primary caregiver to deliver the sessions before the programme begins.
+2. **Daily flashcard sessions** (repeated exposure): [Spaced Repetition](../elements/spaced-repetition.md). The parent shows the infant flashcards of numbers, shapes and colours, visually and via the parent's voice, in short sessions repeated across about 60 days.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,17 @@ The article defines PjBFC as "an integration learning model between the Project 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running the research-methods course as individual projects that launch from a research problem, sustain inquiry, and produce a research proposal, with the project stages made visible in video and supported by Zoom and WhatsApp
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch course material delivered asynchronously by video before the synchronous session.
+2. **Synchronous session** (discuss and guide): [Class Discussion](../elements/class-discussion.md). Join live discussion, troubleshooting and guidance with the instructor over Zoom.
+3. **Project launch** (frame the problem): [Problem Scenario](../elements/problem-scenario.md). Begin an individual research-methods project from a research problem.
+4. **Sustained inquiry** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carry the individual project forward through ongoing inquiry supported by Zoom and WhatsApp.
+5. **Proposal production** (produce and show): no wiki element named. Produce a research proposal with project stages made visible in video.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

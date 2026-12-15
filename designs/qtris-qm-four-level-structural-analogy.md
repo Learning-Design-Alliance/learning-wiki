@@ -44,6 +44,18 @@ The article defines a structural analogy between QTris (basic version) and QM fo
 ## Patterns Used
 - [Teaching with Analogies](../patterns/teaching-with-analogies.md): explicitly mapping QTris game elements onto qubit-QM concepts feature-by-feature at four levels (observables, states, unitary operations, measurement), translating game problems into Dirac notation, and stating where the correspondence breaks down
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Map observables** (Anchors analogy): [Analogies](../elements/analogies.md). Maps the game's Color and Orientation properties onto the maximally incompatible qubit observables Z and X.
+2. **Map states** (Extends analogy): [Analogies](../elements/analogies.md). Maps color-tiles and orientation-tiles onto the qubit eigenstates in Dirac notation.
+3. **Map operations** (Extends analogy): [Analogies](../elements/analogies.md). Maps the game's move cards onto the Pauli operators plus the Hadamard.
+4. **Map measurement** (Extends analogy): [Analogies](../elements/analogies.md). Maps the game's die-roll outcome probabilities onto the Born Rule for a Z measurement.
+5. **Translate problems** (Applies analogy): [Analogies](../elements/analogies.md). Reframes game problems as quantum mechanics problems written in Dirac notation.
+6. **Note breakdown** (Delimits analogy): no wiki element named. Discusses where the game-to-QM correspondence stops holding.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 
 - [Entanglement extension of QTris via the Controlled-X card and triangular-tile Bell states](qtris-controlled-x-entanglement-extension.md)

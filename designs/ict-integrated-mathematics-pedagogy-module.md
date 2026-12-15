@@ -39,6 +39,14 @@ A four-week instructional module for the experimental group, conducted entirely 
 ### Claims
 - [Ict Pedagogy Posttest Higher Teaching Competence](../claims/ict-pedagogy-posttest-higher-teaching-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly video lectures** (Deliver content): [Lectures](../elements/lectures.md). Present mathematics pedagogy content through weekly recorded lecture videos on the Google Classroom LMS.
+2. **Teaching-skill demonstrations** (Model skills): [Demonstration](../elements/demonstration.md). Show demonstrations of mathematics teaching skills via recorded videos shared through YouTube.
+3. **Interactive e-content** (Explore materials): no wiki element named. Work through interactive e-content developed with Microsoft Office applications.
+4. **Weekend assessment quizzes** (Check progress): [Assess performance](../elements/assess-performance.md). Complete weekend assessment quizzes delivered through the LUMI app.
+5. **Synchronous weekend meetings** (Discuss live): no wiki element named. Join synchronous Google Meet sessions for face-to-face interaction.
+
 ## Related Designs
 
 - [Four-week, competency-sequenced pedagogy module with identical content across delivery modes](four-week-identical-content-pedagogy-modules.md)

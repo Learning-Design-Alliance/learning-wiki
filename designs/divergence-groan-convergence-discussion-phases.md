@@ -39,6 +39,12 @@ The system structures each discussion stage around a participatory decision-maki
 ### Claims
 - [Llm Facilitator Pace Coherence](../claims/llm-facilitator-pace-coherence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Idea-gathering** (diverge): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Generates diverse ideas through 90 seconds of free idea presentation.
+2. **Deliberation and Questioning** (deliberate): [Structured Discussion](../elements/structured-discussion.md). Struggles with differences by questioning and deliberating in alternating turn-based phases.
+3. **Wrap-up** (converge): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Narrows down to shared decisions by selecting key ideas.
+
 ## Related Designs
 - 
 

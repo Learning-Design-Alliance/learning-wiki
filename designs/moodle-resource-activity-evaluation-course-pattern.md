@@ -39,6 +39,16 @@ The article's course design combines content resources with interactive, communi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study resources** (present content): no wiki element named. Work through LABEL notes and RESOURCE materials such as Word documents and PowerPoint presentations.
+2. **Communicate** (foster interaction): [Peer Interaction](../elements/peer-interaction.md). Communicate and collaborate with each other through CHAT and FORUM.
+3. **Give group feedback** (poll the group): no wiki element named. Make a choice in the CHOICE tool to provide group feedback.
+4. **Collaborative project work** (build together): [Peer Interaction](../elements/peer-interaction.md). Carry out collaborative project work in the WIKI option.
+5. **Submit work** (collect work): [Submission](../elements/submission.md). Hand in student work through ASSIGNMENTS for evaluation.
+6. **Evaluate work** (assess performance): [Assess performance](../elements/assess-performance.md). Have completed work evaluated in WORKSHOPS whose evaluation forms offer many options for automatic evaluation.
+7. **Individualised path** (adapt learning): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Proceed through tests, lessons and SCORM-interoperable modules individualised depending on options selected by students.
+
 ## Related Designs
 
 - [Moodle-based blended learning environment with SCORM learning objects, projects and forums for a Programming Languages course](moodle-blended-environment-programming-course.md)

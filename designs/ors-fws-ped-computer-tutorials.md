@@ -40,6 +40,13 @@ Two brief computer tutorials were designed for use by medical students in the Pe
 ### Claims
 - [Tutorial Completion Raises Posttest](../claims/tutorial-completion-raises-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open the tutorial at the nursing station** (access): no wiki element named. Start the computer tutorial on the ward computer so it can be done immediately in the flow of patient care.
+2. **Work through the content screens** (present content): [Direct instruction](../elements/direct-instruction.md). Study the declarative content, targeting conceptual knowledge of osmosis and facilitated diffusion or the diagnostic and treatment approach to febrile children.
+3. **Complete the interactive exercises and patient presentations** (practice): no wiki element named. Engage with the tutorial's interactive exercises and patient presentations embedded among the animations and schematic diagrams.
+4. **Finish the tutorial and take the posttest** (assess): no wiki element named. Complete the tutorial, which the design claims raises the posttest score.
+
 ## Related Designs
 - 
 

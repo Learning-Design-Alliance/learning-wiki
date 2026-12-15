@@ -43,6 +43,13 @@ The article presents blended e-learning training for postgraduate health profess
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning pre-recorded video lectures and module tests to self-paced online study while reserving the face-to-face seminars for interaction and gating the certification exam behind the online module tests, in a postgraduate oncology course
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced video lectures** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch pre-recorded video lectures at their convenience and ask lecturers questions via the chat function.
+2. **Module tests** (assess mastery): [Assess performance](../elements/assess-performance.md). Take a test after each module, passing all before becoming eligible for the certification exam.
+3. **Face-to-face seminars** (interact): no wiki element named. Attend in-person seminars reserved for interaction.
+4. **Certification exam** (certify mastery): [Final Exam](../elements/final-exam.md). Sit the certification exam during the third seminar.
+
 ## Related Designs
 - 
 

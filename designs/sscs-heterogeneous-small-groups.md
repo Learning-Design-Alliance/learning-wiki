@@ -40,6 +40,13 @@ The SSCS model is implemented through small learning groups whose members delibe
 ### Claims
 - Sscs Teaching Model Four Phases [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Search** (explore the problem): [Group Work](../elements/group-work.md). Mixed-ability small groups begin working through the problem together in the search phase.
+2. **Solve** (work toward a solution): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Groups keep collaborating and interacting as they solve the problem.
+3. **Create** (build the product): [Group Work](../elements/group-work.md). Groups create their shared solution or product during the create phase.
+4. **Share** (present and support peers): no wiki element named. Groups share their work, with stronger students helping lower-performing peers.
+
 ## Related Designs
 - 
 

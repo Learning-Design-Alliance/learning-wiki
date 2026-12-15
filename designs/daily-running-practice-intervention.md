@@ -41,6 +41,16 @@ The core instructional element evaluated in the study: students participated in 
 ### Claims
 - [Running Intervention Improved Mental Health And Motivation](../claims/running-intervention-improved-mental-health-and-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Track check-in** (verify attendance): no wiki element named. Checks in at the designated track through a timestamped WeChat form opened via QR code.
+2. **Daily running** (exercise): [Practice](../elements/practice.md). Runs thirty minutes each day on the 400-meter track at a moderate intensity aligned with WHO recommendations.
+3. **Outcome assessment** (measure outcomes): [Assess performance](../elements/assess-performance.md). Completes the adapted AMS, MWBS and PAQ-A scales at three time points.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+- [Check-ins](../principles/check-ins.md)
+
 ## Related Designs
 - 
 

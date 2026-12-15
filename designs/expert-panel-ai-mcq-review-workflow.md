@@ -42,6 +42,14 @@ A structured workflow in which LLMs (ChatGPT-4o and Gemini 1.5 Pro) received the
 - [Recognition Does Not Differ Ai Vs Nle](../claims/recognition-does-not-differ-ai-vs-nle.md) [+M]
 - [Perceived Alignment Does Not Differ Ai Vs Nle](../claims/perceived-alignment-does-not-differ-ai-vs-nle.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curriculum provision** (Ground generation): no wiki element named. The LLMs are given the full blended-learning curriculum and materials as the basis for item drafting.
+2. **AI item drafting** (Generate items): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). ChatGPT-4o and Gemini 1.5 Pro draft multiple-choice questions through sequential prompting.
+3. **Expert panel review** (Quality control): [Review](../elements/review.md). A human expert panel examines every generated item before it is finalized for exam use.
+4. **Refinement and exclusion** (Refine retained items): no wiki element named. The panel applies limited refinement to accepted items and discards those needing substantial revision.
+5. **Exam administration** (Assess learners): [Summative Assessment](../elements/summative-assessment.md). The retained AI-drafted questions are used in the high-stakes exam for fifth-year medical students.
+
 ## Related Designs
 - 
 

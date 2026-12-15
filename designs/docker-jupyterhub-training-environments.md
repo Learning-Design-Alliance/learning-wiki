@@ -39,6 +39,12 @@ To address the "tremendous loss of time in software installation" when students 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Environment setup** (prepare): no wiki element named. Participants get Docker installed on their machine or use a hosted service such as JupyterHub before the session.
+2. **Install-free session start** (enter): no wiki element named. Learners begin the training session directly because Docker images remove the installation step.
+3. **Hands-on exercises** (practice): [Digital Tools](../elements/digital-tools.md). Learners carry out hands-on exercises in pre-configured software environments.
+
 ## Related Designs
 
 - [Docker container technology and a shared course image for an identical, no-install course computing environment with UNIX CLI training](docker-course-image-identical-environment.md)

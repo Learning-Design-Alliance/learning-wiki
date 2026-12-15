@@ -41,6 +41,14 @@ The intelligent practice teaching platform is the article's central technologica
 - [Simulation Gains Largest Low Exposure Procedures](../claims/simulation-gains-largest-low-exposure-procedures.md) [+M]
 - [Ai Progressive Training Four Dimension Competency Gains](../claims/ai-progressive-training-four-dimension-competency-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR simulation practice** (practice): [Simulation](../elements/simulation.md). Practice common surgical procedures in the LapSim VR/AR simulator.
+2. **Virtual case work** (apply): [Problem Scenario](../elements/problem-scenario.md). Work through clinically representative virtual cases stratified by complexity in a turn-based format.
+3. **Automated feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive automated feedback after each turn in the virtual cases.
+4. **Competency assessment** (assess): [Assess performance](../elements/assess-performance.md). Have skills assessed by machine learning and receive personalized recommendations.
+5. **Clinical decision support** (transfer): [Decision-Making](../elements/decision-making.md). Use decision support and communication simulation in clinical practice.
+
 ## Related Designs
 
 - [Three-module speech-to-sign-language translation architecture with a rule-based translation core](speech-to-sign-translation-three-module-architecture.md)

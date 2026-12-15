@@ -40,6 +40,12 @@ A framework in which feedback is generated automatically from comparisons betwee
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Externalize mental model** (externalize): [Concept Map](../elements/concept-map.md). The learner represents their understanding as a concept map or causal diagram.
+2. **Automated comparison feedback** (compare): [Provide Feedback](../elements/provide-feedback.md). The environment generates cutaway or discrepancy feedback by comparing the learner's model to an expert reference model.
+3. **Restructure representation** (revise): no wiki element named. The learner's underlying representation is restructured to bridge the expert-novice gap.
+
 ## Related Designs
 - 
 

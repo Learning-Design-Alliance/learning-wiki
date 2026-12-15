@@ -39,6 +39,12 @@ The article demonstrates that a single 40-minute session of mental rotation prac
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mental rotation practice session** (train): [Practice](../elements/practice.md). Take part in a single 40-minute session of mental rotation practice built on an object completion task.
+2. **See the shape parts** (perceive): no wiki element named. See two parts of a flat shape.
+3. **Complete and point to the whole** (respond): no wiki element named. Mentally complete the shape and point to the picture that shows it as a whole.
+
 ## Related Designs
 - 
 

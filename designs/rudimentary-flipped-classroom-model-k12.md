@@ -43,6 +43,20 @@ A proposed model (Fig. 3) built from the practices reported in the reviewed stud
 - [K12 Flipped Learning Activities Inventory](../claims/k12-flipped-learning-activities-inventory.md) [+M]
 - [K12 Flipped Challenges Three Themes](../claims/k12-flipped-challenges-three-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video instruction** (expose): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Deliver direct instruction via videos before class, targeting remembering and understanding.
+2. **Note-taking with content notes** (support): no wiki element named. Support the videos with content notes that learners use for note-taking.
+3. **Online exercises** (evaluate): [Practice Testing](../elements/practice-testing.md). Have learners work online exercises that evaluate their pre-class understanding.
+4. **Brief in-class review** (review): no wiki element named. Open the class with a brief review of the pre-class content.
+5. **Group learning activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Spend most class time on group activities applying knowledge and solving advanced problems.
+6. **Individual practice** (practice): no wiki element named. Follow the group work with individual practice.
+7. **Short lectures on hard concepts** (reteach): [Direct instruction](../elements/direct-instruction.md). Give occasional short lectures for difficult concepts.
+8. **Conclusion or preview** (close): no wiki element named. End the lesson with a conclusion or a preview of what comes next.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Grenoble-Alpes 4-step flipped-classroom hybrid learning method with a local LMS](grenoble-4-step-flipped-classroom-lms.md)

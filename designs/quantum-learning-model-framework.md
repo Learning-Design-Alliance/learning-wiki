@@ -42,6 +42,11 @@ The article applies the Quantum Learning Model as an instructional framework in 
 - [Quantum Learning No Self Efficacy Gain](../claims/quantum-learning-no-self-efficacy-gain.md) [+M]
 - [Quantum Learning Significant Posttest Difference](../claims/quantum-learning-significant-posttest-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model seminar** (instruct): no wiki element named. Work through a 16-hour seminar on the Quantum Learning Model and its techniques before any laboratory application.
+2. **Model-arranged labs** (practice): [Experimentation](../elements/experimentation.md). Carry out laboratory experiments arranged in accordance with the Quantum Learning Model in the Science Teaching Laboratory Practices-II course.
+
 ## Related Designs
 - 
 

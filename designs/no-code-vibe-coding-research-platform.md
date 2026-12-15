@@ -38,6 +38,16 @@ A custom web platform built for controlled study of LLM-native software creation
 ### Claims
 - 
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): Participants work through a repeating cycle on the platform: they craft natural-language prompts from the task description, observe the AI-generated app behavior in the preview, judge it against the task's behavioral goals, and refine their next prompt (with diff updates and rollback) — i.e., iterative, behavior-guided prompt-refine loops
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Craft prompt** (produce): [Practice](../elements/practice.md). Craft natural-language prompts from the task description.
+2. **Observe preview** (observe): [Immediate Feedback](../elements/immediate-feedback.md). Observe the AI-generated app behavior in the preview.
+3. **Judge behavior** (assess): [Self-Assessment](../elements/self-assessment.md). Judge the generated app's behavior against the task's behavioral goals.
+4. **Refine prompt** (refine): no wiki element named. Refine their next prompt with diff updates and rollback, continuing the repeating cycle.
+
 ## Related Designs
 
 - [Custom LLM practice platform with validated offloading classifier for extent-of-support labeling](llm-practice-platform-offloading-classifier.md)

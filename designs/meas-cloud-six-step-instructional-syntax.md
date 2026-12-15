@@ -41,6 +41,15 @@ The learning model is organized as six steps: attracting attention; realization,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attract attention** (Gain attention): no wiki element named. Opens the six-step sequence by attracting learners' attention.
+2. **Realization and connection** (Connect reality): no wiki element named. Has students realize, contemplate, and connect the problem to real life.
+3. **Prepare to solve** (Prepare solving): no wiki element named. Prepares students to tackle the mathematical problem.
+4. **Solve problems** (Develop solutions): [Solution Development](../elements/solution-development.md). Has students solve mathematical problems with their designated cloud tools.
+5. **Test model performance** (Test models): [Experimentation](../elements/experimentation.md). Has students test their models using data gathering and collaboration tools.
+6. **Summarize and apply** (Apply model): [Application of Knowledge](../elements/application-of-knowledge.md). Has students summarize and apply the model with presentation and communication tools.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ A three-phased pedagogical design, refined from a previous four-phased design, t
 ### Claims
 - [Low Achievers Joy Predominance Knowledge Building](../claims/low-achievers-joy-predominance-knowledge-building.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative culture building** (enculturation): no wiki element named. Creates a collaborative and reflective culture so students develop collaboration, inquiry, and reflection skills for productive Knowledge Building inquiry.
+2. **Problem-centered collaborative inquiry** (inquiry): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Engages students in problem-centered collaborative inquiry on Knowledge Forum.
+3. **Deepened inquiry and portfolio assessment** (deepening): [Self-Assessment](../elements/self-assessment.md). Deepens inquiry and community knowledge through student-directed portfolio assessment and field trips.
+
 ## Related Designs
 
 - Mastery Learning

@@ -41,6 +41,13 @@ The Holographic Exhibit is organized as "4 partes esenciales": a 60-minute initi
 ### Claims
 - [Holographic Exhibit Most Motivating Elements](../claims/holographic-exhibit-most-motivating-elements.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial lecture** (present): [Direct instruction](../elements/direct-instruction.md). Opens with a 60-minute lecture demonstrating image formation, reflection, refraction and diffraction.
+2. **Team demonstration experiments** (experiment): [Experimentation](../elements/experimentation.md). Has students in three teams run hands-on demonstration experiments with simple materials.
+3. **Hologram exhibition** (showcase): [Demonstration](../elements/demonstration.md). Shows holoimages with a holoprojector and holographic screen and exhibits white-light-reconstructible holograms.
+4. **Closing lecture** (integrate): [Direct instruction](../elements/direct-instruction.md). Closes with a lecture integrating the topics and distributing a DVD of physics experiments.
+
 ## Related Designs
 - 
 

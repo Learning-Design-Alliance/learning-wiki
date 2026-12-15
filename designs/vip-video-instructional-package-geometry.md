@@ -38,6 +38,11 @@ The VIP is a self-instructional, user-friendly, interactive video package develo
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive video lessons** (instruct): no wiki element named. Progress through the nine geometry lessons using the self-instructional, interactive video package.
+2. **Geometry Achievement Test** (assess): [Assess performance](../elements/assess-performance.md). Sit the 50-item multiple-choice Geometry Achievement Test drawn from past WAEC questions.
+
 ## Related Designs
 - 
 

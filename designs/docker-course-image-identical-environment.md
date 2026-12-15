@@ -40,6 +40,14 @@ The course used Docker container technology so that students on their own machin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-semester Docker setup** (prepare): no wiki element named. Install Docker on their own machines following the provided documentation before the semester starts.
+2. **Virtualization and Docker reading** (orient): [Assigned Readings](../elements/assigned-readings.md). Work through required reading on virtualization and basic Docker usage before the container-based course begins.
+3. **UNIX and CLI introduction** (instruct): no wiki element named. Begin the course with an introduction to UNIX and the Command Line Interface.
+4. **Work in the shared course image** (practice): [Digital Tools](../elements/digital-tools.md). Run the course Docker container so every student works in an identical, no-install environment containing all needed software.
+5. **Cloud notebook access** (deliver): [Digital Tools](../elements/digital-tools.md). Use course containers run on Google Compute Engine as web-accessible Jupyter notebook servers.
+
 ## Related Designs
 
 - [Docker containers and JupyterHub to eliminate the software installation step in training](docker-jupyterhub-training-environments.md)

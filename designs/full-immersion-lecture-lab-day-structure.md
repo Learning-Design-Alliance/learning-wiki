@@ -42,6 +42,13 @@ The summer school organizes each day so that lectures prepare hands-on work: "In
 
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Morning background lectures** (build background): [Lectures](../elements/lectures.md). Morning lectures, by stimulating active involvement, give the necessary background for the following laboratory activities.
+2. **Afternoon group laboratories** (guided investigation): [Guided Inquiry](../elements/guided-inquiry.md). Small mixed-school groups run laboratory activities with one or two teachers available for discussions and hints.
+3. **Evening observation or problem solving** (extend): no wiki element named. Sky observation or indoor problem solving is offered in the evening.
+4. **Group presentation** (consolidate): no wiki element named. Every group prepares a brief presentation of what it learned.
+
 ## Related Designs
 
 - [Five-day summer-school structure: two skill-building school days, a monument field day, a university analysis day, and a student-run presentation day](five-day-archaeo-astronomy-summer-school-structure.md)

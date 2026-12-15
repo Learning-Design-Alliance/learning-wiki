@@ -45,6 +45,14 @@ The pattern pairs a content course with a support course that meets twice weekly
 ## Patterns Used
 - [Linked-Course Learning Community](../patterns/linked-course-learning-community.md): pairs a content course with a support course for the same cohort, built from the content course's own textbook and readings, to teach and rehearse study strategies on live course work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Linked enrollment** (enroll): no wiki element named. Enrolls concurrently in the content course and its companion IL course.
+2. **Shared course materials** (anchor): [Assigned Readings](../elements/assigned-readings.md). Works from the same textbook, readings, and materials as the target class.
+3. **Mixed support sessions** (rehearse): [In-Class Activities](../elements/in-class-activities.md). Attends twice-weekly sessions mixing short lectures, group discussions, and small group assignments.
+4. **Strategies on live work** (apply): [Guided Practice](../elements/guided-practice.md). Applies study strategies like textbook reading and note taking directly to actual course work.
+5. **Peer learning network** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Builds peer collaboration and learning networks within the 24-student capped cohort.
+
 ## Related Designs
 - 
 

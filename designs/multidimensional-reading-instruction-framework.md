@@ -39,6 +39,14 @@ The article conceptualizes classroom reading instruction as multi-dimensional, w
 ### Claims
 - [Isik Treatment Latent Reading Effect](../claims/isik-treatment-latent-reading-effect.md) [+M]
 
+## Patterns Used
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): assessing each kindergartner's language and literacy skills and then varying the amount and type of code- vs meaning-focused instruction across grouping and management arrangements to match those diagnosed needs
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assess literacy skills** (diagnose): [Assess performance](../elements/assess-performance.md). Collect assessment data on each kindergartner's language and literacy skills to determine recommended amounts and types of instruction.
+2. **Differentiated instruction** (differentiate): no wiki element named. Vary the amount and type of code- vs meaning-focused instruction across grouping and management arrangements to match diagnosed needs.
+
 ## Related Designs
 - 
 

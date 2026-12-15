@@ -38,6 +38,13 @@ The article describes a tutoring model in which sessions occur during the school
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify learners** (target): no wiki element named. Identify students who need additional help in mathematics.
+2. **In-school tutoring** (supplement): no wiki element named. Hold consistent tutoring sessions during the school day that supplement rather than replace regular classroom instruction.
+3. **Data-guided instruction** (adapt): [Formative Assessment](../elements/formative-assessment.md). Use student performance data to guide tutoring instruction.
+4. **Progress monitoring** (track): [Assess performance](../elements/assess-performance.md). Track student progress over the school year.
+
 ## Related Designs
 
 - [Embedded high-dosage tutoring pattern: small ratios, in-schedule sessions, and classroom-aligned sequencing](embedded-high-dosage-tutoring-pattern.md)

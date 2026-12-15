@@ -45,6 +45,15 @@ A blended course, Team software development methodology, designed with a Communi
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the course so that self-paced study of materials happens online in Moodle while offline sessions carry discussion of cases and team project work, assigning each part to the mode that serves it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced online study** (study): no wiki element named. Study course materials online in Moodle.
+2. **Offline case discussion** (discuss): [Case-Based Learning](../elements/case-based-learning.md). Discuss cases in the offline sessions.
+3. **Team software development** (build): [Collaborative Learning](../elements/collaborative-learning.md). Work in teams of 4-6 developing an application idea into functioning software using Discord, GitHub and Trello.
+
+## Principles Applied
+- [Community of Inquiry](../principles/community-of-inquiry.md)
+
 ## Related Designs
 - 
 

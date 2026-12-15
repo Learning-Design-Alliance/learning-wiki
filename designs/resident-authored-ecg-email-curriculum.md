@@ -45,6 +45,12 @@ A curriculum of 10 targeted ECG cases, each including a brief clinical vignette,
 - [Ecg Curriculum Benefit Varies By Cardiology Rotations](../claims/ecg-curriculum-benefit-varies-by-cardiology-rotations.md) [+M]
 - [Ecg Email Curriculum High Satisfaction](../claims/ecg-email-curriculum-high-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive case email** (deliver): no wiki element named. A new deidentified patient case arrives by email every two weeks across the six-month curriculum.
+2. **Work the case** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Read the brief clinical vignette and interpret the representative ECG.
+3. **Answer the question** (practice): [Practice Testing](../elements/practice-testing.md). Commit to a diagnosis and management choice in the accompanying multiple-choice question.
+
 ## Related Designs
 - 
 

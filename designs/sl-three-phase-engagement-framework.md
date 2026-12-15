@@ -42,6 +42,16 @@ The article's framework for structuring service learning so that students engage
 
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anticipation** (prepare): no wiki element named. Opens the SL experience as the first phase structuring it for engagement and critical reflection.
+2. **Familiarization** (familiarize): no wiki element named. Moves students through the middle phase of the SL experience, between anticipation and commitment.
+3. **Commitment** (commit): [Integration](../elements/integration.md). Has students establish personal connections with real beneficiaries, transforming them and relating learning to their personal identity.
+
+## Principles Applied
+- [Engagement](../principles/engagement.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

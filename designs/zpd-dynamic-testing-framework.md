@@ -39,6 +39,13 @@ The article presents dynamic testing as an assessment approach drawing "upon Vyg
 ### Claims
 - [Dynamic Training Larger Irt Gain Scores](../claims/dynamic-training-larger-irt-gain-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (Baseline assessment): [Assess performance](../elements/assess-performance.md). Administer an initial test with parallel item structures to establish the child's starting ability.
+2. **Training with feedback** (Guided improvement): [Provide Feedback](../elements/provide-feedback.md). Incorporate feedback and training into the testing phases to reveal the child's modifiability.
+3. **Post-test** (Change assessment): [Assess performance](../elements/assess-performance.md). Re-administer the parallel test to examine the changes that occurred during assessment.
+4. **IRT modelling of gains** (Measure learning): [Data Analysis](../elements/data-analysis.md). Model change with item response theory to estimate the probability of solving items correctly from ability and item difficulty.
+
 ## Related Designs
 - 
 

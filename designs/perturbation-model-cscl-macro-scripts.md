@@ -40,6 +40,16 @@ The article proposes a pedagogical model for designing collaboration scripts in 
 
 - [Perturbation type determines the interaction types needed: conflicting evidence elicits argumentation](../claims/conflicting-evidence-increases-argumentation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative task** (engage): [Peer Collaboration](../elements/peer-collaboration.md). The team completes a collaborative task its members would otherwise converge on naturally.
+2. **Perturbation** (disrupt): no wiki element named. The script disturbs the team's natural convergence.
+3. **Intensified interaction** (provoke): [Peer Interaction](../elements/peer-interaction.md). The disturbance raises the intensity of interaction required between team members.
+4. **Targeted interactions** (elicit): [Justification & Argumentation](../elements/justification-argumentation.md). The perturbation type determines which interaction types become necessary, with conflicting evidence eliciting argumentation.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Four-factor scripting approach for blended learning: space, pedagogical method, participants, and history](four-factor-scripting-space-method-participants-history.md)

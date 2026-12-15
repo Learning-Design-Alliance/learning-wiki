@@ -55,6 +55,12 @@ A 93-hour professional development program focused on deepening grade 4 teachers
 - [Pd Improved Richness Of Mathematics Practice](../claims/pd-improved-richness-of-mathematics-practice.md) [+S]
 - [Pd No Student Achievement Impact](../claims/pd-no-student-achievement-impact.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intel Math summer intensive** (deepen content): no wiki element named. An intensive 80-hour summer workshop deepens teachers' knowledge of grades K–8 math.
+2. **Mathematics Learning Community meetings** (reinforce and analyze): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Five structured 2-hour collaborative meetings review math content and analyze student work during the school year.
+3. **Video feedback coaching cycles** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). Three rounds of individualized video-based coaching give feedback on teachers' mathematical explanations using the MQI rubric.
+
 ## Related Designs
 - 
 

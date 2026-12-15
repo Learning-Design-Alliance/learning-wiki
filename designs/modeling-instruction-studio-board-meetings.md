@@ -42,6 +42,13 @@ The Modeling Instruction learning environment at FIU is a studio-format class of
 ### Claims
 - [Modeling Instruction Positive Class Shifts Multi Instructor](../claims/modeling-instruction-positive-class-shifts-multi-instructor.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group activity** (investigate): [Cooperative Learning](../elements/cooperative-learning.md). Work on an activity in groups of three students.
+2. **Whiteboard presentation** (share): [Whole-Class Sharing](../elements/whole-class-sharing.md). Present their group's results on a small portable whiteboard to the whole class.
+3. **Board meeting** (reach consensus): [Consensus Discussion](../elements/consensus-discussion.md). Discuss their whiteboards while the instructor facilitates discussion aimed at class consensus.
+4. **Model revision** (revise): no wiki element named. Change their models as new data become available, building a view of physics as a coherent system of knowledge.
+
 ## Related Designs
 - Collaborative Learning
 

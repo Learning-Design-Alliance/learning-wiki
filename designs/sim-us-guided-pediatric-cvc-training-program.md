@@ -47,6 +47,12 @@ An educational resource for pediatric providers responsible for CVC placement (r
 - [Sim Cvc Training Increased Confidence](../claims/sim-cvc-training-increased-confidence.md) [+M]
 - [Sim Cvc Training Decreased Procedure Time](../claims/sim-cvc-training-decreased-procedure-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prework** (prepare): no wiki element named. Complete prework assignments a week before the session.
+2. **Task-trainer simulation** (simulate): [Simulation](../elements/simulation.md). Practice US-guided CVC placement on a task trainer.
+3. **Active learning components** (engage): no wiki element named. Work through multiple active learning components that encourage engagement.
+
 ## Related Designs
 - 
 

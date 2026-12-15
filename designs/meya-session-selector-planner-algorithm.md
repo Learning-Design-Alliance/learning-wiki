@@ -44,6 +44,14 @@ The Session Selector/Planner sits on the practitioner's homepage and "provides m
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): running a data-driven tiering cycle in therapy: an initial caregiver interview identifies each child's priority problems, two core modules are recommended for all, weekly YTP ratings are monitored on a fixed schedule, and a fixed decision rule (score ≥5, in priority order) escalates to additional targeted modules until ratings fall below threshold
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Priority Intake** (identify priorities): no wiki element named. An initial semi-structured caregiver interview elicits up to two high-priority goals or problems per clinical area.
+2. **Weekly Monitoring** (monitor progress): [Formative Assessment](../elements/formative-assessment.md). Caregivers rate the child's Youth Top Problems weekly as ongoing input to the algorithm.
+3. **Core Modules** (deliver core): no wiki element named. The algorithm first recommends two core modules for every child.
+4. **Targeted Escalation** (escalate support): [Adaptive Learning](../elements/adaptive-learning.md). The algorithm recommends additional modules for clinical areas with a current YTP score of at least 5, in a fixed priority order, until no YTP exceeds 4 or maximum sessions are reached.
+5. **Practitioner Selection** (select modules): [Decision-Making](../elements/decision-making.md). Practitioners make the final module choice for each session, free to go against the recommendation.
+
 ## Related Designs
 - Meya Online Self Instruction Platform
 

@@ -40,6 +40,12 @@ The article frames its dark matter approach using the Model of Educational Recon
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify key science concepts** (clarify content): no wiki element named. Identify the key science content concepts about dark matter that the instruction will address.
+2. **Consider student perspectives** (consider perspectives): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Take students' perspectives and common (mis)conceptions into account.
+3. **Design the instructional approach** (design instruction): no wiki element named. Design an instructional approach that combines the science concepts with students' perspectives.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The article's organizing design framework divides cognitive labor in AI-assisted
 ### Claims
 - [Provenance Paradox Uncritical Trust](../claims/provenance-paradox-uncritical-trust.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **System-led domain discovery** (surfaces blind spots): no wiki element named. The system takes the initiative in discovering domain facts and blind spots that the author cannot self-diagnose.
+2. **Author-led narrative synthesis** (transforms knowledge): no wiki element named. The author writes authentic prose that synthesizes the discovered specialized facts in their own voice and judgment.
+3. **Understanding forms through writing** (builds understanding): [Generative Processing](../elements/generative-processing.md). The act of turning knowledge into one's own prose is the mechanism through which deeper understanding develops.
+
 ## Related Designs
 - Veriforge Writing System
 

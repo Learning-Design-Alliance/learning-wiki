@@ -40,6 +40,12 @@ The article proposes positioning dialog systems on a continuum of constraint and
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **On the rails** (guides): no wiki element named. Progresses through the pre-written dialog tree toward the target leaf node that represents the learning goal.
+2. **Off-road questions** (explores): [Question Formulation](../elements/question-formulation.md). Asks their own questions through open-ended LLM queries for personalized exploration beyond the tree.
+3. **Back to the main thread** (redirects): no wiki element named. Follows the UI's link back to the main thread when divergence from the target path is highlighted.
+
 ## Related Designs
 - 
 

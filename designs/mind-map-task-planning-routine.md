@@ -42,6 +42,15 @@ The article's planning routine places "the main idea at the centre of the paper,
 ### Claims
 - [Mind Map Planning Improves Srl Strategies Preservice Teachers](../claims/mind-map-planning-improves-srl-strategies-preservice-teachers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial instruction** (orients): [Provide guidance](../elements/provide-guidance.md). Teaches learners how mind maps are constructed and how they differ from concept maps.
+2. **Build the mind map** (externalizes): [Creating Visual Representations](../elements/creating-visual-representations.md). Places the main idea at the centre of the paper and organises sub ideas hierarchically using shapes, images, codes, symbols and keywords.
+3. **Guiding-question planning** (structures): [Structured Questioning](../elements/structured-questioning.md). Generates sub-themes under the main theme, lists tasks per sub-theme, and structures planning around Why, What, Who, When, Where and How.
+4. **Submit mind map** (submits): [Submission](../elements/submission.md). Hands in the completed mind map for instructor review.
+5. **Criteria review** (evaluates): [Assess performance](../elements/assess-performance.md). The instructor reviews each mind map against criteria such as developing main idea, connections between ideas, unique visuals, and consistency with task process.
+6. **Instructor feedback** (corrects): [Provide Feedback](../elements/provide-feedback.md). Receives the instructor's feedback on the reviewed mind map the following week.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ A reusable training sequence in which a formative group discussion is followed b
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the sequence as a formative discussion group that orients students to the relational/communication objectives (prebrief), a standardized-patient OSCE station enacting a breaking-bad-news case (enact), and a four-step structured debriefing with the psychologist and teachers (debrief)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formative discussion group** (prebrief): [Class Discussion](../elements/class-discussion.md). Discuss breaking bad news in a formative group discussion that orients students to the relational and communication objectives before the station.
+2. **Summative OSCE station** (enact): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform a breaking-bad-news consultation with a standardized patient at a summative OSCE station graded by blinded qualified-physician evaluators.
+3. **Four-step debriefing** (debrief): [Debrief](../elements/debrief.md). Work through the four-step debriefing: clarify objectives with the grading grid, analyze actions and emotional states with a psychologist, get free questions answered, and receive back the S-P-w-ICE-S guide.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

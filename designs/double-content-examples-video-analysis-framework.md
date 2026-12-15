@@ -40,6 +40,14 @@ Double-content examples integrate two levels: the learning domain level (the ski
 - [Double Content Examples Hindered Noticing Reasoning](../claims/double-content-examples-hindered-noticing-reasoning.md) [-M]
 - Double Content Examples Hindered Applying Concepts [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study double-content examples** (Example study): [Worked Examples](../elements/worked-examples.md). Study expert-written analyses of classroom videos with highlighted professional vision indicators and added instructional explanations.
+2. **Conduct own video-based analyses** (Independent practice): no wiki element named. Produce their own analyses of classroom videos, applying professional vision to notice, reason, and generate alternatives of action.
+
+## Principles Applied
+- [Worked Examples](../principles/worked-examples.md)
+
 ## Related Designs
 - 
 

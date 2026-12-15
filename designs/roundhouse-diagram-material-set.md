@@ -43,6 +43,14 @@ Students "were provided with an empty sheet of Roundhouse Diagram, the Roundhous
 - Roundhouse Diagram Visual Tool [+M]
 - [Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test](../claims/roundhouse-diagrams-higher-achievement-test-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preliminary simple-subject work** (prepare): no wiki element named. Work on simple subjects first, since failing to form the diagram breeds negative attitudes.
+2. **Watch the animation** (model): [Demonstration](../elements/demonstration.md). See how to form Roundhouse Diagrams via the researcher-prepared computer animation.
+3. **Worksheet planning** (plan): [Provide guidance](../elements/provide-guidance.md). Complete the 6 items, from stating the main idea through drawing symbolic figures, before forming the diagram.
+4. **Form the Roundhouse Diagram** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Draw the diagram organizing Force and Motion concepts on the empty sheet's sections.
+5. **Checklist self-evaluation** (self-evaluate): [Self-Assessment](../elements/self-assessment.md). Fill in the 10-item Likert-type checklist to judge the quality of each step.
+
 ## Related Designs
 - 
 

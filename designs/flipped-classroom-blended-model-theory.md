@@ -43,6 +43,14 @@ The article defines the flipped classroom as a model in which "students study in
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the course so that content delivery is assigned to pre-class online materials while in-person time is reserved for interactive, student-centered active learning, which the design explicitly frames itself through blended learning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students study instructional materials, typically online video or audio lectures, before class.
+2. **In-class application** (apply learning): [In-Class Activities](../elements/in-class-activities.md). Class time is devoted to interactive, student-centered activities where learners apply what they studied.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom as an inversion of knowledge delivery explained via zone of proximal development and cognitive-process staging](fc-inversion-zpd-account.md)

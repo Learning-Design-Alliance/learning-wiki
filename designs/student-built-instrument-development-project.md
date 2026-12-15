@@ -43,6 +43,13 @@ A laboratory instructional pattern in which students themselves build, program, 
 ### Claims
 - Automatic Extruder Better Reproducibility Larger Diameter [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the instrument** (construct): [Solution Development](../elements/solution-development.md). Students themselves build a working scientific instrument from affordable, typically available parts.
+2. **Program it** (code): no wiki element named. Students write the software (LabVIEW) that automates the flow rate-based extrusion system.
+3. **Test and troubleshoot** (verify): [Experimentation](../elements/experimentation.md). Students test the instrument and solve problems, e.g. the constraint that flow rate cannot mimic manual extrusion.
+4. **Expand and adapt** (extend): no wiki element named. Once completed, the project can be expanded and adapted to student background, enabling interdisciplinary cooperation.
+
 ## Related Designs
 - 
 

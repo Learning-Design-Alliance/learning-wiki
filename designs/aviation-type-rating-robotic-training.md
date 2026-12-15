@@ -42,6 +42,16 @@ The article draws an analogy between robotic surgical training and aviation cred
 ### Claims
 - [Risk Safety Metrics Equivalent](../claims/risk-safety-metrics-equivalent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Type-rating course** (train): [Simulation](../elements/simulation.md). Complete an approved, standardised course of training for one robotic platform type, including simulator exercises.
+2. **Line check** (qualify): [Performance-Based Assessment](../elements/performance-based-assessment.md). Pass line checks so that successful completion qualifies the surgeon on that platform.
+3. **Recency maintenance** (sustain): no wiki element named. Complete recurrent training and meet recency requirements to prevent skills fade.
+4. **Cross-credentialing** (extend): no wiki element named. Qualify on further robotic platforms when risk metrics show they are not dissimilar enough to cause harm.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

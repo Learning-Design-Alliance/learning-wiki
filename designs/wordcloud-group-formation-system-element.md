@@ -41,6 +41,17 @@ A group formation system embedded in the LEAF infrastructure that automates grou
 - [Mixed Ga Grouping Greater Vocabulary Gain Efl](../claims/mixed-ga-grouping-greater-vocabulary-gain-efl.md) [+M]
 - [Wordcloud Use Survey And Outcome Comparison](../claims/wordcloud-use-survey-and-outcome-comparison.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual active reading** (Read and mark): no wiki element named. Read the text individually in BookRoll, highlighting key terms as markers.
+2. **Automatic group formation** (Group): no wiki element named. Are placed into groups formed automatically from their learning log data.
+3. **Group-aware discussion** (Discuss): [Peer Discussion](../elements/peer-discussion.md). See the group's highlighted key terms in the Wordcloud and use them to start discussion and peer learning.
+4. **Formative monitoring** (Monitor): [Formative Assessment](../elements/formative-assessment.md). Have performance monitored through the evaluation panel for formative feedback.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 
 - [Wiki learning environment with knowledge bars and participation bars at individual, group, and subgroup levels](gat-wiki-environment-bar-visualizations.md)

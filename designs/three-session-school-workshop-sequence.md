@@ -43,6 +43,12 @@ The workshop design consists of three 90-minute sessions during school hours, us
 ### Claims
 - [Feedback Session Deepens Understanding Trade Offs](../claims/feedback-session-deepens-understanding-trade-offs.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive sessions** (engage): no wiki element named. Students discuss the basics of the green energy transition, renewable-installation conflicts, and climate justice through interactive activities and games.
+2. **Preference questionnaires** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Questionnaires collect student perspectives on key power system aspects aligned with the planning model.
+3. **Feedback session** (deepen): [Feedback](../elements/feedback.md). A follow-up session discusses how student preferences influence system design.
+
 ## Related Designs
 - 
 

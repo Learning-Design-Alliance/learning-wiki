@@ -47,6 +47,15 @@ A workshop developed with a steering committee of physicians, psychologists, nur
 - [Eol Workshop Positive Participant Ratings](../claims/eol-workshop-positive-participant-ratings.md) [+M]
 - [Eol Workshop Recurring Barrier Themes](../claims/eol-workshop-recurring-barrier-themes.md) [+M]
 
+## Patterns Used
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing end-of-life communication through repeated encounters with trained professional actors who respond flexibly to trainee behavior and give personal feedback, closed by a facilitated video-based debrief
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated EOL scenario** (practice): [Simulation](../elements/simulation.md). Trainees work through an end-of-life scenario with professional actors responding to their behavior.
+2. **Actor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Actors give trainees personal feedback on their performance in the encounter.
+3. **Video debrief** (reflection): [Debrief](../elements/debrief.md). The group reflects on the videoed simulation together with a facilitator.
+
 ## Related Designs
 - 
 

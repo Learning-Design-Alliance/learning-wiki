@@ -209,6 +209,11 @@ This pattern is scoped to explanations of structures, processes and relations pr
 - [SPOT presentation design considerations for engaging, story-driven slides](../designs/spot-presentation-design-considerations.md)
 - [ViST course: two multimedia-designed ultrasound teaching videos plus trained student peer tutors with faculty back-up](../designs/vist-video-student-tutor-ultrasound-course.md)
 - [Customized web-based tool supporting PS and traditional course groups](../designs/web-based-tool-cp-course.md)
+- [ADDIE-based instructional design framework combining AI-supported virtual manipulatives with multimedia design principles for anatomy education](../designs/addie-ai-virtual-manipulative-anatomy-design-framework.md)
+- [Multislide carousel structure mimicking flashcard dynamics for active recall in image-based learning](../designs/carousel-flashcard-active-recall-pattern.md)
+- [Progressive sentence disclosure method combining word and sentence learning via sequential subject-verb-object revelation](../designs/progressive-sentence-disclosure-method.md)
+- [Paired quiz-based graph-structure serious game and equivalent instructional video for basic graph terminology](../designs/quiz-based-graph-structure-game-video-modules.md)
+- [WhatsApp-based mobile learning intervention with interactive multimedia and videocast](../designs/whatsapp-mlearning-multimedia-positioning.md)
 
 ## Related Patterns
 

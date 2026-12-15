@@ -41,6 +41,12 @@ The article's central design principle: present the postulates systematically as
 - Uncertainty Relation Kinematical Ensemble [+M]
 - Atom Open System Quantum Jumps [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare prerequisites** (readies learners): no wiki element named. Requires prior courses in Hamilton formalism, statistical physics, probability and linear algebra before the course starts.
+2. **Present postulates** (teaches formalism): [Direct instruction](../elements/direct-instruction.md). Presents the basic postulates systematically in representation-independent Dirac form.
+3. **Defer visualizations** (postpones extras): no wiki element named. Holds back visualizations, applications and interpretations until specialized courses.
+
 ## Related Designs
 - Cognitive Load Management
 - [Clear Structure](../principles/clear-structure.md)

@@ -43,6 +43,12 @@ Dice Dual is a zero-sum competitive game in which "both the participant and a co
 - [Relearning Old Beats Learning New Except Severe Punishment](../claims/relearning-old-beats-learning-new-except-severe-punishment.md) [+M]
 - [Fixed Win Rate Reduces Obr](../claims/fixed-win-rate-reduces-obr.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre phase** (pattern acquisition): [Learning Mechanic](../elements/learning-mechanic.md). Plays repeated number-selection trials against a computerized opponent with an exploitable repetition or alternation pattern.
+2. **During phase** (programmed outcome): [Provide Feedback](../elements/provide-feedback.md). Plays under an artificially fixed win rate that simulates punishment or reinforcement.
+3. **Post phase** (reactivation test): [Assessment Mechanic](../elements/assessment-mechanic.md). Plays the exploitable opponent again so reactivation of the old pattern shows in win rate and optimal behaviour rate.
+
 ## Related Designs
 - 
 

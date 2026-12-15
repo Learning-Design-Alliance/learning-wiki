@@ -42,6 +42,13 @@ The article frames pre-service teachers as occupying a dual role, straddling "th
 - [Prescriptive Vs Exploratory Prompting By Role](../claims/prescriptive-vs-exploratory-prompting-by-role.md) [+M]
 - [Teacher Role More Diverse Ai Representations](../claims/teacher-role-more-diverse-ai-representations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dual-role framing** (frame): [Perspective-Taking](../elements/perspective-taking.md). Occupy both the learner's and the future instructor's perspectives before any prompting.
+2. **Teacher-role lab** (prompt as teacher): [Role-Playing](../elements/role-playing.md). Prompt AI to explain wave velocity as if teaching elementary students.
+3. **Student-role lab** (prompt as student): [Role-Playing](../elements/role-playing.md). Prompt AI as a student seeking help with the Ideal Gas Law from an English teacher.
+4. **Agency interpretation** (interpret): no wiki element named. Read the role-dependent prompting differences as differences in agency.
+
 ## Related Designs
 - 
 

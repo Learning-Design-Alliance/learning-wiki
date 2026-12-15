@@ -45,6 +45,13 @@ The approach uses popular movies to illustrate the principles of physical scienc
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring the course around popular films as shared input—students watch with the assigned purpose of analyzing physics in scenes, then consolidate through written and oral scene analyses and in-class clips integrated with lecture, quizzes, and demonstrations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Home film viewing** (shared input): no wiki element named. Students watch popular films at home with the assigned purpose of analyzing the physics in scenes.
+2. **Written scene analysis** (apply concepts): [Case Study](../elements/case-study.md). Students submit written analyses of the physics principles in scenes of their choosing, counting toward the grade.
+3. **Oral analyses in class** (peer explanation): no wiki element named. Some students present their scene analyses orally to the rest of the class.
+4. **Clip-integrated class sessions** (deliver instruction): [Direct instruction](../elements/direct-instruction.md). In class, film clips are taught alongside lecture materials, quizzes, demonstrations, and slides.
+
 ## Related Designs
 - 
 

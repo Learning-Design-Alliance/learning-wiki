@@ -44,6 +44,16 @@ A factorial set of "Twelve different training-film presentations on elementary e
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): structuring its factorial comparison of massed, spaced, and no-review treatments after the same training film, holding review content and the pre/post assessment horizon constant across schedules
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (assess baseline): [Assess performance](../elements/assess-performance.md). Gives every individual a test immediately before the film showing.
+2. **Training film** (present content): no wiki element named. Shows one of twelve training-film presentations on elementary electricity with an assigned sub-titling level.
+3. **Review treatment** (reinforce retention): [Spaced Learning](../elements/spaced-learning.md). Runs one of four review schedules after the same film, comparing massed versus spaced versus no review.
+4. **Post-test** (measure learning): [Assess performance](../elements/assess-performance.md). Tests all individuals again immediately after the film showing.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

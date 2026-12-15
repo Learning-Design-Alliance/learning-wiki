@@ -44,6 +44,12 @@ A game-based simulation application developed with 3D animation technology for t
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): Delivering the vital-signs measurement content as 3D-animated videos that pause for embedded multiple-choice questions, give immediate feedback (applause for correct, text explanations for incorrect), and follow up with a game module that applies what was learned
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch 3D videos** (instruct): no wiki element named. Watch 3D-animated videos that show how to measure vital signs.
+2. **Answer embedded questions** (check): [Immediate Feedback](../elements/immediate-feedback.md). Answer multiple-choice questions that pause the video, earning applause or text explanations.
+3. **Play the game** (reinforce): [Practice](../elements/practice.md). Play the game module to reinforce and apply the vital-signs skills just learned.
+
 ## Related Designs
 - 
 

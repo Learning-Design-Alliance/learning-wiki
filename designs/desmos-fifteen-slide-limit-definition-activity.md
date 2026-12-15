@@ -42,6 +42,12 @@ A web-based dynamic geometry activity set developed by the instructor in Desmos 
 - [Dge Limit Activity Participation Pattern](../claims/dge-limit-activity-participation-pattern.md) [+M]
 - [Positive Student Attitudes Toward Dge Limit Activities](../claims/positive-student-attitudes-toward-dge-limit-activities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (warm-up): no wiki element named. Warm up on the informal definition and the needed algebra before the formal definition.
+2. **Main** (guided practice): [Guided Practice](../elements/guided-practice.md). In groups of three to four, choose an appropriate delta with dynamic graphics whose sliders visualize the implications of the chosen delta.
+3. **Closure** (appreciation): no wiki element named. Close the activity with an appreciation.
+
 ## Related Designs
 - 
 

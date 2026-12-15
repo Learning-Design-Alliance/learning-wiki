@@ -43,6 +43,16 @@ The article adopts the Harwood model of inquiry, which it describes as represent
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring lab tasks so students move through the full inquiry cycle — posing questions and expectations, carrying out the study, examining and reflecting on results, and communicating findings via lab articles and peer review — to develop scientific inquiry skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form the question** (framing): [Question Formulation](../elements/question-formulation.md). Students ask questions, define the problem, and form the question the lab task will pursue.
+2. **Investigate the known** (background research): [Research](../elements/research.md). Students investigate what is already known about the phenomenon before studying it further.
+3. **Articulate an expectation** (predicting): [Prediction](../elements/prediction.md). Students state what they expect to find before carrying out the study.
+4. **Carry out the study** (experimenting): [Experimentation](../elements/experimentation.md). Students carry out the lab study, making observations as they go.
+5. **Examine the results** (analyzing): [Data Analysis](../elements/data-analysis.md). Students examine the results their study produced.
+6. **Reflect on the findings** (reflecting): [Reflection Activities](../elements/reflection-activities.md). Students reflect on what the findings mean.
+7. **Communicate with others** (communicating): [Peer Review](../elements/peer-review.md). Students communicate their findings through lab articles and peer review.
+
 ## Related Designs
 
 - [Course built on three overarching themes: light as astronomers' only data, iterative scientific investigation, and students' capacity for scientific thinking](three-theme-astronomy-course-design.md)

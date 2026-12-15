@@ -44,6 +44,12 @@ A target group-specific point-of-care ultrasound curriculum for German paramedic
 - [Paramedics Theoretical Pocus Gains Three Timepoints](../claims/paramedics-theoretical-pocus-gains-three-timepoints.md) [+M]
 - [Paramedics Theory Comparable Physicians Better Students](../claims/paramedics-theory-comparable-physicians-better-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Digital preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Work through 70 short videos and 42 single-choice questions before the on-site phase.
+2. **On-site hands-on phase** (practice): [Guided Practice](../elements/guided-practice.md). Practice ultrasound examinations in small groups with one tutor per four participants, pre-defined checklists, and the iPOCUS mnemonic.
+3. **Digital follow-up** (consolidate): no wiki element named. Continue learning digitally after the on-site phase.
+
 ## Related Designs
 - 
 

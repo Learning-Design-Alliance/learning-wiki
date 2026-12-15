@@ -41,6 +41,12 @@ The intervention artifact is a generative AI-powered digital tutor embedded in a
 ### Claims
 - [Knowledge Graph Comprehension Large Effect](../claims/knowledge-graph-comprehension-large-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preview** (prepare): no wiki element named. The tutor assigns personalized preview tasks before class.
+2. **In-class question answering** (support): [Provide guidance](../elements/provide-guidance.md). The tutor answers students' course-related questions in real time during class.
+3. **Post-class feedback and review** (consolidate): no wiki element named. The tutor gives adaptive feedback and builds customized review plans after class.
+
 ## Related Designs
 - 
 

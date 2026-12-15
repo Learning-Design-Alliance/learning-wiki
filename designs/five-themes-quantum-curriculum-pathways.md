@@ -40,6 +40,12 @@ The curriculum's roughly 80 articles can be read in a variety of orders; the aut
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a theme** (orient): [Hypertext Navigation](../elements/hypertext-navigation.md). Selects one of five thematic emphases on the home page.
+2. **Read the arranged articles** (read): no wiki element named. Works through the theme's articles in the order the site arranges them.
+3. **Set out on an own path** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Follows listed prerequisites and further reading to chart an individual route through the material.
+
 ## Related Designs
 - 
 

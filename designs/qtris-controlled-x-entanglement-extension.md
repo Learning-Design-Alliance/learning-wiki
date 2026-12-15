@@ -41,6 +41,14 @@ Entanglement is introduced into QTris by the Controlled-X card (C X), "analogous
 - [Nearly all interviewed students correctly determined that two adjacent same-orientation CNOT gates cancel in the three-CNOT circuit](../claims/all-but-one-correct-three-cnot-cancellation.md) [+W]
 - [Twelve students invoked the idea that CNOT does not change the control qubit in a superposition context, leading to incorrect conclusions that some maintained even against measurement correlation](../claims/resource-c-overrides-conflicting-information.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the Controlled-X card** (Introduce via analogy): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Encounter the new two-cell card as analogous to a familiar quantum-computing gate.
+2. **Generate entangled states** (Experiment): no wiki element named. Apply the C X card to different control-target combinations to produce new entangled tile couples.
+3. **Measure and observe outcomes** (Observe probabilities): no wiki element named. Measure the entangled couple's color and see each result occur with equal probability.
+4. **Manipulate Alignment and Sign** (Operate on states): no wiki element named. Use X and Z operations to change the global properties of the entangled states.
+5. **Disentangle by choosing control** (Decide and apply): no wiki element named. Choose which cell acts as control when disentangling an entangled couple.
+
 ## Related Designs
 
 - [Four-level structural analogy between QTris and qubit Quantum Mechanics: observables, states, unitary operations, measurement](qtris-qm-four-level-structural-analogy.md)

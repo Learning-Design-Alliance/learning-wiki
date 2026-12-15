@@ -40,6 +40,16 @@ A structured conference format the authors built from this study's results to gi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Focused learning points** (present): no wiki element named. Opens the conference with 3–5 focused learning points rather than comprehensive lecturing.
+2. **Clinical questions** (prompt): [Discussion Prompt](../elements/discussion-prompt.md). Poses clinical questions for the residents to work on.
+3. **Small group break-outs** (discuss): [Peer Discussion](../elements/peer-discussion.md). Sends residents into small group break-out discussions of the questions.
+4. **Frequent summarization** (consolidate): no wiki element named. Recaps the key points frequently throughout the session to consolidate learning.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

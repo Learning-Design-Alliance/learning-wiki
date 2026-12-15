@@ -40,6 +40,14 @@ The Flag Game is a computerized learning game, adapted from an earlier study by 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning phase** (Memorize): no wiki element named. Presents 30 flag and African continent map combinations for memorization.
+2. **Performance phase** (Identify): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Presents each flag with five highlighted country outlines from which the correct one must be identified.
+3. **Scoring** (Assess): [Assess performance](../elements/assess-performance.md). Scores each run based on accuracy and speed.
+4. **Feedback after first run** (Feedback): [Provide Feedback](../elements/provide-feedback.md). Delivers manipulated social-comparative feedback about the participant's standing relative to peers after the first run.
+5. **Second run** (Perform again): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Participants complete a second performance run after receiving the manipulated feedback.
+
 ## Related Designs
 - 
 

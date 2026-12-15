@@ -43,6 +43,12 @@ The treatment taught six production-oriented communication strategies through sp
 - [Cs Training Raises Wtc Posttest](../claims/cs-training-raises-wtc-posttest.md) [+M]
 - [Experimental Group Wtc Gain](../claims/experimental-group-wtc-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the six strategies** (teach strategies): [Provide guidance](../elements/provide-guidance.md). Learners are taught the six production-oriented strategies, each defined and exemplified, while reduction strategies are deliberately excluded.
+2. **Dictionary definition work in pairs** (pair practice): [Peer Collaboration](../elements/peer-collaboration.md). In repeated pair-based sessions, learners use their monolingual dictionaries to define target objects and actions together.
+3. **Rework texts with the strategies** (apply strategies): [Practice](../elements/practice.md). Learners underline chunks in storybooks, insert fillers into filler-free texts, and replace verbs with get.
+
 ## Related Designs
 - 
 

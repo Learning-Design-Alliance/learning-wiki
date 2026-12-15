@@ -43,6 +43,13 @@ The CAI's instructional pattern is a step-by-step guided simulation: the user re
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Register the patient** (case setup): [Simulation](../elements/simulation.md). The user registers a patient to begin the simulated clinical case.
+2. **Navigate the modules** (navigate content): [Hypertext Navigation](../elements/hypertext-navigation.md). The user moves through hierarchical menu levels in the Medical History, Diagnoses and Quality of Life modules.
+3. **Fill in screen formats** (guided entry): [Provide guidance](../elements/provide-guidance.md). The user fills in screen fields while algorithms display learning material based on validated clinical tools.
+4. **Integrate for clinical reasoning** (build reasoning): [Application of Knowledge](../elements/application-of-knowledge.md). The learner integrates nutritional data, patient information and professional knowledge to support clinical reasoning.
+
 ## Related Designs
 - 
 

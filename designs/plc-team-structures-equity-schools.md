@@ -41,6 +41,13 @@ Professional learning communities are structures that help educators inquire abo
 
 - [Content analysis of project reports identified five factors contributing to PLC formation (common interests, communication systems, mutual learning, collaborative work, UNAL values) and three hindering factors (administrative management, project scheduling, personal non-compliance)](../claims/plc-formation-contributing-hindering-factors.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the PLC concept** (study): no wiki element named. Staff study the PLC concept to build a common understanding before carrying it out with fidelity.
+2. **Join structured teams with scheduled meetings** (organize): no wiki element named. Educators organize into grade-level, multigrade, and vertical teams with leaders and weekly scheduled meetings of at least an hour.
+3. **Inquire together on practice** (inquire): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Teams meet weekly to inquire about and solve problems and reflect on their curriculum, instruction, and assessment together.
+4. **Track intervention impact with data** (monitor): [Data Analysis](../elements/data-analysis.md). Data teams track the impact of student interventions over time to support continuous improvement of instruction.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ An empirical study of 115 undergraduates in four sections (three in-class, one d
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Common instruction** (deliver content): no wiki element named. Work through equivalent content, home/lab assignments and teaching methodologies on a common syllabus.
+2. **Proctored midterm** (measure progress): [Assess performance](../elements/assess-performance.md). Sit a proctored midterm exam under equal assessment time and the same grading rubric.
+3. **Varied final exam** (assess mastery): [Final Exam](../elements/final-exam.md). Take the cumulative final in the section's assigned format — essay only, MCQ and essay, MCQ/essay/FIB/numerical, or MCQ only.
+
 ## Related Designs
 - 
 

@@ -50,6 +50,12 @@ The MCC is a multi-institution coalition implementing protein-focused course-bas
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the CURE so students first build foundations in a Hypothesis Development Module, then do guided research-shaped work (mCUREs analyzing previously generated constructs in ~six weeks), and finally produce an authentic research artifact through a robust full-semester investigation carried through to conclusions and presentation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hypothesis Development Module** (foundation): no wiki element named. Develop the hypotheses that anchor their protein-focused project.
+2. **Initial construct characterization** (guided research): no wiki element named. Analyze previously generated constructs in guided research-shaped work of about six weeks.
+3. **Full-semester investigation** (authentic research): [Research](../elements/research.md). Conduct a more robust investigation of their hypotheses and produce an authentic research artifact.
+
 ## Related Designs
 
 - [ec-CURE structured external collaboration model (Malate Dehydrogenase CUREs Community)](mcc-ec-cure-external-collaboration-model.md)

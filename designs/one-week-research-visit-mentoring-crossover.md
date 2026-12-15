@@ -40,6 +40,14 @@ The project follows a structured sequence: a general introduction to research at
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **School introduction** (prepare): no wiki element named. Get a prior introduction to the project plus suggested reading at school before the visit.
+2. **Research-group visit** (investigate): [Research](../elements/research.md). Spend one week doing real calculations inside the faculty mentor's research group.
+3. **Teaching-to-mentoring crossover** (fade support): [Fading](../elements/fading.md). Move from being taught to more independent mentoring as the visit week proceeds.
+4. **Classroom follow-up** (extend): no wiki element named. Choose the project direction after initial results and carry the work on in class for months.
+5. **Report and poster session** (share): [Performance-Based Assessment](../elements/performance-based-assessment.md). Write up the project and present the work in a poster session.
+
 ## Related Designs
 - [Forskarkursen High School Research Course](forskarkursen-high-school-research-course.md)
 

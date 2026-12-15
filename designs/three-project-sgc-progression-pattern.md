@@ -44,6 +44,15 @@ The article describes a "series of three learning projects whose outcome is cont
 - [Sgc Projects Increase Subjective Sdg Knowledge](../claims/sgc-projects-increase-subjective-sdg-knowledge.md) [+M]
 - [Content Generation Activities Perceived More Effective Than Peer Review](../claims/content-generation-activities-perceived-more-effective-than-peer-review.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SDG video** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Students create a video on a specific SDG.
+2. **Shared channel** (extend): [Multimedia Projects](../elements/multimedia-projects.md). Students create derivative videos in a shared channel.
+3. **Multilingual website** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students build a multilingual website integrating content from previous projects and peers.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

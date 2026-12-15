@@ -41,6 +41,12 @@ Woodlands Ring Secondary structures robotics as a multi-year progression. In Sec
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Secondary 1 robotics** (build & program): [Application](../elements/application.md). Spend 20 hours designing, building, programming and testing robots in teams.
+2. **Secondary 2 solar car** (design & extend): [Application](../elements/application.md). Spend over 30 hours designing a solar energy-powered car, building on the previous tier's knowledge and skills.
+3. **Secondary 3 electronics** (construct & elaborate): [Application](../elements/application.md). Undertake a more elaborate electronics project, using multimeters and soldering tools to construct sensor circuits.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The study's framework is Social Cognitive Career Theory (SCCT), which the author
 - [Negative Outcome Expectations Dominate Low Interest](../claims/negative-outcome-expectations-dominate-low-interest.md) [+M]
 - [Lack Knowledge Experience Lowers Self Efficacy](../claims/lack-knowledge-experience-lowers-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interview** (elicit): no wiki element named. Students give interest ratings and answer SCCT-coded follow-up questions in semi-structured interviews.
+2. **Individual mapping** (externalize): [Concept Map](../elements/concept-map.md). Each student's influences are diagrammed as an individual graphical map.
+3. **Merged maps** (aggregate): [Collective Concept Mapping](../elements/collective-concept-mapping.md). Individual student maps are pooled into merged and organized graphical maps.
+
 ## Related Designs
 - 
 

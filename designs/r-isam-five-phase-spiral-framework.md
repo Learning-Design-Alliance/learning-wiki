@@ -48,6 +48,14 @@ R-ISAM is a five-phase spiral curriculum model integrating gross anatomy, histol
 ## Patterns Used
 - [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): R-ISAM runs the integrated spiral curriculum's phases by clustering anatomical sciences (gross anatomy, histology, embryology) with clinical disciplines around organ-system themes, re-sequencing them into five progressive phases that revisit and deepen integrated content spirally toward integrated clinical application
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **System Overview** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens each organ-system unit with a broad overview of its anatomical sciences before the clinical phases build on it.
+2. **Anatomical Radiology** (Interpret imaging): [Visual Imagery](../elements/visual-imagery.md). Has learners work with concrete images of the system, building imaging interpretation on the system overview.
+3. **Surface Anatomy** (Connect surface): no wiki element named. Uses the learner's own body surface as the tangible representation linking surface landmarks to the deeper anatomy already overviewed.
+4. **System Examination** (Practice skills): [Practice](../elements/practice.md). Has learners apply physical examination and procedural skills to the system studied in the preceding phases.
+5. **Integrated Clinical Anatomy** (Apply clinically): no wiki element named. Culminates the spiral in authentic clinical tasks that combine anatomical sciences, imaging, examination, and clinical reasoning.
+
 ## Related Designs
 
 - [Structured workflow integrating donor-specific pathologies and XR technologies into a case-based learning framework for gross anatomy](donor-derived-xr-cbl-workflow-pattern.md)

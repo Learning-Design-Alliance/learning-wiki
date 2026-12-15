@@ -40,6 +40,16 @@ The article frames its method as a pseudoconstructivist bottom-up approach groun
 - Student Mcq Trivial Pursuit Game [+M]
 - [Mcq Authoring Higher Exam Mcq Score](../claims/mcq-authoring-higher-exam-mcq-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Question authoring** (generate questions): [Question Formulation](../elements/question-formulation.md). Students take an active authoring role by writing and revising their own multiple-choice questions.
+2. **Instructor review** (review and amend): no wiki element named. The instructor comprehensively reviews and amends the student-authored questions.
+3. **Game play** (play and prepare): [Learning Mechanic](../elements/learning-mechanic.md). Students play the MCQ Trivial Pursuit game, so that preparing for the game also prepares them for the exam.
+4. **Exam as prize** (assess): [Summative Assessment](../elements/summative-assessment.md). Students sit the exam, which is framed as the reward for good preparation.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

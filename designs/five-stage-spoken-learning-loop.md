@@ -40,6 +40,14 @@ Kutti AI's interaction design is "a spoken conversation with five stages": welco
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Welcome** (onboard): no wiki element named. Greets the learner into the spoken session through a single large haptic-enabled control.
+2. **Spoken lesson** (instruct): no wiki element named. Delivers the lesson content through speech, paced with natural pauses.
+3. **Voice response** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Captures the learner's spoken answer via a large microphone control or hands-free mode.
+4. **Adaptive response** (feedback): [Provide Feedback](../elements/provide-feedback.md). Answers the learner's attempt with encouragement, a hint, or a simplified question.
+5. **Spoken summary** (assess): [Assess performance](../elements/assess-performance.md). Closes the session with a spoken summary and an engagement score from 0 to 100.
+
 ## Related Designs
 - 
 

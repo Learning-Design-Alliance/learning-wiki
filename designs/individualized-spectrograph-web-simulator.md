@@ -41,6 +41,13 @@ sources:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identification** (verify identity): no wiki element named. The student's identification information is accepted and verified on the start page.
+2. **Individual variant** (personalize): no wiki element named. The simulator loads with individualized parameters passed from the Google sheet via the Apps Script scenario.
+3. **Simulator work** (simulate): [Simulation](../elements/simulation.md). The student works the spectrometer emulator, determining hidden parameters in the course of the work.
+4. **Measurement and processing** (analyze): [Data Analysis](../elements/data-analysis.md). The student measures spectral lines and processes the measurement results.
+
 ## Related Designs
 - 
 

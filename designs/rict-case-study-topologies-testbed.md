@@ -39,6 +39,16 @@ The RICT case is an on-campus pre-service teacher-training course, "Educational 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Base groups** (organize): [Cooperative Learning](../elements/cooperative-learning.md). Learners are organised into eight stable working groups that function as cooperative base groups with pre-established scripted roles.
+2. **Weekly trialogical tasks** (produce): no wiki element named. Each base group carries out weekly trialogical learning tasks across the 12-week course.
+3. **Discussion and brainstorming** (discuss): [Class Discussion](../elements/class-discussion.md). Groups take part in group discussions and brainstorming dynamics around tools, spaces and devices.
+4. **Tool and device reporting** (report): no wiki element named. Learners complete online questionnaires reporting on the tools, spaces and devices they use.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 
 - [Two-hour station-based microintervention workshop with Scratch, Makey Makey, and micro:bit–Maqueen including an introductory machine-learning component](two-hour-station-workshop-scratch-makeymakey-microbit.md)

@@ -40,6 +40,14 @@ A three-day Training of Trainers session consisting of six modules, with approxi
 - [Masld Tot Training Significant Knowledge Gain](../claims/masld-tot-training-significant-knowledge-gain.md) [+M]
 - [Modest Absolute Post Test Scores](../claims/modest-absolute-post-test-scores.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-assessment** (baseline measurement): [Assess performance](../elements/assess-performance.md). Medical officers complete a pre-assessment immediately before Day 1 begins.
+2. **Lectures** (present content): [Direct instruction](../elements/direct-instruction.md). Experienced faculty deliver structured lectures on MASLD as part of each day's 5–6 hours of instruction.
+3. **Interactive case discussions** (apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Trainees work through interactive case discussions of MASLD each day of the programme.
+4. **Practical demonstrations** (model tools): [Demonstration](../elements/demonstration.md). Faculty demonstrate MASLD diagnostic tools such as FIB-4, waist circumference, and CAP values.
+5. **Post-assessment** (measure mastery): [Summative Assessment](../elements/summative-assessment.md). Medical officers complete a post-assessment at the end of Day 3.
+
 ## Related Designs
 
 - [One-day PMH training program for primary care physicians (four modules with PHQ-9/GAD-7 hands-on practice and case vignettes)](telangana-one-day-pmh-training-program-pcps.md)

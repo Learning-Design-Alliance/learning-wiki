@@ -39,6 +39,13 @@ A standalone Universal Windows Platform demo game serving as the practical use c
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Log in via Blackboard** (authenticate): [Learning Management Systems](../elements/learning-management-systems.md). Log in through the Blackboard page to enter the 3D school game.
+2. **Enter a course portal** (navigate): no wiki element named. Enter the portal for one of their courses to reach its classroom scene.
+3. **Read the classroom board** (check updates): [Learning Management Systems](../elements/learning-management-systems.md). View announcements, assignments, and grades displayed on the big board.
+4. **Open weekly material cabinets** (fetch materials): [Learning Management Systems](../elements/learning-management-systems.md). Open a cabinet for a weekly materials folder and click a material to download it automatically.
+
 ## Related Designs
 
 - [Hypergamification: bidirectional LMS-game integration where the whole game environment is generated from LMS content](hypergamification-bidirectional-lms-game-integration.md)

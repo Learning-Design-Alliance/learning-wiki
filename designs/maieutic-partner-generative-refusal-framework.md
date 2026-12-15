@@ -41,6 +41,14 @@ The paper proposes shifting GenAI from a "Co-author" role to a "Maieutic Partner
 - [Generative Refusal Reduces Cognitive Burden Journaling](../claims/generative-refusal-reduces-cognitive-burden-journaling.md) [+M]
 - [Questioning Habits Internalized After Ai Removal](../claims/questioning-habits-internalized-after-ai-removal.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reflective journaling** (reflect): [Individual Reflection](../elements/individual-reflection.md). The learner journals in first person to internalize a character role.
+2. **Generative refusal** (withhold): no wiki element named. The tool refuses to generate text, treating refusal as a core mechanic that opens a gap.
+3. **Maieutic questioning** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The maieutic partner asks context-aware questions instead of supplying text.
+4. **Learner articulation** (activate): [Generation](../elements/generation.md). The learner fills the structured gap with their own articulation rather than offloading cognition.
+5. **Internalized questioning** (internalize): no wiki element named. After the AI is removed, the learner keeps questioning habits on their own.
+
 ## Related Designs
 - 
 

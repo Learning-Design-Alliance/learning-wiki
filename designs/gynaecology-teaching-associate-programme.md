@@ -40,6 +40,11 @@ GTAs are "expert patients known as Gynaecology Teaching Associates (GTAs), who a
 - [Gta Teaching More Competent Students Than Manikin](../claims/gta-teaching-more-competent-students-than-manikin.md) [+M]
 - [Gta Teaching Higher Cost Per Competent Student](../claims/gta-teaching-higher-cost-per-competent-student.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **GTA teaching session** (instruct & practice): [Guided Practice](../elements/guided-practice.md). Early in the O&G placement, students take a 2-hour session in which trained expert patients instruct them to achieve practical experience of female pelvic examination.
+2. **Blinded examination** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students are then examined on the GTAs by a blinded assessor to check their pelvic examination competence.
+
 ## Related Designs
 - 
 

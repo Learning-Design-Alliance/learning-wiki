@@ -41,6 +41,13 @@ A voluntary extracurricular ultrasound course for third-year medical students, d
 ### Claims
 - [Ultrasound Course Objective Competency Gains](../claims/ultrasound-course-objective-competency-gains.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Peer-tutored teaching units** (instruct): [Peer Teaching](../elements/peer-teaching.md). Attend the course's teaching units in small groups led by a peer tutor.
+2. **Hands-on scanning practice** (practice): [Practice](../elements/practice.md). Practise ultrasound examinations on fellow students using the devices.
+3. **Weekly theory review** (consolidate): no wiki element named. Revisit the theoretical principles of sonography each week of the course.
+4. **Final practical exam** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate practical ultrasound competency in the end-of-course examination.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,19 @@ The article proposes replacing test-oriented summative assessment with a process
 ## Patterns Used
 - [Authentic Assessment](../patterns/authentic-assessment.md): assessing translation competence through the extended, real-practice translation work of the flipped classroom—using process artifacts (logs, peer review forms, versioned translations, client feedback, teacher observation) with feedback and revision rather than a final product test
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class study** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Complete the on-line study checklists before class.
+2. **Real-practice translation** (practice): no wiki element named. Carry out extended real-practice translation work and keep translation logs of the process.
+3. **Peer review** (peer review): [Peer Review](../elements/peer-review.md). Fill in peer review forms on one another's translation work.
+4. **Translated versions** (submit work): no wiki element named. Produce translated versions that supply the assessment evidence.
+5. **Teacher observation** (monitor): [Assess performance](../elements/assess-performance.md). Discuss and perform in translator groups while the teacher observes.
+6. **Client feedback** (receive feedback): [Feedback](../elements/feedback.md). Receive the feedbacks and comments from the client group.
+7. **Revision** (revise): [Revision](../elements/revision.md). Improve the translation through feedback and revision rather than a final product test.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

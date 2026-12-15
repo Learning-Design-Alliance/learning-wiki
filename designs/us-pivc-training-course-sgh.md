@@ -44,6 +44,12 @@ A pilot ultrasound-guided peripheral intravenous cannulation training course con
 - [Us Pivc Training Increases Difficult Access Confidence](../claims/us-pivc-training-increases-difficult-access-confidence.md) [+M]
 - [Us Pivc Training Increases Us Pivc Confidence](../claims/us-pivc-training-increases-us-pivc-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory lecture** (introduce principles): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive a 15-minute introductory lecture on basic ultrasound principles.
+2. **Small-group live practice** (practice skill): [Practice](../elements/practice.md). Practise ultrasound-guided peripheral intravenous cannulation live on a model in small groups using the handheld ultrasound unit.
+3. **Repeat session** (spaced review): [Spaced Repetition](../elements/spaced-repetition.md). Return a month after the first session to repeat the combined lecture-and-practice session.
+
 ## Related Designs
 - 
 

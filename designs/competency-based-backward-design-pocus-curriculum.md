@@ -39,6 +39,13 @@ The article describes a four-step backward design process for building ultrasoun
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Designate competencies** (anchor): [Competency-Based Learning](../elements/competency-based-learning.md). Designate and characterize the competencies trainees must acquire, drawn from professional society guidelines and institutional needs.
+2. **Establish objectives** (direct): [Learning Objectives](../elements/learning-objectives.md). Establish learning objectives from the designated competencies.
+3. **Design assessments** (align): [Assess performance](../elements/assess-performance.md). Design assessments that align with the established learning objectives.
+4. **Plan activities** (prepare): no wiki element named. Plan educational activities last so learners maximize success on the assessments.
+
 ## Related Designs
 - 
 

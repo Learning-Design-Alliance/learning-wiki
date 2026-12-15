@@ -39,6 +39,12 @@ The innovative class followed a three-phase session design embedded in an Englis
 ### Claims
 - [Pcr Improves Complaint Wdct Scores](../claims/pcr-improves-complaint-wdct-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit teaching** (present norms): [Direct instruction](../elements/direct-instruction.md). Teaches complaint and apology strategies explicitly as teacher-provided pragmatic norms.
+2. **Inductive discovery** (discover norms): [Guided Inquiry](../elements/guided-inquiry.md). Has learners discover pragmatic norms through worksheets and an interview project comparing Thai and native-speaker performance.
+3. **Assessment** (assess performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Assesses appropriate use of complaint and apology strategies through WDCTs and roleplay.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ In the double-layered CoP model, "an online course itself is nurtured and develo
 ### Claims
 - [Double Layered Cop Course External Cop Outcomes](../claims/double-layered-cop-course-external-cop-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Course preparation** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Before the course starts, the double-layered CoP structure and the value of learning in CoPs are explicitly explained while each student selects an existing community in their teaching context.
+2. **Foundation building** (Ground): no wiki element named. The online course is nurtured into an internal CoP as students begin developing membership in their selected external CoP.
+3. **Interactive learning** (Engage): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Learners interact within the course CoP while sharing knowledge in their developing external CoP.
+4. **Knowledge transfer** (Transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Course knowledge is linked to professional practice as students carry out collaborative practice in their external CoP.
+5. **CoP journal reflection** (Reflect): [Integration](../elements/integration.md). Students write CoP journal entries reflecting on these experiences and connecting course ideas to practice.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

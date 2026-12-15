@@ -39,6 +39,17 @@ A structured teaching program of seven weekly one-hour lecture and group-discuss
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understanding risk** (motivate): [Class Discussion](../elements/class-discussion.md). Attend the first weekly lecture and group-discussion session mapped to understanding hypertension risk.
+2. **Expected outcomes** (motivate): [Class Discussion](../elements/class-discussion.md). Discuss expected outcomes of hypertension self-care in the next weekly session.
+3. **Action self-efficacy** (build confidence): [Class Discussion](../elements/class-discussion.md). Strengthen belief in one's ability to perform self-care actions in the third weekly session.
+4. **Action planning** (plan): [Class Discussion](../elements/class-discussion.md). Plan when, where, and how to carry out self-care actions such as medication, diet, and activity regimens.
+5. **Coping planning** (plan): [Class Discussion](../elements/class-discussion.md). Plan ways to cope with obstacles to blood-pressure self-care in the fifth weekly session.
+6. **Coping self-efficacy** (build confidence): [Class Discussion](../elements/class-discussion.md). Build confidence in coping with barriers to self-care during group discussion.
+7. **Recovery self-efficacy** (build confidence): [Class Discussion](../elements/class-discussion.md). Build confidence in recovering after lapses in the seventh and final weekly session.
+8. **Follow-up contacts** (sustain): no wiki element named. Receive telephone, texting, and consultation follow-up at the health center over the two months after the sessions.
+
 ## Related Designs
 
 - [TPB-based 12-week active learning health education program for older adults](tpb-active-learning-health-literacy-program.md)

@@ -45,6 +45,13 @@ The article describes a lesson pattern used with an upper-intermediate reading p
 
 - [Before-during-after metacognitive behavior checklist for reading lessons](before-during-after-metacognitive-behavior-checklist.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading skim and scan** (prepare): [Pre-Reading Activities](../elements/pre-reading-activities.md). Students skim and scan the passage before reading it.
+2. **Passage reading** (read): [Assigned Readings](../elements/assigned-readings.md). Students read the level-appropriate passage on legendary places.
+3. **Comprehension exercises** (practice): [Practice](../elements/practice.md). Students complete matching, sorting and quote-completion exercises on the text.
+4. **Read-aloud and vocabulary explanation** (clarify): [Direct instruction](../elements/direct-instruction.md). The teacher reads the passage aloud twice and explains new words.
+
 ## Examples
 -
 

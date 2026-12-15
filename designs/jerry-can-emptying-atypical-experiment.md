@@ -42,6 +42,17 @@ An atypical experiment designed by three P17 students in which water empties fro
 - [Introducing a play-based pedagogy with atypical experiments was associated with a peak in all course-evaluation criteria for the P17 fluid mechanics cohort](../claims/atypical-experiments-p17-evaluation-peak.md) [+W]
 - [In semantic analysis of free comments, P17's n/N quotation rate was above the other three years for experiments, clarity and interactivity, but the concrete criterion decreased](../claims/semantic-analysis-nn-p17-fields.md) [+W]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): students commit to a predicted emptying time from the Bernoulli model, observe the real jerry-can measurement by stopwatch, and explain the discrepancy by the neglected viscosity, reconciling theory with the observed outcome
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical prediction** (apply): no wiki element named. Compute the theoretical emptying time with the Bernoulli-equation formula from the course.
+2. **Student-designed experiment** (design): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Design their own atypical experiment in which water empties from jerry cans through 1 cm holes.
+3. **Stopwatch measurement** (measure): [Experimentation](../elements/experimentation.md). Run the jerry-can experiment and measure its emptying time by stopwatch.
+4. **Compare with theory** (compare): [Data Analysis](../elements/data-analysis.md). Compare the measured experimental time with the theoretical time from the Bernoulli equation.
+5. **Explain the gap** (refine): no wiki element named. Attribute the theory-experiment gap to the ideal-fluid assumption that neglects water viscosity.
+
 ## Related Designs
 - 
 

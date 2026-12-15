@@ -44,6 +44,13 @@ The scientific research training course was designed on the project-based learni
 - [Pbl Teacher As Positive Enabler](../claims/pbl-teacher-as-positive-enabler.md) [+M]
 - [Pbl Self Directed Learning Trajectory](../claims/pbl-self-directed-learning-trajectory.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flipped classroom activities** (prepare): no wiki element named. Work through flipped classroom activities as the first of the course's four sequential projects.
+2. **Research proposal** (propose research): [Research](../elements/research.md). Complete a research proposal applying nursing research methods as the second project.
+3. **Peer assessment** (assess peers): [Peer Review](../elements/peer-review.md). Carry out peer assessment as the third project in the designated order.
+4. **Reflective journal** (reflect): no wiki element named. Write a final reflective journal as the closing project of the course.
+
 ## Related Designs
 
 - [PBL course structure with weekly problem situations, small-group problem-solving plans, and end-of-week solution presentations](pbl-weekly-problem-cycle-small-groups.md)

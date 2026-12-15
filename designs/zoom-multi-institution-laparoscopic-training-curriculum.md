@@ -43,6 +43,12 @@ A three-session curriculum of lectures, practical training, and assessments deli
 - [Remote Coaching Rtr No Significant Difference](../claims/remote-coaching-rtr-no-significant-difference.md) [+M]
 - [Favorable Ratings Remote Training](../claims/favorable-ratings-remote-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live remote lecture** (instruct): no wiki element named. Attend a 15-min lecture from the supervising surgeon during the shared Zoom session.
+2. **Monitored box practice** (practice): [Guided Practice](../elements/guided-practice.md). Practice laparoscopic skills in a training box for 30 min while the surgeon monitors and coaches remotely via iPad.
+3. **Assessment** (assess): [Assess performance](../elements/assess-performance.md). Complete the assessments that close out each weekly session.
+
 ## Related Designs
 - 
 

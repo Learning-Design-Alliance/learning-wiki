@@ -46,6 +46,13 @@ The authors recommend integrating TeamSTEPPS with medical movies, MOOCs, 3D comp
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring its TeamSTEPPS SimBIE sessions as a prepare–enact–debrief arc: multimodal preparation (medical movies, MOOCs with quizzes) orients undergraduates to team objectives before 3D/VR scenario enactment, closed by structured multiprofessional co-debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multimodal preparation** (Orient): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Orients undergraduates to TeamSTEPPS team objectives before enactment using preparatory medical movies and MOOC materials.
+2. **Certification quizzes** (Check readiness): [Practice Testing](../elements/practice-testing.md). Has learners complete certification quizzes on the preparatory movie and MOOC materials.
+3. **Scenario enactment** (Enact): [Simulation](../elements/simulation.md). Enacts 3D computer-based or VR SimBIE scenarios aligned with TeamSTEPPS objectives.
+4. **Co-debriefing** (Reflect): [Debrief](../elements/debrief.md). Closes the session with structured multiprofessional co-debriefing of the enacted scenario.
+
 ## Related Designs
 - 
 

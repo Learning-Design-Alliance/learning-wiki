@@ -40,6 +40,12 @@ Cinema Fermi Problems are the article's name for Fermi problems built on film sc
 ### Claims
 - Cinema Fermi Calculations Expose Movie Physics Errors [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Movie scene** (present scenario): [Problem Scenario](../elements/problem-scenario.md). A film scene is presented that carries extractable quantitative information in its dialogue and visuals.
+2. **Data extraction** (extract data): [Data Analysis](../elements/data-analysis.md). Students pull the quantities they need out of the scene's spoken dialogue and visual pictures.
+3. **Fermi calculation** (estimate): no wiki element named. Students work an intricate Fermi calculation on the extracted data that exposes the movie's physics errors.
+
 ## Related Designs
 - 
 

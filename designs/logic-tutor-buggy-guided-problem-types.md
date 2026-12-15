@@ -44,6 +44,13 @@ An intelligent tutoring system for propositional logic used in an undergraduate 
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): running propositional-logic proof practice as software tutoring that keeps the learner doing the reasoning, gives immediate error feedback, controls hint availability (none on pretest/posttest, varied Buggy/Guided support during training), and judges proficiency on unaided pretest/posttest performance
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orient): no wiki element named. Opens the tutor sequence before any assessment begins.
+2. **Pretest** (diagnose): [Assess performance](../elements/assess-performance.md). Solves two problems with no next-step hints so incoming proficiency can be measured and intervention groups assigned.
+3. **Training** (practice): no wiki element named. Works through five levels of four logic-proof problems with varied Buggy/Guided support and immediate error feedback.
+4. **Posttest** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Solves six problems unaided, scored 0-100 on completion time, solution length, and rule application accuracy.
+
 ## Related Designs
 - 
 

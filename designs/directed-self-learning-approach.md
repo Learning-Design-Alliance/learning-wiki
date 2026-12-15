@@ -41,6 +41,12 @@ Directed self-learning (DSL) is the organizing framework of this study: an activ
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives in advance** (orients): [Learning Objectives](../elements/learning-objectives.md). Learners are given predefined learning objectives before the session.
+2. **Guided self-learning** (supports): [Provide guidance](../elements/provide-guidance.md). Learners work through the learning process under facilitator guidance and supervision.
+3. **Small group discussion** (collaborates): [Cooperative Learning](../elements/cooperative-learning.md). Learners discuss in collaborative small groups facilitated by subject specialists.
+
 ## Related Designs
 - 
 

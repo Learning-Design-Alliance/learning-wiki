@@ -44,6 +44,16 @@ A customized web-based tool offered two student interfaces, one per instructiona
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): applying Mayer's multimedia principles in the tool's page design for novice C programmers—integrating text with flowcharts and pseudocode under spatial contiguity, limiting text per page, and avoiding scrolling—when presenting course materials, conceptual models, worked examples and practice problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Course materials** (present content): no wiki element named. The tool presents course materials and conceptual models with text and images integrated under spatial contiguity.
+2. **Worked examples** (model solutions): [Worked Examples](../elements/worked-examples.md). Learners study worked examples presented by the tool.
+3. **Practice problems** (apply skills): [Practice](../elements/practice.md). Learners work through the practice problems presented by the tool.
+4. **PS activities** (guided application): [Provide guidance](../elements/provide-guidance.md). The tool guides and supports learners' problem-solving activities under instructor guidance.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - 
 

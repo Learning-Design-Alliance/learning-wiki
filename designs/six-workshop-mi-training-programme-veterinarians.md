@@ -42,6 +42,15 @@ An educational concept for training motivational interviewing skills in cattle v
 - [Mi Training Improves Veterinarian Miti Skills](../claims/mi-training-improves-veterinarian-miti-skills.md) [+M]
 - [Veterinarians Rate Mi Training Relevant Satisfying](../claims/veterinarians-rate-mi-training-relevant-satisfying.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study-group workshops** (meet): no wiki element named. Gather in small study groups at six workshops spread over 6–7 months.
+2. **Handbook reading** (read): [Assigned Readings](../elements/assigned-readings.md). Read 30–70 pages of the MI handbook between workshops.
+3. **Recorded practice conversation** (practise): [Practice](../elements/practice.md). Record one practised professional conversation between workshops.
+4. **Upload for coding** (submit): [Submission](../elements/submission.md). Upload the recorded conversation as a checkpoint for coding.
+5. **Coded feedback** (refine): [Provide Feedback](../elements/provide-feedback.md). Receive coded feedback on the recordings and transcripts.
+6. **Role-play evaluation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate MI skills in role-play conversations with actors coded against the MITI manual.
+
 ## Related Designs
 - 
 

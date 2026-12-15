@@ -42,6 +42,11 @@ Ethno-didactics of mathematics is "a learning approach that blends ethnomathemat
 - [Pbedm Significant Effect Mathematical Knowledge](../claims/pbedm-significant-effect-mathematical-knowledge.md) [+M]
 - [Pbedm Didactic Knowledge Highest Gain](../claims/pbedm-didactic-knowledge-highest-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative task design** (design): [Learning Tasks](../elements/learning-tasks.md). In small teams, collaboratively design ethnomathematical tasks embedded in Malay Riau cultural contexts.
+2. **Task evaluation** (evaluate): no wiki element named. Teams evaluate the ethnomathematical tasks they have designed.
+
 ## Related Designs
 - 
 

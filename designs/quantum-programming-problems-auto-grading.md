@@ -40,6 +40,12 @@ The article's most broadly used assignment type asks students to apply learned q
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pick up the problem** (engage): no wiki element named. Take up a concrete problem, drawn from the Quantum Katas collection, framed as a provided Q# operation signature with a placeholder comment to fill.
+2. **Implement the operation** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Apply learned quantum concepts by implementing a Q# operation that solves the concrete problem.
+3. **Automatic grading** (assess): [Assess performance](../elements/assess-performance.md). Have the predefined testing harness run the solution and grade whether its effects match the task's requirements rather than the exact path taken.
+
 ## Related Designs
 - 
 

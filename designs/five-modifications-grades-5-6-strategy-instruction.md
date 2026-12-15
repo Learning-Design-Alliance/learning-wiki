@@ -39,6 +39,18 @@ The article enumerates five targeted modifications: increased explicitness of in
 ### Claims
 - [Modified Intervention First Phase Significant Growth](../claims/modified-intervention-first-phase-significant-growth.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite operations concepts** (Prepare): no wiki element named. Teach and reinforce concepts of the four arithmetic operations before strategy instruction begins.
+2. **Strategy modeling** (Demonstrate): [Modeling](../elements/modeling.md). Model the problem-solving strategies explicitly across expanded lessons.
+3. **Metacognitive prompting** (Guide thinking): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Prompt learners with additional sequenced metacognitive prompts during problem solving.
+4. **Visual supports** (Structure): [Graphic Organizers](../elements/graphic-organizers.md). Support paraphrasing, visualizing, and operation choice with frameworks and a decision tree.
+5. **Extended initial instruction** (Practice with support): no wiki element named. Spend six days on initial instructional sessions instead of three.
+6. **Weekly practice sessions** (Reinforce): no wiki element named. Continue regular weekly practice sessions using the unchanged script from the original intervention.
+
+## Principles Applied
+- [Explicit Instruction: Math Strategies](../principles/explicit-instruction-math-strategies.md)
+
 ## Related Designs
 - 
 

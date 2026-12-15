@@ -39,6 +39,14 @@ A real-time graphing laboratory activity in which students receive a verbal moti
 ### Claims
 - [Robot Kinematic Activity No Tug K Effect](../claims/robot-kinematic-activity-no-tug-k-effect.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hear motion description** (prompt): no wiki element named. Receive a verbal motion description to be turned into a graph.
+2. **Sketch the graph** (externalize): [Representational Drawing](../elements/representational-drawing.md). Sketch the position-time graph matching the described motion.
+3. **Draw in software** (digitize): [Creating Visual Representations](../elements/creating-visual-representations.md). Draw the graph in the s2mmsKinematicGUI software.
+4. **Run the robot** (execute): [Act](../elements/act.md). Send the drawn graph to the Scribbler 3 robot to execute as motion.
+5. **Check the match** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). See whether the executed motion matched the imagined graph.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,11 @@ SCC-IBL is the experimental learning strategy in this study: inquiry-based biolo
 - [Scc Ibl Strengthens Religious Character](../claims/scc-ibl-strengthens-religious-character.md) [+M]
 - [Scc Ibl Improves Learning Outcomes](../claims/scc-ibl-improves-learning-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Investigation** (explore): [Guided Inquiry](../elements/guided-inquiry.md). Learners investigate the Ecosystems topic in the biology classroom while clerics facilitate the inquiry.
+2. **Dialogue** (connect): no wiki element named. Learners join cleric-facilitated dialogue linking biology concepts to religious values and daily life.
+
 ## Related Designs
 - [Communities Of Practice](../principles/communities-of-practice.md)
 

@@ -40,6 +40,16 @@ The article adopts deliberate practice, defined as "a structured, intensive acti
 ### Claims
 - Deliberate Practice Supplement No Significant Qm Decision Gain [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Targeted assignments** (practice): [Practice](../elements/practice.md). Complete supplemental assignments targeting a subset of problem-solving decisions.
+2. **Timely feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive timely feedback on their assignment performance.
+3. **Incorporate feedback** (revise): no wiki element named. Use the feedback to adjust subsequent problem-solving attempts.
+4. **Bonus incentives** (reward): no wiki element named. Earn bonus incentives for effort and progress rather than summative performance.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

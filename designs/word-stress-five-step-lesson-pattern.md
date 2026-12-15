@@ -39,6 +39,17 @@ A five-step lesson pattern the digest offers as an instantiation of the communic
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the lesson as cognitive pre-learning (stress concept and discrimination), expert modeling (correct and incorrect stress), feedback-rich practice (clapping and peer-marked dialogues), and a performance assessment against fixed criteria (oral presentation)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model stress** (present): [Demonstration](../elements/demonstration.md). The teacher presents vocabulary with both correct and incorrect word stress and introduces the concept.
+2. **Discriminate stress** (perceive): [Practice](../elements/practice.md). Learners identify stressed syllables in nonsense syllable sequences.
+3. **Clap stress patterns** (embody): [Act It Out](../elements/act-it-out.md). Learners clap the stress patterns of vocabulary words together in unison.
+4. **Peer-marked dialogues** (peer feedback): [Peer Review](../elements/peer-review.md). Pairs read scripted dialogues while one marks stress patterns and they give one another feedback.
+5. **Oral presentation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners give oral presentations assessed for correct production and evidence of self-monitoring of word stress.
+
 ## Related Designs
 
 - [Eight-strategy pattern for overcoming ESL pronunciation challenges within the CLT framework](eight-strategies-esl-pronunciation-bangladesh.md)

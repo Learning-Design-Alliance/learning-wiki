@@ -43,6 +43,15 @@ The course is organized as "a series of five modules" moving from transferable b
 ### Claims
 - [Pathways Over Time Research Skills Gains](../claims/pathways-over-time-research-skills-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module sequence** (scaffold): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Advances through five modules that shift learners from guided skill-building toward independent analysis.
+2. **Module experiments** (investigate): [Experimentation](../elements/experimentation.md). Teams carry out the molecular analysis experiments within each module.
+3. **Team data figure** (analyze): [Data Analysis](../elements/data-analysis.md). Teams produce a descriptive figure of their module's data.
+4. **Microreport** (assess): [Submission](../elements/submission.md). Each student gives an oral presentation and submits an individually written methods-and-discussion report at the module's end.
+5. **Feedback and iteration** (refine): [Iterative Learning](../elements/iterative-learning.md). Uses feedback on each microreport to repeat and improve experiments across the semester.
+6. **Open lab week** (extend): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Teams design their own extension experiment, often repeating or improving earlier experiments.
+
 ## Related Designs
 - [Pathways Over Time Cure Course](pathways-over-time-cure-course.md)
 

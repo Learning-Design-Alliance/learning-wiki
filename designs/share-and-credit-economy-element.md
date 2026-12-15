@@ -41,6 +41,13 @@ The article describes an economic element in which teachers own shares that cann
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Buy course pass** (access): no wiki element named. Spends credits from an individual education budget to buy a pass for a course.
+2. **Pass assessments** (assessment): [Assess performance](../elements/assess-performance.md). Demonstrates understanding by passing standard tests and exams.
+3. **Publish team reports** (publication): [Public Product](../elements/public-product.md). Publishes team reports whose sales are counted toward productivity.
+4. **Credits accounted** (reward): no wiki element named. Has test results converted into credits in the personal account, closing the loop back to the budget.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,18 @@ The article implements discovery learning as group work on student worksheets, f
 ### Claims
 - [Discovery Learning Beats Expository Analogical Gain](../claims/discovery-learning-beats-expository-analogical-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (orient): no wiki element named. Enter the discovery cycle at its orientation stage before hypothesizing.
+2. **Group worksheet investigation** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Work in groups through student worksheets while the teacher circulates to monitor and scaffold.
+3. **Generating hypotheses** (hypothesize): [Prediction](../elements/prediction.md). Propose conjectures about the geometric relationships before testing them.
+4. **Testing hypotheses with props** (test): [Experimentation](../elements/experimentation.md). Manipulate origami and HVS paper, folding shapes and measuring sides and angles to try out hypotheses.
+5. **Making inferences** (infer): [Guided Discovery](../elements/guided-discovery.md). Induce relationships like triangle area as half a rectangle, with worksheet questions provoking analysis, analogy-finding, and generalization.
+6. **Evaluation (control)** (evaluate): no wiki element named. Close the cycle by evaluating and controlling their findings.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - Discovery Learning
 

@@ -40,6 +40,12 @@ A design pattern emergent from failed starts in the Hong Kong teacher network: s
 ### Claims
 - [Premature Knowledge Forum Lethal Mutation](../claims/premature-knowledge-forum-lethal-mutation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acculturation to collaborative culture** (Acculturate): no wiki element named. Students are first acculturated to a collaborative culture, so norms of working together are established before any platform appears.
+2. **Introducing Knowledge Forum** (Introduce tool): no wiki element named. Only after the collaborative culture is in place is the Knowledge Forum tool introduced, reversing the usual order.
+3. **Collaborative knowledge building** (Build knowledge): [Knowledge-Building](../elements/knowledge-building.md). With the culture established and the tool in hand, students work together to build knowledge rather than focus on the tool.
+
 ## Related Designs
 - 
 

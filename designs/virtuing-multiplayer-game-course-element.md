@@ -44,6 +44,12 @@ VirtuIng was an elective online course for bachelor Civil Engineering students (
 ### Claims
 - [Virtuing Cohort Higher Meta Competence Scores](../claims/virtuing-cohort-higher-meta-competence-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the game** (onboard): no wiki element named. Learn how to operate the multiplayer online game before pursuing any objectives.
+2. **Find strategic objectives** (strategize): no wiki element named. Work in groups to find strategic game objectives such as specialization within the game.
+3. **Meet collaborative challenges** (exercise): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Take on collaborative challenges that demand exercise of the meta competences, with the game as the central learning environment.
+
 ## Related Designs
 - 
 

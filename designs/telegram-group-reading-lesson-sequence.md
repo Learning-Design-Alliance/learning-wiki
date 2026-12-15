@@ -44,6 +44,14 @@ A recurring lesson routine for teaching a reading passage through a messaging gr
 - [Telegram Group Instruction Improves Reading Comprehension Posttest](../claims/telegram-group-instruction-improves-reading-comprehension-posttest.md) [+M]
 - [Telegram Group Instruction Larger Reading Gain Scores](../claims/telegram-group-instruction-larger-reading-gain-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vocabulary pre-teaching** (scaffold vocabulary): [Provide guidance](../elements/provide-guidance.md). The teacher posts key vocabulary with synonyms before reading begins.
+2. **Pre-reading discussion** (launch discussion): [Discussion Prompt](../elements/discussion-prompt.md). The teacher poses pre-reading questions for the group to discuss.
+3. **Silent reading** (independent reading): [Assigned Readings](../elements/assigned-readings.md). Learners silently read the passage and share ideas in the group.
+4. **Audio text** (support reading): no wiki element named. The teacher sends an audio file of the text to the group.
+5. **Collaborative comprehension check** (check comprehension): [Class Discussion](../elements/class-discussion.md). Learners answer comprehension questions collaboratively under teacher supervision.
+
 ## Related Designs
 - 
 

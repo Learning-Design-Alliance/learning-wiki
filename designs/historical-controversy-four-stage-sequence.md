@@ -48,6 +48,13 @@ This pattern organizes a mechanics sequence around a historical controversy stag
 - [Students do not spontaneously recognize the equivalence of the tower and ship falls, but most accept it when the equivalence is made explicit, leading them to question their ship prediction](../claims/equivalence-of-falls-not-spontaneous-but-accepted-when-prompted.md) [+W]
 - [Nearly all students correctly predict a stone dropped from a tower falls at its base, and only one student spontaneously reasons about the Earth's rotation](../claims/tower-drop-predicted-at-base.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict the falls** (Elicit predictions): [Prediction](../elements/prediction.md). Students predict where stones dropped from a tower and from a ship's mast fall and debate their answers.
+2. **Equate the two falls** (Establish equivalence): [Comparing Cases](../elements/comparing-cases.md). Students admit the equivalence of the tower and ship falls, yielding the incongruous conclusion that the Earth is immobile.
+3. **Confront the incongruity** (Provoke conflict): [Cognitive Conflict](../elements/cognitive-conflict.md). The sequence exploits the cognitive conflict between students' predictions and the equivalence conclusion.
+4. **Construct the conservation principle** (Construct principle): [Invention](../elements/invention.md). Students construct the conservation principle themselves and compare it with Salviati's text.
+
 ## Related Designs
 - 
 

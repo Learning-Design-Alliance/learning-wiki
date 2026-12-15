@@ -40,6 +40,12 @@ The course's guiding principle was to "Teach quantum computing through software 
 ### Claims
 - Programming Sections Helped Internalize Theory Quantum Course [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Abstract foundations in lectures** (Present theory): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents qubits as abstract vector objects and operations as matrix transformations, deliberately avoiding physics.
+2. **Programming sections** (Apply and internalize): [Practice](../elements/practice.md). Implement and debug quantum algorithms in a domain-specific language, executed on a classical simulator.
+3. **Physical implementations lecture** (Ground in hardware): no wiki element named. Closes the term with a single lecture on how quantum computers are physically realized.
+
 ## Related Designs
 - 
 

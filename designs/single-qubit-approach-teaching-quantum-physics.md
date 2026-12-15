@@ -45,6 +45,14 @@ The article proposes organizing a high-school introduction to quantum mechanics 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Start from the single qubit** (introduce): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Introduces quantum mechanics through the single qubit as the simplest quantum system.
+2. **Compare with the classical bit** (compare): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Systematically compares qubit states, operations and measurements with the classical bit.
+3. **Core concepts emerge** (derive): no wiki element named. Lets superposition, stochastic measurement behavior, state change and the uncertainty relation arise from the one minimal system.
+4. **Applications** (apply): no wiki element named. Derives applications such as quantum cryptography and the no-cloning theorem from the same framework.
+5. **Extend to more qubits** (extend): no wiki element named. Extends the framework to two or more qubits, leading toward entanglement (deferred to a separate publication).
+
 ## Related Designs
 
 - [The two-state (qubit-first) approach as the framework for a pedagogical reconstruction of QM at high-school level](qubit-first-pedagogical-reconstruction-qm.md)

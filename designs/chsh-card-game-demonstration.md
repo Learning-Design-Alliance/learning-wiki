@@ -41,6 +41,17 @@ A card game in which two decks of cards are dealt to Alice and Bob, each card ca
 ### Claims
 - 
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): using a physical card game with two dichotomous card properties to reproduce classical CHSH correlations, having players enact the game and then compute and compare mean S values to see the |⟨S⟩| ≤ 2 bound
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dealt the decks** (setup): [Concrete Modeling](../elements/concrete-modeling.md). Receive two dealt decks whose paired cards carry the correlations of interest.
+2. **Measure both properties** (observe): no wiki element named. Read each card's back colour and front colour as ±1 values.
+3. **Compute Si per pair** (calculate): [Data Analysis](../elements/data-analysis.md). Compute Si for each dealt pair of cards.
+4. **Average and see the bound** (reveal): no wiki element named. Calculate the mean ⟨S⟩ and see that only ±2 occur, making the CHSH bound evident.
+5. **Meet the correlation cases** (interpret): no wiki element named. Encounter perfect correlation, perfect anticorrelation and no correlation as outcomes of the game.
+
 ## Related Designs
 - 
 

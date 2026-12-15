@@ -43,6 +43,18 @@ The article proposes that SBAR and mini-CEX work synergistically as a "'structur
 - [Sbar Minicex Clinical Thinking Improved](../claims/sbar-minicex-clinical-thinking-improved.md) [+M]
 - [Sbar Minicex Communication Dimensions Mixed](../claims/sbar-minicex-communication-dimensions-mixed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SBAR theoretical teaching** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Teach the S–B–A–R framework that standardises the expression logic of intern communication.
+2. **Case teaching** (situate): [Case-Based Learning](../elements/case-based-learning.md). Ground the SBAR framework in taught clinical cases before rotation practice.
+3. **First mini-CEX evaluation (week 1)** (assess): [Formative Assessment](../elements/formative-assessment.md). Evaluate intern communication in real time to expose communication vulnerabilities.
+4. **Scoring feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Deliver mini-CEX scoring with feedback that corrects deviations during the rotation.
+5. **Targeted improvement** (refine): no wiki element named. Work on the weak links in SBAR communication that the evaluation exposed.
+6. **Repeat mini-CEX (week 3)** (re-assess): [Formative Assessment](../elements/formative-assessment.md). Close the loop with another evaluation point so the dual loop keeps running through the rotation.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ O artigo enquadra o método científico — rastreado historicamente até Galile
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standardization** (standardize): [Experimentation](../elements/experimentation.md). Run the germination experiment under shared precepts so the observations can count toward a theory or hypothesis.
+2. **Faithful description** (document): no wiki element named. Write the experimental procedure precisely enough that another person can follow it.
+3. **Replication** (replicate): [Experimentation](../elements/experimentation.md). Reproduce the experimental practice, by the same researcher or another, to secure the reliability of the data.
+
 ## Related Designs
 - [Scientific Method Standardization Replication Framework](scientific-method-standardization-replication-framework.md)
 

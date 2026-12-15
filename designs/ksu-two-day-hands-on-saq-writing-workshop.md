@@ -39,6 +39,14 @@ A faculty development intervention at King Saud University: "a FD training progr
 ### Claims
 - [Fdp Workshop Improves Saq Discrimination Index](../claims/fdp-workshop-improves-saq-discrimination-index.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bring own SAQs** (submit): [Submission](../elements/submission.md). Participants bring five to six SAQs from their specialties for critical review.
+2. **Agree guideline statements** (set criteria): [Criteria Development](../elements/criteria-development.md). Guideline statements are agreed by majority consensus before items are revised.
+3. **Revise own items** (revise): [Revision](../elements/revision.md). Day one revises participants' own SAQs against the agreed guideline statements.
+4. **Draft new SAQs** (draft): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). On day two small groups draft five new SAQs.
+5. **Review and correct** (feedback): [Feedback](../elements/feedback.md). The drafted SAQs are reviewed and corrected with participants' assent.
+
 ## Related Designs
 - 
 

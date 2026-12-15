@@ -48,6 +48,13 @@ This quality improvement pattern delivered delirium assessment training in three
 - [Icdsc Psychomotor Sleep Item Improvement](../claims/icdsc-psychomotor-sleep-item-improvement.md) [+M]
 - [Age And Restraints Predict Icdsc Disagreement](../claims/age-and-restraints-predict-icdsc-disagreement.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (build knowledge): [Direct instruction](../elements/direct-instruction.md). Delirium assessment lectures equip nurses with evidence-based knowledge.
+2. **Scenario case discussions** (apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Nurses discuss challenging delirium scenarios identified through pre-test error data.
+3. **Bedside mentoring** (guided practice): [Guided Practice](../elements/guided-practice.md). An expert nurse gives one-on-one, hands-on instruction during nurses' bedside assessments.
+4. **Corrective feedback** (correct performance): [Immediate Feedback](../elements/immediate-feedback.md). The expert nurse observes each assessment and corrects the nurse's performance on the spot.
+
 ## Related Designs
 - 
 

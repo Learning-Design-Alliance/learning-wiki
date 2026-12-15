@@ -47,6 +47,14 @@ A mechanics lab activity in which "students drop stacks of coffee filters, use a
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): testing competing linear and quadratic drag models against collected coffee-filter data—comparing fits via residuals and chi-squared and iteratively revising the apparatus/procedure until the models can be distinguished, with students also extending a motion model with drag to predict a soccer ball trajectory
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Drop filter stacks** (collect data): [Experimentation](../elements/experimentation.md). Drop stacks of coffee filters and use a position sensor to locate the regions where the stacks travel at terminal velocity.
+2. **Judge the data** (select data): [Data Analysis](../elements/data-analysis.md). Decide what range of position-versus-time data is sufficiently linear, with instructor feedback, and quantify the statistical uncertainty.
+3. **Compare the two models** (test models): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Use the fitting tools from an invention task to compare the linear and quadratic terminal-velocity models by chi-squared.
+4. **Improve the experiment** (iterate): [Experimentation](../elements/experimentation.md). When large uncertainty or too small a range of masses makes the models look alike, revise the apparatus and procedure until they can be distinguished.
+5. **Extend the model** (apply): [Model Revision](../elements/model-revision.md). Extend a motion model with a velocity-dependent drag force to predict a kicked soccer ball's trajectory.
+
 ## Related Designs
 
 - [Air-resistance tutorial problem with greater-than-terminal-velocity throw and explicit coordinate system](air-resistance-terminal-velocity-sign-problem.md)

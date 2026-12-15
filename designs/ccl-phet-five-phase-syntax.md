@@ -47,6 +47,14 @@ The CCL model integrated with PhET simulation follows a five-phase lesson struct
 - [Interviews with three science teachers corroborated the quantitative results, reporting perceived improvements in analytical reasoning, conceptual integration, inquiry-based exploration, and creative scientific thinking](../claims/teacher-interviews-corroborate-deep-learning-gains.md) [+W]
 - [Average n-gain of scientific creativity was high (0.71-0.74) in all four groups after CCL-PhET learning, in one uncontrolled pre-post study](../claims/ccl-phet-high-n-gain-scientific-creativity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification** (orient): no wiki element named. Identify problems from everyday phenomena or from demonstrations run with PhET simulations.
+2. **Exploration of creativity ideas** (generate): no wiki element named. Explore creative ideas about the identified problem using PhET before experimenting.
+3. **Collaborative creativity** (investigate): [Experimentation](../elements/experimentation.md). As a working group, design and run simulated experiments together in PhET.
+4. **Elaboration** (produce): no wiki element named. Complete scientific creativity items that elaborate the group's ideas.
+5. **Evaluation** (assess): [Formative Assessment](../elements/formative-assessment.md). Evaluate the process and results of scientific creativity, receiving feedback against collaboration and creativity criteria.
+
 ## Related Designs
 
 - [Five-phase lesson structure for ILSC mathematics learning](ilsc-five-phase-lesson-structure.md)

@@ -39,6 +39,14 @@ The article proposes a cognitive model (Fig. 5) mapping the three think-aloud th
 ### Claims
 - [Od Examiner Scoring Factors](../claims/od-examiner-scoring-factors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Underlying cognition** (underpins): no wiki element named. Candidates' own cognitive processes underpin the oral debrief.
+2. **Verbalised reasoning** (externalises): [Articulation](../elements/articulation.md). Candidates translate their thinking into verbalised responses.
+3. **Examiner questioning** (steers): [Structured Questioning](../elements/structured-questioning.md). Examiners steer the discussion through semi-structured questioning based on their own reasoning.
+4. **Illness-script comparison** (compares): no wiki element named. The OD elicits comparisons between the candidate's and examiner's illness scripts.
+5. **Scoring** (assesses): [Assess performance](../elements/assess-performance.md). Clinical reasoning is scored using markers from higher CR ability to poor reasoning.
+
 ## Related Designs
 - 
 

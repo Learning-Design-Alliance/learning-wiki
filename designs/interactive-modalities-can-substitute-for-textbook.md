@@ -46,6 +46,13 @@ The article proposes that a course built around research-validated interactive l
 - [Lsci Gains Textbook Required Optional No Difference](../claims/lsci-gains-textbook-required-optional-no-difference.md) [+M]
 - [Spci Gain Optional Textbook Exceeds National Sample](../claims/spci-gain-optional-textbook-exceeds-national-sample.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Think-Pair-Share questions** (probe): no wiki element named. Poses research-validated Think-Pair-Share questions that students answer through peer discussion instead of textbook reading.
+2. **Lecture-Tutorials** (guide inquiry): no wiki element named. Works through Lecture-Tutorials implemented with quality to build conceptual understanding of the astronomy content.
+3. **Ranking Tasks** (rank): no wiki element named. Completes Ranking Task exercises that develop high-level conceptual problem-solving in astronomy.
+4. **Matched assessment** (verify): [Summative Assessment](../elements/summative-assessment.md). Takes course exams closely matched to the instructional material and course learning goals.
+
 ## Related Designs
 - 
 

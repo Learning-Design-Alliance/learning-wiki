@@ -43,6 +43,11 @@ The article defines four peer-involvement environments and argues authentic scie
 - [Competitive (norm-referenced) grading pits students against one another and discourages cooperation, according to the author's argument](../claims/competitive-grading-pits-students-against-each-other.md) [+W]
 - [A 1994 adult-literacy practice guide asserts, citing no specific study, that primary and secondary students learn more through non-competitive collaborative group work than in individualized competitive classrooms](../claims/collaborative-group-work-beats-competitive-classrooms-k12.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Peer-available quiz work** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Works through the quiz with peer interaction freely available, encouraged, but not required.
+2. **Individual submission** (assess): [Individual Accountability](../elements/individual-accountability.md). Submits their own paper as first author, with grades unrelated to the peer's performance.
+
 ## Related Designs
 
 - [Interactive, research-inspired learning environments in which students work as teams of scientists do](research-inspired-interactive-learning-environment.md)

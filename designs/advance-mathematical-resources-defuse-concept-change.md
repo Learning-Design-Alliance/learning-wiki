@@ -42,6 +42,12 @@ The paper proposes a didactic approach in which students meet the mathematics of
 - Quaternions Easier Lorentz Than Matrices [+M]
 - Quaternion Structure Unchanged No Unphysical Solutions [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ground quaternions in rotation** (anchor): no wiki element named. Learn the quaternion formalism linked to the known physical phenomenon of rotation before any new theory appears.
+2. **Meet the new physics** (introduce): no wiki element named. Confront unfamiliar quantum-mechanical phenomena such as spin once the mathematics is no longer new.
+3. **Meta-conceptual discussion** (reflect): [Perspective-Taking](../elements/perspective-taking.md). Discuss relativity from a meta-conceptual standpoint, weighing multiple mathematical approaches.
+
 ## Related Designs
 - 
 

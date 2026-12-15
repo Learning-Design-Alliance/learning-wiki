@@ -41,6 +41,14 @@ Software Carpentry's core pattern is a two-day workshop with four half-day block
 ### Claims
 - [Two Day Workshops Retention Satisfaction](../claims/two-day-workshops-retention-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-assessment streaming** (stream): [Assess performance](../elements/assess-performance.md). Completes a questionnaire that streams them by prior experience before instruction begins.
+2. **Unix shell block** (automate): no wiki element named. Works hands-on through the Unix shell block with helpers during practicals.
+3. **Python or R block** (program): no wiki element named. Learns programming in Python or R toward program design and testing.
+4. **Version control block** (track changes): no wiki element named. Picks up version control as the third half-day block of the workshop.
+5. **Databases and SQL block** (query data): no wiki element named. Works with structured data in the closing databases-with-SQL block.
+
 ## Related Designs
 - 
 

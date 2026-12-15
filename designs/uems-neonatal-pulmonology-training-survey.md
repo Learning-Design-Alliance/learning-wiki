@@ -42,6 +42,13 @@ A structured online questionnaire distributed via the ESPR newsletter and target
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Distribution** (recruit): no wiki element named. Circulates the structured questionnaire to trainees through the ESPR newsletter and national neonatology societies.
+2. **Eligibility** (restrict): no wiki element named. Limits respondents to current neonatal trainees or those who finished training within the last three years.
+3. **Self-rating** (self-assess): [Self-Assessment](../elements/self-assessment.md). Trainees complete the questionnaire, rating their own confidence, supervision needs, and readiness to become a consultant.
+4. **Analysis** (assess): no wiki element named. Analyses the received responses to assess pulmonology training experiences and confidence.
+
 ## Related Designs
 - 
 

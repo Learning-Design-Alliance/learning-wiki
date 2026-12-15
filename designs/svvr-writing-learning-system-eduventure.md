@@ -40,6 +40,13 @@ The SVVR learning system used in the study was developed with EduVenture VR, whi
 
 - [Identity-oriented teaching conceptions are positively correlated with Transformation-level TPACK and negatively with Replacement and Amplification levels in SVVR-supported writing instruction](../claims/identity-conceptions-transformation-tpack.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersive field trip** (immerse): no wiki element named. View real-world filmed places through a simple headset as an authentic field trip.
+2. **Self-paced scene exploration** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Navigate the SVVR environments at their own pace, moving between scenes via tags and portals.
+3. **Embedded prompts and questions** (prompt): [Structured Questioning](../elements/structured-questioning.md). Respond to embedded questions and voice interactions that stimulate thinking during the trip.
+4. **Writing task** (compose): no wiki element named. Draw on the virtual field-trip experience to produce Chinese-language writing.
+
 ## Related Designs
 
 - [POED-based VR learning system built on UPTALENT SVVR with two-tier diagnostic testing](poed-based-vr-learning-system.md)

@@ -41,6 +41,13 @@ A two-part fictional scenario written by the author combining characters from Ve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fictional spaceship scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Encounter Part I's fictional data on spaceship length and time between light gleams recorded by 'moving' and 'fixed' observers.
+2. **Five structured questions** (guide inquiry): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Answer five questions that progress from noticing relations between l and t to plotting points.
+3. **Invariant tape-measure search** (invent): [Invention](../elements/invention.md). Seek a 'tape measure' keeping diagonal lengths invariant, working out the mathematical model themselves rather than having it imposed.
+4. **Metric transformation (Part II)** (formalize): no wiki element named. Move through Part II, which takes their responses into account and leads to the Minkowskian metric's quadratic form.
+
 ## Related Designs
 - 
 

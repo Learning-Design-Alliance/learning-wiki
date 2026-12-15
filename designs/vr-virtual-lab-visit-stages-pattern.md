@@ -39,6 +39,12 @@ The activity is a roughly ninety-minute session, deliverable "in a dedicated Uni
 ### Claims
 - [Vr Lab Visit Capacity And Passivity Drawbacks](../claims/vr-lab-visit-capacity-and-passivity-drawbacks.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Welcome & introduction** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens the session with slides recalling school topics such as electromagnetism and adding newer content on the Standard Model, cross section, particle decay, and Belle II's goals.
+2. **Guided detector entry** (Demonstrate): [Demonstration](../elements/demonstration.md). A researcher pilots a guided entry into the detector while the class watches on a large screen.
+3. **First-person exploration** (Explore): [Guided Inquiry](../elements/guided-inquiry.md). Students explore the detector in first person while researchers answer their questions.
+
 ## Related Designs
 - 
 

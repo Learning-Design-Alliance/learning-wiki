@@ -48,6 +48,13 @@ An educational model combining 3D printing-assisted visual models of urinary sys
 - [Medical interns in a 3D printing-assisted family-school-hospital programme had higher doctor-patient communication (SEGUE) scores after baseline adjustment than a non-randomised traditional-teaching group](../claims/fsph-3d-model-improves-doctor-patient-communication.md) [+W]
 - [The collaborative model's results on teamwork competence and transformative learning readiness are mixed: change scores did not differ, while baseline-adjusted ANCOVA favoured it on teamwork competence but not on transformative learning readiness](../claims/fsph-3d-model-no-effect-teamwork-transformative-learning.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **3D visual training** (visualize anatomy): [Concrete Modeling](../elements/concrete-modeling.md). Learners study urinary system anatomy and pathology through 3D-printed visual models.
+2. **Multi-stakeholder collaboration** (collaborate): no wiki element named. Interns work alongside clinical tutors, technical staff and family participants in the family-school-hospital program.
+3. **Weekly online group activities** (discuss cases): [Case-Based Learning](../elements/case-based-learning.md). Interns join weekly WeChat group sessions of health education, case discussion and remote tutor guidance.
+4. **Family-level health decision-making** (decide): [Decision-Making](../elements/decision-making.md). Interns bring tumor early screening knowledge into health decisions made at the family level.
+
 ## Related Designs
 
 - [Integrate medical education with public health practice through family-centered tumor screening education](integrate-medical-education-public-health-family-centered.md)

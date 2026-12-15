@@ -46,6 +46,15 @@ The article describes a six-session remote minicourse (16–23 November 2021) wh
 ## Patterns Used
 - [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): anchoring the six-session sequence in the rich cosmic-history theme that exceeds any one discipline, rotating through disciplinary perspectives via active-researcher presenters from diverse fields, and converging the lenses on environmental reflection and planetary citizenship in the Ecopedagogy session and closing evaluation circle
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cosmic origins session** (Introduce): no wiki element named. Open the chronological thread with researcher-led sessions on the Big Bang and star dust.
+2. **Earth and life origins sessions** (Deepen): no wiki element named. Continue the chronological sequence through Earth's rarity and the origin of life.
+3. **Extraterrestrial life session** (Extend): no wiki element named. Push the cosmic-history thread outward to the question of extraterrestrial life.
+4. **Ecopedagogy session** (Reflect): [Open-Ended Discussion](../elements/open-ended-discussion.md). Generate environmental discussion and converge the disciplinary lenses on planetary citizenship.
+5. **Closing evaluation circle** (Assess): no wiki element named. Close the course with an evaluation circle.
+6. **Recording catch-up** (Review): no wiki element named. Follow missed sessions via recordings to complete the course in full.
+
 ## Related Designs
 - 
 

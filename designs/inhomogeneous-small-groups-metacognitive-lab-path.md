@@ -42,6 +42,17 @@ The course organised laboratory work in small groups of four with "minimal initi
 ### Claims
 - Active Learning Path More Effective First Grade Teachers [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Minimal initial instruction** (withhold instruction): no wiki element named. Begin the laboratory work with minimal initial instruction rather than direct teaching.
+2. **Inhomogeneous group formation** (form groups): [Cooperative Learning](../elements/cooperative-learning.md). Form small groups of four in an inhomogeneous way to stimulate cooperative learning.
+3. **Inquiry-based lab activity** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carry out inquiry-based laboratory activities, sometimes with few and poor materials and missing or ill-equipped laboratories.
+4. **Metacognitive reflection** (reflect): no wiki element named. Close each activity with metacognitive reflection on which activities were effective and on the teacher's role in favouring active learning.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

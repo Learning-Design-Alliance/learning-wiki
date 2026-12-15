@@ -40,6 +40,14 @@ The article positions parity checking — a concept from classical error correct
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Marble parity comparisons** (model): [Learning Mechanic](../elements/learning-mechanic.md). Learners compare marble colours between pairs of Messengers as the game's intuitive model of parity checks.
+2. **Quantum extension** (extend): [Learning Mechanic](../elements/learning-mechanic.md). The same comparison mechanic is extended to colour and shape so learners meet bit flips and phase flips.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

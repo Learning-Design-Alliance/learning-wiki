@@ -41,6 +41,12 @@ A "modular web service built on Flask and MongoDB, augmented by a four-pipeline 
 - [Rag Grounding Near Perfect Correctness](../claims/rag-grounding-near-perfect-correctness.md) [+M]
 - [Static Onboarding Metadata Highest Adaptability](../claims/static-onboarding-metadata-highest-adaptability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Onboarding questionnaire** (learner profiling): no wiki element named. Captures each learner's Ruby/OOP experience, preferred learning style, common design challenges, and personal goals before tutoring begins.
+2. **Tutoring conversation** (answers questions): [Provide guidance](../elements/provide-guidance.md). Answers the learner's Object-Oriented Design questions through one of four pipelines, grounded in textbook excerpts or personalized by onboarding metadata.
+3. **Real-time feedback tagging** (feedback tagging): no wiki element named. Lets the learner tag the tutor's answers using five predefined inline feedback buttons recorded in real time.
+
 ## Related Designs
 - 
 

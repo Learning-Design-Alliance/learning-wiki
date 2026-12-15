@@ -39,6 +39,13 @@ TAKUMI-1 is the Training program in Okayama University for minimally invasive su
 ### Claims
 - [Educational Video Raises Robotic Simulation Overall Score](../claims/educational-video-raises-robotic-simulation-overall-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Drill video** (model): [Demonstration](../elements/demonstration.md). Watch a drill-specific educational video before attempting that drill.
+2. **Simulator drill cycle** (practice): [Simulation](../elements/simulation.md). Perform the nine da Vinci Skills Simulator drills consecutively as one cycle.
+3. **Ten-cycle repetition** (automate): [Drill & Practice](../elements/drill-practice.md). Repeat the nine-drill cycle until ten cycles are completed.
+4. **Scored performance** (assess): [Assess performance](../elements/assess-performance.md). Measure manipulation skill through overall, efficiency, and penalty scores.
+
 ## Related Designs
 - 
 

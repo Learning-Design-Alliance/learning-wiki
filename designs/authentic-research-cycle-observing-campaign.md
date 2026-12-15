@@ -45,6 +45,12 @@ The course is organised as a full observational research cycle mirroring profess
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from guided research-shaped tasks (archive target selection, expert-guided telescope observing) toward student-led data reduction and analysis of each group's galaxy as an authentic research artifact mirroring professional practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target selection** (select targets): [Research](../elements/research.md). Students choose galaxies from online archives under visibility constraints, divided into non-overlapping coordinate intervals, with teacher verification of preliminary lists.
+2. **Telescope observing** (collect data): [Guided Practice](../elements/guided-practice.md). Students carry out the observations at the telescope under expert guidance, learning and acting fast within the roughly three-hour window.
+3. **Data reduction and analysis** (analyse data): [Data Analysis](../elements/data-analysis.md). Small groups, now student-led, reduce and analyse the data, each group analysing one galaxy as an authentic research artifact.
+
 ## Related Designs
 - 
 

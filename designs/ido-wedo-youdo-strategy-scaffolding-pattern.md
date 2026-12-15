@@ -42,6 +42,15 @@ The intervention scaffolded strategy learning in three stages: "I do it, in whic
 ### Claims
 - [L2 Strategy Instruction Improves English Reading Comprehension](../claims/l2-strategy-instruction-improves-english-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **I do it** (models strategy): [Modeling](../elements/modeling.md). The teacher models the strategy by thinking aloud for students.
+2. **We do it** (guided practice): [Guided Practice](../elements/guided-practice.md). Students practice the strategy in cooperative groups with teacher support.
+3. **You do it** (independent application): [Fading Scaffolding](../elements/fading-scaffolding.md). Students apply strategies more independently with supportive scaffolding.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

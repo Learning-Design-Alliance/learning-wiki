@@ -46,6 +46,14 @@ The article describes a virtual TBL implementation designed to mirror face-to-fa
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): running TBL's readiness-assurance and team-application phases (iRAT/tRAT with immediate feedback, then team application exercises in constant teams of 4–6) in a virtual setting via Zoom breakout rooms and remotely administered tests
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Learners work through the Phase I preparation materials before the session.
+2. **iRAT** (assess individually): [Individual Response](../elements/individual-response.md). Each student takes the remotely administered readiness assurance test alone.
+3. **tRAT team test** (test as a team): [Immediate Feedback](../elements/immediate-feedback.md). Teams retake the readiness test together in breakout-room discussion with immediate feedback.
+4. **Team application exercises** (apply together): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams work application exercises in breakout rooms while the instructor facilitates.
+5. **Proctored summative exam** (certify mastery): [Summative Assessment](../elements/summative-assessment.md). Students sit the summative assessment on a remote proctoring platform.
+
 ## Related Designs
 
 - [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)

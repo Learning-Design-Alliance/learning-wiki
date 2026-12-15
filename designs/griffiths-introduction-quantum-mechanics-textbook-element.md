@@ -41,6 +41,12 @@ All five interviewed faculty members used Introduction to Quantum Mechanics (Gri
 - [Physics faculty attribute student difficulty in quantum physics chiefly to its abstract, non-intuitive nature and, for some, to heavy mathematical demands](../claims/faculty-attribute-qp-difficulty-abstractness-math.md) [~W]
 - [Student quantum-thinking scores varied across the five faculty members' courses, with Eric's class highest (3.54 quantum, 2.00 classical)](../claims/class-level-variation-quantum-thinking-scores.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Main textbook study** (build foundations): [Assigned Readings](../elements/assigned-readings.md). Work through Griffiths' Introduction to Quantum Mechanics as the main course textbook.
+2. **Supplementary materials** (enrich): [Simulation](../elements/simulation.md). Draw on supplementary texts and interactive java-applet visualizations of quantum concepts.
+3. **Midterms and final** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit the course's typical two midterms and one final.
+
 ## Related Designs
 - 
 

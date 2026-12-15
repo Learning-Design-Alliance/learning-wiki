@@ -43,6 +43,14 @@ The article’s CL implementation placed students in fixed groups of four for th
 ### Claims
 - [Gender Method Composition Three Way Interaction Biology Attitudes](../claims/gender-method-composition-three-way-interaction-biology-attitudes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fixed grouping** (structure): [Cooperative Learning](../elements/cooperative-learning.md). Are placed in fixed groups of four that last the entire semester.
+2. **Divide the material** (prepare): [Jigsaw](../elements/jigsaw.md). Divide the lecture material beforehand, each member taking different parts.
+3. **Explain to the group** (peer teach): [Peer Teaching](../elements/peer-teaching.md). Explain their assigned parts of the material to their groupmates.
+4. **Worksheet activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Discuss instructor-provided worksheet activities that fill most of class time.
+5. **Instructor summary** (consolidate): no wiki element named. Hear the instructor summarize in the remaining class time.
+
 ## Related Designs
 - 
 

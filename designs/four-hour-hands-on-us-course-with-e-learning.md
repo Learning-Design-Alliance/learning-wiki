@@ -42,6 +42,12 @@ A blended training intervention combining an online e-learning program of seven 
 - [Four Hour Hands On Us Training Improves Mosaus Total Score](../claims/four-hour-hands-on-us-training-improves-mosaus-total-score.md) [+M]
 - [E Learning Post Test Score Improvement Us Modules](../claims/e-learning-post-test-score-improvement-us-modules.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course e-learning** (prepare): no wiki element named. Complete an online program of seven interactive modules before attending the hands-on course.
+2. **Hands-on station practice** (practice): [Guided Practice](../elements/guided-practice.md). Rotate in small groups through four instructor-led stations performing focused ultrasound on healthy volunteers portraying simulated cases.
+3. **Instructor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive continuous feedback and tips for image optimization from instructors while scanning.
+
 ## Related Designs
 - 
 

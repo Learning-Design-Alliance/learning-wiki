@@ -42,6 +42,12 @@ This pattern is a short, cross-disciplinary online learning sequence in which le
 - [Online Opm Assignments Enhance Systems Thinking All Learners](../claims/online-opm-assignments-enhance-systems-thinking-all-learners.md) [+M]
 - [Systems Thinking Basics Under One Semester](../claims/systems-thinking-basics-under-one-semester.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Themed assignments** (engage): no wiki element named. Learners complete a small set of cross-disciplinary, food-themed online learning assignments.
+2. **Conceptual modeling** (externalize): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners create conceptual models of the assignment content in the shared modeling language, Object-Process Methodology.
+3. **Reflective self-report** (reflect): no wiki element named. Learners report their perceptions of the assignments in a reflection questionnaire.
+
 ## Related Designs
 
 - [Theoretical and practical frameworks for integrating cross-disciplinary model-based systems engineering online assignments into engineering and science curricula](mbse-online-assignment-integration-framework.md)

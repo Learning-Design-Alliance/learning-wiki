@@ -39,6 +39,13 @@ A family-education model (Figure 1) in which parents receive structured training
 ### Claims
 - [Parent Training Increases Childrens Prosocial Behavior Playground](../claims/parent-training-increases-childrens-prosocial-behavior-playground.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Icebreaker** (Opens the session): no wiki element named. Starts each training session with an icebreaker activity for the parent participants.
+2. **Major topic** (Delivers core content): no wiki element named. Presents the session's major topic and training materials to the large group.
+3. **Break** (Pauses the session): no wiki element named. Gives parents a scheduled break in the middle of the 90-minute session.
+4. **Debrief** (Reflects in groups): [Class Discussion](../elements/class-discussion.md). Has parents debrief the session's content in small groups.
+
 ## Related Designs
 - 
 

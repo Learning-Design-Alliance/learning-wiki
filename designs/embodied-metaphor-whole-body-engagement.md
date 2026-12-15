@@ -39,6 +39,14 @@ The article frames embodied metaphors as a type of active learning especially we
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Metaphor** (frames): no wiki element named. The abstract concept is introduced through a familiar metaphor, such as lock and key for receptor activity.
+2. **Whole-body enactment** (enacts): [Act It Out](../elements/act-it-out.md). Students physically act out the metaphor, taking on roles such as soma, axon hillock, and receptors with foam projectiles.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

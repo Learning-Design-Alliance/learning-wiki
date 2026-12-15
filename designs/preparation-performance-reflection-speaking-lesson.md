@@ -42,6 +42,18 @@ Each intervention lesson was divided into three main stages — "Preparation, Pe
 - [Srl Strategy Instruction Improved Speaking Proficiency Egyptian Efl](../claims/srl-strategy-instruction-improved-speaking-proficiency-egyptian-efl.md) [+W]
 - [Srl Strategy Instruction Reduced Speaking Anxiety](../claims/srl-strategy-instruction-reduced-speaking-anxiety.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation: explanation** (model strategies): [Modeling](../elements/modeling.md). The instructor explicitly teaches and models the strategies students will use.
+2. **Preparation: application** (practice strategies): [Practice](../elements/practice.md). Students set goals, generate and organize ideas, and seek help.
+3. **Performance: explanation** (model strategies): [Modeling](../elements/modeling.md). The instructor explicitly teaches and models the strategies for the discussion stage.
+4. **Performance: application** (group discussion): [Peer Discussion](../elements/peer-discussion.md). Small groups of five discuss the topic while the instructor circulates.
+5. **Reflection: explanation** (model strategies): [Modeling](../elements/modeling.md). The instructor explicitly teaches and models the reflective strategies.
+6. **Reflection: application** (self-assess): [Self-Assessment](../elements/self-assessment.md). Students use reflective journals and evaluation checklists.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

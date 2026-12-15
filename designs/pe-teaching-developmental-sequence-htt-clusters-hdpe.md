@@ -39,6 +39,16 @@ The article organizes physical exam pedagogy into three approaches that "can be 
 ### Claims
 - [Hdpe Session Increases Student Confidence](../claims/hdpe-session-increases-student-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (prerequisite knowledge): no wiki element named. Acquire the relevant pathophysiology and a fund of knowledge before progressing to hypothesis-driven exam selection.
+2. **Head-to-toe exam** (technique practice): [Practice](../elements/practice.md). Perform a comprehensive head-to-toe exam focused on technique, without yet integrating the maneuvers with the clinical picture.
+3. **Core + clusters** (guided reasoning): [Guided Practice](../elements/guided-practice.md). Add limited clinical reasoning by working through predetermined maneuver clusters for each condition.
+4. **Hypothesis-driven exam** (independent reasoning): [Experimentation](../elements/experimentation.md). Formulate maneuvers from a differential diagnosis based on the presenting history, identifying maneuvers that support or refute diagnoses.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

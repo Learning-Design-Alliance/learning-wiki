@@ -42,6 +42,9 @@ A within-base testbed in which two tutoring policies are instantiated from ident
 - [Leakage Manipulation Check Probe Ceiling](../claims/leakage-manipulation-check-probe-ceiling.md) [+M]
 - [Helpfulness Pedagogy Dissociation Primary Base](../claims/helpfulness-pedagogy-dissociation-primary-base.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): running its two software tutoring policies as contrasting give-away decisions (ConvTutor's emergent answer-giving vs. PedTutor's answer-deferral gate and hint cascade) against the weak simulated student, and judging them on unaided performance via the no-tutor cold baseline and frozen 19-problem instrument
+
 ## Related Designs
 - 
 

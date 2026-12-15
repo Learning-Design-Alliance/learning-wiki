@@ -42,6 +42,12 @@ The article operates on the rationale, drawn from Dornan et al., that early clin
 - [Ece Phc Improves Confidence Reasoning Communication](../claims/ece-phc-improves-confidence-reasoning-communication.md) [+M]
 - [Manikin Patient Gap Procedural Skills](../claims/manikin-patient-gap-procedural-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clinical immersion** (immerse): no wiki element named. Preclinical students enter PHC centers for real-patient practice, immersed in the reality of the clinical environment under adequate supervision.
+2. **Real-patient application** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Students apply their trained clinical skills to real patients in the authentic PHC context rather than on manikins.
+3. **Motivation for learning** (motivate): no wiki element named. The real-patient experience builds students' motivation for learning and eases the preclinical-to-clerkship transition.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ The module's five activities follow a repeated structure: "Each activity uses a 
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each of the five simulator-based activities as a repeated cycle in which students commit to a written prediction, observe the simulator's measurement output, and write an explanation reconciling prediction with observation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Written prediction** (commit): [Prediction](../elements/prediction.md). Record a written prediction individually before any simulator interaction.
+2. **Simulator observation** (compare): [Simulation](../elements/simulation.md). Compare the recorded prediction with the simulator's measurement output.
+3. **Reconciling explanation** (reconcile): no wiki element named. Write a brief explanation reconciling prediction with observation.
+4. **Explanation artifacts** (assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Submit the written explanation, which is collected as the main assessment artifact.
+5. **Activity progression** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move through five activities from aligned-basis measurement to finite sampling and uncertainty.
+6. **Supplementary extension** (extend): no wiki element named. Attempt the ordered-operations extension as a supplementary challenge after the main sequence.
+
 ## Related Designs
 
 - [Five-activity predict-observe-explain sequence from Hamiltonian structure to finite measurement statistics](hamiltonian-to-sampling-activity-sequence.md)

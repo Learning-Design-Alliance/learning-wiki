@@ -42,6 +42,16 @@ The article's teaching procedure divides each scenario case into three stages: S
 - [Integrative Curriculum Higher Self Rated Core Nursing Competencies](../claims/integrative-curriculum-higher-self-rated-core-nursing-competencies.md) [+M]
 - [Reflection Logs Show Engagement And Collaborative Inquiry](../claims/reflection-logs-show-engagement-and-collaborative-inquiry.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem definition** (define problems): [Problem Scenario](../elements/problem-scenario.md). Teams define healthcare problems and needs, explore prior knowledge, and form assumptions about mechanisms.
+2. **Self-directed inquiry** (self-study): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Teams define learning issues and complete a 45-minute step of self-study and application of nursing skills.
+3. **Scenario simulation** (integrate): [Scenario-Based Learning](../elements/scenario-based-learning.md). Teams integrate new knowledge with prior knowledge in a 50-minute scenario simulation.
+4. **Evaluation and reflection** (reflect): no wiki element named. Teams evaluate the simulation and reflect on their learning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [S-PBL program: three 3-hour simulation with problem-based learning sessions using high-risk obstetrics-gynecology scenarios](spbl-high-risk-obgyn-program.md)

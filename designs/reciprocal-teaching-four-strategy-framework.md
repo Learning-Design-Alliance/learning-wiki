@@ -40,6 +40,19 @@ The article presents reciprocal teaching as an instructional activity grounded i
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sectioned text** (read): no wiki element named. Works through the course text, which is divided into sections for the dialogue.
+2. **Strategy training** (prepare): [Direct instruction](../elements/direct-instruction.md). Receives an initial training session in summarizing conducted by the teacher.
+3. **Summarizing** (summarize): [Reciprocal Teaching](../elements/reciprocal-teaching.md). Summarizes the section as the first strategy stage of the group dialogue.
+4. **Questioning** (question): [Question Formulation](../elements/question-formulation.md). Poses questions about the section for the group to discuss.
+5. **Clarifying** (clarify): [Reciprocal Teaching](../elements/reciprocal-teaching.md). Clarifies difficult points in the section during the dialogue.
+6. **Predicting** (predict): [Prediction](../elements/prediction.md). Predicts what comes next in the text at the final strategy stage.
+7. **Led group dialogue** (discuss): [Reciprocal Teaching](../elements/reciprocal-teaching.md). Carries the strategies out in small cooperative groups, with the teacher intervening only when necessary.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

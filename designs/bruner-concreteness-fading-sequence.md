@@ -39,6 +39,15 @@ Bruner's account holds that mathematical concepts should be presented first in c
 ### Claims
 - [Concreteness Fading Best Transfer Undergraduates](../claims/concreteness-fading-best-transfer-undergraduates.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete encounter** (ground): [Concrete Modeling](../elements/concrete-modeling.md). Meet the new mathematical concept first in a concrete, recognizable form.
+2. **Gradual fading** (refine): [Fading](../elements/fading.md). Varyingly refine the representation to strip away irrelevant details.
+3. **Abstract symbolic form** (symbolize): no wiki element named. Present the concept finally in its most economic, abstract symbolic form.
+
+## Principles Applied
+- [Concreteness Fading](../principles/concreteness-fading.md)
+
 ## Related Designs
 - 
 

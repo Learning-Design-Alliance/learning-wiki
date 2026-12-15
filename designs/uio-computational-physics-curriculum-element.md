@@ -42,6 +42,15 @@ The physics curriculum at the University of Oslo integrates computation througho
 - [Project Based Courses Drive First Pcl Transition](../claims/project-based-courses-drive-first-pcl-transition.md) [+M]
 - [Large Projects Build Problem Solving Abstraction](../claims/large-projects-build-problem-solving-abstraction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First-semester foundations** (baseline): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Teaches the basics of calculus, mechanics, programming, and computational modeling to give a Python baseline before later courses.
+2. **Computational essays** (communicate): no wiki element named. Students write computational essays in later courses.
+3. **Astronomy project** (investigate): no wiki element named. Students take an astronomy course with a large optional project.
+4. **C++ projects** (apply): [Practice](../elements/practice.md). Students complete five large projects in a C++ computational physics course.
+5. **ML models from scratch** (build): [Practice](../elements/practice.md). Students implement models from scratch in a project-based machine learning course.
+6. **Group project work** (collaborate): no wiki element named. Students carry out the projects in groups, adding collaboration challenges.
+
 ## Related Designs
 - 
 

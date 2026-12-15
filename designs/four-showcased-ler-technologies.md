@@ -39,6 +39,12 @@ The study introduced participant-advisors to four LER technologies: "Teacher Wal
 - [Top Perceived Ler Challenges](../claims/retos-percibidos-lers-exactitud-seguridad-acceso.md) [+M]
 - [Top Perceived Ler Opportunities](../claims/top-perceived-ler-opportunities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch onboarding videos** (introduce): [Demonstration](../elements/demonstration.md). Watch five-minute introductory videos walking through four LER technologies they had never encountered.
+2. **React to showcased designs** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). React to the designs and practical functionality of the technologies for people experiencing transitions.
+3. **Feed reflections into findings** (contribute): no wiki element named. Offer reflections that become the perceived challenges, opportunities, and wishlist findings.
+
 ## Related Designs
 - 
 

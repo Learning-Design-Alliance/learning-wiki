@@ -41,6 +41,12 @@ The 2022 PHYS 359 honors laboratory combined structural elements the authors lin
 - [Phys359 2022 Cdpa Jump Design Factors](../claims/phys359-2022-cdpa-jump-design-factors.md) [+M]
 - [Students perceived a jump in accountable disciplinary knowledge in the advanced laboratory, describing more authentic, less prescribed work than in previous labs](../claims/adlab-students-perceived-adk-jump-and-authentic-practice.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Precision lab experiments** (practice): [Experimentation](../elements/experimentation.md). Carry out experiments demanding high precision and close attention to uncertainties, with one-on-one instructor help in extended weekly lab time.
+2. **Self-paced curve-fitting module** (skill-building): no wiki element named. Progress through a self-paced Python tutorial on curve fitting with advanced graph-interpretation exercises, an interactive simulation, and personalized feedback.
+3. **Uncertainty-weighted lab reports** (assessment): [Summative Assessment](../elements/summative-assessment.md). Write lab reports graded with 20 percent weight on justified statistical uncertainties, χ2, and residuals discussed quantitatively.
+
 ## Related Designs
 
 - [Gradual-difficulty Jupyter Notebook curriculum combining in-person introductory sessions with asynchronous application notebooks](gradual-difficulty-jn-lab-curriculum.md)

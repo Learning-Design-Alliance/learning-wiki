@@ -44,6 +44,16 @@ The Phy Ex course, created by Yves Couder at Université Paris VII, has students
 ### Claims
 - 
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): running the semester as stable pairs carrying out open experimental projects under staff mentorship, culminating in a written report and oral disputatio
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical analysis** (theorize): [Assigned Readings](../elements/assigned-readings.md). Students spend the first 20 hours of the semester on theoretical analysis and reading primary sources.
+2. **Experimental periods** (experiment): [Experimentation](../elements/experimentation.md). Pairs run about 18 four-hour experimental periods on their open project, measuring quantities against control parameters.
+3. **Written report** (report): [Submission](../elements/submission.md). Each pair writes up its project in a written report after the experimental periods.
+4. **Disputatio** (defend): [Peer Review](../elements/peer-review.md). Each pair gives an oral presentation and practises peer review through disputatio.
+
 ## Related Designs
 
 - [NMP-HEP curriculum: 120 ECTS over four semesters combining theory, experimental methods, computing and research training](nmp-hep-curriculum-120-ects.md)

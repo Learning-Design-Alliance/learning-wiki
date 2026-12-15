@@ -39,6 +39,17 @@ The article frames PBL as an adult-learning-principles-based educational model f
 ### Claims
 - [Tingstrom Pbl Improved Hope Knowledge](../claims/tingstrom-pbl-improved-hope-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Elicit beliefs** (diagnose): no wiki element named. Identifies patients' beliefs about self-care as the starting point for education.
+2. **Investigate** (inquire): [Problem-Based Learning](../elements/problem-based-learning.md). Learners take an investigative approach to learning through real-life situations.
+3. **Take responsibility** (self-direct): no wiki element named. Learners take responsibility for their own learning.
+4. **Reflect** (reflect): no wiki element named. Learners reflect on their own learning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

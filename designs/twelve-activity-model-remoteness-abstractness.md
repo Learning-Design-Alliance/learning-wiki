@@ -39,6 +39,12 @@ The article presents a matrix of twelve divergent thinking activities organised 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the model** (build knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Students build up knowledge of the twelve generation activities and the two dimensions.
+2. **Generate with the activities** (generate ideas): [Generative Processing](../elements/generative-processing.md). Learners use the twelve activities as strategies for generating original ideas for visual art products.
+3. **Move along the dimensions** (raise originality): no wiki element named. Learners deliberately move along remoteness and abstractness to make their ideas more original.
+
 ## Related Designs
 - 
 

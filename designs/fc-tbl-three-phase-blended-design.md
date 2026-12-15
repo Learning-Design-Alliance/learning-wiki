@@ -47,6 +47,13 @@ The article's blended learning design organizes an 8-week public healthcare cour
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the 8-week healthcare course so pre-class self-directed study and post-class online team review happen online while in-person sessions are reserved for readiness assurance tests and group application work
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-directed study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Study readings, lecture videos, and slides for at least 30 minutes before each class.
+2. **In-class readiness assurance** (assess readiness): [Assess performance](../elements/assess-performance.md). Complete the IRAT and GRAT readiness assurance tests at the start of the in-class session.
+3. **Group application exercise** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Complete a group application exercise with the team during the in-class TBL session.
+4. **Post-class online team review** (consolidate): [Review](../elements/review.md). Participate in an online team review for at least 30 minutes after class.
+
 ## Related Designs
 
 - [Four-phase flipped classroom cycle for a nursing course: online self-directed pre-class learning, face-to-face team-based learning, simulation, and post-class assignments](four-phase-flipped-classroom-nursing-course-pattern.md)

@@ -47,6 +47,17 @@ The article synthesizes an eight-step learning process from imagineering and con
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the innovation work as an iterative design cycle: learners generate an idea from imagination, research/learn what they need, design and script it, build the innovation, then present it, evaluate feedback, and improve
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient and pre-test** (Prepare): no wiki element named. Orients learners, introduces the metaverse system, groups them, and administers a pre-test before the innovation work begins.
+2. **Imagine and start with an idea** (Generate): no wiki element named. Generates an innovation idea from imagination in metaverse brainstorming spaces.
+3. **Research, explore, learn** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Researches and explores to learn what is needed for the chosen idea.
+4. **Design and write the script** (Plan): no wiki element named. Designs the innovation and writes its script in conference rooms.
+5. **Create innovation** (Build): [Act](../elements/act.md). Builds the innovation as a 3D design in Tinkercad.
+6. **Summarise the knowledge** (Consolidate): [Generative Processing](../elements/generative-processing.md). Summarises the knowledge gained through the imagineering process.
+7. **Present and evaluate feedback** (Share): [Peer Review](../elements/peer-review.md). Presents the innovation in stage rooms and receives sticky-note evaluation feedback.
+8. **Improve and post-test** (Revise): [Model Revision](../elements/model-revision.md). Improves the innovation from the feedback and re-presents it in the auditorium before the post-test.
+
 ## Examples
 -
 

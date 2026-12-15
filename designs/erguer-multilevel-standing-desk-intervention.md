@@ -41,6 +41,16 @@ A 16-week school-based intervention combining physical and social environmental 
 ### Claims
 - [Standing Desk 16Wk No Cognitive Academic Advantage](../claims/standing-desk-16wk-no-cognitive-academic-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enrollment and consent** (Recruit): no wiki element named. Secures parental written informed consent so 6th-grade students can participate in the intervention.
+2. **Teacher training** (Prepare teachers): no wiki element named. Has teachers complete six training sessions to adapt to the new standing-desk classroom reality.
+3. **Desk replacement** (Rearrange space): no wiki element named. Replaces all traditional seated desks with portable LearnFit Adjustable Standing Desks.
+4. **Standing during class** (Reduce sitting): no wiki element named. Has students continuously stand and change posture during class as the least physiologically demanding break from sitting.
+5. **Parent meetings** (Engage families): no wiki element named. Convenes three parent/guardian meetings as the social component supporting the intervention.
+6. **Feedback-driven adjustment** (Adapt): [Formative Assessment](../elements/formative-assessment.md). Uses teacher and parent feedback to continually modify the intervention as it runs.
+7. **Peer-to-peer best practices** (Share): no wiki element named. Spreads recommendations between peers, such as promoting a U-shaped desk arrangement as best practice.
+
 ## Related Designs
 - 
 

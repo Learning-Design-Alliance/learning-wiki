@@ -46,6 +46,17 @@ The ISIA is an inquiry-based instructional sequence that uses interactive simula
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): running its core steps 2–4 as a repeated cycle in which grade-10 physics students commit to predictions, test them against interactive simulations, and reconcile outcomes with their existing conceptions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Elicitation and clarification** (elicit conceptions): no wiki element named. Elicits and clarifies students' existing conceptions about forces and motion.
+2. **Prediction and implications** (commit predictions): [Prediction](../elements/prediction.md). Students commit to predictions and work out their implications.
+3. **Testing predictions** (test predictions): [Simulation](../elements/simulation.md). Students test their predictions against interactive simulations.
+4. **Elucidation and linking** (reconcile conceptions): no wiki element named. Students reconcile simulation outcomes with their existing conceptions and link ideas.
+5. **Metacognitive evaluation and further testing** (metacognitive evaluation): no wiki element named. Students evaluate their own understanding metacognitively and run further tests.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

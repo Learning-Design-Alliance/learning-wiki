@@ -44,6 +44,11 @@ A social-marketing-designed SEL program of "eight training sessions for students
 - [Sel Intervention No Positive Identity Gain](../claims/sel-intervention-no-positive-identity-gain.md) [~M]
 - [Qualitative Evaluation Sel Positive Effects](../claims/qualitative-evaluation-sel-positive-effects.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Student training sessions** (Build competencies): [Role-Playing](../elements/role-playing.md). Run eight 35-50 minute classroom sessions building social competencies and positive identity through group discussion, role play, lectures, Q&A, exercise booklets and pamphlets.
+2. **Parent booklet** (Educate parents): no wiki element named. Educate parents of the adolescent girls through an educational booklet supporting the program's social competencies and positive identity goals.
+
 ## Related Designs
 - 
 

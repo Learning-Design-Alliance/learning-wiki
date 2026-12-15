@@ -40,6 +40,13 @@ Disassemble/Analyze/Assemble (DAA) activities are described as an inherently dis
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expert artefact** (anchor): no wiki element named. Learners begin from a complete, well-engineered solution instead of unconstrained exploration.
+2. **Disassemble** (deconstruct): no wiki element named. Learners systematically take the expert artefact apart into its components.
+3. **Analyze** (probe): [Guided Discovery](../elements/guided-discovery.md). Learners observe components and follow up with probing to work out part functions and interconnections.
+4. **Assemble** (rebuild): no wiki element named. Learners put the artefact back together, completing the Disassemble/Analyze/Assemble cycle.
+
 ## Related Designs
 - 
 

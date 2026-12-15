@@ -40,6 +40,13 @@ The article recommends keeping translations synchronized by assigning a dedicate
 ### Claims
 - [Hybrid Llm Human Translation Strategy](../strategies/hybrid-llm-human-translation-strategy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Merge-request notification** (trigger): [Submission](../elements/submission.md). Reviewers notify the dedicated liaison promptly at merge-request submission.
+2. **AI-drafted translation** (draft): no wiki element named. A fine-tuned LLM generates the initial translation of the upstream revisions.
+3. **Human verification** (verify): [Review](../elements/review.md). The liaison's human verification refines the machine-drafted output before pages are finalized.
+4. **Pre-merge application** (apply): no wiki element named. Validated translations are applied before the code or content is merged so checked pages go live.
+
 ## Related Designs
 - 
 

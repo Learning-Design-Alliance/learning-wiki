@@ -42,6 +42,12 @@ The ABCS3 is a two-day simulation-based learning seminar for undergraduate medic
 - [Abcs3 Full Participants Higher Dreem Than Observers](../claims/abcs3-full-participants-higher-dreem-than-observers.md) [+M]
 - [Abcs3 Posttest Higher Than Pretest](../claims/abcs3-posttest-higher-than-pretest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case-based lectures** (teach): [Case-Based Learning](../elements/case-based-learning.md). Deliver emergency medicine content through lectures built around clinical cases.
+2. **ABCDE hands-on station** (practice): no wiki element named. Let participants practice the ABCDE approach hands-on at a dedicated station.
+3. **Rotating simulation scenarios** (apply): [Simulation](../elements/simulation.md). Rotate groups of six through ten 30-minute clinical scenarios with mannequins, partial task simulators, and standardized patients.
+
 ## Related Designs
 - 
 

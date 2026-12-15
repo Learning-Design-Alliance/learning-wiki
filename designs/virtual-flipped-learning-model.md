@@ -43,6 +43,14 @@ The article describes VFL as a virtual adaptation of the flipped classroom in wh
 - [Vfl Vtl No Learning Performance Difference Dental Pilot](../claims/vfl-vtl-no-learning-performance-difference-dental-pilot.md) [~M]
 - [Students Prefer Vfl Over Vtl Perception](../claims/students-prefer-vfl-over-vtl-perception.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-recorded lecture** (First exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the teacher's prerecorded video lecture at any time before the virtual learning session.
+2. **Virtual session** (Application and clarification): no wiki element named. Join a virtual learning session devoted to synthesis, application, and clarification of difficult concepts rather than first exposure.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

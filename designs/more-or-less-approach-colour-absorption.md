@@ -44,6 +44,13 @@ This account holds that interpreting everyday colour phenomena requires consider
 - [After testing predictions, all interviewed students distinguished two pigment groups by the brightness of the laser impact, evidencing 'more or less' absorption](../claims/brightness-two-pigment-groups-more-or-less-absorption.md) [+W]
 - [Students more readily envisage 'more or less' diffused light when the common rules predict no absorption (red laser on red paper)](../claims/intensity-allusion-red-on-red-case.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classical rules where they work** (establish baseline): no wiki element named. First use the classical rules table successfully in a context where it works, before any partial absorption is required.
+2. **Presence/absence phase** (apply rules): no wiki element named. Reason about coloured shadows within the presence/absence logic of the classical mixing rules.
+3. **Critical more-or-less phase** (predict and test): [Experimentation](../elements/experimentation.md). Make all-or-nothing predictions for laser-on-pigment cases, then test them and distinguish two pigment groups by the brightness of the laser impact.
+4. **Shift to more-or-less reasoning** (revise model): no wiki element named. Move from all-or-nothing reasoning to reasoning in more-or-less terms about intensity and partial absorption.
+
 ## Related Designs
 - 
 

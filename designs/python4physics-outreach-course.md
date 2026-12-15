@@ -41,6 +41,11 @@ Python4Physics is a free course created to teach students the minimal scientific
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intro slides** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Present short introductory slides for each Python lesson.
+2. **Group problem work** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Work in groups on open-ended problems such as projectile motion with graphing and animation.
+
 ## Related Designs
 - 
 

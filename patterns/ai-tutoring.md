@@ -455,6 +455,22 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [Interactive LLM tutoring prototype with scratch-off scaffolding reveal](../designs/scratch-off-llm-tutoring-prototype.md)
 - [Prompt-based teachable ChatGPT agent structured by a five-stage help-seeking model](../designs/teachable-chatgpt-agent-prompt-design.md)
 - [Teachy Mini: a knowledge-based generative social robot tutoring prototype on the Reachy Mini platform](../designs/teachy-mini-gsr-tutoring-prototype.md)
+- [Ten-module AI-guided asynchronous PD program on proportional reasoning with eight designed AI-mediated mechanisms](../designs/ai-guided-pd-proportional-reasoning-modules.md)
+- [AIfred: desk-based robotic arm with end-effector projector delivering spatially co-located generative AI assistance](../designs/aifred-robotic-projection-system.md)
+- [Intelligent cognitive tutor for planning in partially observable environments](../designs/cognitive-tutor-partially-observable-planning.md)
+- [Controlled tutor-audit testbed: ConvTutor, PedTutor, and cold baseline over identical frozen weights with a weak simulated student](../designs/conv-ped-tutor-audit-testbed.md)
+- [Custom-configured pedagogical AI chatbot for physics problem solving (OpenAI o3-mini via Fobizz)](../designs/custom-configured-physics-chatbot-o3-mini-fobizz.md)
+- [Dialogic teaching theory as scaffolding framework for AI tutors](../designs/dialogic-teaching-theory-scaffolding-framework.md)
+- [A co-orchestration technology ecosystem combining intelligent tutoring systems, peer tutoring, and a teacher-facing orchestration tool.](../designs/element-dynamic-pairing-co-orchestration-ecosystem.md)
+- [ExperiMentor: a custom GPT-based chatbot that generates and executes Python code for guided physics data analysis](../designs/experimentor-custom-gpt-physics-chatbot.md)
+- [GPT-3-based chatbot tutor with instructor-designed pedagogical pre-prompt](../designs/gpt3-chatbot-tutor-pedagogical-preprompt.md)
+- [Jordan Chatbot: a unit-specific GPT-4o pedagogical support agent grounded in constructivist and socio-cultural learning theory](../designs/jordan-chatbot-unit-specific-gpt4o-agent.md)
+- [Custom LLM practice platform with validated offloading classifier for extent-of-support labeling](../designs/llm-practice-platform-offloading-classifier.md)
+- [Mathbot's design framework: Constructionism combined with Reinforcement Learning Theory for adaptive AI-driven learning](../designs/mathbot-constructionism-reinforcement-framework.md)
+- [NuPaD framework: three coupled components transforming GenAI into an inquiry-driven tutor](../designs/nupad-framework.md)
+- [PUMP Algebra Cognitive Tutor curriculum with embedded intelligent tutoring system](../designs/pump-algebra-cognitive-tutor-curriculum.md)
+- [RL-based adaptive pedagogical policy optimization framework for narrative tutoring](../designs/rl-pedagogical-policy-optimization-framework.md)
+- [Teachable agent game environment combining learning-by-doing and learning-by-teaching for arithmetic](../designs/teachable-agent-arithmetic-game-environment.md)
 
 ## Related Patterns
 

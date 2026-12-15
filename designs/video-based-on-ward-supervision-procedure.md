@@ -42,6 +42,14 @@ A session model in which a final-year student performs a self-chosen routine cli
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supervised bedside procedure** (perform): [Guided Practice](../elements/guided-practice.md). The student performs a self-chosen routine clinical procedure at a real patient's bedside under supervision while being filmed.
+2. **Self-reflective feedback** (self-assess): [Self-Assessment](../elements/self-assessment.md). The student opens the standardised feedback loop with self-reflective feedback on the procedure just performed.
+3. **Patient oral feedback** (feedback): [Feedback](../elements/feedback.md). The patient gives oral feedback to the student as the next turn in the loop.
+4. **Supervisor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The supervisor gives feedback and identifies specific issues for the student to focus on before viewing the recording.
+5. **Video review** (reflect): [Video-Based Reflection](../elements/video-based-reflection.md). The student watches the video of the procedure in a quiet room, mostly with the supervisor present but not commenting.
+
 ## Related Designs
 - 
 

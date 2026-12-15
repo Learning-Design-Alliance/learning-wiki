@@ -40,6 +40,14 @@ The intervention's core artifact is a set of 1:1 scale thoracolumbar fracture mo
 - [3Dp Pbl Higher Immediate Post Course Scores](../claims/3dp-pbl-higher-immediate-post-course-scores.md) [+M]
 - [3Dp Pbl Higher Delayed 4 Week Test Scores](../claims/3dp-pbl-higher-delayed-4-week-test-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification** (trigger): [Problem Presentation](../elements/problem-presentation.md). 1:1 3D-printed fracture models built from patient CT data serve as the key trigger material that stimulates learners' problem identification.
+2. **Inquiry** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). The problems identified from the models initiate the inquiry process during PBL sessions, alongside imaging data, videos, and guidelines.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

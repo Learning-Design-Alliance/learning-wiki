@@ -40,6 +40,12 @@ The teacher's computational activities use a "minimally working program," define
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Minimally working program** (scaffold): [Provide guidance](../elements/provide-guidance.md). Begin with starter code that already compiles and creates a visual.
+2. **Build the model** (practice): [Practice](../elements/practice.md). Edit or add the flagged lines to turn the starter into a realistic physical model.
+3. **Reach checkpoints** (assess): no wiki element named. Hit built-in checkpoints that mark progress even when solutions depart from the intended one.
+
 ## Related Designs
 - 
 

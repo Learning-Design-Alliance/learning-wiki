@@ -40,6 +40,19 @@ A lesson-level design combining face-to-face lectures on psychiatric symptomatol
 ### Claims
 - [Roleplay Blended Flipped Lowest Perceived Workload](../claims/roleplay-blended-flipped-lowest-perceived-workload.md) [+M]
 
+## Patterns Used
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): students rehearse psychotherapeutic communication in small-group roleplays where peers simulate patients, nurses, therapists and family members across six mental-health cases, with preclass roleplay preparation, teacher supervision and reflection as debrief
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass self-directed learning** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Study the psychiatric nursing content online before class and prepare their roleplay roles.
+2. **Readiness tests** (check readiness): [Practice Testing](../elements/practice-testing.md). Take in-class tests on the preclass material before the roleplay.
+3. **Roleplay and reflection** (practise communication): [Role-Playing](../elements/role-playing.md). In groups of about five, roleplay patients, therapists, nurses and social network members to practise psychotherapeutic communication, then reflect.
+4. **Team-based case study** (apply concepts): [Case Study](../elements/case-study.md). Work as a team on a mental health disorder case.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

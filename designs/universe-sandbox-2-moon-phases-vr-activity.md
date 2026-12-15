@@ -42,6 +42,12 @@ A self-developed interactive VR activity built in the Universe Sandbox 2 softwar
 ### Claims
 - [Vr Moon Phases At Least As Effective Pilot](../claims/vr-moon-phases-at-least-as-effective-pilot.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standard lecture** (instruct): no wiki element named. Receive an initial standard lecture on the content before the VR activity.
+2. **Precursor tasks** (acclimate): no wiki element named. Complete precursor tasks to get used to the VR goggles and controllers.
+3. **Interactive Sun-Earth-Moon scenario** (explore): [Simulation](../elements/simulation.md). Interact with the modeled Sun, Earth and Moon to perform tasks and answer a series of questions.
+
 ## Related Designs
 - 
 

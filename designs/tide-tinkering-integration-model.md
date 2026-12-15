@@ -47,6 +47,13 @@ TIDE is a preliminary model combining open tinkering workshops with disciplinary
 ## Patterns Used
 - [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): running the sequence from open tinkering that elicits a cloud of learner questions, through teacher curation of significant questions aligned with development and goals, into disciplinary investigations that resolve those questions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tinkering** (Open exploration): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners take part in an open-ended tinkering workshop centred on a specific material or physical phenomenon.
+2. **Ideas generation** (Question surfacing): [Question Formulation](../elements/question-formulation.md). The tinkering experience triggers learners' own questions, producing a cloud of possible explorations.
+3. **Disciplinary connection** (Question curation): no wiki element named. The teacher selects significant questions that align with children's development and the learning goals.
+4. **Exploration** (Disciplinary investigation): [Investigate](../elements/investigate.md). Teacher and learners work with disciplinary tools, books and experiments so the learning objective becomes evident.
+
 ## Related Designs
 - 
 

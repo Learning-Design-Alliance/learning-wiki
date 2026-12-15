@@ -43,6 +43,13 @@ The evaluated intervention: classroom-based group sessions '4 days per week for 
 - Invented Writing Posttest Effect Sizes [+M]
 - [Invented Writing Grade1 Indirect Effects](../claims/invented-writing-grade1-indirect-effects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word generation** (generate): [Retrieval](../elements/retrieval.md). Children generate words from two-letter prompts.
+2. **Word of the day** (invent spelling): [Invention](../elements/invention.md). Children write the word of the day in their own invented spelling.
+3. **Picture-based writing** (apply): [Practice](../elements/practice.md). Children write individually from picture prompts.
+4. **Explorative writing** (extend): [Practice](../elements/practice.md). Children write functional texts such as shopping lists, notes and cards.
+
 ## Related Designs
 - 
 

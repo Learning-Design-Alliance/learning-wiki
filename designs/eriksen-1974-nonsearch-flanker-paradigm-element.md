@@ -44,6 +44,12 @@ A tachistoscopic task in which the subject responds with a right or left leverpr
 - [Heterogeneous noise letters with set-related features produce intermediate RT impairment, consistent with stimulus generalization at wider spacings](../claims/eriksen-1974-similar-dissimilar-noise-intermediate.md) [+W]
 - [Error data mirror the RT findings: opposite-response-set noise caused far more errors at the two closest spacings](../claims/eriksen-1974-errors-mirror-rt-pattern.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instruct** (orient): [Attention](../elements/attention.md). Thoroughly instructs subjects to respond only to the letter in the target location and ignore all other letters.
+2. **Flanked exposure** (present): no wiki element named. Flashes a single target letter at a fixed location above fixation for a 1-sec exposure, flanked by noise letters under five conditions and three spacings.
+3. **Leverpress** (respond): no wiki element named. Has the subject answer with a right or left leverpress to the target letter.
+
 ## Related Designs
 - 
 

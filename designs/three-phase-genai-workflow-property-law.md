@@ -44,6 +44,12 @@ Each class session during the 16-week intervention followed a three-phase workfl
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): structuring each property-law session so students commit to an independent case analysis, compare it side-by-side with iFlytek Spark's output, adjudicate AI vs. student analysis in whole-class discussion, and revise their reasoning through AI feedback and a reflection journal
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-AI preparation** (prepare): [Case Study](../elements/case-study.md). The instructor presents a case scenario and students draft an initial analysis independently.
+2. **AI interaction** (refine): [Provide Feedback](../elements/provide-feedback.md). Students submit their draft to iFlytek Spark, compare outputs, probe through iterative dialogue, and integrate AI feedback.
+3. **Post-AI reflection** (reflect): [Class Discussion](../elements/class-discussion.md). The whole class discusses and evaluates AI versus student analysis, then students journal their reasoning process.
+
 ## Related Designs
 - 
 

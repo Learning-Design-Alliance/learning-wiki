@@ -42,6 +42,14 @@ An OSCE structure embedding the AI-simulated patient across stations: a live voi
 ### Claims
 - [Ai Osce Standardization Assertion](../claims/ai-osce-standardization-assertion.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case preparation** (prepare): [Problem Scenario](../elements/problem-scenario.md). Receives a randomly assigned case from the prepared scenario pool and prepares for five minutes before the stations.
+2. **Therapeutic communication station** (interact): [Role-Playing](../elements/role-playing.md). Holds a live voice interaction with the AI-simulated patient, assessed on therapeutic communication against a structured rubric.
+3. **Viva voce station** (assess): [Assess performance](../elements/assess-performance.md). Answers an oral viva voce on clinical presentation and management.
+4. **Mental status examination station** (examine): [Simulation](../elements/simulation.md). Conducts a voice-only guided full mental status examination, reading behavioral cues from the AI-simulated patient.
+5. **Care plan writing** (document): [Application of Knowledge](../elements/application-of-knowledge.md). Records findings and formulates a nursing care plan for the assigned case within thirty minutes.
+
 ## Related Designs
 - 
 

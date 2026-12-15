@@ -42,6 +42,17 @@ This pattern organises a lesson around investigating a real, easily available in
 - Ohmmeter Method Input Impedance Error Bounds [+M]
 - Series Resistor Single Instrument Method Advantages [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Investigate the instrument** (open inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate a real, easily available multimeter's non-ideal behaviour as the lesson's organising problem.
+2. **Measure input impedance** (hands-on testing): [Experimentation](../elements/experimentation.md). Measure the voltmeter's input impedance using one or more of the three methods.
+3. **Compare results** (side-by-side comparison): [Comparing Cases](../elements/comparing-cases.md). Compare the results obtained from the different measurement methods.
+4. **Confront hidden inaccuracy** (surfacing surprise): no wiki element named. Confront why apparently consistent readings can hide very different accuracies.
+5. **Reflect on measurement quality** (consolidating insight): no wiki element named. Develop creative thinking about measurement quality.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

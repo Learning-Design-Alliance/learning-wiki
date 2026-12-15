@@ -40,6 +40,12 @@ The article proposes a three-dimension practice teaching model organized around 
 ### Claims
 - [Sus 80 77 Interdisciplinary Simulation System](../claims/sus-80-77-interdisciplinary-simulation-system.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Data** (analyze): [Data Analysis](../elements/data-analysis.md). Work with open-source public datasets such as TCGA, GEO, and UK Biobank.
+2. **Case** (apply): [Case-Based Learning](../elements/case-based-learning.md). Conduct case analysis using clinical index modeling and statistical thinking.
+3. **Simulation** (practice): [Simulation](../elements/simulation.md). Train in virtual simulation as the advanced stage complementing other methods.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,12 @@ The proposed course is delivered in three modes. Interactive lectures with a con
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from taught conceptual foundations (interactive lectures) through guided hands-on practice with techniques and data analysis (labs) to students independently producing research plans for their individual projects
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive lectures** (conceptual grounding): no wiki element named. Interactive lectures with a conceptual focus build understanding of the basic science underlying each technique.
+2. **Hands-on laboratories** (hands-on practice): no wiki element named. Accompanying laboratory sessions provide hands-on technical training and data-analysis skills on real-world problems.
+3. **Proposal sessions** (independent production): [Peer Instruction](../elements/peer-instruction.md). Peer-instruction proposal preparation sessions have students draft research plans for their individual projects.
+
 ## Related Designs
 - [Integrated Techniques Multidisciplinary Science Course](integrated-techniques-multidisciplinary-science-course.md)
 

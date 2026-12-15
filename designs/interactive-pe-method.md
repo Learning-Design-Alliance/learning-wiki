@@ -43,6 +43,14 @@ The interactive P&E method is the authors' own teaching approach whose "main ide
 - [Pe Outperformed Ild And Pi](../claims/pe-outperformed-ild-and-pi.md) [+M]
 - [Worksheets Drove Largest Improvement](../claims/worksheets-drove-largest-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept block preparation** (prepare): no wiki element named. The lecturer prepares short 5–10 minute concept blocks for the lesson.
+2. **Concept block teaching** (instruct): [Direct instruction](../elements/direct-instruction.md). The lecturer interactively teaches the prepared concept block to the students.
+3. **Problem task** (solve): [Problem Presentation](../elements/problem-presentation.md). Students are assigned a problem task to solve theoretically, via real or computer-aided experiment, or by video-analysis.
+4. **Class discussion** (discuss): [Peer Interaction](../elements/peer-interaction.md). The class brainstorms and discusses solutions, eliminating the incorrect ones.
+5. **Multi-level feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Students receive multi-level feedback, with exam problem tasks part of the feedback loop.
+
 ## Related Designs
 - 
 

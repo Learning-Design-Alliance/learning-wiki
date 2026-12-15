@@ -42,6 +42,16 @@ The article proposes a framework for developing student-focused GenAI educationa
 - [Chattutor Delayed Conceptual Knowledge Study1](../claims/chattutor-delayed-conceptual-knowledge-study1.md) [+M]
 - [Chattutor Trust Enjoyment Intentions Study1](../claims/chattutor-trust-enjoyment-intentions-study1.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompted GLA** (prompt): [Generative Processing](../elements/generative-processing.md). The system systematically prompts learners who do not spontaneously engage in sense-making to carry out a generative learning activity.
+2. **Formative assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). The system assesses the quality of the learner's GLA product and uses it as formative assessment.
+3. **Adjusted support** (adapt): no wiki element named. Assessment results inform further adjustments of learning materials and GLA support.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,15 @@ Each oral exam question category is built from three question types: "an 'explan
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explanation question** (assess components): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Asks the student to explain the component skills of a question category aloud.
+2. **Application question** (integrate skills): [Application of Knowledge](../elements/application-of-knowledge.md). Has the student integrate those skills into a broader problem.
+3. **Extension question** (transfer): [Transfer Tasks](../elements/transfer-tasks.md). Asks the student to transfer those skills to a new context.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - 
 

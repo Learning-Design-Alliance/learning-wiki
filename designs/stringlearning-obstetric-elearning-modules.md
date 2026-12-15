@@ -41,6 +41,12 @@ The authors created two e-learning modules covering all learning objectives of t
 - [Elearning Precourse Knowledge Superiority](../claims/elearning-precourse-knowledge-superiority.md) [+M]
 - [Pph Elearning Outperformed Pe Explorative](../claims/pph-elearning-outperformed-pe-explorative.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through obstetric cases** (Engage): [Case-Based Learning](../elements/case-based-learning.md). Learners work through obstetric cases as the core content of the module.
+2. **Study multimedia explanations** (Explain): no wiki element named. Learners view conference video segments, online lectures, pictures, and summary tables with voice-over explanation.
+3. **Answer MCQs during learning** (Reflect): [Formative Assessment](../elements/formative-assessment.md). Learners answer multiple-choice questions presented during learning to stimulate reflective thinking.
+
 ## Related Designs
 - 
 

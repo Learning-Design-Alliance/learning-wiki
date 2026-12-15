@@ -47,6 +47,13 @@ This course-level pattern restructures a traditional lecture by replacing three 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from lecture foundations through guided research-shaped group work on worksheets and computer exercises to a voluntary research-proposal sketch presented for bonus points
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture foundations** (grounding): [Lectures](../elements/lectures.md). Start from the lecture units that supply the method background.
+2. **Interactive group units** (deepen & apply): [In-Class Activities](../elements/in-class-activities.md). Work through worksheets and computer exercises in small groups to deepen and apply the method backgrounds, with lecturers as learning companions.
+3. **Research-proposal sketch** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Sketch a research proposal voluntarily in self-study.
+4. **Bonus-point presentation** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present the proposal sketch to earn bonus points.
+
 ## Related Designs
 - [Element Interactive Research Oriented Package Atomistic Modeling](element-interactive-research-oriented-package-atomistic-modeling.md)
 

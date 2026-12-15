@@ -45,6 +45,13 @@ AIMAS-8 (AI-Based Adaptive Mathematical Assessment System for Grade 8) is a desi
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): The design's feedback and adaptation engines implement a software tutoring policy: a three-level hint ladder controls how much the tutor gives away, misconception-tagged feedback keeps the learner doing the reasoning, mastery is judged on an independent unaided outcome assessment rather than assisted practice, and teacher dashboard overrides decide when a human takes over
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adaptive item selection** (tailor practice): [Adaptive Learning](../elements/adaptive-learning.md). The learner works through items the adaptation engine picks from the fixed bank using the dynamic 2PL learner model.
+2. **Hinted, misconception-tagged feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The feedback engine returns expert-authored, misconception-tagged feedback while the three-level hint ladder keeps the learner doing the reasoning.
+3. **Independent outcome assessment** (assess mastery): [Assess performance](../elements/assess-performance.md). Mastery of the linear-relationships unit is judged on an unaided outcome assessment rather than on assisted practice.
+4. **Teacher takeover** (escalate): no wiki element named. The teacher dashboard logs overrides and decides when a human takes over from the system.
+
 ## Related Designs
 - 
 

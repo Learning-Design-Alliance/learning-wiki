@@ -43,6 +43,14 @@ CoLearn operationalises the ideal tutor as a loop in which the learner practises
 - [Collearn Ab Personalised Question Preference](../claims/collearn-ab-personalised-question-preference.md) [+M]
 - [Collearn Adaptive Mastery Mae Convergence](../claims/collearn-adaptive-mastery-mae-convergence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practise** (Answer questions): [Practice Testing](../elements/practice-testing.md). The learner actively practises answering questions while the agent observes their mastery and misconceptions.
+2. **Grade responses** (Emit evidence): [Assess performance](../elements/assess-performance.md). An LLM grader scores each response as continuous mastery evidence with a strength value.
+3. **Update learner memory** (Refine state): [LLMKT: LLM-Based Knowledge Tracing for Dialogues](../elements/llmkt-llm-based-knowledge-tracing.md). The agent updates per-topic mastery in a persistent learner-state record that accumulates across sessions.
+4. **Generate next questions** (Target weaknesses): [Adaptive Learning](../elements/adaptive-learning.md). The system generates questions aimed at the learner's weakest topic and recurring misconceptions.
+5. **View evidence** (Show personalisation): no wiki element named. The learner sees an evidence view that makes the personalisation visible and testable.
+
 ## Related Designs
 - 
 

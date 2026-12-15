@@ -38,6 +38,13 @@ The researcher developed an instructional program in MacroMedia Flash Profession
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explanation and Examples** (instruct): [Direct instruction](../elements/direct-instruction.md). Presents each passive-voice topic (construction, use, agent, tenses, problematic issues) through audio-visual explanation and examples.
+2. **Exercises and drills** (practice): [Drill & Practice](../elements/drill-practice.md). Has learners work through exercises and drills on the section's passive forms.
+3. **Test Yourself** (assess): [Quizzes](../elements/quizzes.md). Lets learners check their command of the passive in the Test Yourself section against model answers.
+4. **Immediate feedback and scores** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Runs the program's correction system so learners receive immediate feedback and scores on their answers.
+
 ## Related Designs
 
 - [Flash-based instructional software program for teaching English grammar items](flash-instructional-software-english-grammar.md)

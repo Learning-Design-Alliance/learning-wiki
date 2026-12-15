@@ -43,6 +43,16 @@ The article describes a researcher-developed system integrating error reporting,
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing re-practice of each student's previously incorrect homework problems on a spaced schedule (re-recommendation on days 2 and 7 after submission) rather than massed review
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Submit daily errors** (capture errors): [Submission](../elements/submission.md). Learners submit their errors in daily homework as scanned answer sheets for the system.
+2. **Spaced re-recommendation** (recommend): [Spaced Repetition](../elements/spaced-repetition.md). The system re-recommends each learner's previously incorrectly answered problems on days 2 and 7 after submission.
+3. **GAI hint feedback** (guide): [Provide Feedback](../elements/provide-feedback.md). Learners receive paper-delivered GAI hints offering personalized diagnosis and emotional support without giving direct answers.
+4. **Re-practice problems** (re-practice): [Retrieval Practice](../elements/retrieval-practice.md). Learners re-practice their previously incorrect homework problems on the spaced schedule rather than in massed review.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ Kibana serves as the traditional 2D comparison condition: "a computer with a web
 
 - [Prior study: VR metric visualization yielded accuracy comparable to 2D dashboards with an edge on intricate tasks (as reported by the article, citing Moreno-Lumbreras et al.)](../claims/prior-vr-comparable-accuracy-intricate-task-advantage.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dashboard orientation** (present metrics): no wiki element named. View panels visualizing CHAOSS and OpenShift repository metrics on a standard computer with a web browser.
+2. **Metric analysis** (practice analysis): [Data Analysis](../elements/data-analysis.md). Carry out software process comprehension and repository-metric analysis across the same five aggregation levels as the VR condition.
+3. **Performance measurement** (assess outcomes): [Assess performance](../elements/assess-performance.md). Complete tasks so accuracy, efficiency, learning outcome, and experience can be measured against the VR condition.
+
 ## Related Designs
 - 
 

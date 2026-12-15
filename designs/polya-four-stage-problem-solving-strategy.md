@@ -48,6 +48,13 @@ The article operationalizes problem solving strategy as Polya's (1973) four stag
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): the design's instructional sequence runs Polya's named four-stage heuristic (understand the problem, devise a plan, carry out the plan, look back) with NCTM indicators, taught to 10th-grade students on linear equations to build HOTS outcomes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the problem** (orient): [Problem Presentation](../elements/problem-presentation.md). Learners take in the linear-equations problem and identify its known and required elements.
+2. **Devise a plan** (plan): [Solution Development](../elements/solution-development.md). Learners formulate mathematical models and work out a solution strategy for the system of equations.
+3. **Carry out the plan** (execute): [Application of Knowledge](../elements/application-of-knowledge.md). Learners apply the chosen strategy to solve the system of linear equations.
+4. **Look back** (review): no wiki element named. Learners interpret their results against the original problem as the NCTM indicator for this stage.
+
 ## Related Designs
 - 
 

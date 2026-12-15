@@ -40,6 +40,16 @@ Early Steps sessions follow a repeating daily structure in which tutors use "a s
 ### Claims
 - 
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): running each daily one-to-one session as a fixed recurring routine — re-reading familiar books as warm-up, targeted word study as explicit teaching, sentence writing and new-book reading as supported practice and application — five times weekly across the year
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Re-reading familiar books** (review): [Continuous Review](../elements/continuous-review.md). Re-reads familiar books as the opening of the daily session to keep earlier texts familiar.
+2. **Word study** (skill practice): [Part-task practice](../elements/part-task-practice.md). Does systematic word study to build word attack.
+3. **Sentence writing** (application): [Practice](../elements/practice.md). Writes sentences as the session's writing work.
+4. **New book introduction** (new text): no wiki element named. Is introduced to new leveled books to read as the session's fresh texts.
+
 ## Related Designs
 
 - [Early Steps One To One Tutoring Program](../products/early-steps.md)

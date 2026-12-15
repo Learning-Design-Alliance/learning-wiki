@@ -44,6 +44,15 @@ A professional development program designed with 4C/ID and the Ten Steps to teac
 
 ## Patterns Used
 - [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): structuring the five-month program as simple-to-complex whole-task classes of daily classroom practice with fading support (coaching, cognitive feedback) instead of part-task practice
+- [Professional Development](../patterns/professional-development.md): organizing teacher learning as modeling examples and imitation tasks followed by enactment of differentiated instruction with the teacher's own students, individual coaching based on classroom recordings, and team reflection sustained over five months
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial group meetings** (instruct): [Direct instruction](../elements/direct-instruction.md). Attend three group meetings of interactive lectures, modeling examples, and imitation tasks before classroom practice.
+2. **Daily classroom practice** (practice): [Practice](../elements/practice.md). Practice differentiated mathematics instruction daily in their own classrooms across four four-week task classes.
+3. **Individual coaching** (coach): [Coaching](../elements/coaching.md). Receive individual coaching based on recordings of their own classroom teaching.
+4. **Cognitive feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Receive cognitive feedback on their teaching against 30 performance standards.
+5. **Team reflection** (reflect): no wiki element named. Reflect together with colleagues on their experiences in team reflection sessions.
 
 ## Related Designs
 - Emphasis Manipulation Task Sequencing

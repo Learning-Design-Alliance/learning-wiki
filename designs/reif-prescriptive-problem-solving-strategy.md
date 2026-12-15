@@ -43,6 +43,14 @@ The article adopts Reif's prescriptive problem-solving method as the standard ag
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running Reif's named multi-stage heuristic — problem analysis, plan-explicit solution construction, answer checking — with the instructor demonstrating the stages and students following them on problems in introductory physics
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model the strategy** (demonstrate): [Modeling](../elements/modeling.md). The instructor explicitly demonstrates Reif's expert-like problem-solving strategy for students to observe.
+2. **Problem analysis** (analyze): no wiki element named. Learners analyze the problem before constructing any solution, as the first of Reif's three stages.
+3. **Plan-explicit solution construction** (construct): [Problem Solving](../elements/problem-solving.md). Learners build a solution following an explicit plan, mirroring the systematic decision-making process.
+4. **Answer checking** (verify): no wiki element named. Learners check their answers as the final stage of the named multi-stage heuristic.
+5. **Coached practice** (practice): [Guided Practice](../elements/guided-practice.md). Students follow the strategy on introductory physics problems while the instructor coaches them.
+
 ## Related Designs
 - 
 

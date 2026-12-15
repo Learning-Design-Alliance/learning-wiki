@@ -40,6 +40,13 @@ A postgraduate program taught in 2008 and 2009 with identical content, faculty, 
 - [Program Outcomes Replicate Across Two Cohorts](../claims/program-outcomes-replicate-across-two-cohorts.md) [+M]
 - [Faculty Rated Sp Communication Skills Increase Both Cohorts](../claims/faculty-rated-sp-communication-skills-increase-both-cohorts.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory** (present concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners receive theoretical presentations of the communication materials.
+2. **Video modeling** (demonstrate behavior): [Modeling](../elements/modeling.md). Learners watch and discuss videos of role-modeled communication.
+3. **Group role-play** (practice skills): [Role-Playing](../elements/role-playing.md). Learners role-play scripts based on real faculty and student cases in small peer groups.
+4. **Feedback** (give feedback): [Feedback](../elements/feedback.md). Learners' role-plays receive feedback from both peers and faculty.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ The study's treatment followed a 14-week integrated sequence printed in Table 1,
 
 - [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-CRA** (baseline assessment): [Assess performance](../elements/assess-performance.md). Opens the 14-week sequence with a criterion-referenced speaking assessment before any instruction.
+2. **Curriculum-based instruction** (instruct): no wiki element named. Teaches the L2 speaking curriculum between the pre- and post-assessments.
+3. **Dynamic practice sessions** (practice): [Practice](../elements/practice.md). Has learners rehearse speaking in dynamic practice sessions during the semester.
+4. **CRA-based DSAs** (dynamic assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Assesses speaking dynamically through CRA-based DSAs embedded in the course calendar.
+5. **Post-CRA** (outcome assessment): [Assess performance](../elements/assess-performance.md). Closes the sequence with a post-CRA revised to include the common-error DRA.
+
 ## Related Designs
 
 - [Curriculum-based dynamic assessment integrates curriculum-based and dynamic assessment in a pre-assessment, intervention, post-assessment format](curriculum-based-dynamic-assessment-model.md)

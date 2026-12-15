@@ -43,6 +43,13 @@ The article describes a role play program grounded in Elkonin's role play stages
 - [Role Play Symbolic Elements Improves Drawing Scores](../claims/role-play-symbolic-elements-improves-drawing-scores.md) [+M]
 - [Maintains Objective Parameter Significant Increase](../claims/maintains-objective-parameter-significant-increase.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided role play** (enacts roles): [Role-Playing](../elements/role-playing.md). Children develop social role play scenarios while adults guide the actions to perform.
+2. **Object substitution** (symbolizes objects): no wiki element named. Within the play, children substitute objects symbolically for what they represent.
+3. **Language regulation** (regulates behavior): no wiki element named. Children use language to regulate their own behavior during the play.
+4. **Graphic substitutes** (draws substitutes): [Representational Drawing](../elements/representational-drawing.md). Children produce graphic substitutes, such as drawing an apple, when no material substitute exists.
+
 ## Related Designs
 - 
 

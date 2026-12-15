@@ -45,6 +45,14 @@ A self-contained set of five exercises with solutions that lets advanced undergr
 - Small T Arrival Time Correction [+M]
 - Expanding Space Clock Synchronization Bisection [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Model and photon trajectory** (introduce): [Worked Examples](../elements/worked-examples.md). Learners work the opening exercise on the model and its photon trajectory solution, with the complete solution provided.
+2. **Numerical trajectories** (compute): [Worked Examples](../elements/worked-examples.md). Learners work the exercise computing numerical trajectories in the expanding space and study its complete solution.
+3. **Hubble horizon** (resolve): [Worked Examples](../elements/worked-examples.md). Learners work the Hubble horizon exercise, resolving the apparent conflict between superluminal Hubble separation and special relativity.
+4. **Small-t expansion** (approximate): [Worked Examples](../elements/worked-examples.md). Learners work the small-t expansion exercise on arrival time correction and study its complete solution.
+5. **Clock synchronization** (apply): [Worked Examples](../elements/worked-examples.md). Learners work the closing clock synchronization exercise, using bisection to synchronize clocks in the expanding space.
+
 ## Related Designs
 - 
 

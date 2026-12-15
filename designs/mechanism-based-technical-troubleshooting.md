@@ -44,6 +44,14 @@ The article defines mechanism-based technical troubleshooting as the intended co
 - [Pilot students began shifting from output-oriented toward mechanism-based explanations](../claims/pilot-shift-toward-mechanism-based-explanations.md) [+W]
 - [Ventilator waveform patterns distinguish resistive from elastic load faults](../claims/ventilator-waveform-resistive-elastic-distinction.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prior theory** (Build foundations): no wiki element named. Learners first receive theoretical instruction on device operating principles before fault practice.
+2. **Observation** (Read the device): [Simulation](../elements/simulation.md). Learners observe simulated device outputs, recognizing abnormal waveforms or alarm patterns.
+3. **Hypothesis** (Explain mechanisms): no wiki element named. Learners relate their observations to possible technical or physical mechanisms.
+4. **Verification** (Test the hypothesis): no wiki element named. Learners decide which verification step would be appropriate and carry it out.
+5. **Interpretation** (Draw conclusions): no wiki element named. Learners interpret the verification results to settle on a mechanism-based explanation.
+
 ## Related Designs
 
 - [Scenario-based fault analysis across four device modules with 18 fault patterns](icu-simulator-fault-scenario-set.md)

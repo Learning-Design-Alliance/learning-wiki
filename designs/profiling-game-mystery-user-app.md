@@ -39,6 +39,13 @@ The first workshop centered on a gamified profiling app in which "students were 
 ### Claims
 - [Data Trace Explanations Tripled](../claims/data-trace-explanations-tripled.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analyze data traces** (investigate): [Data Analysis](../elements/data-analysis.md). Student pairs analyze everyday data traces to build a profile of a mystery social media user.
+2. **Guided clue unveiling** (scaffold): [Guided Inquiry](../elements/guided-inquiry.md). Teacher-facilitated question prompts and new clues are gradually released to keep the pair work productive.
+3. **Refine profiles** (revise): [Model Revision](../elements/model-revision.md). Pairs iteratively refine their profiles of the mystery user as more evidence emerges.
+4. **Share and discuss** (consolidate): [Class Discussion](../elements/class-discussion.md). Finished profiles are posted to a virtual bulletin board to prompt whole-class discussion.
+
 ## Related Designs
 - 
 

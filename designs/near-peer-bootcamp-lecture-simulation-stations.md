@@ -40,6 +40,12 @@ The workshop pattern combines anatomy and procedural-overview lectures with smal
 - [Near Peer Bootcamp Knowledge Quiz Gain](../claims/near-peer-bootcamp-knowledge-quiz-gain.md) [+M]
 - [Near Peer Bootcamp Confidence Gains](../claims/near-peer-bootcamp-confidence-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory lectures** (teach): [Direct instruction](../elements/direct-instruction.md). Deliver lectures on relevant anatomy, indications, complications, and step-by-step instructions before hands-on training.
+2. **Simulation station rotation** (practice): [Simulation](../elements/simulation.md). Rotate in small groups through three hands-on simulation stations.
+3. **Near-peer guidance** (guide): [Guided Practice](../elements/guided-practice.md). Attempt each station's procedures with active support from near-peer teachers.
+
 ## Related Designs
 - 
 

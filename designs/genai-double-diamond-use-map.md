@@ -45,6 +45,13 @@ The article maps the specific ways students applied GenAI onto the Double Diamon
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the Double Diamond phases (Discover, Define, Develop, Deliver) as an iterative design cycle in a graduate interactive-device design studio course, with GenAI uses mapped onto each phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discover** (explore ideas): [Question Formulation](../elements/question-formulation.md). Students brainstorm tech-driven ideas and generate user interview questions and insights with GenAI.
+2. **Define** (frame solutions): [Creating Visual Representations](../elements/creating-visual-representations.md). Students generate storyboards and develop use cases with GenAI.
+3. **Develop** (build prototypes): [Act](../elements/act.md). Students create visual assets and build prototypes with GenAI assistance, including hardware integration.
+4. **Deliver** (synthesize feedback): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students automate documentation and synthesize feedback with GenAI.
+
 ## Related Designs
 - 
 

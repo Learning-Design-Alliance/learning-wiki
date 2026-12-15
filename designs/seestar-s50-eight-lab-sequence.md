@@ -54,6 +54,15 @@ A reusable course-level design in which students begin with a galaxy-size invest
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): each of the eight image-to-evidence investigations is explicitly structured as a 5E-informed session, with an Engage prompt, hands-on image acquisition and measurement, explanation, and evaluation producing a student product
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (activate): no wiki element named. Open each lab meeting with a short Engage prompt that commits students to initial ideas before data work.
+2. **Acquire and inspect images** (investigate): [Investigate](../elements/investigate.md). Collect live telescope images or examine archived image sets of the target objects.
+3. **Measure** (analyze): [Data Analysis](../elements/data-analysis.md). Measure the images, applying pixel scale, angular size, and proportional reasoning with attention to uncertainty.
+4. **Explain** (reason): [Scientific Reasoning](../elements/scientific-reasoning.md). Explain what the measurements show, distinguishing observation from inference.
+5. **Evaluate via product** (assess): no wiki element named. Produce a focused product such as a measurement table, graph, comparison chart, or claim-evidence-reasoning statement.
+6. **Transfer across labs** (extend): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Carry the image-to-evidence approach from the galaxy-scale lab forward to Solar System objects across the eight modules.
+
 ## Related Designs
 
 - [OPIS! lab sequence organized around the cosmic distance ladder, in which students reproduce great astronomical discoveries with self-collected data](opis-cosmic-distance-ladder-lab-sequence.md)

@@ -47,6 +47,13 @@ A teacher-education model integrating targeted coursework with practical researc
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the elective course's taught methodological foundations into club-based independent research projects and conference presentations for future special education teachers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Elective course** (instruct): no wiki element named. Teach the methodological foundations of research in the elective course Research Competencies in Special Education.
+2. **Club project work** (investigate): [Research](../elements/research.md). Develop and carry out independent scientific projects in the student science club.
+3. **Data analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze pedagogical data gathered through the club's research activities.
+4. **Conference participation** (present): no wiki element named. Present project findings at academic conferences.
+
 ## Related Designs
 - 
 

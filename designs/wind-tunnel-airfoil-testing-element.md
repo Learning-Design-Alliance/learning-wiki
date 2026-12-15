@@ -43,6 +43,13 @@ A demonstration device for the Air and Aviation unit, built at modest cost by Pe
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running an iterative design cycle in which students design their own airfoils, test them in the wind tunnel, and revise the designs based on their observations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design airfoil** (create): [Invention](../elements/invention.md). Students construct airfoils of their own design to fly in the wind tunnel.
+2. **Wind tunnel test** (test): [Experimentation](../elements/experimentation.md). Students test their airfoils in the wind tunnel and observe how they perform.
+3. **Revise design** (revise): [Model Revision](../elements/model-revision.md). Students change their designs based on what the initial trials showed.
+4. **Debate lift explanations** (discuss): no wiki element named. Students join ongoing debates over whether the Bernoulli force really keeps planes in the air.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,21 @@ The article describes a lesson-level instructional pattern used in physics-major
 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): sequencing explicit conceptual direct teaching ahead of small-group quantitative problem solving so instruction precedes and supports the group application
+- [Peer Instruction](../patterns/peer-instruction.md): running conceptual clicker questions with individual votes and facilitated peer discussion before revote in the SCALE-UP class
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rationale and mindset framing** (frame): no wiki element named. Hear instructors explicitly explain the value of conceptual understanding, active engagement, and a growth mindset.
+2. **Pre-reading quiz** (prepare): [Practice Testing](../elements/practice-testing.md). Complete pre-reading quizzes before class on the assigned reading.
+3. **Conceptual presentation** (teach): [Direct instruction](../elements/direct-instruction.md). Receive explicit conceptual presentations that come before quantitative problem solving.
+4. **Clicker question vote** (probe): [ConcepTest](../elements/conceptest.md). Answer a conceptual clicker question with an individual vote.
+5. **Facilitated peer discussion** (discuss): [Peer Instruction](../elements/peer-instruction.md). Explain and compare answers with peers in facilitated discussion, then revote.
+6. **Group problem solving** (apply): [Small-Group Instruction](../elements/small-group-instruction.md). Work in small groups on quantitative problems with learning assistants facilitating.
+7. **Modeled sense making** (model): [Modeling](../elements/modeling.md). Observe instructors modeling mathematical sense making during the quantitative work.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+- [Peer Discussion](../principles/peer-discussion.md)
 
 ## Related Designs
 - 

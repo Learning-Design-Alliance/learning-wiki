@@ -40,6 +40,11 @@ Each AstroDance vignette teaches one scientific concept through complementary co
 ### Claims
 - [Free Response Art Science Blending Learning](../claims/free-response-art-science-blending-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrated story** (introduce): no wiki element named. Teaches the vignette's one scientific concept through a short story narrated on-stage in both spoken English and American Sign Language.
+2. **Interpretative dance** (reinforce): [Act It Out](../elements/act-it-out.md). Reinforces the same concept by converting it into an interpretative dance accompanied by music and accurate scientific visualizations projected in the background.
+
 ## Related Designs
 - 
 

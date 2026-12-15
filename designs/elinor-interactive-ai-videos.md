@@ -43,6 +43,14 @@ Interactive science videos built with PBS KIDS on two Elinor Wonders Why episode
 - [Ai Interactive Video Science Learning Gain](../claims/ai-interactive-video-science-learning-gain.md) [+M]
 - [Contingency Beats Pseudo Interactive Learning](../claims/contingency-beats-pseudo-interactive-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch episode** (present): no wiki element named. The child watches an Elinor Wonders Why science episode on aerodynamics or reptile molting.
+2. **Elinor asks** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The AI-powered character asks the child science questions in conversation.
+3. **Child answers** (interpret): no wiki element named. The child answers aloud and the system classifies the utterance by semantic intent.
+4. **Responsive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Elinor gives feedback responsive to the child's answer.
+5. **Rephrase** (adapt): no wiki element named. When an answer is not comprehended, Elinor rephrases the question more simply, e.g. as multiple choice.
+
 ## Related Designs
 - 
 

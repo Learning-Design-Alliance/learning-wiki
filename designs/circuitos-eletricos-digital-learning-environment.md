@@ -46,6 +46,14 @@ Circuitos Elétricos is a digital learning environment built with Adobe Flash CS
 ## Patterns Used
 - [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): structuring the 9th-grade electrical circuits lessons as simple-to-complex task classes with fading support (modeling → completion → conventional problems), supportive information videos, part-task practice and corrective/cognitive feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeling example** (Model): [Modeling](../elements/modeling.md). Starts each task class with a fully guided modeling example of circuit analysis.
+2. **Completion problems** (Complete): no wiki element named. Learners finish partially worked circuit problems as guidance begins to fade.
+3. **Conventional problems** (Practice): no wiki element named. Learners tackle full circuit problems on their own once support has faded.
+4. **Part-task practice** (Automate): [Part-task practice](../elements/part-task-practice.md). After the task classes, learners drill isolated circuit skills that need automation.
+5. **Supportive videos and feedback** (Support): [Provide Feedback](../elements/provide-feedback.md). Throughout the tasks, learners watch supportive information videos and receive cognitive and corrective feedback messages.
+
 ## Related Designs
 - 
 

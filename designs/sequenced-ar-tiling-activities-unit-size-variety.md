@@ -41,6 +41,17 @@ The intervention used four weekly AR activities, each about 60 minutes, sequence
 - [Composite Shape Misconceptions Persist Mid Intervention](../claims/composite-shape-misconceptions-persist-mid-intervention.md) [+M]
 - [Social Technological Scaffolding Synergy Area Reasoning](../claims/social-technological-scaffolding-synergy-area-reasoning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rectangle with two unit sizes** (foundational tiling): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Start by measuring a basic rectangle's area using two different unit sizes.
+2. **L-shape with two unit sizes** (composite practice): no wiki element named. Move to composite L-shapes, still measuring with two unit sizes.
+3. **L-shape with three unit sizes** (unit variety): no wiki element named. Tile the same composite shape type with a third unit size added.
+4. **Large rectangle with four unit sizes** (efficient strategies): no wiki element named. Tackle a large rectangle with four unit sizes, pushing toward covering more area with fewer, larger units.
+5. **Instructor scaffolding throughout** (guidance): [Provide guidance](../elements/provide-guidance.md). Have an instructor explain each activity and guide students' reasoning.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

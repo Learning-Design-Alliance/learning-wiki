@@ -43,6 +43,15 @@ Hybrid-PBL (h-PBL) is defined in this review as a format merging traditional tea
 - [H Pbl Beats Tt Theoretical Knowledge](../claims/h-pbl-beats-tt-theoretical-knowledge.md) [+M]
 - [H Pbl Higher Student Satisfaction](../claims/h-pbl-higher-student-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided lectures** (instruct): [Direct instruction](../elements/direct-instruction.md). Builds theoretical/factual knowledge through guided lecture-based sessions.
+2. **Problem-based learning** (facilitate inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Develops problem-solving skills through PBL facilitation.
+
+## Principles Applied
+- [Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale](../principles/harmonize-opposites-in-educational-change.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The developed artifact is a set of e-teaching materials for the 'Teaching profic
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical module** (present theory): no wiki element named. Studies subject theory in the e-textbook, with content supported by text, audio, video, graphics and animation.
+2. **Practical module** (apply theory): no wiki element named. Works through the practical tasks of the e-textbook after the theoretical module.
+3. **Control and diagnostics** (assess mastery): [Assess performance](../elements/assess-performance.md). Takes the course tests offered in electronic form as one of the modules of e-teaching materials.
+4. **Methodological module** (methodological training): [Provide guidance](../elements/provide-guidance.md). Uses the course steering document, methodological recommendations, interactive assignments and manuals to learn e-teaching materials use.
+
 ## Related Designs
 
 - [Model of subject-oriented training of future humanities teachers based on e-teaching materials](subject-oriented-training-model-e-teaching-materials.md)

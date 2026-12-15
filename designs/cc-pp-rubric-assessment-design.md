@@ -39,6 +39,14 @@ Assessment is built at two levels: brief in-class concept checks (CC1-CC5) and m
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-prompt** (baseline): [Assessment](../elements/assessment.md). Answers a matched pre prompt (PP1-PP5) on paper before instruction.
+2. **In-class concept checks** (check): no wiki element named. Completes the brief in-class concept checks CC1-CC5 during class.
+3. **Post-prompt** (measure): [Assess performance](../elements/assess-performance.md). Answers the matched post prompt after instruction to pair with the pre prompt.
+4. **Paper submission** (submit): [Submission](../elements/submission.md). Hands in the paper responses with no learning management system or automated scoring.
+5. **Rubric scoring** (grade): [Rubrics](../elements/rubrics.md). Is scored 2 points per learning goal by presence of identifiable elements rather than holistic impression.
+
 ## Related Designs
 - 
 

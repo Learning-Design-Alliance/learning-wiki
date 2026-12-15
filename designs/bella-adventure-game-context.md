@@ -39,6 +39,13 @@ BELLA embeds all math problems in an engaging adventure game in which Elle's spa
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Crash-landing setup** (immerse): [Problem Scenario](../elements/problem-scenario.md). Learners enter the adventure in which Elle's crashed spacecraft creates challenges that require mathematical help.
+2. **Situated problem emergence** (situate): no wiki element named. Math problems arise naturally from the adventure's challenges instead of appearing as isolated exercises.
+3. **In-context problem solving** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Learners apply pre-algebra skills to the challenge at hand, such as adding mixed numbers to find the shortest route.
+4. **Consequences of bypassing** (feedback): [Provide Feedback](../elements/provide-feedback.md). Guessing or bypassing problems shows up over time as wasted resources in the game world.
+
 ## Related Designs
 - Bella Simulated Lbt Architecture
 

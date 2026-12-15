@@ -43,6 +43,14 @@ Virginia Commonwealth University's University College, launched in 2006, is buil
 ## Patterns Used
 - [Evidence-based college completion practices](../strategies/evidence-based-college-completion-practices.md): proactive advising with required advisor meetings, attendance reporting and early outreach
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cohort entry** (enroll): no wiki element named. Enters a full-year cohort moving through a cohesive core curriculum with limited course options and small class sizes.
+2. **Core coursework** (instruct): no wiki element named. Takes core courses taught by dedicated cross-disciplinary faculty in small classes.
+3. **Required advising** (advise): [Coaching](../elements/coaching.md). Meets with a professionally trained advisor twice a semester, as required.
+4. **Early-alert outreach** (monitor): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Has attendance and progress data tracked so advisors can reach out at the first sign of trouble.
+5. **Support centers** (support): [Provide guidance](../elements/provide-guidance.md). Draws on the learning, writing, and supplemental instruction centers for extra academic help.
+
 ## Related Designs
 - [Educational Opportunity Program at Stony Brook](eop-stony-brook-support-program.md) — another completion case from the same Education Trust series
 - [Intrusive, data-driven advising at USC](../strategies/intrusive-data-driven-advising-usc.md)

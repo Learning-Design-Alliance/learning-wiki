@@ -40,6 +40,12 @@ An activity aiming to have children realize the diversity and quantity of galaxi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sort bright sources** (classify): [In-Class Activities](../elements/in-class-activities.md). Students sort the bright sources in the Hubble Deep Field images by shape and color.
+2. **Separate stars from galaxies** (discriminate): [In-Class Activities](../elements/in-class-activities.md). Students separate foreground stars from far-away galaxies.
+3. **Count galaxies in a cell** (estimate): [Data Analysis](../elements/data-analysis.md). Students count galaxies in a small image cell to estimate a lower limit of the number of visible galaxies in the universe.
+
 ## Related Designs
 - 
 

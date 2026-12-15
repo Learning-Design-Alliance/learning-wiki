@@ -40,6 +40,13 @@ This pattern structures the three-year residency into four sequential developmen
 - [Cohort Differential Gains Post Training Convergence](../claims/cohort-differential-gains-post-training-convergence.md) [+M]
 - [No Cohort Differences Training Evaluations](../claims/no-cohort-differences-training-evaluations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic Adaptation** (build foundations): [Case-Based Learning](../elements/case-based-learning.md). Builds foundational knowledge and basic procedures in months 1–6 through AI-powered virtual cases and 3D anatomical visualization.
+2. **Capability Enhancement** (enhance capability): no wiki element named. Raises residents' capability with stage-appropriate competencies and targeted technological interventions in months 7–12.
+3. **Specialty Mastery** (deepen mastery): no wiki element named. Develops specialty mastery with stage-appropriate competencies and targeted technological interventions in months 13–24.
+4. **Comprehensive Integration** (integrate): [Simulation](../elements/simulation.md). Consolidates independent practice and interdisciplinary collaboration through team-based consultation simulations in months 24–36.
+
 ## Related Designs
 - 
 

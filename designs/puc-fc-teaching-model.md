@@ -43,6 +43,16 @@ The PUC-FC model is an advanced flipped-classroom paradigm in which senior postg
 - [Puc Fc Case Analysis Advantage](../claims/puc-fc-case-analysis-advantage.md) [+M]
 - [Puc Fc Satisfaction Advantage](../claims/puc-fc-satisfaction-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class guidance** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Undergraduates get first exposure to content with postgraduate guidance before class.
+2. **In-class one-on-one support** (scaffold): [Provide guidance](../elements/provide-guidance.md). Senior postgraduates give one-on-one scaffolding during in-class skill training.
+3. **Case debates** (apply): [Case-Based Learning](../elements/case-based-learning.md). Students debate clinical cases to build case analysis and clinical reasoning.
+4. **Post-class feedback reports** (feedback): [Provide Feedback](../elements/provide-feedback.md). Postgraduates deliver feedback reports on student performance within 48 hours.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

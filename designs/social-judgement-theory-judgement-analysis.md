@@ -39,6 +39,12 @@ The intervention's design rests on social judgement theory, which "assumes that 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expert cue weights** (models expertise): no wiki element named. Teaches students the cue weights that judgement analysis captured from expert palliative care doctors.
+2. **Prognostic decisions** (practices): [Decision-Making](../elements/decision-making.md). Students make prognostic decisions that align with the experts' judgement policies.
+3. **Alignment evaluation** (assesses): [Assess performance](../elements/assess-performance.md). Evaluates learners' expertise measures alongside their agreement with expert estimates.
+
 ## Related Designs
 - 
 

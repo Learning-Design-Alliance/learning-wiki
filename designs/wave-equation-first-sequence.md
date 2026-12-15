@@ -39,6 +39,13 @@ This pattern sequences the opening of the quantum mechanics course: begin with a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intuitive wave phenomenon** (anchor): [Concrete Modeling](../elements/concrete-modeling.md). Begin with water ripples described by A(r) = A₀ sin r/r, which the lecturer can simulate with software.
+2. **Simple sine wave** (simplify): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Move to the mathematically simpler sine wave familiar from standing waves.
+3. **Classical wave equation** (formalize): no wiki element named. Derive the classical wave differential equation.
+4. **Quantum substitution** (transition): no wiki element named. Substitute the quantum relations for photon energy and de Broglie wavelength to obtain the Schrödinger equation.
+
 ## Related Designs
 - 
 

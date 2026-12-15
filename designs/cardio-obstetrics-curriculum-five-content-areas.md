@@ -42,6 +42,14 @@ The article enumerates five content areas that cardio-obstetrics curricula shoul
 ### Claims
 - [Cvd Fellowships Lack Cardio Obstetrics Exposure](../claims/cvd-fellowships-lack-cardio-obstetrics-exposure.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cardiovascular pharmacotherapies** (teach pharmacotherapy): no wiki element named. Covers cardiovascular pharmacotherapies in pregnancy as a curriculum content area.
+2. **Pregnancy cardiovascular changes** (teach physiology): no wiki element named. Covers physiologic and pathological cardiovascular changes of pregnancy.
+3. **Obstetrical delivery modes** (teach obstetrics): no wiki element named. Covers basic obstetrical modes of delivery.
+4. **Echocardiographic changes** (teach echocardiography): no wiki element named. Covers echocardiographic changes and pregnancy-specific normal values.
+5. **Case-based reviews** (apply knowledge): [Case-Based Learning](../elements/case-based-learning.md). Reviews cases of pregnant and postpartum patients with simple or complex CVD.
+
 ## Related Designs
 - 
 

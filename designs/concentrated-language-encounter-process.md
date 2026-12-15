@@ -42,6 +42,17 @@ CLE is a sequence of lessons focused on producing a specific target text chosen 
 - [Cle Peer Teaching Reading Writing Gains](../claims/cle-peer-teaching-reading-writing-gains.md) [+M]
 - [Cle Peer Teaching Teacher English Use Increased](../claims/cle-peer-teaching-teacher-english-use-increased.md) [+M]
 
+## Patterns Used
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): running its CLE lesson sequence as a genre-production cycle: sharing and reconstructing a structured experience builds the field, the class negotiates a group text as joint construction, and learners then make their own big book as independent construction
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sharing the structured experience** (engage): no wiki element named. The class shares the structured experience that anchors the lesson's target text.
+2. **Reconstructing the experience** (reconstruct): [Generative Processing](../elements/generative-processing.md). Learners reconstruct the experience they have just shared.
+3. **Negotiating a group text** (negotiate): no wiki element named. Teacher and students negotiate a group text about the experience.
+4. **Making a big book** (produce): no wiki element named. Learners produce the negotiated target text as a big book.
+5. **Language activities through games** (reinforce): [In-Class Activities](../elements/in-class-activities.md). Learners consolidate the lesson's language through games.
+
 ## Related Designs
 
 - Reciprocal Peer Teaching Strategy

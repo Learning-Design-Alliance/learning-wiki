@@ -40,6 +40,18 @@ A ten-week instructional pattern implemented in a Testing and Evaluation in Educ
 - [Metacognition Practice Posttest Group Differences](../claims/metacognition-practice-posttest-group-differences.md) [+M]
 - [Experimental Group Within Group Gains](../claims/experimental-group-within-group-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Share experiences** (share): no wiki element named. Share experiences with fellow participants before, during and after the tasks.
+2. **Activities and tasks** (practice): [In-Class Activities](../elements/in-class-activities.md). Carry out in-class and out-of-class activities and tasks.
+3. **Regulate thinking** (regulate): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Plan, observe and evaluate their own thinking during the activities.
+4. **Learning the learning** (metalearn): [Metacognition](../elements/metacognition.md). Work on tasks towards learning the learning and thinking about the thinking.
+5. **Self-reflection** (reflect): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Answer reflective questions about their own performances.
+6. **Concept mapping** (map): [Concept Map](../elements/concept-map.md). Build a conceptual mapping as a metacognitive skill.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

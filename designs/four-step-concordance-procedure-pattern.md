@@ -39,6 +39,14 @@ The CPDL lesson pattern opened with a paired pre-activity in which "the activity
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-activity** (Activate prior knowledge): [Prior Knowledge Activation](../elements/prior-knowledge-activation.md). Students generate and compare their own sentences with over/above, replicating a concordance task on their own output before corpus work.
+2. **Initiate** (Launch corpus inquiry): no wiki element named. Trained learners begin Sinclair's concordance procedure by running concordance queries on the vertical prepositions.
+3. **Interpret** (Analyze concordance data): [Data Analysis](../elements/data-analysis.md). Learners read and interpret the concordance lines to distinguish uses of the prepositions.
+4. **Consolidate** (Consolidate findings): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Learners consolidate their interpretations using polysemy network handouts.
+5. **Report and discuss** (Report and uncover contexts): [Class Discussion](../elements/class-discussion.md). Learners report findings and join a classroom discussion to uncover the contexts for the different uses of the vertical prepositions.
+
 ## Related Designs
 - 
 

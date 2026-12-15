@@ -46,6 +46,18 @@ A four-week repeating simulation curriculum: three 60-minute small-group RCDP tr
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): The three weekly 60-minute small-group sessions run RCDP's phases—briefing learners, then short scenario cycles with coach interruptions, immediate feedback, rewind-and-repeat, and a closing debrief—adapted to ICU crisis-resource training for residents and students on a portable low-fidelity manikin
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (prepare): no wiki element named. Orients learners before the scenario cycles begin each weekly session.
+2. **Scenario cycles** (practice): [Simulation](../elements/simulation.md). Learners run short crisis-resource scenarios on the portable low-fidelity manikin.
+3. **Feedback and retry** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Coaches interrupt play to give immediate feedback and learners rewind and repeat the cycle.
+4. **Debrief** (reflect): no wiki element named. Closes each session with a debrief after the cycles.
+5. **Formative capstone assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Each learner individually completes a 30-minute traditional simulation scored on a 22-task checklist.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Three-module simulation curriculum (HFS, SP, VR) in a respiratory medicine rotation](three-module-simulation-curriculum-respiratory-rotation-ajou.md)

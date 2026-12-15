@@ -41,6 +41,14 @@ The article organises a two-hour session around a sequence of visual level diagr
 ### Claims
 - [Gkp Session Cs Prerequisites Only](../claims/gkp-session-cs-prerequisites-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Two-level encoding** (anchor): no wiki element named. Start with a two-level encoding of logical states in the classical coding picture.
+2. **Padding levels** (extend): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Add padding levels for redundancy.
+3. **Four-level correction** (deepen): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Extend to four levels for correction.
+4. **2D error grid** (distinguish): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move to a 2D grid distinguishing X and Z errors.
+5. **Continuous limit** (generalize): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Take the limit to a continuous real line where displacements are parametrized by a continuous variable.
+
 ## Related Designs
 - 
 

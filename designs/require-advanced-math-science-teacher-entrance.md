@@ -40,6 +40,12 @@ Because undergraduate-level physics requires advanced mathematics but most Japan
 - [Undergrad Math Study Low Among Pre Service Teachers](../claims/undergrad-math-study-low-among-pre-service-teachers.md) [+M]
 - [Low Confidence Advanced Math Physics Subjects](../claims/low-confidence-advanced-math-physics-subjects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Advanced-math entrance exam** (gate): [Assess performance](../elements/assess-performance.md). Pass the Second-stage entrance exam requiring Math III and Math C to enter a science-education department.
+2. **Compulsory undergraduate mathematics** (build foundations): no wiki element named. Take differential and integral calculus and linear algebra as compulsory undergraduate subjects.
+3. **Suken certification** (certify): [Certificate fields differentiated by developmental level and subject](../elements/standards-based-certification-framework.md). Earn Suken 1st or pre-1st grade certification to recognize achievement and be motivated to study advanced mathematics.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ This intervention taught self-determination skills to middle school students wit
 - [Self Determination Instruction Increased Targeted Skill Capacity](../claims/self-determination-instruction-increased-targeted-skill-capacity.md) [+M]
 - [Students Achieved Goals Better Than Average](../claims/students-achieved-goals-better-than-average.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-solving instruction** (Teaches skill): no wiki element named. Alternately teaches problem-solving skills linked to academic standards.
+2. **Study-planning instruction** (Teaches skill): no wiki element named. Alternately teaches study planning skills linked to language arts, science, and social studies standards.
+3. **Alternating control condition** (Compares): no wiki element named. Compares each intervention condition against an alternating control condition within the same students.
+4. **Goal attainment check** (Assesses): [Assess performance](../elements/assess-performance.md). Measures whether students achieved their standards-linked goals on the targeted skills.
+
 ## Related Designs
 - 
 

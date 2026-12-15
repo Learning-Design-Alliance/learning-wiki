@@ -44,6 +44,17 @@ The mDPBL pattern organises a unit around multimedia-supported content plus smal
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): structuring the three-week sequence so explicit content explanation precedes and supports small-group problem work, followed by group presentation as evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group formation** (Organise learners): no wiki element named. Divide students into small working groups of four to six members for the unit.
+2. **Multimedia introduction** (Present content): [Multimedia Learning](../elements/multimedia-learning.md). Introduce the unit's topics through multimedia-supported presentation.
+3. **Content explanation and group task** (Teach then apply): [Problem-Based Learning](../elements/problem-based-learning.md). Explain content explicitly so it supports the small groups' problem-based work on their task.
+4. **Group presentation** (Share and evaluate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Each group presents its work report as the evaluation stage of the sequence.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

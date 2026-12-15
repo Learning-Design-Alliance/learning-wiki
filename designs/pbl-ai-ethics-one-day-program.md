@@ -47,6 +47,19 @@ A 1-day (approximately 7 hours) mandatory program for fourth-year medical studen
 - [Cooccurrence Network Structural Transformation](../claims/cooccurrence-network-structural-transformation.md) [+M]
 - [Arcs Confidence Lower Than Other Components](../claims/arcs-confidence-lower-than-other-components.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video case opening** (engage): [Problem Scenario](../elements/problem-scenario.md). Opens with a video case where an AI consultation app misdiagnoses shoulder pain and an anxious son questions its reliability.
+2. **Foundational AI lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Pairs a foundational AI lecture with the PBL sessions.
+3. **Problem clarification** (clarify): no wiki element named. Clarifies the problem at the start of the PBL sessions.
+4. **Self-directed learning** (study): no wiki element named. Studies the key domestic AI guidelines distributed as group work materials.
+5. **Group work on shared slides** (apply): no wiki element named. Works in small groups of 7-8 on shared Google slides for 70 minutes.
+6. **Case-review debriefing** (debrief): no wiki element named. Reviews the case in a debriefing lecture.
+7. **MCQ and essay assessments** (assess): [Assess performance](../elements/assess-performance.md). Measures knowledge with MCQ and essay assessments at three time points.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

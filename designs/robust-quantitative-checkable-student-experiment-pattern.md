@@ -43,6 +43,12 @@ A design pattern for undergraduate laboratory experiments: the setup is easy to 
 - [Free Fall Doppler G Within 10 Percent](../claims/free-fall-doppler-g-within-10-percent.md) [+M]
 - [Pendulum Doppler G One Percent](../claims/pendulum-doppler-g-one-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the experiment** (conduct): [Experimentation](../elements/experimentation.md). Set up and safely conduct a Doppler experiment (free fall or pendulum) in an ordinary laboratory.
+2. **Extract quantitative results** (analyze): [Data Analysis](../elements/data-analysis.md). Acquire robust, clear-cut data by picking the highest spectral peaks and reduce it to a quantitative result.
+3. **Check against fundamental principles** (verify): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Check the measured gravitational acceleration against fundamental physics principles.
+
 ## Related Designs
 
 - [Design introductory measurement experiments that are conceptually clear, visible, tabletop-sized, safe, and inexpensive](accessible-visible-safe-inexpensive-experiment-design.md)

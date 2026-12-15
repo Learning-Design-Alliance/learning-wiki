@@ -43,6 +43,11 @@ A repeatable lesson structure in which a prepared play related to the lesson top
 - [Performing Arts Social Studies Achievement Gain](../claims/performing-arts-social-studies-achievement-gain.md) [+M]
 - [Performing Arts Knowledge Permanence](../claims/performing-arts-knowledge-permanence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play performance** (present): [Act It Out](../elements/act-it-out.md). A prepared play on the lesson topic is performed to open the class.
+2. **Teacher-led Q&A** (discuss): [Structured Questioning](../elements/structured-questioning.md). The regular course teacher leads question-and-answer on the play using advance-prepared questions.
+
 ## Related Designs
 - 
 

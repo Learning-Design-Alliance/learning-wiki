@@ -42,6 +42,12 @@ The play is organized as a sequence of short sketches, each opened by a narrator
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrator introduction** (Frames the scene): [Gain attention](../elements/gain-attention.md). Opens each sketch with a short introduction situating the audience and presenting curiosities and provocative questions to awaken interest.
+2. **Sketch performance** (Enacts the content): [Role-Playing](../elements/role-playing.md). Student-actors perform the sketch, transmitting the period's concepts objectively through the scene.
+3. **Scene closure** (Refocuses attention): no wiki element named. Actors leave the stage so the audience's attention returns to the narrator for the next sketch.
+
 ## Related Designs
 - 
 

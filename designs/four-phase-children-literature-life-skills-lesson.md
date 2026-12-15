@@ -47,6 +47,13 @@ The article presents "a detailed teaching strategy for teaching life skills thro
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): structuring each lesson around a short story, with pre-reading activities that introduce the targeted life skill, during-reading activities for skill acquisition, and post-reading activities that extend and generalize the skill
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading** (introduce skill): [Provide guidance](../elements/provide-guidance.md). Define and promote the targeted life skill before the story is read.
+2. **During-reading** (skill acquisition): [Assigned Readings](../elements/assigned-readings.md). Work through the pre-selected short story for skill acquisition and performance.
+3. **Post-reading** (generalization): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Foster skill maintenance and generalization after the story.
+4. **Evaluation** (formative evaluation): [Formative Assessment](../elements/formative-assessment.md). Evaluate learning formatively with parents involved.
+
 ## Related Designs
 - 
 

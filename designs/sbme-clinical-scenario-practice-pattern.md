@@ -50,6 +50,16 @@ This lesson-level pattern replaces demonstration-first practice with scenario-ba
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each session as a prepare–practice–reflect arc: web-based preview and per-case preparation orient students, they enact clinical scenarios on molds/phantom while discussing and deciding next actions, and the teacher closes with guided debriefing and feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Web-based preview** (Orient): no wiki element named. Preview content via the Muke app between study and practice sessions.
+2. **Per-case preparation** (Prepare): no wiki element named. Work through four printed cases that pair training items with a preparation and teaching process.
+3. **Scenario simulation practice** (Enact): [Simulation](../elements/simulation.md). Practice clinical operations on molds or a human phantom within clinical scenarios, discussing and deciding the next action while the teacher guides them.
+4. **Guided debriefing** (Reflect): [Debrief](../elements/debrief.md). Close the session with teacher-guided debriefing and feedback after practice.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Four-area web-based simulation lesson structure: pre-learning, pre-briefing, simulation, debriefing](four-area-web-sim-pfa-lesson-structure.md)

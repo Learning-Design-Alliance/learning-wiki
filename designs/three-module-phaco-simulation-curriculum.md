@@ -39,6 +39,12 @@ The standardized curriculum consisted of 3 modules: a 6-hour supervised wet labo
 ### Claims
 - [Vr Plus Wetlab Higher Ico Oscar Phaco Scores](../claims/vr-plus-wetlab-higher-ico-oscar-phaco-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic microsurgical skills wet lab** (Build fundamentals): [Part-task practice](../elements/part-task-practice.md). Completes a supervised 6-hour wet laboratory module practicing isolated microsurgical skills like wound construction, viscoelastic use, and suture placement.
+2. **Phacoemulsification wet lab** (Integrate the whole task): [Whole-task performance](../elements/whole-task-performance.md). Performs all phacoemulsification steps in synthetic model eyes during a 6-hour wet laboratory module.
+3. **Proficiency-based VR training** (Drill to mastery): [Drill & Practice](../elements/drill-practice.md). Practices validated Eyesi exercises for unlimited time until reaching a proficiency score of 600 out of 700.
+
 ## Related Designs
 - 
 

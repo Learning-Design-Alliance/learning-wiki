@@ -44,6 +44,12 @@ An interactive continuing education module on the identification and management 
 - [An enhanced invitation letter did not significantly increase GPs' access to an online OSA education module compared with a standard letter](../claims/enhanced-invitation-letter-no-uptake-gain.md) [-W]
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](../claims/gps-prefer-face-to-face-lectures-online.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reflect on learning needs** (diagnose needs): [Self-Assessment](../elements/self-assessment.md). The learner reflects on their own learning needs.
+2. **Patient-based scenarios** (apply knowledge): [Problem Scenario](../elements/problem-scenario.md). The learner answers questions on patient-based scenarios while moving through five sections from background to ongoing management.
+3. **Earn CPD points** (certify completion): no wiki element named. The learner completes the roughly six-hour module and earns Royal Australian College of General Practice professional development points.
+
 ## Related Designs
 
 - [Genetics e-learning CPD module on oncogenetics for general practitioners](genetics-elearning-cpd-oncogenetics-module.md)

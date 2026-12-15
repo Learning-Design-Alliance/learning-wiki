@@ -38,6 +38,14 @@ A bow-mounted augmentation preserving the geometry of a traditional frog, using 
 ### Claims
 - [Blv Bow Drift Late Detection Over Gripping](../claims/blv-bow-drift-late-detection-over-gripping.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instrumented bowing** (sense): no wiki element named. Bows with the augmented hold while thin-film sensors and an IMU map finger pressure and bow kinematics.
+2. **Grip diagnosis** (diagnose): [Formative Assessment](../elements/formative-assessment.md). The system infers finger placement and over-gripping from where pressure concentrates and shifts.
+3. **Real-time tension cues** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Low-attention feedback tells the learner which contact region is too tense and which finger to relax or reposition.
+4. **Habit-building practice** (practice): [Practice](../elements/practice.md). The learner practices with the aid as a scaffold to build a relaxed, balanced bow hold.
+5. **Aid withdrawal** (fade): no wiki element named. The temporary aid is removed once the hold is established, returning the player to an unaugmented bow.
+
 ## Related Designs
 
 - [Augmented bow track with graded friction feedback](augmented-bow-track-graded-friction.md)

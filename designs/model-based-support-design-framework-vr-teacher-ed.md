@@ -43,6 +43,12 @@ The article proposes a design framework for model-based support in simulation-ba
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its model-based support as a three-phase arc around the VR simulation—pretraining preparation before immersion, in-simulation practice with virtual students, and post-simulation consolidation—mirroring the prebrief/enact/debrief sequence adapted to preservice teacher education
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretraining** (prepare): [Provide guidance](../elements/provide-guidance.md). Receives model-based support before immersion to prepare for pedagogical decision-making.
+2. **In-simulation practice** (practice): [Simulation](../elements/simulation.md). Makes pedagogical decisions when facing dilemmas while interacting with AI-powered virtual students.
+3. **Post-simulation** (consolidate): [Debrief](../elements/debrief.md). Consolidates the simulation experience after immersion.
+
 ## Related Designs
 
 - [Dual Empowerment (DE) framework: staged instructional integration of VR-based cognitive precision and authentic physical practice](dual-empowerment-framework.md)

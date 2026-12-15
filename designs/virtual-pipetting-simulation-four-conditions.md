@@ -44,6 +44,15 @@ The learning material was an adapted version of a simulation used by Petersen et
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): the simulation's two-part sequence runs the explicit-teaching arc in its setting: a virtual agent explains, models and guides students through the pipetting steps, then hands over to unaided serial-dilution performance checked with feedback on mistakes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial** (guided instruction): [Direct instruction](../elements/direct-instruction.md). A virtual agent explains, models, and guides students through the pipetting steps.
+2. **Test** (independent performance): [Simulation](../elements/simulation.md). Students perform a serial dilution alone in the virtual laboratory.
+3. **Feedback** (corrective feedback): [Provide Feedback](../elements/provide-feedback.md). Students receive feedback on the mistakes they make during the dilution.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

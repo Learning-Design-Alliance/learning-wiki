@@ -41,6 +41,14 @@ A lab kit built around a 50 mL EISCO CH0233B acrylic burette with 0.1 mL graduat
 ### Claims
 - Burette Drain Experiment 24 2S Slope Discontinuity [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mount and level the burette** (prepare): no wiki element named. Mount the burette vertically and check alignment with a smartphone bubble-level app.
+2. **Measure the geometry** (measure): no wiki element named. Measure the burette and stopcock diameters with calipers.
+3. **Run a drain trial** (experiment): [Experimentation](../elements/experimentation.md). Fill the burette, measure the static column height, and time the full drain to test the unsteady Bernoulli equation.
+4. **Repeat the drain** (repeat): no wiki element named. Repeat the full drain at least 12 times to collect repeated runs.
+5. **Analyze uncertainty** (analyze): [Data Analysis](../elements/data-analysis.md). Run a statistical uncertainty analysis across the repeated drain runs.
+
 ## Related Designs
 - 
 

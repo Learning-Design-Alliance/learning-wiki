@@ -42,6 +42,18 @@ The article describes a faculty development curriculum structure combining multi
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the faculty development program so clinical teachers first learn teaching principles in lectures, then observe role models in outstanding teaching cases, then rehearse via scenario writing and amendment with videotaped feedback, and finally are summatively assessed in an OSTE
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory lectures** (instruct): [Direct instruction](../elements/direct-instruction.md). Learn teaching theories and general rules through lectures.
+2. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Participate in large- and small-group discussions on the teaching principles.
+3. **Role-model observation** (demonstrate): [Modeling](../elements/modeling.md). Observe the actions of role models in outstanding teaching cases.
+4. **Scenario writing** (apply): [Practice](../elements/practice.md). Write and amend scenarios for their actual teaching units.
+5. **Videotaped feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Have their teaching videotaped so it can provide feedback.
+6. **OSTE evaluation** (assess): [Summative Assessment](../elements/summative-assessment.md). Complete an OSTE as summative evaluation of the program.
+
 ## Related Designs
 - 
 

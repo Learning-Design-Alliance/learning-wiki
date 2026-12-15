@@ -40,6 +40,14 @@ The article describes a quality-controlled development process for RLOs based on
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Storyboard development** (develop): no wiki element named. Develop written templates of proposed content through an iterative development cycle.
+2. **Expert storyboard review** (expert review): [Peer Review](../elements/peer-review.md). Send storyboards to academic experts who check accuracy and appropriateness using a structured proforma.
+3. **Prototype build** (build): no wiki element named. Build a prototype of the RLO.
+4. **Second peer review and student evaluation** (second review): [Peer Review](../elements/peer-review.md). Put the prototype RLO through a second internal expert peer review and evaluation by students.
+5. **Packaging and release** (release): no wiki element named. Package the RLO and release it once the reviews pass.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The e-learning element was created on the open source management system OpenOLAT
 ### Claims
 - [E Learning Engagement Before Birth Course](../claims/e-learning-engagement-before-birth-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning objectives** (orient): no wiki element named. Encounter the learning objectives collected with the LOOOP platform before the content.
+2. **Videos and texts** (instruct): [Demonstration](../elements/demonstration.md). Watch five videos with accompanying texts on definition, diagnosis and manual measures, including a 3D-animated training program.
+3. **HELPERR scheme** (scaffold): no wiki element named. Learn the HELPERR scheme for managing shoulder dystocia.
+4. **Self-assessment quiz** (assess): [Self-Assessment](../elements/self-assessment.md). Complete a self-assessment quiz that follows the course.
+
 ## Related Designs
 - 
 

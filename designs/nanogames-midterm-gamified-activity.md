@@ -42,6 +42,16 @@ Nanogames is a midterm assessment component intertwining a traditional examinati
 ### Claims
 - [Gamification Activity Satisfaction Nanogames Nanotechstart](../claims/gamification-activity-satisfaction-nanogames-nanotechstart.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual course test** (assess): [Summative Assessment](../elements/summative-assessment.md). Students take a 25-minute, 25-question test on course content before any team play.
+2. **Team formation** (organize): no wiki element named. Students form teams of 2-3 with leadership roles assigned by the orchestrating educators.
+3. **Web-based game rounds** (compete): [Gamification](../elements/gamification.md). Teams compete in a series of web-based games while real-time leaderboards display group scores between activities.
+4. **Alphabet Game finale** (culminate): [Gamification](../elements/gamification.md). The top two teams advance to a quiz-show-style finale worth bonus points.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

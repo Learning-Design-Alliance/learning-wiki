@@ -41,6 +41,12 @@ A recruitment framework in which candidates are shown both positive and negative
 - [Tpis Intentions No Significant Change](../claims/tpis-intentions-no-significant-change.md) [+M]
 - [Tpis Module No Overall Attitude Change](../claims/tpis-module-no-overall-attitude-change.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Realistic preview** (expose): no wiki element named. Shows year 3 physics undergraduates both the positive and the negative aspects of teaching so they form realistic expectations of the role.
+2. **Authentic placement** (immerse): no wiki element named. Exposes students to authentic, realistic aspects of the teaching job, including its difficulties, rather than an overly optimistic presentation.
+3. **Fit judgement** (decide): [Decision-Making](../elements/decision-making.md). Learners judge whether secondary physics teaching fits their preferences, supporting informed career decision-making.
+
 ## Related Designs
 - 
 

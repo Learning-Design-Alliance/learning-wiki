@@ -43,6 +43,20 @@ The article proposes a debate model for yellow book learning structured in three
 
 ### Claims
 
+## Patterns Used
+- [Debate](../patterns/debate.md): running the classroom strand as a moderated debate between supporter and denier parties on a pre-published controversial theme, so santri learn to build strong arguments in yellow book study
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided independent study** (prepare): no wiki element named. Learners study the yellow book texts independently under guidance before group activity.
+2. **Readiness briefing** (orient): no wiki element named. Learning readiness is communicated to open the classroom strand.
+3. **Strategy development** (plan): [Argument Construction](../elements/argument-construction.md). Learners develop strategies for seeking strong arguments on the controversial problem.
+4. **Debate implementation** (perform): [Structured Debate](../elements/structured-debate.md). Learners argue as opposing supporter and denier parties under a neutral moderator with time discipline.
+5. **Monitoring** (track): no wiki element named. The debate process is monitored as it unfolds.
+6. **Evaluation** (assess): [Summative Assessment](../elements/summative-assessment.md). Formative and summative evaluation judge the debate learning.
+7. **Revision** (refine): no wiki element named. The model and learning are revised based on evaluation.
+8. **Dormitory activity** (consolidate): no wiki element named. Learners continue activity in the dormitory, culminating in new knowledge, professional attitude, and readiness to teach or preach.
+
 ## Related Designs
 - 
 

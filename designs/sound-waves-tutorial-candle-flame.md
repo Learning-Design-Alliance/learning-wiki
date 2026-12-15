@@ -43,6 +43,13 @@ The sound Tutorial is a one-hour University of Washington-style group activity t
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): students observe the concrete phenomenon (candle-flame video), then re-describe that same event in displacement-time graphs from the VideoPoint data and translate between observation and graphical form to derive period, phase difference, and wavelength
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict and view** (predict, observe): [Prediction](../elements/prediction.md). Students commit to predictions, then watch a digitised video of a single candle's motion driven by a loudspeaker's sound wave.
+2. **Graph the data** (analyze): [Data Analysis](../elements/data-analysis.md). Students graph previously collected VideoPoint data to find the oscillation period.
+3. **Develop phase difference** (represent): [Representational Drawing](../elements/representational-drawing.md). Students sketch displacement-time graphs for two candles to build the idea of phase difference.
+4. **Extend to wavelength** (extend): no wiki element named. Students extend their reasoning to many candles in a Gedankenexperiment to find wavelength.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ A four-hour e-learning course on delirium developed by a commercial publisher wi
 - [E Learning Delirium Course Improved Nurse Knowledge](../claims/e-learning-delirium-course-improved-nurse-knowledge.md) [+M]
 - [High Participation Rate Nursing E Learning](../claims/high-participation-rate-nursing-e-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline knowledge test** (measure starting knowledge): [Assess performance](../elements/assess-performance.md). Take a baseline knowledge test before starting the course chapters.
+2. **Work through chapters** (deliver content): no wiki element named. Move through seven chapters covering clinical features, risk factors, diagnostics, prevention and treatment.
+3. **Case studies** (apply knowledge): [Case Study](../elements/case-study.md). Work through case studies to facilitate the learning experience.
+4. **Short self-assessment tests** (self-check understanding): [Self-Assessment](../elements/self-assessment.md). Take short tests for self-assessment during the course.
+5. **Final knowledge test** (measure mastery): [Summative Assessment](../elements/summative-assessment.md). Complete a final knowledge test at the end of the course.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ Academically Productive Talk is a classroom discussion facilitation approach com
 - [Revoicing Agent Significant Learning Gains 9Th Grade](../claims/revoicing-agent-significant-learning-gains-9th-grade.md) [+M]
 - [Apt Strategy Effectiveness Context Specific](../claims/apt-strategy-effectiveness-context-specific.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **APT move instruction** (prepare): [Provide guidance](../elements/provide-guidance.md). Students are taught the APT facilitation moves before any online interaction so agent moves can model the discussion style.
+2. **Publicize reasoning** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Lower-demand self-oriented representational moves draw out each learner's own reasoning and make it public.
+3. **Transactive exchange** (challenge): no wiki element named. Higher-demand other-oriented, transformational, conflict-oriented moves have learners engage with and build on peers' reasoning.
+
 ## Related Designs
 - 
 

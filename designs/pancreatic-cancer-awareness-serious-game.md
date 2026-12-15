@@ -47,6 +47,16 @@ A digital serious game co-designed with 22 experts and developed with Focus Game
 - [Participants Rated Pancreatic Game Favourably](../claims/participants-rated-pancreatic-game-favourably.md) [+M]
 - [Pre- to post-test gains in symptom awareness and help-seeking intentions did not differ significantly by previous knowledge or experience of pancreatic cancer, gender, or age group.](../claims/no-group-differences-in-game-awareness-gains.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-game questionnaire** (baseline measure): [Assess performance](../elements/assess-performance.md). Complete the questionnaire embedded in the game site before playing.
+2. **Anatomy tile gameplay** (interactive practice): [Learning Mechanic](../elements/learning-mechanic.md). Select tiles on the 15-tile anatomy diagram, answer questions, and progress based on correct responses.
+3. **Symptom list recap** (reinforce): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). See a list of the most common pancreatic cancer symptoms after the game.
+4. **Post-game questionnaire** (outcome measure): [Assess performance](../elements/assess-performance.md). Complete the post-questionnaire immediately after game play.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

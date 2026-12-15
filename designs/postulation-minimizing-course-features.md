@@ -41,6 +41,15 @@ The article enumerates the essential features of its approach: field equations a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mathematical review** (prepare): no wiki element named. Reviews vector algebra and calculus, particularly Helmholtz theorem, before the theory begins.
+2. **Field-source observations** (anchor): no wiki element named. Anchors the phenomenological realm in elementary experimental observations on field sources.
+3. **Equations from the start** (propose): no wiki element named. Proposes the field equations from the beginning in Maxwell's format, before details are derived.
+4. **Deriving the theory** (derive): [Direct instruction](../elements/direct-instruction.md). Derives Maxwell's equations unambiguously from trivial principles and elementary experimental observations.
+5. **Side-by-side phenomenology** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Presents electric and magnetic phenomenology side by side to overcome fragmentation and save class time.
+6. **Extending the formalism** (transfer): no wiki element named. Extends the same formalism beyond electromagnetism to other vector fields.
+
 ## Related Designs
 - 
 

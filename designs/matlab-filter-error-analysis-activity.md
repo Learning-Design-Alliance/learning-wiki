@@ -39,6 +39,13 @@ A MATLAB-based filter implementation activity set after the Fourier-transform se
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario briefing** (Present problem): [Problem Presentation](../elements/problem-presentation.md). Students are told a previous designer filtered a signal to remove noise but did so sub-optimally.
+2. **Diagnose the prior design** (Find the error): [Erroneous Examples](../elements/erroneous-examples.md). Students analyze the prior designer's flawed filter work and report the error made.
+3. **Justify optimal criteria** (Argue criteria): no wiki element named. Students state and defend the criteria for an optimal filtering solution.
+4. **Timed solution** (Perform under constraint): no wiki element named. Students solve and report the filter error-analysis within a strict time limit.
+
 ## Related Designs
 - 
 

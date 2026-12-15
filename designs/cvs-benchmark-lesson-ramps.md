@@ -41,6 +41,12 @@ The benchmark lesson is a classroom instructional unit that translates the labor
 - [Classroom Cvs Instruction Interview Gains](../claims/classroom-cvs-instruction-interview-gains.md) [+M]
 - [Classroom Worksheet Cvs Gains](../claims/classroom-worksheet-cvs-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploratory group experiments** (explore): [Experimentation](../elements/experimentation.md). Students explore the ramps materials in groups of 3 to 5, recording setups and outcomes on preformatted worksheets.
+2. **Whole-class expository instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). The teacher delivers about 20 minutes of expository instruction, initiating reflective discussion on a bad comparison, modeling correct thinking, testing understanding, reinforcing correct thinking, and summarizing the rationale.
+3. **Application experiments** (apply): [Practice](../elements/practice.md). Groups run further hands-on ramp experiments applying the control of variables strategy, without corrective feedback from the teacher.
+
 ## Related Designs
 - 
 

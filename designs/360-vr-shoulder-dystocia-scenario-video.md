@@ -41,6 +41,12 @@ An immersive 360°-VR scenario developed to explore all obstetrical maneuvers ne
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immerse in the delivery room** (situate): no wiki element named. The learner dons the standalone Quest 2 and moves freely within the centrally filmed delivery room.
+2. **Recognize the dystocia** (present case): [Problem Scenario](../elements/problem-scenario.md). The scripted delivery of a G1P0 patient with gestational diabetes unfolds until the turtle sign reveals shoulder dystocia.
+3. **Observe the HELP-RER sequence** (demonstrate): [Demonstration](../elements/demonstration.md). The video walks learners through the HELP-RER maneuver sequence, including the Gaskin and Wood maneuvers.
+
 ## Related Designs
 - 
 

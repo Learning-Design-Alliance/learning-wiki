@@ -39,6 +39,17 @@ The authors' development model combining the ADDIE instructional design model (A
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analysis** (Analyze requirements): no wiki element named. Begins the life cycle by analyzing needs before anything is designed.
+2. **Design** (Design courseware): no wiki element named. Follows analysis with the design of the interactive physics courseware.
+3. **Development** (Build prototype): no wiki element named. Builds the courseware with rapid prototyping inserted into this phase.
+4. **Implementation** (Implement instruction): [Formative Assessment](../elements/formative-assessment.md). Puts the courseware into use with formative assessment elements.
+5. **Evaluation** (Validate effectiveness): [Summative Assessment](../elements/summative-assessment.md). Validates the effectiveness of the finished product through summative evaluation.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 
 - [ADDIE instructional design model guiding the phased development of an AI-based learning tool](addie-model-guided-vega-development.md)

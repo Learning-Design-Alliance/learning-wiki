@@ -39,6 +39,12 @@ The study used fourteen low-fidelity simulated clinical scenarios of acutely dec
 ### Claims
 - [Time Constraint Medium Large Effect Resident Scenario Performance](../claims/time-constraint-medium-large-effect-resident-scenario-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Untimed scenario** (baseline performance): [Simulation](../elements/simulation.md). Perform a low-fidelity simulated clinical scenario of an acutely decompensating patient without any time limit.
+2. **Timed scenario** (timed performance): [Simulation](../elements/simulation.md). Perform the matched scenario again under a disclosed time constraint of seven to 14 minutes.
+3. **Scored performance** (assessment): [Assess performance](../elements/assess-performance.md). Have the recorded performance scored on scenario-specific sheets covering evaluation, diagnostics, interventions, and activation.
+
 ## Related Designs
 - 
 

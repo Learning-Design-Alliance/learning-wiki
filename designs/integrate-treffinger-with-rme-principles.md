@@ -40,6 +40,15 @@ The article recommends that elementary school teachers use the integration of th
 ### Claims
 - [Treffinger Rme Better Creative Thinking And Math Outcome Simultaneously](../claims/treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose realistic problems** (present): [Problem Presentation](../elements/problem-presentation.md). Teacher poses realistic mathematics problems drawn from students' real life.
+2. **Ability-based group discussion** (collaborate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teacher organizes ability-based group discussion in which students work on the problems together.
+3. **Guided autonomous construction** (guide): [Provide guidance](../elements/provide-guidance.md). Teacher provides guidance so students construct problems and solutions autonomously.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - 
 

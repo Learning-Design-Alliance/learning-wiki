@@ -38,6 +38,16 @@ Two multimedia treatment packages were "developed by the researchers and program
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lesson objectives** (orient): no wiki element named. Opens each lesson with on-screen objectives before the animation.
+2. **Concept animations** (explain): [Multimedia Instruction](../elements/multimedia-instruction.md). Animates the major solid geometry concepts, with narration in AN or on-screen text in AT.
+3. **Examples and illustrations** (model): [Provide guidance](../elements/provide-guidance.md). Presents examples and illustrations in animation format.
+4. **Quizzes** (assess): [Assess performance](../elements/assess-performance.md). Has learners complete quizzes on the solid geometry topics.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+
 ## Related Designs
 - 
 

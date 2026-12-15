@@ -49,6 +49,16 @@ The model's instruction process is enacted as a seven-step sequence in which the
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running the innovation work as a project launched by a teacher-specified problem, with teams planning and creating a tangible innovation, then testing, presenting, improving, and publicizing it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem specification** (launch): no wiki element named. The teacher specifies the problem that launches the innovation work.
+2. **Plan and design** (plan): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Learners work together, supported by cloud technology and the teacher's advice, to plan and design a response.
+3. **Create** (produce): [Act](../elements/act.md). Learners move from planning into producing their innovations using cloud technology.
+4. **Check and test** (verify): no wiki element named. Learners check and test the innovations they have created.
+5. **Present** (share): no wiki element named. Learners present their innovations to other learners to exchange knowledge and gain creative inspiration.
+6. **Improve and evaluate** (refine): [Model Revision](../elements/model-revision.md). Learners improve and evaluate their innovations in light of what they learned from presenting.
+7. **Publicize** (publish): [Public Product](../elements/public-product.md). Learners publicize their innovations to audiences beyond the course, including academic publication.
+
 ## Examples
 -
 

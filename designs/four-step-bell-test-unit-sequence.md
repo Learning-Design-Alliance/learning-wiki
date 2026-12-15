@@ -41,6 +41,16 @@ The article proposes a lesson-level sequence for the Bell test that begins with 
 ### Claims
 - Chsh Maximal Violation Pi Over 4 [+M]
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): students enact Bell-test measurements through the entangled-pair game and then debrief by comparing their initial locality/realism intuitions with the data they gathered
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Elicit intuitions** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students discuss their own concepts of locality and realism.
+2. **Introduce CHSH formalism** (instruct): no wiki element named. The lesson introduces dichotomous outcomes and the CHSH quantity.
+3. **Play the entangled-pair game** (measure): [Simulation](../elements/simulation.md). Students perform all measurements on entangled pairs using the game.
+4. **Compare intuition with data** (analyze): [Data Analysis](../elements/data-analysis.md). Students compare their initial intuition with the data and analyze the implications of the violation.
+
 ## Related Designs
 
 - [Three-module progression of increasing difficulty from Bell-Wigner to original Bell to CHSH inequalities](three-module-bell-inequality-progression.md)

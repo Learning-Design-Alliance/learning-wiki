@@ -52,6 +52,13 @@ The CBLC is a single-session, approximately two-hour synchronous online simulati
 - [Satisfaction was lowest for technical aspects and time management items](../claims/cblc-satisfaction-lowest-technical-items.md) [-W]
 - [The satisfaction survey showed excellent internal consistency while the competence questionnaire showed borderline reliability](../claims/cblc-instrument-reliability-contrast.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (self-directed preparation): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Study the validated clinical case distributed a month before the live session.
+2. **Case Presentation** (presenting solutions): [Case-Based Learning](../elements/case-based-learning.md). Challenger Universities present their case solutions to the assembled universities.
+3. **Peer Review** (peer critique): [Peer Review](../elements/peer-review.md). Challenger Universities peer-review the presented case solutions under moderator guidance.
+4. **Collaborative Q&A** (moderated discussion): no wiki element named. Observer Universities join the moderator-led Q&A on the case.
+
 ## Related Designs
 - 
 

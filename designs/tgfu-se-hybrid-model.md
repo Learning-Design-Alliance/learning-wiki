@@ -52,6 +52,13 @@ The article presents the hybrid TGfU-SE model as a game-centered curricular mode
 ## Patterns Used
 - [Season Format with Persisting Teams and Culminating Event](../patterns/season-format-with-persisting-teams-and-culminating-event.md): structuring the PE unit as an SE season — fixed heterogeneous teams with duty roles, training on skills and tactics, scheduled formal competition with record keeping, and a culminating event — to provide the authentic game situations in which students apply TGfU tactics and motor skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join a season team** (affiliation): no wiki element named. Students are placed in fixed heterogeneous teams, with duty roles, that they keep for all activities and competitions across the unit.
+2. **Train through modified games** (training): [Practice](../elements/practice.md). Students build tactical awareness, decision-making and skill execution by playing modified TGfU games.
+3. **Formal competition** (application): [Application](../elements/application.md). Fixed teams meet in scheduled formal games with record keeping, so students apply tactics and motor skills in authentic game situations.
+4. **Culminating event** (celebration): no wiki element named. The season closes in a festive culminating event where teams perform together one last time.
+
 ## Related Designs
 - [Tgfu Se Model Fidelity Checks](../claims/tgfu-se-model-fidelity-checks.md)
 

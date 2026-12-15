@@ -37,6 +37,17 @@ The DCP is a ten-activity program (theoretical-practical) delivered over 20 cons
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Human Rights** (Orient): no wiki element named. Opens the ten-activity rotation with a theoretical session on the human rights of people with disabilities.
+2. **Information about Paralympic Games** (Inform): no wiki element named. Gives campers a 35-minute theoretical session about the Paralympic Games.
+3. **Boccia** (Practice): [Physical Education](../elements/physical-education.md). Children play the Paralympic sport of boccia in a 35-minute practical activity.
+4. **Classification** (Explain): no wiki element named. Children learn how Paralympic classification groups athletes in a theoretical-practical session.
+5. **Wheelchair Rugby and Athletics** (Practice): [Physical Education](../elements/physical-education.md). Children try out wheelchair rugby and athletics through structured physical activity.
+6. **Accessibility games** (Apply): [Practice](../elements/practice.md). Children play games that put accessibility awareness into action.
+7. **Swimming and Wheelchair Basketball** (Practice): [Physical Education](../elements/physical-education.md). Children play swimming and wheelchair basketball as the remaining sport activities of the rotation.
+8. **Drawing** (Consolidate): [Representational Drawing](../elements/representational-drawing.md). Children close the program by drawing to express their awareness and understanding of children with physical disabilities.
+
 ## Related Designs
 - 
 

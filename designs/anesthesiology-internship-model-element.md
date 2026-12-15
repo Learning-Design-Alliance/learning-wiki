@@ -45,6 +45,12 @@ A clinical education model in which final-term anesthesiology students who have 
 - [Anesthesia Internship Strengths Interaction Confidence](../claims/anesthesia-internship-strengths-interaction-confidence.md) [+M]
 - [Anesthesia Internship Weaknesses Instrument Fatigue](../claims/anesthesia-internship-weaknesses-instrument-fatigue.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundation courses** (prepare): no wiki element named. Build sufficient skills and knowledge in basic courses so students reach appropriate competence before the internship.
+2. **Supervised clinical shifts** (guided practice): [Guided Practice](../elements/guided-practice.md). Complete clinical courses with an instructor present in the operating rooms.
+3. **Independent clinical shifts** (independent practice): no wiki element named. Work hospital wards on their own while remaining under direct anesthesiology supervision.
+
 ## Related Designs
 - 
 

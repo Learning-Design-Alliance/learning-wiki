@@ -41,6 +41,17 @@ The article's course artifact consisted of "four interactive sessions, each thre
 - [Blind Instructor Course Confidence Gains](../claims/blind-instructor-course-confidence-gains.md) [+M]
 - [Blind Learners Qualitative Themes](../claims/blind-learners-qualitative-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access materials in advance** (prepare): no wiki element named. Receive the setup guide, slides, R scripts, and tactile graphics ahead of the sessions.
+2. **Set up an accessible environment** (configure): no wiki element named. Set up an accessible data science working environment with support from the instructors.
+3. **Learn data science fundamentals** (instruct): no wiki element named. Observe R for data science work modeled by a blind expert instructor.
+4. **Explore and visualize data** (practice): [Data Analysis](../elements/data-analysis.md). Explore data and build multimodal visualizations with ggplot2 and MAIDR.
+5. **Create your own visualizations** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Build personalized multimodal data visualizations independently.
+
+## Principles Applied
+- [Instructor Accessibility](../principles/instructor-accessibility.md)
+
 ## Related Designs
 - 
 

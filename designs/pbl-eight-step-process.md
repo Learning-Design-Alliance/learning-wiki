@@ -43,6 +43,21 @@ The article describes PBL as a constructivist, self-directed learning process co
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running healthcare professional-education units as a problem-first, self-directed cycle: an unstructured problem arouses doubt, prior knowledge and questions are raised and scoped, then learners plan, conduct, and share research before concluding
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem encounter** (present problem): [Problem Presentation](../elements/problem-presentation.md). Meets an unstructured problem situation developed by the teacher that arouses doubt.
+2. **Prior knowledge activation** (activate prior knowledge): [Retrieval](../elements/retrieval.md). Recalls what is already known before studying the problem.
+3. **Question raising** (generate questions): [Question Formulation](../elements/question-formulation.md). Raises questions about the problem to guide inquiry.
+4. **Knowledge scoping** (define scope): no wiki element named. Defines the scope of knowledge needed to address the problem.
+5. **Research planning** (plan inquiry): no wiki element named. Proposes a plan for acquiring the needed information.
+6. **Research conduct** (investigate): [Inquiry and Research](../elements/inquiry-and-research.md). Carries out the plan to gather information.
+7. **Information sharing** (share findings): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Shares gathered information with peers in the cooperative process.
+8. **Concluding** (draw conclusions): no wiki element named. Concludes the cycle, building problem-solving skill through critical thinking.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

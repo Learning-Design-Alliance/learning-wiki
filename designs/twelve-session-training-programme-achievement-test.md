@@ -40,6 +40,11 @@ The researcher prepared a special research plan in Maths using the established m
 
 - [A training programme consolidating process training and task analysis improved maths achievement of female pupils with learning disorders more than ordinary teaching in KSA](../claims/process-task-analysis-programme-improves-maths-achievement-learning-disorders.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training programme** (train): no wiki element named. Work through 12 training sessions consolidating process training and task analysis, with varied activities.
+2. **Achievement test** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit the 30-item achievement test on the statistics and probability unit.
+
 ## Related Designs
 - 
 

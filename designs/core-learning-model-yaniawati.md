@@ -42,6 +42,13 @@ The CORE model is a discussion-based learning model with four teaching stages: C
 - [Core Model Improves Mathematical Communication](../claims/core-model-improves-mathematical-communication.md) [+M]
 - [Core Model Improves Mathematical Connection](../claims/core-model-improves-mathematical-connection.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Connecting** (activate): no wiki element named. Students connect old and new information to open the stage.
+2. **Organizing** (structure): [Peer Discussion](../elements/peer-discussion.md). Organize ideas in group work where students give input to peers.
+3. **Reflecting** (rethink): [Class Discussion](../elements/class-discussion.md). Rethink what was learned as groups present and other groups respond.
+4. **Extending** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Extend knowledge into new applications beyond the original context.
+
 ## Related Designs
 - 
 

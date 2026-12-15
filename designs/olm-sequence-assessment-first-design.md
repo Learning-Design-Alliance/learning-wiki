@@ -41,6 +41,13 @@ The OLM sequence is the instructional and measurement artifact of this research 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First AC attempt** (pretest): [Assess performance](../elements/assess-performance.md). Makes at least one attempt on the module's 1-2 multiple-choice assessment component before any instruction is unlocked.
+2. **Instructional component** (instruct): no wiki element named. Studies the module's instructional component once the required first attempt has been made.
+3. **Pass or exhaust attempts** (gate): [Mastery Progression](../elements/mastery-progression.md). Keeps attempting the AC until passing or using up all five attempts, which unlocks the next module.
+4. **Next module's first attempt** (measure transfer): [Transfer Tasks](../elements/transfer-tasks.md). Takes the next module's required first attempt, which assesses transfer of learning from the previous module's instruction.
+
 ## Related Designs
 - 
 

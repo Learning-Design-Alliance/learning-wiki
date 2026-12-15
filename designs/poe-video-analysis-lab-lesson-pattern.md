@@ -45,6 +45,14 @@ The lesson pattern uses two 75-minute computer laboratory lessons in which a wor
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring the worksheet tasks as predict–observe–explain cycles on the toss-up motion, with Tracker video analysis serving as the observation step in a computer-lab setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tool demonstration** (demonstration): [Demonstration](../elements/demonstration.md). A teacher shows how to use the Tracker software via projector before students work hands-on.
+2. **Guided setup** (guided practice): [Guided Practice](../elements/guided-practice.md). Students follow worksheet steps to open Tracker and load the toss-up video, with a second teacher circulating to help.
+3. **Predict** (prediction): [Prediction](../elements/prediction.md). The worksheet prompts students to commit to predictions about the toss-up motion before observing it.
+4. **Observe** (observation): [Data Analysis](../elements/data-analysis.md). Students analyze the toss-up video in Tracker, connecting real-life video to scientific graphs.
+5. **Explain** (explanation): no wiki element named. Students explain the toss-up motion from the graphed evidence, relating abstract physics concepts to real life.
+
 ## Related Designs
 
 - [Modified predict-observe-explain (POE) instructional design for scenario-based tutor lessons](modified-poe-scenario-tutor-lessons.md)

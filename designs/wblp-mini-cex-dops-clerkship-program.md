@@ -47,6 +47,15 @@ A workplace-based learning program layered onto a standard 9-week internal medic
 - [Universal mini-CEX and DOPS forms lacked specialty for differing departmental patient conditions](../claims/mini-cex-dops-lack-specialty.md) [-W]
 - [Subjective differences in scoring and inconsistent evaluation standards across educators compromised mini-CEX and DOPS usefulness](../claims/mini-cex-dops-scoring-subjectivity.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workplace clerkship** (apply skills): [Practice](../elements/practice.md). Rotates through six subspecialty departments doing clinical work across the 9-week clerkship.
+2. **Observed assessment** (assess performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Is observed and rated by a supervisor on real clinical encounters or procedures every 1–2 weeks via mini-CEX or DOPS.
+3. **Immediate feedback** (give feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives structured feedback (e.g., ask-tell-ask) from the supervisor right after each assessment.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

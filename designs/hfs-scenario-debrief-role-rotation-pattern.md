@@ -44,6 +44,13 @@ This pattern organizes each simulation session around a case presentation, a 15â
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): organizing each session as a case presentation/orientation, a real-time simulated pediatric emergency with rotating active-player roles, and a structured teacher-led debriefing of adequate and inadequate actions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case presentation** (orients): [Case Study](../elements/case-study.md). Presents the pediatric emergency case to orient the group before the scenario begins.
+2. **Simulated emergency** (enacts): [Simulation](../elements/simulation.md). Two active players manage a 15â€“20 minute pediatric emergency on the high-fidelity mannequin while the rest observe.
+3. **Debriefing** (reflects): [Debrief](../elements/debrief.md). Teachers discuss students' performances, pointing out adequate and inadequate actions and procedures.
+4. **Rotating roles** (rotates): no wiki element named. Students switch between active-player and observer roles with each scenario so all eventually perform.
+
 ## Related Designs
 - 
 

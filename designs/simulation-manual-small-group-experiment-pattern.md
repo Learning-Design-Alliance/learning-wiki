@@ -40,6 +40,13 @@ The instructional pattern places students in groups of two or three within large
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Program orientation** (Orient): [Provide guidance](../elements/provide-guidance.md). Learners use the manual's instructions and lexicon to get ready to run the simulator.
+2. **Small-group experiments** (Explore): [Simulation](../elements/simulation.md). Pairs or trios work through the manual's seven sets of prepared experiments in the interactive computer program.
+3. **Large-group review pauses** (Consolidate): [Class Discussion](../elements/class-discussion.md). Facilitators pause the small-group work for review of findings with the whole facilitated group.
+4. **Optional out-of-class simulator** (Extend): [Simulation](../elements/simulation.md). Learners may continue with the ICU simulator portion on their own after the session.
+
 ## Related Designs
 
 - [Interactive computational modelling workshop activities in pairs with guided protocols and embedded video support](computational-modelling-workshop-activity-pattern.md)

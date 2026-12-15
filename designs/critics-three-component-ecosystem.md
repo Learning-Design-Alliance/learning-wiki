@@ -43,6 +43,13 @@ The CRITICS approach integrates machine translation and educational technology a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Native-language scientific content** (translate): no wiki element named. Reads scientific knowledge machine-translated into their native language.
+2. **Structured TLS resources** (instruct): no wiki element named. Learns from structured educational resources generated from the translated scientific literature.
+3. **Automatic assessment** (assess): [Assess performance](../elements/assess-performance.md). Is assessed by the LLM-based automatic assessor built into the resources.
+4. **Improvement loop** (iterate): no wiki element named. Continues the cycle as assessment results feed back into translation, resources, and criteria.
+
 ## Related Designs
 
 - [Teaching and Learning Sequence (TLS) generator transforming translated scientific literature into structured educational resources](tls-generator-translated-scientific-literature.md)

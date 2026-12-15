@@ -39,6 +39,12 @@ A 60-minute seminar in which all four tutors refreshed their PBL experience and 
 ### Claims
 - [Facilitative Nonfacilitative Tutoring Styles](facilitative-nonfacilitative-tutoring-styles.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Refresh PBL experience** (reactivate): no wiki element named. The four tutors begin the seminar by refreshing their PBL experience.
+2. **Familiarize with tutoring styles** (introduce): [Provide guidance](../elements/provide-guidance.md). Tutors familiarize themselves with the facilitative and non-facilitative tutoring styles under expert supervision.
+3. **Verify style enactment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). At the seminar's end, video-analysis checks whether tutors can correctly act in the different styles.
+
 ## Related Designs
 - 
 

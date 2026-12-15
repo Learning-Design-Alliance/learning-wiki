@@ -41,6 +41,15 @@ A lesson-level design pattern in which preservice teachers prepare and deliver a
 ### Claims
 - [Mtis Treatment Improves Preservice Mathematics Ability](../claims/mtis-treatment-improves-preservice-mathematics-ability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Component lecture** (introduce): [Direct instruction](../elements/direct-instruction.md). A lecture explains and demonstrates the seven components of a math-enhanced lesson.
+2. **Standards assignment** (assign): no wiki element named. Each preservice teacher is assigned specific cross-referenced NCTM sub-standards to build into a lesson.
+3. **Lesson preparation** (prepare): no wiki element named. Preservice teachers prepare agricultural lessons that incorporate the seven math-enhanced components.
+4. **Peer micro-teaching** (deliver): [Peer Teaching](../elements/peer-teaching.md). Preservice teachers deliver their math-enhanced agricultural lessons to their peers in the methods course.
+5. **Student role-play** (enact): [Role-Playing](../elements/role-playing.md). Peers act as secondary students while a preservice teacher delivers the lesson.
+6. **Observational learning** (observe): [Demonstration](../elements/demonstration.md). Preservice teachers learn by watching their peers teach the lessons.
+
 ## Related Designs
 - 
 

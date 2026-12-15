@@ -47,6 +47,17 @@ A service-learning project in the required course Didactics of Secondary Music E
 - [76.19% of trainees came to value the identity-building role of musical styles through the service-learning project](../claims/sl-identity-building-musical-styles-76.md) [+M]
 - [SL outcomes vary by study cycle, area of study, and prior participation in university service activities](../claims/sl-outcome-moderators-cycle-area-prior-service.md) [~M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): The course is built around a real service project—preservice teachers plan and deliver ICT-based music didactic support to secondary students at a public school—so they meet an authentic community need (digital literacy during COVID) while achieving their own academic goals in digital competence and didactic unit design
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design ICT didactic units** (create): [Digital Tools](../elements/digital-tools.md). Preservice teachers elaborate music didactic units for a secondary school using ICT tools.
+2. **Build ICT-adapted repertoire** (produce): no wiki element named. They create a didactic musical repertoire adapted to ICTs.
+3. **Explore social sharing** (examine): no wiki element named. They examine the possibilities of sharing these materials on social networks.
+4. **School service** (apply): [Application](../elements/application.md). They assist high school students twice a month at one public school.
+5. **Relay results** (disseminate): no wiki element named. Project results are relayed on one of the university's YouTube channels.
+
 ## Related Designs
 
 - [RICT case study: pre-service teacher-training course as testbed for the topologies](rict-case-study-topologies-testbed.md)

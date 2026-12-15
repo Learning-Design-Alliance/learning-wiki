@@ -39,6 +39,12 @@ The article describes a laboratory exercise design in which the known accuracy p
 ### Claims
 - Power Factor Methods Accuracy Needs Matching Non Inductive Resistance [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-experiment preparation** (prepare): no wiki element named. Students are prepared to explore the stated, analyzable accuracy limitations of the ammeter and voltmeter methods.
+2. **Experiment** (explore): [Experimentation](../elements/experimentation.md). Students carry out the power-factor laboratory exercise, treating the methods' accuracy problems as the lesson itself.
+3. **Post-experiment simulation** (consolidate): [Simulation](../elements/simulation.md). Students work through a simulation to understand how practical measurement diverges from theoretical results.
+
 ## Related Designs
 - 
 

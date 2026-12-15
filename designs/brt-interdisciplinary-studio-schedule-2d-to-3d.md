@@ -48,6 +48,15 @@ The course schedule structures a 14-week studio progressing from simple to compl
 
 - [Six-phase assignment process mapped to BRT cognitive steps](brt-six-phase-assignment-process.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interdisciplinary clue** (pose problem): [Problem Scenario](../elements/problem-scenario.md). Receive a weekly clue from a different discipline as the design problem to work on.
+2. **2D studio weeks** (build foundation): [Creating Visual Representations](../elements/creating-visual-representations.md). Produce two-dimensional works that establish visual perception and design principles.
+3. **Relief and folding transition** (bridge dimensions): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Make relief and folding works that move learners from 2D into 3D thinking.
+4. **3D studio weeks** (extend complexity): no wiki element named. Produce three-dimensional works applying design principles and elements at higher complexity.
+5. **Oral design explanation** (justify work): no wiki element named. Explain designs orally, exemplifying the discovered clues that informed them.
+6. **Iterative schedule adjustment** (adapt pacing): [Formative Assessment](../elements/formative-assessment.md). Have instructors observe learning speed and level and update the schedule accordingly.
+
 ## Examples
 
 - [Use discipline-specific clues as design problems to foster analyze and evaluate steps](../strategies/discipline-clues-as-design-problems.md)

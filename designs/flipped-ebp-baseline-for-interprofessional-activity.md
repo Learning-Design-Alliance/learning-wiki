@@ -41,6 +41,14 @@ The project used a flipped classroom format in which "online learning modules we
 - [Online Ebp Modules Improve Aft Scores](../claims/online-ebp-modules-improve-aft-scores.md) [+M]
 - [Ebp Gains Not Retained After In Person Activity](../claims/ebp-gains-not-retained-after-in-person-activity.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online EBP modules** (Build baseline): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete the same shared online EBP modules at their own rate to reach a uniform EBP knowledge baseline before the in-person session.
+2. **In-person case activity** (Apply EBP): [Case-Based Learning](../elements/case-based-learning.md). Work in a facilitated small group on a case to develop an evidence-supported interprofessional plan of care.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

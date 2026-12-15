@@ -43,6 +43,15 @@ A six-session classroom intervention structured around the three phases of the S
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): structures the six sessions around the plan–monitor–evaluate cycle, using strategy checklists for goal setting, monitoring (error handling, help seeking, time) and self-evaluation applied to math exercises
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan** (goal setting): no wiki element named. Set goals for the coming math work using a planning checklist.
+2. **Monitor** (monitored practice): [In-Class Activities](../elements/in-class-activities.md). Work math exercises while tracking error handling, help seeking and time with a monitoring checklist.
+3. **Evaluate** (self-evaluation): [Self-Assessment](../elements/self-assessment.md). Judge their performance on the math exercises against a self-evaluation checklist.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

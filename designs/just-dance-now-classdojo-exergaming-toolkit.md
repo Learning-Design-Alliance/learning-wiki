@@ -41,6 +41,15 @@ The intervention's technological toolkit comprised the Just Dance Now exergame (
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exergame dance** (practice): [Digital Tools](../elements/digital-tools.md). Students dance along to selected Just Dance Now exergame dances in Physical Education class.
+2. **Score entry** (record): [Assessment Mechanic](../elements/assessment-mechanic.md). Students enter their dance scores into the ad hoc Excel game board.
+3. **Points and badges** (reinforce): no wiki element named. Learners accumulate ClassDojo badges and points that can be consulted at any time.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

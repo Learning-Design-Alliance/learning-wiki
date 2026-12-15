@@ -40,6 +40,14 @@ The ILSC model (also called SSIPs) is an interactive learning model with coopera
 ### Claims
 - [Ilsc Model Enhances Mathematical Critical Thinking](../claims/ilsc-model-enhances-mathematical-critical-thinking.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (prepare): no wiki element named. Opens the lesson in the interactive cooperative setting.
+2. **Activity or problem solving** (construct): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students construct knowledge through problem solving in groups.
+3. **Presentation and discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Students present and discuss as the teacher facilitates interaction.
+4. **Closing** (consolidate): no wiki element named. Closes the lesson after presentation and discussion.
+5. **Assessment (before and after learning)** (assess): no wiki element named. Assesses mathematical critical thinking before and after learning.
+
 ## Related Designs
 
 - [Five-phase lesson structure for ILSC mathematics learning](ilsc-five-phase-lesson-structure.md)

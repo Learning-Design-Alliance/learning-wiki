@@ -41,6 +41,13 @@ A 1.5-hour formal training session for physician and nurse clinical tutors in pr
 - [Omp Workshop Increases Self Rated Competence](../claims/omp-workshop-increases-self-rated-competence.md) [+M]
 - [Omp Experienced Flexible Easy To Use Phc](../claims/omp-experienced-flexible-easy-to-use-phc.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **OMP key elements presentation** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the key elements of the One-Minute Preceptor model to the tutors.
+2. **Example video** (Model): [Demonstration](../elements/demonstration.md). Shows an example of the micro-skills in use before tutors try them.
+3. **Paired role-play** (Practice): [Role-Playing](../elements/role-playing.md). Tutors practise the micro-skills on each other in pairs, without an audience.
+4. **Laminated micro-skill cards** (Scaffold): [Provide guidance](../elements/provide-guidance.md). Cards with the micro-skills and example questions support the practice, with 'teach rule of thumb' placed last to reinforce feedforward.
+
 ## Related Designs
 - 
 

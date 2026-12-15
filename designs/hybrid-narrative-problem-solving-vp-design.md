@@ -41,6 +41,12 @@ The article's account of how its VP cases structure learning, combining the two 
 ### Claims
 - [Vp Sp Equivalent Prepost Attitude Change](../claims/vp-sp-equivalent-prepost-attitude-change.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient interview** (information gathering): [Question Formulation](../elements/question-formulation.md). Conducts an unstructured, unconstrained patient interview, asking filmed questions in any sequence and quantity.
+2. **Case progression** (decision making): [Decision-Making](../elements/decision-making.md). Progresses through the case as the narrative guides them and focuses on the impact of their decisions.
+3. **Feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives feedback tied to their progression through the case.
+
 ## Related Designs
 - 
 

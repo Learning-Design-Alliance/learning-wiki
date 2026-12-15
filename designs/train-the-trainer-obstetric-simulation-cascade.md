@@ -48,6 +48,14 @@ A cascaded training delivery model in which "training was cascaded down from mas
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Structuring the whole delivery model: master trainers run a 4-day train-the-trainer program to certify local facilitators, who then deliver the standardized simulation-based obstetric training to SHO clusters with refresher sessions and annual facilitator re-training to sustain the cascade
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Train-the-trainer program** (prepare facilitators): no wiki element named. Master trainers certified by EuSim or the Center for Medical Simulation run a 4-day train-the-trainer program for 14 local facilitators.
+2. **Certification assessment** (gatekeep delivery): [Summative Assessment](../elements/summative-assessment.md). Facilitator candidates are certified to cascade the training only after passing an assessment session, with 12 of 14 certified.
+3. **Simulation-based training** (train SHOs): [Simulation](../elements/simulation.md). Certified local facilitators deliver a 1-day (8 h) mono-professional simulation-based training to fixed clusters of 6 to 9 SHOs.
+4. **Refresher sessions** (sustain skills): [Spaced Repetition](../elements/spaced-repetition.md). SHO clusters return for half-day refresher sessions every 7 weeks to keep obstetric emergency skills current.
+5. **Annual facilitator refresher** (sustain cascade): no wiki element named. Local facilitators are offered a 1-day annual refresher training to keep the cascade going.
+
 ## Related Designs
 
 - [Train-the-trainer (TtT) cascade model for delivering MECC training at scale](ttt-cascade-model-mecc-at-scale.md)

@@ -40,6 +40,12 @@ The treatment consisted of ten sessions, each presenting one NLP topic: introduc
 ### Claims
 - [Nlp Instruction Improves Esp Reading Comprehension](../claims/nlp-instruction-improves-esp-reading-comprehension.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **NLP topic presentation** (present): [Direct instruction](../elements/direct-instruction.md). Each session opens by presenting one NLP topic, from introduction and presuppositions through finding the best strategy.
+2. **Medical text reading** (read): [Assigned Readings](../elements/assigned-readings.md). Learners read a pre-selected medical text from 'Reading Science and Medicine in English', applying their diagnosed sensory style.
+3. **Comprehension questions** (practice): [Practice Testing](../elements/practice-testing.md). Learners answer questions related to the medical text they just read.
+
 ## Related Designs
 - 
 

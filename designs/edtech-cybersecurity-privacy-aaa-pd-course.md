@@ -46,6 +46,16 @@ An online PD developed in Articulate Rise for K-12 administrators, technology fa
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): its four content modules are explicitly mapped to the AAA (Ask–Acquire–Appraise–Apply) framework, running the cycle's phases from scenario triggers through question, search and appraisal to wrap-up assessments that apply cybersecurity guidance to real-world school cases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Getting started** (orient): no wiki element named. Begin the course with a getting-started module before any content.
+2. **Pre-test and self-assessment** (baseline): [Self-Assessment](../elements/self-assessment.md). Take a pre-test and self-assess prior knowledge before the four content modules.
+3. **Ask** (trigger): [Problem Scenario](../elements/problem-scenario.md). Open each content module with a scenario trigger that raises a question.
+4. **Acquire** (instruct): no wiki element named. Work through each module's overview, objectives, and informative videos.
+5. **Appraise** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). Search and appraise sources, building vendor questioning skills.
+6. **Apply** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Complete wrap-up scenario-based assessments applying cybersecurity guidance to real-world school cases.
+7. **Knowledge checks with feedback** (check): [Provide Feedback](../elements/provide-feedback.md). Complete ongoing knowledge checks with feedback delivered through professional characters.
+
 ## Related Designs
 
 - [Seven-module progressive course structure with longitudinal manuscript preparation](seven-module-progressive-srma-course-structure.md)

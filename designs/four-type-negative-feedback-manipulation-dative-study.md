@@ -39,6 +39,12 @@ The study operationalizes negative feedback as four distinct types assigned betw
 ### Claims
 - [Negative Feedback Types Dative Alternation Experiment](../claims/negative-feedback-types-dative-alternation-experiment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target-structure training** (prepare): no wiki element named. Learners are first trained on the target structure so that errors can be elicited.
+2. **Error elicitation** (elicit): no wiki element named. Learners respond on the single trained structure, the English dative alternation, so that errors occur.
+3. **Negative feedback upon error** (correct): [Provide Feedback](../elements/provide-feedback.md). Upon an error, learners are given one of four negative feedback types, while a comparison group receives none.
+
 ## Related Designs
 - 
 

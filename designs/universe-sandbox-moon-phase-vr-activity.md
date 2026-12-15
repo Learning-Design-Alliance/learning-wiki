@@ -41,6 +41,12 @@ An immersive Moon-phases-and-eclipses activity built on the free VR package Univ
 ### Claims
 - [Vr Moon Phase Performs Comparably To Traditional](../claims/vr-moon-phase-performs-comparably-to-traditional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab orientation** (Orient): no wiki element named. Watch an introductory video describing the headset and hand controllers before the lab.
+2. **Buddy pairing** (Support): [Provide guidance](../elements/provide-guidance.md). Work in pairs where the non-wearing partner reads instructions, records results, and monitors the headset view.
+3. **Immersive VR exploration** (Explore): [Simulation](../elements/simulation.md). Wear the headset to change viewpoint, fly to different locations, and create an eclipse by grabbing the closer Moon.
+
 ## Related Designs
 - 
 

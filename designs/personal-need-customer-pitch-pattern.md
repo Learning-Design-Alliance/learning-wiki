@@ -41,6 +41,11 @@ The pattern begins with a graded in-class activity where every student pitches a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Surface a personal need** (identify): [Challenge Identification](../elements/challenge-identification.md). Each student draws a need from their own lived experience rather than projecting a want onto someone else.
+2. **Pitch it to the class** (present): [Problem Presentation](../elements/problem-presentation.md). The student pitches that need as a graded 1-slide, 1-minute presentation that becomes a project problem.
+
 ## Related Designs
 - 
 

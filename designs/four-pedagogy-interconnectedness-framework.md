@@ -40,6 +40,15 @@ The article argues (Figure 1) that "the four theories of learning are interconne
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn concepts before class** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Students learn key concepts and terminologies first, supported by technology tools, before any application.
+2. **Collaborative real-world application** (apply): [Collaborative Learning](../elements/collaborative-learning.md). Students work in groups to apply the learned concepts in real-world projects.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - [Bloom Flipped Collaborative Framework](bloom-flipped-collaborative-framework.md)
 

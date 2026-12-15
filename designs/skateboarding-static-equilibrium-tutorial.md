@@ -39,6 +39,13 @@ The tutorial is designed to help students refine conceptions documented in the p
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skateboarding anchor** (anchor): [Anchored Instruction](../elements/anchored-instruction.md). Situate static equilibrium concepts in a skateboarding scenario tied to students' everyday experiences.
+2. **Elicit conceptions** (elicit): [Misconception Probes](../elements/misconception-probes.md). Surface the documented student conceptions about static equilibrium.
+3. **Confront conceptions** (confront): [Cognitive Conflict](../elements/cognitive-conflict.md). Challenge documented assumptions such as forces on both sides of a fulcrum being equal.
+4. **Resolve conceptions** (resolve): [Model Revision](../elements/model-revision.md). Help students refine their conceptions of force, torque, and center of mass.
+
 ## Related Designs
 - 
 

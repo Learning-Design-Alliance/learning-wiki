@@ -44,6 +44,16 @@ The modified 90-minute practical split students into two subgroups: one practice
 - [Insufficient session time and large group size were the main reported limitations](../claims/insufficient-time-and-group-size-limitations.md) [~W]
 - [Simulator practicals increased student confidence in practical skills](../claims/simulator-practicals-increase-practical-skills-confidence.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Assigned Readings](../elements/assigned-readings.md). Study case notes and protocols distributed in advance before the practical.
+2. **Peer practice** (apply): [Practice](../elements/practice.md). Practice auscultation and blood pressure measurement on each other in pairs in a room without the simulator.
+3. **Simulator small-group work** (apply): [Simulation](../elements/simulation.md). Work with the CPS Harvey patient simulator in small groups of 4-8.
+4. **Rotate** (swap): no wiki element named. Switch subgroups so each group takes the other station.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

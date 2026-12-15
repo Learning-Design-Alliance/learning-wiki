@@ -45,6 +45,16 @@ A reusable instructional pattern in which design practice is completed through r
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): structuring the course's design practice as repeated cycles in which pre-service teachers produce an activity plan, receive instructor and peer feedback, and revise it, repeated across the three language activity types
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Principles instruction** (instruct): [Direct instruction](../elements/direct-instruction.md). The training opens with instruction in design principles.
+2. **TPACK analysis** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Pre-service teachers analyze teaching videos and activity designs through a TPACK lens.
+3. **Activity design** (draft): [Practice](../elements/practice.md). Each pre-service teacher produces an original activity plan for a language activity type.
+4. **Feedback and revision** (refine): [Feedback](../elements/feedback.md). Instructor and peer feedback on the plan leads to a revised plan.
+5. **Micro-teaching** (perform): no wiki element named. The pre-service teacher teaches the designed activity in a micro-lesson.
+6. **Further revision** (revise): [Revision](../elements/revision.md). Feedback on the micro-lesson prompts further revision of the plan.
+7. **Reflection** (reflect): no wiki element named. The cycle closes with reflection on the design and its teaching.
+
 ## Related Designs
 
 - [Iterative co-design development cycle with design-implement-revise cycles](m-plans-design-implement-revise-cycle.md)

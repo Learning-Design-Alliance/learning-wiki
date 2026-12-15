@@ -40,6 +40,14 @@ A lesson-level instructional sequence in which meaning precedes form. Instructor
 ### Claims
 - [Meaning First Beats Form First Posttest Vocabulary](../claims/meaning-first-beats-form-first-posttest-vocabulary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario setup** (engage): [Gain attention](../elements/gain-attention.md). Instructors set up a scenario that engages students and creates a concept of the word's meaning in their minds.
+2. **Guessing** (infer): [Prediction](../elements/prediction.md). Learners guess the word's meaning and then receive an explanation embedding the target word.
+3. **Written form** (present form): [Direct instruction](../elements/direct-instruction.md). The written form of the target word is introduced and repeated.
+4. **Visual differentiation** (illustrate): [Visual Imagery](../elements/visual-imagery.md). Pictures illustrating the word's use support learners' sentence creation.
+5. **Sentence practice** (practice): [Drill & Practice](../elements/drill-practice.md). Learners copy and repeat sample sentences using the new words.
+
 ## Related Designs
 - 
 

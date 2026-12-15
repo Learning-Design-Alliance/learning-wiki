@@ -41,6 +41,14 @@ The developed curriculum comprises 12 topics delivered in a nursing AMS course: 
 - [Most nurses expressed satisfaction with the AMS course content and its relevance to everyday practice](../claims/nursing-ams-course-satisfaction-relevance.md) [+W]
 - [Nurses reported initiating discussions with prescribers on switching from intravenous to oral antimicrobials after taking the course](../claims/nurses-initiate-iv-to-oral-switch-discussions-post-course.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (establish basics): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Start with foundational concepts — the nurse's AMS role, basic microbiology, and basic pharmacology and antibiotic classes.
+2. **Stewardship strategies** (introduce strategies): no wiki element named. Move into AMS strategies and policies and the nurse's role in improving antimicrobial allergy labelling.
+3. **Clinical safety topics** (build practice): no wiki element named. Work through infection prevention and control, optimal microbiology testing and drug level sampling, and safe antimicrobial storage and administration.
+4. **Clinical judgment** (deepen reasoning): no wiki element named. Take on the later, judgment-heavy topics such as AMS in sepsis and AMS clinical pearls.
+5. **Education and empowerment** (extend practice): no wiki element named. Finish with patient education and nursing empowerment in AMS.
+
 ## Related Designs
 
 - [Kern's six-step framework combined with a shared governance model guides nursing AMS curriculum development](kern-six-step-shared-governance-nursing-ams-curriculum.md)

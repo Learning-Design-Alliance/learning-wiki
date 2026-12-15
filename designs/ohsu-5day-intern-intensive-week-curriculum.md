@@ -46,6 +46,14 @@ A sequential 5-day curriculum held at the OHSU Simulation Center, with 2 days as
 - [Bootcamp Procedural Confidence Gains](../claims/bootcamp-procedural-confidence-gains.md) [+M]
 - [Bootcamp Cognitive Affective Gains](../claims/bootcamp-cognitive-affective-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cohort simulation days** (immersive practice): [Simulation](../elements/simulation.md). Spend the first 2 days as one cohort working through high-fidelity case-based simulations at the OHSU Simulation Center.
+2. **Station rotation** (rotating practice): no wiki element named. Rotate through six half-day stations in small groups of 5–6 for the remaining 3 days.
+3. **Procedural stations** (skill rehearsal): [Part-task practice](../elements/part-task-practice.md). Practice procedures such as ABG, PIV, CVC, lumbar puncture, paracentesis, and thoracentesis with task trainers.
+4. **Communication stations** (difficult conversations): [Role-Playing](../elements/role-playing.md). Work through difficult-conversation scenarios with standardized patients.
+5. **EHR stations** (systems fluency): [Simulation](../elements/simulation.md). Build EHR navigation and manipulation skills through simulated EHR exercises.
+
 ## Related Designs
 - 
 

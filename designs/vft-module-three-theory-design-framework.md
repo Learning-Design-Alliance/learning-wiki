@@ -40,6 +40,15 @@ The article states that "The concepts of learning using a VFT include the theori
 ### Claims
 - Vft Mangrove Colonization Succession Module [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multimedia engagement** (present): [Multimedia Learning](../elements/multimedia-learning.md). Learners process words, graphics, video and audio in parallel channels to grasp abstract concepts.
+2. **Exploratory construction** (construct): [Hypertext Navigation](../elements/hypertext-navigation.md). Students follow exploratory links and use communication columns to actively construct knowledge.
+3. **Repetition and encoding** (encode): no wiki element named. Students re-access the module so information moves into long-term memory through repetition.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 
 - [Three-step online module pattern: animated theory videos, interactive video practice, gamified assessment](three-step-video-module-pattern.md)

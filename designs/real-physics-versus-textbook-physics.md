@@ -39,6 +39,11 @@ The lecture frames a distinction between the physics students learn in classesâ€
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame the contrast** (framing): [Conceptual Overviews](../elements/conceptual-overviews.md). Frames the distinction between textbook word-problem physics and real physics.
+2. **Bucket problem** (demonstrating): [Demonstration](../elements/demonstration.md). Uses the bucket problem to demonstrate the real-versus-textbook contrast throughout.
+
 ## Related Designs
 - 
 

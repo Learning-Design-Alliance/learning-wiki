@@ -40,6 +40,12 @@ CRAIS is an instructional strategy in which each mathematics concept is taught i
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete modelling** (ground): [Concrete Modeling](../elements/concrete-modeling.md). Each mathematics concept is taught by modelling with concrete materials, with students cutting and modelling the objects.
+2. **Representational drawing** (bridge): [Representational Drawing](../elements/representational-drawing.md). Students draw semi-concrete pictures representing the concrete objects from the previous stage.
+3. **Abstract symbols** (formalize): no wiki element named. Students work with the concept in symbolic notation, using only numbers, notation, and mathematical symbols.
+
 ## Related Designs
 
 - [ENSAR: the Experience-Name-Speak-Apply-Repeat methodology for teaching abstract concepts](ensar-methodology.md)

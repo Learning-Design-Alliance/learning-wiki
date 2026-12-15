@@ -39,6 +39,17 @@ The curriculum follows a repeating didactic template: introduction; defining goa
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orient): no wiki element named. Opens the repeating didactic template with an introduction.
+2. **Goals and requirements** (set goals): no wiki element named. Defines the goals and requirements before the lessons begin.
+3. **Objectives** (frame lesson): no wiki element named. Opens each lesson by stating its Objectives.
+4. **Explanation of the topic** (instruct): no wiki element named. Presents the Explanation of the topic.
+5. **Practice tasks** (apply): [Practice](../elements/practice.md). Has learners work through the lesson's Practice tasks.
+6. **Summary** (consolidate): no wiki element named. Closes the lesson with a Summary.
+7. **Self-assessment questions** (self-check): [Self-Assessment](../elements/self-assessment.md). Has learners answer Self-assessment questions so the evaluation system provides continuous feedback.
+8. **Tests and exam** (assess mastery): [Assess performance](../elements/assess-performance.md). Measures mastery with Test questions, then trial tests A-C and exam tests A-B.
+
 ## Related Designs
 
 - [Self-paced CALL grammar program with audio-visual explanation, exercises, and immediate feedback per section](self-paced-call-grammar-feedback-pattern.md)

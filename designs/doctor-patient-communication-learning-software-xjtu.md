@@ -40,6 +40,14 @@ A web-based learning software built in PHP with a MySQL backend and HTML5 front 
 - [Software Training Most Skills No Improvement](../claims/software-training-most-skills-no-improvement.md) [~M]
 - [Software Training Psychosocial Factor Identification](../claims/software-training-psychosocial-factor-identification.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory question practice** (Teach theory): [Practice Testing](../elements/practice-testing.md). Answer randomly drawn questions on doctor-patient communication theory with standard answers.
+2. **Repeatable drilling** (Build fluency): [Drill & Practice](../elements/drill-practice.md). Repeat question sessions of 25 drawn from a 100-question bank.
+3. **Clinical-case scenarios** (Apply to cases): [Case-Based Learning](../elements/case-based-learning.md). Work through four sets of clinical-case questions scored without standard answers.
+4. **Patient-role questionnaire** (Simulate patient): [Role-Playing](../elements/role-playing.md). Answer questionnaires emailed to friends or family who take the patient's role.
+5. **Satisfaction feedback** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). Receive patient-satisfaction questionnaire results as feedback from the patient's perspective.
+
 ## Related Designs
 - 
 

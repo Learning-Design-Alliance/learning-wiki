@@ -43,6 +43,9 @@ The studied course translated a compulsory eight-week interdisciplinary training
 - [Self-reported confidence in telemedicine skills improved significantly after the interventions across nearly all domains](../claims/tm-training-significant-confidence-gains.md) [+W]
 - [In one uncontrolled pre-post study, medical students’ median self-rated confidence scores rose from pre-test to post-test after a 2-week obstetric simulation course on comprehension and preparation, knowledge of procedures, and expectation items](../claims/obstetric-simulation-raises-self-confidence-medians.md) [+W]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structuring the weekly long-case work as an authentic trigger that students convert into PICO questions, pursue through data research and reflection, and apply to justify case-management decisions and a patient-friendly discharge letter
+
 ## Related Designs
 
 - [Blended interprofessional pediatric emergency training combining in-house guidelines, profession-specific virtual patients, and simulation-based team training](blended-interprofessional-pediatric-emergency-training.md)

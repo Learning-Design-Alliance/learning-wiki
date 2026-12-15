@@ -41,6 +41,13 @@ TDAA is a course-level design pattern coupling two cycles: students prepare with
 - [Tdaa Student Acceptance Weekly Gate](../claims/tdaa-student-acceptance-weekly-gate.md) [+W]
 - [Ai Answer Keys Mostly Correct Git Audit](../claims/ai-answer-keys-mostly-correct-git-audit.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning-sheet preparation** (prepare): no wiki element named. Follow a visible preparation path of learning sheets aligned to the weekly tests.
+2. **Aligned validation practice** (practice): [Practice Testing](../elements/practice-testing.md). Complete validation practice aligned to the closed-book tests so the gate feels fair.
+3. **Weekly closed-book gate** (assess): [Assess performance](../elements/assess-performance.md). Face a weekly closed-book test that checks unaided problem-solving and proof-writing.
+4. **Human-approved grading** (feedback): no wiki element named. Receive weekly marks produced by the AI harness under instructor approval.
+
 ## Related Designs
 - 
 

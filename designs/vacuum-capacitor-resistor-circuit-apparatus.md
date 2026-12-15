@@ -40,6 +40,13 @@ A first-year-style RC circuit revised for accuracy: "The RC circuit shown in fig
 ### Claims
 - Rc Decay Deviates Single Exponential Kirchhoff [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Energize the circuit** (energize): no wiki element named. Energize the parallel resistor–vacuum capacitor circuit with a 98 V power supply.
+2. **Disconnect to decay** (discharge): no wiki element named. Open the mechanical switch so the vacuum capacitor discharges through the resistor.
+3. **Record high-resolution data** (collect data): no wiki element named. Collect valid, repeatable decay data with a digital voltmeter whose resolution exceeds a typical lab oscilloscope.
+4. **Reveal non-exponential decay** (test model): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Test the single-exponential model against the measurements to illustrate deviations from it.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The system organizes practice into three sequential stages. As the article state
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Differential and enrichment analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Run differential and enrichment analyses on GEO datasets with adjustable P-value, LogFC, and enrichment thresholds.
+2. **Compare algorithms** (compare): no wiki element named. Compare algorithm outputs such as DESeq2, edgeR, and limma side by side.
+3. **Survival analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Conduct survival analysis on TCGA datasets using survival status and clinical biochemical indicators.
+4. **Machine-learning modeling** (model): [Data Analysis](../elements/data-analysis.md). Construct and analyze machine learning models for the diseases identified in the previous stages.
+
 ## Related Designs
 - 
 

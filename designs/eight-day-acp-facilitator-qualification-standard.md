@@ -45,6 +45,14 @@ The article is based on the joint standard of the professional societies ACP Ger
 ## Patterns Used
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing the standardized ACP conversation — an interpersonal performance judged by a fixed skill assessment — through SP-supported encounters with scripted, standardized roles and repeated microteaching feedback across the three modules of the facilitator qualification
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical introduction** (introduce): no wiki element named. Introduces the four sections of the standardised ACP conversation theoretically before any practice.
+2. **SP-supported rehearsal** (practice): [Role-Playing](../elements/role-playing.md). Rehearses the standardized ACP conversation in SP-supported encounters with scripted, standardized roles.
+3. **Microteaching feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Repeats the conversation practice with microteaching feedback across the three modules to build self-efficacy through successful repetition.
+4. **Facilitated real-life application** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Applies the conversation sections in practical application between the modules, with intensified facilitation.
+5. **Skill and performance assessment** (certify): [Assess performance](../elements/assess-performance.md). Confirms the required skills in a reliable assessment that decides passing and certification.
+
 ## Related Designs
 - 
 

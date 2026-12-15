@@ -44,6 +44,13 @@ A resource-light starting point the article defines for embedding mental health 
 ### Claims
 - [Integrated Stepped Care Sustained Support Crisis](../claims/integrated-stepped-care-sustained-support-crisis.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Navigation hub** (orient): [Resource Hubs](../elements/resource-hubs.md). Gives students a single entry point for mental health and wellbeing.
+2. **Belonging activities** (connect): [Belonging](../elements/belonging.md). Runs low-cost inclusive belonging activities with existing clubs and societies.
+3. **Transition check-ins** (monitor): [Check In](../elements/check-in.md). Holds short check-ins at transition points with scripted signposting.
+4. **External escalation** (refer): no wiki element named. Escalates students needing specialist care to an external provider under a standing MoU.
+
 ## Related Designs
 - Whole University Approach Student Mental Health
 

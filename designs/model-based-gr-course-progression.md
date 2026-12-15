@@ -43,6 +43,14 @@ The introductory general relativity course for pre-service physics teachers uses
 
 - [Constructing timelike geodesics on a spacetime sector model shows that free-fall geodesics produce the expected up-and-down motion in space](../claims/sector-model-timelike-geodesics-free-fall.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sphere sector models** (introduce): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Start the step-by-step introduction by calculating sector models from the sphere's metric, the simplest case.
+2. **Black hole equatorial plane** (extend): no wiki element named. Move the step-by-step introduction on to sector models for the equatorial plane of a black hole.
+3. **Radial-ray spacetime** (culminate): no wiki element named. Carry the introduction to the spacetime of a radial ray, the final case in the sequence.
+4. **Graphic skills for a given metric** (skill-building): [Creating Visual Representations](../elements/creating-visual-representations.md). Learn to study physical phenomena associated with a given metric by obtaining answers graphically instead of by calculation.
+5. **Other-metrics practice** (practice): no wiki element named. Calculate sector models for other metrics in homework problems and tutorials.
+
 ## Related Designs
 
 - [Qualitative-first quarter structure: concept introduction and qualitative discussion in the first 60% of the quarter, calculation practice on all topics in the final 40%](qualitative-first-then-calculation-quarter-structure.md)

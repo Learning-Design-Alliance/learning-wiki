@@ -40,6 +40,13 @@ The article proposes that invented spelling is "an exploratory process that invo
 - [Reading Advantage Not Due To Phoneme Awareness Per Se](../claims/reading-advantage-not-due-to-phoneme-awareness-per-se.md) [+M]
 - [Invented Spelling Training More Words Read Than Comparison Conditions](../claims/invented-spelling-training-more-words-read-than-comparison-conditions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attempt invented spelling** (explore): [Invention](../elements/invention.md). Children attempt to spell words, coordinating their knowledge of speech sounds with knowledge of letters and written symbols.
+2. **Guidance and feedback** (support): [Provide guidance](../elements/provide-guidance.md). Guidance and developmentally appropriate feedback accompany the invented spelling activity.
+3. **Discover mapping** (construct): no wiki element named. The exploration provides a setting for discovering how oral language maps onto written symbols.
+4. **Entry into reading** (transfer): no wiki element named. The discovered mapping facilitates the child's entry into early word reading.
+
 ## Related Designs
 - 
 

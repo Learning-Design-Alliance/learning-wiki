@@ -47,6 +47,15 @@ The article proposes integrating the BOPPPS teaching model (Bridge-in, Objective
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring each peer-practice session as a closed loop of bridge-in, objectives, pre-assessment, participatory learning (operator/assessor role rotation), post-assessment, and summary, adapted to undergraduate nursing skills practice with a digital platform
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (hook): no wiki element named. Opens each peer-practice session's closed loop by drawing nursing students into the session.
+2. **Objectives** (orient): no wiki element named. Sets the session's intended learning outcomes before practice begins.
+3. **Pre-assessment** (diagnose): [Assess performance](../elements/assess-performance.md). Checks each student's starting point before role rotation begins.
+4. **Participatory learning** (practice): [Practice](../elements/practice.md). Has students alternate operator and assessor roles, practicing the clinical skill while a peer scores it against a standardized checklist.
+5. **Post-assessment** (measure): [Performance-Based Assessment](../elements/performance-based-assessment.md). Scores the practiced skill with automated scoring against standardized assessment criteria.
+6. **Summary** (consolidate): no wiki element named. Closes the session's loop so reciprocal practice stays systematic and on target.
+
 ## Related Designs
 - 
 

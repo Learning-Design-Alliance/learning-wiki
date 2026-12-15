@@ -46,6 +46,15 @@ The UAB/SNMMI Nuclear Medicine Therapy Intensive is a weeklong, practice-focused
 ### Claims
 - [Therapy Intensive Prepost Knowledge Gains](../claims/therapy-intensive-prepost-knowledge-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess baseline): [Assess performance](../elements/assess-performance.md). Takes a pretest as program integration and assessment begins.
+2. **Didactic themes** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Works through didactic instruction across the 6 major themes, from foundations in RPT to clinical trials and research literacy.
+3. **Simulation and applied skills** (practice skills): [Simulation](../elements/simulation.md). Builds applied skills through simulation-based learning in therapy suites and dosimetry labs.
+4. **Interprofessional team projects** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Carries out team projects through interprofessional collaboration.
+5. **Escape-room capstone** (integrate): no wiki element named. Completes the escape-room capstone challenge activity that integrates the week's themes.
+6. **Posttest** (assess gains): [Summative Assessment](../elements/summative-assessment.md). Takes a posttest to document end-of-program knowledge gains.
+
 ## Related Designs
 - 
 

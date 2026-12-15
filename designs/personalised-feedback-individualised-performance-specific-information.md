@@ -42,6 +42,17 @@ The article defines personalised feedback in simulation as "individualised, perf
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recorded simulation performance** (perform): [Simulation](../elements/simulation.md). The student's performance in a high-risk obstetric emergency simulation is video recorded for the instructor.
+2. **Video-assisted debrief** (debrief): [Debrief](../elements/debrief.md). The instructor debriefs the individual student against their own recorded performance rather than the group's.
+3. **Personalised feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The student receives individualised, performance-specific information aimed at their cognitive, psychomotor and affective domains.
+4. **Targeted remediation** (remediate): no wiki element named. The student works on their unique errors, gaps and strengths for precise remediation and deeper clinical learning.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Personalisation of instruction as an individualised instructional design grounded in constructivism, situated cognition and social cognitive theory](personalisation-of-instruction-framework.md)

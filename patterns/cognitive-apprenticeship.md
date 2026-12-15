@@ -181,6 +181,8 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [Hybrid teaching setting pairing iVR phases with classroom modules across the six cognitive apprenticeship phases](../designs/hybrid-ivr-cognitive-apprenticeship-setting.md)
 - [Stratified cognitive apprenticeship model teaching module (SCTM)](../designs/sctm-stratified-cognitive-teaching-module.md)
 - [SRI program: sustained multiple-strategy instruction grounded in self-regulated learning and cognitive apprenticeship](../designs/sri-strategic-reading-instruction-program.md)
+- [Yearlong coteaching residency with gradual release into full instructional responsibility](../designs/coteaching-gradual-release-residency-pattern.md)
+- [WMU co-teaching model: five activities mapped onto cognitive apprenticeship](../designs/wmu-coteaching-model-five-activities.md)
 
 ## Key Sources
 - Collins, A., Brown, J. S., & Newman, S. E. (1989). Cognitive apprenticeship: Teaching the crafts of reading, writing, and mathematics. In L. B. Resnick (Ed.), *Knowing, learning, and instruction: Essays in honor of Robert Glaser* (pp. 453–494). Lawrence Erlbaum. [doi:10.4324/9781315044408-14](https://doi.org/10.4324/9781315044408-14)

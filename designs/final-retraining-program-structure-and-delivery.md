@@ -40,6 +40,13 @@ The final retraining program included 11 learning modules covering ideological a
 
 - [Two rounds of Delphi expert consultation with 22 experts demonstrate significant consensus and refine the retraining program from 9 to 11 learning modules.](../claims/delphi-consultation-refines-retraining-program-modules.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical courses** (Build knowledge): no wiki element named. Work through the program's theoretical courses covering ideological-political content and knowledge areas via presentations, videos, and a case library.
+2. **Practical components** (Build skills): no wiki element named. Complete the program's practical components to develop skills in professional practice, teaching, research, and management.
+3. **Online assessment** (Check mastery): [Assess performance](../elements/assess-performance.md). Complete learning activities, assessments, and evaluations through the online platform.
+4. **Offline continuing education** (Extend practice): no wiki element named. Participate in continuing education courses, grassroots training programs, or nursing salons organized by the Peritoneal Dialysis Nursing Group.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,11 @@ The article's instructional element is a "computer-controlled self-study course 
 ### Claims
 - [Explicit Instruction Facilitates L2 Grammar Acquisition](../claims/explicit-instruction-facilitates-l2-grammar-acquisition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-study course** (Deliver instruction): [Explicit Teaching](../elements/explicit-teaching.md). Work through the computer-controlled Experanto course, receiving L2 input and explicit instruction.
+2. **Computer-controlled posttest** (Measure acquisition): [Assess performance](../elements/assess-performance.md). Complete computer-controlled posttests measuring acquisition of the four L2 structures.
+
 ## Related Designs
 - 
 

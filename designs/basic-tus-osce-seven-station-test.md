@@ -48,6 +48,13 @@ A performance assessment comprising two theoretical stations (15 video-based MCQ
 - [Osce Tus Internal Consistency Alpha 087](../claims/osce-tus-internal-consistency-alpha-087.md) [+M]
 - [Osce Tus Pass Fail 71 No False Classifications](../claims/osce-tus-pass-fail-71-no-false-classifications.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical stations** (assess knowledge): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answers 15 video-based multiple-choice questions on basic thoracic ultrasound theory at each of two stations.
+2. **Hands-on stations** (assess skills): [Performance-Based Assessment](../elements/performance-based-assessment.md). Performs knobology, ultrasound-guided pleural aspiration, and pathology assessments on simulators, phantoms, and simulated patients.
+3. **Timed rotation** (transition): no wiki element named. Rotates to the next station on the fixed 9-minute schedule.
+4. **Station scoring** (measure mastery): [Assess performance](../elements/assess-performance.md). Earns 0–15 points per station on standardized assessment sheets toward a 105-point total.
+
 ## Related Designs
 - 
 

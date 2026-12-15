@@ -41,6 +41,14 @@ The article's training sessions follow a repeated design: teams read a text, sel
 ### Claims
 - [Vssplus Pre Post Vat Gain](../claims/vssplus-pre-post-vat-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the text** (provide input): [Assigned Readings](../elements/assigned-readings.md). Teams read a post-reading text containing unknown vocabulary.
+2. **Select a word** (choose target): no wiki element named. Each team cooperates to pick an unknown word from the text.
+3. **Ask three questions** (frame inquiry): [Question Formulation](../elements/question-formulation.md). Teams ask and answer where the word is found, what it means, and why it is important to learn.
+4. **Create the artifact** (produce artifact): [Multi-mode expression](../elements/multi-mode-expression.md). Teams produce a technology artifact such as an e-Dictionary page, Wordsift visual, or Thinglink image with podcast.
+5. **Present to peers** (share and discuss): [Peer Teaching](../elements/peer-teaching.md). Teams present their word artifact to other teams for discussion.
+
 ## Related Designs
 
 - [Three text types for environmental education, with problem-definition-without-solution texts most valued](three-text-types-environmental-education.md)

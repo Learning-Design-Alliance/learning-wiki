@@ -41,6 +41,20 @@ An integrated physiology curriculum for health-science students that redistribut
 ### Claims
 - [Cl No Final Score Difference Traditional Vs Active](../claims/cl-no-final-score-difference-traditional-vs-active.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-directed study setup** (Orient): no wiki element named. Provides course organization statements, learning objectives, bibliography and textbook material for self-directed study.
+2. **Classical lectures** (Instruct): no wiki element named. Retains classical lectures within the integrated curriculum after lecture credits are redistributed.
+3. **Problem-based learning** (Investigate): no wiki element named. Students work through problem-based learning tasks addressing competencies.
+4. **Clinical case discussion** (Analyze): [Case-Based Learning](../elements/case-based-learning.md). Students discuss clinical cases as part of the integrated curriculum.
+5. **Team working tasks** (Collaborate): no wiki element named. Students carry out team working tasks within the curriculum.
+6. **Laboratory practices** (Practice): [Experimentation](../elements/experimentation.md). Students conduct laboratory practices as part of the integrated sequence.
+7. **Continuous evaluation** (Assess): [Formative Assessment](../elements/formative-assessment.md). Laboratory practices, PBL, clinical cases and team-working are continuously evaluated.
+8. **Final examination** (Certify): [Summative Assessment](../elements/summative-assessment.md). Multiple choice tests count toward the examination score.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

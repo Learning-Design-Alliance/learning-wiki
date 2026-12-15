@@ -49,6 +49,14 @@ A five-phase instructional model that uses the Gudeg-making process as the conte
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structures the physics sequence around the Gudeg-making cultural context: contextualizing concepts in the local practice, exploring them through hands-on experiments within it (density, heat transfer), and co-constructing and presenting explanations collaboratively before reflection
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initialization & contextualization** (contextualize): no wiki element named. Initializes the project and situates physics learning in the Gudeg-making cultural context.
+2. **Exploration & experimentation** (experiment): [Experimentation](../elements/experimentation.md). Explores the physics concepts through hands-on experiments within the Gudeg context (density, heat transfer).
+3. **Analysis & conceptualization** (analyze): [Data Analysis](../elements/data-analysis.md). Analyzes findings and conceptualizes physics ideas, with Gudeg producers validating results against traditional standards.
+4. **Collaborative presentation** (present): no wiki element named. Co-constructs and presents explanations of the findings collaboratively.
+5. **Reflection & evaluation** (reflect & evaluate): no wiki element named. Reflects on the learning experience and evaluates the outcomes of the project.
+
 ## Related Designs
 
 - [Project-based learning organized around eight principles with a five-phase project procedure](pobl-eight-principles-five-phase-procedure.md)

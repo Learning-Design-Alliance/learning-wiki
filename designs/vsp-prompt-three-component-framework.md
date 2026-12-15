@@ -41,6 +41,12 @@ The article's account of structuring an LLM role-play prompt so the virtual simu
 ### Claims
 - [Vsp Cooperation Bias Clarity Over Empathy](../claims/vsp-cooperation-bias-clarity-over-empathy.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient context** (situates): no wiki element named. Situates the learner in the patient's backstory and medical situation adapted from formative interviews and chart data.
+2. **Emotional role-play call** (enacts): [Role-Playing](../elements/role-playing.md). Has the learner conduct the phone call with a patient whose emotional state is specified.
+3. **Constrained choices** (gates): [Simulation](../elements/simulation.md). Draws expected patient responses to the learner's choices, gating scenario objectives.
+
 ## Related Designs
 
 - [LLM-configured simulated patient as a scalable, standardized practice environment for history taking](llm-simulated-patient-history-taking-model.md)

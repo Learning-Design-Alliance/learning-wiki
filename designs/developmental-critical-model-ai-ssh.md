@@ -49,6 +49,15 @@ A three-stage pedagogical framework guiding learners from AI-dependent toward AI
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): Sequencing AI-mediated interpretation so learners first ground their own reading of primary materials before any AI output, the AI is kept to a constrained scaffold role, and every AI contribution is critically evaluated and finalized under human control across the six checkpoints
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interpretive grounding** (Ground reading): [Assigned Readings](../elements/assigned-readings.md). Learners engage directly with primary materials before any AI use.
+2. **Contextual anchoring** (Anchor outputs): no wiki element named. Learners anchor AI outputs in the context of the primary materials.
+3. **Critical examination** (Interrogate AI): [Conceptual Questioning](../elements/conceptual-questioning.md). Learners critically examine the algorithmic structures behind AI contributions.
+4. **Hybrid authorship** (Author transparently): no wiki element named. Learners combine their own and AI contributions while keeping authorial voice.
+5. **Reflexive positioning** (Reflect on knowing): [Self-Assessment](../elements/self-assessment.md). Learners take a reflexive epistemic position on their own and the AI's role.
+6. **Dialogic engagement** (Discuss under control): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Learners engage in dialogue that remains under human control.
+
 ## Related Designs
 - 
 

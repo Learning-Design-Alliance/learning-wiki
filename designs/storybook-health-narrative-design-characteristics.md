@@ -40,6 +40,12 @@ The CHANT storybook embodies a set of design characteristics the authors enumera
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rhyming read-aloud** (delivers): no wiki element named. Hears the sing-song rhyming story read aloud by an adult.
+2. **Smoke-cloud exposure scene** (depicts): [Visual Imagery](../elements/visual-imagery.md). Sees exposure shown as a smoke cloud, with no tobacco products displayed.
+3. **Modeled protective response** (models): [Modeling](../elements/modeling.md). Observes the story's protective response of reacting with concern and then bathing at home.
+
 ## Related Designs
 - 
 

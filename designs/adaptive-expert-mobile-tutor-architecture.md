@@ -40,6 +40,16 @@ The article proposes an "adaptive and intelligent tutor by expert system for mob
 - [Mobile Expert Tutor Three Stage Pretest Posttest Cycle](../claims/mobile-expert-tutor-three-stage-pretest-posttest-cycle.md) [+W]
 - [Jackson Learning Styles Profiler Learner Model](../claims/jackson-learning-styles-profiler-learner-model.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (diagnose): [Assess performance](../elements/assess-performance.md). Estimates each learner's reading ability before any content is recommended.
+2. **Learner model** (profile): [Adaptive Learning](../elements/adaptive-learning.md). Profiles each learner's style so delivery can be matched to it.
+3. **Adaptive delivery** (recommend): [Adaptive Learning](../elements/adaptive-learning.md). Recommends course content according to the learner's simple feedback responses and the difficulty parameters of the contents.
+4. **Posttest** (verify): no wiki element named. Re-assesses the learner to close the three-stage cycle.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

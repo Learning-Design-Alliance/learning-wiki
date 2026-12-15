@@ -41,6 +41,17 @@ The VAS framework structures each course Activity as a five-step sequence: work 
 - [Vas Steps Encouraged Research Engagement And Reflection](../claims/vas-steps-encouraged-research-engagement-and-reflection.md) [+M]
 - Vas Course Participants Reconsidered Practice [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mathematical activity** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Begin each Activity with participants working on a mathematical activity, valuing their existing knowledge and experience before any research is introduced.
+2. **Research review** (inform): no wiki element named. Review what research says about the mathematics just worked on.
+3. **Research-informed reflection** (reflect): [Integration](../elements/integration.md). Reflect back on the mathematical activity in light of the research findings.
+4. **Modelled mentor–mentee interactions** (observe): [Case-Based Learning](../elements/case-based-learning.md). Engage with vignettes of modelled mentor–mentee interactions, adapted from Wilkerson et al.'s vignette approach.
+5. **Own-practice reflection** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Reflect on and connect the research, activity, and modelled interactions to one's own mentoring practice.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

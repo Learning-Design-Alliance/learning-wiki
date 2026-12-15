@@ -43,6 +43,17 @@ A summative assessment format in which a class is randomly divided into teams th
 - [Tournament Scores Higher Than Former Tests](../claims/tournament-scores-higher-than-former-tests.md) [+M]
 - Control Test Gain After Tournament [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Algorithm familiarization** (orient): no wiki element named. Get familiarized with the scoring algorithm before the tournament.
+2. **Team assignment** (group): no wiki element named. Are randomly divided into teams that will compete.
+3. **Simple open questions round** (warm up): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Answer 1-point simple open questions in the staged competition.
+4. **Explanation multiple-choice round** (compete): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Tackle 2-point multiple-choice questions requiring explanations.
+5. **Risk-choice round** (wager): no wiki element named. Choose between a 3-point open question and a 2-point multiple-choice risk choice.
+6. **High-value tasks** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete 4-point calculus and practical experimental tasks, then the 10-point common extra task.
+7. **Self-/peer-assessment questionnaires** (evaluate): [Peer Assessment](../elements/peer-assessment.md). Complete questionnaires on subject matter contribution and communication skills, with inconsistent self- versus peer-assessments penalized downward.
+8. **Final marks** (score): [Summative Assessment](../elements/summative-assessment.md). Receive final marks combining the group percentage result with the questionnaire-based scores.
+
 ## Related Designs
 - 
 

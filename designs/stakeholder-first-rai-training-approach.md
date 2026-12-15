@@ -42,6 +42,12 @@ The article's organizing framework holds that responsible AI learning requires e
 ### Claims
 - Stakeholder First Case Study Workshop Pattern [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Organizational engagement** (secures buy-in): no wiki element named. Organizational partners and managerial representatives participate so their institutional buy-in shapes the practitioner experience.
+2. **Direct instruction** (instructs): no wiki element named. Practitioners responsible for technical and non-technical deliverables receive direct instruction.
+3. **Case-study active learning** (applies): [Case Study](../elements/case-study.md). Practitioners engage in active learning with case studies.
+
 ## Related Designs
 - 
 

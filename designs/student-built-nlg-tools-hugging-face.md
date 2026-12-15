@@ -39,6 +39,13 @@ The study's central artifact is a set of NLG tools that students composed themse
 ### Claims
 - [Three Themes Efl Prompting Purposes](../claims/three-themes-efl-prompting-purposes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Python & AI workshop** (teach): [Provide guidance](../elements/provide-guidance.md). Attend workshops teaching the Python programming and open-source AI needed to compose an NLG tool, including libraries, dependencies and functions.
+2. **Compose an NLG tool** (build): no wiki element named. Compose their own NLG tool themselves using Python and open-source AI on Hugging Face.
+3. **Prompt the generator** (generate): no wiki element named. Enter a prompt in the My First Text Generator text box to produce output text beside it.
+4. **Timed story writing** (produce): no wiki element named. Write a story of no more than 500 words in 45 minutes using their own words and words generated from their tools, from scratch or rewriting an existing story.
+
 ## Related Designs
 - 
 

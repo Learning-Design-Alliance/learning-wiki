@@ -39,6 +39,14 @@ The article operationalises reciprocal teaching as a nine-step weekly cycle over
 ### Claims
 - [Reciprocal Teaching Expository Comprehension Gains](../claims/reciprocal-teaching-expository-comprehension-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the four stages** (teach strategies): [Explicit Teaching](../elements/explicit-teaching.md). The teacher explicitly teaches predicting, clarifying, questioning and summarizing with a written prompt worksheet.
+2. **Weekly think-aloud model** (model strategies): [Modeling](../elements/modeling.md). At the start of each week the teacher reads the expository text aloud and thinks aloud to model the strategies.
+3. **Prompt-card group dialogue** (practise strategies): [Reciprocal Teaching](../elements/reciprocal-teaching.md). In small groups of 4-5 the rotating leader manages discussion with prompt cards while participants fill in their own cards.
+4. **Teacher circulates** (give feedback): [Provide Feedback](../elements/provide-feedback.md). The teacher moves among the groups, gives feedback and joins each group in the participant role.
+5. **Hand over responsibility** (transfer responsibility): [Fading](../elements/fading.md). Across the weekly cycle responsibility for leading the strategies gradually shifts from teacher to student leaders.
+
 ## Related Designs
 - 
 

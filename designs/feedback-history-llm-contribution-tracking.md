@@ -40,6 +40,12 @@ The Teacher Dashboard includes a Feedback History interface providing a comprehe
 ### Claims
 - Teacher In The Loop Feedback Mediation [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curate & send feedback** (curate): [Provide Feedback](../elements/provide-feedback.md). The teacher modifies and curates the AI-generated text before sending feedback to each student, saving intermediate drafts.
+2. **Review feedback history** (review): [Review](../elements/review.md). The teacher reviews the comprehensive log of feedback sent to each student, with each LLM's contribution shown, to reflect on their own curation patterns.
+3. **Analyse mediation at scale** (analyse): [Data Analysis](../elements/data-analysis.md). The feedback history serves as a data source for analysing teacher mediation at scale.
+
 ## Related Designs
 
 - [AI teaching technology stack: dashboard, reinforcement-learning feedback, and LLM-based semantic assessment](ai-teaching-tech-stack-dash-pytorch-qwen.md)

@@ -41,6 +41,18 @@ The article prints the PBL steps it used: after a 5-minute explanation of tasks 
 ### Claims
 - [Pbl Higher Critical Thinking Than Conventional](../claims/pbl-higher-critical-thinking-than-conventional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation and grouping** (orient): no wiki element named. Opens with a 5-minute explanation of tasks and assessment procedures and forms the groups.
+2. **Problem handout** (present problem): [Problem Presentation](../elements/problem-presentation.md). Gives each group a problem to work on.
+3. **Group discussion** (investigate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Groups discuss the given problem for 40 minutes.
+4. **Whole-class discussion** (integrate): [Class Discussion](../elements/class-discussion.md). Runs a 10-minute whole-class discussion integrating new knowledge into the problem context.
+5. **Group presentations** (share): no wiki element named. Groups present their solutions for 30 minutes with question and answer.
+6. **Teacher summary and tasks** (consolidate): no wiki element named. Teacher closes with a 5-minute summary and assigns group and individual tasks.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

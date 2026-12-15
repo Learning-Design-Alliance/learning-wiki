@@ -42,6 +42,14 @@ Uschool served as "a blog platform for the students to share outlines and reflec
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Share outlines and reflections** (publish): [Submission](../elements/submission.md). Students post outlines and reflections on the 10 themes of life education to the blog platform.
+2. **Post learning records** (document): no wiki element named. Students build up blog learning records with teaching materials, their own articles, instructor feedback and fine works.
+3. **Read other groups' articles** (observe peers): no wiki element named. Students read the articles published by other groups on the platform.
+4. **Receive instructor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Instructor feedback is incorporated into the students' blog learning records.
+5. **E-portfolio scoring** (assess): [Assess performance](../elements/assess-performance.md). Blog articles are scored by two scorers on a 5-point Likert scale across organization, content and creativity.
+
 ## Related Designs
 
 - [Three-phase ideal model for blog-assisted life education instruction (preparation, implementation, finish)](blog-assisted-life-education-three-phase-model.md)

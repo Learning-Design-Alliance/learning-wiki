@@ -43,6 +43,13 @@ The exhibition development process targets the broadest possible audience by acc
 ### Claims
 - [Adaptedness Peaks High School Apprenticeship Lowest Primary](../claims/adaptedness-peaks-high-school-apprenticeship-lowest-primary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Audience profiling** (analyze visitors): [Audience Analysis](../elements/audience-analysis.md). Account for visitor differences (age, educational background, nationality, socio-economic status, disabilities) during content development.
+2. **Co-design workshops** (involve end-users): no wiki element named. Include different end-user groups in the early content development stages by hosting a series of collaborative ideation and prototyping workshops.
+3. **Access features** (remove barriers): [Accommodations](../elements/accommodations.md). Turn end-user input into tactile elements, subtitles on video exhibits, and infrastructural improvements.
+4. **Multi-level exhibits** (tier complexity): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Feature key messages across paired exhibits ranging from no-prior-knowledge versions to preknowledge-requiring versions.
+
 ## Related Designs
 - 
 

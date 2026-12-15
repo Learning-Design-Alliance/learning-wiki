@@ -46,6 +46,14 @@ A 15-lesson science unit (four learning sets, 45-minute lessons, some extended d
 - [Cooperative Learning](../patterns/cooperative-learning.md): a jigsaw-like regrouping, from disciplinary groups (physics, chemistry, biology) into multidisciplinary groups of three that build one shared model
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): the unit teaches physics, chemistry, and biology perspectives in separate disciplinary phases (disciplinary groups build their own models of alcohol's effects), then has multidisciplinary groups combine them into one shared multidisciplinary model and report artifact
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recall prior knowledge** (activate): [Retrieval Practice](../elements/retrieval-practice.md). Students recall what they already know before investigating alcohol's effects on the body.
+2. **Disciplinary modeling** (model): [Creating Visual Representations](../elements/creating-visual-representations.md). In disciplinary groups by major, students build their own models of alcohol's effects from their discipline's perspective.
+3. **Multidisciplinary modeling** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Recombined jigsaw-style into multidisciplinary groups of three, students merge the disciplinary models into one shared model using draw.io.
+4. **Report formulation** (communicate): no wiki element named. Multidisciplinary groups produce a report artifact of their shared multidisciplinary model.
+5. **Reflection** (consolidate): no wiki element named. Students reflect on their models and the interdisciplinary process after formulating reports.
+
 ## Related Designs
 - [Scaffold the cognitive processes of interdisciplinary understanding during collaborative modeling](../strategies/scaffold-interdisciplinary-cognitive-processes.md) — the strategy drawn from this unit's findings
 

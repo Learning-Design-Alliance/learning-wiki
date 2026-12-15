@@ -42,6 +42,15 @@ The article describes the AI-enhanced flipped classroom as building on the flipp
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Gathers information and comprehends content with AI assistance before class.
+2. **In-class** (apply): [In-Class Activities](../elements/in-class-activities.md). Tackles the higher-order tasks teachers design, with real-time AI support and in-depth feedback.
+3. **Post-class** (consolidate): no wiki element named. Continues through HI-AI collaborative interaction toward higher-order thinking with guidance.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [HI-AI collaborative flipped classroom framework explained by constructivist learning theory, cognitive load theory, and the technology acceptance model](hi-ai-collaborative-flipped-framework.md)

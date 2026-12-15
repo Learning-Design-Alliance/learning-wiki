@@ -39,6 +39,12 @@ The training materials used in both experimental conditions comprise three compo
 ### Claims
 - [Scls Higher Nrc Reading Comprehension Than Tsdcls](../claims/scls-higher-nrc-reading-comprehension-than-tsdcls.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vocabulary study** (build vocabulary): no wiki element named. Learn the higher-frequency CRC vocabulary meanings from a dedicated list.
+2. **Read annotated passages** (guided reading): [Assigned Readings](../elements/assigned-readings.md). Read the 21 textbook narrative passages, supported by a sentence-level modern translation and highlighted points of difficulty.
+3. **After-school exercises** (practice): [Practice](../elements/practice.md). Complete exercises on main idea abstraction, inferring sentence meaning, and detailed information search.
+
 ## Related Designs
 - 
 

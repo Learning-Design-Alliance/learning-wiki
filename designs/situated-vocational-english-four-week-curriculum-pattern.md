@@ -41,6 +41,16 @@ A unit-level instructional pattern in which each week anchors target vocabulary 
 ### Claims
 - [Positive Student Perceptions Situated Learning Vocational English](../claims/positive-student-perceptions-situated-learning-vocational-english.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Situated video anchor** (situate): [Problem Scenario](../elements/problem-scenario.md). Anchor target vocabulary in a realistic accounting situation by watching a balance sheet video and solving problems in groups.
+2. **Accountant e-mail task** (apply): [Role-Playing](../elements/role-playing.md). Analyze a cash flow statement and write a response e-mail taking the role of an accountant.
+3. **Real shop report discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the weekly sales report of a real local shop.
+4. **Ratio computation** (analyze): [Data Analysis](../elements/data-analysis.md). Compute financial ratios from statements the students find themselves.
+5. **Out-of-class video production** (produce): no wiki element named. Prepare videos outside class and share them in the class whatsapp group.
+6. **Peer feedback** (review): [Peer Review](../elements/peer-review.md). Give peer feedback on the shared videos.
+7. **Instructor support** (support): [Provide guidance](../elements/provide-guidance.md). Receive instructional support from the instructor alongside peer feedback.
+
 ## Related Designs
 - 
 

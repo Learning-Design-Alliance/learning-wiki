@@ -40,6 +40,14 @@ The bimanual tracking task is a laboratory motor-learning paradigm in which part
 - [Btt Complex Subtask Group By Time Effect](../claims/btt-complex-subtask-group-by-time-effect.md) [+M]
 - [Learning Slope Group Difference Complex Only](../claims/learning-slope-group-difference-complex-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group assignment** (allocate): no wiki element named. Participants are stratified by sex and pseudo-randomly assigned to either a complex or a simple training group.
+2. **Training sessions** (practice): [Drill & Practice](../elements/drill-practice.md). Participants train on the bimanual tracking task in four 30-min sessions per week for four weeks.
+3. **Per-trial score feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). After each trial participants receive an on-screen score reflecting accuracy in speed, movement direction and distance from the target.
+4. **Staircase level progression** (adapt challenge): [Adaptive Difficulty](../elements/adaptive-difficulty.md). The complex group trains under an individually adapting staircase-like level paradigm that adjusts to participants' improving skill levels.
+5. **Progress testing** (assess progress): [Assess performance](../elements/assess-performance.md). A standardized 18-task progress test is administered six times across the four weeks to measure learning.
+
 ## Related Designs
 - 
 

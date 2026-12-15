@@ -43,6 +43,13 @@ The article attributes its ability to detect changes in knowledge, self-efficacy
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): structuring the dental programme as a real service project serving vulnerable populations, with students carrying out the service and processing challenges and emotional responses in structured reflection sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-programme survey** (baseline): [Assess performance](../elements/assess-performance.md). Complete anonymous online surveys measuring knowledge, self-efficacy, and empathic attitudes before the programme.
+2. **Service project** (serve): no wiki element named. Carry out the service in a real dental service project serving vulnerable populations.
+3. **Structured reflection** (process): [Reflection](../elements/reflection.md). Process challenges and emotional responses from the service in structured reflection sessions.
+4. **Post-programme survey** (measure): [Assess performance](../elements/assess-performance.md). Repeat the anonymous surveys to detect changes in knowledge, self-efficacy, and attitudes.
+
 ## Related Designs
 
 - [Six-module service learning programme integrating theory, field service, and reflective evaluation](six-module-service-learning-programme-asd-oral-health.md)

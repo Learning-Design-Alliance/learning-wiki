@@ -43,6 +43,13 @@ A home-school partnership pattern in which school personnel train parents to del
 - [Parent Home Numeracy Intervention Gains Vs Control](../claims/parent-home-numeracy-intervention-gains-vs-control.md) [+M]
 - [Parent Home Numeracy Intervention Gains Vs Matched Control](../claims/parent-home-numeracy-intervention-gains-vs-matched-control.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Parent training sessions** (train): [Guided Practice](../elements/guided-practice.md). School personnel run two 90-minute sessions where parents practice the numeracy activities hands-on before delivering them at home.
+2. **Concrete materials kit** (equip): no wiki element named. Families receive counters, ten-frames, touchpoint materials, flashcards, and games that make early number concepts tangible.
+3. **Short frequent home sessions** (practice): [Practice](../elements/practice.md). Parents follow the weekly parent-instruction pages to engage their child in structured numeracy activities four days per week for about 10 minutes.
+4. **Parent-reported assessment** (assess): [Assess performance](../elements/assess-performance.md). Parents report the child's numeracy progress using the included assessment questionnaire.
+
 ## Related Designs
 - 
 

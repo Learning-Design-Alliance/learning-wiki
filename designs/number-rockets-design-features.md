@@ -40,6 +40,16 @@ The intervention combines several recurring design features: highly prescribed s
 ### Claims
 - Number Rockets Effectiveness Tema3 Gain [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening** (select): [Assess performance](../elements/assess-performance.md). Take a screening procedure that identifies at-risk students before they are assigned to groups.
+2. **Small-group placement** (group): [Small-Group Instruction](../elements/small-group-instruction.md). Join a small Tier 2 group with an interventionist for the scripted sessions.
+3. **Scripted lesson** (teach): [Direct instruction](../elements/direct-instruction.md). Receive highly prescribed scripted lessons on early mathematics topics.
+4. **Feedback and prompting** (correct): [Provide Feedback](../elements/provide-feedback.md). Respond during the lesson and receive the specified feedback and prompting.
+5. **Mastery check** (gate): [Mastery Progression](../elements/mastery-progression.md). Advance or skip additional lessons once the whole group meets the mastery criteria.
+6. **Individualized fact practice** (automatize): [Drill & Practice](../elements/drill-practice.md). Practice individualized flashcard decks whose difficulty increases with the student's skill.
+7. **Points and rewards** (motivate): no wiki element named. Earn points for accomplishment, mastery, and randomly timed engagement checks, with small rewards roughly every two sessions.
+
 ## Related Designs
 - 
 

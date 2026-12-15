@@ -39,6 +39,15 @@ An online self-directed learning package of "six lessons covering foundational E
 ### Claims
 - [Sdl Package Improves Nurse Ecg Arrhythmia Interpretation](../claims/sdl-package-improves-nurse-ecg-arrhythmia-interpretation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through the six lessons** (build knowledge): [Independent Study](../elements/independent-study.md). Works through the online lessons covering cardiac electrical activity, normal rhythms, waveform components, lead placement, rhythm abnormalities, and their mechanisms and management.
+2. **Lesson-ending exercise** (consolidate): no wiki element named. Completes the brief exercise that concludes each of the six lessons before the post-test.
+3. **Post-test** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Takes the 25-question image-based ECG strip post-test at basic to advanced difficulty within 45 minutes.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

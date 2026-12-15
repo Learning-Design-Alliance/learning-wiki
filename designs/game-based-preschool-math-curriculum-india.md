@@ -48,6 +48,14 @@ A game-based preschool curriculum designed by the authors to exercise children's
 - [Menu-based game selection was intuitive for most preschool children](../claims/menu-game-selection-intuitive-preschoolers.md) [+W]
 - [Number Board Games Improve Numerical Knowledge](../claims/number-board-games-improve-numerical-knowledge.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Math game play** (practice): [Learning Mechanic](../elements/learning-mechanic.md). Plays math games over four months to exercise emerging number and geometry skills.
+2. **Adult-guided play** (support): no wiki element named. Is engaged by numerate adults who support learning during game play.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [DIL: digital individual learning combining the Magical Garden adaptive math game with body-and-mind attention exercises](dil-digital-individual-learning-element.md)

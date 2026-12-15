@@ -46,6 +46,13 @@ The article contrasts a classical learning model, "2D → 3D → 2D", in which t
 ## Patterns Used
 - [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): cycling junior residents between the 2D cross-sectional images they encounter clinically and external 3D reconstructions of the same CT cases, so the two frames can be mapped onto each other and their 3D anatomical structures corrected repeatedly before being applied back to 2D images in practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Combined 2D+3D viewing** (anchor): [Visual Imagery](../elements/visual-imagery.md). View 2D cross-sectional images together with 3D reconstructions of the same CT cases.
+2. **Frame mapping** (map): [Perspective-Taking](../elements/perspective-taking.md). Map the 2D and 3D frames onto each other to build 3D anatomical structures.
+3. **Structure correction** (revise): [Model Revision](../elements/model-revision.md). Correct their 3D anatomical structures in a timely and repeated manner.
+4. **Clinical application** (apply): [Practice](../elements/practice.md). Apply the accurate 3D structures back to 2D images in clinical practice.
+
 ## Related Designs
 - 
 

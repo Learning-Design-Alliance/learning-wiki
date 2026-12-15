@@ -46,6 +46,13 @@ The article suggests that integrative learning modules, designed to connect curr
 ## Patterns Used
 - [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): The Water Module anchors the semester in the rich theme of water, has students view it through engineering calculations and humanities-based sources (stakeholder interviews, government documents) as disciplinary lenses on controversial social issues, and synthesize these perspectives to evaluate how social issues shape the success of an engineered solution
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Water theme anchor** (anchor): no wiki element named. Anchors the semester in the rich real-world theme of water.
+2. **Disciplinary lenses** (lens viewing): [Perspective-Taking](../elements/perspective-taking.md). Has students view water through engineering calculations and humanities-based sources as disciplinary lenses on controversial social issues.
+3. **Data collection & analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Works through learning tasks across the semester requiring data collection and thorough analysis.
+4. **Synthesis & evaluation** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Synthesizes the disciplinary perspectives to evaluate how social issues shape the success of an engineered solution.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ The article proposes creating a virtual community of students and faculty as the
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the virtual community** (connect): [Communication Channels](../elements/communication-channels.md). Students and faculty connect through the Blackboard platform and Web-based communication that deliver instruction.
+2. **Joint virtual classes** (co-teach): no wiki element named. Learners take virtual classes in which physics, mathematics, and engineering instructors work with the same students simultaneously.
+3. **Real-time laboratories** (experiment): no wiki element named. Learners carry out real-time laboratory work whose educational impact the virtual community extends.
+4. **Cross-department monitoring** (support): no wiki element named. Learners are monitored across departments so the community can care about their academic success.
+5. **Transfer to engineering applications** (transfer): no wiki element named. Learners transfer physics and mathematics knowledge to engineering problem-solving applications.
+
 ## Related Designs
 - 
 

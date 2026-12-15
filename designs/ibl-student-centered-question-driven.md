@@ -43,6 +43,16 @@ Inquiry-based learning is a student-centered method in which "students are at th
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the python programming course as an inquiry cycle in which vocational students pose their own problems and hypotheses and test them through data collection, with the lecturer facilitating as teacher control fades
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose the problem** (identify): [Question Formulation](../elements/question-formulation.md). Students identify the problems themselves for the python programming course while the lecturer only facilitates.
+2. **Formulate hypotheses** (hypothesize): no wiki element named. Students pose their own hypotheses about the problems they have identified.
+3. **Test through data collection** (investigate): [Experimentation](../elements/experimentation.md). Students test their hypotheses through data collection in practical python programming activities.
+4. **Facilitated support that fades** (support): [Fading](../elements/fading.md). The lecturer facilitates and helps when difficulties arise as teacher control fades.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

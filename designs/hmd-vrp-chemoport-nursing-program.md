@@ -45,6 +45,13 @@ A mobile head-mounted-display VR program reproducing an angiography room and the
 - [Hmd Vrp Increases Self Practice Satisfaction](../claims/hmd-vrp-increases-self-practice-satisfaction.md) [+M]
 - [Hmd Vrp Motivation Attention Relevance](../claims/hmd-vrp-motivation-attention-relevance.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-briefing** (prepare): [Provide guidance](../elements/provide-guidance.md). Pre-brief students on program content, HMD use, and precautions before the VR session.
+2. **Device familiarization** (acclimate): no wiki element named. Give students familiarization time with the HMD device.
+3. **360-degree VR viewing** (observe): [Simulation](../elements/simulation.md). Control the VR and see the angiography room and Chemoport insertion surgery process in 360 degrees from a third-person perspective for about 30 minutes.
+4. **Debriefing** (reflect): [Provide Feedback](../elements/provide-feedback.md). Debrief with reflection, discussion, and feedback after the VR session.
+
 ## Related Designs
 - 
 

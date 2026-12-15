@@ -40,6 +40,11 @@ An extension activity in which glowing yellow solutions imitating the game item 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Make glowing solutions** (make): no wiki element named. Make glowing yellow solutions imitating the game item stink bomb from everyday products.
+2. **Improve in the chemistry lab** (improve): [Experimentation](../elements/experimentation.md). Improve the solutions in the chemistry lab by adding table vinegar and hydrogen peroxide, or directly with luminol, to illustrate chemiluminescence.
+
 ## Related Designs
 - 
 

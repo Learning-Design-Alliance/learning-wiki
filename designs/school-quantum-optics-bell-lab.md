@@ -41,6 +41,14 @@ A quantum optics laboratory installed inside the Liceo Scientifico "M. L. King" 
 ### Claims
 - [School Bell Test Chsh Violation](../claims/school-bell-test-chsh-violation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instructor alignment** (demonstrates): no wiki element named. The instructor initially aligns the entanglement apparatus before students take over.
+2. **Apparatus optimization** (practices): no wiki element named. Students optimize the setup the instructor has already aligned.
+3. **Measurement-basis selection** (decides): [Experimentation](../elements/experimentation.md). Students choose the measurement bases for the Bell test.
+4. **Data acquisition** (measures): [Experimentation](../elements/experimentation.md). Students acquire coincidence data with the SPADs to compute the CHSH parameter.
+5. **Analysis** (analyzes): [Data Analysis](../elements/data-analysis.md). Students analyze the data statistically and compare it with theory.
+
 ## Related Designs
 - 
 

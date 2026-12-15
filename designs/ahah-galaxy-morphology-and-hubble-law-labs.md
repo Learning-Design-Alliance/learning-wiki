@@ -41,6 +41,14 @@ The article's educational materials comprise two labs. In the galaxy morphology 
 ### Claims
 - [Ahah Survey 90 Percent Approval](../claims/ahah-survey-90-percent-approval.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fly through the universe** (explore): [Simulation](../elements/simulation.md). Use the AHaH tool to fly through the universe and inspect the morphology of galaxies.
+2. **Classify galaxies** (classify): no wiki element named. Classify the observed galaxies by the Hubble Classification Scheme.
+3. **Link features to populations** (connect): no wiki element named. Connect observed galaxy features to stellar populations.
+4. **Gather galaxy data** (collect): no wiki element named. Use the built-in pop-up to learn each galaxy's redshift and comoving radial distance DR.
+5. **Plot and derive H0** (analyze): [Data Analysis](../elements/data-analysis.md). Plot their data points and calculate H0 from the slope of their graphs.
+
 ## Related Designs
 - 
 

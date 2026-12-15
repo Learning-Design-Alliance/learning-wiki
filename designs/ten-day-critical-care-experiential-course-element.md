@@ -45,6 +45,17 @@ A condensed 10-day critical care training course delivered in waves of six or se
 - [Self Efficacy Rose Self Esteem Not Significant](../claims/self-efficacy-rose-self-esteem-not-significant.md) [+M]
 - [High Satisfaction Critical Care Course](../claims/high-satisfaction-critical-care-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily lecture** (instruct): no wiki element named. Get a one-hour lecture on critical care topics each day.
+2. **Multidisciplinary rounds** (observe): no wiki element named. Participate in ward and critical care rounds with a multidisciplinary team, starting by watching.
+3. **Case-based scenarios** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Explore case-based scenarios, interpreting lab results, dosing, and mitigating medication errors and drug interactions.
+4. **Supervised practice** (practice): [Guided Practice](../elements/guided-practice.md). Move from observing to carrying out clinical tasks themselves under supervision.
+5. **Daily testing** (assess): [Assess performance](../elements/assess-performance.md). Complete daily pre/post knowledge tests plus self-efficacy, self-esteem, and satisfaction questionnaires.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

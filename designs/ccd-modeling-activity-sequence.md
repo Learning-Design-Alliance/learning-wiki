@@ -41,6 +41,17 @@ A two-session, five-hour inquiry activity in which students first explore trade-
 ### Claims
 - [Ccd Modeling Activity Goals Met](../claims/ccd-modeling-activity-goals-met.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Airplane-model starter** (orient): [Decision-Making](../elements/decision-making.md). Students open the activity by exploring trade-offs among airplane models.
+2. **Blueprinting** (plan): [Representational Drawing](../elements/representational-drawing.md). Teams spend a scheduled 60 minutes blueprinting their planned CCD readout model.
+3. **Model building** (build): [Concrete Modeling](../elements/concrete-modeling.md). Teams spend 75 minutes building a physical model of the CCD readout mechanism from household materials.
+4. **Presentations** (share): no wiki element named. Teams present their physical model of the CCD readout mechanism.
+5. **Synthesis talk** (consolidate): no wiki element named. The activity closes with a synthesis talk.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [Lens Inquiry: a full inquiry-cycle lab sequence from demonstrations through student-designed investigations to synthesis](lens-inquiry-lab-sequence.md)

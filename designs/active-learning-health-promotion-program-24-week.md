@@ -39,6 +39,16 @@ A weekly 90-minute class for 24 weeks addressing "the role of exercise, diet/nut
 ### Claims
 - [Active Learning Education Improves Cavi Older Adults Low Health Literacy](../claims/active-learning-education-improves-cavi-older-adults-low-health-literacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Homework topic search** (prepare): [Guided Inquiry](../elements/guided-inquiry.md). Search assigned topics as homework between weekly sessions.
+2. **Small-group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Discuss ideas in small groups of 4 to 5.
+3. **Behavior-change planning** (plan): no wiki element named. Plan behavioral changes for daily life.
+4. **Activity self-monitoring** (track): [Self-Monitoring](../elements/self-monitoring.md). Self-monitor physical activity using an accelerometer recorded in a notebook.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [TPB-based 12-week active learning health education program for older adults](tpb-active-learning-health-literacy-program.md)

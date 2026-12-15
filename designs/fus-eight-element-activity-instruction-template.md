@@ -39,6 +39,14 @@ Each FUS writing activity was accompanied by written instructions "sent directly
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive instructions** (prepare): no wiki element named. Get the written activity instructions one week in advance, after each professional development session.
+2. **Review the activity brief** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Read the short summary, curricular goals, learning objective, and listed tools.
+3. **Adapt the step-by-step guide** (adapt): [Procedural Information](../elements/procedural-information.md). Adjust the step-by-step guide so the activities suit their own class.
+4. **Plan with the guiding questions** (plan): [Structured Questioning](../elements/structured-questioning.md). Consider the template's questions when planning the activity.
+5. **Deliver the writing activity** (deliver): [Writing Prompts](../elements/writing-prompts.md). Run the pre-, during-, and post-student-writing phases around the prompt-like writing task using the extended guide's suggested wording.
+
 ## Related Designs
 - Fus Functional Writing Primary Schools
 

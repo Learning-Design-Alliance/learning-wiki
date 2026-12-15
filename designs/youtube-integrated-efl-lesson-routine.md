@@ -42,6 +42,15 @@ An instructional routine in which the instructor selects short YouTube videos of
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring the lesson around the shared YouTube video: pre-viewing discussion and PowerPoint outline, whole-class guided viewing on the data show, and post-viewing discussion, pair/group tasks, and student-selected video presentations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video link** (prepare): no wiki element named. Receives the instructor-selected YouTube video URL by email two days before class.
+2. **Opening discussion and outline** (orient): [Advance Organizers](../elements/advance-organizers.md). Joins an opening class discussion framed by a PowerPoint outline of the topic before viewing.
+3. **Whole-class viewing** (present): no wiki element named. Watches the instructor-selected video on the class topic shown on the data show.
+4. **Re-viewing with stops** (discuss): [Class Discussion](../elements/class-discussion.md). Re-watches the video as it is paused for frequent further discussion.
+5. **Pair and group tasks** (apply): [In-Class Activities](../elements/in-class-activities.md). Sometimes watches and completes tasks together in pairs or small groups.
+6. **Student-selected video presentation** (extend): [Peer Teaching](../elements/peer-teaching.md). Finds a video of their own as homework and presents it to the class at the next meeting.
+
 ## Related Designs
 - 
 

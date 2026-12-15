@@ -51,6 +51,15 @@ A course-level design pattern for introductory modern physics in which questions
 - [Student responses to double-slit interpretation questions align with the specific interpretation taught by their instructor](../claims/student-interpretation-responses-align-with-instructor-explicit-teaching.md) [~W]
 - [Introductory modern physics students invoke concepts and beliefs paralleling expert physicists when arguing for favored interpretations of quantum mechanics](../claims/student-interpretive-stances-parallel-expert-physicists.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive baseline** (engage): [ConcepTest](../elements/conceptest.md). Works through standard modern physics topics via the existing interactive-engagement format of clicker questions, peer instruction, and simulations.
+2. **Interpretive vocabulary** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Establishes language and working definitions of the quantum interpretations before interpretive arguments are extended across topics.
+3. **Surface realist expectations** (elicit): no wiki element named. Makes students' own realist expectations explicit so their beliefs about quantum reality become a topic of discussion.
+4. **Evidence against expectations** (challenge): [Cognitive Conflict](../elements/cognitive-conflict.md). Confronts those realist expectations with evidence from added topics such as delayed-choice and single-quanta experiments.
+5. **Interpretive discussion across topics** (extend): no wiki element named. Carries interpretive discussion and attention to student attitudes across a broad selection of topics rather than one context.
+6. **Articulate personal stance** (commit): [Position Development](../elements/position-development.md). Develops and voices a personal stance on contested questions like the reality of the wave function and localized electrons.
+
 ## Related Designs
 - 
 

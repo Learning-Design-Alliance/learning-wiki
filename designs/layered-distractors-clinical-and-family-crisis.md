@@ -39,6 +39,13 @@ The scenario embeds two sequential distractors: a clinical one (venous access ma
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated emergency case** (immerse): [Simulation](../elements/simulation.md). Practice as a multidisciplinary pediatric emergency team in a realistic sedation scenario.
+2. **Clinical distractor** (complicate): [Challenge Identification](../elements/challenge-identification.md). Recognize and resolve the venous access malfunction causing ineffective sedation and psychomotor agitation.
+3. **Family communication crisis** (pressure): [Role-Playing](../elements/role-playing.md). Manage the scripted anxious family member demanding information while continuing patient care.
+4. **Ventilatory distractor** (escalate): no wiki element named. Detect the decreased consciousness and provide ventilatory support.
+
 ## Related Designs
 - 
 

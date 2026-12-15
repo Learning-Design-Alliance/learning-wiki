@@ -43,6 +43,20 @@ The intervention pattern combines three methodologies in curricular development 
 ### Claims
 - [Cooperative Learning Intervention Improves Academic Performance](../claims/cooperative-learning-intervention-improves-academic-performance.md) [+M]
 
+## Patterns Used
+- [Context-Based Learning](../patterns/context-based-learning.md): structuring Language and Mathematics instruction around students' real-life experiences and interests, with cooperative groups exploring and applying content through small research projects and problem-solving tasks
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real-life connection** (contextualize): no wiki element named. Connects Language and Mathematics content to students' real-life experiences and interests.
+2. **Cooperative group work with peer tutoring** (collaborate): [Cooperative Learning](../elements/cooperative-learning.md). Learners work in cooperative groups with peer tutoring support in a safe and close classroom environment.
+3. **Research projects and problem-solving** (investigate): [Problem-Based Learning](../elements/problem-based-learning.md). Learners carry out small research projects and problem-solving tasks.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Cultural & Life Experiences Connections](../principles/cultural-life-experiences-connections.md)
+
 ## Related Designs
 - Cooperative Learning
 - Peer Teaching

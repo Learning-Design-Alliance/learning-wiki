@@ -42,6 +42,15 @@ The design phase limits attendees to "a group of 10 junior radiation oncology re
 - [Structured debriefing is reported to enhance clinical skills and affect patient care outcomes](../claims/structured-debriefing-enhances-clinical-skills.md) [+W]
 - [Trainees show variable delineation skills, with greatest difficulty in anatomically complex regions such as the head and neck](../claims/delineation-skill-variability-complex-regions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group session** (grouping): [Small-Group Instruction](../elements/small-group-instruction.md). Joins a group of about 10 junior radiation oncology residents for personalized interaction with the facilitators.
+2. **Collaborative contouring** (practice): [Collaborative Learning](../elements/collaborative-learning.md). Practices tumor and OAR delineation in collaborative contouring exercises, benefiting from diverse experiences shared among peers.
+3. **Structured debrief** (reflection): no wiki element named. Consolidates the contouring experience through structured debriefing aimed at clinical skills and patient care.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 
 - [The ADDIE model as a framework for designing simulation-based delineation training](addie-model-sbl-program-design.md)

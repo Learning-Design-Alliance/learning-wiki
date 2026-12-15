@@ -44,6 +44,15 @@ A dosing and assessment structure for supplementing sport training with cognitiv
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing the 24 VR-and-tablet cognitive training sessions across 10 weeks as a fixed ~14-hour total dose, with the pre/post assessment gap of ~4 months serving as the assessment horizon
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-training assessment** (baseline): [Assess performance](../elements/assess-performance.md). Complete the outcome measure before starting the 24-session training dose.
+2. **Dosed training sessions** (training): [Drill & Practice](../elements/drill-practice.md). Complete 24 sessions over 10 weeks, each mixing 15 minutes of VR exercises with 20 minutes of tablet-based exercises.
+3. **Post-training assessment** (measure): [Summative Assessment](../elements/summative-assessment.md). Repeat the outcome assessment after the 24-session period, roughly 4 months after the pretest.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - Mastermind Cognitive Training Program
 

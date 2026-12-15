@@ -40,6 +40,12 @@ Real visits follow a fixed three-stage sequence: visitors begin in the ALICE Con
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Control Room** (engage): no wiki element named. Begin the visit in the ALICE Control Room to open the sequence.
+2. **Exhibition Centre** (inform): [Media corner / flexible multimedia learning space](../elements/media-corner-learning-space.md). Move through displays, detector exhibits, and multimedia presentations pitched at both novices and those with a science background.
+3. **Cavern** (culminate): no wiki element named. Descend into the ALICE Cavern to see the detector itself, when the LHC schedule allows underground access.
+
 ## Related Designs
 - Alice Visit Program Three Modes
 

@@ -41,6 +41,13 @@ The article organizes the tool's design around four stated goals: DG1 making stu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Process visibility** (reveal): no wiki element named. Summarize signals such as runs, errors, debugs, pauses, and copy-paste behavior from Thonny logs into interpretable teacher-facing views.
+2. **Triage and review** (prioritize): no wiki element named. Support teacher decision-making through quick individual inspection and efficient review of larger log sets for triage and case prioritization.
+3. **Formative feedback** (respond): [Provide Feedback](../elements/provide-feedback.md). Help teachers identify students who may need support and deliver timely process-informed formative feedback.
+4. **Integrity clarification** (clarify): no wiki element named. Surface integrity-related indicators as warning signals while leaving interpretation and judgment to teachers.
+
 ## Related Designs
 
 - [Three design tensions from expert feedback: authenticity versus cognitive load, integration versus visible progress, and team construction versus individual accountability](three-design-tensions-robotics-curriculum.md)

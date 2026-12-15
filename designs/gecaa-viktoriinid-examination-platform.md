@@ -42,6 +42,13 @@ A tailor-made web examination package adapted from the Estonian national quiz en
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trial the platform** (rehearse): no wiki element named. Participating teams rigorously test the upload system before the live competition.
+2. **Sit the online exam** (perform): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Competitors work astronomy theory, data analysis, and sky-map tasks whose final answers take forms the system can check.
+3. **Upload scanned worksheets** (submit): [Submission](../elements/submission.md). Learners submit pCloud-based image uploads of diagrams and plots that electronic grading cannot handle.
+4. **Get answers graded** (assess): [Assess performance](../elements/assess-performance.md). The platform automatically grades numeric, textual, and checkbox answers and stores the results.
+
 ## Related Designs
 - 
 

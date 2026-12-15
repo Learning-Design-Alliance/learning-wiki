@@ -41,6 +41,13 @@ A professional-development intervention for higher education teachers aiming to 
 ### Claims
 - [He Teacher Intervention Retention 37 Of 68](../claims/he-teacher-intervention-retention-37-of-68.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening guided reflection** (reflect): [Individual Reflection](../elements/individual-reflection.md). Meets one-on-one with a guide before the group meetings begin to reflect on their own teaching.
+2. **Group meetings** (train): no wiki element named. Joins four online group meetings to train in LFT methods and reflect on teaching with peer support.
+3. **Moodle self-study** (practice): no wiki element named. Completes self-study assignments and mindfulness-based exercises independently on Moodle between meetings.
+4. **Closing guided reflection** (reflect): [Individual Reflection](../elements/individual-reflection.md). Meets one-on-one with a guide again after all group meetings to reflect on their teaching.
+
 ## Related Designs
 - 
 

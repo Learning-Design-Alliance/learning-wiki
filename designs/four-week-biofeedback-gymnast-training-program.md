@@ -41,6 +41,14 @@ An eight-session program (two sessions per week over four weeks) in which gymnas
 ### Claims
 - [Bf Condition Effects Temperature Bvp](../claims/bf-condition-effects-temperature-bvp.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relaxation** (Settle): no wiki element named. Opens each session with a short relaxation phase to calm physiological arousal before training.
+2. **Biofeedback training** (Practice): [Provide Feedback](../elements/provide-feedback.md). Gymnasts practice decreasing skin conductance and raising peripheral temperature with visual and audio feedback.
+3. **Breathing support** (Guide): [Visual Imagery](../elements/visual-imagery.md). A respiration pacer and balloon imagery help the gymnasts breathe diaphragmatically.
+4. **Fading support** (Release): [Fading](../elements/fading.md). The presence of feedback is progressively withdrawn across the eight sessions as self-regulation develops.
+5. **Progress review** (Reflect): no wiki element named. Each session closes by reviewing the participant's training progress.
+
 ## Related Designs
 - 
 

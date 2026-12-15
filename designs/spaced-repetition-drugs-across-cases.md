@@ -42,6 +42,15 @@ The integrated curriculum spreads the drug list across the first 2 years so that
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing encounters with the same drugs across multiple cases and courses over 15 months so key pharmacology content is deliberately re-encountered in different disease contexts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Short video segments** (deliver content): no wiki element named. Students receive drug content chunked into 10–15 minute videos rather than one long video.
+2. **Case encounters** (apply): [Case-Based Learning](../elements/case-based-learning.md). Learners meet the drugs inside cases tied to particular disease states.
+3. **Spaced re-encounter** (reinforce retention): [Spaced Repetition](../elements/spaced-repetition.md). The same drugs are deliberately re-encountered in different cases and courses across the 15-month curriculum.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

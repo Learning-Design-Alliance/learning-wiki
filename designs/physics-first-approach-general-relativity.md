@@ -39,6 +39,13 @@ A curricular framework in which "the simplest physically relevant solutions to t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simplest geometries first** (introduce): no wiki element named. Introduces the simplest solutions to the Einstein equation as curved spacetimes, without derivation.
+2. **Orbit-based predictions** (explore): no wiki element named. Derives predictions by exploring the motion of test particles and light rays in those geometries.
+3. **Astrophysical application** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Applies the derived predictions to realistic astrophysical situations.
+4. **Einstein equation** (formalize): no wiki element named. Motivates and solves the Einstein equation once the physical phenomena are familiar.
+
 ## Related Designs
 - 
 

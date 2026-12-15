@@ -41,6 +41,12 @@ A design framework for physical education games that adopt the approach of "movi
 - [Cognitively Challenging Pa Games Improve Design Fluency](../claims/cognitively-challenging-pa-games-improve-design-fluency.md) [+M]
 - [Stroop Flanker Accuracy Improved Speed Did Not](../claims/stroop-flanker-accuracy-improved-speed-did-not.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual interference** (challenge): [Learning Mechanic](../elements/learning-mechanic.md). Play games whose conditions change unpredictably, requiring problem-solving and adaptation.
+2. **Mental control** (regulate): [Learning Mechanic](../elements/learning-mechanic.md). Stop, update, and switch games to exercise inhibition, working memory, and cognitive flexibility.
+3. **Discovery** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Work out how to perform open-ended games through divergent problem-solving, given rules and goals but not the how.
+
 ## Related Designs
 - 
 

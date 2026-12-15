@@ -49,6 +49,13 @@ The article presents international surgical missions as a mechanism combining hu
 - [International missions performed the majority (54.8%) of CABG operations at JKCI between May 2016 and December 2023, with the local team performing 45.2%](../claims/missions-performed-majority-cabg-jkci.md) [~W]
 - [A trend toward improved local skills was shown in an overall reduction of mean aortic cross-clamping, cardiopulmonary bypass, and total operation times over the years](../claims/operative-times-reduced-over-years-skill-trend.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supervised missions** (Model and guide): [Guided Practice](../elements/guided-practice.md). The visiting team performs and supervises open-heart surgery while the local team works alongside and builds operative skill.
+2. **Overseas training placements** (Extend exposure): no wiki element named. The missions arrange placements abroad so local team members can develop competencies away from the host center.
+3. **Progressive withdrawal** (Fade support): [Fading](../elements/fading.md). The visiting team reduces its involvement as the local team's competence grows.
+4. **Local independence** (Perform alone): [Whole-task performance](../elements/whole-task-performance.md). The local team carries out complete cardiac surgical cases on its own, as tested when missions could not travel.
+
 ## Related Designs
 - 
 

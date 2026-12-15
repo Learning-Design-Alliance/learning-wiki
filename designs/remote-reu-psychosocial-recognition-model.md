@@ -41,6 +41,14 @@ The article's Fig. 5 synthesizes its interview findings with prior literature in
 - [Remote Reu Self Efficacy Ratings](../claims/remote-reu-self-efficacy-ratings.md) [+M]
 - [Remote Reu Identity Growth](../claims/remote-reu-identity-growth.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-recognition through research** (Produce): [Research](../elements/research.md). Mentees conduct REU research that yields performance/competence experiences, potentially new results, and more knowledge.
+2. **Other-recognition** (Recognize): no wiki element named. Mentees are seen by others as reliable and trustworthy, engage in scientific conversation, and have an approachable mentor.
+3. **Belonging and self-efficacy growth** (Grow): [Self Efficacy](../elements/self-efficacy.md). Recognition experiences boost mentees' sense of belonging and belief in their own capability.
+4. **Identity development** (Identify): no wiki element named. Growth in belonging and self-efficacy leads mentees to develop physics and researcher identity.
+5. **Career decisions** (Decide): [Decision-Making](../elements/decision-making.md). Identity development culminates in a positive view of a research career and future career decisions.
+
 ## Related Designs
 - 
 

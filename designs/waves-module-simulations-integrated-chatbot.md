@@ -40,6 +40,12 @@ A 10-page extra-credit online activity on wave concepts, built for a large-enrol
 
 - [Most introductory physics students preferred a combination chatbot (guidance first, answers when stuck), while few preferred pure guided Q&A](../claims/students-prefer-combination-chatbot-over-guided-qa.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set chatbot preference** (elicit preference): no wiki element named. Indicate which of three chatbot styles they anticipate preferring before starting the module.
+2. **Simulate and answer** (explore): [Simulation](../elements/simulation.md). Work through each content page's interactive wave simulation and answer its four questions with chatbot support throughout.
+3. **Reflect and rate** (reflect): [Self-Assessment](../elements/self-assessment.md). Rate the activity, report perceived learning, and reflect retrospectively on content familiarity and chatbot preferences.
+
 ## Related Designs
 
 - [Non-generative AI academic chatbot with TA-supported knowledge base and #quizme practice function](gsu-academic-chatbot-mainstay.md)

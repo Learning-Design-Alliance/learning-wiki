@@ -40,6 +40,19 @@ The article's constructive model organizes peer observation and feedback in two 
 - [Unstructured Peer Feedback Vague Negative](../claims/unstructured-peer-feedback-vague-negative.md) [+M]
 - [Structured Peer Feedback Format Improves Presentations](../claims/structured-peer-feedback-format-improves-presentations.md) [+M]
 
+## Patterns Used
+- [Structured Peer Review](../patterns/structured-peer-review.md): Peer observers apply a structured feedback format (explicit criteria) to classmates' seminar presentations, and presenters act on that formative feedback to improve their subsequent presentations
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Split into groups** (organize): no wiki element named. Divides students so one group gives technical seminars while the other observes.
+2. **First spell** (present): [Peer Teaching](../elements/peer-teaching.md). Presenters deliver technical seminars while their peers observe without any format.
+3. **Act on first feedback** (revise): [Revision](../elements/revision.md). Presenters act on the feedback from the first spell.
+4. **Introduce structured format** (scaffold): [Provide guidance](../elements/provide-guidance.md). Supplies a structured feedback format so observers know what to observe and reflect on.
+5. **Second spell** (observe): [Peer Feedback](../elements/peer-feedback.md). Each presenter is observed by a peer observer using the structured format.
+6. **Discuss feedback** (discuss): [Class Discussion](../elements/class-discussion.md). Feedback from the second spell is discussed with all participants.
+7. **Collect views** (reflect): no wiki element named. Collects participants' views on the impact of the feedback.
+
 ## Related Designs
 - 
 

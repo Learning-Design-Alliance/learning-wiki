@@ -45,6 +45,12 @@ The article restructures 4-credit introductory physics classes into three weekly
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigns each weekly component to its mode by what it does best — the asynchronous online lecture delivers content while the in-person time is spent on problem-solving practice and hands-on laboratory interaction
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous e-lecture** (Deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Complete an asynchronous online lecture with a simple task before the in-person sessions.
+2. **Problem-solving session** (Apply concepts): no wiki element named. Apply e-lecture concepts to real-world applications in a synchronous two-hour session.
+3. **In-person laboratory** (Hands-on practice): [Experimentation](../elements/experimentation.md). Connect concepts to hands-on demonstrations in a two-hour in-person lab in groups of 18.
+
 ## Related Designs
 
 - [ICT-Integrated Mathematics Pedagogy module: a four-week online course built on Google Classroom with synchronous Google Meet support](ict-integrated-mathematics-pedagogy-module.md)

@@ -40,6 +40,14 @@ The simulation exposes a small set of learner-chosen parameters through a friend
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set parameters** (choice): [Learner Choice](../elements/learner-choice.md). Learners choose the sample, initial number of nuclides, time step, and number of trials.
+2. **Run simulation** (run): [Simulation](../elements/simulation.md). Learners start runs of the decay simulation through the interface module.
+3. **Export results** (recording): no wiki element named. Each trial's result is written to a .txt file of the user's choice.
+4. **Repeat trials** (iteration): [Experimentation](../elements/experimentation.md). Learners design and run repeated statistical trials.
+5. **Analyse data** (analysis): [Data Analysis](../elements/data-analysis.md). Learners analyse the exported data themselves to estimate physical constants.
+
 ## Related Designs
 - 
 

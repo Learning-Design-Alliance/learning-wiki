@@ -45,6 +45,13 @@ The article names and substantively describes MF + CBL, an innovative teaching m
 - [Mf Cbl Higher Final Exam Score](../claims/mf-cbl-higher-final-exam-score.md) [+M]
 - [Mf Cbl Satisfaction Three Dimensions](../claims/mf-cbl-satisfaction-three-dimensions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case video preparation** (scenario setup): [Problem Scenario](../elements/problem-scenario.md). Teachers tape case videos of children's symptoms in advance to serve as the case material.
+2. **CBL focus group discussion** (guided analysis): [Case-Based Learning](../elements/case-based-learning.md). Teacher leads the period-1 focus group discussion of the case under structured questioning guidelines.
+3. **Micro-film creation** (creative application): [Application](../elements/application.md). Students unfold the case through the storytelling technique within a specific socio-cultural context.
+4. **Presentation with expert comments** (expert feedback): no wiki element named. Students present their micro-films and receive comments and conclusions from an invited expert panel.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,13 @@ The article contrasts two assignment models for multi-tier reading intervention.
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): The design's two RTI models both run the pattern's phases in a first-grade reading setting — universal September screening flags at-risk readers, all students receive core Tier 1 instruction, progress monitoring recurs on a fixed 8-week schedule, and non-responders are escalated to Tier 2 or Tier 3 small-group/intensive intervention — with the design varying only the timing of that escalation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Universal September screening** (identify risk): [Assess performance](../elements/assess-performance.md). Screens all first graders with teacher reports and multiple screeners against local-norm cut points to flag at-risk readers.
+2. **Tier 1 core instruction** (instruct): no wiki element named. Has every student receive core Tier 1 reading instruction.
+3. **Eight-week progress monitoring** (monitor): [Formative Assessment](../elements/formative-assessment.md). Tracks each student's response on a fixed 8-week schedule so tiers can change.
+4. **Tier escalation** (escalate): no wiki element named. Moves non-responders into Tier 2 or Tier 3 small-group/intensive intervention — immediately under Dynamic RTI, after 8 weeks under Typical RTI.
+
 ## Related Designs
 
 - [Eight-week tier movement cycles with fast-tracking and exit rules aligned to report card periods](eight-week-tier-movement-fast-tracking.md)

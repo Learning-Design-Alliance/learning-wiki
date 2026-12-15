@@ -45,6 +45,13 @@ The article recommends supplementing simulation-based team education with a smal
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the training as a three-phase arc in which the web module plus facilitated group discussion prepare the ICU team before the in situ simulation, the team enacts the acute-care scenario, and an SA-focused debriefing consolidates the experience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Web SA module** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Learners complete a web-based situation awareness module before training.
+2. **Facilitated group discussion** (discuss): [Small-Group Instruction](../elements/small-group-instruction.md). An instructor facilitates a reflective group discussion that follows the web module.
+3. **In situ simulation** (enact): [Simulation](../elements/simulation.md). The interprofessional ICU team enacts an acute-care scenario in an in situ simulation session.
+4. **SA-focused debriefing** (consolidate): [Debrief](../elements/debrief.md). An SA-focused debriefing integrated into the session consolidates the simulation experience.
+
 ## Related Designs
 
 - [Three-phase situation awareness educational programme (web module, reflective discussion, SA-focused debriefing) added to in situ simulation](three-phase-sa-education-programme-icu.md)

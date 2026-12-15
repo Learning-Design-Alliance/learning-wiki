@@ -42,6 +42,15 @@ The course interleaved several didactic elements: pupil presentations introducin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pupil presentations** (Introduce): no wiki element named. Pupils introduce network science phenomena phenomenologically to the course.
+2. **Formalizing lectures** (Formalize): [Lectures](../elements/lectures.md). Lectures formalize the mathematics behind the presented phenomena.
+3. **Participatory modules** (Engage): [In-Class Activities](../elements/in-class-activities.md). Small participatory modules let pupils work hands-on with the ideas.
+4. **Problem sheets** (Practice): no wiki element named. Six problem sheets mix pen-and-paper and programming tasks on network science.
+5. **Rotation** (Peer-teach): [Peer Teaching](../elements/peer-teaching.md). Pupils teach course content to learners from other courses within the DSA structure.
+6. **Dokumentation** (Synthesize): no wiki element named. Pupils collaboratively write a report documenting the course.
+
 ## Related Designs
 - 
 

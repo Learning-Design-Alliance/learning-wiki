@@ -40,6 +40,20 @@ The SDE is a single extensive Stateful exercise describing the thermodynamics of
 ### Claims
 - 
 
+## Patterns Used
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): structuring the exercise as attempt-feedback-retry cycles in which a wrong answer on a main scene triggers a review loop of MCQ hints before the student retries a modified scene, with a cumulative point score rewarding successful transitions
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Main scenes** (apply): [Practice](../elements/practice.md). Move through the linear exercise's main scenes, answering questions on the thermodynamics of the four-stroke Diesel cycle.
+2. **Review loop** (remediate): [Quizzes](../elements/quizzes.md). After a wrong answer, enter a review loop of multiple-choice questions.
+3. **Elaborative hints** (guide): [Provide Feedback](../elements/provide-feedback.md). Receive elaborative feedback in the form of hints that help the student forward.
+4. **Modified retry** (reapply): [Reassessment](../elements/reassessment.md). Retry a modified main scene with the review loop's results available.
+5. **Score progression** (assess): [Assess performance](../elements/assess-performance.md). Earn one point per successful transition to the C-scenes, shown as a cumulative real-time score.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - [Som Clustering Three Stateful Student Groups](../claims/som-clustering-three-stateful-student-groups.md)
 

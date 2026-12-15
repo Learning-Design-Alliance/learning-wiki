@@ -42,6 +42,13 @@ The article's stated aim for its case-based e-learning is that "declarative know
 ### Claims
 - [E Case Questions Three Foci](../claims/e-case-questions-three-foci.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic knowledge** (prepare): [Assigned Readings](../elements/assigned-readings.md). Learners use links to reading material and lectures to build the basic knowledge the case will draw on.
+2. **Case questions** (apply): [Case-Based Learning](../elements/case-based-learning.md). Learners work through interactive questions at each step of the case, linking new content to previously learned textbook knowledge while training clinical reasoning.
+3. **Feedback checkpoints** (check): [Provide Feedback](../elements/provide-feedback.md). A question-driven feedback system acts as checkpoints at each step of the case.
+4. **Evaluation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners' procedural and translational knowledge is evaluated through OSCE or portfolio.
+
 ## Related Designs
 - 
 

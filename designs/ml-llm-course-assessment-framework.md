@@ -42,6 +42,13 @@ The course uses a four-component assessment scheme: "Individual Assignments (40%
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual assignments** (assess mastery): [Individual Accountability](../elements/individual-accountability.md). Completes nine targeted assignments, one per major topic, worth 40% of the final grade.
+2. **Collaborative group projects** (group application): [Cooperative Learning](../elements/cooperative-learning.md). Undertakes two team endeavors in consistent groups of four.
+3. **Active participation** (active engagement): [In-Class Activities](../elements/in-class-activities.md). Joins class exercises and discussions.
+4. **Peer collaboration evaluation** (evaluate peers): [Peer Assessment](../elements/peer-assessment.md). Assesses group members' contributions and communication.
+
 ## Related Designs
 - 
 

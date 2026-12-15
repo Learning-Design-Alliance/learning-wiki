@@ -42,6 +42,16 @@ The pattern adapts Reutzel et al.'s scaffolded silent reading for adult ESL: unl
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided book selection** (select): no wiki element named. Choose a graded reader at their independent reading level with the teacher's assistance.
+2. **Silent reading block** (read independently): [Independent Study](../elements/independent-study.md). Read the chosen graded reader silently during the set 20-minute class block.
+3. **Modeled silent reading** (modeling): [Modeling](../elements/modeling.md). Watch the teacher model silent reading during the block.
+4. **Individual conference** (feedback): [Provide Feedback](../elements/provide-feedback.md). Meet individually with the teacher, who monitors progress and gives feedback.
+5. **Reading log** (record): no wiki element named. Keep a reading log for accountability.
+6. **Journal entries** (reflect): no wiki element named. Write three journal entries for accountability.
+7. **Weekly book rotation** (rotate): no wiki element named. Finish the current book and select a new one each week.
+
 ## Related Designs
 - Mastery Learning
 

@@ -41,6 +41,15 @@ The article defines a general solution strategy for electric-field problems: aft
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Board discussion** (elicit): no wiki element named. Discuss the appropriate way to solve electric-field problems before the strategy is fixed.
+2. **Seven-step algorithm** (instruct): [Procedural Information](../elements/procedural-information.md). Define the solution strategy as seven steps independent of the charges' positions.
+3. **Set up coordinates and vectors** (represent): [Representational Drawing](../elements/representational-drawing.md). Define the reference system in rectangular coordinates and draw the position vectors of charges and field point.
+4. **Vector computation** (calculate): no wiki element named. Compute relative position vectors, their magnitudes, and the unit vectors.
+5. **Coulomb's law and superposition** (combine): no wiki element named. Apply Coulomb's law to each charge and combine the contributions by superposition.
+6. **Python method** (execute): no wiki element named. Carry the steps out through the Python method written to include them.
+
 ## Related Designs
 - 
 

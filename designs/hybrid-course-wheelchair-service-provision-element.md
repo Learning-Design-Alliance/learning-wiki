@@ -44,6 +44,14 @@ The Hybrid Course is a blended training program converting the five-day, in-pers
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): allocating the WHO WSTP-B content between low-bandwidth online modules (didactics, quizzes, forums) and in-person days reserved for hands-on practice and interaction in its wheelchair-provider training setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online didactics** (teach content): no wiki element named. Study the WHO WSTP-B didactics in low-bandwidth online modules.
+2. **Auto-evaluated quizzes** (check mastery): [Assess performance](../elements/assess-performance.md). Take automatically evaluated quizzes embedded in the online modules.
+3. **Forums and recitations** (discuss online): [Class Discussion](../elements/class-discussion.md). Discuss in the course's discussion forums and attend three synchronous recitations.
+4. **In-person training** (practice hands-on): [Application](../elements/application.md). Spend the in-person days on hands-on practice and interaction.
+5. **Basic Test assessment** (assess mastery): no wiki element named. Take the ISWP Wheelchair Service Provision–Basic Test for assessment.
+
 ## Related Designs
 - Theory Online Practice Inperson Allocation
 

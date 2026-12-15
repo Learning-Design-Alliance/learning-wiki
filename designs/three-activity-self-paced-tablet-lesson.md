@@ -39,6 +39,12 @@ The individualized lesson was structured as three sequenced activities through w
 ### Claims
 - [Individualized Pacing Reached Game Activity](../claims/individualized-pacing-reached-game-activity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive app practice** (practice): [Practice](../elements/practice.md). Students solve 10 equations in the Algebra Touch application using interactive tools.
+2. **Written proof exercise** (prove): [Justification & Argumentation](../elements/justification-argumentation.md). Students work from a PDF distributed in iTunesU to produce a full solution with proof in their notebooks.
+3. **Competitive game** (compete): [Learning Mechanic](../elements/learning-mechanic.md). Up to four students compete against each other on one racetrack in the Orbit Integers game.
+
 ## Related Designs
 
 - [Modular exercise sequence progressing from cognitive visualization to combined haptic-visual drawing](exploring-3d-anatomy-modular-exercise-progression.md)

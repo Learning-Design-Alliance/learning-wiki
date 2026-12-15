@@ -40,6 +40,11 @@ A shape categorization task in which participants learn to sort 12 stimuli into 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Category training** (train): no wiki element named. Learners sort 12 stimuli into 'blickets' and 'daxes' governed by a disjunctive rule, achievable either by learning the rule or by memorizing each item's membership.
+2. **Ambiguous transfer test** (diagnose strategy): [Transfer Tasks](../elements/transfer-tasks.md). Learners classify ambiguous new items whose rule-based membership contradicts their visual similarity to trained items, exposing whether they used the rule or memorized.
+
 ## Related Designs
 - 
 

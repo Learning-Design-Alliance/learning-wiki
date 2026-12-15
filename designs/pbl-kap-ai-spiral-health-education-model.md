@@ -45,6 +45,16 @@ The model integrates Problem-Based Learning, the Knowledge–Attitude–Practice
 - [Pbl Kap Ai Improves Health Behaviors](../claims/pbl-kap-ai-improves-health-behaviors.md) [+M]
 - [Pbl Kap Ai Improves Health Beliefs](../claims/pbl-kap-ai-improves-health-beliefs.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PBL-guided learning** (launch inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Open each educational cycle with nurse-facilitated PBL discussions.
+2. **KAP deepening** (deepen beliefs): no wiki element named. Deepen patients' knowledge and health beliefs on top of the PBL phase.
+3. **AI feedback** (give feedback): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Deliver personalized tasks and dynamic feedback from analyzed clinical, demographic, and behavioral data.
+4. **Iteration decision** (decide iteration): [Assess performance](../elements/assess-performance.md). Assess learning progress, health behavior, and emotional state to trigger the next educational cycle.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

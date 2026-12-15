@@ -43,6 +43,17 @@ The course is organized as a progression from one spin to two spins (where entan
 - Singlet Connected Correlations Hallmark [+M]
 - [The article reports that a spin-first, discrete-variable approach gives students more opportunities to understand quantum concepts independently of heavy mathematics](../claims/spin-first-approach-aids-conceptual-understanding.md) [+W]
 
+## Patterns Used
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): Students first run the provided Python modules to reproduce the presented spin-system results, are encouraged to modify the code themselves (e.g. matplotlib visualizations), and use the modules as a basis for their own further projects
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spin-system progression** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Advance from one spin to two spins to three spins, meeting entanglement at the two-spin stage.
+2. **Detailed examples study** (model): [Worked Examples](../elements/worked-examples.md). Explore entanglement fundamentals through detailed examples, simulations, and analyses.
+3. **Hand derivation exercises** (practice): [Practice](../elements/practice.md). Derive results by hand in exercises with solutions available in Appendix D.
+4. **Simulation verification** (verify): [Simulation](../elements/simulation.md). Verify or extend the hand-derived results with numerical simulations.
+5. **Code modification and projects** (extend): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Move from reproducing presented results to modifying the matplotlib code themselves and building further projects.
+
 ## Related Designs
 
 - Spin Dynamics Python Modules

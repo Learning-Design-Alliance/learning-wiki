@@ -39,6 +39,13 @@ The article introduces an autonomous agent-orchestrated framework using "four sp
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pathway planning** (plans pathway): no wiki element named. The learner is given a learning pathway that the Curriculum Planning Agent sequences with Markov Decision Processes.
+2. **Content generation** (generates content): no wiki element named. The learner works through educational content that the Content Generation Agent produces by interfacing with African Language Models refined through RLHF.
+3. **Linguistic adaptation** (adapts language): no wiki element named. The Linguistic Adaptation Agent tailors the generated content to the learner's indigenous African language and cultural context.
+4. **Adaptive assessment** (assesses performance): [Assess performance](../elements/assess-performance.md). The learner's progress is measured with adaptive assessments that the Assessment Synthesis Agent generates using item response theory.
+
 ## Related Designs
 - 
 

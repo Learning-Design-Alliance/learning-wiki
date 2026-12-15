@@ -40,6 +40,16 @@ The pipeline routes each student submission through an answer-key check and, for
 
 - [Frontier LLMs achieve the best balance between detecting misconceptions in correct-answer cases and not over-flagging correct students, while fine-tuned local models achieve under 58% TM recall](../claims/frontier-llms-best-balance-tm-detection.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Submission** (submit): [Submission](../elements/submission.md). The student submits a mathematics answer that enters the routing pipeline.
+2. **Answer-key check** (detect): [Assess performance](../elements/assess-performance.md). The submission is checked against the answer key to separate wrong-answer from correct-answer cases.
+3. **Graduated routing** (route): no wiki element named. Correct-answer cases get an LLM graduated assessment that routes automated feedback by reasoning validity and diagnostic certainty.
+4. **Red route** (correct): [Provide Feedback](../elements/provide-feedback.md). A wrong answer receives an automated correction.
+5. **Green route** (confirm): no wiki element named. Clear reasoning on a correct answer is left with no action.
+6. **Amber-1 route** (probe): [Misconception Probes](../elements/misconception-probes.md). Unclear reasoning triggers an automated diagnostic follow-up question.
+7. **Amber-2 route** (escalate): no wiki element named. A detected misconception is verified and then escalated to the teacher.
+
 ## Related Designs
 
 - [Hybrid query-resolution platform routing queries across AI assistant, peer layer, curated FAQ corpus and administrator escalation](hybrid-query-resolution-platform-internship-onboarding.md)

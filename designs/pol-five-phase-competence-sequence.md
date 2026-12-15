@@ -43,6 +43,14 @@ The article structures POL as five steps: needs detection, improvement proposal,
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running its five-phase sequence as a project arc: an authentic need detected as the problem, team proposals and a ~4-week development building the product, and a written report plus oral defence presenting the result for evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs detection** (Detect an authentic need): [Individual Response](../elements/individual-response.md). Individually detect an authentic need as the problem, developing self-awareness, self-reliance, proactivity and achievement orientation.
+2. **Improvement proposal** (Propose by consensus): [Consensus Discussion](../elements/consensus-discussion.md). Design the improvement proposal through team consensus so everyone can influence the final decision.
+3. **Development** (Build the product): [Act](../elements/act.md). Implement the proposal over roughly four weeks, developing team management, planning-organization and communication.
+4. **Written report** (Report in writing): [Submission](../elements/submission.md). Submit a written report of the project, developing written communication.
+5. **Oral defence** (Defend the project): [Performance-Based Assessment](../elements/performance-based-assessment.md). Defend the project orally in a 7-minute presentation, developing oral communication and team management.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ The intervention combined four digital platforms, each with a distinct function:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Organized access** (organize): [Digital Tools](../elements/digital-tools.md). Participants access weekly tasks, instructional videos, and learning resources through Google Classroom.
+2. **Lesson-design demonstrations** (demonstrate): [Demonstration](../elements/demonstration.md). Learners receive interactive presentations and lesson-design demonstrations through Nearpod.
+3. **Collaborative mentoring** (exchange feedback): [Peer Review](../elements/peer-review.md). Participants share teaching videos and receive peer feedback in the Facebook mentoring space.
+4. **Anonymous reflection** (reflect): no wiki element named. Participants reflect anonymously and analyze scenarios on Padlet.
+
 ## Related Designs
 
 - [Three-phase practicum e-mentoring cycle: pre-practicum preparation, during-practicum supported practice, post-practicum reflection](three-phase-practicum-e-mentoring-cycle.md)

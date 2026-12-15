@@ -47,6 +47,17 @@ A reusable lesson-level design in which every session follows the same sequence:
 ## Patterns Used
 - [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): running each recurring small-group session as the same fixed routine — re-reading familiar text with progress analysis, modeled teaching of new text and challenging words, assisted reading with immediate corrective feedback, and independent recorded/home practice whose results set the next session's targets
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activate prior knowledge** (Introduce): no wiki element named. Introduces the new text and reads the title to activate previous knowledge about the content.
+2. **Challenging-word exploration** (Pre-teach): no wiki element named. Explores the challenging words of the new text before reading it.
+3. **Model reading** (Model): [Modeling](../elements/modeling.md). The interventionist reads the new text aloud as a model for the group.
+4. **Assisted reading with feedback** (Guide): [Guided Practice](../elements/guided-practice.md). Each student reads the text individually with assistance and immediate corrective feedback.
+5. **Discussion and retelling** (Consolidate): [Class Discussion](../elements/class-discussion.md). The group discusses the text and retells it together.
+6. **Expressive reading tasks** (Practice): [Practice](../elements/practice.md). Students apply fluency and prosody through expressive reading tasks.
+7. **Recorded reading and assessment** (Assess): [Self-Assessment](../elements/self-assessment.md). Students audio-record their reading and assess accuracy, fluency and prosody themselves and with the interventionist.
+8. **Home practice and re-reading** (Reinforce): [Drill & Practice](../elements/drill-practice.md). Students practice the text at home and re-read it at the next session with progress analysis.
+
 ## Related Designs
 - 
 

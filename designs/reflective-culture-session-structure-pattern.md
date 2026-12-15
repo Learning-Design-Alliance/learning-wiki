@@ -45,6 +45,17 @@ The article describes a recurring learning-session structure sustained for a who
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Everyday object description** (describe): [Reflection](../elements/reflection.md). Learners give a reflective description of everyday objects.
+2. **Stepping out of 'myness'** (examine identity): [Individual Reflection](../elements/individual-reflection.md). Learners step outside their own perspective to examine their professional identity.
+3. **Past learning products reflection** (review): [Review](../elements/review.md). Learners reflect back on their past learning products.
+4. **Reflective journals and think-alouds** (externalize thinking): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Learners keep reflective journals and use think-aloud protocols to surface how they think.
+5. **Teamwork readings and discussion** (discuss): no wiki element named. Learners read reflectively and hold discussions based on teamwork.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Examples
 -
 

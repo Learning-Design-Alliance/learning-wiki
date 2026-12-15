@@ -47,6 +47,13 @@ MAGIC is a three-hour blended learning workshop combining four sequential compon
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring the workshop's simulation arc: learners are prepared (didactic lecture and tutor-led role-play orienting them to agitation-management techniques), enact a realistic agitation case in the VRAM VR simulation, and close with a structured RC22 debrief turning the experience into principles
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners receive a didactic ECARE lecture on agitation management.
+2. **Role-play** (Rehearse): [Role-Playing](../elements/role-playing.md). Learners practise communication and restraint techniques in tutor-led role-play.
+3. **VR simulation** (Enact): [Simulation](../elements/simulation.md). Learners enact a realistic agitation case in the VRAM VR simulation.
+4. **Debrief** (Reflect): [Debrief](../elements/debrief.md). A tutor facilitates a structured RC22 debrief turning the experience into principles.
+
 ## Related Designs
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)
 

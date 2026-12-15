@@ -44,6 +44,14 @@ The hackathon design interwove "technical tutorial-style talks to lay the founda
 ## Patterns Used
 - [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): Runs the hackathon's full arc—shared challenge framing, pre-reading and tutorial skill leveling, small hacking groups of 3-4 building under faculty floaters, and report-out demos/reflections—within a bounded 2-day event
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-hackathon reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Participants complete pre-hackathon readings to build common understanding among the group before the event.
+2. **Tutorial talks** (level): [Conceptual Overviews](../elements/conceptual-overviews.md). Technical tutorial-style talks lay the foundation and situate everyone on a level playing field.
+3. **Breakout groups** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Breakout groups discuss topics related to the tutorial content.
+4. **Coding challenges** (build): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Hacking groups of 3-4 take on a design challenge with faculty leads floating between groups.
+5. **Report-outs** (share): no wiki element named. After each discussion or hacking session, each participant or group gives a short update while facilitators ask follow-up questions and connect groups to resources.
+
 ## Related Designs
 - 
 

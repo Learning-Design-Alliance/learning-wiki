@@ -46,6 +46,13 @@ An eight-week, one-to-one early mathematics intervention in which digital storie
 - [The experimental group's early math performance increased significantly from pre-test to post-test across TEMA-3 and all checklist domains](../claims/ds-within-group-gains-significant.md) [+W]
 - [The experimental group scored significantly higher than the control group on all five early-math checklist domains at post-test](../claims/ds-posttest-checklist-skills-higher.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **One-to-one sessions** (deliver): no wiki element named. Attends twice-weekly 35-minute one-to-one sessions delivered personally by the researcher.
+2. **Digital story** (present): [Digital Tools](../elements/digital-tools.md). Works through a StoryJumper digital story covering one of five early-math topics.
+3. **Embedded questions** (practice): [Quizzes](../elements/quizzes.md). Answers questions embedded in the story on the session's specific topic.
+4. **Instant feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives instant feedback on answers to support understanding and learning.
+
 ## Related Designs
 - 
 

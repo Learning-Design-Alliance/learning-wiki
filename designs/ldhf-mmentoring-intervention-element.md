@@ -39,6 +39,15 @@ The intervention arm consists of two 4-day "low-dose" onsite BEmONC training cou
 ### Claims
 - [Ldhf Vs Trad Cluster Rct Protocol](../claims/ldhf-vs-trad-cluster-rct-protocol.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Onsite course 1** (intensive training): [Practice](../elements/practice.md). Attend a 4-day low-dose onsite BEmONC course with lecture time cut and hands-on work emphasized.
+2. **High-frequency simulation practice** (skill rehearsal): [Simulation](../elements/simulation.md). Practice BEmONC scenarios on MamaNatalie/NeoNatalie manikins 2-3 times weekly, logged by Peer Practice Coordinators.
+3. **SMS quizzes** (spaced quizzing): [Practice Testing](../elements/practice-testing.md). Answer weekly quiz questions delivered by SMS alongside reminder messages.
+4. **Mentoring calls** (remote coaching): [Coaching](../elements/coaching.md). Join a structured monthly half-hour call with a trainer/master mentor.
+5. **Onsite course 2** (reinforcement training): [Practice](../elements/practice.md). Repeat the 4-day onsite BEmONC course after one month.
+6. **Competence assessment** (mastery check): [Assess performance](../elements/assess-performance.md). Be assessed across normal delivery, AMTSL, neonatal resuscitation, pre-eclampsia/eclampsia, and PPH management toward the 80% competence goal.
+
 ## Related Designs
 - 
 

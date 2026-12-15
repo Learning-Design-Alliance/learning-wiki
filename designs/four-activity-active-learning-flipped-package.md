@@ -43,6 +43,19 @@ The article designed four recurring in-class activities layered onto pre-posted 
 - [Flipped Active Learning Higher Pooled Exam Scores Ap](../claims/flipped-active-learning-higher-pooled-exam-scores-ap.md) [+M]
 - [Active Learning Positive Attitudes And Retention Ap](../claims/active-learning-positive-attitudes-and-retention-ap.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class materials** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Study outlines, notes, narrated slides, and animations posted on Blackboard a week before class.
+2. **One-minute paper** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Identify the muddiest point in a one-minute paper.
+3. **Group activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Work through two to three activities in groups of four while the instructor circulates.
+4. **Paired partial outline** (structure): no wiki element named. Complete a partial outline in pairs after a ten-minute mini-lecture.
+5. **Clicker questions** (check understanding): [ConcepTest](../elements/conceptest.md). Answer at least four clicker questions using colored response cards.
+6. **Same-day follow-up** (feedback): [Provide Feedback](../elements/provide-feedback.md). Read the instructor's explanations of muddiest points posted on Blackboard the same day.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

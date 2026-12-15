@@ -39,6 +39,13 @@ A researcher-built Unity VR application for stand-alone Meta Quest 2 headsets th
 ### Claims
 - [Vr Programming Both Formats Increase Self Efficacy Knowledge Pilot](../claims/vr-programming-both-formats-increase-self-efficacy-knowledge-pilot.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial** (orient): [Provide guidance](../elements/provide-guidance.md). Walks novices through an in-app tutorial before any content levels.
+2. **Level progression** (sequence): no wiki element named. Moves learners through four levels of increasingly advanced basic CS content.
+3. **Connect code objects** (build): [Concrete Modeling](../elements/concrete-modeling.md). Has learners connect interactive objects that stand in for code and raw data.
+4. **Run and verify** (check): [Provide Feedback](../elements/provide-feedback.md). Runs the built program and checks its output on the print log panel.
+
 ## Related Designs
 - 
 

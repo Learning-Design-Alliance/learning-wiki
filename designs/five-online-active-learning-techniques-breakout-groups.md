@@ -40,6 +40,16 @@ A lesson-level pattern adapting five cooperative and problem-based techniques—
 - [Online Active Learning Cognitive Achievement Effect](../claims/online-active-learning-cognitive-achievement-effect.md) [+M]
 - [Cognitive Gains Retained One Month Online](../claims/cognitive-gains-retained-one-month-online.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task-sheet setup** (structure): no wiki element named. Learners work from task sheets that give instructions, learning outcomes, tasks, and performance times for the group task.
+2. **Breakout group work** (collaborate): [Collaborative Learning](../elements/collaborative-learning.md). Learners work in webinar breakout rooms using think-pair-sharing, timed pair sharing, three-step interviews, jigsaw, or case studies.
+3. **Main-room presentation** (share): no wiki element named. Each breakout group presents its work to the other learners in the main webinar room.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

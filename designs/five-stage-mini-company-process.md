@@ -40,6 +40,14 @@ The CESQ program organizes children's mini-company work into five printed stages
 ### Claims
 - [Cesq Anova Mindset Skills Significant Labor Market Not](../claims/cesq-anova-mindset-skills-significant-labor-market-not.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select the business** (choose): [Decision-Making](../elements/decision-making.md). With advisor-facilitated discussion, children weigh options and select a product to make and sell.
+2. **Initiate the company** (organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Children set up the company and take on department roles for finance, production and marketing.
+3. **Manufacture the product** (produce): [Act](../elements/act.md). Children move into making or developing the product they selected.
+4. **Sell the product** (implement): [Act](../elements/act.md). Children take the finished product to market and sell it.
+5. **Evaluate and close** (reflect): no wiki element named. Children judge the company's results with accounting instruments, distribute profits and liquidate the company.
+
 ## Related Designs
 - Cesq Practical Ee Program
 

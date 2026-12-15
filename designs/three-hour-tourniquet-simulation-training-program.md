@@ -44,6 +44,13 @@ A structured training program of "a three hours of theoretical and practical ins
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](../claims/extremity-tourniquet-skill-decay-two-months.md) [~W]
 - [Junctional tourniquet skill scores rose from 1.7 ± 2.1 to 10.8 ± 0.9 and were 10.4 ± 1.0 at two-month follow-up in one single-group pre-post study](../claims/junctional-tourniquet-skill-retention-two-months.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical instruction** (instruct): no wiki element named. Learners receive one hour of theoretical instruction on tourniquet-based hemorrhage control grounded in ATLS, TCCC and Stop the Bleed frameworks.
+2. **Hands-on practical sessions** (practice): [Simulation](../elements/simulation.md). Learners spend two hours applying the FR19, improvised and junctional tourniquets on arm task trainers and full-body manikins.
+3. **One-on-one corrective feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). As each intern practices one-on-one, the instructor delivers immediate corrective feedback on tourniquet application.
+4. **Independent performance assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Independent raters separate from the training instructors assess each learner's tourniquet application performance.
+
 ## Related Designs
 
 - [Rapid-cycle deliberate practice as a framework for high-acuity, low-occurrence procedural training](rapid-cycle-deliberate-practice-afio-framework.md)

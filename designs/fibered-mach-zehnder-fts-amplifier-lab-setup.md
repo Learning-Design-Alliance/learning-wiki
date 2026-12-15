@@ -45,6 +45,13 @@ A two-part laboratory experiment for third-year Physics students built on a fibe
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interferometric scan** (Explore): [Experimentation](../elements/experimentation.md). Modulate the optical path difference of the fibered Mach-Zehnder interferometer to scan the two light sources.
+2. **Fourier analysis** (Analyze): [Data Analysis](../elements/data-analysis.md). Perform Fourier Transform Spectroscopy on the recorded interferograms of the Fabry-Perot laser and superluminescent diode.
+3. **Single-arm amplification** (Extend): [Experimentation](../elements/experimentation.md). Place an Erbium Doped Fiber Amplifier in one arm of the interferometer and observe its effect.
+4. **Dual-arm amplification** (Extend): [Experimentation](../elements/experimentation.md). Place Erbium Doped Fiber Amplifiers in both arms of the interferometer to study optical amplification and stimulated emission.
+
 ## Related Designs
 - 
 

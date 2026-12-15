@@ -42,6 +42,12 @@ A two-hour, two-phase case-based session: one week before class the case and que
 ### Claims
 - [Csp Cbl Higher Basic Knowledge Scores](../claims/csp-cbl-higher-basic-knowledge-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Learners receive the case and question sets one week before class and work through them independently.
+2. **CSP patient inquiry** (inquire): [Simulation](../elements/simulation.md). Students query the chatbot standardized patient to gather medical histories, formulate diagnostic hypotheses, and construct treatment plans.
+3. **Synthesis and reporting** (synthesize): [Peer Discussion](../elements/peer-discussion.md). Groups discuss their findings and report them, with the instructor closing the phase with a summary.
+
 ## Related Designs
 
 - [AI-assisted PBL-CBL combined teaching model integrating pre-class preparation, in-class simulation, and post-class consolidation phases](ai-assisted-pbl-cbl-combined-teaching-model.md)

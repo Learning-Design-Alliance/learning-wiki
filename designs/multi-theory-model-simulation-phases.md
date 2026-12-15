@@ -40,6 +40,13 @@ The article organizes the simulation's learning mechanism using the 2013 AMEE Gu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Base knowledge** (prepare): [Assigned Readings](../elements/assigned-readings.md). Learners build foundational knowledge before the simulation through readings, didactic sessions, and problem/case-based learning.
+2. **Dissonance** (experience): [Simulation](../elements/simulation.md). Students enter the dissonance phase by engaging in the simulation experience.
+3. **Refinement, organization, feedback** (debrief): [Debrief](../elements/debrief.md). A content-expert-facilitated debrief carries the refinement, organization and feedback phases after the simulation.
+4. **Consolidation** (consolidate): no wiki element named. Learners consolidate the experience by reflecting on the big picture.
+
 ## Related Designs
 - 
 

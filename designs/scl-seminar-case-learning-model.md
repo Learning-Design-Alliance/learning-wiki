@@ -45,6 +45,13 @@ The SCL model is a teaching approach that "is a combination of seminar and case-
 - [Scl Improves Case Analysis Scores](../claims/scl-improves-case-analysis-scores.md) [+M]
 - [Scl Improves Skill Scores](../claims/scl-improves-skill-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students receive anonymized patient information before class and independently prepare responses to it.
+2. **Brief lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). The teacher opens the in-class session with a brief lecture.
+3. **Case analysis** (analyze): [Case-Based Learning](../elements/case-based-learning.md). The teacher introduces the authentic case and facilitates students' group analysis of it.
+4. **Open seminar discussion** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students take part in open seminar discussion of the case, facilitated by the teacher.
+
 ## Related Designs
 - 
 

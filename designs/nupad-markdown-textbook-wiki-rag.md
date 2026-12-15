@@ -39,6 +39,14 @@ The course material is rewritten as interlinked Markdown files following a Wiki 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Navigate the wiki textbook** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Moves through interlinked Markdown chapters that replace structure-degrading PDFs.
+2. **Retrieve tagged content** (retrieve): no wiki element named. Pulls pedagogically contextualized course blocks into the tutoring exchange.
+3. **Derivation questioning** (question): [Structured Questioning](../elements/structured-questioning.md). Answers the procedural questions a retrieved derivation block triggers.
+4. **Checkpoint probe** (probe): [Formative Assessment](../elements/formative-assessment.md). Pauses for probing when a retrieved checkpoint block appears.
+5. **Misconception debugging** (debug): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Works through corrective debugging when a misconception block is retrieved.
+
 ## Related Designs
 
 - [NuPaD framework: three coupled components transforming GenAI into an inquiry-driven tutor](nupad-framework.md)

@@ -41,6 +41,13 @@ An online educational model for palliative care delivered on the Moodle platform
 - [Online Pc Training Knowledge Gain Pcps](../claims/online-pc-training-knowledge-gain-pcps.md) [+M]
 - [Online Pc Training High Satisfaction](../claims/online-pc-training-high-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through module content** (Deliver content): no wiki element named. Study online content in four modules covering pain, symptoms, communication and ethics, paced at 15-20 days per module.
+2. **Ask tutors questions** (Support learning): [Provide guidance](../elements/provide-guidance.md). Have questions answered by two tutors through the Moodle platform.
+3. **Participate in tutor-mediated forums** (Discuss with peers): [Open-Ended Discussion](../elements/open-ended-discussion.md). Communicate with fellow learners in forums facilitated by the tutors.
+4. **Review self-guided questions** (Practice and self-check): [Practice Testing](../elements/practice-testing.md). Work through self-guided questions that can be reviewed without a final score.
+
 ## Related Designs
 - 
 

@@ -151,6 +151,12 @@ This pattern is scoped to conceptual questions with a defensible answer. Open-en
 - Math or engineering classes using concept checks before moving into longer problem work.
 - [Lecture-based adaptation of Tutorials in Introductory Physics with whole-class checkouts and micro-lectures](../designs/lecture-based-tip-whole-class-checkouts.md)
 - [Peer instruction with concept tests as a formative assessment framework for quantum mechanics](../designs/peer-instruction-concept-tests-qm-framework.md)
+- [Blended pedagogical model combining peer instruction, group problem solving, and direct instruction with explicit growth-mindset framing](../designs/blended-peer-group-direct-growth-mindset-model.md)
+- [Combining behavioural objectives with peer instruction and concept tests (BO-PICT)](../designs/bo-pict-combined-instructional-pattern.md)
+- [Flipped statistics course combining LMS-mediated pre-class multimedia with in-class peer instruction and group problem-based learning](../designs/flipped-statistics-preclass-multimedia-inclass-pbl.md)
+- [Integrated Teaching Methodology (ITM): synergistic integration of peer learning, technology and traditional lectures for large size classes](../designs/integrated-teaching-methodology-itm.md)
+- [Peer Instruction as a real-time feedback cycle structured by vote proportions](../designs/peer-instruction-vote-threshold-cycle.md)
+- [PER-based reform pattern for a large upper-division lecture course: interactive engagement plus applications and conceptual emphasis](../designs/per-based-upper-division-course-reform-pattern.md)
 
 ## Key Sources
 - Mazur, E. (1997). *Peer instruction: A user's manual*. Prentice Hall.

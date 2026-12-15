@@ -40,6 +40,15 @@ An activity in which a digital camera is placed at two locations A and B, repres
 - Camera Parallax Activity 3 Percent Accuracy [+M]
 - Pinhole Model Calibration Accuracy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Calibrate** (calibrate): no wiki element named. Determine the imaging factor (λf) using an object of known length at a known distance.
+2. **Set up the model** (model): [Concrete Modeling](../elements/concrete-modeling.md). Place the camera at two spots standing for Earth's positions half a year apart, aimed at a model star.
+3. **Photograph the star** (capture): no wiki element named. Take two photos of the model star, one from each camera position.
+4. **Align the images** (align): no wiki element named. Align the two photos against a distant reference object before comparing them.
+5. **Measure the shift** (measure): [Data Analysis](../elements/data-analysis.md). Read the star's pixel shift p off the photos in image-processing software.
+6. **Compute the distance** (compute): [Data Analysis](../elements/data-analysis.md). Combine the pixel shift with the calibration factor and baseline b to get the star's distance.
+
 ## Related Designs
 - 
 

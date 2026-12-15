@@ -41,6 +41,15 @@ The treatment was a closed Facebook group acting as a virtual classroom in which
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the virtual classroom** (orientation): no wiki element named. Enroll in the researcher-created closed Facebook group that serves as the course's virtual classroom.
+2. **Facebook presentations** (create and share): no wiki element named. Work in groups of four to create and post presentations, videos, photos and documents about the week's assigned vocabulary.
+3. **Comment on peers' posts** (peer response): [Peer Interaction](../elements/peer-interaction.md). Respond to other group members' shared vocabulary content on the wall.
+4. **Blog e-portfolios** (document learning): no wiki element named. Build e-portfolios of their vocabulary work as the second of the four assignments.
+5. **Vocabulary exercises and quizzes** (practice and check): [Practice Testing](../elements/practice-testing.md). Work through exercises and quizzes on the ten vocabularies assigned each week.
+6. **Wiki entries** (author content): no wiki element named. Create or edit Wikipedia, Wikitravel and Wikihow entries as the final assignment.
+
 ## Related Designs
 - 
 

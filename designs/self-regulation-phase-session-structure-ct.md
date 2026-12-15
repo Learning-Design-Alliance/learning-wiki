@@ -44,6 +44,17 @@ The intervention organizes its three tailored sessions around the phases of self
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): organizing its three tailored sessions around the plan–monitor–act arc of self-regulated behavior change, with goal setting and implementation intentions up front, tailored progress feedback between sessions, and coping/maintenance planning in the later phases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-action session** (Builds readiness): [Self Efficacy](../elements/self-efficacy.md). Builds knowledge, awareness, attitude and self-efficacy for dietary change.
+2. **Goal setting** (Commits to action): no wiki element named. Closes the first session with goal setting and an if-then implementation intention.
+3. **Self-monitoring** (Tracks behavior): [Self-Monitoring](../elements/self-monitoring.md). Participants monitor their behavior and goal achievement between sessions.
+4. **Tailored feedback** (Informs progress): [Provide Feedback](../elements/provide-feedback.md). Provides tailored personal, normative and comparative feedback at each phase, with reminders two weeks after each visit.
+5. **Evaluation sessions** (Sustains change): [Self-Assessment](../elements/self-assessment.md). Second and third sessions support evaluating progress, coping planning, goal adjustment and maintenance.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ A lesson-level design in which each control topic is first explained in the cour
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): For each control topic, the design runs the pattern's sequence: lecture grounds students in theory, Matlab/Simulink simulation lets them practice and predict results, and the physical didactic station serves as the real experiment validating those results, with feedback closing each cycle
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (Grounds theory): no wiki element named. Each control topic is first explained in the course before any hands-on work.
+2. **Simulation** (Practice and predict): [Simulation](../elements/simulation.md). Students reinforce the topic by practicing and predicting results in Matlab and Simulink.
+3. **Physical station** (Validates results): [Experimentation](../elements/experimentation.md). Teams of at most three students apply the topic on a real didactic station experiment.
+4. **Feedback** (Closes the cycle): [Provide Feedback](../elements/provide-feedback.md). Feedback is given at the end of each topic to close the reinforcement cycle.
+
 ## Related Designs
 - 
 

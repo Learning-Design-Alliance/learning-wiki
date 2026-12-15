@@ -46,6 +46,13 @@ The course design distributes instruction across three mutually reinforcing comp
 - [Programmed Instruction](../patterns/programmed-instruction.md): programmed workbook work sessions, each tied to one broadcast, completed and mailed in
 - [Blended Learning](../patterns/blended-learning.md): broadcast television, independent workbook study and face-to-face drive-in seminars, each designed to reinforce the others
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch ETV broadcast** (presents content): no wiki element named. Watches the televised ETV program that the session's work is tied to.
+2. **Programmed workbook session** (guided practice): no wiki element named. Works through the programmed workbook session tied to that broadcast.
+3. **Mail in assignment** (submits work): [Submission](../elements/submission.md). Completes the session's assignment and submits it by mail.
+4. **Drive-in seminar** (corrective feedback): [Provide Feedback](../elements/provide-feedback.md). Attends the seminar where corrected assignments are returned and discussed.
+
 ## Related Designs
 - [Basic systems model of staff development](../theories/basic-systems-model-staff-development.md) — the staff-development model from the same Georgia inservice source
 

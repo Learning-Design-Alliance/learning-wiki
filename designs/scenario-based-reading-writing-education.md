@@ -43,6 +43,13 @@ An instructional approach for VET literacy education in which problem-solving pr
 ### Claims
 - [Scenario Based Reading Writing Improves Vet Text Quality](../claims/scenario-based-reading-writing-improves-vet-text-quality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario engagement** (Launches problem-solving): [Problem Scenario](../elements/problem-scenario.md). Set problem-solving in motion with a scenario representing a real- or work-life situation.
+2. **Functional reading** (Gathers information): no wiki element named. Read functionally to selectively gather information as part of student-initiated problem-solving.
+3. **Reconceptualization** (Transforms gathered information): no wiki element named. Reconceptualize the gathered information for the situated writing task.
+4. **Argumentative writing** (Solves the problem): [Argument Construction](../elements/argument-construction.md). Transform the reconceptualized information into situated argumentative writing that addresses the scenario's problem.
+
 ## Related Designs
 - 
 

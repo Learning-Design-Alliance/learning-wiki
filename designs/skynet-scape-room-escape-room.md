@@ -41,6 +41,12 @@ SkyNET-scape Room is an interactive escape room developed within the PRIN 2022 S
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team entry** (frame challenge): no wiki element named. Join a small team to take on the escape-room challenge together.
+2. **Station exploration** (encounter messengers): [Media corner / flexible multimedia learning space](../elements/media-corner-learning-space.md). Move through the three stations, engaging with multimedia materials.
+3. **Puzzles and quizzes** (solve and learn): no wiki element named. Solve puzzles and quizzes that introduce cosmic rays, gamma rays, and neutrinos.
+
 ## Related Designs
 - 
 

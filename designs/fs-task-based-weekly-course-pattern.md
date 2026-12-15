@@ -42,6 +42,14 @@ A unit-level instructional pattern in which each week centers on one recorded na
 ### Claims
 - [Explicit Fs Noticing And Production Strategy](../strategies/explicit-fs-noticing-and-production-strategy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest conversation** (baseline assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Hold a baseline dialogic conversation on the unit topic before the weekly cycle begins.
+2. **Comprehension session** (build comprehension): no wiki element named. Work through the week's recorded native-speaker conversation to build listening comprehension, identically for all learners.
+3. **FS mining session** (notice formulas): [Data Analysis](../elements/data-analysis.md). Mine the week's transcript for formulaic sequences and explore their usage.
+4. **Production session** (speaking practice): [Practice](../elements/practice.md). Carry the weekly topic conversation while using the learned FS in speech.
+5. **Posttest conversation** (measure gains): [Performance-Based Assessment](../elements/performance-based-assessment.md). Close the unit with a dialogic conversation on the same topic to check fluency growth.
+
 ## Related Designs
 - 
 

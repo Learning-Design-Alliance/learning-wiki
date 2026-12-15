@@ -40,6 +40,14 @@ The reading task comprised seven separate one-page texts about different aspects
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Report task framing** (orient): no wiki element named. Instruct participants to imagine writing a report based on the texts.
+2. **Read the seven texts** (read): [Assigned Readings](../elements/assigned-readings.md). Work through seven one-page climate change texts presented in random order.
+3. **Confront conflicting accounts** (conflict): [Cognitive Conflict](../elements/cognitive-conflict.md). Weigh partly conflicting information on causes, consequences, and solutions across texts.
+4. **Attend to sources** (evaluate): no wiki element named. Note the source, author, credentials, and date printed on each text.
+5. **Construct the report** (construct): [Argument Construction](../elements/argument-construction.md). Read to construct arguments for the imagined report.
+
 ## Related Designs
 - 
 

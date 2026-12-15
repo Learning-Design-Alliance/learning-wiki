@@ -43,6 +43,16 @@ A lesson-level design combining the inverted classroom with case-based learning:
 
 - [Icm Periodontology Module Total Error Rate Reduction](../claims/icm-periodontology-module-total-error-rate-reduction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-study preparation** (build foundations): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Students first acquire declarative knowledge via lectures, slides and self-study on the e-learning platform before attending the units.
+2. **Case classification** (diagnose): [Case-Based Learning](../elements/case-based-learning.md). Each student classifies a real digitized patient case by staging and grading.
+3. **Treatment concept** (plan treatment): [Decision-Making](../elements/decision-making.md). Each student develops a patient-specific treatment concept for the classified case.
+4. **Small-group discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students present and discuss their case work in small groups, with lecturers acting as mediators rather than instructors.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

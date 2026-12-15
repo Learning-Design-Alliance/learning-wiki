@@ -43,6 +43,13 @@ The MTU is a portable, self-contained training unit developed through an iterati
 - [Mtu Remote Training Comparable Shows How](../claims/mtu-remote-training-comparable-shows-how.md) [+M]
 - [Equal Satisfaction Remote Face To Face Mtu](../claims/equal-satisfaction-remote-face-to-face-mtu.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the portable unit** (setting up): no wiki element named. Train inside a self-contained tent outfitted with simulation and telecommunication equipment.
+2. **Connect with remote mentor** (connecting): no wiki element named. Communicate two-way with an off-site mentor who has similar simulation supplies and setup.
+3. **Deliberate hands-on practice** (practicing): [Simulation](../elements/simulation.md). Practice chest tube insertion in a 20-minute simulation-based training session.
+4. **Mentor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive feedback on performance from the off-site mentor.
+
 ## Related Designs
 - 
 

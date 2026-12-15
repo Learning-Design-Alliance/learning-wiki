@@ -43,6 +43,17 @@ The course is underpinned by pedagogical principles including multimodal, experi
 
 - [Drawing and haptic-visual observation activities helped students visualize and notice anatomical details, though some found household objects insufficiently contextualized](../claims/exploring-3d-anatomy-compartmental-conceptual-cognition.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe** (Ground attention): no wiki element named. Engage in haptic and visual observation of accessible household objects during art-based activities.
+2. **Reflect** (Deepen noticing): [Reflection](../elements/reflection.md). Reflect on what the haptic and visual observation revealed before drawing.
+3. **Draw** (Externalize perception): [Representational Drawing](../elements/representational-drawing.md). Draw the observed object to visualize anatomical planes and notice details.
+4. **Edit** (Refine the work): no wiki element named. Revise the drawing in light of reflection on what was noticed.
+5. **Repeat** (Build forward): no wiki element named. Cycle again through the sequence, with each module building on prior knowledge and social learning.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 
 - [Exploring 3D Anatomy: a free open online course for three-dimensional spatial awareness](exploring-3d-anatomy-open-online-course.md)

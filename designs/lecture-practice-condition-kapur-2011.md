@@ -43,6 +43,12 @@ The lecture and practice condition is the traditional baseline against which pro
 ## Patterns Used
 - [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): Serving as the traditional baseline condition in which the same teacher delivers lecture followed by practice, against which the other instructional designs' post-test problem solving is compared
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (present content): [Lectures](../elements/lectures.md). The same teacher delivers traditional lecture instruction to the class.
+2. **Practice** (apply skills): [Practice](../elements/practice.md). Students practice the mathematics after the lecture.
+3. **Post-test** (assess): [Summative Assessment](../elements/summative-assessment.md). Students complete a post-test on well-structured and higher-order application problems plus representation flexibility.
+
 ## Related Designs
 - 
 

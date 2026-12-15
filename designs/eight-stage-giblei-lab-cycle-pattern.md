@@ -43,6 +43,17 @@ The GIBLEI approach organizes each laboratory lesson as an eight-stage cycle: re
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): the eight-stage lab cycle runs the inquiry arc in a Grade 10 biology unit — semi-structured problems orient learners a week ahead, they formulate hypotheses and variables, plan and peer-share experimental designs with teacher/technician support, conduct experiments and record data, then present conclusions linked to theory
 - [5E Instructional Model](../patterns/5e-instructional-model.md): each daily lesson plan is explicitly structured into the Engage–Explore–Explain–Elaborate–Evaluate phases, with most guided inquiry activities placed in the Explore phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Semi-structured problem** (orient): [Problem Scenario](../elements/problem-scenario.md). Receive semi-structured problems a week ahead.
+2. **Research and planning** (prepare): [Research](../elements/research.md). Research and plan experimental procedures.
+3. **Hypothesis and variables** (hypothesize): no wiki element named. Outline experiments with hypotheses and variables.
+4. **Peer design share** (share): no wiki element named. Peer-share experimental designs with teacher and technician support.
+5. **Experiment and record** (experiment): [Experimentation](../elements/experimentation.md). Conduct experiments and record data.
+6. **Conclusions to theory** (present): no wiki element named. Present conclusions linked to theory.
+7. **Follow-up questions** (consolidate): no wiki element named. Answer follow-up questions after presenting conclusions.
+8. **Assessment** (assess): no wiki element named. Complete assessment at the end of the cycle.
+
 ## Related Designs
 - 
 

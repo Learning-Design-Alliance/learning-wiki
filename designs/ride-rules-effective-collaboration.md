@@ -39,6 +39,12 @@ The RIDE rules — Respect, Intelligent collaboration, Deciding together, and En
 ### Claims
 - [Instruction With Tool Improved Actual Collaborative Behavior](../claims/instruction-with-tool-improved-actual-collaborative-behavior.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rule instruction** (prepare): [Provide guidance](../elements/provide-guidance.md). Explains each RIDE rule's relevance with good and poor examples before collaboration begins.
+2. **Collaborative inquiry** (practice): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Students work together and communicate during collaborative inquiry learning, applying the RIDE rules.
+3. **Reflection on collaboration** (reflect): [Self-Assessment](../elements/self-assessment.md). A reflection tool assesses students' collaborative behavior against RIDE-based items and sub-rules.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,12 @@ This design pattern places a CSCL system inside a multi-step classroom activity 
 ## Patterns Used
 - [Collaborative Learning](../patterns/collaborative-learning.md): a computer-supported collaborative system used for one step of a multi-step classroom activity rather than from start to finish
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom activity steps** (engage): [In-Class Activities](../elements/in-class-activities.md). Learners work through the many steps of a classroom activity that do not involve the technology.
+2. **TapaCarp step** (collaborate): [Technology Integration](../elements/technology-integration.md). Learners use the tangible TapaCarp system for the one step of the activity that involves the technology.
+3. **Workplace connection** (connect): no wiki element named. Learners link classroom learning to their workplace practice.
+
 ## Related Designs
 - [TapaCarp](../products/tapacarp.md) — the tangible interface used in this activity
 

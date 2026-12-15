@@ -39,6 +39,17 @@ The manual is organized as a deliberate progression: "In ﬁve chapters, this bo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Wolfram language introduction** (tool onboarding): [Procedural Information](../elements/procedural-information.md). Introduces the Wolfram language as prerequisite material for readers unfamiliar with it, though it may be skipped or replaced.
+2. **Quantum mechanics as linear algebra** (conceptual bridge): no wiki element named. Connects quantum mechanics to vector/matrix algebra.
+3. **Hilbert spaces, spin and qubits** (core formalism): no wiki element named. Treats finite-dimensional Hilbert spaces, spin systems and qubits.
+4. **Particle motion in real space** (spatial extension): no wiki element named. Develops real-space descriptions of particle motion.
+5. **Coupled spin-space simulations** (culminating simulation): [Simulation](../elements/simulation.md). Combines spin and spatial motion, taking the student to relatively complex numerical simulations of quantum circuits and interacting particles with spin.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 
 - [Hands-on quantum course pattern: progressive spin systems combining analytical exercises with reproducible simulations](progressive-spin-systems-hands-on-pattern.md)

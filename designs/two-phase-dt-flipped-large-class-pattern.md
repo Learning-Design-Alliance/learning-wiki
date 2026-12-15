@@ -45,6 +45,18 @@ This pattern embeds Stanford design thinking into a large-class flipped classroo
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): In the implementation phase students run an iterative design cycle—empathize, define, ideate, prototype, test—to build and refine an artifact (a presentation of a knowledge point), tested through in-class peer commentary and voting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Surface pain points** (diagnose): no wiki element named. Join teachers' empathy mapping to name pain points in the large-class teaching.
+2. **Empathy** (understand): [Perspective-Taking](../elements/perspective-taking.md). Open their redesign cycle with the Empathy step as they take up the designer role.
+3. **Define** (frame): no wiki element named. Define the problem their presentation of a knowledge point will address.
+4. **Ideate** (generate): no wiki element named. Generate ideas for the knowledge-point presentation during the seven-day preparation.
+5. **Prototype** (build): no wiki element named. Build and refine the presentation artifact that serves as their design product.
+6. **Test** (evaluate): [Peer Review](../elements/peer-review.md). Present in class, receive peer commentary, and vote on classmates' designs.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - Flipped Classroom In Medical Education Context
 

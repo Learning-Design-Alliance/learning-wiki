@@ -41,6 +41,13 @@ A 3-D printed spectrometer, modified from an open source public lab design, atta
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attach spectrometer** (set up): no wiki element named. Attach the 3-D printed spectrometer and its diffraction grating sheet to a smartphone camera.
+2. **Calibrate camera** (calibrate): no wiki element named. Calibrate the camera against fluorescent light using the NIST reference values.
+3. **Record spectrum** (capture): no wiki element named. Record a light source's sharp line spectrum and view intensity against position in the app.
+4. **Measure and identify** (analyze): [Data Analysis](../elements/data-analysis.md). Measure wavelengths of various light sources and identify Helium, Neon, Mercury and Hydrogen.
+
 ## Related Designs
 - 
 

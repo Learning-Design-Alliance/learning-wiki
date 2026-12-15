@@ -39,6 +39,13 @@ The article's course design interleaved individual homework and team milestones 
 ### Claims
 - [Llm Usage Collapses At Team Onset Partial Recovery](../claims/llm-usage-collapses-at-team-onset-partial-recovery.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual homework** (independent practice): [Practice](../elements/practice.md). Completes individual homework applying deliberate LLM engagement and verification practices.
+2. **Team milestone** (collaborative production): [Collaborative Learning](../elements/collaborative-learning.md). Advances the team project to a milestone in close temporal proximity to the individual work.
+3. **Return to individual work** (independent practice): [Practice](../elements/practice.md). Returns to individual work between team milestones to maintain AI practices across both contexts.
+4. **Next team milestone** (collaborative production): [Collaborative Learning](../elements/collaborative-learning.md). Rejoins the team for the next milestone instead of entering an extended team phase.
+
 ## Related Designs
 - 
 

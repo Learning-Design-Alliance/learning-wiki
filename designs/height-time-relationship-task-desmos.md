@@ -40,6 +40,16 @@ The Height-Time Relationship Task is a three-screen interactive task within the 
 ### Claims
 - 
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): running the animated ball launch as a concrete world view synchronized with a height-time graph, so students select, trace, and interpret the graph as a re-description of the covarying height and time in the animation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Launch the ball** (simulate): [Simulation](../elements/simulation.md). Launches a ball to set the projectile's motion animation running.
+2. **Select the height segment** (represent): no wiki element named. Selects a line segment representing the ball's changing height.
+3. **Trace the moving point** (construct): [Creating Visual Representations](../elements/creating-visual-representations.md). Traces a moving point constrained by height and time segments.
+4. **Interpret the graph** (interpret): no wiki element named. Interprets the resulting height-time graph of the motion.
+
 ## Related Designs
 - 
 

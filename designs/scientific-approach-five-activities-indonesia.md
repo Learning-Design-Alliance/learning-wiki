@@ -40,6 +40,14 @@ The article describes the scientific approach mandated in the 2013 Indonesian cu
 ### Claims
 - [Experiment Group Higher Means All Skills](../claims/experiment-group-higher-means-all-skills.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observing** (Perceive): no wiki element named. Learners observe the material or phenomenon by reading and listening.
+2. **Questioning** (Inquire): [Question Formulation](../elements/question-formulation.md). Learners ask questions and seek clarification about what they observed.
+3. **Experimenting** (Test): [Experimentation](../elements/experimentation.md). Learners try out approaches and collect data from their attempts.
+4. **Associating** (Analyze): [Data Analysis](../elements/data-analysis.md). Learners process and analyze the information they gathered.
+5. **Communicating** (Report): no wiki element named. Learners compile reports to communicate their findings.
+
 ## Related Designs
 - 
 

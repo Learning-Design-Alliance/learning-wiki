@@ -43,6 +43,18 @@ CS1-CR is a CS1 course design in which students may freely use generative AI on 
 
 - [Students in both conditions named awareness of their reliance on AI as the most valuable course outcome, and unrestricted-AI students described shallow engagement they could not stop](../claims/reliance-awareness-most-valued-outcome.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flipped prep** (prepare): no wiki element named. Watch pre-class lecture videos before coming to class.
+2. **In-class coding** (apply): [In-Class Activities](../elements/in-class-activities.md). Work through in-class coding activities during class meetings.
+3. **AI-assisted assignment** (practice): no wiki element named. Complete coding assignments with unrestricted generative AI use.
+4. **Submission** (submit): [Submission](../elements/submission.md). Hand in the assignment by each submission deadline.
+5. **Code review interview** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Explain and justify the submitted code to a TA or instructor in an oral, in-person session.
+6. **Weighted grading** (evaluate): [Assess performance](../elements/assess-performance.md). Score the assignment from rubric (30%) and code review performance (70%), with a zero for missing the session.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

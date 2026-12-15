@@ -47,6 +47,17 @@ The guide enumerates tutor-led strategies that "enhance this particular process 
 ## Patterns Used
 - [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): structures each tutor-led session as a repeating routine that re-activates previously learned material for early success, presents new language in small steps, and moves through practice with immediate feedback toward independent use, adapted from one-to-one high-dosage tutoring to group adult language classes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Re-activate learned material** (review): [Continuous Review](../elements/continuous-review.md). The tutor re-uses previously learned material at the start of the session so adult learners begin with early experiences of success.
+2. **Small-step presentation** (present): [Direct instruction](../elements/direct-instruction.md). The tutor presents new language in small steps at a brisk pace, with many examples, redundant information, and extensive use of the target language.
+3. **Continuous practice** (practice): [Practice](../elements/practice.md). Learners practise the new input through structured activities, repeated several times within each session.
+4. **Feedback and correction** (correct): [Provide Feedback](../elements/provide-feedback.md). The tutor gives feedback and corrections on learner performance, particularly in the early stages of learning.
+5. **Independent use** (use): no wiki element named. Learners move toward independent use of the target language across receptive and productive skills.
+
+## Principles Applied
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Examples
 
 - [Frame course specifications in competencies and build in 'I can do...' benchmark tasks as informal assessment](../strategies/competency-course-specifications-benchmark-tasks.md)

@@ -40,6 +40,13 @@ A workflow in which ChatGPT-4o first solves the 2p orbitals of the hydrogen atom
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Step-by-step orbital solution** (models solving): [Worked Examples](../elements/worked-examples.md). ChatGPT-4o works through the 2p orbital mathematics for the learner, covering quantum numbers, separation of variables, and radial and angular parts.
+2. **Script generation** (produces code): [Demonstration](../elements/demonstration.md). ChatGPT generates a Python script that plots the probability density isosurface of a chosen 2p orbital.
+3. **Run the script** (executes visualization): no wiki element named. The learner runs the generated script in a Python IDE to see the 3D isosurface, with an installation guide available if needed.
+4. **Visualize remaining orbitals** (extends independently): no wiki element named. The learner adapts the working script to the other orbitals by substituting their wavefunctions.
+
 ## Related Designs
 
 - [ExperiMentor: a custom GPT-based chatbot that generates and executes Python code for guided physics data analysis](experimentor-custom-gpt-physics-chatbot.md)

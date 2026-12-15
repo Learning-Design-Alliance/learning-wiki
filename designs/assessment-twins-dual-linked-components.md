@@ -40,6 +40,12 @@ The article names and substantively describes assessment twins as a redesign app
 
 - [The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates validity threats by triangulating evidence](../claims/assessment-twins-triangulate-evidence-mitigate-threats.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First twin** (assess): [Assess performance](../elements/assess-performance.md). The learner completes one of two deliberately linked assessment components, addressing the same learning outcomes through one mode of evidence.
+2. **Second twin** (assess): [Assess performance](../elements/assess-performance.md). The learner completes the second linked component through a different mode of evidence, scheduled closely after the first.
+3. **Cross-verification** (verify): no wiki element named. Evidence from the learner's two components is triangulated across formats so validity can be checked even when one format is vulnerable to generative AI misuse.
+
 ## Related Designs
 - 
 

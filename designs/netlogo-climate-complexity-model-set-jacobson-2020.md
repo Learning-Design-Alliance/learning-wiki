@@ -48,6 +48,17 @@ The study's main learning materials were four weather and climate agent-based mo
 - [PF and DI groups showed no significant difference in climate declarative knowledge gains](../claims/no-group-difference-climate-declarative-knowledge.md) [~W]
 - [DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning](../claims/di-passive-note-reliance-vs-pf-exploration.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily instructions** (orient): [Provide guidance](../elements/provide-guidance.md). Work from the online Student Guidebook's daily instructions that structure each day's activity.
+2. **Model exploration** (explore): [Simulation](../elements/simulation.md). Collaboratively explore and question the NetLogo weather, climate, and analog agent-based models.
+3. **Challenge problems** (apply): [Problem Scenario](../elements/problem-scenario.md). Solve challenge problems that combine climate ideas with crosscutting complex systems concepts.
+4. **Answer fields** (respond): no wiki element named. Produce written answers to the guidebook's challenge problems in its answer fields.
+
+## Principles Applied
+- [Productive Failure](../principles/productive-failure.md)
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

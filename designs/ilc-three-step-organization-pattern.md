@@ -42,6 +42,12 @@ The article describes a reusable lesson-level design for integrated laboratory c
 ### Claims
 - [Ilc Positive Student Perceptions](../claims/ilc-positive-student-perceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identification** (select): no wiki element named. Block committees identify which practical classes fit the week's theme and can be integrated.
+2. **Preparation** (prepare): no wiki element named. Working groups of academics and a curriculum developer define outcomes, tasks, and procedures across disciplines.
+3. **Implementation** (run): [In-Class Activities](../elements/in-class-activities.md). Each 2-hour class runs three times as about 90 students rotate between case-scenario and laboratory-procedure stations.
+
 ## Related Designs
 - 
 

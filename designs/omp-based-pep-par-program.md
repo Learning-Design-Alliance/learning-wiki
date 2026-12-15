@@ -48,6 +48,14 @@ An eight-week preceptor education program developed and applied with 30 precepto
 ## Patterns Used
 - [Participatory Action Research](../patterns/participatory-action-research.md): Preceptors co-develop their hospital's standardized nursing practice standards alongside researcher and education-specialist-nurse facilitators, then apply and reflect on them through weekly sessions, daily conferences, and reflection journals — a facilitated co-design-and-action cycle in their own practice setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Co-develop practice standards** (co-design): no wiki element named. Work with researchers and education specialist nurses over two weeks to develop the hospital's standardized nursing practice standards.
+2. **Mini lectures** (instruct): no wiki element named. Receive short lectures as part of the weekly application sessions.
+3. **Weekly application sessions** (apply): [Practice](../elements/practice.md). Apply the developed standards in six weekly sessions in their own practice setting.
+4. **Daily conferences** (feedback): no wiki element named. Meet daily with education specialist nurses for ongoing facilitated support and feedback.
+5. **Reflection journals** (reflect): no wiki element named. Write weekly reflection journals on their precepting experience.
+
 ## Related Designs
 - 
 

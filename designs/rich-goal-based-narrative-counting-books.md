@@ -41,6 +41,14 @@ Rich counting books are picture books in which "the to-be-counted sets were pres
 - [Rich Counting Books Greater Cardinal Gains](../claims/rich-counting-books-greater-cardinal-gains.md) [+M]
 - [Rich Counting Books Counting Skill Gains Mixed](../claims/rich-counting-books-counting-skill-gains-mixed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared home reading** (delivery): no wiki element named. Reads the counting books together with a parent at home over the intervention month.
+2. **Enter the narrative** (engages): no wiki element named. Follows a story whose main character pursues a numerical goal.
+3. **Spot the set** (focuses): [Attention](../elements/attention.md). Has each page's text direct attention to the to-be-counted set in the visually rich scene.
+4. **Count the set** (practices): [Drill & Practice](../elements/drill-practice.md). Counts each prompted set with one-to-one correspondence across set sizes 1–10.
+5. **Keep reading** (sustains): no wiki element named. Continues with a second book to stay engaged through the month.
+
 ## Related Designs
 - 
 

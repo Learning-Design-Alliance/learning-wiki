@@ -42,6 +42,13 @@ A cost-effective tangible user interface for chemistry education: "a 3D-printed 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Handle the tangible burette** (Orient): [Concrete Modeling](../elements/concrete-modeling.md). Grasp a physical facsimile of real laboratory glassware tethered to the lesson.
+2. **Feel the passive haptics** (Situate): no wiki element named. Experience tactile feedback from the solid object that mimics its virtual counterpart.
+3. **Turn the stopcock** (Act): [Simulation](../elements/simulation.md). Rotate the stopcock to control the droplet speed in the on-screen titration.
+4. **Read the meniscus and chart** (Interpret): no wiki element named. Monitor the titration through the simulation's meniscus view and data chart.
+
 ## Related Designs
 - 
 

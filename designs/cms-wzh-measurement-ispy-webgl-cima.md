@@ -42,6 +42,13 @@ The CMS WZH measurement is a masterclass analysis similar to the ATLAS Z measure
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select leptons** (classify events): [Data Analysis](../elements/data-analysis.md). Students inspect authentic CMS collision events in iSpy-WebGL and classify them by selecting the leptons themselves.
+2. **Bin invariant masses** (measure masses): [Data Analysis](../elements/data-analysis.md). Students click the invariant masses they obtain into the appropriate 2 GeV bins in CIMA.
+3. **Build the mass plot** (construct plot): [Creating Visual Representations](../elements/creating-visual-representations.md). Students assemble the mass plot by hand rather than having it generated automatically.
+4. **Read results** (extract results): [Data Analysis](../elements/data-analysis.md). Students use the finished mass plot to find the W+ to W- ratio.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The sixth pedagogical condition holds that integrating appointed and extracurric
 - [Post Experiment Levels Shift Environmental Education](../claims/post-experiment-levels-shift-environmental-education.md) [+M]
 - [Six Pedagogical Conditions Environmental Education Fl](six-pedagogical-conditions-environmental-education-fl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom FL study** (acquire): [In-Class Activities](../elements/in-class-activities.md). Pupils acquire foreign-language knowledge and skills through classroom study.
+2. **Extracurricular continuation** (consolidate): [Practice](../elements/practice.md). Extracurricular work continues and consolidates the knowledge and skills gained in class.
+3. **English–ecology fan club** (engage): no wiki element named. Pupils join a fan club of English and ecology as the experiment's realization.
+4. **Debates** (argue): [Argumentation](../elements/argumentation.md). Pupils take part in debates alongside the other extracurricular forms.
+5. **Regional school activities** (apply): no wiki element named. Pupils participate in regional environment-oriented school activities.
+
 ## Related Designs
 - 
 

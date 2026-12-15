@@ -39,6 +39,12 @@ The ECHOS instructional pattern pairs teacher-led small-group core science lesso
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group core lesson** (introduce): [Small-Group Instruction](../elements/small-group-instruction.md). Join the teacher-led hands-on science lesson delivered in 20-minute segments to a small group of 6–8 children.
+2. **i-Card integration activity** (reinforce): [Practice](../elements/practice.md). Work on i-Card open-ended explorations, delivered by an assistant or volunteer to the rest of the class, that reinforce the concepts the lessons introduced.
+3. **Progression to harder skills** (advance): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move through the 36-lesson sequence toward increasingly complex science process skills.
+
 ## Related Designs
 
 - [Linked classroom and home caregiver-child math activity model for early mathematics](linked-classroom-home-caregiver-math-activities.md)

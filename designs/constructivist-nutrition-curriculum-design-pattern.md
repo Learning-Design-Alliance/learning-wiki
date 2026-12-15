@@ -40,6 +40,18 @@ The article's curriculum comprises "six one-hour lessons" covering food groups, 
 ### Claims
 - [Constructivist Nutrition Education Knowledge Gains](../claims/constructivist-nutrition-education-knowledge-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active learning** (engage): no wiki element named. Students are positioned as active learners in each lesson.
+2. **Prior knowledge connection** (activate): no wiki element named. Students connect the new content with their prior knowledge.
+3. **Group work** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Students work in groups and share their work.
+4. **Peer discussion and debate** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students discuss and debate with their peers.
+5. **Life connections** (connect): [Integration](../elements/integration.md). Students connect new content with their lives outside of schools.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Cultural & Life Experiences Connections](../principles/cultural-life-experiences-connections.md)
+
 ## Related Designs
 - 
 

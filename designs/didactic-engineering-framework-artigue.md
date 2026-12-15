@@ -40,6 +40,13 @@ The article adopts didactic engineering (Artigue, 1998) as its design and evalua
 - [Students Predict Stone Falls Behind Moving Ship Mast](../claims/students-predict-stone-falls-behind-moving-ship-mast.md) [+M]
 - [Equivalence Of Falls Not Spontaneous But Accepted When Prompted](../claims/equivalence-of-falls-not-spontaneous-but-accepted-when-prompted.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preliminary analyses** (Diagnose): no wiki element named. The researcher-teacher analyzes the knowledge, students' prior conceptions, and the teaching system before designing situations.
+2. **A priori analysis** (Design): no wiki element named. Conceives and analyzes the didactic situations in advance, embedding local hypotheses.
+3. **Experimentation** (Enact): [Experimentation](../elements/experimentation.md). Enacts the designed didactic situations with the ninth-grade class, yielding data from the actual enactment.
+4. **A posteriori analysis** (Evaluate): no wiki element named. Confronts the a priori analysis with enactment data to measure the impact of the didactic action.
+
 ## Related Designs
 - 
 

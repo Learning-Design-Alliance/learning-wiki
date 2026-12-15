@@ -42,6 +42,11 @@ The article frames interprofessional education — defined as occurring "when tw
 ### Claims
 - [Ipse Improved Ripls Attitudes Four Items](../claims/ipse-improved-ripls-attitudes-four-items.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interprofessional simulation** (engage): [Simulation](../elements/simulation.md). Nursing and medical students interact within simulation scenarios built on real-world situations spanning the professions.
+2. **Supervised skills progression** (support): [Guided Practice](../elements/guided-practice.md). Supervisors aid students at a basic level and facilitate advancement through successive stages of skills acquisition.
+
 ## Related Designs
 - 
 

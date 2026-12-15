@@ -39,6 +39,13 @@ In the experimental group, the same textbooks as the control group were used, bu
 ### Claims
 - [Supplementary Exercises Improve Organized Efl Writing](../claims/supplementary-exercises-improve-organized-efl-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Outline exercises** (Structure): no wiki element named. Complete the skeleton of an outline from a passage, as part of the outline group of exercises.
+2. **Coherence exercises** (Organize): [Practice](../elements/practice.md). Group food words into categories, as part of the coherence group of exercises.
+3. **Unity exercises** (Compose): [Practice](../elements/practice.md). Write a paragraph on a chosen topic to develop well-organized writing skills.
+4. **Partner discussion** (Review): no wiki element named. Discuss the written paragraph with a partner after writing it.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ A set of research-based curriculum materials for an upper-division modern physic
 ### Claims
 - [Modified Tutorials Exam Performance](../claims/modified-tutorials-exam-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tutorial worksheet** (guided inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Work through small-group tutorial worksheets in place of a weekly lecture.
+2. **Conceptual homework** (practice): [Practice](../elements/practice.md). Complete conceptual homework problems tied to the tutorial ideas.
+3. **Applied homework** (apply knowledge): [Application of Knowledge](../elements/application-of-knowledge.md). Tackle an applied homework problem linking the physics to real-world use.
+4. **Daily essay** (real-world connection): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Write daily essays connecting classroom physics to the real world in the Just-in-Time-Teaching mode.
+5. **Unit examination** (assess): [Summative Assessment](../elements/summative-assessment.md). Answer a conceptual examination question closing out the conductivity unit.
+
 ## Related Designs
 - 
 

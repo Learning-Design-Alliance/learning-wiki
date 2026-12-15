@@ -42,6 +42,14 @@ The article's instructional model divides each grammar lesson into five stages a
 ### Claims
 - [Consciousness Raising Tasks Iegi Framework](consciousness-raising-tasks-iegi-framework.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lead-in** (engage): no wiki element named. Opens each grammar lesson as the first stage before input on the target form.
+2. **Providing input** (present input): no wiki element named. Exposes learners to the target form in contextualized reading or listening input.
+3. **Consciousness-raising tasks** (guide discovery): [Guided Inquiry](../elements/guided-inquiry.md). Has learners discover the rules of the target form through pair and group rule-searched tasks.
+4. **Checking and summarizing** (consolidate rules): [Provide Feedback](../elements/provide-feedback.md). Teacher checks the task stage, gives feedback, and summarizes the rule.
+5. **Practice** (independent practice): [Practice](../elements/practice.md). Learners practice the target structure independently without teacher interference.
+
 ## Related Designs
 - 
 

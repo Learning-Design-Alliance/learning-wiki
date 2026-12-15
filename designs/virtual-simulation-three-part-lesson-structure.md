@@ -40,6 +40,12 @@ The article describes the platform's instructional sequence as a project with "t
 ### Claims
 - [Virtual Simulation Pulpotomy Higher Experimental Assessment Scores](../claims/virtual-simulation-pulpotomy-higher-experimental-assessment-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video learning** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch a reference film of the standard pulpotomy procedure before class.
+2. **Virtual practice** (practice): [Simulation](../elements/simulation.md). Work through the full simulated clinical case in the platform's learning mode with prompts.
+3. **Examination** (assess): [Assess performance](../elements/assess-performance.md). Complete an objective multiple-choice assessment covering the ten key clinical-technology points.
+
 ## Related Designs
 - 
 

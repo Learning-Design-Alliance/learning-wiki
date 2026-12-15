@@ -38,6 +38,16 @@ The app structures each inquiry spot around four scaffolds following Stripling's
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Connection** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Provides background information about the societal issue via voice navigation.
+2. **Investigation** (data collection): [Guided Inquiry](../elements/guided-inquiry.md). Guides students' data collection about the societal issue.
+3. **Construction** (generalise): [Concept Map](../elements/concept-map.md). Supports generalising the information on hand via mind-mapping and making an interim conclusion via audio-recording.
+4. **Reflection** (goal-setting): no wiki element named. Uses video-blogging to set goals for the next spot.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Three design principles for IBL activities in professional development: authenticity, collaboration, and scaffolded inquiry](ibl-activity-design-principles-authenticity-collaboration-scaffolding.md)

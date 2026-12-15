@@ -39,6 +39,13 @@ The article introduces a series of three self-contained Jupyter-notebook laborat
 ### Claims
 - [Ft Lab Activities Completed Manageable Unknown Identified](../claims/ft-lab-activities-completed-manageable-unknown-identified.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prelab** (prepare): [Provide guidance](../elements/provide-guidance.md). A prelab introduces Python so no prior coding knowledge is required.
+2. **Activity 1: musical chords** (explore qualitatively): [Data Analysis](../elements/data-analysis.md). Students analyze musical chords generated in Python to understand the FT qualitatively.
+3. **Activity 2: model datasets** (model quantitatively): [Simulation](../elements/simulation.md). Students build and analyze model FT-NMR and FT-IR datasets.
+4. **Activity 3: experimental FID** (apply practically): [Application](../elements/application.md). Students process an experimental 2-butanone FID with zero-padding and windowing.
+
 ## Related Designs
 
 - [Computational thinking tasks using Jupyter Notebooks in the physics laboratory](ct-jupyter-notebook-physics-lab-element.md)

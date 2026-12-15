@@ -40,6 +40,16 @@ Each of the eight 30-minute sessions was "organized according to four basic sect
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-monitoring introduction** (orient): no wiki element named. Opens each 30-minute session with a short introduction of self-monitoring.
+2. **Vocabulary instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Introduces three new words and reviews two previously taught words with simplified definitions, visuals, related words, and word-use discussion.
+3. **Text-based reading** (practice): [Guided Practice](../elements/guided-practice.md). Has students re-read text to answer summarization, literal, and inferential questions while instructors scaffold down to paragraph, sentence, or word level.
+4. **Self-monitoring conclusion** (close): no wiki element named. Closes each session with a short conclusion of self-monitoring.
+
+## Principles Applied
+- [Self-monitoring](../principles/self-monitoring.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,15 @@ The Ideation Hub is an online platform built for this study to run structured hy
 - [Scamper Prompts Increase Individual Brainstorming Originality](../claims/scamper-prompts-increase-individual-brainstorming-originality.md) [+M]
 - [Cognitive Group Awareness Raises Group Phase Originality](../claims/cognitive-group-awareness-raises-group-phase-originality.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phase briefing** (orient): no wiki element named. Before and during each phase the platform gives task instructions, presents the necessary rules, and enforces time limits.
+2. **Individual brainstorming** (generate): [Individual Response](../elements/individual-response.md). In the individual phase each learner generates sustainable business ideas alone under time limits, supported by SCAMPER prompts with principle descriptions and examples.
+3. **Group brainstorming** (collaborate): no wiki element named. In the group phase members brainstorm together while the platform displays or hides individually generated ideas to manipulate cognitive group awareness.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

@@ -48,6 +48,21 @@ A two-part narrative medicine program for Grade 3 nursing students. The theoreti
 ## Patterns Used
 - [Narrative-Based Learning](../patterns/narrative-based-learning.md): Building narrative competence and empathy by having students first interpret narrative exemplars (films and medical narrative books in the theoretical sessions) and then author their own narratives about real patients (parallel charts, diary exchange, reflective papers) during clinical practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrative medicine theory classes** (ground): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend twelve weekly hour-long classes covering narrative medicine theory.
+2. **Film observation and discussion** (interpret): [Class Discussion](../elements/class-discussion.md). Observe films and discuss them as narrative exemplars of illness experiences.
+3. **Close reading of medical narratives** (interpret): [Assigned Readings](../elements/assigned-readings.md). Closely read medical narrative books to build narrative competence before clinical work.
+4. **Mentored clinical practice groups** (practice): [Practice](../elements/practice.md). Join small groups led by trained nurse mentors while beginning clinical practice with patients.
+5. **Writing parallel charts** (author): [Perspective-Taking](../elements/perspective-taking.md). Write patients' parallel charts according to the patients' own narratives of their illness.
+6. **Diary exchange with a patient** (connect): no wiki element named. Exchange diaries with one patient over the course of clinical practice.
+7. **Reflective papers** (reflect): no wiki element named. Write two reflective papers drawing together theory and clinical experience.
+8. **Seminars and final group presentation** (consolidate): no wiki element named. Attend biweekly two-hour seminars and close with a final group presentation.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+- [Journaling](../principles/journaling.md)
+
 ## Related Designs
 
 - [Twelve-session psychological skill training structure: introduction, exercises, and reflective discussion](twelve-session-pst-session-structure.md)

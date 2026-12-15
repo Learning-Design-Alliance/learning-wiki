@@ -40,6 +40,13 @@ The article details a preregistered intervention trial delivered online through 
 ### Claims
 - [Qp Visual Approach Lowers Technical Barrier](../claims/qp-visual-approach-lowers-technical-barrier.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruitment and sampling** (recruit): no wiki element named. Volunteer and be randomly subsampled from 734 applicants into the 75-student cohort.
+2. **Weekly online tutorials** (teach): no wiki element named. Attend weekly one-hour online sessions learning to solve quantum information problems with diagrammatic methods.
+3. **Weekly self-study** (practice): no wiki element named. Spend half an hour each week on self-study alongside the tutorials.
+4. **Post-test** (assess): [Summative Assessment](../elements/summative-assessment.md). Complete post-testing in which the QP problems solved are marked against a rubric.
+
 ## Related Designs
 - 
 

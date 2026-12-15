@@ -43,6 +43,13 @@ This pattern scaffolds computational instruction by having students first read a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class code reading** (prepare): [Worked Examples](../elements/worked-examples.md). Read and interpret already-written code in pre-class homework before class.
+2. **Extend minimal working programs** (practice): [Guided Practice](../elements/guided-practice.md). Extend provided minimal working programs during group projects rather than writing code from a blank screen.
+3. **Reproduce analytical results** (verify): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). First reproduce known analytical results in code before adding any complexity.
+4. **Add complexity with tutor guidance** (extend): [Provide guidance](../elements/provide-guidance.md). Work with tutor guidance to check the simplest model before adding complexity.
+
 ## Related Designs
 - 
 

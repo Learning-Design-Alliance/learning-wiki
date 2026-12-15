@@ -43,6 +43,17 @@ Each WeChat-based PBL session followed a fixed internal structure intended to en
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recap** (reactivate): no wiki element named. Opens the session with a timed recap of prior material.
+2. **Group presentation** (present): [Peer Teaching](../elements/peer-teaching.md). Small groups present their PBL work to the other learners.
+3. **Cross-groups challenge** (critique): [Justification & Argumentation](../elements/justification-argumentation.md). Groups challenge and critique each other's presentations while instructors guide by inquiry-based questioning.
+4. **Instructor synthesis** (consolidate): no wiki element named. Instructor synthesizes the discussion against the 5 must-cover learning objectives and misconception prompts.
+5. **Reflection** (reflect): no wiki element named. Closes with learner reflection and the required 1-slide take-home summary.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

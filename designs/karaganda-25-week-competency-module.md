@@ -42,6 +42,13 @@ A proprietary professional-development module implemented at Karaganda Buketov U
 - [Module Enhances Educator Critical Thinking](../claims/module-enhances-educator-critical-thinking.md) [+M]
 - [Module Enhances Educator Digital Literacy](../claims/module-enhances-educator-digital-literacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly blended sessions** (instruction): no wiki element named. Attend 25 weekly hour-long sessions, 10 online and 15 offline, taught by subject-matter experts.
+2. **Evaluate digital information** (practice): [Resource Evaluation](../elements/resource-evaluation.md). Cover topics on searching reliable sources and identifying fake news.
+3. **Virtual labs and collaboration** (practice): [Simulation](../elements/simulation.md). Work with virtual laboratories and collaborate with colleagues among the 25 topics.
+4. **Homework assignments** (apply): no wiki element named. Complete five homework assignments on presentations or writing.
+
 ## Related Designs
 - 
 

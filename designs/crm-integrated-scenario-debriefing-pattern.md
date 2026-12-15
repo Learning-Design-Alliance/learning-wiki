@@ -41,6 +41,18 @@ The main training day's design alternates scenario performance with structured d
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario performance** (Perform): [Simulation](../elements/simulation.md). Act in team-based emergency scenarios that integrate crew resource management skills at increasing difficulty levels.
+2. **Reaction** (Reflect): [Debrief](../elements/debrief.md). Share immediate reactions to the scenario in the first phase of the structured debriefing.
+3. **Analysis** (Analyze): [Video-Based Reflection](../elements/video-based-reflection.md). Examine what happened using synchronized video recordings of the team's performance.
+4. **Take home** (Consolidate): [Provide Feedback](../elements/provide-feedback.md). Receive instructor feedback on both medical technical and crew resource management skills.
+5. **Goal evaluation** (Evaluate): [Assess performance](../elements/assess-performance.md). Set individual learning goals during the day that are evaluated at the end.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Video Replay Analysis](../principles/video-replay-analysis.md)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,11 @@ A self-contained Articulate-based module presenting current obesity management g
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Navigate module content** (present content): [Hypertext Navigation](../elements/hypertext-navigation.md). Work through obesity management guidelines, evidence-based recommendations, myth debunking, and practical tips on demand.
+2. **Knowledge check** (assess mastery): [Assess performance](../elements/assess-performance.md). Answer two multiple-choice knowledge questions at the end of the module.
+
 ## Related Designs
 - 
 

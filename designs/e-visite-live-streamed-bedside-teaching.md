@@ -41,6 +41,14 @@ The electronic ward round replaced the suspended in-person ENT clerkship once we
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the live session** (access): no wiki element named. Students join the scheduled weekly Zoom bedside session in groups of 7–10 using the weekly changing password.
+2. **Watch bedside teaching** (observe): no wiki element named. Students watch the mentor stream real-time teaching from the patient's bedside via tablet and Zoom.
+3. **Patient presentations** (present): no wiki element named. Students watch anonymized patient histories and disease presentations transmitted live for training.
+4. **Examination demonstrations** (model): [Demonstration](../elements/demonstration.md). Students watch examination techniques demonstrated and microscope/endoscope camera findings shown on screen.
+5. **Questions and chat** (interact): no wiki element named. Students ask questions and interact via chat during the roughly 60-minute session.
+
 ## Related Designs
 - 
 

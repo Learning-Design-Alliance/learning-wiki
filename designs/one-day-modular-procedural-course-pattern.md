@@ -43,6 +43,13 @@ The curriculum incorporated "multiple components (visual, auditory, verbal, role
 - [One Day Bronchoscopy Course Cognitive Knowledge Gain](../claims/one-day-bronchoscopy-course-cognitive-knowledge-gain.md) [+M]
 - [One Day Bronchoscopy Course Technical Skill Gain](../claims/one-day-bronchoscopy-course-technical-skill-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lectures** (present content): [Direct instruction](../elements/direct-instruction.md). Deliver the modular curriculum through ten didactic lectures.
+2. **Interactive Q/A** (elicit questions): [Class Discussion](../elements/class-discussion.md). Engage fellows in three audience-participation question-and-answer sessions.
+3. **Hands-on simulation stations** (build skill): [Simulation](../elements/simulation.md). Rotate through stations, spending 30 minutes at each, practicing technical skills on low- and high-fidelity simulators.
+4. **Clinical case scenario** (apply knowledge): [Problem Scenario](../elements/problem-scenario.md). Solve one clinical problem-solving case scenario.
+
 ## Related Designs
 - 
 

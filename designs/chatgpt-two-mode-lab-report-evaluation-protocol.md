@@ -42,6 +42,13 @@ A structured evaluation protocol in which a comprehensive prompt assigned "a tea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompt setup** (configure): no wiki element named. Assign a teaching role to the model with a checklist of tasks, the instructor evaluation guide, and a required output format.
+2. **API batch evaluation** (assess): [Assess performance](../elements/assess-performance.md). Evaluate reports via an automated API-based mode for batch processing under controlled and reproducible conditions.
+3. **Instructor GPT evaluation** (assess): [Assess performance](../elements/assess-performance.md). Evaluate reports via a customized GPT profile accessed through the native interface to emulate a physics instructor.
+4. **Compare with teachers** (compare): no wiki element named. Compare the AI evaluations with teachers' assessments of the same reports.
+
 ## Related Designs
 - 
 

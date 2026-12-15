@@ -39,6 +39,16 @@ The ASP mentorship program is "a dedicated effort to mentor ASP students in coll
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Selection** (select): no wiki element named. International lecturers identify and choose students to be mentored.
+2. **Mentorship** (mentor): [Provide guidance](../elements/provide-guidance.md). Students are mentored by international lecturers in collaboration with their academic advisors.
+3. **Continuous connection** (sustain): no wiki element named. Mentorship keeps students connected to lecturers from abroad even without formal school.
+4. **Development tracking** (track): no wiki element named. The mentorship lets organizers track alumni academic development.
+
+## Principles Applied
+- [Mentoring and Coaching](../principles/mentoring-and-coaching.md)
+
 ## Related Designs
 - 
 

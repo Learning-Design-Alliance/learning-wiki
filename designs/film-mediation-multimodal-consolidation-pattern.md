@@ -43,6 +43,15 @@ A lesson-level instructional pattern in which an animated film is first viewed, 
 - [Teacher Mediated Animation Film Solar System Gains](../claims/teacher-mediated-animation-film-solar-system-gains.md) [+M]
 - [Individual Viewing Animation Low Gains](../claims/individual-viewing-animation-low-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View the animated film** (engage): [Multimedia Learning](../elements/multimedia-learning.md). Learners first view an animated film introducing the Solar System.
+2. **Teacher-mediated discussion** (mediate): [Class Discussion](../elements/class-discussion.md). Review and discuss the film with the teacher, who mediates the explanations.
+3. **Consolidate with materials** (consolidate): [Concrete Modeling](../elements/concrete-modeling.md). Consolidate learning with a globe, 3D model, planet drawings, colouring tokens, and a mnemonic phrase.
+
+## Principles Applied
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 - Multimedia Learning

@@ -40,6 +40,12 @@ BLiSS Physics is an introductory physics for the life sciences course at Michiga
 
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Student-led investigation** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students lead investigations that connect physics concepts to life-science phenomena.
+2. **Whiteboard meeting** (argue): [Justification & Argumentation](../elements/justification-argumentation.md). Students present and defend their results in whiteboard meetings while the instructor validates their disciplinary contributions.
+3. **vPython computational activity** (model): no wiki element named. Students correct minimally working vPython code to build computational models.
+
 ## Related Designs
 
 - [Studio-format IPLS course adapting Modeling Instruction discursive structures and positioning life-science students as experts](ipls-studio-course-positioning-students-as-experts.md)

@@ -41,6 +41,13 @@ An interactive module within the app that "delves into the patient's prior life 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Life-course immersion** (immerse): [Case Study](../elements/case-study.md). Delves into the virtual patient's prior life experiences related to SDH across different ages.
+2. **Illustrated life events** (depict): [Visual Imagery](../elements/visual-imagery.md). Presents a series of illustrations of the main character's significant life events.
+3. **Contrasting trajectories** (compare): [Comparing Cases](../elements/comparing-cases.md). Contrasts the patient's SDH trajectory with a privileged companion to underscore how social determinants shape health.
+4. **Empathy and understanding** (humanize): no wiki element named. Fosters empathy, compassion, and understanding of enduring SDH effects on well-being and clinical encounters.
+
 ## Related Designs
 - 
 

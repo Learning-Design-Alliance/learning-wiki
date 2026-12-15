@@ -44,6 +44,16 @@ The article describes a reusable co-creation pattern with four construction phas
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): co-creating a custom GPT: students craft system prompts, test and interrogate GPT responses, evaluate them against explicit design principles via SPAR reflections, and refine prompts iteratively until responses are accurate and instruction-adherent
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Creation** (construct): no wiki element named. Students write the system prompt and select the knowledge-base files for their custom GPT.
+2. **Refinement** (iterate): [Revision](../elements/revision.md). Students iteratively test the cGPT, edit the prompt, and log SPAR reflections that inform adjustment until responses are accurate and instruction-adherent.
+3. **Consolidation** (finalize): no wiki element named. Students finalise the prompts and merge versions.
+4. **Evaluation** (evaluate): [Assess performance](../elements/assess-performance.md). Students score the cGPT's responses to ten evaluation questions.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

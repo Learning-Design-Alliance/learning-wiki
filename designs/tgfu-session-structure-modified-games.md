@@ -40,6 +40,12 @@ Each intervention session followed a recurring structure: "Each scheduled sessio
 ### Claims
 - Tgfu Model Phases Principles [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening problem game** (pose problem): [Problem Scenario](../elements/problem-scenario.md). Play a five-minute modified game that sets a specific tactical problem defined by the teacher.
+2. **Timed modified games** (practice tactics): no wiki element named. Rotate through three ten-minute modified games carrying attack-and-defence tactical components, modified for representativeness and exaggeration.
+3. **Embedded questioning** (probe thinking): [Structured Questioning](../elements/structured-questioning.md). Respond to teacher questioning episodes embedded within the modified games.
+
 ## Related Designs
 - 
 

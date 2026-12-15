@@ -164,6 +164,7 @@ This pattern is scoped to judging a performance capability through an extended, 
 - [Authentic assessment as a constructivist, real-world alternative assessment approach](../designs/authentic-assessment-constructivist-definition.md)
 - [Medical Expertise assessment framework combining case documentation, tutorial presentations and Mini-CEX](../designs/medical-expertise-assessment-framework.md)
 - [Process-oriented assessment model for the flipped Business English Translation classroom](../designs/process-oriented-assessment-model-flipped-translation.md)
+- [Four-domain structure with descriptive reports and self-assessment fields per domain](../designs/iafee-ecs-four-domain-structure-self-assessment.md)
 
 ## Key Sources
 - Wiggins, G. (1989). A true test: Toward more authentic and equitable assessment. *Phi Delta Kappan, 70*(9), 703–713. [doi:10.1177/003172171109200721](https://doi.org/10.1177/003172171109200721)

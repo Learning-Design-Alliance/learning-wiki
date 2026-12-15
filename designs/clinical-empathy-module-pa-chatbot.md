@@ -44,6 +44,12 @@ The Clinical Empathy Module is a pipeline attached to the Empathetic chatbot var
 - [Llm Epitome Scores Differentiate Nonempathetic](../claims/llm-epitome-scores-differentiate-nonempathetic.md) [+M]
 - [Empathetic Chatbot Faster Intention Selfefficacy Growth](../claims/empathetic-chatbot-faster-intention-selfefficacy-growth.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Check-in** (elicit disclosure): [Discussion Prompt](../elements/discussion-prompt.md). The learner answers check-in questions that draw out negative self-disclosure during maintenance sessions.
+2. **Self-disclosure** (disclose): no wiki element named. The learner sends messages whose negative disclosures surface as Empathy Opportunities for the module to detect.
+3. **Empathetic response** (coach): [Provide guidance](../elements/provide-guidance.md). The learner receives clinically informed empathetic responses built on the sampled strategies.
+
 ## Related Designs
 - 
 

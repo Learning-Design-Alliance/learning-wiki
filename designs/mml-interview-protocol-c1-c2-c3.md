@@ -40,6 +40,13 @@ The study's instrument is an in-depth 45-minute individual interview around a re
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contestable solution encounter** (present): [Erroneous Examples](../elements/erroneous-examples.md). Presents the interviewee a deliberately flawed reproduced exercise solution on irreversible gas expansion to react to.
+2. **Critical analysis** (critique): [Justification & Argumentation](../elements/justification-argumentation.md). The beginning teacher critiques the explanation, engaging the two critical arguments about intensive quantities and the ideal gas relation.
+3. **Position on teaching choice** (judge): [Position Development](../elements/position-development.md). The interviewee takes a stance on whether the explanation was a defensible pedagogical choice, with retreats detected.
+4. **Three-level coding** (assess): no wiki element named. The interviewee's open responses are coded at three levels for each critical argument.
+
 ## Related Designs
 - 
 

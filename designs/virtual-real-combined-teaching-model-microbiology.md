@@ -50,6 +50,14 @@ A course-level instructional pattern in which a self-built virtual simulation ex
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing the semester so students first practice the clinical microbiology experiment in a self-built virtual simulation (weeks 4–6, with case discussion and experimental design in between), then run the real experiment on clinical specimens (week 13) to verify their simulated work under real biosafety constraints
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual simulation practice** (rehearse virtually): [Simulation](../elements/simulation.md). Students practice the clinical microbiology experiment in a self-built virtual simulation.
+2. **Offline case discussion** (discuss cases): [Case-Based Learning](../elements/case-based-learning.md). Learners discuss clinical cases offline to integrate theory with practice.
+3. **Experimental program design** (design): [Invention](../elements/invention.md). Students devise their own experimental program for the real experiment on clinical specimens.
+4. **Online design evaluation** (evaluate designs): [Peer Review](../elements/peer-review.md). Designs are submitted and evaluated online by self, peers, and teacher on the MOOC platform.
+5. **Real experiment operation** (perform): [Experimentation](../elements/experimentation.md). Students run the real experiment on clinical specimens to verify their simulated work.
+
 ## Related Designs
 - 
 

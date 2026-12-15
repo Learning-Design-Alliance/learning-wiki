@@ -39,6 +39,16 @@ The integrated histology course replaces separated lecture blocks with sessions 
 ### Claims
 - [Integrated Histology Higher Test Scores](../claims/integrated-histology-higher-test-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening slide observation** (Builds perception): [Practice](../elements/practice.md). Observe tissue slides under the microscope before any lecture to build perceptual knowledge of the topic.
+2. **Lecture segment** (Explains theory): [Lectures](../elements/lectures.md). Receive a short lecture segment explaining the theory behind what was just observed.
+3. **Microscope practice** (Applies immediately): [Practice](../elements/practice.md). Go straight to microscope practice applying the theory just taught in the laboratory.
+4. **Second observation round** (Consolidates): [Practice](../elements/practice.md). Return to the slides for a second observation round after the lecture to consolidate understanding.
+
+## Principles Applied
+- [Interleaving](../principles/interleaving.md)
+
 ## Related Designs
 - 
 

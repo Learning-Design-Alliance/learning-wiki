@@ -42,6 +42,14 @@ The report identifies relationships as the foundation of the school's learning c
 ### Claims
 - [Oakland International Students Report Sense Of Community](../claims/oakland-international-students-report-sense-of-community.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Buddy pairing** (Welcome): [Promote a Sense of Home](../elements/promote-a-sense-of-home.md). Pairs each new student with a buddy from a similar linguistic and cultural background.
+2. **Cohort classes** (Anchor): [Belonging](../elements/belonging.md). Moves through classes together in a heterogeneously selected cohort of about 25.
+3. **Daily advisory** (Nurture): no wiki element named. Builds social-emotional learning in a daily advisory period with looping teachers.
+4. **Restorative circles** (Repair): no wiki element named. Takes part in restorative justice circles that run on a consistent schedule.
+5. **Community walks** (Extend): no wiki element named. Joins community walks, one of the school's key relationship-building practices.
+
 ## Related Designs
 
 - [Newcomer schools as self-contained learning environments for recently-arrived immigrant English Learners](newcomer-school-element.md)

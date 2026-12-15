@@ -44,6 +44,14 @@ The OD3R method is a student-centered instructional method for biochemistry cons
 - [Od3R Increases Practical Skills](../claims/od3r-increases-practical-skills.md) [+M]
 - [Od3R Improves Scientific Attitudes](../claims/od3r-improves-scientific-attitudes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (motivate): no wiki element named. Orients students to the topic to generate motivation before the investigation begins.
+2. **Developing/designing the investigation** (design): no wiki element named. Students develop and design their own investigation before carrying it out.
+3. **Conducting the investigation** (investigate): [Experimentation](../elements/experimentation.md). Students conduct the investigation in the laboratory, training psychomotor skills.
+4. **Reporting and discussing results** (communicate): no wiki element named. Students report their results and discuss them, developing communication and laboratory report writing.
+5. **Reflecting on learning** (reflect): no wiki element named. Students reflect on their learning, which assesses attitudes in the affective domain.
+
 ## Related Designs
 
 - [Mapping each OD3R stage to learning domains: orientation builds affective motivation, decision trains design, do trains psychomotor skills, discuss develops communication, reflect assesses attitudes](od3r-stage-domain-mapping.md)

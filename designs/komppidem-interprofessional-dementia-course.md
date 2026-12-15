@@ -43,6 +43,16 @@ A roughly 30-contact-hour (one credit point) optional undergraduate course devel
 - [Komppidem Course Feasibility Pilot](../claims/komppidem-course-feasibility-pilot.md) [+M]
 - [Course Quality Ratings Median 2](../claims/course-quality-ratings-median-2.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory lectures** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Ensure a common basic knowledge level among all participants.
+2. **PbL small-group tutorials** (deepen engagement): no wiki element named. Small groups engage in detailed, activity-oriented work on dementia care and inter-professional communication.
+3. **Care-facility visitations** (observe practice): no wiki element named. Students visit care facilities.
+4. **Final colloquium** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). PbL groups present their work at a final colloquium.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

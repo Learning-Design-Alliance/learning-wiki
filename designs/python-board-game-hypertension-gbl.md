@@ -40,6 +40,15 @@ The GBL intervention was a board game format consisting of multiple-choice pract
 
 - [In one German secondary-school chemistry test, multiple-choice single-select items were less difficult than open-ended items, and delayed perceived task difficulty ratings related more strongly to relative item difficulty for open-ended items](../claims/answer-format-availability-affects-difficulty-and-ratings.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose difficulty level** (calibrate challenge): no wiki element named. Picks one of three difficulty levels before play, from fact recall up to clinical problem solving.
+2. **Answer randomized questions** (answer questions): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Answers multiple-choice practical questions presented randomly from a predefined question bank.
+3. **Level 3 clinical problems** (apply knowledge): [Application of Knowledge](../elements/application-of-knowledge.md). At the hardest level, solves problems related to their clinical practice.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [PsychCare Quest: a purpose-designed 72-square spiral board game for psychiatric nursing internships](psychcare-quest-board-game.md)

@@ -39,6 +39,16 @@ A spreadsheet-based tool and activity in which students enter a charged object's
 ### Claims
 - Spreadsheet Pen Field Resembles Point Charge Past 1 5 Lengths [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Parameter entry** (Set up): no wiki element named. Enter a charged object's parameters and a distance step into the spreadsheet.
+2. **Column computation** (Compute): [Data Analysis](../elements/data-analysis.md). Compute columns for the field of a charged particle and the quotient of the two fields.
+3. **Approximation comparison** (Compare): [Comparing Cases](../elements/comparing-cases.md). Judge the validity of different field approximations side by side.
+4. **Parameter dependence analysis** (Explore): no wiki element named. Analyze how the fields depend on different parameters, extending to problems without analytical solutions.
+
+## Principles Applied
+- [Use computer tools that let students explore hypotheses and solutions faster so they can test many ideas without frustration](../principles/exploration-tools-fast-hypothesis-testing.md)
+
 ## Related Designs
 - 
 

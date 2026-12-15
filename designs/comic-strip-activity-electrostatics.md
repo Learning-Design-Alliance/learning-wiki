@@ -39,6 +39,14 @@ A two-day, open-ended worksheet activity in a summer physics course in which "st
 ### Claims
 - [Peer Comments Shaped Visual Narratives](../claims/peer-comments-shaped-visual-narratives.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Common opening scene** (orient): [Provide guidance](../elements/provide-guidance.md). Start each story from the first scene specified on the worksheet.
+2. **Four-frame charge stories** (draw): [Creating Visual Representations](../elements/creating-visual-representations.md). Draw comic strips of positive and negative charges interacting as cartoon characters.
+3. **Small-group sharing** (exchange): [Peer Discussion](../elements/peer-discussion.md). Show comics to classmates whose comments shape the visual narratives.
+4. **Whole-group sharing** (share): [Class Discussion](../elements/class-discussion.md). Share the comic strips with the whole group.
+5. **Single-frame field probes** (probe): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Complete single-frame tasks that probe thinking about electric fields.
+
 ## Related Designs
 - 
 

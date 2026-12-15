@@ -41,6 +41,15 @@ The online module addressed each of its five communication domains through a rep
 - [Blended Learning Raises Communication Knowledge Rct](../claims/blended-learning-raises-communication-knowledge-rct.md) [+M]
 - [Blended Domain Gains Structure Null](../claims/blended-domain-gains-structure-null.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory videos** (present theory): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners acquire each communication domain's theory by watching animated cartoon-style explanatory videos.
+2. **Interactive video practice** (practice): [Practice](../elements/practice.md). Learners practice each domain through video-based training, clicking to influence the course of acted-out doctor-patient conversations.
+3. **Gamified assessment** (assess): [Assess performance](../elements/assess-performance.md). Learners complete a gamified knowledge assessment with a multiple-choice quiz, a video annotation exercise, and a real-time leaderboard.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 
 - [Interactive video-based online learning module on medical communication (OpenOlat web-based training)](openolat-video-communication-module.md)

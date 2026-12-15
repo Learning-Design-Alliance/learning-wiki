@@ -41,6 +41,11 @@ The article distinguishes two ways of realizing motor imagery. From an internal 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adopt imagery perspective** (set viewpoint): no wiki element named. The athlete chooses an internal (associated) or external (dissociated) perspective from which to run their motor imagery.
+2. **First-person imagery rehearsal** (mental rehearsal): [Visual Imagery](../elements/visual-imagery.md). Each athlete imagines a first-person situation of performing the tennis service, with actions imagined at speeds close to reality.
+
 ## Related Designs
 - 
 

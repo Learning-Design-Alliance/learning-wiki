@@ -45,6 +45,15 @@ The opioid Room of Horrors is a 30-minute paired simulation in which healthcare 
 ### Claims
 - 
 
+## Patterns Used
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): running a 30-minute paired simulation in a realistic hospital room seeded with four errors and four hazards, where learners prepare and administer an opioid while detecting or avoiding the planted errors, followed by an assessor debrief that reveals each error and refreshes the 5R and double-check rules
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Paired simulation** (perform): [Simulation](../elements/simulation.md). Prepare and administer an opioid to a fictitious geriatric patient in the realistic simulated room.
+2. **Error hunt** (detect): no wiki element named. Detect the four hidden errors and avoid the four hazards across the opioid medication-use process.
+3. **Debrief** (reflect): [Debrief](../elements/debrief.md). Review the session with assessor feedback and a refresh of the 5R rule and the double-check process.
+
 ## Related Designs
 - 
 

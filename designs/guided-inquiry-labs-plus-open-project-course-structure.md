@@ -43,6 +43,14 @@ The course uses six two-week laboratory activities: 'The first five activities w
 - [Multi-week projects show no E-CLASS advantage over shorter-term open-ended activities](../claims/no-project-advantage-eclass.md) [~M]
 - [Shift patterns differ by course level: open-ended activities produced significant positive shifts only in beyond-first-year courses](../claims/course-level-shift-pattern-open-ended.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided inquiry labs** (Investigate): [Guided Inquiry](../elements/guided-inquiry.md). Work through structured laboratory activities investigating the physics of sound.
+2. **Starter notebook** (Scaffold): no wiki element named. Begin each lab from a notebook with instructional text and starter Python code to build on.
+3. **Computational Letter** (Communicate): no wiki element named. Conclude each lab by writing a Computational Letter reporting the investigation.
+4. **Revise and resubmit** (Refine): [Formative Assessment](../elements/formative-assessment.md). Revise the letter against a single-point specifications rubric and resubmit it.
+5. **Open-ended project** (Choose and study): no wiki element named. In groups, choose a topic to study and carry out an open-ended investigation.
+
 ## Related Designs
 - 
 

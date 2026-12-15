@@ -42,6 +42,19 @@ The protocol is a group work-based, learner-centred, problem-oriented teaching d
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running the 13-week course as problem-first units in which groups of six analyse assigned real-world community problem scenarios, generate hypotheses, then pursue self-directed study and present at module checkpoints, so instruction follows the problem attempt and CBR theory is applied to practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form groups** (team formation): [Collaborative Learning](../elements/collaborative-learning.md). Students form groups of six that carry out all course work together.
+2. **Analyse scenario** (problem analysis): [Problem Scenario](../elements/problem-scenario.md). Groups analyse the real-world problem scenarios assigned to them.
+3. **Generate hypotheses** (hypothesis generation): no wiki element named. Groups generate hypotheses to direct their inquiry.
+4. **Self-directed study** (inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students pursue self-directed study to follow up on their hypotheses.
+5. **Checkpoint presentation** (presentation): no wiki element named. Groups present their work at each module checkpoint, recording it in e-portfolios.
+6. **Open forum debate** (consolidation): [Justification & Argumentation](../elements/justification-argumentation.md). After the final presentation, an open forum or debate consolidates learning.
+7. **Portfolio assessment** (assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learning is assessed holistically through e-portfolio rubrics.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

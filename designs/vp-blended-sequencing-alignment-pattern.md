@@ -42,6 +42,16 @@ A curriculum-level pattern for embedding VPs in a clerkship: VPs and other activ
 ## Patterns Used
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): sequencing the clerkship so students build core knowledge in a lecture, work through virtual-patient cases with tutor-led discussion, then apply their reasoning under supervision with real patients at the bedside
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (build foundations): [Conceptual Overviews](../elements/conceptual-overviews.md). Build core knowledge in a lecture before working cases.
+2. **Virtual patients** (case practice): [Case-Based Learning](../elements/case-based-learning.md). Work through one to two virtual-patient cases.
+3. **Small group discussion** (guided discussion): [Provide guidance](../elements/provide-guidance.md). Discuss the VP cases with tutor-led support.
+4. **Real patient at the bedside** (authentic application): [Whole-task performance](../elements/whole-task-performance.md). Apply their reasoning under supervision with real patients.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

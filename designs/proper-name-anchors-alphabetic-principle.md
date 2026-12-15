@@ -39,6 +39,12 @@ The article's explanatory framework holds that children's playful experiences wi
 ### Claims
 - [Living Letters Short Term Code Related Gains](../claims/living-letters-short-term-code-related-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Anchor in the proper name** (anchor): no wiki element named. Anchors code-related skill instruction and practice in children's playful experiences with their own name.
+2. **Cue the name letter** (cue): [Provide guidance](../elements/provide-guidance.md). Cues children to the sound-letter information carried by the initial letter of their name.
+3. **Prime the alphabetic insights** (prime insight): no wiki element named. Primes the insights that letters represent sounds and that letter-sound information can build words.
+
 ## Related Designs
 - 
 

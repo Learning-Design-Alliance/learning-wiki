@@ -44,6 +44,13 @@ PhASRS was an online reading group at San José State University running from su
 ### Claims
 - [Phasrs Relaxed Atmosphere Community Time Cost](../claims/phasrs-relaxed-atmosphere-community-time-cost.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the article** (prepare): no wiki element named. Read a pre-selected scientific article before the group session.
+2. **React asynchronously** (respond): [Peer Discussion](../elements/peer-discussion.md). Post reactions to the reading in the Discord channel between sessions.
+3. **Discuss together** (explore): no wiki element named. Meet on Zoom with faculty and fellow students to discuss the article.
+4. **Record and submit** (consolidate): [Submission](../elements/submission.md). Write shared article notes and complete Canvas discussion assignments for credit.
+
 ## Related Designs
 - 
 

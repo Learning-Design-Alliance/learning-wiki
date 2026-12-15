@@ -48,6 +48,16 @@ The AI-GFCA learning model is a four-stage scaffolding framework for technology-
 - [Ai Gfca Fewer L2 Errors](../claims/ai-gfca-fewer-l2-errors.md) [+M]
 - [Ai Gfca Interaction Mindset](../claims/ai-gfca-interaction-mindset.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Generalization** (orient): [Provide guidance](../elements/provide-guidance.md). Clarifies task goals and success criteria for the role-play tasks.
+2. **Formulation** (prepare): no wiki element named. Builds collaborative readiness for the role-play work.
+3. **Correction** (correct): no wiki element named. Conducts intergroup corrective feedback with internal and external monitoring.
+4. **Appreciation** (encourage): no wiki element named. Fosters positive appraisal to reduce tension.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

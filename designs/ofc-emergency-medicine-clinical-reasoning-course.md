@@ -47,6 +47,18 @@ An 8-week clinical reasoning course for emergency medicine clerkship students, d
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](../claims/fc-higher-perceived-effectiveness-domains.md) [+W]
 - [AI-assisted peer teaching improves OSCE performance, with the largest effect on clinical reasoning](../claims/ai-assisted-peer-teaching-osce-clinical-reasoning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video modules** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch short asynchronous videos (under 30 minutes) delivered via WhatsApp and the LMS before the live sessions.
+2. **Mandatory formative MCQs** (check understanding): [Formative Assessment](../elements/formative-assessment.md). Complete the mandatory formative MCQ test on the LMS after each video module to qualify for the synchronous sessions.
+3. **Case-based Zoom think-aloud** (apply): [Case-Based Learning](../elements/case-based-learning.md). Work through emergency cases aloud in a 60-minute small-group synchronous Zoom discussion.
+4. **Bedside application** (practice): no wiki element named. Apply clinical reasoning at the bedside in application sessions, including think-aloud sessions that students must attend.
+5. **OSCE outcome assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate clinical reasoning and diagnostic logic in the OSCE used to evaluate learning outcomes.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 
 - [mCLEIMS station design: six teams rotating through six 25-minute sequential simulation stations](mcleims-station-rotation-design.md)

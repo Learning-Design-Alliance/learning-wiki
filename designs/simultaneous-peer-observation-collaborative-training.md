@@ -39,6 +39,13 @@ Training multiple facilities simultaneously over videoconferencing lets trainees
 ### Claims
 - [Favorable Ratings Remote Training](../claims/favorable-ratings-remote-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Connect sites** (set up): no wiki element named. Link all participating facilities simultaneously through an online videoconferencing system.
+2. **Perform procedure** (practice): no wiki element named. Trainees carry out laparoscopic surgery procedures as the training task.
+3. **Observe peers** (watch): no wiki element named. Trainees watch other participants' procedures in real time across facilities.
+4. **Collaborative engagement** (motivate): [Collaborative Learning](../elements/collaborative-learning.md). Peer observation builds a collaborative environment and increases involvement in training.
+
 ## Related Designs
 - 
 

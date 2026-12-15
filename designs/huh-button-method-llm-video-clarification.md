@@ -40,6 +40,13 @@ The article names and describes a method for augmenting recorded lectures: a vie
 
 - [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch the recorded lecture** (receive instruction): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). The individual viewer watches the recorded lecture video as the instructional content.
+2. **Signal the Huh?** (self-monitor): [Self-Assessment](../elements/self-assessment.md). The viewer presses a button or says a keyword to flag that the last spoken content was not understood.
+3. **Get the LLM rephrasing** (re-explain): [Provide guidance](../elements/provide-guidance.md). The video stops and the LLM rephrases and explains the last phrases using the transcript.
+4. **Request more detail** (elaborate): no wiki element named. The viewer repeats requests within a short time window until the explanation reaches the required detail.
+
 ## Related Designs
 - 
 

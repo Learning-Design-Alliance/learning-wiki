@@ -45,6 +45,13 @@ The article's explanatory framework holds that "interaction with a knowledgeable
 - [Caisey Second Use Raises Voluntary Participation](../claims/caisey-second-use-raises-voluntary-participation.md) [+M]
 - [Fear of negative evaluation and limited vocabulary knowledge rank second and third as sources of speaking anxiety (78% and 72%)](../claims/negative-evaluation-vocabulary-anxiety-ranks.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class AI practice** (rehearse): [Practice](../elements/practice.md). The learner repeatedly practices course material aloud with a knowledgeable voice-based AI partner before class.
+2. **Mastery through dialogue** (build knowledge): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Dialogue with the AI discussion partner deepens the learner's mastery of the course material.
+3. **Anxiety reduction** (lower anxiety): no wiki element named. Rehearsing aloud with the AI lowers the learner's social anxiety about speaking up in front of others.
+4. **Voluntary class participation** (participate): no wiki element named. With greater mastery and lower fear of negative evaluation, the learner speaks up voluntarily in class discussion.
+
 ## Related Designs
 
 - [Complementary-affordances account: AI dialogue as supported monologue versus human dialogue as interactional-competence practice](ai-supported-monologue-complementary-affordances.md)

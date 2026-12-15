@@ -39,6 +39,11 @@ The article frames its teaching under the STS paradigm, choosing the perspective
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on play with materials** (Illustrate): [Concrete Modeling](../elements/concrete-modeling.md). Students play with batteries, lamps and wires to see that energy can be stored in a battery and changed from one form to another.
+2. **Debate sustainability** (Discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). The hands-on energy work feeds into class debates about sustainability and saving energy.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,17 @@ A five-week classroom writing program combining the same SRSD planning-strategy 
 ## Patterns Used
 - [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): teaching Grade 3 students the 2P2EAcaba! argumentative-writing planning strategy through the staged SRSD sequence (background knowledge, goal discussion, modeling with the SETA self-instructions, memorization, scaffolded practice, independent use) in long lessons run by trained psychologists
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily breathing meditation** (Focus attention): no wiki element named. Starts each day with a five-minute audio-guided breathing meditation to train attention.
+2. **Background knowledge** (Build foundations): no wiki element named. Builds background knowledge for argumentative writing in long lessons run by trained psychologists.
+3. **Goal discussion** (Set goals): no wiki element named. Discusses writing goals with students as the next staged SRSD step.
+4. **Modeling with SETA self-instructions** (Demonstrate strategy): [Modeling](../elements/modeling.md). Models the 2P2EAcaba! planning strategy using the SETA self-instruction mnemonic, including the silence step.
+5. **Memorization** (Commit to memory): no wiki element named. Has students memorize the strategy steps and self-instructions.
+6. **Scaffolded practice** (Practice with support): [Guided Practice](../elements/guided-practice.md). Practices the planning strategy with support in the long lessons.
+7. **Independent use** (Apply alone): no wiki element named. Uses the 2P2EAcaba! planning strategy independently.
+8. **Short-lesson reinforcement** (Sustain training): no wiki element named. Continues the attention training in daily five-minute short lessons delivered by schoolteachers.
+
 ## Related Designs
 - 
 

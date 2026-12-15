@@ -40,6 +40,17 @@ The activity is organized as a miniature scientific investigation: students obse
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running its Moon-phase investigation as a modeling cycle: students construct competing sphere and disk models, use them to forecast phases, gather illumination observations, and compare predictions against data to test and revise the models
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe** (gather data): no wiki element named. Students observe the illumination patterns produced by the physical setup.
+2. **Hypothesize** (form hypotheses): [Hypothesis Testing](../elements/hypothesis-testing.md). Students build hypotheses about the Moon's shape.
+3. **Compare models** (test models): no wiki element named. Students test their hypotheses by comparing sphere and disk models against the observed illumination.
+4. **Forecast** (predict): [Prediction](../elements/prediction.md). Students use their model to forecast Moon phases.
+5. **Conclude** (draw conclusions): no wiki element named. Students establish conclusions from the investigation through critical thinking.
+
 ## Related Designs
 - 
 

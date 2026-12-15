@@ -42,6 +42,17 @@ The intervention integrated AI tools into problem-based learning over 14 weeks (
 - [Ai Pbl Higher Posttest Computational Thinking](../claims/ai-pbl-higher-posttest-computational-thinking.md) [+M]
 - [Ai Pbl Higher Posttest Academic Achievement](../claims/ai-pbl-higher-posttest-academic-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Localized problem** (Situates): [Problem Scenario](../elements/problem-scenario.md). Learners take on an authentic, context-specific robotics challenge such as maze navigation or assistive robotics.
+2. **AI-supported ideation** (Generates): [Provide guidance](../elements/provide-guidance.md). Learners generate project ideas and work out decision logic with ChatGPT.
+3. **Robot design and build** (Constructs): no wiki element named. Learners design and program their robot with shared Arduino kits.
+4. **Classifier training** (Trains): no wiki element named. Learners train classifiers in Teachable Machine to build machine learning concepts.
+5. **Iterative AI feedback** (Refines): [Provide Feedback](../elements/provide-feedback.md). Learners debug and improve their robot with iterative AI feedback and cognitive scaffolding.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

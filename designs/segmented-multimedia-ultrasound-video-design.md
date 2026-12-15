@@ -43,6 +43,18 @@ The article's video design pattern segments each tutorial into learning objectiv
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): structuring the ultrasound tutorials as segmented videos that pair words with visuals per Mayer's principles—segmenting, signaling, contiguity, modality, dual coding, personalization, voice—refined through repeated student testing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning objectives** (orient): [Multimedia Learning](../elements/multimedia-learning.md). Opens each tutorial by presenting its learning objectives.
+2. **Basic skills** (build foundations): [Multimedia Learning](../elements/multimedia-learning.md). Teaches basic skills — physics, image interpretation, probe handling — in a segmented video pairing words with visuals.
+3. **Advanced standard-view examination** (advance skill): [Multimedia Learning](../elements/multimedia-learning.md). Walks learners through the advanced standard-view examination with signaling colors and synchronous text, spoken words, and visuals.
+4. **Final summary** (consolidate): [Multimedia Learning](../elements/multimedia-learning.md). Closes the tutorial with a final summary segment.
+
+## Principles Applied
+- [Segmenting Principle](../principles/segmenting.md)
+- [Modality Principle](../principles/modality.md)
+- [Multimedia Learning](../principles/multimedia-learning.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ Each KSX knowledge challenge follows a fixed sequence of four stages: proposal (
 ### Claims
 - Knowledge Stock Exchange Vsm Variant [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Proposal** (submit solutions): [Submission](../elements/submission.md). Students submit solutions to the knowledge challenge and earn contribution points.
+2. **Offering** (IPO auction): no wiki element named. Approved solution stocks are sold to participants in a single-day sealed-bid IPO auction.
+3. **Trading** (market trading): [Model Revision](../elements/model-revision.md). Shareholders trade continuously and may improve stock content under the five percent-edit-rule.
+4. **Evaluation** (graded payoffs): [Assess performance](../elements/assess-performance.md). A judge grades the stocks and payoffs are distributed to participants.
+
 ## Related Designs
 - 
 

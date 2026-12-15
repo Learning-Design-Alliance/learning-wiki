@@ -42,6 +42,14 @@ CosmicWatch (CW) is a "small and inexpensive desktop cosmic ray muon detector" t
 ### Claims
 - Cosmicwatch Temperature Stable Adc Cut [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive detector** (provision): no wiki element named. Receives an assembled CosmicWatch unit distributed by Tan-Q.
+2. **Connect and read out** (setup): no wiki element named. Connects the detector to a Windows PC via USB to read event data.
+3. **Clean the data** (refine): [Data Analysis](../elements/data-analysis.md). Applies data-cleaning cuts for accurate rate measurements.
+4. **Measure muon flux** (experiment): [Experimentation](../elements/experimentation.md). Measures cosmic-ray muon flux through hands-on particle-physics experimentation and data analysis.
+5. **Adapt to own topic** (extend): no wiki element named. Modifies the scintillator and acquisition programs for the team's own research topics.
+
 ## Related Designs
 - 
 

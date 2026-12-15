@@ -41,6 +41,15 @@ The paper proposes five key considerations for designing the EJSS teacher dashbo
 - [Ejss Data Reveals Trial And Error Strategy](../claims/ejss-data-reveals-trial-and-error-strategy.md) [+M]
 - [Ejss Attempt Data Localise Direction Difficulties](../claims/ejss-attempt-data-localise-direction-difficulties.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore simulation** (explore): [Simulation](../elements/simulation.md). Students interact with EJSS simulations in SLS as the setting for their learning.
+2. **Choose questions** (navigate): [Decision-Making](../elements/decision-making.md). Students exercise choice by moving freely among the simulation's questions.
+3. **Attempt and re-attempt** (practice): no wiki element named. Students answer questions and re-attempt them under a gamified marking scheme.
+4. **Log interactions** (assess): [Assess performance](../elements/assess-performance.md). The dashboard records each student's per-question interaction history and attempt counts.
+5. **Diagnose from data** (diagnose): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). The teacher uses the dashboard's facet indicators to diagnose student thinking, effort and motivation.
+6. **Give class-wide feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The teacher responds to the class using a visual bar showing incorrect-answer percentages.
+
 ## Related Designs
 - Ejss Data Analytics Teacher Dashboard
 

@@ -43,6 +43,17 @@ The revised mandatory 2-week PM&R clerkship combines four components: clinical e
 - [Clerkship Increases Disability Care Comfort](../claims/clerkship-increases-disability-care-comfort.md) [+M]
 - [Clerkship Improves Quality Of Life Perceptions](../claims/clerkship-improves-quality-of-life-perceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PM&R clinical experience** (apply): [Application](../elements/application.md). Learners take part in clinical experiences within PM&R.
+2. **Didactics with disability encounters** (instruct): [Perspective-Taking](../elements/perspective-taking.md). Learners attend didactic lectures that include virtual encounters with persons with disabilities.
+3. **Readings and prerecorded lectures** (study): [Assigned Readings](../elements/assigned-readings.md). Learners work through mandatory readings and prerecorded lectures on rehabilitation topics.
+4. **Musculoskeletal exam practical** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners demonstrate the musculoskeletal exam in a practical.
+5. **Written hurdle assignment** (reflect): no wiki element named. Learners recall a hurdle in caring for a person with disability and develop a recommendation.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

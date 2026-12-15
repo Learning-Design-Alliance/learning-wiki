@@ -47,6 +47,17 @@ A seven-session inquiry-based teaching sequence about woodlice for preschool chi
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring the seven woodlouse sessions as an inquiry cycle that moves preschoolers from an orienting encounter with woodlice, through observing morphology and formulating hypotheses, to planning and conducting light/humidity experiments and applying conclusions in a habitat-design task
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orienting encounter** (encounter): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Children find cards and search for woodlice as an orienting encounter with the phenomenon.
+2. **Morphology observation** (observe): [Representational Drawing](../elements/representational-drawing.md). Children systematically observe woodlouse morphology with magnifying glasses and record it through symmetry drawing.
+3. **Hypothesis formulation** (hypothesize): no wiki element named. Children formulate hypotheses about woodlice on the basis of their observations.
+4. **Preference experiments** (experiment): [Experimentation](../elements/experimentation.md). Children plan and conduct experiments on woodlice light and humidity preferences.
+5. **Habitat application** (apply): [Concrete Modeling](../elements/concrete-modeling.md). Children apply their conclusions by building a cardboard woodlouse and designing a habitat.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

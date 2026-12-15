@@ -40,6 +40,13 @@ A 15-week compulsory EFL course at a Japanese university met weekly for 90 minut
 - [Er Increased Comfort Efl Reading Attitude](../claims/er-increased-comfort-efl-reading-attitude.md) [+M]
 - [Er No Change Practical Value Attitude](../claims/er-no-change-practical-value-attitude.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a graded reader** (select): no wiki element named. Accesses roughly 500 graded readers in class and chooses whichever books they want to read.
+2. **Free voluntary silent reading** (read): no wiki element named. Reads self-chosen books silently during the free voluntary reading portion of each weekly 90-minute class.
+3. **Book report submission** (report): [Submission](../elements/submission.md). Submits a B5-size book report for each book read as the credit requirement.
+4. **Grading** (assess): [Assess performance](../elements/assess-performance.md). Is graded on participation and amount read.
+
 ## Related Designs
 
 - [Graded reader library of approximately 600 books across levels 1–6 with ERF scale placement](graded-reader-library-600-books-erf-scale.md)

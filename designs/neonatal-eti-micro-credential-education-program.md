@@ -53,6 +53,16 @@ The article develops a comprehensive educational program for neonatal ETI built 
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the neonatal ETI program as a standardised sequence from learning materials (videos, instruction card) through mannequin practice to checklist-based assessment, micro-credentialing, and ongoing skill maintenance
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running its mannequin practice component as short cycles with coach interruption, immediate corrective feedback, and repetition until the performance criterion is met
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (Orient): [Demonstration](../elements/demonstration.md). Watch YouTube educational videos and study the ETI instruction card to learn the intubation procedure.
+2. **See** (Coach): [Provide guidance](../elements/provide-guidance.md). Receive video-laryngoscopy assisted coaching and just-in-time training during intubation attempts.
+3. **Practice** (Drill): [Drill & Practice](../elements/drill-practice.md). Practise on a mannequin in rapid cycle deliberate practice with coach interruption and repetition until the criterion is met.
+4. **Steady** (Calm): no wiki element named. Use mental skills training and deep slow breathing to attenuate the acute stress response during the procedure.
+5. **Prove** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate intubation competence against a performance checklist within the quality improvement assessment framework.
+6. **Credential** (Certify): no wiki element named. Earn a micro-credential recognising the acquired intubation skill.
+7. **Maintain** (Sustain): no wiki element named. Keep practising over time to maintain the intubation skill after credentialing.
+
 ## Related Designs
 - [Deep Slow Breathing Attenuates Procedural Stress](../strategies/deep-slow-breathing-attenuates-procedural-stress.md)
 - [Mental Skills Training Rehearses Procedural Steps](../strategies/mental-skills-training-rehearses-procedural-steps.md)

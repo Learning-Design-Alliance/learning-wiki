@@ -45,6 +45,15 @@ PTEBL is a three-session teaching approach combining problem-based learning (1.5
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): Its 0.5-hour EBL session runs the pattern's cycle: students develop an answerable question, find the best available evidence, evaluate it, and apply it to a patient care decision for the hemostasis scenarios
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-based session** (problem posing): [Problem-Based Learning](../elements/problem-based-learning.md). Poses scenario questions that open the Stop the Bleed course and drive inquiry.
+2. **Team-based session** (team practice): no wiki element named. Has students practice hemostasis skills in small teams through role-played scenario simulation and peer critique.
+3. **Evidence-based session** (evidence inquiry): no wiki element named. Walks students through developing an answerable question, finding and evaluating the best evidence, and applying it to a patient care decision.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

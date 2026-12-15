@@ -45,6 +45,17 @@ A voluntary summer reading intervention in which each child receives eight books
 - [Itbs Gain Oral Comprehension Scaffolding Vs Control](../claims/itbs-gain-oral-comprehension-scaffolding-vs-control.md) [+M]
 - [Full Treatment Summer Reading Activity Higher](../claims/full-treatment-summer-reading-activity-higher.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Spring assessment** (measure level): [Assess performance](../elements/assess-performance.md). The spring ITBS and survey supply each child's Lexile range and reading preferences.
+2. **Algorithm book matching** (personalize): no wiki element named. A computer algorithm merges each child's Lexile range and preferences with available titles to pick eight books.
+3. **End-of-year lessons** (scaffold): [Provide guidance](../elements/provide-guidance.md). Children in scaffolding conditions receive scripted end-of-year lessons before summer.
+4. **Weekly book mailing** (deliver reading): [Assigned Readings](../elements/assigned-readings.md). Matched books arrive weekly with condition-specific parent letters and postcards a family member signs and returns.
+5. **Parent-supported reading** (support practice): [Provide guidance](../elements/provide-guidance.md). Over the summer a parent supports the child's oral reading and comprehension strategy use.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

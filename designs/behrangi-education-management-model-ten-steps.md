@@ -43,6 +43,13 @@ The Education Management Model is described as "in fact learning management" wit
 ### Claims
 - [Education Management Model Improves Math Learning](../claims/education-management-model-improves-math-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Student-built scaffolds** (structure knowledge): no wiki element named. Students develop their own knowledge scaffolds rather than receiving teacher-presented pre-organizers.
+2. **Pair study** (collaborate): no wiki element named. Students study in two-person study groups as part of the ten steps.
+3. **Jigsaw participation** (share expertise): [Expert Groups](../elements/expert-groups.md). Students participate Jigsaw-style, each bringing their segment to the group.
+4. **Complementary evaluation** (assess): no wiki element named. Learning is checked through complementary evaluation as the closing step.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,18 @@ The Lens Inquiry is a three-hour inquiry activity on converging lenses and teles
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): the lab runs the full inquiry arc in its setting — demonstrations orient students, they generate their own questions, design and conduct group investigations with fading instructor control, then communicate conclusions via posters and an instructor-led synthesis
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demonstrations** (orient): [Demonstration](../elements/demonstration.md). Demonstrations orient students to converging lenses and telescopes at the start of the inquiry arc.
+2. **Vocabulary & Question Generation** (question): [Question Formulation](../elements/question-formulation.md). Students build vocabulary and identify their own questions to drive the investigation.
+3. **Focused Investigation** (investigate): [Collaborative Inquiry](../elements/collaborative-inquiry.md). Groups design and conduct their own lens experiments with facilitator guidance while instructor control fades.
+4. **Sharing Out / Posters** (communicate): no wiki element named. Groups present their findings on posters to peers, emphasizing communication skills.
+5. **Instructor-Led Synthesis** (synthesize): no wiki element named. The instructor leads a synthesis that draws the groups' findings together toward the content goals.
+6. **Telescope Construction** (apply): [In-Class Activities](../elements/in-class-activities.md). Students apply what they learned by constructing a telescope and completing the Telescope Worksheet.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - Inquiry Based Learning

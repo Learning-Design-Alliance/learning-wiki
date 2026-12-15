@@ -44,6 +44,18 @@ The AMSC is the first week of the eight-week Akamai Internship Program, which pl
 - [Amsc Student Evaluation Ratings](../claims/amsc-student-evaluation-ratings.md) [+M]
 - [The Akamai Internship Program maintains an 83% retention rate across 144 participants from underrepresented groups](../claims/akamai-program-retention-diversity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Camera Obscura and Sun Shadows** (opening inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students start the week's sequence with a full inquiry activity investigating light and shadows.
+2. **Lenses and Refraction** (optics inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students continue the inquiry sequence by investigating lenses and refraction.
+3. **Color and Light** (light inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students investigate color and light in the third sequential inquiry activity.
+4. **Adaptive Optics Demonstrator** (final inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students complete the inquiry sequence with the Adaptive Optics Demonstrator activity.
+5. **Communication strand** (communication skills): no wiki element named. Students build the communication and professional skills needed for internship success.
+6. **Science, Technology and Society strand** (societal context): no wiki element named. Students connect their optics work to science, technology and society, tailored to host-site needs.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 
 - [Adaptive Optics Workbench activity: three engineering-challenge stations on a working AO system](ao-workbench-three-station-activity.md)

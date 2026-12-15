@@ -39,6 +39,12 @@ MALL is a teaching method that uses mobile phone technology to stress learner ce
 ### Claims
 - [Sms Outperforms Dictionary Delayed Retention](../claims/sms-outperforms-dictionary-delayed-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive vocabulary via SMS** (Deliver): no wiki element named. Vocabulary items are pushed to learners' mobile phones as SMS messages, extending teaching beyond classroom walls.
+2. **Study independently** (Self-direct): [Independent Study](../elements/independent-study.md). Learners take responsibility for their own vocabulary learning, studying the pushed materials on their own.
+3. **Delayed retention check** (Assess): no wiki element named. Learners' long-term retention of the SMS-delivered academic vocabulary is measured after a delay.
+
 ## Related Designs
 - 
 

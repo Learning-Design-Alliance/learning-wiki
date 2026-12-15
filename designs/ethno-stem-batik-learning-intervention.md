@@ -43,6 +43,12 @@ The article implements Ethno-STEM science learning on the Characteristics of Sub
 - [Ethno Stem Improves Creative Thinking Skills](../claims/ethno-stem-improves-creative-thinking-skills.md) [+M]
 - [Ethno Stem No Environmental Attitude Change](../claims/ethno-stem-no-environmental-attitude-change.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (measure baseline): [Assess performance](../elements/assess-performance.md). Administers expert-validated pretest instruments to the seventh-graders before the six meetings begin.
+2. **Ethno-STEM batik-themed lessons** (teach content): no wiki element named. Runs six meetings of Ethno-STEM science learning on characteristics of substances themed on batik-making ethnoscience.
+3. **Posttest** (measure outcomes): [Summative Assessment](../elements/summative-assessment.md). Re-administers the validated concept-mastery, creative-thinking, and attitude instruments after the meetings to gauge change.
+
 ## Related Designs
 - 
 

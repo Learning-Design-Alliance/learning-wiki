@@ -40,6 +40,15 @@ Both the thematic instruction model and the inquiry-based integrated thematic in
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (plan): no wiki element named. Teachers develop the lesson plan (RPP) for the thematic learning.
+2. **Implementation** (enact): [Inquiry](../elements/inquiry.md). Teachers carry out the inquiry-based integrated thematic lessons linked to character education outcomes.
+3. **Evaluation** (assess): [Assess performance](../elements/assess-performance.md). Teachers assess grade-1 students and document the results.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

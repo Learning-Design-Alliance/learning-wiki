@@ -40,6 +40,18 @@ A researcher-designed instructional treatment that computerized Modules 1–3 (S
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): [Provide guidance](../elements/provide-guidance.md). Attend orientation meetings covering parental consent, group-membership ethics, and the POWER strategies.
+2. **Writing texts** (produce): no wiki element named. Write texts from the Action Pack 11 modules using the writing worksheets.
+3. **WhatsApp group work** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Work in the Amazing Writers and Smart Writers groups, exchanging experiences with peers.
+4. **Self/peer editing** (refine): [Peer Review](../elements/peer-review.md). Apply the self/peer editing checklist to their own and peers' drafts.
+5. **Self/peer revision** (improve): no wiki element named. Judge and rework their texts against the self/peer revision checklist.
+6. **Teacher evaluation** (evaluate): no wiki element named. Have the teacher monitor, revise, review and evaluate their written work.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 - 
 

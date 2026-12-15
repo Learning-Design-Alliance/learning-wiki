@@ -43,6 +43,16 @@ A hands-on workshop delivered at the 6th INFIERI Summer School in 2021, where "T
 ### Claims
 - [Quantum Comm Lab Positive Student Feedback](../claims/quantum-comm-lab-positive-student-feedback.md) [+W]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): sequencing the 3-hour workshop from a short theoretical introduction, through simulation exercises building a whole QKD system in Qiskit/Netsquid, to running the real quantum key-distribution exercise via remote access to the MadQCI network
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical introduction** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens the workshop with a short theoretical introduction to quantum communications.
+2. **Environment setup** (prepare): [Guided Practice](../elements/guided-practice.md). Attendees set up a Python environment with Qiskit and Netsquid with assistance.
+3. **Exercises** (practice): [Practice](../elements/practice.md). Attendees work through six exercises to fix contents and self-evaluate.
+4. **Real-network exercise** (apply): [Application](../elements/application.md). Attendees use the MadQCI network interface for the real quantum distributed key exercise.
+
 ## Related Designs
 - 
 

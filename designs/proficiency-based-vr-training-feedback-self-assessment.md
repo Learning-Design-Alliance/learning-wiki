@@ -40,6 +40,18 @@ The training design sets movement and time targets for each substep, delivers im
 ### Claims
 - [Time Efficiency Predictors Interaction Experience Simulations](../claims/time-efficiency-predictors-interaction-experience-simulations.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set targets** (calibrate): [Goal Setting](../elements/goal-setting.md). Movement and time targets are set for each substep before training.
+2. **Simulate** (practice): [Simulation](../elements/simulation.md). Train on the VR simulator in scheduled sessions of up to six simulations.
+3. **Immediate feedback** (guide): [Immediate Feedback](../elements/immediate-feedback.md). Receive a chime, visual progression, and recorded surgeon praise during performance.
+4. **Score summary** (assess): [Assess performance](../elements/assess-performance.md). See a summary screen of step-specific scores and a composite proficiency score.
+5. **Structured self-assessment** (reflect): [Self-Assessment](../elements/self-assessment.md). Review the five substeps, identify the one needing most improvement, and write an improvement plan.
+6. **Repeat to criterion** (iterate): no wiki element named. Continue training until the proficiency criterion is reached five times in a row.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The compared e-learning branch was a linear structured online course built on Mo
 ### Claims
 - [Elearning Outperformed Instructed Groups Pharmacology Posttest](../claims/elearning-outperformed-instructed-groups-pharmacology-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Work through course pages** (present content): no wiki element named. Move linearly through 35 Moodle pages of diabetes pharmacotherapy content in three chapters.
+2. **View multimedia** (illustrate content): [Visual Imagery](../elements/visual-imagery.md). View five pharmacokinetics animations and 12 pictures and diagrams embedded in the module.
+3. **Take notes** (record learning): no wiki element named. Take notes on a prepared worksheet while working through the module.
+4. **Chapter self-assessment quiz** (check understanding): [Self-Assessment](../elements/self-assessment.md). Complete a self-assessment quiz at the end of each chapter.
+
 ## Related Designs
 - 
 

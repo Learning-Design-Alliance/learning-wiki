@@ -41,6 +41,16 @@ The article describes a four-phase intervention design for teaching ISBAR-struct
 - [Nursing students' communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](../claims/isbar-simulation-improves-communication-clarity.md) [+W]
 - [Isbar Simulation Improves Handover Confidence](../claims/isbar-simulation-improves-handover-confidence.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing ISBAR handover training from didactic instruction and expert modelling, through role-play and simulation practice with feedback, to OSCE assessment against a fixed standard
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic instruction and expert modelling** (present and model): [Direct instruction](../elements/direct-instruction.md). Teaches ISBAR-structured handover explicitly and shows expert performance before students attempt it.
+2. **Role-play practice** (rehearse): [Role-Playing](../elements/role-playing.md). Has students practise antenatal assessment and handover by taking on sender and receiver roles.
+3. **Scenario simulation** (apply and reflect): [Simulation](../elements/simulation.md). Runs scenarios with standardized patients, rotating sender and receiver roles, followed by video-assisted debriefing.
+4. **OSCE assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Culminates the sequence in an OSCE measuring students' ISBAR handover performance.
+
 ## Related Designs
 
 - [Four-stage S-PBL session pattern: task performance plans, persona modeling and group discussion, role-play or simulation, and reflection journals](spbl-four-stage-session-structure.md)

@@ -43,6 +43,12 @@ An instructional experience element in which secondary school students join sche
 ### Claims
 - [Student Executed Spes Operations List](../claims/student-executed-spes-operations-list.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Remote training run** (prepare): [Observation Shadowing](../elements/observation-shadowing.md). Attend a professional observing run remotely to learn the SpeX techniques before operating independently.
+2. **Independent observing run** (execute): [Application](../elements/application.md). Control the GXUI, GDV and T3 remote TCS interfaces to carry out the scheduled Venus observations themselves.
+3. **Calibration operations** (calibrate): no wiki element named. Guide on a star for calibration spectra and infer flats, darks and bias as part of the run.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ The project produced a revised emergency response protocol for the heavy ion fac
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Emergency alert** (alert): [Communication Channels](../elements/communication-channels.md). Staff press a building-wide emergency button whose alarm sounds at the reception staff station.
+2. **Gather responders** (mobilize): no wiki element named. The button signal gathers first responders to the emergency.
+3. **MET activation** (activate): no wiki element named. The facility's reception desk rapidly activates the MET call.
+4. **Coordinated transport** (coordinate): [Communication Channels](../elements/communication-channels.md). Teams coordinate the MET and patient transport while sharing monitoring information on tablet terminals.
+5. **Simulation rehearsal** (practice): [Simulation](../elements/simulation.md). Staff run the revised protocol and equipment through simulation sessions to confirm they work.
+
 ## Related Designs
 - 
 

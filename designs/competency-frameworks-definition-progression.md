@@ -40,6 +40,13 @@ The article defines competency frameworks as "descriptions of the knowledge, ski
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Entry-level competency expectations** (define expectations): [Learning Goals](../elements/learning-goals.md). Specifies the knowledge, skills and attitudes expected for each competency as students enter training.
+2. **Progressive development across levels** (sequence progression): no wiki element named. Advances students level by level based on demonstrated competencies rather than time in training.
+3. **Repeated clinical demonstration** (assess performance): no wiki element named. Has students repeatedly demonstrate each competency during curricular schedules in clinical environments of rising complexity.
+4. **Post-graduate progression** (extend training): no wiki element named. Carries the competency framework onward from undergraduate nursing into supervised internship and post-graduate training.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,18 @@ The article's conceptual model (Figure 1) positions students not only as learner
 - [Students Prioritize Training Disclosure Institutional Support Genai Policy](../claims/students-prioritize-training-disclosure-institutional-support-genai-policy.md) [+M]
 - [Reflection Stakeholder Perspectives Two Thirds](../claims/reflection-stakeholder-perspectives-two-thirds.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage the policy artifact** (Orient): no wiki element named. Treat the GenAI policy itself as an artifact for student engagement and a pedagogical tool.
+2. **Guided inquiry** (Investigate): [Guided Inquiry](../elements/guided-inquiry.md). Work within a guided inquiry environment with curated resources for examining AI policy.
+3. **Stakeholder perspectives** (Broaden): [Perspective-Taking](../elements/perspective-taking.md). Examine AI policy guidelines from multiple stakeholder perspectives.
+4. **Individual policy design** (Draft): no wiki element named. First work individually on structured policy design tasks.
+5. **Collaborative co-design** (Co-design): no wiki element named. Move to collaborative policy design as co-designers of course structures and policies.
+6. **Multi-stakeholder discussion** (Deliberate): no wiki element named. Discuss policy across stakeholders with instructor and institutional support.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

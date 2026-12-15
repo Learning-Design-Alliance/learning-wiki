@@ -43,6 +43,11 @@ The online course was taught by "a humanoid artificially generated agent" built 
 - [Attention To Pedagogical Agent Quiz Correlation](../claims/attention-to-pedagogical-agent-quiz-correlation.md) [+M]
 - [People preferred interacting with a humanoid robot over a comparable on-screen agent and showed less socially undesirable behaviour](../claims/robot-preferred-over-screen-agent-less-undesirable-behavior.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Agent-taught instruction** (teach): [Attention](../elements/attention.md). A script-controlled humanoid Synthesia agent, posing as the course's teacher, introduces the slide content while simulated eye-gaze contact and scripted emphasis direct learners' attention to the passages that matter.
+2. **Quiz** (assess): no wiki element named. Learners answer a quiz on the introductory neuroimaging (EEG, fMRI) content the agent has taught and emphasized.
+
 ## Related Designs
 
 - [Photorealistic 3D avatar lecture videos for controlled gender-bias experiments](3d-avatar-lecture-videos-gender-bias-experiment.md)

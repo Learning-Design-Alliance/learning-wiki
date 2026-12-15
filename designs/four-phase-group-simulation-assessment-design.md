@@ -45,6 +45,13 @@ A summative, 100% weighted module assessment in which first-year student paramed
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): the assessment's sequence runs the pattern's arc — pre-briefing with role allocation, team enactment of a realistic two-patient clinical emergency, and a structured debrief (TALK tool) with reflection-on-action — adapted to a summative team-based NTS assessment for first-year paramedic students
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-briefing and role allocation** (brief & assign): no wiki element named. Students are pre-briefed and allocated roles within their team of four before the simulation.
+2. **Group management of the simulation** (perform): [Whole-task performance](../elements/whole-task-performance.md). The team manages a clinical emergency with two patients, demonstrating non-technical skills with individual contributions assessed.
+3. **Group reflection-on-action** (reflect): [Reflection](../elements/reflection.md). The group completes a reflection-on-action on a Microsoft Form within the 60-minute period.
+4. **Debriefing with the TALK tool** (debrief): [Debrief](../elements/debrief.md). The group takes part in a structured debrief using the TALK tool to consolidate learning from the simulation.
+
 ## Related Designs
 - 
 

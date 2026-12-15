@@ -43,6 +43,12 @@ A structured physical education intervention for 14–15-year-old adolescents in
 ### Claims
 - [7 Month Exercise Intervention Increased Psychosocial Adjustment](../claims/7-month-exercise-intervention-increased-psychosocial-adjustment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modified PE lessons** (practice): [Physical Education](../elements/physical-education.md). Participate in twice-weekly modified physical education lessons combining team sports and games with Pilates.
+2. **Monthly theory class** (instruction): no wiki element named. Once a month, learn about adolescent communication disorders and how physical activities can prevent them.
+3. **Outcome evaluation** (assessment): [Assess performance](../elements/assess-performance.md). Complete the Rogers and Dymond questionnaire and the RCMAS measuring psychosocial adjustment and anxiety.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ Physics 180 is an upper-division elective for junior/senior physics majors and e
 ### Claims
 - [Physics180 Prepost Conceptual Gains](../claims/physics180-prepost-conceptual-gains.md) [+M]
 
+## Patterns Used
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): running the course as three temporally aligned strands—studying E&M content, reading learning theory and research on student difficulties with the same concept, and teaching that concept weekly to pre-college learners at a Boys and Girls Club
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the concept** (content review): no wiki element named. Studies the week's physics concept in the component reviewing about two-thirds of an introductory E&M course.
+2. **Read about difficulties** (theory grounding): [Assigned Readings](../elements/assigned-readings.md). Reads learning theory and research on student difficulties with that same concept.
+3. **Teach the concept** (practical teaching): no wiki element named. Teaches that same concept to pre-college learners at a local Boys and Girls Club.
+
 ## Related Designs
 - 
 

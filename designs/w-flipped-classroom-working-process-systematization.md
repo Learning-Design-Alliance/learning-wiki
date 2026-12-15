@@ -43,6 +43,20 @@ A teaching design that reorganizes the BSE course around systematized work proce
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring the flipped-classroom sessions as BOPPPS closed loops (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary) inside the work-process-systematized bioseparation course, per the design's BOPPPS-integration claim
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class MOOC study** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Study the MOOC resources teachers developed before class so class time can focus on the work-process projects.
+2. **Task analysis** (analyze): no wiki element named. Analyze the purification task for the project's biological product as the first work-process step.
+3. **Process design** (design): [Invention](../elements/invention.md). Devise the separation process the group's product must follow for the learning project.
+4. **Initial process assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Assess the drafted process early, before optimization and execution.
+5. **Process optimization** (refine): [Model Revision](../elements/model-revision.md). Refine the designed process with teachers serving as guides before executing it.
+6. **Process execution** (perform): [Application](../elements/application.md). Carry out the established work process in groups across the seven learning projects to create products.
+7. **Final process evaluation** (evaluate): [Summative Assessment](../elements/summative-assessment.md). Evaluate the executed process and product as the closing work-process step.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [System of specialized courses based on a single problem with professionally-oriented interdisciplinary relationships](specialized-courses-single-problem-system.md)

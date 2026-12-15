@@ -42,6 +42,18 @@ CREATE is an explicit, theory-grounded meta-creative pedagogy whose acronym name
 - [Create Omnibus Immediate Effect Creative Thinking](../claims/create-omnibus-immediate-effect-creative-thinking.md) [+M]
 - [Create Transfer Effects All Components](../claims/create-transfer-effects-all-components.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Comprehend the problem** (frame problem): no wiki element named. Comprehends the core problem and its subproblems before generating ideas.
+2. **Reconstruct connections** (restructure): [Generative Processing](../elements/generative-processing.md). Reconstructs connections within the problem to see it in new ways.
+3. **Explore and experiment** (explore): [Experimentation](../elements/experimentation.md). Explores and experiments with approaches to the unfamiliar, non-routine task.
+4. **Add more ideas** (generate): no wiki element named. Adds more ideas to build fluency, flexibility, and originality.
+5. **True but…** (critique): no wiki element named. Thinks over constraints and reservations about the ideas so far.
+6. **Evaluate** (judge): no wiki element named. Evaluates the ideas produced, staying aware of the creative thinking process.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 
 - [Engineering Design-Based Learning (EDBL) as a six-stage iterative pedagogical framework](edbl-six-stage-framework.md)

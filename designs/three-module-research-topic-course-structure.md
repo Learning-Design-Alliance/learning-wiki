@@ -43,6 +43,13 @@ The reformed course was organized as a progressive sequence of three interconnec
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequences the graduate immunology course from foundational theory through guided engagement with frontier research developments to practical integration via presentations and written assignments on students' own research questions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research question setup** (frame inquiry): no wiki element named. Identify their own research topics before the course so instruction can align to them.
+2. **Foundational theory** (build foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Acquire foundational theory aligned with their chosen research questions before advanced material.
+3. **Frontier engagement** (engage frontier): [Inquiry and Research](../elements/inquiry-and-research.md). Engage with frontier developments in immunology rather than textbook content.
+4. **Practical integration** (integrate knowledge): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Integrate what they learned through presentations and written assignments on their own research.
+
 ## Related Designs
 - 
 

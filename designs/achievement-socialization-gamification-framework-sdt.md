@@ -41,6 +41,18 @@ The article's gamification is an external system delivering achievement- and soc
 - [Ict Course Gamified Redesign Higher Exam Performance](../claims/ict-course-gamified-redesign-higher-exam-performance.md) [+M]
 - [Ict Gamified Course Faster Material Opening](../claims/ict-gamified-course-faster-material-opening.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage with gamified coursework** (engage): [Gamification](../elements/gamification.md). Works through the existing course materials while an external system delivers achievement- and socialization-based game elements tied to the coursework.
+2. **Take voluntary practice tests** (practice): [Practice Testing](../elements/practice-testing.md). Chooses to take the practice tests tied to the course to practice knowledge.
+3. **Attempt challenges and receive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Takes on voluntary challenges and gets feedback that builds competence.
+4. **Track goals and leaderboard position** (compare): [Goal Setting](../elements/goal-setting.md). Checks clear goals and their relative position against peers on leaderboards.
+5. **Share and discuss** (socialize): no wiki element named. Shares and discusses with other learners to build relatedness.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Autonomy](../principles/autonomy.md)
+
 ## Related Designs
 
 - [The GAFCC model: a theory-driven gamification design model with goals, access, feedback, challenge, and collaboration](gafcc-gamification-design-model-lab-safety.md)

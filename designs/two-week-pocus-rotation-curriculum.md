@@ -40,6 +40,13 @@ The curriculum implemented in 2019 at the authors' institution is a mandatory tw
 - [Pocus Real Practice Competence Satisfactory Overall](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+M]
 - [Pocus Clinical Integration Diagnosis Concordance](../claims/pocus-clinical-integration-diagnosis-concordance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Journal club** (appraise evidence): no wiki element named. Residents critically discuss and appraise POCUS literature in a three-hour journal club.
+2. **Image-review session** (interpret images): no wiki element named. Residents review ultrasound images in a three-hour session to build image-interpretation skill.
+3. **Didactic lectures** (teach content): [Conceptual Overviews](../elements/conceptual-overviews.md). Residents attend ten 30-minute lectures covering cardiac, lung, abdomen, aorta, DVT and other POCUS content plus FAST/EFAST protocols.
+4. **Bedside learning** (real practice): no wiki element named. Residents spend 18 hours doing bedside ultrasound learning with real patients, integrating acquisition, interpretation and clinical diagnosis.
+
 ## Related Designs
 - 
 

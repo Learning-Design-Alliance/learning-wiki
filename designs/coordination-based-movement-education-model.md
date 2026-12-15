@@ -44,6 +44,12 @@ A movement education program applied within preschool movement and play class ho
 - [Cbme Prepost Ybt Gains Experimental Group](../claims/cbme-prepost-ybt-gains-experimental-group.md) [+M]
 - [Control Group No Ybt Change Desk Based Education](../claims/control-group-no-ybt-change-desk-based-education.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (prepare): no wiki element named. Opens each 40-min session with the preparation phase of movement activities.
+2. **Main activities** (practice): [Practice](../elements/practice.md). Children develop coordinated movement performances through parkour, games, and stations.
+3. **Finishing** (consolidate): no wiki element named. Closes each 40-min session with the finishing lesson phase.
+
 ## Related Designs
 - 
 

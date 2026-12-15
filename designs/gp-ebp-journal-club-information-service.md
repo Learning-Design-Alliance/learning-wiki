@@ -41,6 +41,12 @@ The article describes an information service piloted in 2017, embedded within an
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formulate clinical questions** (generate questions): [Question Formulation](../elements/question-formulation.md). Practices formulate clinical questions arising from their daily practice that they feel warrant answering.
+2. **Submit questions** (submit): [Submission](../elements/submission.md). Practices submit their questions via an assigned GP liaison into an internal database.
+3. **Journal club appraisal** (discuss, appraise): [Collaborative Inquiry](../elements/collaborative-inquiry.md). The practice group takes the submitted questions into a subsequent journal club for discussion and critical appraisal.
+
 ## Related Designs
 - 
 

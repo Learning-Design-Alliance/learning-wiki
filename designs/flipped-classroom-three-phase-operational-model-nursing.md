@@ -40,6 +40,12 @@ The review reports that studies of flipped classroom in undergraduate nursing co
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-classroom** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Delivers learning material such as video lectures online at least a week ahead, with quizzes.
+2. **In-classroom** (apply): [In-Class Activities](../elements/in-class-activities.md). Applies the pre-learning interactively in small groups, with diagnostic quizzes and micro-lectures.
+3. **Post-classroom** (consolidate): no wiki element named. Follows up online with discussion and tests.
+
 ## Related Designs
 - 
 

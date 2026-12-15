@@ -41,6 +41,14 @@ A low-cost instructional apparatus: a wine-bottle cork cut in halves with a 10 m
 ### Claims
 - Cork Levitation Salt Stratified Water [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the stratified-fluid experiment** (prepare): no wiki element named. Place the weighted cork in tap water with coarse salt poured unstirred at the bottom so the stratification is physically visible.
+2. **Film the rise and oscillations** (capture): no wiki element named. Record the cork's motion on video using a camera, for which a smartphone suffices.
+3. **Convert the footage** (process): no wiki element named. Convert the recorded video to AVI with Fiji so it can be analyzed.
+4. **Track the motion** (analyze): [Data Analysis](../elements/data-analysis.md). Track the rise and oscillations in Tracker, calibrating against the measured water height of 6.8 cm.
+5. **Measure the oscillations** (quantify): no wiki element named. Read the Brunt-Väisälä oscillations and internal gravity waves out of the tracked motion.
+
 ## Related Designs
 - 
 

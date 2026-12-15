@@ -39,6 +39,11 @@ Two supporting documents were developed for the interventions. The elaborated st
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Standards workshop** (clarify goals): no wiki element named. Teachers attend a one-day introductory workshop discussing the elaborated standards that define the reading competencies to plan, teach, and assess.
+2. **Effective-teaching booklet** (link): [Provide guidance](../elements/provide-guidance.md). Teachers use the booklet linking the dynamic model's classroom factors of effective teaching to the specific reading skills.
+
 ## Related Designs
 - 
 

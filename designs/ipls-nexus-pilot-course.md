@@ -39,6 +39,15 @@ The setting is the pilot year of an introductory physics course for undergraduat
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite activation** (activates prior knowledge): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Students enter with biology and chemistry knowledge they are expected and encouraged to draw on.
+2. **Weekly lectures** (presents content): no wiki element named. Deliver weekly instruction as part of the course structure.
+3. **Group problem-solving** (engages cross-disciplinary tasks): [Problem Scenario](../elements/problem-scenario.md). Students work in groups on tasks connecting chemistry, biology, and physics.
+4. **Labs** (hands-on investigation): no wiki element named. Students investigate through weekly laboratory work.
+5. **Discussion** (structured discourse): no wiki element named. Students discuss and deepen understanding in weekly discussion sessions.
+6. **Bond energy thread** (sustained simulation work): [Simulation](../elements/simulation.md). Students work through an extensive chemical bond energy thread using potential-energy graphs and CLUE curriculum simulations.
+
 ## Related Designs
 - 
 

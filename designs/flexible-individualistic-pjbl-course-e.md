@@ -43,6 +43,14 @@ Quadrant 3 (Flexible-Individualistic) PjBL, exemplified by Course E, lets each s
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Course E's sequence runs this pattern's phases: each student frames and chooses an individual open-ended project with emerging technologies, sets goals/timetables/deliverables refined through weekly progress monitoring (advising), receives just-in-time support in the shared production space, and culminates in a separate final presentation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design own project** (frame): no wiki element named. Each student frames and chooses an individual open-ended project with emerging technologies.
+2. **Weekly progress monitoring** (advise): [Formative Assessment](../elements/formative-assessment.md). Advising checks progress each week and refines each student's goals, timetable, and deliverables.
+3. **Self-paced production** (produce): [Independent Study](../elements/independent-study.md). Students work individually on their own schedule, answering only for weekly progress.
+4. **Support in shared space** (support): [Media corner / flexible multimedia learning space](../elements/media-corner-learning-space.md). Students receive just-in-time help and peer encouragement in the common production space.
+5. **Separate final presentation** (culminate): no wiki element named. Each student delivers an individual final project and presentation from the common template.
+
 ## Examples
 -
 

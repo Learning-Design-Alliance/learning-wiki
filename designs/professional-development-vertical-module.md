@@ -42,6 +42,15 @@ A vertical module in the first two years of a UK medical curriculum that "integr
 - [Pd Cohort Higher Silence Interruptions Relevance](../claims/pd-cohort-higher-silence-interruptions-relevance.md) [+M]
 - [Communication Skills Improve Over First Two Years](../claims/communication-skills-improve-over-first-two-years.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly taught session** (instruct): no wiki element named. Attend a weekly module morning that integrates communication skills, clinical skills, ethics, health promotion, community medicine and evidence evaluation.
+2. **Small-group seminar** (discuss): [Class Discussion](../elements/class-discussion.md). Work through module content in facilitated small groups following centrally prepared lesson plans.
+3. **Case scenario work** (apply): [Case-Based Learning](../elements/case-based-learning.md). Analyze case scenarios that link the module to basic medical sciences teaching.
+4. **Meeting patients** (practice): [Practice](../elements/practice.md). Apply communication skills with patients.
+5. **Simulated patient encounter** (rehearse): no wiki element named. Rehearse communication skills with patients in a simulated consultation.
+6. **Community visit** (transfer): no wiki element named. Extend learning into community-oriented medicine through visits.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,17 @@ The article develops a teaching framework that partially recreates Kepler's orig
 - Eight Arcminute Discrepancy Discards Equant [+M]
 - Equant Model Half Degree Agreement Mars [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Historical grounding** (narrate): no wiki element named. Partially recreates Kepler's original line of thought from Astronomia Nova as the narrative frame.
+2. **Conceptual conflict** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). Grounds the 2nd law in the clash between the equant model's equal angles and Kepler's equal areas.
+3. **Discarding the equant** (revise): [Model Revision](../elements/model-revision.md). Has students see why the equant model worked and why it nevertheless had to be abandoned.
+4. **Quantitative formulation** (formalize): no wiki element named. Expresses the 2nd law quantitatively through Kepler's equation.
+5. **Computational exercise** (practice): no wiki element named. Students work through an active-learning computational exercise applying Kepler's equation.
+
+## Principles Applied
+- [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
+
 ## Related Designs
 - [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
 

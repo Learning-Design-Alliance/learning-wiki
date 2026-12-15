@@ -43,6 +43,13 @@ The study implemented a full-scale three-tier Response to Intervention framework
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): running the full tiered prevention sequence — universal screening, evidence-based core instruction, scheduled progress monitoring with cutoff decision rules, and escalation of non-responders to small-group then one-to-one intervention — to identify and support struggling grade 2 readers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tier 1 core instruction** (instruct): no wiki element named. Receives evidence-based classroom instruction together with all students.
+2. **Progress monitoring** (monitor): [Assess performance](../elements/assess-performance.md). Is tracked with screening measures, with movement between tiers decided from cutoff values.
+3. **Tier 2 small-group intervention** (intervene): no wiki element named. Receives small-group interventions in addition to the general curriculum after not responding.
+4. **Tier 3 one-to-one instruction** (intensify): no wiki element named. Receives individualized one-to-one instruction if still not responding.
+
 ## Related Designs
 - [Balanced Evidence Based Reading Program Components](balanced-evidence-based-reading-program-components.md)
 

@@ -41,6 +41,13 @@ The experiment is an undergraduate physical chemistry lab in which students meas
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prelab lecture** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Students complete a one-hour prelab lecture introducing the experiment before attempting the lab.
+2. **Prelab questions** (check readiness): [Formative Assessment](../elements/formative-assessment.md). Students answer prelab questions before attempting the lab.
+3. **Pump-probe measurement** (measure): [Experimentation](../elements/experimentation.md). Students measure the pump-probe reflectivity of a single-crystal antimony sample to determine the period of coherent phonon oscillations.
+4. **Sine-wave fitting** (analyze): [Data Analysis](../elements/data-analysis.md). The measured reflectivity is analyzed by fitting to a sine wave.
+
 ## Related Designs
 - Displacive Excitation Coherent Phonons Decp Theory
 

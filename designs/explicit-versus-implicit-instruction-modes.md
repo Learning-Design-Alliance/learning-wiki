@@ -40,6 +40,12 @@ The article organizes literacy and language teaching around a schism between imp
 - [Pa Posttest Outperforms Exposure Large Effect](../claims/pa-posttest-outperforms-exposure-large-effect.md) [+M]
 - [Intensive Exposure Alone No Literacy Gain](../claims/intensive-exposure-alone-no-literacy-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit rule instruction** (Explain): [Explicit Teaching](../elements/explicit-teaching.md). Presents the language structure directly, with the rule explained and exemplified rather than left to be inferred from exposure.
+2. **Sequenced sound-letter work** (Practice): no wiki element named. Works through structured materials covering sound-letter associations, blending, and segmentation in a fixed, non-alphabetical order.
+3. **Posttest** (Measure): no wiki element named. Measures word-identification gains against learners who received only intensive exposure.
+
 ## Related Designs
 - 
 

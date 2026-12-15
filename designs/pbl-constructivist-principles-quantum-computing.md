@@ -41,6 +41,21 @@ The article frames project-based learning as "an inquiry driven, student-centred
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring its introductory quantum computing course as an inquiry-driven project cycle in which beginners tackle an authentic problem, carry out research and analysis, and produce a concrete product
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification** (launch inquiry): no wiki element named. Take on the authentic problem that drives the rest of the cycle.
+2. **Research** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate the problem to build understanding of the abstract quantum computing concepts.
+3. **Data collection** (gather evidence): no wiki element named. Gather data bearing on the problem as part of the cyclic movement.
+4. **Analysis** (make sense): [Data Analysis](../elements/data-analysis.md). Analyse the collected data to make sense of the problem.
+5. **Strategy development** (plan solution): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Develop a strategy for tackling the problem through coordinated individual, group, and classroom activities.
+6. **Product creation** (produce outcome): [Application of Knowledge](../elements/application-of-knowledge.md). Create a concrete product that bridges quantum concepts and the real-world interdisciplinary task.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

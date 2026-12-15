@@ -42,6 +42,18 @@ This pattern integrates a series of online educational hackathon events at strat
 ### Claims
 - [Hackathon Interventions Perceived Learning Teamwork](../claims/hackathon-interventions-perceived-learning-teamwork.md) [+M]
 
+## Patterns Used
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): Each course-integrated event runs the hackathon format's phases — a shared security-analysis challenge brief, teams of three or four with a team-management plan, pre-event video lectures and live streams for skill leveling, intensive collaborative work on real-world use-cases, and submitted write-ups with public feedback — adapted to an online cybersecurity course setting
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-event lecture** (prepare): no wiki element named. Watch video lectures and live streams covering the content aspect before each hackathon event.
+2. **Team setup** (organize): [Collaborative Learning](../elements/collaborative-learning.md). Form teams of three or four, select a real-world use-case, and assign tasks and deadlines through a team management plan.
+3. **Hackathon analysis** (apply): [Case-Based Learning](../elements/case-based-learning.md). Analyze the selected real-world use-case using the event's security concepts, with tasks building on prior events' analyses.
+4. **Write-up submission** (submit): [Submission](../elements/submission.md). Submit the team's hackathon write-up for review at the event checkpoint.
+5. **Feedback sessions** (refine): [Provide Feedback](../elements/provide-feedback.md). Receive online feedback sessions and written feedback on the submitted write-up.
+6. **Cumulative grading** (assess): [Summative Assessment](../elements/summative-assessment.md). Contribute hackathon outputs such as the cumulative security analysis report to the course grade.
+
 ## Related Designs
 - 
 

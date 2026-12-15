@@ -41,6 +41,17 @@ The PicFon-Game-Learning pedagogical model combines three pillars the authors na
 - [Game Learning Vowel Mastery Double Control](../claims/game-learning-vowel-mastery-double-control.md) [+M]
 - [Learner Category Predicts Decoding Gains](../claims/learner-category-predicts-decoding-gains.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pictophonic association** (associate): no wiki element named. Links each grapheme to a corresponding image and phoneme for multisensory letter–sound learning.
+2. **Card-scanning practice** (practice): no wiki element named. Has learners respond to grapheme cards in the custom card-scanning software.
+3. **Immediate reinforcement** (reinforce): [Immediate Feedback](../elements/immediate-feedback.md). Delivers immediate rewards after correct responses and gentle corrective feedback after errors.
+4. **Points and levels** (progress): no wiki element named. Supplies points, levels, and feedback loops as learners advance in the game.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Phonics](../principles/phonics.md)
+
 ## Related Designs
 - 
 

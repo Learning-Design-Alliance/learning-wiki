@@ -39,6 +39,17 @@ RELEX operationalizes personalized example-based feedback through five interface
 ### Claims
 - 
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Learners first write their own procedural text, then on demand juxtapose it with a retrieved better, similar example (F2) and use the highlighting and Reflection Space (F3, F5) to compare, self-explain, and revise their writing
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Write procedural text** (produce draft): no wiki element named. Writes a procedural text, such as a recipe, that the system will analyze.
+2. **Analyze on demand** (request feedback): [Provide Feedback](../elements/provide-feedback.md). Clicks an Analyze button to request feedback and new examples on demand.
+3. **Better similar example** (present model): [Provide guidance](../elements/provide-guidance.md). Receives a better, similar recipe retrieved per learner to compare with their own text.
+4. **Highlighted gaps with tips** (point out gaps): [Provide Feedback](../elements/provide-feedback.md). Sees colored highlighting of missing structure, clarity, and specificity aspects with short, deletable explanation tips.
+5. **Reflection Space** (prompt reflection): [Reflection](../elements/reflection.md). Works in a Reflection Space prompting self-explanation and comparison.
+
 ## Related Designs
 - Relex Personalized Example System
 

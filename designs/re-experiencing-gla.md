@@ -43,6 +43,14 @@ Re-experiencing is a newly conceptualized generative learning activity in which 
 - [Gla Corrective Feedback Improve Safety Vr](../claims/gla-corrective-feedback-improve-safety-vr.md) [+M]
 - [Embodiment Correlations Re Experiencing Group](../claims/embodiment-correlations-re-experiencing-group.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perform the task** (perform): [Practice](../elements/practice.md). Carries out the task, such as pipetting, while being recorded.
+2. **Re-experience in VR** (re-watch): [Video-Based Reflection](../elements/video-based-reflection.md). Rewatches the recording in immersive VR as visual material for review.
+3. **Enact the replay** (enact): [Act It Out](../elements/act-it-out.md). Moves freely, watches from any angle, and mimics the replay.
+4. **Pause at mistakes** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Encounters pauses at mistakes with temporally aligned feedback on the wrist info screen.
+5. **Reflective observation** (reflect): [Reflection](../elements/reflection.md). Shifts from carrying out the task to observing and improving past performance.
+
 ## Related Designs
 - 
 

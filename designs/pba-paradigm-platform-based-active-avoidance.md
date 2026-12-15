@@ -45,6 +45,13 @@ The PBA paradigm is an operant defensive-learning task in which an auditory tone
 - [CGRP silencing reduces freezing at high footshock intensities where control mice show significant increases in freezing](../claims/cgrp-silencing-reduces-freezing-high-intensity.md) [+W]
 - [Silencing CGRP neurons in the parabrachial nucleus does not impair active avoidance learning and expands successful avoidance to high footshock intensities](../claims/cgrp-silencing-expands-avoidance-high-intensity.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cue-shock conditioning** (conditioning): no wiki element named. An auditory tone CS coterminates with a footshock US so the tone comes to predict shock.
+2. **Platform avoidance** (avoidance response): no wiki element named. Within the first 5 s of CS onset the mouse avoids shock by moving onto the central platform safe zone.
+3. **Trial-by-trial scoring** (scoring): [Performance-Based Assessment](../elements/performance-based-assessment.md). An experimenter blind to shock intensity and group scores platform entry on every trial.
+4. **Retention test** (verify persistence): [Summative Assessment](../elements/summative-assessment.md). Avoidance is re-tested after conditioning, separating passive stay behaviour from cue-evoked platform entries.
+
 ## Related Designs
 - 
 

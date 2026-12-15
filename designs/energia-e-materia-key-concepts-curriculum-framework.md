@@ -39,6 +39,12 @@ The article proposes organizing the entire science-teacher curriculum around the
 ### Claims
 - [Misconceptions One Area Hinder Learning Another](../claims/misconceptions-one-area-hinder-learning-another.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Key-concept foundation** (Organize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Build the curriculum predominantly around the key concepts of energy and matter rather than around disciplines.
+2. **Technological products** (Apply): no wiki element named. Address technological products resulting from manipulation of the key concepts as the conceptual structure evolves.
+3. **STS discussion** (Contextualize): [Class Discussion](../elements/class-discussion.md). Discuss the political, social and economic aspects surrounding those technological products.
+
 ## Related Designs
 - 
 

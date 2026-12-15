@@ -43,6 +43,16 @@ The multicomponent intervention pattern tested in both studies. Study 1 componen
 
 ### Claims
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): structuring work with each read-aloud text as vocabulary/background preparation, interactive read-aloud with discussion, oral summarization with targeted tutor feedback, and follow-up tasks extending into cross-text integration questions
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Background knowledge** (build background): [Direct instruction](../elements/direct-instruction.md). Students access and build background knowledge through explicit instruction and repeated exposure to the target words.
+2. **Inference practice** (practice inference): [Guided Practice](../elements/guided-practice.md). Students practice forming inferences that integrate within-text and text-to-knowledge information.
+3. **Summarization with feedback** (summarize orally): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). Students identify key words and important details in text and share concise summaries orally with targeted tutor feedback.
+4. **Cross-text integration** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students answer overarching questions that integrate information across a unit's texts.
+
 ## Related Designs
 - 
 

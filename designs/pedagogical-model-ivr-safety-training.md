@@ -49,6 +49,16 @@ A multidisciplinary pedagogical model combining a simulation learning framework,
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the IVR safety training as a facilitated briefing (introduction + IVR briefing) before, an individually enacted IVR scenario during, and a reflective debriefing discussion after the immersive simulation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (orient): no wiki element named. Opens the training with a facilitated discussion before the individually performed IVR scenario, enacting social learning.
+2. **IVR briefing** (prepare): [Provide guidance](../elements/provide-guidance.md). Briefs learners in a facilitated session so they are supported before entering the scenario.
+3. **IVR scenario** (enact): [Simulation](../elements/simulation.md). Each learner individually performs the immersive safety scenario in the IVR environment.
+4. **Debriefing** (reflect): no wiki element named. The group makes sense of the experience in a facilitated discussion after the scenario, enacting social learning.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

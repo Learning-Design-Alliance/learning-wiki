@@ -39,6 +39,11 @@ The article enumerates kinds of projects students can carry out in a forest: mea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a project** (pose): [Question Formulation](../elements/question-formulation.md). Undergraduates choose their own project, posing a self-chosen scientific question about nature.
+2. **Carry out the project** (investigate): [Investigate](../elements/investigate.md). Students carry out the chosen project in a forest to explore the role of physics.
+
 ## Related Designs
 - Two Day Forest Physics Project Exercise
 

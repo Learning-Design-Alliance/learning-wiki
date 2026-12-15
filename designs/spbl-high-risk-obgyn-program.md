@@ -42,6 +42,16 @@ A nursing education program combining simulation training and problem-based lear
 - [Spbl High Learning Satisfaction](../claims/spbl-high-learning-satisfaction.md) [+M]
 - [Male nursing students report that mannequin-based simulation bridges the gap between theoretical knowledge and practical application in maternal-newborn nursing education](../claims/hfs-bridges-theory-practice-male-nursing-students.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario problem** (frame problem): [Problem-Based Learning](../elements/problem-based-learning.md). In individual and small-group activities, learners take up high-risk Ob/Gyn scenarios that drive each session.
+2. **Simulator practice** (practice): [Simulation](../elements/simulation.md). Learners work through the scenario on high-fidelity patient simulators using prepared photo, video, and voice cues.
+3. **Wrap-up reflection** (reflect): no wiki element named. Learners close each session by recording reflections in journals on the experience.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [S-PBL maternity practicum using the Gaumard Noelle S554.100 high-fidelity birth simulator](s-pbl-maternity-simulator-intervention.md)

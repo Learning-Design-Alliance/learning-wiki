@@ -42,6 +42,13 @@ The intervention paired each student volunteer with an older adult with cognitiv
 ### Claims
 - [Weekly Intergenerational Calls Improve Attitudes Aging](../claims/weekly-intergenerational-calls-improve-attitudes-aging.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Volunteer training** (prepare): [Provide guidance](../elements/provide-guidance.md). Student volunteers complete a mandatory three-hour training on the protocol, weekly call guidance, and communicating with older adults with ADRD before calls begin.
+2. **Fidelity check-ins** (monitor): no wiki element named. Research assistants make weekly 10-15 minute check-in calls throughout the intervention to monitor the content and quality of the student calls for fidelity.
+3. **Themed reminiscence weeks** (life review): [Discussion Prompt](../elements/discussion-prompt.md). In weekly 45-60 minute calls across the first six weeks, each student conducts a reminiscence interview with their older adult, with a specific theme assigned to each week.
+4. **Collaborative product** (create): no wiki element named. In the final four weeks, each student-older-adult pair creates a product built from the earlier reminiscence conversations.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The article frames producing health education videos for later dissemination wit
 ### Claims
 - Health Education Video Creation Activity Element [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relate** (connects): [Peer Interaction](../elements/peer-interaction.md). Learners work in a social, collaborative setting.
+2. **Create** (produces): [Multimedia production project](../elements/multimedia-production-project.md). Students undertake practical, project-based work producing health education videos.
+3. **Donate** (disseminates): [Public Product](../elements/public-product.md). The finished videos are published for real-world use through a social-media publication option.
+
 ## Related Designs
 - 
 

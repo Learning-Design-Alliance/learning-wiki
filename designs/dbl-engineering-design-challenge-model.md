@@ -48,6 +48,15 @@ The article's DBL model runs a science methods course as repeated cycles through
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the course as repeated engineering design cycles—grand design challenges with success criteria and constraints, supporting mini-investigations, then building, testing, and redesigning prototypes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grand design challenge** (launch): [Mission-Based Learning](../elements/mission-based-learning.md). Receive a grand engineering design challenge drawn from real-life situations.
+2. **Success criteria & constraints** (define criteria): no wiki element named. Determine success criteria and constraints before solutions are proposed.
+3. **Mini-design challenges** (develop solutions): [Solution Development](../elements/solution-development.md). Develop solutions through mini-design challenges in groups of four or five.
+4. **Mini science investigations** (investigate): [Experimentation](../elements/experimentation.md). Run mini science investigations that build the knowledge and skills needed to perform the grand design challenge.
+5. **Build, test & communicate** (build): [Act](../elements/act.md). Build, test and communicate prototypes.
+6. **Redesign** (iterate): no wiki element named. Possibly redesign prototypes before the course cycles through the next grand challenge.
+
 ## Related Designs
 - 
 

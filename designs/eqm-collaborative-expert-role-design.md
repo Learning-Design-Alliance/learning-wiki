@@ -44,6 +44,13 @@ A didactic design implemented in Class 3, inspired by profession simulation game
 ## Patterns Used
 - [Epistemic Games](../patterns/epistemic-games.md): having students take on professional roles (experimental physicists, IT professionals running virtual experiments in the game, theoretical experts) within a simulation of quantum-physics practice, then share across roles to produce joint conclusions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role assignment** (Orients): [Differentiated Team Roles](../elements/differentiated-team-roles.md). The teacher assigns students to three expertise teams — experimental physicists, IT professionals, and theoretical experts.
+2. **Expert team work** (Develops expertise): [Expert Groups](../elements/expert-groups.md). Students work within their expertise team for three class periods, doing analogue experiments, virtual experiments in the game, or mathematics.
+3. **Cross-role mixing** (Shares): no wiki element named. Students are regrouped with members of the two other expertise teams to share their observations across roles.
+4. **Joint product** (Consolidates): [Creating Visual Representations](../elements/creating-visual-representations.md). The mixed groups produce a poster or film presenting their joint conclusions.
+
 ## Related Designs
 - Quantum Moves Educational Game Platform
 

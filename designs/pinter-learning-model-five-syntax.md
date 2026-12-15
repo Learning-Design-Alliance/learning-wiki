@@ -41,6 +41,14 @@ The PINTER model is a five-phase mathematics learning model whose acronym names 
 - [Pinter Hots Better Than Traditional](../claims/pinter-hots-better-than-traditional.md) [+M]
 - [Pinter Communication Better Than Traditional](../claims/pinter-communication-better-than-traditional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Presentation to real life** (orient): [Problem Presentation](../elements/problem-presentation.md). Introduce learners to real-life algebra situations using contextual teaching aids and non-routine problems in worksheet form.
+2. **Investigation** (explore): no wiki element named. Have learners investigate the presented real-life problem and generate approaches to it.
+3. **Team Activities** (collaborate): [Peer Discussion](../elements/peer-discussion.md). Engage learners in small group or class discussion activities around the problem.
+4. **Elaboration** (consolidate): no wiki element named. Have learners integrate and elaborate their findings into mathematical understanding and written communication.
+5. **Reinforcement** (strengthen): no wiki element named. Reinforce the elaborated understanding to build higher-order thinking skills in algebra.
+
 ## Related Designs
 - 
 

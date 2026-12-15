@@ -42,6 +42,12 @@ An ingest-time knowledge representation in which a course corpus is compiled int
 - Wiki Beats Vector Rag Course Qa Groundedness [+M]
 - [Wiki Advantage Triples Cross Page Questions](../claims/wiki-advantage-triples-cross-page-questions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cross-page navigation** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Moves among LLM-synthesized concept pages via cross links between related pages.
+2. **Grounded question answering** (answer): no wiki element named. Asks course questions and gets answers grounded in the vetted course wiki.
+3. **Source tracing** (verify): no wiki element named. Follows page citations back to the original lectures and readings.
+
 ## Related Designs
 - 
 

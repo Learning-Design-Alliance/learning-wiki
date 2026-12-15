@@ -39,6 +39,13 @@ The article publishes the pharmacology syllabus delivered during the study (Tabl
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic instruction** (instruct): no wiki element named. Studies basic and systemic pharmacology topics across terms 3 and 4.
+2. **Quizzes** (reinforce): [Quizzes](../elements/quizzes.md). Takes quizzes during the terms.
+3. **Mid-term exam** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Takes a mid-term exam of single-response multiple-choice items.
+4. **Final exam** (certify mastery): [Final Exam](../elements/final-exam.md). Takes the final exam of single-response multiple-choice items.
+
 ## Related Designs
 - 
 

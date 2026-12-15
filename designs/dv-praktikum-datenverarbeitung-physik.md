@@ -42,6 +42,11 @@ A mandatory computer practicum "Datenverarbeitung in der Physik" introduced in w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive online course** (content study): no wiki element named. Works through the accompanying interactive online course on measurement uncertainty, fitting, Monte-Carlo, Fourier and other data-processing topics.
+2. **Weekly team programming session** (guided practice): [Guided Practice](../elements/guided-practice.md). Solves tutor-guided team programming tasks in Python with numpy, scipy and matplotlib in Jupyter-Notebooks.
+
 ## Related Designs
 - 
 

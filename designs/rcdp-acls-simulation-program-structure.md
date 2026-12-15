@@ -47,6 +47,17 @@ The article's program combines Ludlow's preparation, orientation, and pre-briefi
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): its core practice cycle runs the pattern's phases—brief simulation attempt, corrective feedback (video review plus on-the-spot corrections), rerun of the scenario with restarting and increasing complexity, closed by a debrief—adapted to team ACLS resuscitation training
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each session follows the fixed three-phase arc, with Ludlow's standardized three-stage prebriefing before the simulated cardiac arrest case and a structured gather-analysis-summarize debriefing after it
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebriefing** (prepare): no wiki element named. Runs Ludlow's standardized three-stage preparation, orientation, and pre-briefing before the simulated cardiac arrest case.
+2. **First simulation** (perform): [Simulation](../elements/simulation.md). Teams of 3-4 run the simulated cardiac arrest scenario on the high-fidelity simulator for the first time.
+3. **Video formative feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Teams view a best-practice video while the instructor gives formative feedback, with corrections integrated during the exercises.
+4. **Rerun** (repractice): [Practice](../elements/practice.md). Teams rerun the same scenario, restarting and increasing complexity as they apply the feedback.
+5. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Teams close the session with a gather-analysis-summarize debriefing on the resuscitation performance.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Standardized simulation session structure of pre-briefing, brief simulation, and structured debriefing using the 4Es technique](prebriefing-brief-simulation-debriefing-4es-structure.md)

@@ -44,6 +44,15 @@ The article adopts Black and Wiliam's definition of formative assessment as "enc
 ## Patterns Used
 - [Formative Assessment](../patterns/formative-assessment.md): running classroom-embedded elicit–interpret–act cycles in which in-class activities surface student thinking and the instructor uses that information to modify subsequent instruction
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Elicit** (surface thinking): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students construct in-class responses that make their thinking visible to the instructor.
+2. **Interpret** (read responses): [Formative Assessment](../elements/formative-assessment.md). The instructor treats the glimpse into student thinking as feedback information.
+3. **Act** (adjust instruction): no wiki element named. The instructor modifies subsequent instruction to refine student understanding.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

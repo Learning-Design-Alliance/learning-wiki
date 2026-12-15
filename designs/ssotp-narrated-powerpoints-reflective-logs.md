@@ -41,6 +41,12 @@ The SSOTP is the online self-access intervention evaluated in this study, design
 ### Claims
 - [Training Groups Differ In Reflection Depth](../claims/training-groups-differ-in-reflection-depth.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Narrated session** (instruct): no wiki element named. Works through a narrated PowerPoint of about 40 minutes on reflective teaching or classroom observation.
+2. **Stimulus task** (prompt): [Conceptual Questioning](../elements/conceptual-questioning.md). Receives a reflection topic with open questions to stimulate in-depth reflections on the session.
+3. **Reflective log** (reflect): [Individual Reflection](../elements/individual-reflection.md). Writes a reflective log after each session as the stimulated reflection task.
+
 ## Related Designs
 - 
 

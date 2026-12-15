@@ -5,6 +5,31 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-15 · Designs written as element sequences; rejected pattern links re-judged
+
+Before the search change, the maintainer asked whether designs could link better to elements, patterns and principles.
+Measured first: of 6,889 designs, 27 linked an element, 50 a principle and 909 a pattern, and only 13 had a sequence
+section, because a design's steps lived in its Description prose.
+
+- **Element sequences** (`scripts/sequence_designs.py --all`, $22.65 plus about $3 to re-ask the 709 designs whose
+  first reply was empty). One model writes the design's phases in order, each with a verbatim quote from the page and
+  an element chosen from the canonical elements nearest the design plus every element a Lazuli pack realises (the
+  spec's catalog is read, never written); code drops a phase whose quote is not in the page; a second model confirms
+  each element. **4,848 designs now carry a `## Sequence`**, 12,081 phases with a confirmed element across 299
+  elements. Where the page says it applies a canonical principle (quoted, and confirmed), it gets
+  `## Principles Applied`: **1,197 designs**.
+- **Rejected pattern links re-judged** (`link_design_patterns.py --rejudge`, $7.82). The first run's checking model
+  had seen each pattern's title and description but not its phases, and a hand read of 8 rejections found three or
+  four wrong. With the phases, it accepted 139 of 2,227; a third model (`google/gemini-3.6-flash`) settled the rest,
+  accepting 239. **375 more designs link a pattern (1,271 in all).** The checking prompt now always shows phases.
+- **Audit** (`scripts/audit_design_links.py`, $1.06): a model that made none of these decisions graded a seeded 100
+  of each. Element links **98 of 100** correct [0.93, 0.99]; pattern links **86 of 100** [0.78, 0.92], by tier 63/70
+  first-pass, 9/11 re-judged by the checker, 14/19 settled by the third model. Most pattern failures are loose
+  matches (a design that merely spreads sessions linked to spaced learning). `eval/design-links-audit/hand-check.md`
+  lists 30 links for a person to grade.
+
+Both scripts run on every batch's new designs. About $35.
+
 ## 2026-12-15 · Search re-test on the relinked wiki: the kind filter is confirmed, graph expansion is not
 
 The pre-registered re-test (`eval/search/graph-relinked/`) ran the graph-task study's code on the wiki after the 76

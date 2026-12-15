@@ -41,6 +41,14 @@ The article organizes the dynamic pairing process into a design space of control
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Before Pairing Up** (prepare): no wiki element named. Distributes control between teacher and students over preparation and timing before anyone is paired.
+2. **Pairing** (decide): [Decision-Making](../elements/decision-making.md). Students and teacher share agency in pairing decisions as pairs are formed.
+3. **Collaboration** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Students work together as they transition between individual tutoring and collaborative peer tutoring.
+4. **Unpairing** (transition): no wiki element named. Manages the transition out of the pair, including timing and handover of control.
+5. **After Pairing Up** (reflect): no wiki element named. Frames how agency and control are distributed after the pairing episode, informing future pairing.
+
 ## Related Designs
 
 - [A co-orchestration technology ecosystem combining intelligent tutoring systems, peer tutoring, and a teacher-facing orchestration tool.](element-dynamic-pairing-co-orchestration-ecosystem.md)

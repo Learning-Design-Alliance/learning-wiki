@@ -42,6 +42,14 @@ A constructionist pedagogical framework that structures student engagement with 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Critical and ethical awareness** (orient): no wiki element named. Learners develop critical and ethical awareness of engaging with text-based LLMs.
+2. **Prompt literacy** (skill building): [Experimentation](../elements/experimentation.md). Learners build prompt literacy through hands-on experimentation with LLMs.
+3. **AI-supported learning** (scaffold): [Guided Practice](../elements/guided-practice.md). Students learn through purposeful interaction with LLMs as faculty scaffold LLM-related learning.
+4. **Reflection and revision** (refine): [Model Revision](../elements/model-revision.md). Learners reflect on their LLM-supported work and revise it based on feedback.
+5. **Independent application** (transfer): no wiki element named. Students apply AI judgment independently, without instructor or LLM scaffolding.
+
 ## Related Designs
 
 - [A design-oriented pedagogical framework for integrating LLMs to scaffold critical thinking in higher education](llm-critical-thinking-pedagogical-framework.md)

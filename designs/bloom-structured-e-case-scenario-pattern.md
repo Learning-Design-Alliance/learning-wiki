@@ -43,6 +43,14 @@ Each e-case is constructed along Bloom's taxonomy criteria, moving through six l
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge** (Identify): [Case-Based Learning](../elements/case-based-learning.md). Identify differential diagnoses from a presenting history.
+2. **Comprehension** (Explain): [Immediate Feedback](../elements/immediate-feedback.md). Learn pathomechanisms through visual graphs and a question-based feedback system.
+3. **Application** (Apply): [Decision-Making](../elements/decision-making.md). Classify trauma type and engage in clinical decision-making.
+4. **Synthesis** (Integrate): no wiki element named. Train cross-linking thinking on comorbidity and research gaps.
+5. **Analysis & Evaluation** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate competence through portfolio work, feedback reflection, and OSCE performance.
+
 ## Related Designs
 - 
 

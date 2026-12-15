@@ -44,6 +44,14 @@ A one-day training program delivered to government-sector primary care physician
 - [Primary care physicians' knowledge of when to refer perinatal patients to a psychiatrist rose from mean 1.90 pre-test to 3.13 post-test after training, in one uncontrolled pre-post study.](../claims/pmh-training-improves-referral-knowledge.md) [+W]
 - [Training gains did not differ significantly by physician gender across the assessed knowledge domains.](../claims/pmh-training-gains-no-gender-difference.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline measure): [Assess performance](../elements/assess-performance.md). Physicians complete multiple-choice questions based on case vignettes before training.
+2. **Core modules** (teach content): no wiki element named. Learners move through four modules on mental well-being, assessment of anxiety and depression, psychological interventions, and safe psychotropic use with referrals.
+3. **Hands-on screening** (practice): [Practice](../elements/practice.md). Physicians get hands-on training using the PHQ-9 and GAD-7 screening tools.
+4. **Case discussions** (apply): [Case-Based Learning](../elements/case-based-learning.md). Physicians take part in case-based group discussions.
+5. **Post-test** (measure gains): [Summative Assessment](../elements/summative-assessment.md). Physicians retake the case-vignette multiple-choice assessment after training.
+
 ## Related Designs
 
 - [Eight-hour simulation-based EMS POCUS course combining e-learning prework, didactics, hands-on scanning, simulation cases, and a review game](simulation-based-ems-pocus-course.md)

@@ -40,6 +40,14 @@ Chain-of-Concept is the article's framework for curriculum-grounded retrieval. R
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic-graph decomposition** (organize): no wiki element named. Decomposes assessment questions into sub-question nodes labelled with curriculum topics.
+2. **Topic-filtered retrieval** (retrieve): no wiki element named. Confines retrieval of past records to the topic subgraph matching the query's tagged topics.
+3. **Subgraph ranking** (rank): no wiki element named. Scores the filtered records with a FAISS-based ranker.
+4. **Error and prior-knowledge analysis** (diagnose): [Assess performance](../elements/assess-performance.md). Analyses the pupil's errors and prior knowledge to select a feedback approach.
+5. **Feedback strategy** (feedback): no wiki element named. Chooses the most effective feedback strategy for the learner.
+
 ## Related Designs
 
 - [Instructor-curated knowledge graph and dual-readability typed chunk corpus for a dimensional modelling course](instructor-kg-typed-chunk-corpus.md)

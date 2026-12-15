@@ -40,6 +40,11 @@ A multimedia learning system for Hess' Law that presents the material through "m
 ### Claims
 - [Hess Law Multimedia Quality Good Ratings](../claims/hess-law-multimedia-quality-good-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multimedia presentation** (present): [Multimedia Instruction](../elements/multimedia-instruction.md). Presents Hess' Law material through macroscopic, microscopic, and symbolic representations using text, images, and videos.
+2. **Evaluation questions** (assess): [Assess performance](../elements/assess-performance.md). Learners work through evaluation questions on the presented material.
+
 ## Related Designs
 - 
 

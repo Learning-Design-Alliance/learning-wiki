@@ -39,6 +39,12 @@ The training program consisted of theoretical and practical components tailored 
 ### Claims
 - [Tailored Training Higher Nurse Clinical Performance](../claims/tailored-training-higher-nurse-clinical-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical sessions** (instruct): no wiki element named. Delivers the tailored theoretical component across the 21 identified educational topics in 20 in-person sessions.
+2. **Hospital simulation** (practice): [Simulation](../elements/simulation.md). Has nurses practice clinical and diagnostic skills through simulation-based practical training in the hospital.
+3. **Final exam gate** (assess): [Final Exam](../elements/final-exam.md). Requires nurses to score above 70 on the final exam to advance.
+
 ## Related Designs
 - 
 

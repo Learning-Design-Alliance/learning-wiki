@@ -39,6 +39,12 @@ The article organizes CoBi around a routine in which "students establish, enact,
 ### Claims
 - [Cobi Requires Professional Learning For Integrity](../claims/cobi-requires-professional-learning-for-integrity.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Establishing** (negotiate norms): [Consensus Building](../elements/consensus-building.md). Introduces four CA categories through group brainstorming and class-wide co-negotiation.
+2. **Enacting** (real-time feedback): [Immediate Feedback](../elements/immediate-feedback.md). Runs CoBi's real-time feedback during collaborative work.
+3. **Revisiting** (guided reflection): no wiki element named. Has students view and reflect on visualizations with the teacher.
+
 ## Related Designs
 
 - [Physics agreement pedagogy: extending community agreements to disciplinary content with four key features](physics-agreement-pedagogy.md)

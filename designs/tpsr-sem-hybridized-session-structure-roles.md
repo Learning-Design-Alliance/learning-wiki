@@ -41,6 +41,13 @@ The hybridized TPSR-SEM session follows a fixed four-part structure: an awarenes
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Awareness talk** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the session's value aims, supported by the permanent poster on the gym wall.
+2. **Activity plan** (practice): [Practice](../elements/practice.md). Students practise technique and tactic through motor and modified games while using SEM roles and autonomy practice.
+3. **Student meeting** (accountability): no wiki element named. Referees direct a student meeting sanctioning behaviours against TPSR values.
+4. **Individual assessment** (self-assess): [Self-Assessment](../elements/self-assessment.md). Each student completes a two-minute individual assessment using the thumb test.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The article presents "a guideline exploration tool that aids in the ideation of 
 
 - [Stakeholder groups prioritized different design guidelines: instructors most frequently commented on usability (G4), students on educational support (G13), and researchers on instructional best practices and learning engineering](../claims/stakeholder-groups-prioritize-different-guidelines.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trace guidelines to stakeholder needs** (explore): [Hypertext Navigation](../elements/hypertext-navigation.md). Designers use the exploration tool to trace each of the 19 guidelines back to the stakeholder needs statements and supporting themes behind it.
+2. **Technology ideation** (generate): no wiki element named. Designers use the guideline-to-statement connections to ideate AI-supported adult learning technologies.
+3. **Technology refinement** (refine): no wiki element named. Designers refine the ideated technologies in light of the stakeholder evidence the tool surfaces.
+
 ## Related Designs
 - 
 

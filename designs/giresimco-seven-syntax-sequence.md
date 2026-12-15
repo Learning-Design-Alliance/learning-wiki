@@ -46,6 +46,16 @@ The article's own enumerated lesson-level design: seven syntaxes in which studen
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): the seven syntaxes run the inquiry arc: observing phenomena orients the inquiry, students formulate and refine critical questions, then plan and conduct a teacher-guided investigation and carry it through to sharing tentative conclusions and presenting and arguing results, with the teacher guiding rather than directing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe phenomena** (orient inquiry): [Inquiry](../elements/inquiry.md). Students observe phenomena that orients the inquiry.
+2. **Pose critical questions** (generate questions): [Question Formulation](../elements/question-formulation.md). Students pose and select critical questions to guide the investigation.
+3. **Guided investigation** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Students plan and conduct a teacher-guided investigation.
+4. **Critical reading** (build concepts): no wiki element named. Students read critically from scientific references and write down essential concepts.
+5. **Share tentative conclusions** (share findings): no wiki element named. Students share tentative conclusions in small groups.
+6. **Mind mapping** (organize knowledge): no wiki element named. Students build a mind map from reading and discussion notes.
+7. **Present and argue results** (defend results): [Justification & Argumentation](../elements/justification-argumentation.md). Students finally present and argue results classically.
+
 ## Related Designs
 - 
 

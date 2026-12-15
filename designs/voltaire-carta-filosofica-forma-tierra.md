@@ -40,6 +40,11 @@ A primary historical text read aloud to the whole class after students record th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Record own ideas** (surface conceptions): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students register individual answers, recording their own ideas about Earth's shape before meeting the text.
+2. **Letter read aloud** (read aloud): no wiki element named. The teacher reads Voltaire's fourteenth philosophical letter to the whole class, situating the Earth-figure debate and showing the Newtonian model prevailed.
+
 ## Related Designs
 - 
 

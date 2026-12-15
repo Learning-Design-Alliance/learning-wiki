@@ -46,6 +46,17 @@ The Nitobe School is a trans-graduate-school program at Hokkaido University laun
 - [Pf Course Creativity And Team Discussion Ratings](../claims/pf-course-creativity-and-team-discussion-ratings.md) [+M]
 - [Graduate students rate the Problem Finding course as relevant, worthwhile and useful for their future and career (M = 4.58)](../claims/pf-course-rated-relevant-worthwhile-useful.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basics of Team-Based Learning** (grounding): [Collaborative Learning](../elements/collaborative-learning.md). Learns the fundamentals of team-based learning in a mixed team of 5-7 graduate students with multiple tutors.
+2. **Practice of Team-based Learning** (practice): no wiki element named. Applies the team-based learning approach in practice as the second course of the basic program.
+3. **Problem Solving** (solving): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Works in the team to solve problems in the third sequential course, taught in English.
+4. **Problem Finding** (finding): no wiki element named. Moves from solving given problems to finding and formulating new problems in the final basic-program course.
+5. **Advanced program** (deepening): no wiki element named. Progresses from the one-year basic program into the one-year advanced program, with e-portfolios monitoring progress throughout.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Interdisciplinary online PBL 'Health Technology' project pairing dietetic and engineering students at University of Limerick](ul-interdisciplinary-online-pbl-health-technology-project.md)

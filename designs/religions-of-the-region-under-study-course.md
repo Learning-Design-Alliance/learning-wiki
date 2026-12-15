@@ -42,6 +42,15 @@ A compulsory specialized discipline introduced for Regional studies students, wh
 ### Claims
 - [Specialized Religion Course Increased Confessional Tolerance](../claims/specialized-religion-course-increased-confessional-tolerance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Integrated content** (build knowledge): no wiki element named. Study the history, culture and religion of the region as one integrated content.
+2. **Primary source study** (read sources): [Assigned Readings](../elements/assigned-readings.md). Directly study the Quran, the Torah and the Bible in various interpretations of theologians.
+3. **Site visits** (observe sites): no wiki element named. Make mandatory visits to places of religious purpose and museum collections.
+4. **Multimedia presentations** (produce): [Creating Visual Representations](../elements/creating-visual-representations.md). Make multimedia presentations on ethno-confessional topics.
+5. **Discussions** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the ethno-confessional topics on the foundation of the presentations.
+6. **Final test and exam** (assess): [Summative Assessment](../elements/summative-assessment.md). Sit the final test and exam.
+
 ## Related Designs
 - 
 

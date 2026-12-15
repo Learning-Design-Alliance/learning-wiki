@@ -42,6 +42,20 @@ The curriculum is a 29-hour course delivered in four days over four consecutive 
 - [Pbl Breastfeeding Kap Improvement Retention](../claims/pbl-breastfeeding-kap-improvement-retention.md) [+M]
 - [Pbl Breastfeeding Course Satisfaction](../claims/pbl-breastfeeding-course-satisfaction.md) [+M]
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): Sequences the course from pre-course manual study, through tutorial-group analysis of real problems, to simulations/role plays and finally supervised clinical practice with real mothers, progressing from simple to complex
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory lectures** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend three introductory lectures that open the course and lay out the basics before the group work.
+2. **PBL tutorial groups** (Inquire): [Problem-Based Learning](../elements/problem-based-learning.md). Work through real problems in small tutorial groups of eight participants.
+3. **Simulations** (Rehearse): [Simulation](../elements/simulation.md). Practice clinical management through simulated practical activities.
+4. **Role plays** (Rehearse): [Role-Playing](../elements/role-playing.md). Act out communication and woman-centred care situations in role plays.
+5. **Supervised clinical practice** (Apply): [Guided Practice](../elements/guided-practice.md). Apply the skills in clinical practice under supervision.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

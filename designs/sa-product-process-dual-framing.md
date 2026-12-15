@@ -40,6 +40,12 @@ The article treats situation awareness as both product and process: observable b
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scored performance** (assess): [Assess performance](../elements/assess-performance.md). Residents' observable behavior during events is scored as the SA product via behavioral markers.
+2. **Gaze-overlay review** (review): [Video-Based Reflection](../elements/video-based-reflection.md). Residents revisit eye-tracking recordings to see how their attention unfolded.
+3. **Structured debrief** (reflect): [Debrief](../elements/debrief.md). Residents reconstruct their decision making from the observed undesirable events.
+
 ## Related Designs
 - 
 

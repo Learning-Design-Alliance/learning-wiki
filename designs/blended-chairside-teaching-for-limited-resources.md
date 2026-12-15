@@ -43,6 +43,16 @@ The article recommends that "medical educators may consider adopting this blende
 - [Blended Pbl Cbl Seminar Improves Mini Cex Scores](../claims/blended-pbl-cbl-seminar-improves-mini-cex-scores.md) [+M]
 - [Blended Pbl Cbl Seminar Improves Dops Scores](../claims/blended-pbl-cbl-seminar-improves-dops-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PBL problem** (problem framing): [Problem Scenario](../elements/problem-scenario.md). Work through a curated PBL problem that opens the blended sequence.
+2. **CBL case** (case analysis): [Case-Based Learning](../elements/case-based-learning.md). Analyze a representative curated CBL case to apply concepts to clinical technical competencies.
+3. **Seminar** (facilitated discussion): [Provide guidance](../elements/provide-guidance.md). Discuss and consolidate the case work in a seminar whose interactions the educator manages.
+4. **Chairside teaching** (clinical practice): [Guided Practice](../elements/guided-practice.md). Perform standardized clinical operations with communication and humanistic care at the chairside.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

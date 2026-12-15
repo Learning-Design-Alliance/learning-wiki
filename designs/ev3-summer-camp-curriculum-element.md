@@ -49,6 +49,14 @@ A 9-class summer camp curriculum (8-17 May 2016, Bangalore) teaching robotics to
 - [Pre-camp assessment via a Scratch-based game showed weak baseline computational thinking skills among camp students](../claims/ev3-camp-baseline-game-assessment.md) [~W]
 - [Collaboration skills improved for 7 of 9 camp students, but 2 students remained ineffective group members](../claims/ev3-camp-collaboration-gains-mixed.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline game** (diagnose): [Assess performance](../elements/assess-performance.md). Measure incoming computational thinking with a Scratch-based game before classes begin.
+2. **Lecture** (instruct): no wiki element named. Introduce each class's robotics topic before practical work.
+3. **Hands-on activity** (practice): [Guided Practice](../elements/guided-practice.md). Build and program robots with individual instructor attention, from kit basics through sensor programming.
+4. **Tests** (check): [Practice Testing](../elements/practice-testing.md). Test learners on the material covered in that class.
+5. **Worksheets** (assess): [Assess performance](../elements/assess-performance.md). Complete worksheets that are evaluated to track improvement in the six targeted skills.
+
 ## Related Designs
 
 - [Capstone engineering design process with free exploration for novice robotics learners](ev3-capstone-design-process-pattern.md)

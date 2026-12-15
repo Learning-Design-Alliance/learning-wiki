@@ -40,6 +40,12 @@ Each visit focuses on a few simple concepts only and follows a fixed three-part 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Slide show** (introduce): no wiki element named. Opens the visit with a short slide show introducing the few simple concepts chosen with the teacher.
+2. **Hands-on activity** (practice): [In-Class Activities](../elements/in-class-activities.md). Learners spend the bulk of the hour doing hands-on activity with the visit's concepts.
+3. **Debriefing** (reflect): no wiki element named. Closes the visit with debriefing and questions about what learners did.
+
 ## Related Designs
 - 
 

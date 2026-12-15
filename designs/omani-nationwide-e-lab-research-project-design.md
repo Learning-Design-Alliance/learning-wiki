@@ -43,6 +43,12 @@ A nation-wide research project financed by The Research Council to measure the e
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline measurement): [Assess performance](../elements/assess-performance.md). Measures fourth-graders' baseline achievement, science processes, practical skills, attitudes and visual thinking before the e-lab treatment.
+2. **E-lab sessions** (treatment): [Simulation](../elements/simulation.md). Students connect via tablets to a 3D, 2D or online e-lab to build practical laboratory skills under teacher supervision.
+3. **Post-test** (outcome measurement): [Summative Assessment](../elements/summative-assessment.md). Re-administers the tests and scales to measure the e-lab's effect on students' acquisition of practical abilities and skills.
+
 ## Related Designs
 - 
 

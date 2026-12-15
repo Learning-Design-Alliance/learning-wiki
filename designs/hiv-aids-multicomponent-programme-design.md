@@ -39,6 +39,17 @@ The programme's design pattern combines six innovative processes: case studies t
 ### Claims
 - [Hiv Aids Programme Perceived Knowledge Gains](../claims/hiv-aids-programme-perceived-knowledge-gains.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): its HIV clinical-skills strand runs the staged sequence: didactic lectures and resource-room study (Learn), clinical skills demonstration (See), repeated practice in the skills lab until full mastery (Practice/Prove), and clinical mentorship reinforcing theory-to-practice in real care (Do)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (Build knowledge): no wiki element named. Build foundational HIV and AIDS clinical management knowledge through didactic lectures and study of resource-room materials.
+2. **Analyze cases** (Apply concepts): [Case Study](../elements/case-study.md). Analyze case studies targeted at each year of study.
+3. **See** (Observe experts): [Demonstration](../elements/demonstration.md). Observe clinical skills demonstrated before attempting them.
+4. **Practice to mastery** (Rehearse repeatedly): [Drill & Practice](../elements/drill-practice.md). Practise clinical skills repeatedly in the skills lab until full mastery of each skill is achieved.
+5. **Do** (Perform in care): no wiki element named. Carry out real HIV and AIDS care with clinical mentorship reinforcing the correlation of theory to practice.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,16 @@ An interdisciplinary senior-undergraduate module, established within the EU-fund
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form interdisciplinary team** (team formation): [Collaborative Learning](../elements/collaborative-learning.md). Students form teams with members of both medical and engineering disciplines.
+2. **Select clinical problem** (problem selection): no wiki element named. Each team selects one real-world clinical problem to work on from a menu of options.
+3. **Clinical mentorship** (mentoring): no wiki element named. The team is paired with a senior clinician who mentors them across the semester.
+4. **Learn TRIZ** (tool instruction): no wiki element named. Teams are taught the structured creativity tool TRIZ as a multi-stage ideation process.
+5. **Analyze problem together** (analysis): no wiki element named. Teams analyze their real-world clinical problem jointly across the two disciplines.
+6. **Ideate design solutions** (ideation): no wiki element named. Teams run TRIZ's multi-stage ideation process to develop novel design solutions.
+7. **Present to stakeholders** (presentation): no wiki element named. Teams present their analysis and design to diverse stakeholders.
+
 ## Related Designs
 - 
 

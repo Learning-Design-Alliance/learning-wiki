@@ -43,6 +43,14 @@ Georgia Tech's GTX1301 Introduction to Python course offers both on-campus and o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a submodule** (navigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Online learners pick which of the four submodules to enter and move through them without fixed dates.
+2. **Watch lecture videos** (instruct): [Lectures](../elements/lectures.md). Learners receive introductory Python instruction through the course's videos on the EdX platform.
+3. **Work ungraded exercises** (practice): [Drill & Practice](../elements/drill-practice.md). Learners rehearse coding skills through ungraded exercises and coding exercises that carry no grade.
+4. **Complete graded problems** (assess): [Assess performance](../elements/assess-performance.md). Learners work through graded problem sets that count toward their result in the course.
+5. **Sit the final test** (certify): [Summative Assessment](../elements/summative-assessment.md). A final test at the end of the course determines the learner's grade.
+
 ## Related Designs
 - 
 

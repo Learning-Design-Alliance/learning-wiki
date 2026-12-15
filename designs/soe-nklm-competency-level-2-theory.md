@@ -39,6 +39,15 @@ The article situates the structured oral examination within the NKLM model of fo
 ### Claims
 - [Soe High Mean Scores Pta Rmm](../claims/soe-high-mean-scores-pta-rmm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Align with competency goals** (align): no wiki element named. Interlocks the exam with NKLM competency level 2 learning objectives and the teaching that precedes it.
+2. **Structured oral examination** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has students explain facts, place them in clinical-scientific context, and evaluate findings on a data basis in a structured oral exam.
+3. **Standardized scoring** (score): [Assess performance](../elements/assess-performance.md). Scores the oral performance against standardized case vignettes, checklists, and defined criteria.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - [Constructive Alignment](../patterns/constructive-alignment.md)
 

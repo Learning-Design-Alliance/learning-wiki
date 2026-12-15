@@ -44,6 +44,16 @@ A hybrid learning model used in health studies at Grenoble-Alpes University sinc
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring each theme as a hybrid sequence that assigns knowledge delivery to online capsules and questions while reserving in-person time for interactive training and practice-test sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge capsules** (expose content): [Flipped Classroom](../elements/flipped-classroom.md). Study remotely-accessible knowledge capsules for each theme before the on-site meetings.
+2. **Online questions** (check understanding): [Formative Assessment](../elements/formative-assessment.md). Complete interactive online questions for the lecturer.
+3. **On-site meetings** (apply knowledge): [In-Class Activities](../elements/in-class-activities.md). Attend interactive on-site training and explanation meetings.
+4. **Training-exam sessions** (assess readiness): [Practice Testing](../elements/practice-testing.md). Take part in training-exam sessions or practice tests with junior tutors.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Rudimentary model of K-12 flipped classroom approach](rudimentary-flipped-classroom-model-k12.md)

@@ -39,6 +39,12 @@ Pedagogical prompting is a concept for crafting prompts that guide LLMs to "act 
 ### Claims
 - [Pedagogical Prompting Intervention Improves Prompt Writing](../claims/pedagogical-prompting-intervention-improves-prompt-writing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set learning context** (configure): [Prompts](../elements/prompts.md). Specifies the five learning context components (AI's role, learner's level, problem context, challenge articulation, guardrails) in the prompt.
+2. **Instruct tutoring protocol** (direct): [Prompts](../elements/prompts.md). Instructs a tutoring protocol aligned with the student's current learning context.
+3. **LLM tutoring** (tutor): [Provide guidance](../elements/provide-guidance.md). Receives LLM tutor responses that facilitate suitable learning activities for the learner's current stage.
+
 ## Related Designs
 - 
 

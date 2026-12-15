@@ -50,6 +50,14 @@ Seven lessons within an 18-lesson kindergarten early algebra intervention that "
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): the lessons run concrete balance-scale and Unifix-cube views of quantity relationships re-described as written equations (a = a, c = a + b), with true/false and missing-value tasks having kindergartners translate between and judge equivalence across the concrete and symbolic representations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pan-balance comparison** (concretize equivalence): [Concrete Modeling](../elements/concrete-modeling.md). Compare quantities on a pan balance and write a = a.
+2. **Number balances** (re-represent relations): [Concrete Modeling](../elements/concrete-modeling.md). Model the same quantity relationships on number balances.
+3. **Unifix decomposition** (decompose numbers): [Concrete Modeling](../elements/concrete-modeling.md). Decompose numbers with Unifix cubes and write c = a + b.
+4. **True/false and missing-value equations** (judge equivalence): no wiki element named. Judge true/false and missing-value equations, translating between the concrete and symbolic representations.
+5. **Additive Identity** (extend understanding): no wiki element named. Take up the Additive Identity as the culmination of the equation work.
+
 ## Examples
 -
 

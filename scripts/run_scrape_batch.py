@@ -527,6 +527,11 @@ def run(args) -> None:
         print(f"\n=== linking new designs to the patterns they use ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/link_design_patterns.py", "--new"],
                           SCRAPE_CONSOLE_LOG_PATH)
+        # ...and given a `## Sequence` of phases, each naming the element it uses where two
+        # models agree (2026-12-15: 27 of 6,889 designs linked any element). About $0.003 a design.
+        print(f"\n=== writing new designs' element sequences ===", flush=True)
+        _run_chained_step([sys.executable, "-u", "scripts/sequence_designs.py", "--new"],
+                          SCRAPE_CONSOLE_LOG_PATH)
         # After settling, which writes the design and product pages a batch adds: run before
         # it, the pairs those pages form were left for triage (j-screric-1 to -3).
         print(f"\n=== judging new near-duplicate pages ===", flush=True)

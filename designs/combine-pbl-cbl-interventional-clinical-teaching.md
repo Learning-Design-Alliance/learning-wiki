@@ -42,6 +42,15 @@ The article recommends the combined PBL+CBL teaching mode for TACE clinical educ
 ### Claims
 - [Pbl Cbl Combination Most Effective Tace Teaching](../claims/pbl-cbl-combination-most-effective-tace-teaching.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem-based group work** (inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Tackle question-guided problems in student-centered groups.
+2. **Case inquiry** (application): [Case-Based Learning](../elements/case-based-learning.md). Investigate real clinical TACE cases before the teacher analyzes them.
+3. **Teacher-led analysis** (instruction): [Direct instruction](../elements/direct-instruction.md). Receive the teacher's systematic explanation of the cases they inquired into.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Teach ICD encoding with PBL combined with CBL rather than lecture-based teaching](pbl-cbl-combined-mode-icd-encoding.md)

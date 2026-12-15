@@ -43,6 +43,12 @@ The outreach events follow a two-part structure: a short whole-group introductor
 ### Claims
 - [Interactivity Predicts Outreach Module Success](../claims/interactivity-predicts-outreach-module-success.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory talk** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Establishes shared terminology and everyday examples of networks before breakouts.
+2. **Breakout sessions** (Investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Small groups of 3–5 students explore one open-ended module in depth with facilitators.
+3. **Present findings** (Share): no wiki element named. Students present their group's findings to the other groups.
+
 ## Related Designs
 - 
 

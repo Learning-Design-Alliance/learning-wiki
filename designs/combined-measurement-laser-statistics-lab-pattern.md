@@ -42,6 +42,11 @@ The article's laboratory design integrates three strands in one experiment: an a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experimental measurement** (measure & investigate): [Experimentation](../elements/experimentation.md). Measure a fundamental constant and investigate the laser's longitudinal modes using the open-cavity HeNe apparatus, Fabry-Perot interferometer, and RF spectrum analyzer.
+2. **Weighted regression analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze the collected data with weighted least squares regression, motivated by data-dependent uncertainties in both variables.
+
 ## Related Designs
 
 - [Upper-level laboratory course design combining small enrollment, extended lab time, precision experiments, a self-paced Python curve-fitting module, and grade weight on uncertainty skills](phys359-uncertainty-course-design-pattern.md)

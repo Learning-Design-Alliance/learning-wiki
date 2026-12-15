@@ -43,6 +43,13 @@ MATH 4343 is an interdisciplinary undergraduate course first taught in Spring 20
 - [Math4343 Positive Student Evaluations](../claims/math4343-positive-student-evaluations.md) [+M]
 - [Math4343 Enrollment Growth 70 Percent](../claims/math4343-enrollment-growth-70-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the problem** (frame problem): no wiki element named. Students take up a science or engineering problem and its mathematical model.
+2. **Learn the algorithms** (instruct methods): no wiki element named. Students learn the algorithms needed to solve the mathematical models.
+3. **Learn C from basics** (build coding skill): no wiki element named. The course builds in time to teach C programming from basics, requiring no prior C experience.
+4. **Implement on HPC** (apply by producing): [Application of Knowledge](../elements/application-of-knowledge.md). Students implement the algorithms in C in the Linux environment through real-world projects on the university's high-performance computing system.
+
 ## Related Designs
 - 
 

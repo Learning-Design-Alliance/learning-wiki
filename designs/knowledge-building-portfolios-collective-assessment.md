@@ -44,6 +44,14 @@ Knowledge-building portfolios are student-produced records in which learners sel
 - [Portfolio Scores Correlate Participation Understanding](../claims/portfolio-scores-correlate-participation-understanding.md) [+M]
 - [Portfolio Principles Higher Conceptual Understanding](../claims/portfolio-principles-higher-conceptual-understanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge Forum inquiry** (build knowledge): [Knowledge-Building](../elements/knowledge-building.md). Students create, hyperlink, reference, and cluster notes as they build knowledge together in a shared database.
+2. **Principled selection** (curate evidence): [Portfolio](../elements/portfolio.md). Learners select exemplary clusters of computer notes, using the knowledge-building principles as criteria.
+3. **Reflective explanation** (explain evidence): [Self-Assessment](../elements/self-assessment.md). Learners write reflections explaining how the selected notes evidence knowledge building.
+4. **Rise-above note** (assemble portfolio): [Portfolio](../elements/portfolio.md). Learners compose a rise-above note hyperlinked to the referenced notes.
+5. **Group portfolio assessment** (assess collectively): [Assessment](../elements/assessment.md). The portfolio stands as a group accomplishment that measures and fosters collective knowledge advances.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ Google Colab served as the cloud-based environment for real-time co-development 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Co-develop pipelines** (co-create): [Collaboration](../elements/collaboration.md). Co-develop registration pipelines together in real time in the shared cloud environment.
+2. **Log and track experiments** (record): [Experimentation](../elements/experimentation.md). Run experiments while W&B logs each run and tracks metrics per user.
+3. **Compare and co-author** (compare): [Shared Documents](../elements/shared-documents.md). Compare results across teams and jointly author reports in the shared workspace.
+4. **Reflect on outcomes** (reflect): [Review](../elements/review.md). Reflect in a structured way on the outcomes of the experiments.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,15 @@ The dissertation proposes AI-Guided Learning, an integrated approach in which de
 - [Fastperson Halves Viewing Time No Quiz Loss](../claims/fastperson-halves-viewing-time-no-quiz-loss.md) [+M]
 - [Profy Intelligibility Gain Over Elicited Imitation](../claims/profy-intelligibility-gain-over-elicited-imitation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consume** (Efficient consumption): [Adaptive Learning](../elements/adaptive-learning.md). AIxSpeed adaptively adjusts playback so learners consume long-form audio and video efficiently.
+2. **Understand** (Deep comprehension): no wiki element named. FastPerson supports deep comprehension of lecture content while cutting viewing time.
+3. **Imitate** (Skill acquisition): [Expert Modeling](../elements/expert-modeling.md). Profy has second-language learners practice pronunciation by imitating expert models.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+
 ## Related Designs
 - 
 

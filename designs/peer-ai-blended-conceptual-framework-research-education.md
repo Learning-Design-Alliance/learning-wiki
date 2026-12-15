@@ -45,6 +45,16 @@ The study is guided by a framework grounded in adult learning theory and constru
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): delivering the course as self-paced online videos paired with in-class tasks, so in-person time carries the interactive practice and peer critique while online delivery supports flexibility and autonomy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced video study** (build foundations): no wiki element named. Works through the course content as self-paced online videos before class.
+2. **In-class tasks** (practice): no wiki element named. Carries out interactive practice tasks during in-person sessions.
+3. **Peer critique** (construct knowledge): [Peer Review](../elements/peer-review.md). Examines and critiques peers' work to promote active knowledge construction.
+4. **AI-assisted feedback** (refine): [Provide Feedback](../elements/provide-feedback.md). Receives individualized AI feedback and iteratively refines their work.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

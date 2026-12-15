@@ -46,6 +46,16 @@ A program of three psychiatric emergency scenarios — olanzapine post-injection
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures each 2-hour psychiatric emergency scenario as a psychological-safety prebrief, immersive enactment with props and actors in small groups, and a PEARLS debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). House officers read pre-session material before the 2-hour simulation session.
+2. **Safety prebrief** (brief): no wiki element named. The small group is briefed on psychological safety before the scenario begins.
+3. **Immersive enactment** (practice): [Simulation](../elements/simulation.md). Three to six house officers manage the psychiatric emergency scenario with props and actors.
+4. **PEARLS debrief** (reflect): [Debrief](../elements/debrief.md). The group debriefs the enacted scenario using PEARLS.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Clinical Scenario Simulation Course (CSSC): a standardized Briefing–Facilitation–Debriefing simulation program for ANE management](cssc-briefing-facilitation-debriefing-model.md)

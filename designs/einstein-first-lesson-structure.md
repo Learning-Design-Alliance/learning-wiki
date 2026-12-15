@@ -41,6 +41,13 @@ The Einstein-First programs used a repeating 45-minute lesson structure divided 
 ### Claims
 - [Year9 Einsteinian Program Conceptual Gains](../claims/year9-einsteinian-program-conceptual-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Visual presentation** (explain): [Direct instruction](../elements/direct-instruction.md). Watch a PowerPoint explaining Einsteinian physics concepts with pictures, video clips, animations and key words.
+2. **Hands-on model activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Carry out hands-on activities based on the models and analogies from Parts 1 and 2.
+3. **Worksheet work time** (practice): no wiki element named. Complete worksheets during the last 15 minutes of the lesson.
+4. **Class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Take part in class discussion of the lesson.
+
 ## Related Designs
 - 
 

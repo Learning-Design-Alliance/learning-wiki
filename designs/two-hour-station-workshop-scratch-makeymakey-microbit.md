@@ -42,6 +42,14 @@ A two-hour face-to-face workshop in the ICT course of the Bachelor's Degree in P
 - [Microintervention Posttest Differences Three Dimensions](../claims/microintervention-posttest-differences-three-dimensions.md) [+M]
 - [Item Level Familiarity Gaps Ml Blocks Game Engines](../claims/item-level-familiarity-gaps-ml-blocks-game-engines.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher introduction** (orients): [Provide guidance](../elements/provide-guidance.md). Teachers introduce the tools and the logic underlying each challenge before hands-on work.
+2. **Scratch station** (guided practice): [Guided Practice](../elements/guided-practice.md). Students program with Scratch, working through sequences, loops, conditionals, and debugging at a station with specific objectives.
+3. **Makey Makey station** (guided practice): [Guided Practice](../elements/guided-practice.md). Students explore conductivity and physical-digital interaction with Makey Makey boards.
+4. **Maqueen robot station** (guided practice): [Guided Practice](../elements/guided-practice.md). Students control Maqueen robots with micro:bit, taking on a sensor-based line-following challenge.
+5. **Machine-learning introduction** (conceptual overview): [Conceptual Overviews](../elements/conceptual-overviews.md). Students receive an initial conceptual approximation to machine learning, explaining how data classify patterns and how models are trained from examples.
+
 ## Related Designs
 
 - [Two-week Scratch-based computational thinking module with water filter simulation tasks](scratch-water-filter-ct-module.md)

@@ -39,6 +39,17 @@ The K-N-W-S strategy is a mathematics graphic organizer comprised of four steps:
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Know (K)** (identify givens): [Graphic Organizers](../elements/graphic-organizers.md). Students identify what they KNOW from the information stated in the problem.
+2. **Not needed (N)** (filter): [Graphic Organizers](../elements/graphic-organizers.md). Students identify what information is NOT needed.
+3. **What (W)** (clarify goal): [Graphic Organizers](../elements/graphic-organizers.md). Students identify WHAT exactly the problem asks them to find.
+4. **Strategy (S)** (select strategy): [Graphic Organizers](../elements/graphic-organizers.md). Students decide what STRATEGY or operation they will use to solve the problem.
+
+## Principles Applied
+- [Graphic Organizers](../principles/graphic-organizers.md)
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ This is the upper-division lab-based electronics course being transformed, whose
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Twice-weekly lectures** (instruct): [Lectures](../elements/lectures.md). Attend hour-long lectures on electronics twice per week alongside lab work.
+2. **Weekly lab experiments** (practice): [Experimentation](../elements/experimentation.md). Progress through a series of lab experiments on analog and digital circuits in small groups, guided by written lab guides and the instructor.
+3. **Self-selected project** (synthesize): no wiki element named. Carry out a self-selected project spanning the final four weeks of the course.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,16 @@ Each PaRK module is presented in a conversational tone and designed to be engagi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly module release** (pacing): no wiki element named. Moves through PaRK modules that are released one per week regardless of completion of preceding modules.
+2. **Illustrations** (present content): [Visual Imagery](../elements/visual-imagery.md). Views the illustrations included in each module.
+3. **Troubleshooting tasks** (problem-solving): no wiki element named. Works through tasks designed to help parents troubleshoot parenting challenges.
+4. **Vignettes** (exemplify): [Case Study](../elements/case-study.md). Reads the vignettes included in each module.
+5. **Interactive practice** (practice): [Practice](../elements/practice.md). Completes interactive tasks that provide further practice for skills learnt in the modules.
+6. **Goal-setting** (plan): no wiki element named. Undertakes goal-setting tasks.
+7. **End-of-module quiz** (consolidate): [Quizzes](../elements/quizzes.md). Takes an end-of-module quiz with immediate feedback meant to consolidate learning.
+
 ## Related Designs
 - 
 

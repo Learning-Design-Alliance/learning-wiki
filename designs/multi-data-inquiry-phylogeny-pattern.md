@@ -45,6 +45,14 @@ A laboratory/discussion pattern in which students work through three stand-alone
 ### Claims
 - [Phylogeny Activity Success Rates](../claims/phylogeny-activity-success-rates.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Systematics primer** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Hear a lecture on systematics (or a short primer) before beginning the activities.
+2. **Pseudogene analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Work through DNA pseudogene sequences in groups to propose a hypothetical phylogram for the same set of species.
+3. **Protein sequence analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Work through amino acid sequences of a functional protein to propose a phylogram for the same species.
+4. **Chromosome map analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Work through chromosomal maps to propose a phylogram for the same species.
+5. **Postactivity discussion** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Draw connections across the three parts as multiple lines of evidence bearing on one question.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,17 @@ The article proposes a TC course that rebuilds theoretical-physics teaching cont
 - [Tc Course 36 Students Significant Improvement](../claims/tc-course-36-students-significant-improvement.md) [+M]
 - [Boa Module Poorest Photochemistry Overlap Pattern](../claims/boa-module-poorest-photochemistry-overlap-pattern.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic dynamics theory** (establish foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Gives the basic theory of dynamics, classical and non-relativistic quantum, before advanced material.
+2. **Statistical mechanics bridge** (connect scales): no wiki element named. Uses statistical mechanics as a bridge between macroscopic and microscopic systems.
+3. **Electronic structure and Hamiltonians** (construct models): no wiki element named. Treats electronic structure and Hamiltonian construction.
+4. **Molecular dynamics and kinetics** (apply dynamics): no wiki element named. Covers classical and quantum molecular dynamics with kinetics.
+5. **Experiences and examination** (assess learning): [Summative Assessment](../elements/summative-assessment.md). Reserves about 8 academic hours for experiences and examination.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

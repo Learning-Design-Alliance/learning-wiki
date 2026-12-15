@@ -42,6 +42,17 @@ A set of nine weekly supplemental assignments developed for a first-semester gra
 ### Claims
 - Deliberate Practice Supplement No Significant Qm Decision Gain [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opt in** (enroll): no wiki element named. Take up the optional weekly supplement for up to a 5% course-grade bonus.
+2. **Orient to the task** (frame): [Provide guidance](../elements/provide-guidance.md). Read the assignment's listed SLOs and example decisions in its TILT-ed format.
+3. **Make decisions** (practice): [Decision-Making](../elements/decision-making.md). Work few- or no-calculation problems targeting specific decisions from the 29-decision framework.
+4. **Receive feedback** (assess): [Provide Feedback](../elements/provide-feedback.md). Have the weekly assignment graded with a coarse rubric and returned with detailed feedback.
+5. **Incorporate feedback** (refine): no wiki element named. Carry the detailed feedback into later weekly assignments, as the deliberate-practice framework requires.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

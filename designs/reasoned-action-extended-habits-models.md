@@ -47,6 +47,13 @@ The program operationalizes Fishbein and Ajzen's theory of reasoned action — b
 ## Patterns Used
 - [Social Emotional Learning](../patterns/social-emotional-learning.md): delivering responsibility education as a sustained school program that explicitly teaches responsibility through story-based units, has students rehearse it as mediator-instructors, and trains tutors and parents to model and cue it in daily routines
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Beliefs via story units** (teach): no wiki element named. Builds beliefs about personal and social responsibility through story-based teaching units.
+2. **Standards tutoring** (guide): [Provide guidance](../elements/provide-guidance.md). Works on social standards with each student through individualized tutoring.
+3. **Mediator-instructor rehearsal** (rehearse): no wiki element named. Has students act as mediator-instructors so they rehearse responsibility attitudes and intentions.
+4. **Models and habits** (model): [Modeling](../elements/modeling.md). Shapes models and habits by training tutors and parents to model and cue responsibility in daily routines.
+
 ## Related Designs
 
 - [Personal and social responsibility program: story-based teaching units, student mediation, teacher and family training](personal-social-responsibility-program-element.md)

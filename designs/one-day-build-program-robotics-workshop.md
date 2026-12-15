@@ -43,6 +43,12 @@ A workshop format in which student teams construct and program a robot within a 
 - [Roboblimp Workshop Significant Learning Gains](../claims/roboblimp-workshop-significant-learning-gains.md) [+M]
 - [Roboblimp Qualitative Engagement Teamwork](../claims/roboblimp-qualitative-engagement-teamwork.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided build** (guide): [Provide guidance](../elements/provide-guidance.md). Student teams construct and program a robot while a custom visual curriculum guides each step and explains concepts.
+2. **Hands-on activities** (apply): [In-Class Activities](../elements/in-class-activities.md). Learners integrate learning objectives with engagement by assembling the blimp, investigating physics topics, working with electronic components, practicing wiring, and programming via Arduino IDE.
+3. **Pre/post assessment** (assess): [Assess performance](../elements/assess-performance.md). Assessments aligned with the workshop curriculum measure learning.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The eight games are organized into four modules of two games each, with a Beginn
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Beginner game** (build foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Completes a module's required Beginner game before its harder counterpart.
+2. **Answer and task** (assess performance): [Assess performance](../elements/assess-performance.md). Answers multiple choice questions and performs tasks posed by the reward system.
+3. **Earn stars** (reward): no wiki element named. Collects stars awarded for correct answers and successful task completion.
+4. **Advanced game** (extend): no wiki element named. Plays the module's optional Advanced counterpart once the Beginner game is complete.
+5. **Next module** (progress): no wiki element named. Moves along the variable path through the four modules toward the imaging process.
+
 ## Related Designs
 - 
 

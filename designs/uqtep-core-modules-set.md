@@ -41,6 +41,13 @@ The curriculum defines compulsory subjects binding together the hardware and sof
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantum Algorithms** (theoretical grounding): no wiki element named. Covers quantum gates, qubits (quantum bits), and quantum circuits including Shor's and Grover's algorithms.
+2. **Semiconductor Devices** (hardware foundations): no wiki element named. Covers diodes, BJTs, MOSFETs and IC fabrication.
+3. **Laboratory and Research Skills** (hands-on practice): [Practice](../elements/practice.md). Offers practical lab instruction operating quantum systems.
+4. **Quantum Photonics** (specialized content): no wiki element named. Covers photon generation, control and measurement.
+
 ## Related Designs
 - 
 

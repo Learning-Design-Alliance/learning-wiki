@@ -41,6 +41,12 @@ The article implements PI as a three-part lesson sequence: a lecture on the targ
 - Pi Outperforms Ti Present Perfect Filipino College [+M]
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](../claims/ei-mediates-pi-advantage-interpretation.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit information** (explain): [Direct instruction](../elements/direct-instruction.md). Lectures on the target structure, the present perfect, and its meaning before any activity.
+2. **Processing-strategy warning** (alert): [Attention](../elements/attention.md). Raises awareness of counterproductive processing strategies so learners attend to the targeted form rather than lexical cues.
+3. **Structured input activities** (practice): [Practice](../elements/practice.md). Learners work through referentially and affectively oriented structured input activities that progress from sentence level to discourse.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,19 @@ Each main course topic after the background module received 2-2.5 weeks with 4-5
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prep reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Learners read the assigned chapter/sections from the text before the topic's lectures and labs.
+2. **Motivational example lecture** (motivate): [Lectures](../elements/lectures.md). The instructor opens the topic with a lecture built around a motivational example.
+3. **Exploratory labs** (explore): [Data Analysis](../elements/data-analysis.md). Labs begin with data visualization and exploratory analysis of the data before the new technique is introduced.
+4. **Application labs** (apply): [Guided Practice](../elements/guided-practice.md). Learners work through application labs using guiding questions and step-by-step R/Rcmdr instructions with flexibility in options.
+5. **Tuning-parameters lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). A lecture explicitly presents how to tune the technique's parameters.
+6. **Application Day** (apply): [Application](../elements/application.md). The topic culminates in a final Application Day where learners apply the technique themselves.
+7. **Homework assignment** (practice): [Practice](../elements/practice.md). After the lab days learners complete a homework assignment on the topic.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 - 
 

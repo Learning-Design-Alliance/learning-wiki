@@ -42,6 +42,14 @@ The Konkoly Observatory demonstrator program, launched in 2017, recruits univers
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Apply to the program** (enroll): no wiki element named. Answers calls synchronized to the academic year for a paid, supervised 5- or 11-month demonstrator post.
+2. **Join a track** (specialize): no wiki element named. Enters one of three tracks: observational astronomy, numerical astrophysics, or engineering and instrument development.
+3. **Learn telescope operation** (train): [Practice](../elements/practice.md). Learns telescope operation as a compulsory element through regular trips to the Mátra mountains.
+4. **Conduct supervised research** (investigate): [Research](../elements/research.md). Participates in research work on topics proposed by Konkoly researchers under supervision by staff scientists.
+5. **Serve observing duties** (apply): [Application](../elements/application.md). Takes on service-astronomer and observing duties at the remote mountain station.
+
 ## Related Designs
 - 
 

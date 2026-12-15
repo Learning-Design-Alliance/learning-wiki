@@ -44,6 +44,12 @@ A mandatory communication training unit within a surgical skills lab for third-y
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the communication lab as a session arc where theoretical preparation orients students before they enact history-taking and informed-consent role-plays, closed by 360° feedback that consolidates the experience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical preparation** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Standardised theoretical parts orient students in history taking and informed consent before the role-plays.
+2. **Role-playing exercises** (enact): [Role-Playing](../elements/role-playing.md). Students enact history-taking and informed-consent role-plays in a hospital setting.
+3. **360° feedback** (consolidate): [Provide Feedback](../elements/provide-feedback.md). The session closes with 360° feedback on the role-plays to consolidate the experience.
+
 ## Related Designs
 - 
 

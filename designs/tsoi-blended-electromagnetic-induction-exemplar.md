@@ -39,6 +39,13 @@ A lesson-level pattern in which each TSOI phase is realized by a different modal
 ### Claims
 - Ejs Open Source Ac Generator Java Applet [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept exposure** (expose): [Demonstration](../elements/demonstration.md). Exposes learners to electromagnetic induction through a face-to-face demonstration of a hand-held AC generator.
+2. **Concept construction** (construct): [Experimentation](../elements/experimentation.md). Has learners carry out a face-to-face data-logger investigation to build the concept.
+3. **Concept internalization** (internalize): [Simulation](../elements/simulation.md). Has learners consolidate the concept through online simulation learning.
+4. **Transfer project** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Has learners use a data-logger project to deduce free fall acceleration from a falling-magnet induction graph.
+
 ## Related Designs
 - 
 

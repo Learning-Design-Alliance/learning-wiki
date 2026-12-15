@@ -39,6 +39,13 @@ The concept converts overarching learning goals — defined via the NKLZ and cli
 ### Claims
 - [Vp Elearning Users Perceived Competence Improved](../claims/vp-elearning-users-perceived-competence-improved.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case information** (presents case): [Case-Based Learning](../elements/case-based-learning.md). Works through the current section of the virtual-patient case narrative.
+2. **Additional information** (supplements): no wiki element named. Consults the supporting information supplied with the module alongside the case section.
+3. **Learning task** (applies): no wiki element named. Answers the block's learning task matched to the chosen learning goals.
+4. **Task gate** (gates progress): no wiki element named. Passing the task unlocks the next block, advancing the case section by section.
+
 ## Related Designs
 - [4Cid Four Component Instructional Design](../patterns/4cid-four-component-instructional-design.md)
 

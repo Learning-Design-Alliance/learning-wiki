@@ -41,6 +41,21 @@ The neurosurgery course in this study was delivered to both groups using a combi
 ### Claims
 - [F2F Higher Clinical Practice Neurosurgery](../claims/f2f-higher-clinical-practice-neurosurgery.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): students first work through teacher-compiled questions on key concepts via guided self-study before class, with instruction following in the teacher's content introduction and discussion
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class setup** (prepare): no wiki element named. Before class the teacher selects a representative case, compiles questions on key concepts, and uploads a PPT for the groups.
+2. **Group pre-class inquiry** (investigate): [Problem-Based Learning](../elements/problem-based-learning.md). Students in five groups consult textbooks, websites, and literature to answer the compiled questions.
+3. **Content introduction** (instruct): [Direct instruction](../elements/direct-instruction.md). During class the teacher introduces the content.
+4. **Case presentation and discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). The teacher presents the case and guides group discussions analyzing it.
+5. **Summarize and expand** (consolidate): [Direct instruction](../elements/direct-instruction.md). The teacher summarizes the group results and expands on the knowledge.
+6. **Critical thinking questions** (extend): [Application of Knowledge](../elements/application-of-knowledge.md). The teacher assigns critical thinking questions, with answers and explanations posted online after class.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

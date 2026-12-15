@@ -53,6 +53,13 @@ In this design pattern, students are assigned to dyads to work on simulation-bas
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each simulation task as a joint cycle in which the dyad commits to a prediction, runs the program to observe the outcome, and reconciles any prediction–observation discrepancy on worksheets
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mixed-score dyad pairing** (pairing): [Peer Collaboration](../elements/peer-collaboration.md). Learners are assigned to mixed-achievement dyads, with friendship considered so partners can work together for a prolonged period on the simulation tasks.
+2. **Joint prediction and explanation** (predict): [Prediction](../elements/prediction.md). The dyad jointly makes a prediction and explains it, recording responses in worksheets.
+3. **Run the simulation to observe** (observe): [Simulation](../elements/simulation.md). The dyad runs the program to test its prediction and observe the outcome in the microworld.
+4. **Reconcile prediction and observation** (reconcile): no wiki element named. The dyad reconciles any discrepancy between its prediction and the observed outcome, recording responses on worksheets.
+
 ## Examples
 -
 

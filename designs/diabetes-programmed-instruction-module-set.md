@@ -41,6 +41,15 @@ Before the intervention, "12 diabetes-specific learning modules aligned with Ski
 ### Claims
 - Skinners Programmed Instruction Five Principles [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter sequenced sub-modules** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Progress through three to five sub-modules per unit ordered from recall to application.
+2. **Watch micro-video** (instruct): [Direct instruction](../elements/direct-instruction.md). Scan a QR code to watch a short diabetes content video.
+3. **Pause and respond** (prompt): [Structured Questioning](../elements/structured-questioning.md). Answer embedded prompts at video checkpoints before continuing.
+4. **Take quiz** (assess): [Quizzes](../elements/quizzes.md). Answer multiple-choice questions from the interactive quiz bank.
+5. **Receive feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Get instant vibration feedback on quiz responses via Bluetooth.
+6. **Check progress heatmap** (monitor): no wiki element named. View the electronic dashboard to see which content is mastered or needs practice.
+
 ## Related Designs
 - 
 

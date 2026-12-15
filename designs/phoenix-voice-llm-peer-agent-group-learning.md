@@ -45,6 +45,16 @@ Phoenix is a "voice-based, non-embodied conversational agent that joins real-tim
 - [British Accent Agent Framed As Technological Helper](../claims/british-accent-agent-framed-as-technological-helper.md) [+M]
 - [Indian Accent Agent Integrated As Trusted Peer](../claims/indian-accent-agent-integrated-as-trusted-peer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group task** (Sets up): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). K-12 teachers work together at a table on a small-group problem-solving task.
+2. **Live group dialogue** (Discusses): [Peer Interaction](../elements/peer-interaction.md). Participants hold a real-time spoken discussion that Phoenix joins as a participant.
+3. **Turn gating** (Decides when to speak): no wiki element named. A classifier reviews the last eight dialogue turns to determine whether the agent should respond.
+4. **Peer contribution** (Co-constructs): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Phoenix speaks as an equal peer to support the group's knowledge co-construction rather than acting as a tutor.
+
+## Principles Applied
+- [Peer Discussion](../principles/peer-discussion.md)
+
 ## Related Designs
 
 - [Conversational pedagogical agent with AI-driven dialogue, lip-synchronised audio and conversation memory](ai-conversational-pedagogical-agent-system.md)

@@ -40,6 +40,15 @@ The article recommends curricular timing: "los temas de cinemática y dinámica 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consolidate the derivative** (Foundationalize): no wiki element named. Studies differential calculus first so the derivative concept is consolidated before physics applications.
+2. **Meet curvilinear kinematics and dynamics** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Encounters curvilinear kinematics and dynamics in the second half of the course, where curvature-based uses of the derivative arise.
+3. **Reach higher-order learning** (Transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Transfers the derivative concept to applied physics and operates at higher Bloom levels.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 
 - [Transversal curvature-centered didactic proposal linking differential calculus with Newtonian mechanics](curvature-transversal-didactic-proposal.md)

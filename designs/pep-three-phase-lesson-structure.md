@@ -39,6 +39,12 @@ The article's physical education program organizes each roughly 60-minute lesson
 ### Claims
 - [Pep Raises Qgmd Preschoolers](../claims/pep-raises-qgmd-preschoolers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up and social interaction** (Energize): no wiki element named. Opens the lesson with a short warm-up and social interaction that enhances fitness and motivation.
+2. **Central activity phase** (Practice): [Physical Education](../elements/physical-education.md). Carries out the scheduled play activities, with sets, repetitions and complexity increased as children master them.
+3. **Cool-down and feedback** (Reflect): [Provide Feedback](../elements/provide-feedback.md). Closes the lesson by relaxing the children and exploring their satisfaction with it.
+
 ## Related Designs
 - 
 

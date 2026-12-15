@@ -41,6 +41,12 @@ The article organises participants' optimisation suggestions into three themes r
 ### Claims
 - [Ltt Optimisation Three Themes](../claims/ltt-optimisation-three-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (prepare): no wiki element named. Decide what live tissue training should be used to learn and for whom.
+2. **Delivering** (deliver): no wiki element named. Organise the event's logistics, pedagogic methods, and framing of the animal.
+3. **Experiencing** (simulate): [Simulation](../elements/simulation.md). Take part in the live tissue event marked by clinical realism, contextual realism, and real-life survival.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ A nine-hour curricular internship at the SimTO centre combining pre-class instru
 ### Claims
 - [Fc Simulation Internship Improved Self Perceived Clinical Skills](../claims/fc-simulation-internship-improved-self-perceived-clinical-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video viewing** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Watch instructional videos on the university e-learning platform before the in-person session.
+2. **Morning skill stations** (practice): [Guided Practice](../elements/guided-practice.md). Rotate in small groups of four through three 75-minute skill stations led by trained medical tutors.
+3. **Afternoon simulation scenarios** (apply): [Simulation](../elements/simulation.md). Work through high-fidelity scenarios replicating conditions such as myocardial infarction, respiratory distress, and abdominal pain.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [Combined flipped classroom + PBL session pattern: pre-class videos and materials, pre-quiz, case-based small-group discussion, group presentations, and instructor summary](flipped-pbl-session-pattern-hyperthyroidism.md)

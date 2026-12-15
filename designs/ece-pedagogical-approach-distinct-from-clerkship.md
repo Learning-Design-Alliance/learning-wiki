@@ -40,6 +40,13 @@ ECE is "an approach that integrates clinical experiences into the early years of
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-clinical theoretical study** (grounding): no wiki element named. Studies theoretical information during the early years of medical training, before any organized clerkship.
+2. **Supervised early exposure** (expose): [Observation Shadowing](../elements/observation-shadowing.md). Undertakes early, often observational clinical experiences — real patient contact, case-based learning, shadowing, community placements, or skills workshops — under supervision by clinicians, faculty, or residents.
+3. **Contextualizing theory** (connect): [Integration](../elements/integration.md). Connects the actual clinical experiences back to the theoretical knowledge being learned.
+4. **Preparation for practice** (prepare): no wiki element named. Builds readiness for real-world clinical practice ahead of the organized clerkships of subsequent years.
+
 ## Related Designs
 - 
 

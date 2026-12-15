@@ -41,6 +41,12 @@ The study argues that "oral and visual narratives can become tools for high scho
 - [Mengdi Narrative Ideas Increased Across Sections](../claims/mengdi-narrative-ideas-increased-across-sections.md) [+W]
 - [No Electricity Ideas In First Narrative](../claims/no-electricity-ideas-in-first-narrative.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Visual narrative** (externalize): [Creating Visual Representations](../elements/creating-visual-representations.md). Before formal instruction, draw electric charges as characters and electric interactions as events.
+2. **Oral narrative** (verbalize): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Tell the charge-and-interaction story aloud so electrostatic ideas are expressed in speech.
+3. **Narrative reading** (interpret): no wiki element named. The author reads the narratives to access the electrostatic ideas students express.
+
 ## Related Designs
 - 
 

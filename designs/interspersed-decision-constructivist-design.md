@@ -41,6 +41,17 @@ The article's pedagogical framework organizes the experiment as inquiry-based le
 - [Lab Report Decision Hierarchy Critical Thinking](../claims/lab-report-decision-hierarchy-critical-thinking.md) [+M]
 - [Focus Groups Decision Making Integral](../claims/focus-groups-decision-making-integral.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Measurement** (measure): no wiki element named. Carry out the experiment's measurement portion, which time and safety constraints keep primarily expository.
+2. **Interspersed decision points** (decide): [Decision-Making](../elements/decision-making.md). Make genuine judgments at decision points spread across measurement and analysis, some without uniquely correct answers.
+3. **Analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Analyze how their decisions shaped the results and judge the quality of their measurements.
+4. **Bias identification** (reflect): no wiki element named. Identify bias arising from their own judgments.
+5. **Conceptual conflict** (confront beliefs): [Cognitive Conflict](../elements/cognitive-conflict.md). Experience conflict between positivist beliefs and constructivist experience that can change their views of scientific reasoning.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

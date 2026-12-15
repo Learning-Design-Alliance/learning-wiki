@@ -44,6 +44,12 @@ The study is underpinned by the theory of constructive alignment coined by Biggs
 ## Patterns Used
 - [Constructive Alignment](../patterns/constructive-alignment.md): the design's module sequence runs the alignment pattern's core move—establishing learning outcomes, designing teaching-and-learning activities, and setting assessment tasks that mirror those outcomes at the same level—for mathematics pre-service teacher education
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Establish outcomes** (Set targets): [Learning Goals](../elements/learning-goals.md). Establish the outcomes the module is to achieve as the reference for activities and tasks.
+2. **Learning activities** (Construct knowledge): [In-Class Activities](../elements/in-class-activities.md). Engage in classroom activities, constructing knowledge while teacher educators facilitate.
+3. **Assessment tasks** (Measure achievement): no wiki element named. Complete tasks that measure achievement and mirror the learning outcomes.
+
 ## Related Designs
 
 - [Extension of Biggs' constructive alignment for embedding GenAI in existing curricula](constructive-alignment-genai-embedding-extension.md)

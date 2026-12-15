@@ -38,6 +38,14 @@ The WashU NRT replaced a standalone course with "low-disruption week-long bootca
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form cross-disciplinary teams** (team formation): no wiki element named. The week-long bootcamp forms teams that mix earth sciences, chemistry, and biology students with physicists and engineers.
+2. **Hands-on NV microscope labs** (exploration): [Experimentation](../elements/experimentation.md). Multi-disciplinary teams conduct multiple hands-on labs on the nitrogen-vacancy diamond microscope as the common object of study.
+3. **Lunch-hour lectures** (instruction): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners attend lunch-hour lectures coupled with the labs.
+4. **Quantum keyword discussions** (framing): no wiki element named. The group discusses specific quantum keywords as a framing device toward a common quantum vocabulary.
+5. **Field use-case brainstorm** (application): no wiki element named. The full group brainstorms use cases for the quantum diamond microscope in their own fields.
+
 ## Related Designs
 - Two Phase Catch Up Common Core
 

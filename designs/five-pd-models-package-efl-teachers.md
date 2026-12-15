@@ -37,6 +37,14 @@ The treatment combined five of the seven PD models identified in prior reviews: 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-service training** (instruct): [In-Class Activities](../elements/in-class-activities.md). Work through group-based activities in 90-minute sessions of the course.
+2. **Teaching demonstrations** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate teaching that is then critiqued.
+3. **Program review** (analyze): no wiki element named. Review organizational programs as part of the development/improvement process.
+4. **Observing successful teachers** (model): [Modeling](../elements/modeling.md). Observe successful teachers to see expert teaching in action.
+5. **Study groups** (discuss): no wiki element named. Meet in small four-to-six-member study groups to work through ideas together.
+
 ## Related Designs
 - 
 

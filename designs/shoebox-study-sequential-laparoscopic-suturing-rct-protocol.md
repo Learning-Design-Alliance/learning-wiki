@@ -39,6 +39,11 @@ A registered monocentric, two-arm randomized controlled trial protocol in which 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shoebox C-loop practice** (automate): [Part-task practice](../elements/part-task-practice.md). Learn the C-loop in a transparent shoebox, isolating only the psychomotor skills.
+2. **Box trainer transfer** (transfer): [Practice](../elements/practice.md). Transfer to a box trainer with standard laparoscopic view to train on the full suturing task.
+
 ## Related Designs
 - 
 

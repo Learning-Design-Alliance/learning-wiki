@@ -39,6 +39,15 @@ The article situates TTPS within Schroeder and Lester's three approaches: teachi
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem launch** (presents problem): [Problem Scenario](../elements/problem-scenario.md). Begin lessons with high-cognitive-demand word problems set in realistic, complex situations.
+2. **Sense-making** (builds understanding): [Problem Solving](../elements/problem-solving.md). Work through the problem to make sense of both the situation and the underlying mathematics.
+3. **Peer discourse** (negotiates meaning): no wiki element named. Discuss ideas with classmates within a supportive, inquiry-oriented learning environment.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

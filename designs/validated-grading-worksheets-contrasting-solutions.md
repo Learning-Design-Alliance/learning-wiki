@@ -48,6 +48,12 @@ A pair of research-validated grading worksheets and contrasting student solution
 - [In a quiz context, TAs graded a minimal-reasoning solution (SSE) significantly higher than a detailed-reasoning solution with canceling mistakes (SSD)](../claims/tas-quiz-grading-favors-minimal-reasoning-solution.md) [+W]
 - [TAs who judged the intro physics problems easy often inferred correct understanding in the brief intro solution even when the solution showed no evidence of it](../claims/tas-inferred-understanding-brief-intro-solution-without-evidence.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contrasting solutions** (present): [Comparing Cases](../elements/comparing-cases.md). Sets an elaborated and a brief student solution of the same problem side by side for the TA to inspect before grading.
+2. **Grade the solutions** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). TAs use the grading worksheet to score each solution out of 10 points as they would a quiz.
+3. **Features and weights** (construct): [Criteria Development](../elements/criteria-development.md). The worksheet has TAs name the features of each solution and defend the weight they assigned to each one.
+
 ## Related Designs
 - 
 

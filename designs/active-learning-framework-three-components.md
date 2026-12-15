@@ -47,6 +47,15 @@ The Active Learning Framework (ALF) is the delivery pattern that operationalises
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning each weekly cycle part to a mode by what it does best: online pre-workshop videos and post-workshop consolidation replace the lecture, while in-person workshop time is spent on active case-based practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-workshop learning** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch short videos and complete case-based activities in place of the one-hour lecture.
+2. **Active workshop learning** (practice): [Case-Based Learning](../elements/case-based-learning.md). Take part in varied case-based activities during the workshop.
+3. **Post-workshop consolidation** (consolidate): [Practice Testing](../elements/practice-testing.md). Test the week's objectives or apply the knowledge to close the weekly iterative cycle.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+
 ## Related Designs
 
 - [Blended flipped-classroom course structure: pre-class podcasts, mandatory consolidative tutorials, then hands-on practicals](blended-fc-podcast-tutorial-practical-sequence.md)

@@ -39,6 +39,13 @@ Pit-crew resuscitation is a team-organisation concept for cardiac arrest care in
 ### Claims
 - [Pit Crew Not Superior Flow Fraction Predevice](../claims/pit-crew-not-superior-flow-fraction-predevice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adopt roles** (assign): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Team members take on nominated roles tied to specific resuscitation tasks.
+2. **Coordinated training** (train): [Practice](../elements/practice.md). Members are trained to perform the set tasks in a coordinated manner.
+3. **Feedback in scenarios** (reinforce): [Provide Feedback](../elements/provide-feedback.md). Role and coordination concepts are reinforced through feedback during practice scenarios.
+4. **Post-training assessment** (measure): no wiki element named. Performance is measured immediately after training in a manikin simulation.
+
 ## Related Designs
 - 
 

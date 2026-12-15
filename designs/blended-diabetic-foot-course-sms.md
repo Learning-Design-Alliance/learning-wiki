@@ -42,6 +42,15 @@ A blended-learning training course promoted by the SMS Professional Development 
 ### Claims
 - [Under One Fifth Nurses Feel Trained Diabetic Foot](../claims/under-one-fifth-nurses-feel-trained-diabetic-foot.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enrolment** (enrol): no wiki element named. Enrol voluntarily via institutional e-mail and intranet.
+2. **Diagnostic questionnaire** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Complete a diagnostic questionnaire before the training phase begins.
+3. **Online component** (teach): no wiki element named. Study theoretical content, complete assessment activities, and play an interactive 'The Alphabet Game'–style game on the IDEA platform.
+4. **Hands-on clinical training** (practice): [Practice](../elements/practice.md). Train hands-on in vascular assessment, neurological assessment, visual foot inspection, and referral criteria.
+5. **Clinical case resolution** (apply): [Case-Based Learning](../elements/case-based-learning.md). Resolve clinical cases involving active ulcers.
+6. **Practical evaluation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate acquired competencies through practical evaluation.
+
 ## Related Designs
 - 
 

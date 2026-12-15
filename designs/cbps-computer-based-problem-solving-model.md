@@ -40,6 +40,16 @@ CBPS is defined in the article as "a combination of problem-based learning and c
 - [Cbps Significant Hots Gain Prospective Teachers](../claims/cbps-significant-hots-gain-prospective-teachers.md) [+M]
 - [Cbps Hots Aspect Normalized Gains](../claims/cbps-hots-aspect-normalized-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem trigger** (launch): [Problem-Based Learning](../elements/problem-based-learning.md). Start learning from a problem context that drives the activities, with GeoGebra as the cognitive tool.
+2. **Group work on staged questions** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in groups answering staged questions tied to the problem.
+3. **GeoGebra exploration** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Use GeoGebra to construct lines and observe how coordinates relate to line equations.
+4. **Formulate and communicate** (express): no wiki element named. Formulate function equations and communicate them.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

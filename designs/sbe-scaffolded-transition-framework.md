@@ -43,6 +43,16 @@ The article organizes its findings as a framework in which SBE scaffolds learnin
 - [Sbe Three Pathways Transition To Practice](../claims/sbe-three-pathways-transition-to-practice.md) [+M]
 - [Sbe Suited Prerequisite Clinical Skills](../claims/sbe-suited-prerequisite-clinical-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Priming for clinical environments** (Prepare): [Simulation](../elements/simulation.md). Uses simulation to build essential clinical skills before learners enter placement.
+2. **Enhancing feedback literacy** (Orient to feedback): no wiki element named. Develops learners' ability to seek, make sense of, and use feedback.
+3. **Tackling complexity of clinical practice** (Bridge to placement): [Simulation](../elements/simulation.md). Aligns simulated experiences with the escalating complexity students will meet on placement.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

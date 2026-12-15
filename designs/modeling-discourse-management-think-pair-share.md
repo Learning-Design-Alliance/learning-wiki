@@ -43,6 +43,13 @@ The article followed "a classroom model called Modeling Discourse Management (MD
 ## Patterns Used
 - [Think-Pair-Share](../patterns/think-pair-share.md): structuring the whole-class derivation of Stokes' Law so students first think individually, exchange reasoning in small groups with whiteboards, and share ideas with the class, with the teacher seeding missing ideas via simpler related questions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual think** (prepare): [Individual Response](../elements/individual-response.md). Thinks individually about the derivation of Stokes' Law before any group talk.
+2. **Small-group exchange** (exchange): [Peer Discussion](../elements/peer-discussion.md). Exchanges reasoning in a group of four, recording work on a small whiteboard.
+3. **Seeded discussion** (scaffold): [Structured Questioning](../elements/structured-questioning.md). Receives simpler, related questions from the teacher when the group misses a critical idea.
+4. **Whole-class share** (share): [Whole-Class Sharing](../elements/whole-class-sharing.md). Shares the group's ideas with the class to carry the whole-class derivation forward.
+
 ## Related Designs
 - 
 

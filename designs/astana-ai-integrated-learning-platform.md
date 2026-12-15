@@ -46,6 +46,15 @@ A digital learning platform developed for a university 3D modeling course, desig
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): grading practical assignments, where Gemini assesses only within the rubric's constrained role and instructors verify and approve the final grades
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dashboard check-in** (orients): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Logs into a personalized dashboard showing progress records and recommendations.
+2. **Self-paced course work** (presents content): no wiki element named. Works through the hosted digital course content for Blender competencies at their own pace.
+3. **Interactive assignments** (practices): [Formative Assessment](../elements/formative-assessment.md). Answers AI-generated randomized questions and receives formative feedback.
+4. **Practical assignments** (applies skills): [Performance-Based Assessment](../elements/performance-based-assessment.md). Produces Blender modeling work in practical assignments that demonstrate course competencies.
+5. **Human-gated grading** (assesses): [Assess performance](../elements/assess-performance.md). Has practical assignments assessed by Gemini within the rubric while instructors verify and approve final grades.
+6. **Adaptive next steps** (redirects): no wiki element named. Receives recommendations for adaptive courses based on their learner profile and assignment results.
+
 ## Related Designs
 - 
 

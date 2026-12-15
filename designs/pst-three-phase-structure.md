@@ -44,6 +44,12 @@ The article describes PST as the systematic learning and practice of psychologic
 ## Patterns Used
 - [Stress Inoculation Training](../patterns/stress-inoculation-training.md): structuring the PST program as a three-phase sequence — education on the rationale and importance of psychological skills, instructor-guided acquisition and rehearsal of the techniques, then athletes applying the skills on their own in real competition and practice — mirroring SIT's conceptualization, skill acquisition/rehearsal, and application/follow-through phases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Education** (orient): [Direct instruction](../elements/direct-instruction.md). Participants learn the importance of psychological skills before training them.
+2. **Acquisition** (guide): [Guided Practice](../elements/guided-practice.md). Athletes learn how to implement the methods with an instructor.
+3. **Practice** (apply): [Practice](../elements/practice.md). Athletes devote their own time and effort to using the skills in competition and practice.
+
 ## Related Designs
 - 
 

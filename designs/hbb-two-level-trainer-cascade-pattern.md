@@ -46,6 +46,15 @@ The article's training design pairs experienced central and country master train
 ## Patterns Used
 - [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): first training facility-level master trainers in a four-day hands-on course, who then deliver the same standardized three-day program to birth attendants across facilities, with roving monitors providing feedback to protect fidelity
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline check): [Assess performance](../elements/assess-performance.md). Formally tests each trainee's knowledge and skills before the course begins.
+2. **Master-trainer course** (train trainers): [Small-Group Instruction](../elements/small-group-instruction.md). Pairs experienced central and country master trainers to train facility-level master trainers in a four-day hands-on course.
+3. **Simulation practice** (hands-on practice): [Simulation](../elements/simulation.md). Gives trainees maximal opportunities to practice neonatal resuscitation on simulators in groups of six.
+4. **Post-test** (verify mastery): [Summative Assessment](../elements/summative-assessment.md). Formally re-tests knowledge and skills after the course ends.
+5. **Facility cascade** (scale out): [Small-Group Instruction](../elements/small-group-instruction.md). Has the new facility-level master trainers deliver the same standardized three-day program to birth attendants across facilities.
+6. **Monitored rollout** (protect fidelity): [Provide Feedback](../elements/provide-feedback.md). Sends roving monitors to observe facility courses and give trainers feedback.
+
 ## Related Designs
 - 
 

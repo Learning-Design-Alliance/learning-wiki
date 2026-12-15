@@ -39,6 +39,14 @@ This pattern describes the four-task structure used for each course module in th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case orientation** (orients): [Case Study](../elements/case-study.md). Orients students to the module's case study.
+2. **Relevant lecture** (instructs): [Lectures](../elements/lectures.md). Presents a lecture relevant to the case content.
+3. **Directed group questions** (investigates): [Team-Based Inquiry](../elements/team-based-inquiry.md). Has students answer directed questions in self-selected groups of five to seven.
+4. **Peer instruction** (explains): [Peer Instruction](../elements/peer-instruction.md). Has students work through the case questions with peers.
+5. **Case review** (consolidates): no wiki element named. Wraps up the case in a 45-minute instructor-facilitated session.
+
 ## Related Designs
 - 
 

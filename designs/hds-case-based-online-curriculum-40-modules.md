@@ -43,6 +43,12 @@ The intervention was an online continuing-education curriculum on herbs and othe
 - [Hds E Curriculum Sustained Knowledge Gains](../claims/hds-e-curriculum-sustained-knowledge-gains.md) [+M]
 - [Hds Delivery Strategy No Effect Long Term](../claims/hds-delivery-strategy-no-effect-long-term.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive module** (Deliver): no wiki element named. Receives the next self-instructional module pushed by email on a drip schedule over ten weeks.
+2. **Work the case** (Instruct): [Case-Based Learning](../elements/case-based-learning.md). Studies one of the case-based modules on herbs and other dietary supplements.
+3. **Explore linked resources** (Investigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Follows the module's links to evidence-based online HDS resources at their own pace.
+
 ## Related Designs
 - 
 

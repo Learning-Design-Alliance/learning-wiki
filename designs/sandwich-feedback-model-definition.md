@@ -44,6 +44,13 @@ The article describes sandwich feedback as "a sequence of positive-corrective-po
 - [Sandwich Feedback Higher Ppcsr Posttest](../claims/sandwich-feedback-higher-ppcsr-posttest.md) [+M]
 - [Sandwich Feedback Higher Dops Performance](../claims/sandwich-feedback-higher-dops-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **DOPS observation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). The student's perioperative performance is observed and scored on the DOPS checklist to anchor the feedback.
+2. **Sandwich feedback meeting** (feedback): [Provide Feedback](../elements/provide-feedback.md). The instructor gives a private five-to-ten-minute feedback meeting in a positive-corrective-positive sequence ending with an action plan.
+3. **Portfolio documentation** (document): no wiki element named. The feedback summary is documented in the student's portfolio.
+4. **Repeated evaluation** (reassess): [Assess performance](../elements/assess-performance.md). The DOPS evaluation is repeated one week later to compare the student's progress.
+
 ## Related Designs
 - 
 

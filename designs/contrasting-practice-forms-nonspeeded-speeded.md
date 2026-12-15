@@ -42,6 +42,16 @@ This design pattern holds the instructional core constant and varies only a shor
 - [Speeded Vs Nonspeeded Practice Outcome Dependent](../claims/speeded-vs-nonspeeded-practice-outcome-dependent.md) [+M]
 - [Speeded Practice More Opportunities To Respond](../claims/speeded-practice-more-opportunities-to-respond.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Number knowledge lesson** (learn content): no wiki element named. Covers the day's number knowledge content that both practice conditions must address.
+2. **Nonspeeded game practice** (contextualized review): [Practice](../elements/practice.md). In the nonspeeded condition, plays space-theme games while tutors encourage varied number-principle strategies.
+3. **Speeded flash-card practice** (build fluency): [Drill & Practice](../elements/drill-practice.md). In the speeded condition, answers a stack of flash cards within 90 s to generate many correct responses.
+4. **Corrective feedback** (give feedback): [Immediate Feedback](../elements/immediate-feedback.md). Tutors give immediate corrective feedback and encourage strategic behavior in both conditions.
+
+## Principles Applied
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

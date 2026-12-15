@@ -50,6 +50,13 @@ EPO uses a single physical apparatus for all participants while differentiating 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Shared set-up** (orient): no wiki element named. Works at the one experimental set-up given to every participant.
+2. **Starter tasks (S)** (familiarize): [Experimentation](../elements/experimentation.md). Gets to know the voltage source through the S-level tasks.
+3. **Intermediate tasks (M, L)** (investigate): [Experimentation](../elements/experimentation.md). Explores LED light diffraction and measures current-voltage characteristics in the M and L tasks.
+4. **Top-tier analysis (XL)** (analyze): [Data Analysis](../elements/data-analysis.md). Carries out the university-level error analysis of the XL tasks.
+
 ## Related Designs
 - 
 

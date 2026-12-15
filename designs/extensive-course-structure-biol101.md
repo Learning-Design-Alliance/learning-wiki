@@ -47,6 +47,17 @@ The Extensive course structure is a flipped large-enrollment nonmajors biology d
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running web-based pre-class work (online lectures, guides, discussion-board confusion reports, summaries) whose revealed difficulties shape just-in-time lectures and group worksheets, with students revising their summaries afterward to close the loop
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class content work** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Learn basic content before class through online lectures, reading and watching guides, discussion-board confusion reports, and content summaries.
+2. **Opening IF-AT quiz** (assess): [Practice Testing](../elements/practice-testing.md). Start class with individual and group quizzing using IF-AT scratch cards.
+3. **Just-in-time lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). Receive lectures shaped by the difficulties their pre-class work revealed.
+4. **Group worksheet activities** (apply): [Cooperative Learning](../elements/cooperative-learning.md). Complete worksheet activities of about 30 minutes each in permanent instructor-created groups of four to six students.
+5. **Summary revision** (reflect): [Model Revision](../elements/model-revision.md). Revise their content summaries to reflect on how their understanding changed.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

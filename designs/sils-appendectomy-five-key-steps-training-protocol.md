@@ -40,6 +40,13 @@ A training and evaluation protocol in which three PGY III residents, each previo
 - [Sils Appendectomy Learning Curve Pediatric Residents](../claims/sils-appendectomy-learning-curve-pediatric-residents.md) [+M]
 - [Sils Appendectomy Success And Conversion Rate](../claims/sils-appendectomy-success-and-conversion-rate.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trainer-box practice** (prepare): no wiki element named. Practice laparoscopic skills on a trainer box before learning SILS.
+2. **Supervised SILS cases** (practice): [Guided Practice](../elements/guided-practice.md). Perform SILS appendectomies under a single attending.
+3. **Critical-step evaluation** (assess): [Assess performance](../elements/assess-performance.md). Have execution evaluated on the five designated critical steps of the operation.
+4. **Progressive independence** (fade): [Fading](../elements/fading.md). Complete key steps without attending intervention as improvement progresses.
+
 ## Related Designs
 - 
 

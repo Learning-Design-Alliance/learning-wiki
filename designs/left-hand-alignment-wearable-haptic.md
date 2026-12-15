@@ -38,6 +38,13 @@ A lightweight narrow band (approximately 1.5 cm wide) worn around the lower fore
 ### Claims
 - [Blv Wrist Alignment Undetectable In Action](../claims/blv-wrist-alignment-undetectable-in-action.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline calibration** (Personalize): no wiki element named. The wearable learns the learner's own wrist–forearm alignment baseline instead of imposing a universal posture.
+2. **Haptic correction while playing** (Correct): [Immediate Feedback](../elements/immediate-feedback.md). The band buzzes briefly at the forearm when sustained deviation like wrist collapse or poor rotation is detected.
+3. **Warm-ups and drills** (Practice): [Drill & Practice](../elements/drill-practice.md). The learner wears the device selectively during warm-ups and technical drills.
+4. **Interpretation without the band** (Fade support): no wiki element named. The learner removes the wearable for musical interpretation so as not to depend on it.
+
 ## Related Designs
 
 - [Augmented bow track with graded friction feedback](augmented-bow-track-graded-friction.md)

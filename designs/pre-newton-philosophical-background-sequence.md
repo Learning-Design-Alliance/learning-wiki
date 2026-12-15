@@ -42,6 +42,13 @@ This lesson-sequence pattern devotes the first part of a historical science proj
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Historical mindset reconstruction** (reconstruct mindset): [Assigned Readings](../elements/assigned-readings.md). Devotes the first part of the project to eleven meetings tracing optics from Empedocles through Descartes, using original-text readings and simple observations.
+2. **Recapitulation** (consolidate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Pulls the historical thread together in a recapitulation meeting on modificationism.
+3. **Target scientist's work** (study): no wiki element named. Takes up the target scientist's own work once the seventeenth-century scholarly mindset has been acquired.
+4. **Experimental work** (experiment): [Experimentation](../elements/experimentation.md). Carries out the experimental work that the historical preparation precedes.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,16 @@ A customizable curriculum module for graduate environmental science courses buil
 - [Cl Post Test Reasoning Gains Dialogue Curriculum](../claims/cl-post-test-reasoning-gains-dialogue-curriculum.md) [+M]
 - [Cl Implementation Prepost Gains Seven Measures](../claims/cl-implementation-prepost-gains-seven-measures.md) [+M]
 
+## Patterns Used
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): Sequences the module so graduate students first build grounding through locally relevant case studies and readings, then engage in a facilitated, non-adversarial Toolbox-protocol group dialogue on the open-ended values-and-policy dimensions of environmental research, supporting perspective-taking and reflexivity about reasoning
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build background** (orient): [Assigned Readings](../elements/assigned-readings.md). Work through the customizable lecture presentation and supplied readings on values and policy in environmental research.
+2. **Case study** (ground): [Case Study](../elements/case-study.md). Analyze a locally relevant case study selected for the instructor's situation.
+3. **Prompt development** (generate): [Question Formulation](../elements/question-formulation.md). Develop their own discussion prompts to structure the upcoming group dialogue.
+4. **Facilitated dialogue** (dialogue): [Open-Ended Discussion](../elements/open-ended-discussion.md). Take part in a facilitated group discussion structured around the prompts they developed.
+
 ## Related Designs
 - 
 

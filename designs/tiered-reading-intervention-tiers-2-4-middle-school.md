@@ -39,6 +39,16 @@ The element is the multiyear, tiered reading intervention evaluated in the study
 ### Claims
 - [Response Tiered Reading Es 26 Vs Bau](../claims/response-tiered-reading-es-26-vs-bau.md) [+M]
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): structuring the reading intervention as escalating tiers — daily small classes of 10–12, then groups of five, then individualized programs for 2–3 — with students allocated between tiers by response-based decision rules
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Response-based tier allocation** (assess and place): no wiki element named. Allocates each struggling reader to an intervention tier based on their response to instruction rather than the intervention content itself.
+2. **Tier 2 daily intervention class** (deliver intensive instruction): [Small-Group Instruction](../elements/small-group-instruction.md). Provides daily 50-minute classes of 10–12 students across roughly 160 sessions per year through a three-phase protocol covering word study, fluency, vocabulary, and comprehension.
+3. **Tier 3 intensified small group** (increase intensity): [Small-Group Instruction](../elements/small-group-instruction.md). Moves students needing more support into groups of five with standardized or individualized treatment.
+4. **Tier 4 individualized program** (maximize individualization): [Small-Group Instruction](../elements/small-group-instruction.md). Reduces class size further to two or three students with individualized instructional programs.
+
 ## Related Designs
 - 
 

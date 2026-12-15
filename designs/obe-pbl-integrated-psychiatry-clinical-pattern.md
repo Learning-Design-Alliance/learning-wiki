@@ -46,6 +46,16 @@ A four-component teaching pattern combining OBE goal orientation with PBL small-
 - [Obe Pbl Practical Assessment Station Pattern](../claims/obe-pbl-practical-assessment-station-pattern.md) [+M]
 - [Obe Pbl Teaching Satisfaction Psychiatry](../claims/obe-pbl-teaching-satisfaction-psychiatry.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher–student training** (prepare): no wiki element named. Instructors and interns receive systematic training in the core connotations of OBE and PBL before implementation.
+2. **Learning-situation analysis** (customize): no wiki element named. Student career development plans are collected to set customized training objectives.
+3. **Group teaching with dynamic adjustment** (instruct): [Team-Based Inquiry](../elements/team-based-inquiry.md). Groups of 4–5 students with similar self-development plans work with a responsible teacher while teaching is optimized in real time from their feedback.
+4. **Three-dimensional evaluation** (assess): [Assess performance](../elements/assess-performance.md). Learning is judged through a process-formative-summative evaluation system.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

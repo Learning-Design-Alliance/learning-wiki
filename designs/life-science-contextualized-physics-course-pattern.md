@@ -50,6 +50,13 @@ A course-level design pattern in which lecture questions, homework, hands-on ses
 ## Patterns Used
 - [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): Rebuilding the whole course—lecture questions, homework, hands-on sessions, and free-response exams—around authentic life-science phenomena, selecting physics topics (thermodynamics, fluid dynamics) for their genuine use in life sciences and dropping others (kinematics, rotational motion) so students apply physics within the partner discipline's real problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Life-science lecture questions** (contextualized questioning): [Conceptual Questioning](../elements/conceptual-questioning.md). Answer lecture questions rebuilt around life science contexts to apply physical intuition to life-science-oriented problems.
+2. **LON-CAPA homework** (contextualized practice): [Problem Scenario](../elements/problem-scenario.md). Solve new LON-CAPA homework problems that use physics principles to understand situations of interest to life science students.
+3. **Hands-on sessions** (hands-on exploration): no wiki element named. Work through hands-on sessions rebuilt around authentic life-science phenomena.
+4. **Free-response exams** (contextualized assessment): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Take free-response exams rebuilt around life science contexts.
+
 ## Examples
 -
 

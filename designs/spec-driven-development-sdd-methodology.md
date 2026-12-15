@@ -40,6 +40,12 @@ SDD is a software development methodology proposed for use with AI agents, posit
 ### Claims
 - [Ai Usage Varies By Team And Phase Sdpbl Sdd](../claims/ai-usage-varies-by-team-and-phase-sdpbl-sdd.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define specifications** (Specify constraints): no wiki element named. Students write detailed structured specification documents early, covering architectural patterns, coding conventions, security requirements, and testing strategies.
+2. **AI code generation** (Generate solution): [Solution Development](../elements/solution-development.md). AI agents generate code from the specification documents, treating the specs as constraints rather than ambiguous natural-language instructions.
+3. **Verify outputs** (Check quality): no wiki element named. Students take responsibility for the AI outputs by understanding and verifying the generated specifications and code at each step.
+
 ## Related Designs
 
 - [Purpose-built no-code vibe-coding research platform for controlled experimentation](no-code-vibe-coding-research-platform.md)

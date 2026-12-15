@@ -43,6 +43,13 @@ The exercise complex used with the thesaurus and dictionary rests on four interr
 - [Using the Learner's terminological thesaurus and dictionary yields a statistically significant pooled advantage over regular instruction in lexical-skill outcomes](../claims/thesaurus-dictionary-pooled-advantage-lexical-competence.md) [+W]
 - [95% of experimental-learning participants showed sufficient or high levels of lexical skills and speech abilities at course end in a one-group pre-test-to-post-test study with no comparison group](../claims/95-percent-sufficient-high-lexical-levels.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Semantization & reproduction** (inform): no wiki element named. Semantizes and reproduces lexical means with the Thesaurus and Dictionary serving as an external informative basis.
+2. **Stereotyping & varying** (practice): [Drill & Practice](../elements/drill-practice.md). Stereotypes and varies lexical means through the complex of exercises.
+3. **Systematic application** (integrate): [Whole-task performance](../elements/whole-task-performance.md). Applies FL lexical skills systematically, dynamically integrating them with other speech skills in oral and written communication.
+4. **Synthesis & systematization** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Synthesizes and systematizes FL lexical skills while developing creative speech abilities.
+
 ## Related Designs
 - 
 

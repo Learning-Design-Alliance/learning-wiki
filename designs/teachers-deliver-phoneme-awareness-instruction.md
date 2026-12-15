@@ -39,6 +39,11 @@ The study's central design choice was to have phonological awareness instruction
 ### Claims
 - [Teacher Delivered Phoneme Awareness Kindergarten Improves Early Literacy](../claims/teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher-delivered phoneme awareness instruction** (deliver): no wiki element named. Kindergarten teachers and teaching assistants deliver phoneme awareness instruction in their own classrooms over an extended 11-week period.
+2. **Post-intervention assessment** (assess): [Assess performance](../elements/assess-performance.md). Measure children's phoneme segmentation, letter knowledge, reading, and invented spelling after the instruction period.
+
 ## Related Designs
 - 
 

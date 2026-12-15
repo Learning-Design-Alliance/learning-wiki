@@ -43,6 +43,14 @@ A novel e-learning module devised by a PEM expert and a neurophysiologist, using
 - [Elearning Module Increases Poceeg Total Score Posttest](../claims/elearning-module-increases-poceeg-total-score-posttest.md) [+M]
 - [Finishers Outperform Controls Retention Poceeg](../claims/finishers-outperform-controls-retention-poceeg.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest gate** (assess readiness): [Assess performance](../elements/assess-performance.md). Learners complete a pretest whose completion unlocks the module content via passcode.
+2. **Normal waveforms** (present framework): [Provide guidance](../elements/provide-guidance.md). An audio-guided PowerPoint segment familiarizes participants with normal EEG waveforms within a systematic framework for assessing cortical activity.
+3. **Seizure patterns** (teach patterns): [Provide guidance](../elements/provide-guidance.md). The module continues by educating on seizure patterns in pocEEGs aligned with ACNS 2021 guidelines.
+4. **Technical chapter** (build procedure): [Procedural Information](../elements/procedural-information.md). A 20-minute chapter walks learners through electrode placement, recording, and troubleshooting.
+5. **Posttest** (measure mastery): [Assess performance](../elements/assess-performance.md). Learners complete a posttest on which the module increased pocEEG total scores.
+
 ## Related Designs
 - 
 

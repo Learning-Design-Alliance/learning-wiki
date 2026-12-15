@@ -43,6 +43,15 @@ The EPO10 problem is structured as tasks of increasing difficulty grouped by age
 ### Claims
 - Epo10 Uv Equals Epsilon Independence [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive set-up** (equip): no wiki element named. Receives the full experimental set-up as a gift before starting.
+2. **Tiered experiment** (practice): [Experimentation](../elements/experimentation.md). Works through tasks of increasing difficulty for their age category using the set-up.
+3. **Predict fallback** (fallback): [Prediction](../elements/prediction.md). Predicts the result without measurements when unable to perform the experiment.
+4. **Mathematical path** (alternative): [Data Analysis](../elements/data-analysis.md). Solves the problem by mathematical analysis as an alternative solution.
+5. **Home repetition** (extend): [Experimentation](../elements/experimentation.md). Repeats the experiment at home with the gifted set-up.
+6. **Age-category evaluation** (assess): [Assess performance](../elements/assess-performance.md). Is evaluated within their age category.
+
 ## Related Designs
 - 
 

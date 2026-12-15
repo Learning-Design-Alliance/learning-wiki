@@ -38,6 +38,12 @@ The article defines learning mode as "a combination of learning style and multim
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial questionnaires** (diagnose): [Audience Analysis](../elements/audience-analysis.md). Complete questionnaires on learning-style tendency and multimedia preference when first accessing the adaptive course.
+2. **Preference scoring** (score): no wiki element named. Score responses on the ls and mm dimensions from -11 to +11 across six preference-interpretation levels.
+3. **Mode-matched presentation** (adapt): [Adaptive Learning](../elements/adaptive-learning.md). Present course material in one of four learning modes matching the learner's questionnaire profile.
+
 ## Related Designs
 - 
 

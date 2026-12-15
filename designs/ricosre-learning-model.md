@@ -42,6 +42,18 @@ RICOSRE is a problem-based learning model developed by Mahanal & Zubaidah (2017)
 - [Ricosre Beats Conventional Critical Thinking](../claims/ricosre-beats-conventional-critical-thinking.md) [+M]
 - [Ricosre Closes Critical Thinking Gap](../claims/ricosre-closes-critical-thinking-gap.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reading** (constructs meaning): [Assigned Readings](../elements/assigned-readings.md). Students read worksheet texts before problem identification to construct meaning.
+2. **Identifying the problem** (formulates questions): [Question Formulation](../elements/question-formulation.md). Learners formulate unclear problems into questions.
+3. **Constructing the solution** (devises strategies): [Solution Development](../elements/solution-development.md). Learners devise strategies with detailed procedures.
+4. **Solving the problem** (collaborative solving): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students solve the problem collaboratively with teacher scaffolding and guidance.
+5. **Reviewing the solution** (communicates results): no wiki element named. Students communicate results for feedback.
+6. **Extending the solution** (evaluates transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Students evaluate whether the strategy can be applied to similar problems.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

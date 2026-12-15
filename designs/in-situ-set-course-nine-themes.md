@@ -46,6 +46,15 @@ The in situ SET course consists of nine courses, each covering one emergency the
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each of the nine emergency-theme courses as a briefing–simulation–debriefing session, where junior nurses enact realistic ward emergency scenarios in situ and close with a 3-phase guided feedback debrief
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (prepare): no wiki element named. Briefs each group on the emergency theme's training goals, roles, case settings, and precautions before they enact it.
+2. **In situ simulation** (enact): [Simulation](../elements/simulation.md). Enacts the theme's realistic ward emergency scenario in situ using standardized patients combined with local task training models.
+3. **Debrief** (reflect): [Debrief](../elements/debrief.md). Closes the session with a 3-phase guided feedback debrief on the enactment.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

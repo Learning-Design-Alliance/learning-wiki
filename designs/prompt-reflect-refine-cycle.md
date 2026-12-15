@@ -47,6 +47,15 @@ The Prompt–Reflect–Refine cycle is the study's structured pedagogical routin
 ## Patterns Used
 - [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): running its weekly AI-mediated tasks as a cycle in which pre-service teachers craft a prompt, evaluate the AI response against explicit pedagogical criteria (TPACK/AITSL), and refine their prompt or artefact with documented reasoning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prompt** (activate): [Question Formulation](../elements/question-formulation.md). Students formulate a prompt for the AI to open each weekly task.
+2. **Reflect** (evaluate): no wiki element named. Students evaluate the AI response against the TPACK and AITSL pedagogical frameworks.
+3. **Refine** (consolidate): no wiki element named. Students modify their artefact or prompt and document their reasoning.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [The P-A.I.R. framework: a four-step structured AI-use cycle of identify, explain, replicate, and reflect](pair-framework-identify-explain-replicate-reflect.md)

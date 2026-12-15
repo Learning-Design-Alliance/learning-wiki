@@ -39,6 +39,12 @@ The article organizes the private-study course under a suggested grouping of twe
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Twelve-topic sequence** (sequence topics): no wiki element named. Move through the suggested grouping of twelve topics from Problems and Methods of Psychology through Mental Development.
+2. **Keyed chapter reading** (build foundations): [Assigned Readings](../elements/assigned-readings.md). Read the specific chapters of the recommended texts keyed to each topic.
+3. **Supplementary reading** (broaden coverage): no wiki element named. Supplement the topic outlines with cross references in the texts and supplementary reading.
+
 ## Related Designs
 
 - [Recommended list of ten psychology textbooks with Elementary and Advanced requirements](iowa-psychology-exam-recommended-textbooks.md)

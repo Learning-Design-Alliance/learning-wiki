@@ -47,6 +47,18 @@ The article defines DPBL as a hybrid teaching approach: "The DPBL approach is a 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): running its Computer Networks sequence as explicit direct teaching followed by small-group (4–6) problem-solving on an authentic problem, closing with evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Direct teaching** (instruct): [Direct instruction](../elements/direct-instruction.md). Receives explicit direct teaching on the Computer Networks content before tackling the problem.
+2. **Introduction and identification** (orient): [Problem Presentation](../elements/problem-presentation.md). Encounters a real-world ill-structured problem that drives the group's work.
+3. **Application and solution** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Works in a small group of four to six to apply and solve the problem, then presents a work report.
+4. **Evaluation and conclusion** (close): no wiki element named. Closes the lesson with evaluation and conclusion of the group's solution.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 
 - [Direct Problem-Based Learning (DPBL) integrated model](dpbl-integrated-model.md)

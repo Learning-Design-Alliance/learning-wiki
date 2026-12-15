@@ -42,6 +42,12 @@ The teaching materials are "a self-contained series of self-study guides (module
 ### Claims
 - [Module Ratings Bimodal Development State](../claims/module-ratings-bimodal-development-state.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module series** (self-study): [Independent Study](../elements/independent-study.md). Work through twelve self-contained modules spanning the course topics on their own.
+2. **Pre-class attempt** (prepare): no wiki element named. Attempt the specific module questions assigned in advance for each class for a small amount of credit.
+3. **Build own algorithms** (construct): no wiki element named. Write and implement their own algorithms from a blank Excel spreadsheet, with no computational black boxes.
+
 ## Related Designs
 - 
 

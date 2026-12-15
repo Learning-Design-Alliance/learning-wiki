@@ -41,6 +41,17 @@ The study's instructional artifact: the CIC Block 3 Unit 2 module on Computer Ne
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (diagnose): [Assess performance](../elements/assess-performance.md). Learners take a pre-test at the outset of the module.
+2. **Induction** (orient): no wiki element named. Learners are inducted into the self-learning module and its three delivery modes.
+3. **Study guide** (scaffold): [Provide guidance](../elements/provide-guidance.md). Learners work through the unit content with the study guide.
+4. **Self-assessment questions** (self-check): [Self-Assessment](../elements/self-assessment.md). Learners answer self-assessment questions to check their own understanding.
+5. **Discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Learners discuss the content with peers in the built-in discussion forum.
+6. **Chat** (converse): no wiki element named. Learners join chat sessions facilitated by mentors at the server-end.
+7. **Summary** (consolidate): no wiki element named. Learners review a summary of the unit's content.
+8. **Post-test** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Learners take a post-test at the end of the module.
+
 ## Related Designs
 - 
 

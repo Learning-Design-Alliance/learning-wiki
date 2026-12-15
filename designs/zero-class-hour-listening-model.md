@@ -42,6 +42,13 @@ A listening teaching model in which the teacher mainly gives learning aims, assi
 - [Zero Class Hour Equivalent To Traditional Listening Gains](../claims/zero-class-hour-equivalent-to-traditional-listening-gains.md) [+M]
 - [Learner Control Increases Listening Practice Time](../claims/learner-control-increases-listening-practice-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set aims and assignments** (orient): [Direct instruction](../elements/direct-instruction.md). The teacher gives learning aims, assignments and methods, with short lectures on listening skills.
+2. **Independent listening practice** (practice): [Independent Study](../elements/independent-study.md). Students learn independently inside and outside the classroom, controlling the length, pace, speed, way, place and material of listening.
+3. **Check results** (assess): [Assess performance](../elements/assess-performance.md). The teacher checks learning results through questions, quizzes and tests.
+4. **Final examination** (certify): [Summative Assessment](../elements/summative-assessment.md). Students attend the final examination.
+
 ## Related Designs
 - 
 

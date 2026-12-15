@@ -44,6 +44,12 @@ An interactive, interdisciplinary e-learning platform at the Medical University 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case textbook material** (grounding): [Case-Based Learning](../elements/case-based-learning.md). Studies case-based textbook material built from anonymized real-life patient cases.
+2. **Online e-CBL scenarios** (application): [Scenario-Based Learning](../elements/scenario-based-learning.md). Works through question-driven case scenarios in the Moodle e-learning platform.
+3. **Simulated patient seminars** (interaction): no wiki element named. Attends contact seminars to interact with simulated patients and practice clinical encounters.
+
 ## Related Designs
 - 
 

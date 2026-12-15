@@ -39,6 +39,12 @@ The authors propose a possible structure for a longitudinal undergraduate US cur
 ### Claims
 - [Us Courses Heterogeneous Short Hands On](../claims/us-courses-heterogeneous-short-hands-on.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Compulsory basics** (build foundation): no wiki element named. Completes compulsory US courses so every student gains basic theoretical and practical ultrasound skills.
+2. **Elective practice** (extend practice): [Practice](../elements/practice.md). Takes elective US courses as extra hands-on practice beyond the compulsory basics.
+3. **Longitudinal scanning** (accumulate hours): [Spaced Repetition](../elements/spaced-repetition.md). Meets US at successive stages of the curriculum, building roughly 20-40 total hours of hands-on scanning toward 'shows how' competence.
+
 ## Related Designs
 - 
 

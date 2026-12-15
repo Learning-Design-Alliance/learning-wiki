@@ -46,6 +46,16 @@ PBP is described as "an innovative surgical training paradigm that uses objectiv
 - [Full PBP robotic training costs nearly 100% more per trainee than apprenticeship training for 12 trainees but becomes cheaper as cohort size grows](../claims/pbp-per-trainee-cost-cohort-size.md) [-W]
 - [In CRT training, proficiency-based progression demonstrated superiority over traditional simulation in which proficiency benchmarks were optional](../claims/pbp-superiority-crt-training.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Metric-based assessment** (measure): [Assess performance](../elements/assess-performance.md). Trainee performance is measured with objective metrics against defined proficiency benchmarks.
+2. **Deliberate practice** (practice): [Drill & Practice](../elements/drill-practice.md). Trainees practise robotic suturing and knot-tying repeatedly toward the benchmark.
+3. **Video scoring** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Trained raters score video recordings of trainee performance once inter-rater reliability exceeds 0.8.
+4. **Reach the benchmark** (mastery gate): no wiki element named. Trainees keep practising and being scored until they hit the expert-referenced proficiency benchmark.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 
 - [Proficiency-based progression training (PBPT): trainees practice until an unambiguously demonstrated quantitative performance benchmark is reached, with metric-based feedback](proficiency-based-progression-training-pbpt.md)

@@ -43,6 +43,13 @@ Gateway courses are six-year widening participation routes into UK medicine that
 - [Gateway Students More Underrepresented](../claims/gateway-students-more-underrepresented.md) [+M]
 - [Gateway Higher Attrition Repeat Year](../claims/gateway-higher-attrition-repeat-year.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Contextual entry** (admit): no wiki element named. Enter the gateway route through course-specific eligibility criteria identifying educational and/or social disadvantage, with reduced A-level requirements.
+2. **Gateway year** (prepare): no wiki element named. Complete the additional year that builds skills and knowledge to support the transition into HE before future studies.
+3. **Placements** (apply): [Application](../elements/application.md). Take clinical or community placements within a highly supportive environment.
+4. **Progression to graduation** (progress): no wiki element named. Progress into future medical studies and on to graduation as a doctor.
+
 ## Related Designs
 - 
 

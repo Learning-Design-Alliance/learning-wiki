@@ -41,6 +41,16 @@ An assessment program applied to ten-week integrated modules in the preclinical 
 - [Cumulative Assessment Low Scorers Improve Subtest 1 2](../claims/cumulative-assessment-low-scorers-improve-subtest-1-2.md) [+M]
 - [Cumulative Assessment Subtest 2 3 Inconsistent](../claims/cumulative-assessment-subtest-2-3-inconsistent.md) [~M]
 
+## Patterns Used
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): structuring each ten-week module as a cycle of teaching followed by subtests at weeks four, eight and ten, each covering all preceding content with performance feedback published shortly after each subtest
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Subtest 1** (Assess): [Assess performance](../elements/assess-performance.md). Take the first mandatory subtest at the end of week four, covering the module content so far.
+2. **Performance feedback** (Inform): [Provide Feedback](../elements/provide-feedback.md). Receive published performance information shortly after each subtest via the digital learning environment.
+3. **Subtest 2** (Assess cumulatively): [Assess performance](../elements/assess-performance.md). Take the second mandatory subtest at the end of week eight, covering all preceding weeks' content.
+4. **Subtest 3** (Assess and grade): no wiki element named. Take the final mandatory subtest at the end of week ten, with the grade based on total questions across all three subtests.
+
 ## Related Designs
 - 
 

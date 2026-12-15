@@ -40,6 +40,15 @@ The article implements Grenfell and Harris's (1999) model of strategy instructio
 ### Claims
 - [Prewriting Strategy Instruction Increases Efl Writing Quantity](../claims/prewriting-strategy-instruction-increases-efl-writing-quantity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Awareness raising** (activate): no wiki element named. Learners are made aware of the prewriting strategy and its value before it is demonstrated.
+2. **Modeling** (demonstrate): [Modeling](../elements/modeling.md). The teacher demonstrates the prewriting strategy so learners can observe expert performance.
+3. **General practice** (supported practice): no wiki element named. Learners practice the strategy on teacher-chosen material with support.
+4. **Action planning** (plan): no wiki element named. Learners plan how they will apply the strategy to their own writing task.
+5. **Focused practice** (apply): [Practice](../elements/practice.md). Learners apply the strategy to their own planning for the session's writing task.
+6. **Evaluation** (evaluate): no wiki element named. Learners judge how well the strategy served their planning and writing.
+
 ## Related Designs
 - 
 

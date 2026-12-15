@@ -40,6 +40,13 @@ The Digital Café is a two-hour weekly drop-in program in a suburb of Vancouver,
 - [Cafe Participants Home Internet No Help](../claims/cafe-participants-home-internet-no-help.md) [+M]
 - [Digital Access Ongoing Accomplishment](../claims/digital-access-ongoing-accomplishment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Drop-in arrival** (welcome): no wiki element named. Adults drop in weekly to a sociable, informal space with coffee, tea, and snacks.
+2. **Bring a real task** (task setting): no wiki element named. Participants arrive with everyday tasks like email, job applications, or government forms.
+3. **Work at the computer** (practice): [Digital Tools](../elements/digital-tools.md). Learners use the café's free computers and Internet to carry out their task.
+4. **Just-in-time tutoring** (support): [Provide guidance](../elements/provide-guidance.md). Volunteer tutors give one-to-one help at the moment the task demands it.
+
 ## Related Designs
 - 
 

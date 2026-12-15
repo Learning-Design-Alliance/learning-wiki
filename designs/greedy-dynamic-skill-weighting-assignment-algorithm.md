@@ -42,6 +42,11 @@ The matching system iteratively computes a match score for every student-project
 ### Claims
 - [Dynamic Skill Matching Higher Skill Coverage](../claims/dynamic-skill-matching-higher-skill-coverage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill and preference survey** (self-report): [Self-Assessment](../elements/self-assessment.md). Students self-rate proficiency on the survey's 1–5 scale and provide project preference scores for the matcher.
+2. **Greedy project assignment** (matching): no wiki element named. Learners are placed into project teams as the greedy process selects the highest match score each round.
+
 ## Related Designs
 - 
 

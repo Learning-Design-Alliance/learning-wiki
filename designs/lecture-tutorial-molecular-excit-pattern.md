@@ -41,6 +41,12 @@ A Lecture-Tutorial is a two- to six-page worksheet of "carefully sequenced and c
 ### Claims
 - [Arcs Arrows Pictorial Energy State Representations](../claims/arcs-arrows-pictorial-energy-state-representations.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (present content): [Lectures](../elements/lectures.md). Students receive a carefully crafted lecture on the relevant astrophysics before working through the activity.
+2. **Collaborative tutorial** (guide inquiry): [Structured Questioning](../elements/structured-questioning.md). Collaborative student groups complete a worksheet of sequenced, conceptually-scaffolded Socratic questions using multiple representations.
+3. **Build to telescopes** (apply): no wiki element named. Learners move through three sections from basic energy-state reasoning to application with real telescopes.
+
 ## Related Designs
 - [Lecture Tutorial Additional Gain Molecular Excit](../claims/lecture-tutorial-additional-gain-molecular-excit.md)
 

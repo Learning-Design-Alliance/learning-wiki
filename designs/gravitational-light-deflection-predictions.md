@@ -39,6 +39,13 @@ The framework underlying the article's classroom activity: light passing near th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Competing predictions** (frame conflict): [Prediction](../elements/prediction.md). Meet two rival predicted displacements for light bending near the Sun's limb, 0.87 versus 1.75 arcsec.
+2. **Eclipse measurements** (gather data): [Data Analysis](../elements/data-analysis.md). Work with star-position measurements taken near the Sun's limb during eclipses against night-time reference plates.
+3. **Evaluate against predictions** (adjudicate models): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Judge the expeditions' measurements against the Newtonian and Einsteinian values to see which theory the evidence favors.
+4. **Refined measurement** (extend method): no wiki element named. See how radio interferometry later supplied a more accurate way to measure the deflection.
+
 ## Related Designs
 - 
 

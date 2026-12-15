@@ -44,6 +44,13 @@ MobiLAP is a learning approach that, as the article states, "integrates citizen 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **App and protocol training** (prepare): [Guided Practice](../elements/guided-practice.md). Students train in the citizen science apps and observation protocols before going into the field.
+2. **Field data collection** (investigate): [Research](../elements/research.md). Students use their own smartphones with Leafsnap and Where Am I At to observe and record real phenology data.
+3. **Contributing real data** (contribute): [Act](../elements/act.md). Students submit their phenology data to a national citizen science project, acting like professional scientists on a legitimate research task.
+4. **Reflection on authentic practice** (reflect): no wiki element named. Students reflect on the authentic activity so their perceptions, frames of reference and scientific citizenship identities shift.
+
 ## Related Designs
 
 - [Service-Learning as a methodology combining academic learning with training for active citizenship](service-learning-active-citizenship-methodology.md)

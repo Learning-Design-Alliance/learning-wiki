@@ -43,6 +43,13 @@ A pilot five-module online learning program created at Harvard School of Dental 
 - [Accessing the online caries diagnosis module did not significantly improve dental students' radiographic diagnostic accuracy](../claims/online-module-no-accuracy-gain-caries.md) [-W]
 - [Most module users reviewed the module before entering clinic](../claims/module-review-before-clinic-62-5.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access the online module** (deliver): no wiki element named. Students open the five-module program on computers or tablets whenever they choose.
+2. **Work through interactive lessons** (practice): [Practice Testing](../elements/practice-testing.md). Students answer matching and multiple-choice questions to practice interproximal caries diagnosis.
+3. **Diagnose clinical FMX cases** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students demonstrate radiographic caries diagnosis and severity classification on three clinical FMX cases.
+4. **Perception survey** (report): no wiki element named. Students report their perceptions of the module and its curricular implementation.
+
 ## Related Designs
 - 
 

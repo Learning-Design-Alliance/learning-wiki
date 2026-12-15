@@ -43,6 +43,14 @@ A team-based learning module for fifth-year medical students built around clinic
 - [Tbl Video Vignettes Higher Clinical Skills](../claims/tbl-video-vignettes-higher-clinical-skills.md) [+M]
 - [Tbl Video Vignettes Higher Generic Skills](../claims/tbl-video-vignettes-higher-generic-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction session** (orient): no wiki element named. Opens the module with an introduction session before any distance or team work.
+2. **Distance preparation** (prepare): no wiki element named. Students prepare at a distance on Moodle before coming together face-to-face.
+3. **Individual readiness assurance test** (assess individually): [Practice Testing](../elements/practice-testing.md). Each student individually takes the readiness assurance test on the prepared material.
+4. **Team readiness assurance test** (assess collaboratively): [Practice Testing](../elements/practice-testing.md). Teams of 7 to 9 students then take the readiness assurance test together.
+5. **Collective action** (apply together): no wiki element named. Teams progress through collective action on the clinical situations as illness scripts are presented successively, as video vignettes or written scripts.
+
 ## Related Designs
 - 
 

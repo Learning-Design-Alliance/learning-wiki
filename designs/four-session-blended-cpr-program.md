@@ -40,6 +40,13 @@ A blended learning CPR education program designed as a four-session program: a 6
 - [Blended Cpr Higher Knowledge Than Lecture Only](../claims/blended-cpr-higher-knowledge-than-lecture-only.md) [+M]
 - Blended Cpr Emotional Attitude Only Between Group [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (orients): no wiki element named. Opens the four-session program with a 60-minute orientation before the e-learning and lecture components.
+2. **Chest compression and AED video** (instructs): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Delivers standardized e-learning instruction on chest compression CPR and automated defibrillator use via a 30-minute video.
+3. **Standard CPR education video** (instructs): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Presents the standard KACPR-produced CPR education video as the e-learning component managed by MOHW and KCDC.
+4. **Face-to-face guidelines lecture** (teaches): no wiki element named. Concludes the program with a 90-minute face-to-face lecture using a printout based on KACPR and 2010 AHA guidelines.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ A service-learning course at Pace University, offered to undergraduates with no 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly lecture** (foundational instruction): no wiki element named. Attend a one-hour weekly lecture on robotic principles, creative thinking, problem solving, and elementary programming.
+2. **Role-divided teaming** (organize teamwork): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Join a team of three or four that divides builder, parts specialist, programmer, and tester roles.
+3. **Cooperative lab challenges** (practice cooperatively): [Cooperative Learning](../elements/cooperative-learning.md). Work through four progressive labs (Introduction, Car Racing, Sensors, The Big Race) in the cooperative robotic laboratory.
+4. **Middle-school mentoring** (teach novices): no wiki element named. Spend the final four to five sessions mentoring middle-school teams on their robotic work.
+
 ## Related Designs
 
 - [Well-structured PS course design pattern: problem-led lectures integrated with guided practice labs](problem-led-lecture-lab-integration.md)

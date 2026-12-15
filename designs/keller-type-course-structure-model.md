@@ -39,6 +39,19 @@ The article defines a Keller-type course as one whose content is divided into Nu
 ### Claims
 - 
 
+## Patterns Used
+- [Mastery Learning](../patterns/mastery-learning.md): the design's ordered-unit sequence runs the pattern's gate-correct-recheck policy: each unit ends in a criterion-referenced assessment, students who fall short get further opportunities (Na far exceeding Nu) and must show mastery before advancing, with Nc units required for approval
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study unit** (present content): no wiki element named. Works through the content of the current unit in the definite numerical order.
+2. **Attempt assessment** (assess mastery): [Assess performance](../elements/assess-performance.md). Takes an assessment opportunity to try to pass the current unit.
+3. **Show mastery to advance** (gate progression): [Mastery Progression](../elements/mastery-progression.md). Demonstrates mastery of the unit before moving to the next one.
+4. **Complete required units** (earn approval): no wiki element named. Finishes at least Nc units to qualify for approval of the course.
+
+## Principles Applied
+- [Mastery Learning](../principles/mastery-learning.md)
+
 ## Related Designs
 - 
 

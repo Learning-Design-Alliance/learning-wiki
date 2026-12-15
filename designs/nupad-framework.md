@@ -43,6 +43,9 @@ NuPaD (Nuclear & Particle Physics – Deep Learning Tutor) is a pedagogical fram
 - Nupad Hierarchical Indexing Retrieval Balance [+W]
 - [The article classifies unmediated GenAI's pedagogical risks in physics education as two illusions and two erosions](../claims/genai-illusions-erosions-physics-education.md) [+W]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): turning GenAI into an inquiry-driven tutor whose skill file enforces a problem-based protocol that overrides the model's answer-giving tendency, keeping learners doing the reasoning while the AI serves as a constrained reasoning assistant on an instructor-validated knowledge base rather than the primary source of truth
+
 ## Related Designs
 
 - [Markdown textbook with Wiki RAG and custom structural tags](nupad-markdown-textbook-wiki-rag.md)

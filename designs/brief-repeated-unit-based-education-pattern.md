@@ -42,6 +42,13 @@ The intervention pattern consists of "three monthly 50-min education sessions" d
 - [Repeated Education Increased Mdro Knowledge Icu Nurses](../claims/repeated-education-increased-mdro-knowledge-icu-nurses.md) [+M]
 - [Repeated Education Improved Mdro Performance Icu Nurses](../claims/repeated-education-improved-mdro-performance-icu-nurses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Attend scheduled session** (attend): no wiki element named. Attend the mandatory 50-minute unit-based session, offered twice daily around ICU shift work.
+2. **Lecture presentation** (present): [Lectures](../elements/lectures.md). Receive lecture-based presentations with visual aids on MDRO definitions, transmission routes, IPC guidelines and isolation techniques.
+3. **Scenario discussion** (apply): [Class Discussion](../elements/class-discussion.md). Apply the session's infection-control content in brief scenario-based discussions, such as outbreak case reviews.
+4. **Monthly repetition** (repeat): [Spaced Repetition](../elements/spaced-repetition.md). Return for the next of three monthly sessions so the education repeats over months instead of massing into one session.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The intervention was a three-day refresher course based on the WHO training manu
 - [Training Improves Blood Smear Quality](../claims/training-improves-blood-smear-quality.md) [+M]
 - [No Significant Accuracy Improvement After Training](../claims/no-significant-accuracy-improvement-after-training.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (instruct): no wiki element named. Cover malaria disease, epidemiological data, and the microscopy techniques to be practised.
+2. **Hands-on sessions** (practice): [Guided Practice](../elements/guided-practice.md). Let participants practise slide cleaning, blood film preparation, Giemsa staining, microscope use, and Plasmodium identification with facilitators.
+3. **Take-home colour atlas manual** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Send each participant home with a colour atlas for note-taking during the course and species identification later in their own laboratory.
+
 ## Related Designs
 - 
 

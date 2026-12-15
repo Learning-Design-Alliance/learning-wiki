@@ -48,6 +48,15 @@ A hybrid teaching model for clinical pharmacy training at Xiangya Hospital combi
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running its clinical pharmacy teaching sessions as BOPPPS loops (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary) within the staged rotations
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical course** (Foundations): no wiki element named. Enters the staged curriculum through the theoretical course before rotations begin.
+2. **TDM rotation** (Application): no wiki element named. Rotates through therapeutic drug monitoring with advisors supervising ChatGPT use.
+3. **Genetic testing rotation** (Application): no wiki element named. Rotates through genetic testing with advisors supervising ChatGPT use.
+4. **Clinical practice** (Practice): [Practice](../elements/practice.md). Applies medication-decision skills in clinical practice under the multi-advisor team.
+5. **Periodic assessment** (Monitoring): no wiki element named. Is assessed periodically across the staged rotations rather than only at the end.
+6. **OSCE** (Certification): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrates clinical competence in an OSCE that replaces the traditional final examination.
+
 ## Related Designs
 - 
 

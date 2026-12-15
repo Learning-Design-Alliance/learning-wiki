@@ -38,6 +38,17 @@ The Non satis scire project, a Dutch national Research & Development project fun
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge test** (assess): [Assess performance](../elements/assess-performance.md). Test student-teachers' knowledge of learning and instruction.
+2. **Research plan feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Give feedback on students' plans for research on their teaching practice.
+3. **Video clip feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Give feedback on students' web-based video clips of their teaching practice.
+4. **Reflection self-assessment** (self-assess): [Self-Assessment](../elements/self-assessment.md). Have student-teachers digitally self-assess their own reflection.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Summative Assessment](../principles/summative-assessment.md)
+
 ## Related Designs
 - 
 

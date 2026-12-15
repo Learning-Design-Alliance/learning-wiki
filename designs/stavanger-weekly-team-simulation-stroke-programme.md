@@ -41,6 +41,12 @@ A team simulation training programme introduced in February 2017 as part of a qu
 ### Claims
 - [Simulation Attendance Reduces Dnt 21 8 Percent](../claims/simulation-attendance-reduces-dnt-21-8-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly in situ simulation** (simulate): [Simulation](../elements/simulation.md). Attend weekly in situ team simulation training focused on procedural adherence and team leadership.
+2. **Briefs and summaries** (align team): no wiki element named. Run briefs and summaries to build team situational awareness.
+3. **Closed-loop communication** (communicate): no wiki element named. Use closed-loop communication in team performance.
+
 ## Related Designs
 - 
 

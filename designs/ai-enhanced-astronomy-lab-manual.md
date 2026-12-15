@@ -44,6 +44,17 @@ A comprehensive methodological guide for the pilot laboratory, comprising an int
 ### Claims
 - [Genai Astronomy Lab High Engagement Voluntary Continuation](../claims/genai-astronomy-lab-high-engagement-voluntary-continuation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to AI in astronomy** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Work through the manual's introduction to AI in astronomy and its lab objectives before tackling the components.
+2. **Evaluate GenAI text platforms** (critique): [Resource Evaluation](../elements/resource-evaluation.md). Test and critically evaluate GenAI text platforms and their outputs.
+3. **Create AI-generated imagery** (produce): [Multimedia Projects](../elements/multimedia-projects.md). Use recommended GenAI image platforms to create AI-generated astronomical imagery.
+4. **Visualize phenomena via GenAI video** (produce): [Multimedia Projects](../elements/multimedia-projects.md). Visualize dynamic astronomical phenomena using GenAI video tools.
+5. **Document results** (record): no wiki element named. Record and submit results from each modality in the linked digital forms.
+
+## Principles Applied
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - 
 

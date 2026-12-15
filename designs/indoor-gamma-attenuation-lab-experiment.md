@@ -41,6 +41,13 @@ A 4-hour preparatory laboratory activity in which students assemble a 4” × 4�
 ### Claims
 - [Hands On Gamma Spectroscopy Increases Student Awareness](../claims/hands-on-gamma-spectroscopy-increases-student-awareness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assemble detector** (setup): no wiki element named. Students assemble the 4” × 4” NaI(Tl) detector with PMT and digital MCA.
+2. **Calibrate spectrum** (calibration): [In-Class Activities](../elements/in-class-activities.md). Students calibrate the gamma spectrum using the 40K and 208Tl photopeaks.
+3. **Derive attenuation coefficient** (experiment): [Experimentation](../elements/experimentation.md). Students derive the linear attenuation coefficient of aluminum with a collimated 137Cs source and 16 aluminum layers.
+4. **Compare with reference** (interpretation): [Data Analysis](../elements/data-analysis.md). Students compare the experimental μ of aluminum with the NIST reference value and with μ for air.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,15 @@ The article adopts a six-stage UX design process diagram (Fig. 1) for website pr
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring course projects as an iterative design cycle: campaign briefings pose the authentic challenge, students investigate via research/competitor review and user analysis, build prototypes (sketches/wireframes/mockups), and test with possible iteration on their website products
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Product definition** (Frame the challenge): [Problem Scenario](../elements/problem-scenario.md). Define the website product from the campaign briefing that poses the authentic challenge.
+2. **Information search** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate the problem space through information search including competitor review.
+3. **User analysis** (Analyze users): [Audience Analysis](../elements/audience-analysis.md). Analyze users via personas and journey maps.
+4. **Information architecture** (Structure content): no wiki element named. Structure the website's content into an information architecture.
+5. **Prototype design** (Build prototype): [Creating Visual Representations](../elements/creating-visual-representations.md). Design prototypes as sketches, wireframes, and mockups.
+6. **Testing** (Evaluate): no wiki element named. Test the website product with possible iteration.
+
 ## Related Designs
 - 
 

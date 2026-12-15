@@ -42,6 +42,15 @@ The Socio-Scientific Inquiry-Based Learning (SSIBL) framework integrates Respons
 - [Ssibl Outperformed Bau Scientific Literacy Gains](../claims/ssibl-outperformed-bau-scientific-literacy-gains.md) [+M]
 - [Ssibl Outperformed Bau Motivation Gains](../claims/ssibl-outperformed-bau-motivation-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ask** (raise questions): [Question Formulation](../elements/question-formulation.md). Students explore a controversial socio-scientific issue and pose authentic questions to investigate.
+2. **Find out** (conduct inquiry): [Inquiry-Based Learning](../elements/inquiry-based-learning.md). Students conduct paired inquiry on a web-based reflective inquiry platform to investigate their questions.
+3. **Act** (take action): no wiki element named. Students undertake individual and collective citizenship actions in response to the issue.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

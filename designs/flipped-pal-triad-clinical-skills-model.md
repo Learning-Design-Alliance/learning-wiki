@@ -39,6 +39,18 @@ This element is the article's teaching model: students watch an expert demonstra
 ### Claims
 - [Student Preference Flipped Pal Approach](../claims/student-preference-flipped-pal-approach.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video** (prepare): [Demonstration](../elements/demonstration.md). Watch an expert demonstration video before class.
+2. **Performer practice** (practice): [Practice](../elements/practice.md). Practice the hands-on skill as the performer in a self-directed triad.
+3. **Coach feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Give just-in-time feedback to the performing triad-mate as coach.
+4. **Monitor assessment** (assess): [Assess performance](../elements/assess-performance.md). Assess performance and feedback quality as the monitor.
+5. **Role rotation** (rotate): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Rotate through performer, coach and monitor roles across three 10-minute segments.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

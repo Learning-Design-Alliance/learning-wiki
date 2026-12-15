@@ -48,6 +48,14 @@ The article describes a modified TBL format replacing two PBL iterations in a Ye
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): running its readiness-assurance sequence in a modified single-session form: compulsory pre-reading, individual then team MCQ tests with immediate feedback and facilitator clarification, followed by team application tasks, adapted by dropping peer evaluation and appeals
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-reading** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete the compulsory pre-reading before class.
+2. **Individual Readiness Assurance Test** (assess): [Individual Response](../elements/individual-response.md). Answer the 10 single-best-answer MCQs individually.
+3. **Team Readiness Assurance Test** (assess together): [Collaborative Learning](../elements/collaborative-learning.md). Take the same MCQ test as a team.
+4. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive released answers with facilitator clarification.
+5. **Team problem-solving** (apply): no wiki element named. Work through five clinical tasks as a team.
+
 ## Related Designs
 - 
 

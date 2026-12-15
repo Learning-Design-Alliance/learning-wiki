@@ -43,6 +43,14 @@ FCCL integrates the flipped classroom (FC) model — flexible, self-managed pre-
 - [Fccl Outperforms Lbl Theoretical Scores Moderate Effect](../claims/fccl-outperforms-lbl-theoretical-scores-moderate-effect.md) [+M]
 - [Fccl Outperforms Lbl Clinical Analysis Skills Large Effect](../claims/fccl-outperforms-lbl-clinical-analysis-skills-large-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-directed study** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students self-directedly learn theoretical content from instructor-prepared videos before class.
+2. **In-class case discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). In group activities, students discuss and analyze real-world clinical cases, linking theoretical knowledge to practice.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

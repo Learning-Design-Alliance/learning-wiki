@@ -41,6 +41,13 @@ The CLASP discussion/laboratory (DL) is the core instructional setting: students
 - [Clasp Fci Normalized Gain](../claims/clasp-fci-normalized-gain.md) [+M]
 - [Clasp Higher Udgpa Than Physics5](../claims/clasp-higher-udgpa-than-physics5.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group activity work** (practice): [In-Class Activities](../elements/in-class-activities.md). Work through model-based activities in five-member groups, discussing physical situations in their own words and using the model's technical vocabulary.
+2. **Whole-class discussion** (discussion): [Class Discussion](../elements/class-discussion.md). Join short and closing whole-class discussions that are carried out in the students' voice.
+3. **Homework** (extension): no wiki element named. Complete homework that builds directly on the DL activities and is checked for effort, not correctness.
+4. **Follow-up in next meeting** (follow-up): no wiki element named. Return with the homework to the next DL meeting, where it is followed up.
+
 ## Related Designs
 
 - [TTPS lesson sequence: homework check, introductory task, individual then collaborative problem work, whole-class discussion, and closure](ttps-lesson-sequence-pattern.md)

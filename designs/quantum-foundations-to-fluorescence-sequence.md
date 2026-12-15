@@ -41,6 +41,13 @@ The module builds fluorescence understanding stepwise: 'to understand how fluore
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Atomic structure and the periodic system** (build foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts from the structure of the atoms and the building up of the periodic system of the elements before approaching fluorescence.
+2. **Chemical bond, spin and exclusion principle** (extend concepts): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Takes up the chemical bond, then electron spin and the exclusion principle.
+3. **Helium states and molecular bonding** (molecular application): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Treats singlet and triplet states in helium and molecular bonding in H2.
+4. **π-electron transitions in anthracene** (explain fluorescence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Treats the π-electron transitions of anthracene as giving rise to fluorescence and phosphorescence.
+
 ## Related Designs
 - 
 

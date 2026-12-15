@@ -38,6 +38,11 @@ The article describes a mobile application developed to engage and support stude
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Location-triggered scaffolds** (scaffold): [Provide guidance](../elements/provide-guidance.md). Gamified context-aware scaffolds pop up at inquiry spots according to students' GPS positions in the fieldtrip site.
+2. **Outdoor inquiry tasks** (inquire): no wiki element named. Students accomplish outdoor social inquiry tasks at the fieldtrip site with the app's engagement and support.
+
 ## Related Designs
 - 
 

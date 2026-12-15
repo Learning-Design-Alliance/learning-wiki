@@ -41,6 +41,13 @@ A reusable Physlet problem pattern in which students are given a source and one 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hidden-element problem** (present problem): [Problem Scenario](../elements/problem-scenario.md). Receive a source and one or more regions hidden from view.
+2. **Manipulate the source** (explore): [Simulation](../elements/simulation.md). Move and resize the source to observe how images and rays respond.
+3. **Identify hidden elements** (diagnose): no wiki element named. Determine what optical element is behind each curtain.
+4. **Rank focal lengths** (compare): no wiki element named. Rank the objects by focal length.
+
 ## Related Designs
 - 
 

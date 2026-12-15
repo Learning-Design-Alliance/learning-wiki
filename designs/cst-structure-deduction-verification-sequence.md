@@ -41,6 +41,14 @@ This pattern operationalizes CST within a course: students are first trained to 
 ### Claims
 - [Cst Survey Burden Interest](../claims/cst-survey-burden-interest.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Deduce properties from structure** (deduce): [Prediction](../elements/prediction.md). Students are trained to deduce possible physical and chemical properties from a medicine's elementary structures.
+2. **Explore impurities and methods** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students explore possible impurities and analysis methods for the drug.
+3. **Summarize analytical methods** (summarize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Students summarize methods for identification, impurity test and assay.
+4. **Verify against references** (verify): no wiki element named. Students verify their deductions and summaries against the textbook and the Chinese Pharmacopoeia.
+5. **Draw frame diagram** (visualize): [Concept Map](../elements/concept-map.md). Students draw a frame diagram for each drug to visualize and methodize piecemeal knowledge points, building links between structure, properties and analytical methods.
+
 ## Related Designs
 - 
 

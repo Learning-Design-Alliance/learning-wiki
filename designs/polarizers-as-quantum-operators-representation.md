@@ -40,6 +40,14 @@ The article maps geometric-optics polarization onto quantum formalism: each pola
 - Polarizer Experiment Non Commutation Demonstration [+M]
 - Polarizer Experiment Commutation Demonstration [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Polarizer operations on light states** (Experiment): [Experimentation](../elements/experimentation.md). Pass a laser beam through polarizers acting as operators on polarized and non-polarized states.
+2. **Step-by-step formalism** (Formalize): no wiki element named. Work through the textbook mathematical formalism in Dirac notation alongside the experimental operations.
+3. **Order-dependent transmission** (Demonstrate): [Demonstration](../elements/demonstration.md). Observe that reversing polarizer order changes transmission, physically embodying commutation relations.
+4. **Connect to uncertainty principle** (Generalize): no wiki element named. Link the non-commutation of polarization operators to the Heisenberg uncertainty principle.
+5. **Extend to spin-1/2 and qubits** (Extend): no wiki element named. Identify polarization states with spin-1/2 states, recasting polarizers as spin-orientation mechanisms in qubit systems.
+
 ## Related Designs
 
 - [Interdisciplinary polarization laboratory sequence combining physics demonstrations, biology (bee vision) and art with everyday materials](polarization-art-biology-lab-sequence.md)

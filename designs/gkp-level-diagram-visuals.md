@@ -40,6 +40,15 @@ The learning material is built on a series of fourteen figures using level diagr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Two-level encodings** (introduce): [Visual Imagery](../elements/visual-imagery.md). Learners read level diagrams in which a shaded cell marks the active level and green marks the code space.
+2. **Padded encodings** (extend): [Visual Imagery](../elements/visual-imagery.md). Learners study level diagrams of padded encodings built on the two-level base.
+3. **Syndrome ambiguity** (expose ambiguity): [Visual Imagery](../elements/visual-imagery.md). Learners see grey cells marking possible errors that yield the same syndrome.
+4. **Uncertainty principle** (connect): [Visual Imagery](../elements/visual-imagery.md). Learners link the level-diagram picture to the uncertainty principle.
+5. **2D grids with X and Z errors** (show errors): [Visual Imagery](../elements/visual-imagery.md). Learners read 2D grids depicting X and Z errors on the code space.
+6. **Continuous-variable generalisation** (generalise): [Visual Imagery](../elements/visual-imagery.md). Learners extend the visual picture to the continuous-variable generalisation of GKP encoding.
+
 ## Related Designs
 - 
 

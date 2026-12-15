@@ -44,6 +44,13 @@ The article describes a comprehensive, observatory-wide pipeline model in which 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **K-12 engagement** (engage): no wiki element named. Draws K-12 students into STEM activities as the entry point of the observatory's pipeline.
+2. **Undergraduate programs** (train): no wiki element named. Moves undergraduates into the observatory's research, training, education, and mentoring programs.
+3. **Graduate programs** (deepen): no wiki element named. Advances graduate students through research, training, education, and mentoring programs.
+4. **Post-doctoral research** (professionalize): [Research](../elements/research.md). Prepares post-doctoral researchers through research, training, education, and mentoring programs.
+
 ## Related Designs
 
 - [STEM centers as informal learning spaces serving three communities of practice](stem-centers-three-communities-of-practice.md)

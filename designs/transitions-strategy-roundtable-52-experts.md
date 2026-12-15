@@ -40,6 +40,13 @@ Study 2 was a Primary-Secondary School Transitions Strategy Event held on Friday
 
 - [A UK-wide expert panel (n=30) conceptualised transitions-context emotional wellbeing as affective state, tangible signs of adjustment, and mechanisms to maintain a stable affective state](../claims/expert-panel-three-conceptualisation-categories.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gold-standard definition briefing** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Delegates receive an explicit definition of gold-standard transitions provision before any discussion.
+2. **Round-table on facilitators and barriers** (explore): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Each delegate joins a round table discussing facilitators and barriers of gold-standard provision at five ecological levels.
+3. **Round-table on national strategy** (converge): no wiki element named. Each delegate joins a second round table to agree priority areas, support, measurable objectives and quality markers for a national strategy.
+4. **Analysis of contributions** (aggregate): no wiki element named. Delegates' written notes and audio recordings from the round tables are analysed via inductive content analysis and Thematic Framework Analysis.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,14 @@ The Anatomage Table is used in this study as a simulation platform on which stud
 - [Anatomage Sbl Higher Case Report Scores](../claims/anatomage-sbl-higher-case-report-scores.md) [+M]
 - [Anatomage Sbl Lower Similarity](../claims/anatomage-sbl-lower-similarity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): [Provide guidance](../elements/provide-guidance.md). Students receive guidance on case analysis, diagnostic frameworks, and report structure before starting.
+2. **Case selection** (select): no wiki element named. Each student picks a unique case from a preloaded, thematically categorized case bank.
+3. **Virtual case exploration** (explore): [Simulation](../elements/simulation.md). The student explores the selected case as a virtual 3D clinical case on the Anatomage Table.
+4. **Clinical analysis and diagnosis** (analyze): no wiki element named. The student analyses the case's clinical findings and forms differential diagnoses.
+5. **Case-report writing** (produce): no wiki element named. The student prepares an academic case report within 14 days.
+
 ## Related Designs
 - 
 

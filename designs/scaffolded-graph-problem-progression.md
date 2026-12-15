@@ -42,6 +42,16 @@ The article organizes its problem set as a complexity ladder: start by interpret
 ### Claims
 - [Four Skills Graphs Physics](../claims/four-skills-graphs-physics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Single-graph interpretation** (foundations): [Data Analysis](../elements/data-analysis.md). Interpret the physical correlates of salient points on a single position-vs-time graph, which requires fewer levels of inference.
+2. **Matching graphs to situations** (connect): no wiki element named. Match multiple graphs to multiple situations as the first step up in complexity.
+3. **Multiple graphs, one situation** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Use multiple graphs of different variables for one situation, seeing them as perspectives and checking their consistency.
+4. **Full combined complexity** (synthesize): no wiki element named. Match graphs to multiple situations and multiple variables at once, managing many concepts together.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

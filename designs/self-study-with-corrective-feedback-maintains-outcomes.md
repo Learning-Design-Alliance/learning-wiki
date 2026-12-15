@@ -42,6 +42,14 @@ The ZPDT course reduced on-site contact hours from 280 to 70 semester hours but 
 - [No Significant Knowledge Assessment Differences Tpk Zpdt](../claims/no-significant-knowledge-assessment-differences-tpk-zpdt.md) [+M]
 - [Zpdt Vs Tpk Learning Conditions Student Evaluation](../claims/zpdt-vs-tpk-learning-conditions-student-evaluation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **On-site instruction** (teach): no wiki element named. Provides reduced on-site contact hours in the preclinical propaedeutic course.
+2. **Defined self-study** (practice): [Independent Study](../elements/independent-study.md). Students work through curricularly allocated self-study hours completing theoretical and practical tasks.
+3. **Continuous feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Instructors give continuous corrective feedback while students work on their tasks.
+4. **Testate documentation** (verify): no wiki element named. Students document completed practical tasks so they can be verified.
+5. **Objective assessment** (assess): [Assess performance](../elements/assess-performance.md). Learning outcomes are measured objectively to check they were maintained.
+
 ## Related Designs
 - 
 

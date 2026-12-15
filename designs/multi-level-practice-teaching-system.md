@@ -41,6 +41,13 @@ Because object-oriented programming "has lots of knowledge points and wide appli
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lab experiments** (verify): [Practice](../elements/practice.md). Verify each knowledge point through linked experiments where later ones perfect earlier ones into a small application system.
+2. **Team course project** (apply): [Application](../elements/application.md). Complete slightly larger and difficult topics in teams of 3~5 and present the work for comprehensive evaluation.
+3. **Contests, certification, research** (benchmark): no wiki element named. Enter programming contests, take the China Rank Certificate Test, and join undergraduate research projects.
+4. **Graduation practice** (transition): [Application of Knowledge](../elements/application-of-knowledge.md). Do graduation practice in software companies.
+
 ## Related Designs
 - 
 

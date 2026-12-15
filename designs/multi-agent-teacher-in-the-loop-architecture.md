@@ -38,6 +38,17 @@ The article introduces a multi-agent, teacher-in-the-loop architecture for conte
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Provide base problem and topic** (input): no wiki element named. The teacher supplies a base problem and desired topic, choosing whether to retain or modify the original numerical values.
+2. **Generate the problem** (generation): no wiki element named. An LLM generates a math word problem from the teacher's base problem and topic.
+3. **Evaluate with specialized agents** (evaluation): no wiki element named. Four AI agents check the generated problem for mathematical accuracy, authenticity, readability, and realism, each returning a pass/fail decision.
+4. **Refine failed problems** (revision): [Model Revision](../elements/model-revision.md). A refinement agent revises problems that failed evaluation, iterating until all agents pass or five refinement steps are reached.
+5. **Author and submit** (finalize): no wiki element named. The teacher further authors the refined problem before submitting it.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 
 - [Four specialized evaluation agents for LLM-generated problems](four-specialized-evaluation-agents-llm-problems.md)

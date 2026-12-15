@@ -40,6 +40,15 @@ The conflict resolution learning model is a model that "can build students’ ab
 - [Conflict Resolution Model Beats Conventional Civic Outcomes](../claims/conflict-resolution-model-beats-conventional-civic-outcomes.md) [+M]
 - [Model Assessment Interaction Civic Outcomes](../claims/model-assessment-interaction-civic-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identification** (Frame problem): no wiki element named. Students identify socio-cultural problems in their community.
+2. **Exploration** (Investigate): no wiki element named. Students explore the socio-cultural issue they have identified.
+3. **Explanation** (Explain): no wiki element named. Students present and explain their work to others.
+4. **Conflict negotiation** (Negotiate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Teams negotiate the conflict together.
+5. **Conflict resolution** (Resolve): no wiki element named. Students take action to resolve the socio-cultural conflict.
+6. **Reflection** (Reflect): no wiki element named. Students reflect on the negotiation and resolution process.
+
 ## Related Designs
 - 
 

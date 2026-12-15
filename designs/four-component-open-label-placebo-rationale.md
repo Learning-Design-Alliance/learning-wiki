@@ -40,6 +40,13 @@ The article distills its open-label placebo rationale into four components, argu
 ### Claims
 - Open Label Placebo Greater Ibs Global Improvement [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Truthful rationale** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). The provider opens the scripted talk by giving patients an accurate account of what is known about placebo effects.
+2. **Suspend disbelief** (Open): no wiki element named. The provider encourages patients to set aside skepticism and accept that placebos can work even when taken openly.
+3. **Realistic expectancy** (Set expectations): no wiki element named. The provider gives instructions that foster a positive but realistic expectancy for symptom improvement.
+4. **Ritual adherence** (Direct): [Procedural Information](../elements/procedural-information.md). The provider gives directions to adhere to the medical ritual of pill taking.
+
 ## Related Designs
 - 
 

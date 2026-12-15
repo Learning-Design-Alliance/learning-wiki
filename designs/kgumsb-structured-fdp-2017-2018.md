@@ -39,6 +39,13 @@ The FDP is a multi-workshop programme designed by the Faculty of Postgraduate Me
 ### Claims
 - [Fgd Fdp Acceptance Workplace Shift Bhutan](../claims/fgd-fdp-acceptance-workplace-shift-bhutan.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Need assessment** (Diagnose needs): no wiki element named. Designs the programme from an assessment of what faculty need.
+2. **Expert-reviewed workshops** (Deliver content): no wiki element named. Runs multi-workshop sessions in Bhutan and abroad, with content approved by international medical education experts.
+3. **Extended practice period** (Build expertise): [Practice](../elements/practice.md). Gives faculty twelve months to develop expertise through experience and workplace-based learning.
+4. **Peer coaching and feedback** (Refine practice): [Feedback](../elements/feedback.md). Supports teachers with peer coaching, learner feedback, and online learning during the workplace phase.
+
 ## Related Designs
 - 
 

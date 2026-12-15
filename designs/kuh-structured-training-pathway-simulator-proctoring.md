@@ -39,6 +39,13 @@ A sequenced training pathway used at Karolinska University Hospital to introduce
 ### Claims
 - [Institutional Proficiency 124 133 Cases](../claims/institutional-proficiency-124-133-cases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulator training** (automate basics): [Simulation](../elements/simulation.md). Surgeons new to robotic liver surgery complete at least 30 hours of robotic simulator training.
+2. **Procedure training series** (learn procedure): [Procedural Learning](../elements/procedural-learning.md). Surgeons complete the Surgeon-Led Procedure Training Series (TR 300) at the Orsi Academy.
+3. **Case observation** (observe experts): [Demonstration](../elements/demonstration.md). Surgeons observe robotic liver cases at the experienced UMCU center before operating.
+4. **On-site proctoring** (supervised performance): [Guided Practice](../elements/guided-practice.md). Surgeons take up console surgery at KUH across multiple rounds of on-site proctoring.
+
 ## Related Designs
 - 
 

@@ -47,6 +47,14 @@ A virtual TBL session delivered in the Meta Horizon Workroom with Meta Quest 2 h
 - [Mhw Tbl Collaboration Theme](../claims/mhw-tbl-collaboration-theme.md) [+M]
 - [Mhw Tbl Technical Challenges Theme](../claims/mhw-tbl-technical-challenges-theme.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Individually read the assigned pharmacology materials before the session.
+2. **Introduction and headset training** (orient): no wiki element named. Get introduced to the session and train on the Quest 2 headsets and Meta Horizon Workroom.
+3. **Team case application** (apply): [Case-Based Learning](../elements/case-based-learning.md). Collaborate as avatars on the hypertension pharmacology case scenario using 3D models and shared whiteboards.
+4. **Facilitated discussion and feedback** (discuss): [Immediate Feedback](../elements/immediate-feedback.md). Discuss the case while faculty facilitate and give immediate feedback.
+5. **Post-session questionnaire** (assess): no wiki element named. Complete a questionnaire after the session.
+
 ## Related Designs
 - 
 

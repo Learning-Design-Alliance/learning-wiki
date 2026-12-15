@@ -44,6 +44,13 @@ This lesson-level practice sends students pre-recorded videos and slides with qu
 - [Lpq Aided Lecture Comprehension](../claims/lpq-aided-lecture-comprehension.md) [+M]
 - [Lpq Kept Students Engaged Motivated](../claims/lpq-kept-students-engaged-motivated.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-study videos** (Deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students watch pre-recorded videos and review slides before each lecture to pre-study the material.
+2. **Unanswered pre-lecture quizzes** (Prime and probe): [Quizzes](../elements/quizzes.md). Students attempt quizzes distributed with the pre-study materials that deliberately give no answers.
+3. **In-lecture LPQ polls** (Check understanding): [Formative Assessment](../elements/formative-assessment.md). Students answer fact-based LPQ questions via live polling every 15-20 minutes during the lecture.
+4. **Live explanations and discussion** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). The instructor follows each poll with live explanations and discussions of the answers.
+
 ## Related Designs
 - 
 

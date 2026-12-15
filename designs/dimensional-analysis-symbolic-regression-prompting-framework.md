@@ -43,6 +43,13 @@ The article's organising framework treats symbolic regression — finding a huma
 - [Single Stage Rayleigh Fewer Prompts](../claims/single-stage-rayleigh-fewer-prompts.md) [+M]
 - [Dimensional Analysis Prompting Good Accuracy](../claims/dimensional-analysis-prompting-good-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Supply data and dimensions** (prepare inputs): no wiki element named. Provide the prompt with regressors and response variables carrying their dimensions, plus a dataset of variable values.
+2. **Rayleigh formulation** (structure equation): no wiki element named. Express the dependent variable as a power product of the independent variables and solve for dimensionally homogeneous exponents (Rayleigh variants).
+3. **Staged symbolic regression** (guided search): no wiki element named. Prompt the LLM across stages while dimensional analysis constrains its search to physically meaningful expressions.
+4. **Infer underlying principles** (interpret results): [Data Analysis](../elements/data-analysis.md). Read the human-readable formula to infer and understand the physics principles from the empirical data.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,18 @@ A semester-long subject in which only about twenty percent of lessons use tradit
 - [Robot Learning Enjoyment Difficulty](../claims/robot-learning-enjoyment-difficulty.md) [+M]
 - [Robot Programming Self Concept Gain](../claims/robot-programming-self-concept-gain.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the semester around a central group project in which teams of two-three take a robot-building problem, work out the algorithm and program, build and document the robot, and present video and slides to classmates for evaluation by teachers, peers and group members
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher explanation** (introduce): no wiki element named. Delivers traditional explanation and presentation for the minority of lessons.
+2. **Examples first** (orient): [Worked Examples](../elements/worked-examples.md). Introduces new material through examples rather than lecture.
+3. **Group problem solving** (practice): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Has students work in small groups on programming problems and tasks.
+4. **Robot project** (build): no wiki element named. Carries out the central group project of designing, programming and building a robot.
+5. **Presentation** (share): no wiki element named. Presents project documentation, video and slides to classmates.
+6. **Evaluation** (assess): no wiki element named. Judges the project by teachers, other students and group members.
+
 ## Related Designs
 
 - [Constructivist group projects structured across three weeks with mixed-ability groups](three-week-constructivist-group-project-cycle.md)

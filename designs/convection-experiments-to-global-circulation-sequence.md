@@ -41,6 +41,12 @@ This resource is organised as a three-part instructional sequence: two hands-on 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flying-flames experiment** (establish rising): [Experimentation](../elements/experimentation.md). Students use an open flame with a cardboard tube or tower to see that heated air rises above cooler air.
+2. **Sustained-convection experiment** (establish continuity): [Experimentation](../elements/experimentation.md). Students use a lamp as a continuous heat source and observe it sustaining a continuous convection stream.
+3. **Planetary-circulation worksheet** (transfer mechanism): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Students apply the same convection mechanism to the Intertropical Convergence Zone and Hadley cell on a worksheet.
+
 ## Related Designs
 - 
 

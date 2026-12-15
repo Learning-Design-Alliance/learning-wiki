@@ -49,6 +49,7 @@ The article develops a differentiation approach for teaching mathematics to gift
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): students select project topics aligned with their intelligence domains and run full project cycles—problem definition, method, and presentation—as the design's project-based learning environment
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): the approach diagnoses learners' intelligence profiles via an inventory and then varies content, process, and product around the same mathematics goals for gifted students
 
 ## Related Designs
 

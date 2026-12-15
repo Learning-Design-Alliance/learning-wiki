@@ -47,6 +47,18 @@ The article's blended neurology course divides teaching into three stages. Befor
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning each part of the neurology unit to the mode that serves it best — online preview materials and question-posting before class, in-person time reserved for detailed explanation and PBL case application rather than anatomy review, and online consolidation with homework and extended reading after class
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class online preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Watch the preview materials (PPT and flash GIFs of nervous system anatomy) released on the Xuexitong platform.
+2. **Posting difficult questions** (elicit questions): [Question Formulation](../elements/question-formulation.md). Post difficult questions online after watching the materials.
+3. **In-class method teaching** (instruct): [Direct instruction](../elements/direct-instruction.md). Receive offline teaching of localization diagnosis methods.
+4. **PBL case discussion** (apply): [Case-Based Learning](../elements/case-based-learning.md). Discuss cases with typical neurological signs in groups, with students as the main body.
+5. **Online in-class exercises** (practice): [In-Class Activities](../elements/in-class-activities.md). Complete online in-class exercises during the session.
+6. **After-class consolidation** (consolidate): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Complete online review of difficult parts along with homework and extended reading.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - Problem Based Learning

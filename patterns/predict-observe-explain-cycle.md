@@ -129,6 +129,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Inquiry-based friction learning path: qualitative exploration with prediction-test cycles followed by quantitative verification experiments](../designs/qualitative-then-quantitative-friction-inquiry-path.md)
 - [Laboratory session structure: introductory expectation-probing game, experiments, closing recap](../designs/quizziz-intro-game-lab-structure.md)
 - [Tufts minimal-instruction pendulum lab (Galileo challenge and meaning-making session)](../designs/tufts-minimal-instruction-pendulum-lab.md)
+- [Detective scaffolding framework: a three-phase instructional sequence grounded in ICAP, productive failure, anchored instruction, and Evidence-Centred Design](../designs/detective-scaffolding-three-phase-framework.md)
+- [Student-designed jerry-can emptying experiments as atypical experiments verifying theoretical emptying-time results](../designs/jerry-can-emptying-atypical-experiment.md)
+- [PEOE-scaffolded spectrometry demonstration series with pre-demo, demonstration, and post-demo questionnaires](../designs/peoe-scaffolded-spectrometry-demonstration-series.md)
+- [VCL lesson pattern pairing student-centered experiment design with process evaluation](../designs/vcl-student-centered-process-evaluation-pattern.md)
+- [Connect theoretical derivation, hands-on experiment, and open data analysis to teach quantum correlations through authentic scientific practice](../designs/wigner-inequality-theory-experiment-data-framework.md)
 
 ## Key Sources
 - Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9

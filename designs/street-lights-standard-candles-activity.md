@@ -44,6 +44,13 @@ A hands-on activity in which learners photograph a line of street lights along a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Photograph the lights** (collect data): no wiki element named. Learners photograph a line of street lights along a straight road with a DSLR camera.
+2. **Measure brightness** (analyze data): [Data Analysis](../elements/data-analysis.md). Learners measure the lights' apparent brightness with free image-processing software.
+3. **Infer distances** (apply law): [Application of Knowledge](../elements/application-of-knowledge.md). Learners infer distances from the measured brightnesses using the inverse-square law.
+4. **Check against maps** (validate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Learners compare their inferred distances against reference distances measured in Google Maps.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,16 @@ A second-semester E&M lab activity in which "students generate models of electro
 
 - [Transformed electrostatics courses score significantly higher on the CUE post-test than traditional lecture-based courses](../claims/cue-transformed-courses-higher-posttest.md) [+W]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running an electrostatics lab sequence in which student groups construct models of electrostatics from unexplained demonstrations, design experiments to test those models, and use them to predict other groups' outcomes
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unexplained demonstration** (present phenomenon): [Demonstration](../elements/demonstration.md). The instructor shows each group a different electrostatics set-up without explaining any aspect of it.
+2. **Model generation** (construct models): [Invention](../elements/invention.md). Groups brainstorm their own models of electrostatics to account for the unexplained demonstration they were shown.
+3. **Testing design** (test models): [Experimentation](../elements/experimentation.md). Each group designs experiments, controlling variables, to test the model it generated.
+4. **Cross-group prediction** (extend): no wiki element named. Groups extend the investigation by using their model to predict the outcomes of other groups' demonstrations.
+
 ## Related Designs
 
 - [Lens Inquiry: a full inquiry-cycle lab sequence from demonstrations through student-designed investigations to synthesis](lens-inquiry-lab-sequence.md)

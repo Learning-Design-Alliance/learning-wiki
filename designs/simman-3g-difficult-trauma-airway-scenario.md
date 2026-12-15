@@ -40,6 +40,12 @@ A standardized simulated difficult airway scenario built on SimMan 3G high-fidel
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarization** (prepare): no wiki element named. Complete a familiarization session and watch a training video before testing.
+2. **Simulated trauma intubation** (perform): [Simulation](../elements/simulation.md). Intubate the tongue-swollen, collar-immobilized manikin on a flat-ground stretcher using a size #7 ETT.
+3. **Timed assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Are timed from laryngoscope pickup to confirmed tracheal intubation, failing if not intubated within 90 seconds.
+
 ## Related Designs
 - 
 

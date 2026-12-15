@@ -43,6 +43,14 @@ A deployed support platform for a large online internship programme that routes 
 - [Peer Answering Fast 70 Percent Within One Hour](../claims/peer-answering-fast-70-percent-within-one-hour.md) [+M]
 - [Corpus Coverage 8 Percent Person Resolved Queries](../claims/corpus-coverage-8-percent-person-resolved-queries.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Raise query** (ask): no wiki element named. The participant raises an operational onboarding query about eligibility, documentation, scheduling or pending-submission status.
+2. **AI-first answer** (first-line answer): [Procedural Information](../elements/procedural-information.md). The platform routes the raised query first to an AI chatbot that answers only from the curated corpus of verified FAQ entries.
+3. **Peer answering** (peer answer): [Provide guidance](../elements/provide-guidance.md). Queries then pass to a peer layer where any participant may answer.
+4. **Moderated release** (vet): no wiki element named. Peer answers pass through administrator acceptance and senior-administrator final approval before release to the asker.
+5. **Administrator escalation** (escalate): no wiki element named. Queries not resolved by the chatbot or peers are handled by administrators or the scripted facility.
+
 ## Related Designs
 
 - [Custom AI assistants with curated legal knowledge bases, queried in de-identified form](custom-ai-legal-knowledge-base-assistant.md)

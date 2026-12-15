@@ -44,6 +44,21 @@ NanoTechStart is a collaborative project activity modeled after the HealthStart 
 - [Gamification Activity Satisfaction Nanogames Nanotechstart](../claims/gamification-activity-satisfaction-nanogames-nanotechstart.md) [+M]
 - [Gamification Perceived Soft Skills Improvement](../claims/gamification-perceived-soft-skills-improvement.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): teams launch from an authentic driving problem (applying cutting-edge nanotechnology to a real biomedical need), sustain inquiry through the curated article database and mentoring to build a tangible product (application proposal, elevator pitch, video), and present it to a panel of faculty and industry experts for evaluation
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students choose their project topic from an instructor-curated menu of nanotechnology articles, refine a proposal through guided mentoring and brainstorming feedback, and culminate in a public pitch/defense before an expert panel with peer voting
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team topic selection** (Orient): no wiki element named. Teams of 2-3 students choose cutting-edge nanotechnology from an instructor-curated article database.
+2. **Proposal development** (Frame problem): no wiki element named. Teams develop a biomedical application proposal from the selected nanotechnology.
+3. **Mentoring and brainstorming** (Support): no wiki element named. Teams work on their proposal with guided mentoring and brainstorming.
+4. **Pitch and video crafting** (Produce): no wiki element named. Teams craft an elevator pitch and a video presentation of their proposal.
+5. **Video submission** (Submit): [Submission](../elements/submission.md). Teams upload their video presentation by the deadline one week before the final session.
+6. **Investment pitch session** (Perform): [Simulation](../elements/simulation.md). Teams pitch before a panel of faculty and industry experts in a simulated venture capital session.
+7. **Democratic voting** (Decide): [Decision-Making](../elements/decision-making.md). After the pitches, participants vote democratically on the presentations.
+8. **Grading** (Assess): [Summative Assessment](../elements/summative-assessment.md). The activity counts toward the continuous evaluation grade, with a bonus for the student coordinator.
+
 ## Related Designs
 - 
 

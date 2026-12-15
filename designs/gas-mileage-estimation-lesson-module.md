@@ -42,6 +42,15 @@ A worked lesson that estimates a car's gas mileage through air resistance, Reyno
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motivate with Navier–Stokes** (motivate): [Direct instruction](../elements/direct-instruction.md). The instructor presents the Navier–Stokes equations first to motivate the simpler method.
+2. **Pose the energy question** (pose problem): [Problem Presentation](../elements/problem-presentation.md). The lesson proceeds from the question of where gasoline energy goes.
+3. **Estimate the drag** (work estimation): [Worked Examples](../elements/worked-examples.md). The worked lesson estimates gas mileage through air resistance and Reynolds numbers.
+4. **Checks and thought experiments** (probe understanding): [Conceptual Questioning](../elements/conceptual-questioning.md). Checks and thought experiments are interleaved as designed through the estimation.
+5. **Predict the mileage** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). The estimation culminates in a mileage prediction for the car.
+6. **Follow-up at 80 mph** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). A follow-up question extends the result to driving 80 mph.
+
 ## Related Designs
 - 
 

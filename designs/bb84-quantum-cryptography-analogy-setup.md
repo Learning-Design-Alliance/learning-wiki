@@ -39,6 +39,13 @@ A hands-on quantum key distribution teaching apparatus using the BB84 protocol, 
 ### Claims
 - [Hands On Crypto Setup Improved Retention](../claims/hands-on-crypto-setup-improved-retention.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the analogy setup** (simulate): [Concrete Modeling](../elements/concrete-modeling.md). Operate the pulsed-laser, beam-splitter, and detector apparatus that simulates single-photon detection.
+2. **Distribute the key** (practice): [Simulation](../elements/simulation.md). Use the BB84 protocol hands-on to distribute a key between 2 parties.
+3. **Eavesdropper scrambles the key** (disrupt): no wiki element named. See how an eavesdropper scrambles the distributed key.
+4. **Detect the eavesdropper** (verify): [Data Analysis](../elements/data-analysis.md). Compare their parts of the key to detect the eavesdropper.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,14 @@ The article introduces the metric equation as "a space-time extension of Pythago
 - Classical Kinematics Mostly Exact Anyspeed [+M]
 - Proper Variables Frame Invariants [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the metric equation** (introduce): no wiki element named. Introduces the metric equation as a space-time extension of Pythagoras' Theorem with traveler-time as the invariant.
+2. **Corollary variables and equation set** (extend): no wiki element named. Presents the three corollary variables and an equation set patterned after the classical one.
+3. **Work in one map-frame** (situate): no wiki element named. Sticks to one map-frame with its tangible Cartesian map and synchronized clocks.
+4. **Learn traveler time at high speed** (consolidate): no wiki element named. Students learn most of what they need about traveler time at high speed.
+5. **Tackle multi-frame relativity** (prepare): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Moves on to multi-frame relativity only after the anyspeed foundation is established.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ The article organizes its debriefing protocol around clinical reasoning attribut
 ### Claims
 - [Debriefing Protocol Cvi 092](../claims/debriefing-protocol-cvi-092.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Perception** (Surface noticing): no wiki element named. Asks core debriefing questions matched to the perception stage so learners voice what they perceived in the patient problem.
+2. **Information processing** (Examine processing): no wiki element named. Guides learners through sequenced core questions at the information-processing stage of the debriefing.
+3. **Analysis** (Analyze reasoning): no wiki element named. Pushes learners with core questions at the analysis stage to examine how they worked through the case.
+4. **Deliberation** (Weigh options): no wiki element named. Uses core questions at the deliberation stage so learners weigh and justify their clinical decisions.
+5. **Metacognition** (Reflect on thinking): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Closes the debriefing with core questions at the metacognition stage so learners examine their own thought processes.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

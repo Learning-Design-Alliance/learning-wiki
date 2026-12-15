@@ -41,6 +41,16 @@ The flipped classroom was operationalised by assigning each student a task chain
 ### Claims
 - [Flipped Classroom Pilot Produces Four Mm Learning Paths](../claims/flipped-classroom-pilot-produces-four-mm-learning-paths.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a tool** (select): no wiki element named. Each student chooses a different multimedia tool, promoting cooperation.
+2. **Learn the tool** (self-study): no wiki element named. The student independently learns to use the chosen MM tool before class, requiring active learning.
+3. **Design a learning path** (apply): [Application](../elements/application.md). The student designs a physics-lab learning path in which the tool helps learning.
+4. **Peer-share** (share): no wiki element named. The student shares the path by peer communication with explicit remarks on methodological choices, strengths and weaknesses, in a participate lesson with mandatory written worksheets.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

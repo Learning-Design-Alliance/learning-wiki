@@ -38,6 +38,13 @@ The study's experimental intervention is a training program defined as "a set of
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual hat sessions** (skill-building): no wiki element named. Trains learners in each of the six hats in its own individual session.
+2. **Merged application sessions** (apply): [Practice](../elements/practice.md). Has learners apply all six hats together in comprehensive application sessions.
+3. **Discussion session** (reflect): [Class Discussion](../elements/class-discussion.md). Closes the training with a discussion session.
+4. **Post-test** (measure): [Assess performance](../elements/assess-performance.md). Administers the post-test to measure the training's outcomes.
+
 ## Related Designs
 - 
 

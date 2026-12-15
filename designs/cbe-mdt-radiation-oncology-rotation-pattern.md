@@ -48,6 +48,19 @@ A 12-week rotation design in which weekly multidisciplinary teaching sessions ar
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](../claims/bi-rct-cbl-higher-posttest-scores-satisfaction.md) [+W]
 - [MDT-CDIO integrated teaching yields higher student satisfaction across all five evaluated dimensions than traditional teaching](../claims/mdt-cdio-higher-satisfaction-all-dimensions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Multidisciplinary teaching sessions** (instruct): no wiki element named. Attend weekly sessions delivered by radiation oncologists, medical physicists, radiobiologists, and oncology nurses built around clinical case presentations, treatment planning exercises, and collaborative decision-making simulations.
+2. **Simulation training modules** (practice): [Simulation](../elements/simulation.md). Work through biweekly simulation-based training modules.
+3. **Structured formative assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Complete the structured formative assessments paired with each simulation module.
+4. **Individualized faculty feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive individualized feedback from faculty on assessment performance.
+5. **Small-group discussion and peer evaluation** (review): [Peer Review](../elements/peer-review.md). Discuss in small groups and evaluate peers through peer-to-peer evaluations.
+6. **Continuous competency tracking** (track mastery): [Assess performance](../elements/assess-performance.md). Have competency achievement tracked continuously against internationally recognized learning outcomes.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [Fixed disease-module curriculum architecture combining contouring, structured plan review, MDT debriefing and narrative feedback](fixed-disease-module-curriculum-architecture.md)

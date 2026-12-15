@@ -45,6 +45,14 @@ The article defines a making project in its computational physics course with a 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): structuring the making project as an iterative modeling cycle in which students build a computational model of their constructed physical artifact, collect quantitative data (video capture and tracking), compare simulated against experimental results, and revise through critique and iteration
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open-ended prompt** (launch): no wiki element named. Receive an open-ended prompt that invites exploration rather than a particular scenario.
+2. **Build the artifact** (construct): no wiki element named. Construct a physical artifact from provided and found materials.
+3. **Characterize the phenomena** (measure): no wiki element named. Quantitatively characterize the artifact's phenomena using video capture and tracking software.
+4. **Model computationally** (model): [Simulation](../elements/simulation.md). Produce a computational model of the constructed physical artifact.
+5. **Critique and iterate** (revise): [Model Revision](../elements/model-revision.md). Compare simulated against experimental results and revise through critique and iteration.
+
 ## Related Designs
 - 
 

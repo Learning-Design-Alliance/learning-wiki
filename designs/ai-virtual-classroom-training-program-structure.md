@@ -39,6 +39,13 @@ The training program divided field-training and teaching skills into three secti
 ### Claims
 - [Virtual Classrooms Ai Develop Field Training Skills](../claims/virtual-classrooms-ai-develop-field-training-skills.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual-classroom onboarding** (onboarding): [Provide guidance](../elements/provide-guidance.md). Three introductory Blackboard sessions explain the mechanism of dealing with the AI-equipped virtual classroom before training starts.
+2. **Theoretical skills section** (build foundations): [Practice](../elements/practice.md). Student teachers prepare daily and quarterly plans and solve problems using scientific-research steps.
+3. **Micro-teaching section** (rehearse teaching): [Role-Playing](../elements/role-playing.md). The student teacher gives a class situation inside the virtual classroom via Blackboard.
+4. **Observed class session** (observe & feedback): [Immediate Feedback](../elements/immediate-feedback.md). The student teacher's real class session is attended, observed, and given immediate feedback.
+
 ## Related Designs
 - 
 

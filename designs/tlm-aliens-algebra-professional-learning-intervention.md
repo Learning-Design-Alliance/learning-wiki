@@ -43,6 +43,11 @@ The experimental condition implemented the Thinking Like Mathematicians study, a
 - No Intervention Effect 2E Characteristics Beliefs [~M]
 - [Interaction 2E Pedagogical Programming Control Increased](../claims/interaction-2e-pedagogical-programming-control-increased.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Onsite professional learning** (prepare): no wiki element named. Teachers participate in 2 days of sessions examining lessons, student work samples, and gifted identification for 2e and CLED students.
+2. **Unit implementation** (enact): [Structured pedagogy package: student books, teachers' guides, and teacher professional development](../elements/el-structured-pedagogy-package.md). Teachers teach the 16-lesson pre-differentiated algebra unit, following a provided pacing chart for 5-week or 4-month implementation.
+
 ## Related Designs
 - 
 

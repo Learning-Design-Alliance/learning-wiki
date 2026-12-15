@@ -45,6 +45,18 @@ SKIT is a murder-mystery game–based, role-play scenario simulation approach in
 - [Skit Higher Theory Osce Scores Emergency Rotation](../claims/skit-higher-theory-osce-scores-emergency-rotation.md) [+M]
 - [Skit Triage Accuracy Management Plan Decision Making](../claims/skit-triage-accuracy-management-plan-decision-making.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role assignment** (assign): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Residents take on distinct roles with clearly defined hierarchical tasks that bind responsibility and avoid the bystander effect.
+2. **Enter the script** (immerse): [Scenario-Based Learning](../elements/scenario-based-learning.md). Learners take up a murder-mystery script that releases key information in stages contingent on their actions.
+3. **Play the case** (enact): [Role-Playing](../elements/role-playing.md). Rotating residents play patients, family members, doctors, and nurses under instructor guidance.
+4. **Dynamic intervention** (disrupt): no wiki element named. Instructors trigger dynamic variable interventions in which NPCs create real conflicts learners must handle in role.
+5. **Debrief** (reflect): no wiki element named. The group debriefs the played scenario with instructor guidance after the game ends.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

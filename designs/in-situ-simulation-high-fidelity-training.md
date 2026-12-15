@@ -44,6 +44,11 @@ The article defines in-situ simulation as "simulated clinical scenarios in parti
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-situ scenario** (simulate): [Simulation](../elements/simulation.md). Learners run a simulated clinical scenario in their usual working environment.
+2. **Debrief** (reflect): [Debrief](../elements/debrief.md). The team debriefs the scenario after it ends, possibly outside the clinical space.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,20 @@ The CRUSH (Competition-based Rapid Ultrasound in Shock and Hypotension) design i
 - [Gamified Conventional No Interaction Pocus](../claims/gamified-conventional-no-interaction-pocus.md) [+M]
 - [Crush Participants Positive Gamification Perceptions](../claims/crush-participants-positive-gamification-perceptions.md) [+M]
 
+## Patterns Used
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): structures the 2-day POCUS workshop as an inter-team tournament: lecture modules brief content, persistent teams earn XP through sequenced quiz and hands-on game challenges, and a live leaderboard keeps standings publicly visible
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team lecture modules** (instruct): no wiki element named. Receive POCUS and RUSH protocol teaching in fixed teams, with quiz rounds breaking up the lectures.
+2. **Live quiz rounds** (assess): [Quizzes](../elements/quizzes.md). Compete as a team in Jeopardy-style FlipQuiz rounds between lecture modules.
+3. **XP and leaderboard race** (motivate): [Gamification](../elements/gamification.md). Earn XPs for correct answers and watch the live leaderboard, with half value for stealing after a miss.
+4. **Hands-on game stations** (practice): [Practice](../elements/practice.md). Acquire and interpret ultrasound images on simulated patients through competitive game stations.
+5. **Pre/post-test** (measure): [Assess performance](../elements/assess-performance.md). Sit the pre-test and post-test, kept separate from accumulated XP.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

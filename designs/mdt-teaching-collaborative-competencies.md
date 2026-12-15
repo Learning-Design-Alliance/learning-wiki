@@ -46,6 +46,12 @@ The article describes the multidisciplinary team approach as one that "integrate
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher satisfaction rates across learning interest, clinical thinking, team collaboration, and communication skills dimensions.](../claims/cbl-mdt-higher-satisfaction-rates-competency-domains.md) [+W]
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](../claims/cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case presentation** (Anchor): [Case-Based Learning](../elements/case-based-learning.md). Presents clinical cases in weekly interdisciplinary team sessions for trainees to analyze.
+2. **Treatment planning** (Practice): no wiki element named. Has learners work through treatment planning exercises within the multidisciplinary team.
+3. **Decision-making simulation** (Apply): [Simulation](../elements/simulation.md). Engages trainees in simulated team decision-making situated in authentic multidisciplinary contexts.
+
 ## Related Designs
 
 - [MDT-CDIO integrated teaching model: four-phase closed-loop clinical learning cycle with multidisciplinary role assignment](mdt-cdio-integrated-teaching-model.md)

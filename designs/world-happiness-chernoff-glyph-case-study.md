@@ -40,6 +40,12 @@ The case study refines data from 160 countries and designs Chernoff face style g
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Refine the data** (prepare): [Data Analysis](../elements/data-analysis.md). Refine the 2024 World Happiness data to 160 countries, filling missing fields from earlier years and merging the two Congo entries.
+2. **Design the glyphs** (create): [Creating Visual Representations](../elements/creating-visual-representations.md). Design Chernoff face style glyphs in processing.org with the Handy sketch-rendered library.
+3. **Arrange the faces** (compose): no wiki element named. Arrange the faces alphabetically rather than by Cantril ladder score, making countries easy to locate and the data-art piece more interesting.
+
 ## Related Designs
 - 
 

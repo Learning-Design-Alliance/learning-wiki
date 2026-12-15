@@ -45,6 +45,18 @@ The article's blended learning intervention combines 'internet plus' resources w
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): The design splits the course between online pre-class work (videos, handouts, knowledge maps, advance questions sent a week ahead) and in-person sessions devoted to subgroup debriefing, instructor feedback, and summary, with the online part supported by review resources for self-regulation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class materials** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Receive short videos, handouts, knowledge maps, and advance questions one week before class.
+2. **Subgroup slide creation** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Self-form into subgroups and create debriefing slides of learning outcomes.
+3. **Subgroup debrief** (present): no wiki element named. Debrief their learning outcomes to the class in in-person subgroup sessions.
+4. **Instructor scoring** (assess): [Assess performance](../elements/assess-performance.md). Have reports commented on and scored by the instructor.
+5. **Targeted summary** (consolidate): no wiki element named. Hear a detailed instructor summary aimed at common problems.
+6. **Review resources** (review): no wiki element named. Take away multimedia resources distributed for review.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

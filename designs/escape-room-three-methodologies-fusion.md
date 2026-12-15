@@ -45,6 +45,17 @@ The article frames the educational escape room as a hybrid active methodology: i
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): The design's core sequence is exactly this pattern: a teacher-designed, time-boxed, team-based escape room in which Master's students solve a chain of content puzzles (linear, open, or multilinear) toward the escape goal, to activate engagement and assimilate didactic content through problem solving
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Flipped preparation** (prepare): no wiki element named. Watch the video and take in the instructions that organise the escape room.
+2. **Initial problem** (launch): [Problem Presentation](../elements/problem-presentation.md). Confront the posed problem that drives the room's challenges.
+3. **Collaborative puzzle chain** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work as a team through the teacher-designed chain of content puzzles.
+4. **Escape under time** (achieve): no wiki element named. Race the time limit toward the clear goal of escaping the room.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Gamification
 - Problem Based Learning

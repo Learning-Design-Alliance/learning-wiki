@@ -43,6 +43,15 @@ The article describes the generative learning model as one that actively integra
 ## Patterns Used
 - [Develop Understanding](../patterns/develop-understanding.md): running its grade-11 motion-dynamics lessons as a conceptual-change sequence: orientation elicits prior ideas, cognitive conflict exposes misconceptions, disclosure builds the scientific conception, and construct/application/reflection apply and check it with feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Activates prior knowledge and motivation.
+2. **Cognitive conflict** (challenge): [Cognitive Conflict](../elements/cognitive-conflict.md). Poses challenging questions that expose misconceptions.
+3. **Disclosure** (construct): [Generative Processing](../elements/generative-processing.md). Guides students in constructing concepts toward scientific conceptions.
+4. **Construct** (explore): [Experimentation](../elements/experimentation.md). Rebuilds situations and solves ambiguous problems, including experiments.
+5. **Application** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Solves problems with feedback.
+6. **Reflection-evaluation** (evaluate): no wiki element named. Provides feedback to support learning outcomes.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,16 @@ The article's organizing framework is a seven-part scheme spanning the definitio
 - [Tolerance Index Eg 34 Percent Vs Cg 5 Percent](../claims/tolerance-index-eg-34-percent-vs-cg-5-percent.md) [+M]
 - [Eg Gains Four Tolerance Qualities](../claims/eg-gains-four-tolerance-qualities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define tolerance** (frame): [Conceptual Overviews](../elements/conceptual-overviews.md). Ground the work in the scheme's definition of social tolerance as benevolent respect for differences.
+2. **Set the formation goal** (orient): no wiki element named. Aim formation at understanding social differences while taking an active negative attitude toward asocial behavior.
+3. **Study subcultures** (build knowledge): no wiki element named. Build familiarity with the history, culture and social interaction of subcultures as the scheme's content.
+4. **Engage interactively** (practice): no wiki element named. Work through the content via the interactive methods the scheme prescribes.
+5. **Redirect energy** (channel): no wiki element named. Have group energy redirected by the substitution mechanism into socially significant creative activity.
+6. **Address causes** (intervene): no wiki element named. Influence the causes of asocial behavior that underlie intolerance.
+7. **Apply criteria** (evaluate): [Summative Assessment](../elements/summative-assessment.md). Judge formation of tolerance against the scheme's criteria of moral values, tolerance index and conflict-related competence.
+
 ## Related Designs
 - 
 

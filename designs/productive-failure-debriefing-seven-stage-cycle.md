@@ -47,6 +47,20 @@ This pattern organizes a clinical skills course around productive failure's gene
 - [Productive Failure Debriefing Higher Picc Skill Scores](../claims/productive-failure-debriefing-higher-picc-skill-scores.md) [+M]
 - [Productive Failure Debriefing Problem Solving Styles](../claims/productive-failure-debriefing-problem-solving-styles.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theme introduction** (orient): [Problem Scenario](../elements/problem-scenario.md). The teacher introduces typical cases and learning tasks before class.
+2. **Group inquiry** (explore): [Team-Based Inquiry](../elements/team-based-inquiry.md). Groups attempt complex problems together.
+3. **Production** (generate): [Creating Visual Representations](../elements/creating-visual-representations.md). Groups produce mind maps, flow charts and explanation videos.
+4. **Video review** (replay): no wiki element named. Learners identify key failure samples through video review.
+5. **Peer and self debrief** (reflect): no wiki element named. Peers and learners themselves debrief the reproductions.
+6. **Teacher guidance** (scaffold): [Structured Questioning](../elements/structured-questioning.md). The teacher intervenes through inspection, questioning, and guidance during debriefing.
+7. **Evaluation** (consolidate): [Debrief](../elements/debrief.md). Teacher-guided evaluation summarizes the debrief and closes the cycle.
+
+## Principles Applied
+- [Productive Failure](../principles/productive-failure.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

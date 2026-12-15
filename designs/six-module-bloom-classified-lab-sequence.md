@@ -45,6 +45,14 @@ The tiers are realised as six modules (M1 data engineering through M6 deployment
 - [Student-authored PeerWise questions spanned all six revised-Bloom cognitive levels, with Clinical Pharmacology questions skewed toward lower levels](../claims/peerwise-question-cognitive-level-distribution.md) [~W]
 - [Pharmacology assessment action verbs are weighted towards the Understand tier of Bloom's revised taxonomy, a pattern unchanged across programmes and years of study](../claims/pharmacology-assessment-verbs-weighted-understand-tier.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unit documentation** (orient): no wiki element named. Work through each unit's common format of clinical rationale, failure modes and ethical notes.
+2. **Reference implementation** (study model): no wiki element named. Read the accompanying reference implementation for each unit without submitting it.
+3. **Foundation units** (apply): no wiki element named. Build apply-level foundation skills in multimodal data engineering.
+4. **Design units** (analyse/evaluate): no wiki element named. Design multimodal fusion at the analyse and evaluate tiers.
+5. **Translation units** (create): [Simulation](../elements/simulation.md). Create deployment translations, culminating in M6's clinical simulation.
+
 ## Related Designs
 
 - [Six-module Bloom's taxonomy sequence with Mastery Learning formative-assessment retakes at an 80% threshold](bloom-mastery-pcp-module-design.md)

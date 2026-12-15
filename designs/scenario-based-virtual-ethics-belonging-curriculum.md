@@ -41,6 +41,13 @@ The intervention followed a weekly scenario-based design in which expert-approve
 ### Claims
 - [Eportfolio Forum Increase Ethical Behavior Scores](../claims/eportfolio-forum-increase-ethical-behavior-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly scenario** (present): [Scenario-Based Learning](../elements/scenario-based-learning.md). Encounter the week's expert-approved scenario on professional belonging or ethical behaviors posted in the virtual space.
+2. **Questions and comments** (inquire): [Question Formulation](../elements/question-formulation.md). Send questions and comments about the scenario to the professor.
+3. **Individual feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive individual feedback from the professor and use it for rethinking.
+4. **Peer critique** (discuss): [Peer Discussion](../elements/peer-discussion.md). Express and criticize peers' opinions in the forum under professor guidance.
+
 ## Related Designs
 - 
 

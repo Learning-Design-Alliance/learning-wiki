@@ -41,6 +41,15 @@ Each intervention session followed a fixed three-phase structure. As printed, "W
 ### Claims
 - 32 Game Ef Play Program [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activation** (Energize): [Exercise Breaks](../elements/exercise-breaks.md). Opens each session with a short singing-and-dancing activity to activate the children.
+2. **Collective EF game** (Practice): [In-Class Activities](../elements/in-class-activities.md). Has the whole class play a collective game targeting one executive-functions component.
+3. **Metacognitive closing** (Reflect): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Closes with a metacognition-focused activity, including mindfulness principles, so children learn a general way to approach tasks.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

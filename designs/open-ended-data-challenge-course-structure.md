@@ -43,6 +43,13 @@ The course's second part is built on three one-week individual “data challenge
 - [Dc1 Dc2 Grades Mildly Correlated Complementary Skills](../claims/dc1-dc2-grades-mildly-correlated-complementary-skills.md) [+M]
 - [Dc1 Dc3 Revision Significant Grade Gains Com Viz Tech](../claims/dc1-dc3-revision-significant-grade-gains-com-viz-tech.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided data challenge (DC1)** (guided practice): [Guided Practice](../elements/guided-practice.md). Work the full get–clean–explore–model–interpret pipeline on an open-ended data challenge under full supervision.
+2. **Autonomous data challenge (DC2)** (independent application): [Independent Study](../elements/independent-study.md). Repeat the pipeline on a new one-week individual challenge with responsibility shifted to the learner.
+3. **Optional data challenge (DC3)** (independent consolidation): [Independent Study](../elements/independent-study.md). Optionally undertake a third fully autonomous challenge after DC1's demands.
+4. **LaTeX report** (submission): [Submission](../elements/submission.md). Cap each challenge with a three-page report of the results achieved with the student's own graphics and figures.
+
 ## Related Designs
 - 
 

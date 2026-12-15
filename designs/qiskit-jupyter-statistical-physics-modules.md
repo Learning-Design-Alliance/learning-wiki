@@ -41,6 +41,14 @@ Two classroom-ready modules implemented in Qiskit within Jupyter notebooks, rele
 - Quantum Walk Ballistic Double Peaked Distribution [+M]
 - Quantum Circuit Zero Temperature Ising Metropolis Like [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Quantum random walk module** (build circuits): no wiki element named. Works through the walk notebook covering the Hadamard coin, shift operator, and position/ancilla registers.
+2. **Ising model module** (build circuits): no wiki element named. Works through the quantum-circuit Ising notebook with its zero-temperature spin-flip protocol in 1D and layered 2D.
+3. **Simulate** (run): [Simulation](../elements/simulation.md). Executes the built circuits on the Aer simulator.
+4. **Collect statistics** (gather data): [Data Analysis](../elements/data-analysis.md). Gathers outcome statistics from the simulated circuit runs.
+5. **Compare histograms** (compare): [Comparing Cases](../elements/comparing-cases.md). Compares the classical and quantum outcome histograms to see interference effects.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,16 @@ The article proposes a model in which resident autonomy is implemented through a
 - [Resident Imn Longer Operative Time Similar Revision Stay](../claims/resident-imn-longer-operative-time-similar-revision-stay.md) [+M]
 - [Attending Cases More Complex Pre Matching](../claims/attending-cases-more-complex-pre-matching.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Competency gate** (Qualify): [Competency-Based Learning](../elements/competency-based-learning.md). Residents pass exams, evaluations, and coursework to qualify for independent operating.
+2. **Preoperative review** (Review): [Provide guidance](../elements/provide-guidance.md). An attending reviews the case before the resident-led procedure.
+3. **Resident-led procedure** (Perform): [Whole-task performance](../elements/whole-task-performance.md). The resident leads the operation with an attending available on call as backup.
+4. **Postoperative feedback** (Feedback): [Formative Assessment](../elements/formative-assessment.md). The department reviews postoperative quality and safety and feeds back on the resident's performance.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

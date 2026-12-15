@@ -41,6 +41,12 @@ GITM is described as "a teaching method that enables students to acquire knowled
 - [Gitm Beats Conventional Light Sound Waves](../claims/gitm-beats-conventional-light-sound-waves.md) [+M]
 - [Gitm Gender No Achievement Difference](../claims/gitm-gender-no-achievement-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept selection** (framing): no wiki element named. The teacher picks the concept the class will investigate.
+2. **Problem launch** (opening): [Problem Scenario](../elements/problem-scenario.md). The lesson opens with a question or problem posed for students to work on.
+3. **Guided investigation** (inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Students investigate under the teacher's guidance until they arrive at the solution themselves.
+
 ## Related Designs
 - 
 

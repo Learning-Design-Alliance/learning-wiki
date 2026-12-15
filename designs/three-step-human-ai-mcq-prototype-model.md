@@ -39,6 +39,12 @@ A goal-oriented conceptual model in which a teacher and several commonly availab
 - [Multi Step Prompt Model Mcq Prototypes](../claims/multi-step-prompt-model-mcq-prototypes.md) [+M]
 - [Distributing Prompts Among Ais Mcq](../claims/distributing-prompts-among-ais-mcq.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept mapping** (structure knowledge): [Concept Map](../elements/concept-map.md). The teacher prompts an AI to build a concept map from the educational text or learning objectives, then revises the output before the next prompt is set.
+2. **Question formulation** (formulate questions): [Question Formulation](../elements/question-formulation.md). The teacher prompts an AI to formulate real-world questions with correct one-phrase answers, with human revision before moving on.
+3. **MCQ generation** (generate MCQs): no wiki element named. The teacher prompts an AI to generate complete MCQs meeting nine quality criteria, with human revision closing the step.
+
 ## Related Designs
 - 
 

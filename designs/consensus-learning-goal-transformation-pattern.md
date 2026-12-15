@@ -41,6 +41,13 @@ The transformation process started by establishing new learning goals through mu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Faculty interviews** (gather input): no wiki element named. Collects individual input from physics faculty on what the transformed lab course should target.
+2. **Online survey** (broaden input): no wiki element named. Polls College of Engineering and Applied Sciences faculty at scale to widen the stakeholder base.
+3. **Round-table meetings** (negotiate views): [Consensus Building](../elements/consensus-building.md). Brings faculty together in meetings to negotiate differing viewpoints toward a shared set of goals.
+4. **Goal and assessment set** (fix targets): [Goal Setting](../elements/goal-setting.md). Establishes five broad learning goals, each paired with a named assessment instrument, as the course's reference point.
+
 ## Related Designs
 - 
 

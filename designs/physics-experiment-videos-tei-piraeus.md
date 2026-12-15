@@ -41,6 +41,13 @@ The article presents three videos (fluid viscosity, sound velocity, gamma-ray at
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory introduction** (present theory): [Conceptual Overviews](../elements/conceptual-overviews.md). Watch a short introductory part presenting the relevant theory for the experiment.
+2. **Experimental procedure** (demonstrate procedure): [Demonstration](../elements/demonstration.md). Observe the experimental procedure carried out for the experiment's specific scenario.
+3. **Guided measurement** (guide measurement): [Procedural Information](../elements/procedural-information.md). Follow the video's instructions to take the necessary measurements.
+4. **Analysis and calculation** (analyse data): [Data Analysis](../elements/data-analysis.md). Analyse the collected measurement data to calculate physical quantities such as viscosity, sound velocity and attenuation coefficient.
+
 ## Related Designs
 - 
 

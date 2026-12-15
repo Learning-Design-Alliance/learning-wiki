@@ -45,6 +45,13 @@ Componente instrucional do semestre de 2016: "Houve um total de cinco aulas em l
 - [A média final do semestre com planilhas foi aproximadamente um ponto maior, mas a diferença não permite conclusões porque as avaliações diferiram entre os anos](../claims/media-final-um-ponto-nao-conclusiva.md) [~W]
 - [As distribuições de conhecimento prévio das turmas de 2015 e 2016 não diferem significativamente, tornando válida a comparação entre os métodos](../claims/distribuicoes-iniciais-identicas.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intuitive presentation** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Apresenta o tópico intuitivamente com o Excel como ferramenta de visualização.
+2. **Guided practice** (practice): [Guided Practice](../elements/guided-practice.md). Pratica o tópico no laboratório com orientação, por cerca de 45 minutos.
+3. **Extra-class problem lists** (apply): [Practice](../elements/practice.md). Resolve listas extraclasse de cerca de uma hora sobre o tópico.
+4. **Theoretical lecture** (deepen): no wiki element named. Acompanha, na semana seguinte, a aula teórica em que o tópico é desenvolvido com mais rigor.
+
 ## Related Designs
 - 
 

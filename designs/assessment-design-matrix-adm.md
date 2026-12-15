@@ -43,6 +43,12 @@ The ADM is a tripartite structure that integrates graduate competencies, assessm
 ## Patterns Used
 - [Constructive Alignment](../patterns/constructive-alignment.md): the matrix aligns graduate competencies with the assessment strategies and methods that generate evidence of them
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify competencies** (Anchor): [Learning Goals](../elements/learning-goals.md). Identify the ICT graduate competencies the assessment must target before any strategy or method is chosen.
+2. **Select strategies** (Align): no wiki element named. Select assessment strategies informed by the identified competencies.
+3. **Choose methods** (Operationalize): [Assessment](../elements/assessment.md). Choose assessment methods guided by the strategies, which generate evidence of competency attainment.
+
 ## Related Designs
 - [GENESIS framework](../products/genesis-framework.md) — the institution-level reform framework proposed in the same article
 - [Assess the process over the product with staged tasks](../strategies/assess-process-over-product-staged-tasks.md) — one of the assessment strategies the matrix can select

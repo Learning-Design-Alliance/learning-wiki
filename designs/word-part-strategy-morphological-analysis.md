@@ -39,6 +39,13 @@ A vocabulary learning strategy in which learners break morphologically complex w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recall known word parts** (Activate prior knowledge): no wiki element named. Draw on learners' existing knowledge of common affixes and base words, which word analysis builds upon.
+2. **Break down the word** (Analyze structure): no wiki element named. Analyze newly encountered words by splitting them into prefixes, base words or roots, and suffixes.
+3. **Derive the meaning** (Infer meaning): no wiki element named. Use the identified word part components to work out the meaning of the new word.
+4. **Re-express and practice** (Apply the strategy): [Practice](../elements/practice.md). Practice re-expressing the meaning of the newly formulated word with the strategy's assistance.
+
 ## Related Designs
 - 
 

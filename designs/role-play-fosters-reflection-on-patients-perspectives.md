@@ -40,6 +40,12 @@ The article argues for pairing clerkship encounters with role-play because refle
 ### Claims
 - [Outpatient Narrative Irreproducibility](../claims/outpatient-narrative-irreproducibility.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Outpatient encounter** (experience): no wiki element named. Meets a real outpatient during the clerkship, gathering a narrative that can later be re-enacted.
+2. **Peer role-play** (re-enact): [Role-Playing](../elements/role-playing.md). Re-enacts the patient's narrative with peers in a facilitated session after the encounter.
+3. **Group discussion** (debrief): [Debrief](../elements/debrief.md). Joins a facilitated group discussion after the encounter to reflect on the patient's perspective.
+
 ## Related Designs
 - [Ambulatory Clerkship Peer Role Play Program](ambulatory-clerkship-peer-role-play-program.md)
 

@@ -41,6 +41,11 @@ The workshop follows a two-part design: first students learn about particles and
 ### Claims
 - [Music Choice Drives Student Ownership](../claims/music-choice-drives-student-ownership.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Particle moves** (embodied learning): [Act It Out](../elements/act-it-out.md). Students learn about particles and connect each one to a dance move, assimilating the names together with body movements.
+2. **Team choreography** (collaborative production): no wiki element named. Teams produce a choreography of a particle interaction, deciding the particles, choreography and music themselves while retaining at least one move from the first part.
+
 ## Related Designs
 - Particle Dance Workshop
 

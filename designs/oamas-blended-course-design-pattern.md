@@ -45,6 +45,14 @@ The course design pattern arranges a blended course in five parts matching the O
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning pre-class and post-class study to online platforms (MOOC, Chaoxing) while reserving in-class sessions and clinical internship for face-to-face teaching and practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Objectives** (orients): [Objective](../elements/objective.md). Sets macro knowledge/ability/quality goals plus per-lesson micro objectives across Bloom's six bands.
+2. **Activation** (activates): no wiki element named. Activates students physically, emotionally, and cognitively before new content.
+3. **Diversified teaching** (teaches): no wiki element named. Teaches through diversified methods (LBL, TBL, PBL, CBL) across pre-class, in-class, and post-class stages.
+4. **Assessment** (assesses): [Assess performance](../elements/assess-performance.md). Runs process-plus-final assessment with feedback aligned to low-order and high-order objectives.
+5. **Summary** (consolidates): [Concept Map](../elements/concept-map.md). Students lead a brief closing summary built from platform-generated hot words or mind maps.
+
 ## Related Designs
 - 
 

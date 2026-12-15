@@ -47,6 +47,18 @@ Discovery is "a term-long inquiry-focused learning model delivered by STEM gradu
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): structuring its term-long Grade 11–12 capstone-style team projects, where an authentic client problem launches sustained inquiry that produces milestone deliverables (proposal, progress report) and a poster and final presentation evaluated at a public symposium
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Client problem launch** (launch): [Problem Presentation](../elements/problem-presentation.md). Teams take on an authentic client problem that launches their term-long capstone-style inquiry.
+2. **Background essay** (research): [Research](../elements/research.md). Students investigate the background to their biomedical engineering problem and write a background essay.
+3. **Client meeting and proposal** (define): no wiki element named. Teams meet the client and turn the real-world problem into a project proposal.
+4. **Iterating project work** (inquire): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams of 3–4 carry the project forward, iterating between classroom work and four visits to university teaching facilities, and produce a progress report.
+5. **Poster symposium** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams produce a research poster and present it at a public symposium.
+6. **Final presentation and grading** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams deliver a final presentation that high school teachers assess as part of the course grade.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

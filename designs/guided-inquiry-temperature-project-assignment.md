@@ -39,6 +39,15 @@ A one-week project assignment for third graders titled 'Temperature Measurement'
 ### Claims
 - [Project Ibl Intel Posttest Significant Advantage](../claims/project-ibl-intel-posttest-significant-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group inquiry tasks** (Launch inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Small groups take on guided-inquiry tasks on temperature measurement.
+2. **Estimate and measure** (Gather data): [Investigate](../elements/investigate.md). Pupils estimate and then measure temperatures.
+3. **Thermometer and simulation experiments** (Test ideas): [Experimentation](../elements/experimentation.md). Groups experiment with a home-made thermometer and an interactive simulation.
+4. **Monitor temperatures** (Extend investigation): [Investigate](../elements/investigate.md). Pupils monitor outdoor and remote temperatures.
+5. **Record and evaluate data** (Organize findings): [Data Analysis](../elements/data-analysis.md). Groups record measurement values in a table and evaluate them.
+6. **Present results** (Share outcomes): no wiki element named. Groups present their results as a lecture or poster in a chosen format.
+
 ## Related Designs
 - 
 

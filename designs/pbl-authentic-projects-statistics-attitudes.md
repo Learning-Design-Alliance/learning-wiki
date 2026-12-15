@@ -43,6 +43,12 @@ The article recommends that statistics teaching replace textbook-based instructi
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Students define their own statistics projects by choosing variables and crafting research questions, work on them over an extended block in small groups, and present results to peers at the end of term
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Define the project** (frame inquiry): [Question Formulation](../elements/question-formulation.md). Select their own variables and craft research questions for a project drawn from real-life, familiar contexts.
+2. **Investigate** (gather and analyze): [Research](../elements/research.md). Collect and analyze their own data in small heterogeneous groups over about a month.
+3. **Present to peers** (share results): no wiki element named. Present their project results to peers at the end of term.
+
 ## Related Designs
 - 
 

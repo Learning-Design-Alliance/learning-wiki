@@ -49,6 +49,15 @@ A three-module simulation sequence delivered during a one-week respiratory rotat
 - [Clinical reasoning confidence did not differ significantly across the SP, HFS, and VR simulation methods](../claims/no-confidence-difference-clinical-reasoning-across-modalities-ajou.md) [~W]
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](../claims/vr-hfs-desaturation-confidence-gain.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **HFS respiratory distress scenario** (simulate): [Simulation](../elements/simulation.md). Work through an acute respiratory distress scenario on Laerdal's SimMan in a group of 2–3.
+2. **Group debriefing** (reflect): [Debrief](../elements/debrief.md). Examine the session in a 30-minute group debriefing with instructor feedback.
+3. **SP tuberculosis interview** (interview): [Simulation](../elements/simulation.md). Conduct a one-on-one focused history-taking interview with a standardized tuberculosis patient.
+4. **Group debriefing** (reflect): [Debrief](../elements/debrief.md). Examine the interview in a 30-minute group debriefing with instructor feedback.
+5. **VR sepsis scenario** (simulate): [Simulation](../elements/simulation.md). Manage a sepsis scenario in immersive VR using Sim-X and Oculus Quest 2.
+6. **Group debriefing** (reflect): [Debrief](../elements/debrief.md). Examine the VR session in a 30-minute group debriefing with instructor feedback.
+
 ## Related Designs
 
 - [Pragmatic weekly low-fidelity RCDP curriculum with rotating scenarios covering shared objectives and a formative capstone assessment](rcdp-weekly-icu-rotation-curriculum-pattern.md)

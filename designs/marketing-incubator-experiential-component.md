@@ -40,6 +40,20 @@ The marketing incubator is an optional final-exam replacement in a Consumer Beha
 ### Claims
 - [Marketing Incubator Participants Endscore Advantage](../claims/marketing-incubator-participants-endscore-advantage.md) [+W]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the semester-long client engagement as an authentic-problem launch (the real company's marketing challenges), sustained team inquiry (research), and production of tangible deliverables evaluated against the agreed scope with an end-of-semester presentation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Client engagement** (present): no wiki element named. Teams are given a real-world company and negotiate a scope of work for a portion of its marketing function.
+2. **Agency role** (frame): [Role-Playing](../elements/role-playing.md). Teams take on the role of a mock advertising agency with the professor serving as account executive.
+3. **Deliverable production** (execute): [Act](../elements/act.md). Teams produce the marketing deliverables agreed in the scope of work.
+4. **Grading against scope** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams are graded on their deliverables measured against the agreed scope, with extra credit for exceeding it.
+5. **Final presentation** (share): no wiki element named. Teams present their work informally at the end of the semester.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

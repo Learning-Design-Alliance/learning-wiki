@@ -42,6 +42,13 @@ Because PLCs without clarity of purpose may drift toward undirected planning or 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Structured collaborative work** (structure): [Collaborative Learning](../elements/collaborative-learning.md). Teachers work through Kanold's High-Leverage Team Actions so PLC time keeps a clear purpose instead of drifting.
+2. **Unit-focused mathematics work** (focus): no wiki element named. PLC activities are organized around a unit of study to keep the team's attention on mathematics.
+3. **Iterative improvement** (improve): [Self-Assessment](../elements/self-assessment.md). Teams use reflection rubrics and team logs to judge and grow their collective capacity over time.
+4. **Coached, monitored implementation** (support): [Provide guidance](../elements/provide-guidance.md). Coach guidance, PLC-leader meetings, and principal sessions scaffold the teams' ongoing collaborative work.
+
 ## Related Designs
 - 
 

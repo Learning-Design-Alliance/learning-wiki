@@ -42,6 +42,16 @@ The JAI Accelerator Physics course includes a design project that students must 
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): teams of first-year PhD students are launched on an authentic accelerator-design problem drawn from real projects under development, sustain work on it with minimal input to produce a design, and present the product to an audience at an open seminar
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational lectures** (prepare): no wiki element named. Completes a lecture course in accelerator physics across the first two academic terms before starting the project.
+2. **Real-project assignment** (present problem): [Problem Presentation](../elements/problem-presentation.md). Is assigned a design task tied to actual accelerator projects under development at other institutions.
+3. **Team design work** (construct solution): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). The team designs an accelerator and its main subsystems with minimal initial input under faculty supervision.
+4. **Open seminar presentation** (demonstrate): no wiki element named. Presents the team's design work in an open seminar at the JAI and at CERN.
+
 ## Related Designs
 - 
 

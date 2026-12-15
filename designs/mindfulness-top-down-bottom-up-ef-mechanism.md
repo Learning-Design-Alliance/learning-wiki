@@ -40,6 +40,15 @@ The article proposes that mindfulness training enhances executive function throu
 ### Claims
 - [Calm Space Dccs Cognitive Flexibility Improvement](../claims/calm-space-dccs-cognitive-flexibility-improvement.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Settle into calm** (calm): [Emotion Regulation](../elements/emotion-regulation.md). Mindfulness practice helps children experience a state of calmness, minimizing bottom-up anxiety and stress.
+2. **Focused attention in calm** (focus attention): [Attention](../elements/attention.md). Children engage in tasks requiring focused attention while in that calm state, training top-down executive processes.
+3. **Repeat across the day** (embed practice): no wiki element named. The calm-plus-focus cycle recurs throughout the school day so children repeatedly practice focused attention in a calm state.
+
+## Principles Applied
+- [Mindfulness Activities](../principles/mindfulness-activities.md)
+
 ## Related Designs
 - 
 

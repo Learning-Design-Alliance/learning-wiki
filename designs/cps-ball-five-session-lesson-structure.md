@@ -43,6 +43,14 @@ In both groups, classes started with a review, presented each concept through vi
 - [Cps Ball Improves Physics Grades](../claims/cps-ball-improves-physics-grades.md) [+M]
 - [Cps Ball Improves Creativity Fluency Flexibility](../claims/cps-ball-improves-creativity-fluency-flexibility.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening review** (Reactivate): [Retrieval Practice](../elements/retrieval-practice.md). Each class opens with a brief review of the concepts from the previous session.
+2. **Everyday-context videos** (Present): no wiki element named. Presents each concept through videos showing it in multiple contexts from students' everyday lives.
+3. **Cyber–physical ball experience** (Embody): no wiki element named. After the videos, students physically experience the specific concept through the cyber–physical ball system.
+4. **Numerical exercises** (Practice): [Practice](../elements/practice.md). Students work numerical exercises on the concept, with the experimental group spending less time on these.
+5. **Closing quiz** (Assess): [Formative Assessment](../elements/formative-assessment.md). Each class closes with a brief quiz on the concepts covered.
+
 ## Related Designs
 - Cyber Ball Cyber Physical System Element
 

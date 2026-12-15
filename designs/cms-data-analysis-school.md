@@ -43,6 +43,12 @@ The CMS Data Analysis School (CMSDAS), first held in January 2011, is a workshop
 
 - [The LPC at Fermilab contributed directly to a third of CMS's first over 100 publications and supports 14 fellows as emerging analysis leaders](../claims/lpc-contribution-third-of-cms-publications.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on analysis of real published measurements** (practice analysis): [Data Analysis](../elements/data-analysis.md). Get hands-on experience analyzing real data physics measurements CMS published just days before.
+2. **Search for new processes** (extend inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Refine the published measurements by searching for new processes.
+3. **Carry through to publication** (sustain work): no wiki element named. Continue their measurements through to publication after the school.
+
 ## Related Designs
 
 - [LHC masterclass data exercises and analysis software for ATLAS, ALICE, and CMS](lhc-masterclass-data-exercises.md)

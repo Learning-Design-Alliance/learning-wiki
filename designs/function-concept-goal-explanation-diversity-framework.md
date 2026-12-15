@@ -40,6 +40,12 @@ The article operationalizes explanation diversity as three distinct semantic dim
 - [Diverse Llm Explanations Higher Oe Accuracy Not Significant](../claims/diverse-llm-explanations-higher-oe-accuracy-not-significant.md) [~M]
 - [No Significant Difference Perceived Helpfulness](../claims/no-significant-difference-perceived-helpfulness.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diverse explanations** (present): [Provide guidance](../elements/provide-guidance.md). Reads three LLM explanations of the same recursion snippet, one each targeting function, concept, and goal.
+2. **Open-ended questions** (assess): no wiki element named. Answers open-ended questions measuring code comprehension and understanding of recursion.
+3. **Helpfulness rating** (evaluate): no wiki element named. Rates how helpful the explanations were.
+
 ## Related Designs
 - 
 

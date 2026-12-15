@@ -43,6 +43,14 @@ Workbook C of the language unit presents a cueing strategy for developing pupils
 ## Patterns Used
 - [Scaffolding and Fading](../principles/scaffolding-and-fading.md): cues fade from language models and closed, one-word-answer cues to open cues that call for independent language use
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Models and closed cues** (introduce): [Provide guidance](../elements/provide-guidance.md). The teacher introduces new language through models and closed cues that restrict what pupils can say.
+2. **Open cues** (release): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Cues open up so pupils use the new language to talk about their own experiences independently.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - [GSA teacher self-analysis system](../products/gsa.md) — the professional development system whose workbook this language unit belongs to
 

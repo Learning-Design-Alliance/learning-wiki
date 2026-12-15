@@ -44,6 +44,15 @@ ParaTutor organizes its support as a design that "coordinates user roles, tutori
 - [Role Separated Scaffolding Distributed Support](../claims/role-separated-scaffolding-distributed-support.md) [+M]
 - [Parent Facing Guidance Reduces Breakdowns](../claims/parent-facing-guidance-reduces-breakdowns.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understanding** (interpret problem): no wiki element named. The child interprets the word problem through child-facing visual grounding while the parent receives guidance for conducting tutoring.
+2. **Calculation** (compute solution): [Procedural Information](../elements/procedural-information.md). Parent-facing scaffolding supplies the procedural solution steps and suggested actions that guide the child's calculation.
+3. **Summarization** (summarize learning): no wiki element named. Support changes once more as the dyad moves to summarizing the solved problem.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - Paratutor Multi Agent Llm Scaffolding System
 

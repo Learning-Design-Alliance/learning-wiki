@@ -40,6 +40,15 @@ A Moodle course implementing a technology-enhanced workbook that "replaced paper
 ### Claims
 - [Cam Data Predict Learning Productivity Early Warning](../claims/cam-data-predict-learning-productivity-early-warning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workbook inquiry tasks** (inquiry work): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Work through the inquiry-based energy unit's 36 tasks in the Moodle workbook, answering formats from multiple-choice to open-ended.
+2. **Artifact recording and scoring** (assessment): [Assess performance](../elements/assess-performance.md). Produce work artifacts across the 36 tasks that are scored into 107 cognitive scores per student via evidence-centered design.
+3. **Self-report after each unit part** (reflection): no wiki element named. Complete self-report instruments after each of the five unit parts, supplying affective and metacognitive data.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

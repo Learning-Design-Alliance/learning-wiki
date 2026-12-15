@@ -41,6 +41,13 @@ Acceptance and Commitment Training is a contextual behavioral change method the 
 - [Act Training Increased Objective Game Statistics Ice Hockey](../claims/act-training-increased-objective-game-statistics-ice-hockey.md) [+M]
 - [Act Training Improved Coach Ratings Focus Engagement](../claims/act-training-improved-coach-ratings-focus-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hockey values** (orienting): no wiki element named. Teaches players ice hockey values as the direction for flexible performance.
+2. **Acceptance** (embracing): no wiki element named. Trains players to embrace private experiences so they do not block effective performance.
+3. **Mindful awareness** (attention training): [Attention](../elements/attention.md). Trains players to be present and direct attention effectively on the ice.
+4. **Committed actions** (enacting): no wiki element named. Has players carry valued behaviour into action in their hockey performance.
+
 ## Related Designs
 - 
 

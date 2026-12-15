@@ -41,6 +41,12 @@ A department-level change process adapting the cycle of value approach, consisti
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Align** (Elicits shared vision): no wiki element named. Elicit faculty mental maps via surveys and interviews to build a shared vision for undergraduate education.
+2. **Act** (Enacts plans): [Act](../elements/act.md). Enact 30-, 90-, and 180-day action plans and build departmental capacity.
+3. **Adjust** (Assesses and regenerates): [Formative Assessment](../elements/formative-assessment.md). Assess the success of the action plans and generate new plans for the next cycle.
+
 ## Related Designs
 - 
 

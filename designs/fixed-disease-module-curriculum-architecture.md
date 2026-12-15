@@ -42,6 +42,14 @@ The curriculum was designed backward from core clinical tasks rather than lectur
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory package** (Prepare): no wiki element named. Receive a contouring atlas, planning note, and pitfalls summary before each disease module.
+2. **Contouring task** (Perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Delineate targets for a fixed disease-site case as an explicit, assessable task.
+3. **Plan-review task** (Review): [Review](../elements/review.md). Carry out a structured review of a treatment plan with faculty and physics support.
+4. **MDT-style case presentation** (Debrief): [Debrief](../elements/debrief.md). Present the case in an MDT-style session with physicist and therapist participation.
+5. **Narrative-feedback encounter** (Feedback): [Provide Feedback](../elements/provide-feedback.md). Take part in a narrative-feedback encounter on performance within the module.
+
 ## Related Designs
 
 - [The integrated NM-PAL curriculum pattern: five synergistic modules combining narrative cases with small-group peer mentoring](nm-pal-five-module-curriculum-pattern.md)

@@ -41,6 +41,14 @@ GoSA, begun in 2011 at Universidad Nacional de Colombia's National Astronomical 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the group** (convene): no wiki element named. Undergraduate and graduate students convene at the observatory to work on solar data analysis.
+2. **Choose a project** (orient): no wiki element named. After an international summer school, physics undergraduates choose solar physics research projects.
+3. **Train in programming** (train): no wiki element named. Students train in IDL and later Python as part of the Sunpy collaboration.
+4. **Analyze solar data** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyze satellite and ground-based telescope data for their projects under a professor mentor.
+5. **Develop instruments** (build): no wiki element named. Students help develop solar radio interferometers, including FiCoRi.
+
 ## Related Designs
 
 - [NRAO's observatory-wide pipeline approach to STEM capacity development](nrao-pipeline-approach-stem-capacity.md)

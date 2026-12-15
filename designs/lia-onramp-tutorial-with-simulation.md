@@ -44,6 +44,14 @@ A research-based OnRamp tutorial for the lock-in amplifier, built from professor
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): its integrated LIA simulation serves as the concrete world view while questions make students predict outputs from input parameter sets and reconcile them with the tutorial's mathematical and conceptual explanations, linking representations to connect conceptual and mathematical aspects of LIA operation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict outputs** (Commit to answers): [Prediction](../elements/prediction.md). Students predict LIA outputs from given input parameter sets before seeing explanations.
+2. **Run the simulation** (Explore the system): [Simulation](../elements/simulation.md). Learners interact with the integrated LIA simulation that is an integral part of the tutorial.
+3. **Get hints and feedback** (Correct and reinforce): [Provide Feedback](../elements/provide-feedback.md). Learners receive hints and feedback on their predictions as they work through the tutorial.
+4. **Reconcile representations** (Refine understanding): no wiki element named. Students reconcile their predicted outputs with the tutorial's mathematical and conceptual explanations of LIA operation.
+5. **Pre/post assessment** (Measure learning): [Assess performance](../elements/assess-performance.md). Learners' progress is measured with matched pretest and posttest questions.
+
 ## Related Designs
 - 
 

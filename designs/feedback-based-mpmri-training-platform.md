@@ -41,6 +41,16 @@ A custom platform used in the study that enabled standardized entry of PI-RADSv2
 ### Claims
 - [Prostate Mpmri Learning Plateau 69 75 Cases](../claims/prostate-mpmri-learning-plateau-69-75-cases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prepare** (Orient): [Demonstration](../elements/demonstration.md). Watch instructional videos on the platform and expert readouts of training cases before starting.
+2. **Read case** (Practice): [Case-Based Learning](../elements/case-based-learning.md). Open the next anonymized training case via PACS and interpret the mpMRI with embedded references at hand.
+3. **Enter scores** (Submit): [Submission](../elements/submission.md). Record PI-RADSv2.1 scores, PI-QUALv2 quality scores, EPE grades, and lesion locations in the standardized entry form.
+4. **Check feedback** (Correct): [Immediate Feedback](../elements/immediate-feedback.md). Receive feedback on answer correctness plus cumulative performance and graphical progress summaries after each submission.
+
+## Principles Applied
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
 ## Related Designs
 - 
 

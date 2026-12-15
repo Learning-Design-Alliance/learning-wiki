@@ -43,6 +43,14 @@ A reusable instructional design at the unit level: six one-hour sessions during 
 ### Claims
 - [Twelve Of Thirteen Youth Experimented Or Leveled Up](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the loom** (orient): no wiki element named. Youth are introduced to weaving designs and warp their frame looms.
+2. **Plan on grid paper** (represent): [Representational Drawing](../elements/representational-drawing.md). Youth plan their weaving designs on grid paper.
+3. **First weaving project** (practice): no wiki element named. Youth complete their initial woven projects.
+4. **Second exploratory project** (experiment): [Experimentation](../elements/experimentation.md). Youth make a second project exploring relationships between materials, number, shape, and sequence, trying new techniques and styles.
+5. **Math reflection** (reflect): no wiki element named. Youth reflect on the connections between their weaving and math.
+
 ## Related Designs
 
 - [Creative drama unit plan structured as sequenced sessions with warm-up, improvisation, interim assessment and closing activities](creative-drama-session-sequence-pattern.md)

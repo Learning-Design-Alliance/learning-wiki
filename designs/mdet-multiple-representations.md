@@ -40,6 +40,14 @@ The article argues that smartphones and tablets can "simultaneously record and p
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Record the experiment** (Capture): [Experimentation](../elements/experimentation.md). Record a real experiment (e.g., projectile motion or musical sounds) with a mobile device that captures and processes the data at once.
+2. **Generate representations** (Render): no wiki element named. Let the application produce video, graph and table views of the one recorded experiment.
+3. **Interpret the representations** (Interpret): [Data Analysis](../elements/data-analysis.md). Read and interpret the multiple complementary views of the same physical phenomenon.
+4. **Connect the views** (Integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Link the graphs, tables and the real motion into one coherent understanding.
+5. **Discuss the experiment** (Discuss): no wiki element named. Use the freed-up time to process the information and talk through the experiment together.
+
 ## Related Designs
 - 
 

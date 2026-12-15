@@ -39,6 +39,15 @@ The Collaborative Skills Network was a conceptualization of collaborative skills
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group discussion** (collaborate): [Collaborative Discussion](../elements/collaborative-discussion.md). Students work collaboratively in networked group projects, developing collaborative skills and subskills during group discussion.
+2. **Opener selection** (signal): [Sentence Starters](../elements/sentence-starters.md). The student selects a scripted, menu-driven sentence opener that signals a particular collaborative skill or subskill.
+3. **Skill interpretation** (assess): no wiki element named. The GL Tutor interprets which skill the student was using and compares it to the optimal skills defined in the network.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

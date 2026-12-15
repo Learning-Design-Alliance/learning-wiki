@@ -39,6 +39,12 @@ The bootcamp is a compact induction format delivered over two days at the transi
 ### Claims
 - [Ent Bootcamp Increases St3 Confidence Preparedness](../claims/ent-bootcamp-increases-st3-confidence-preparedness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Technical skills sessions** (practice): [Simulation](../elements/simulation.md). Practice airway, rhinology, mastoidectomy, bronchoscopy and tracheostomy skills in safe simulated environments.
+2. **Non-technical skills sessions** (rehearse): [Simulation](../elements/simulation.md). Rehearse NOTSS, communication and a simulated ward round.
+3. **Technology-supported practice** (explore): [Simulation](../elements/simulation.md). Train with HoloLens and Touch Surgery as technology-supported practice.
+
 ## Related Designs
 - 
 

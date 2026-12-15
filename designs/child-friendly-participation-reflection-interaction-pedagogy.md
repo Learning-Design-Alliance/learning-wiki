@@ -39,6 +39,13 @@ The intervention's instructional design is "A child-friendly pedagogy lesson pla
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Participate in activities** (engage): [In-Class Activities](../elements/in-class-activities.md). Children take part in activity-centered lessons during class.
+2. **Reflect** (reflect): no wiki element named. Children reflect on the concepts learned in regular school classes.
+3. **Interact** (interact): no wiki element named. Children interact with one another in participatory, interactive lessons.
+4. **Practice with materials** (practice): [Practice](../elements/practice.md). Children practice and apply concepts repeatedly using teaching and learning materials.
+
 ## Related Designs
 - Score Tlm Materials Bundle
 

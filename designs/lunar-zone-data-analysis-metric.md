@@ -41,6 +41,12 @@ After observing, each member was assigned one of ten lunar near-side zones and c
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe** (orient): no wiki element named. The sequence opens with observation before learners begin individual zone work.
+2. **Zone assignment** (assign): no wiki element named. Each member is given one of ten lunar near-side zones to analyze.
+3. **Data analysis metric** (analyze): [Data Analysis](../elements/data-analysis.md). Each student completes a data analysis metric on their zone using LROC quickmap open-access data.
+
 ## Related Designs
 - Lroc Quickmap Open Access Lunar Data
 

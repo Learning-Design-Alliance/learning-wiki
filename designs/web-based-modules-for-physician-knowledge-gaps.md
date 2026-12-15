@@ -39,6 +39,12 @@ The article concludes that "Web-based training can be effective in educating phy
 ### Claims
 - Ckd Module Improves Knowledge 27 8 Percent [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (assess baseline): [Assess performance](../elements/assess-performance.md). Residents complete a pre-test that must be finished before the module's content unlocks.
+2. **Scenario-based didactic content** (instruct): [Problem Scenario](../elements/problem-scenario.md). Learners work through scenario-based didactic content on recognizing and managing chronic kidney disease.
+3. **Post-test** (assess gains): [Summative Assessment](../elements/summative-assessment.md). Learners complete a post-test measuring the knowledge gained from the module.
+
 ## Related Designs
 - 
 

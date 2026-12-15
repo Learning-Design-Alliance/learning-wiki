@@ -45,6 +45,14 @@ The article describes the flipped classroom as "a specific type of blended learn
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): the design runs its sessions as a blend, assigning lower-order foundational knowledge to pre-class online videos and reserving in-person time for higher-order problem-solving, discussion and clinical application
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video study** (foundational exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students acquire foundational knowledge through instructional videos delivered online (via Telegram) before each session.
+2. **In-class application** (higher-order practice): [In-Class Activities](../elements/in-class-activities.md). Class time is devoted to problem-solving, deep conceptual learning, group discussions, and clinical application of existing knowledge.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom as an inversion of knowledge delivery explained via zone of proximal development and cognitive-process staging](fc-inversion-zpd-account.md)

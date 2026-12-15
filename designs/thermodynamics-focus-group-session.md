@@ -44,6 +44,14 @@ An outreach session format positioned by the authors halfway between an experime
 ### Claims
 - [Focus Group Thermodynamics High Satisfaction](../claims/focus-group-thermodynamics-high-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form small groups** (organize): no wiki element named. Students are divided into groups of about five, each equipped with a post-it block and a pen.
+2. **Keyword brainstorm** (generate): no wiki element named. Each small group brainstorms keywords about sustainability, ecology and energy.
+3. **Present keywords** (share): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Each group presents its brainstormed keywords to the audience.
+4. **Moderated slide discussion** (analyze): [Conceptual Overviews](../elements/conceptual-overviews.md). Researchers moderate discussion of slides with plots and diagrams that introduce and analyze the concepts.
+5. **Alternate rounds** (cycle): no wiki element named. The session keeps alternating brainstorming rounds with moderated slide discussion.
+
 ## Related Designs
 - 
 

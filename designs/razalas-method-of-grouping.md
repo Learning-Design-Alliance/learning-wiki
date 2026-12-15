@@ -43,6 +43,18 @@ An inverse grouping method used at the seatwork stage of Direct Instruction, rev
 
 - [Small-group learning improves undergraduate STEM achievement](../claims/small-group-learning-improves-stem-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher presents problems** (instruct): [Direct instruction](../elements/direct-instruction.md). The teacher presents Integral Calculus problems one at a time before seatwork begins.
+2. **Individual competition** (solve alone): [Individual Response](../elements/individual-response.md). Each student first competes individually on the presented problem.
+3. **Group build-up** (form trios): no wiki element named. Students add a member of their own choosing until each group has three.
+4. **Defend solutions** (argue for points): [Justification & Argumentation](../elements/justification-argumentation.md). Three-member groups defend their solutions to earn 5 bonus points each.
+5. **Eliminate and regroup** (shrink and reshuffle): no wiki element named. The member who presented is eliminated to individual work, groups shrink to two then one, and membership changes each round.
+6. **Rank and credit points** (score): [Assess performance](../elements/assess-performance.md). Accumulated bonus points are ranked and added to the final examination score.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

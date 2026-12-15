@@ -42,6 +42,11 @@ The article organizes quantum computing research into three major categories use
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Map the field** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Organizes quantum computing research into three categories to make the topics of the lecture series clear.
+2. **Focus on software/system** (narrow): no wiki element named. Concentrates the lecture series on the underrepresented software and system support category.
+
 ## Related Designs
 - 
 

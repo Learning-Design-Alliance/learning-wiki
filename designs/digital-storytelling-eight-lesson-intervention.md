@@ -45,6 +45,14 @@ A four-month digital storytelling programme delivered in a fourth-grade multicul
 
 - [Most students in the multicultural fourth-grade class achieved B1 on the baseline Italian proficiency test while a smaller group performed at A2+ and one at A1+](../claims/b1-majority-baseline-italian-proficiency.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Digital story creation** (Produce): [Multimedia production project](../elements/multimedia-production-project.md). Students create digital stories as the core lesson activity.
+2. **Multimedia map development** (Represent): [Multimedia Projects](../elements/multimedia-projects.md). Students develop multimedia maps as a second artifact type.
+3. **Inclusion and diversity discussion** (Discuss): [Class Discussion](../elements/class-discussion.md). Students discuss inclusion and diversity alongside their production work.
+4. **Tablet-based platform work** (Create): [Digital Tools](../elements/digital-tools.md). Students work with tablets on platforms such as Genially and Book Creator.
+5. **Digital book compilation** (Assemble): [Multimedia production project](../elements/multimedia-production-project.md). Students produce two digital artifacts and a digital book titled The World in a Class.
+
 ## Related Designs
 - 
 

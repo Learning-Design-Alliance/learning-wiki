@@ -39,6 +39,14 @@ The training embeds students in active research groups across a wide range of sc
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research-group placement** (immersion): no wiki element named. Is embedded in an active research group for the two-month training.
+2. **Research work** (investigation): [Research](../elements/research.md). Carries out real research tasks from data analysis to detector and accelerator design.
+3. **Weekly supervision** (guidance): [Provide guidance](../elements/provide-guidance.md). Meets their supervisor individually at least once per week.
+4. **Professional presentations** (presentation): no wiki element named. Presents results at collaboration meetings in a wide professional environment.
+5. **Colleague interaction** (networking): [Peer Interaction](../elements/peer-interaction.md). Interacts with as many colleagues as possible so the group profits from their productivity.
+
 ## Related Designs
 - 
 

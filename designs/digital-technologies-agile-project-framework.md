@@ -42,6 +42,18 @@ The article proposes a project-based learning framework in which students work i
 
 - [In a winter 2025/2026 student project, a student team incrementally built a ROS2 software ecosystem for automated disassembly of brick assemblies across seven sprints](../claims/student-team-built-ros2-disassembly-ecosystem-seven-sprints.md) [+W]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the semester-spanning Scrum project courses as team projects launched from industry-relevant problems, sustained through incremental MVP development across sprints with milestone feedback, culminating in a working product such as the ROS2 disassembly ecosystem
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project skills semesters** (skill building): no wiki element named. Complete early-semester project courses that teach project skills.
+2. **Industry team project** (problem engagement): [Problem Scenario](../elements/problem-scenario.md). Work in a small team on an industry-relevant problem in a ten-ECTS project course.
+3. **Scrum role assignment** (role structuring): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Operate in Scrum roles with scientific staff as Product Owner and a senior student as Scrum Master.
+4. **MVP via user stories** (goal setting): no wiki element named. Steer the team by developing a minimum viable product defined by user stories rather than consecutive tasks.
+5. **Sprint increments** (iterative building): [Act](../elements/act.md). Build the product incrementally across sprints, as the winter 2025/2026 team did over seven sprints.
+6. **Interdisciplinary cohort mixing** (cohort integration): no wiki element named. Move into later-semester projects that mix cohorts for interdisciplinary work.
+
 ## Related Designs
 
 - [Three design tensions from expert feedback: authenticity versus cognitive load, integration versus visible progress, and team construction versus individual accountability](three-design-tensions-robotics-curriculum.md)

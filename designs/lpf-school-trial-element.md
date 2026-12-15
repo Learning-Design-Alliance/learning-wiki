@@ -41,6 +41,12 @@ The Learning-enhanced Performance Feedback (LPF) school trial was a quasi-experi
 ### Claims
 - [Lpf Trial No Effects Except Math Interest](../claims/lpf-trial-no-effects-except-math-interest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instruction with embedded formative assessment** (Teach and monitor): [Formative Assessment](../elements/formative-assessment.md). Learners go through instruction in which assessment and feedback practices are woven into everyday teaching rather than saved for grading.
+2. **Oral learning-development meeting** (Discuss progress): [Provide Feedback](../elements/provide-feedback.md). Learner meets orally with the teacher to discuss their learning development, at least twice per school year.
+3. **Competency grid reporting** (Report mastery): [Assess performance](../elements/assess-performance.md). Learner's achievement is documented on a standards-based competency grid using a 4-point scale instead of written grades.
+
 ## Related Designs
 - 
 

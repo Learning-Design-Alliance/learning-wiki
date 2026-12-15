@@ -44,6 +44,18 @@ A lesson-level instructional pattern combining flipped pre-class preparation wit
 - [Pbl Fc Higher Empathy Eq40](../claims/pbl-fc-higher-empathy-eq40.md) [+M]
 - [Pbl Fc Higher Exam Scores](../claims/pbl-fc-higher-exam-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class resources** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Teams receive texts, PPT slides, e-books, videos and online platform resources one week before class.
+2. **Team inquiry** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Teams investigate topics aligned with current social issues in China, such as fireworks-related ocular injuries.
+3. **Team presentation** (present): no wiki element named. Each team delivers a 10-min presentation of its inquiry within the two 40-min sessions.
+4. **Q&A** (question): no wiki element named. A 5-min Q&A follows each team's presentation.
+5. **Whole-class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The instructor facilitates a 20-min whole-class discussion integrating clinical knowledge with value-based reflection.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

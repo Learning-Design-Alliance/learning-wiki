@@ -41,6 +41,13 @@ The course is organized as a two-experiment path within one physical theme. The 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pendulum experiment** (first experiment): [Experimentation](../elements/experimentation.md). Carry out the pendulum study that opens the two-experiment path within one physical theme.
+2. **Mass-spring experiment** (transfer experiment): [Experimentation](../elements/experimentation.md). Run the mass-spring experiment immediately after the pendulum, in a new context under the same theme.
+3. **Revisit core techniques** (revise): [Practice](../elements/practice.md). Revisit idealization, straight-line fitting, and damping on the new apparatus to close the theory-practice gap.
+4. **Resonance curve and FWHM** (extend): [Data Analysis](../elements/data-analysis.md). Add the resonance curve and its FWHM as new data-analysis techniques for forced oscillations.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,17 @@ The article presents PBL as a learner-centered instructional approach anchored i
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): structuring the pharmacy rotations as problem-first, tutor-facilitated small-group units in which self-directed learning follows engagement with authentic clinical problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem encounter** (anchor inquiry): [Problem Scenario](../elements/problem-scenario.md). Meet an authentic clinical problem first, before any preparation.
+2. **Facilitated small-group work** (collaborate): no wiki element named. Analyze the problem together in a small group while the tutor facilitates rather than instructs.
+3. **Self-directed learning** (acquire knowledge): no wiki element named. Identify and acquire the new information the problem demands, on their own direction.
+4. **Apply to the problem** (solve): [Problem Solving](../elements/problem-solving.md). Bring the newly acquired information back to the problem to build solutions and problem-solving skill.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 
 - [Problem-based learning as a student-centered approach organized around four key principles](pbl-four-principles-framework.md)

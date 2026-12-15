@@ -41,6 +41,17 @@ HRCF is a formative course feedback mechanism in which, instead of surveying all
 - [First Time Hrcf Use No Rating Change](../claims/first-time-hrcf-use-no-rating-change.md) [+M]
 - [Repeat Hrcf Use Learning Ratings Small Courses](../claims/repeat-hrcf-use-learning-ratings-small-courses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Monday invitation** (invite): no wiki element named. Receives a Monday invitation to an anonymous weekly course survey.
+2. **Anonymous survey** (respond): [Formative Assessment](../elements/formative-assessment.md). Answers the weekly sentiment item and three free-text questions about the course.
+3. **Thursday reminder** (remind): no wiki element named. Gets a mid-week reminder to complete the survey.
+4. **Sunday digest** (report): no wiki element named. The instructor receives response rates, visual summaries, and a class-mood graph.
+5. **Act on feedback** (adjust): no wiki element named. The instructor reviews the digest and adjusts instruction during the term.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

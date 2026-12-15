@@ -43,6 +43,12 @@ For instructors who want to foster project ownership, the article argues that te
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): providing the multi-week, student-driven experimental project structure — with its choice, execution, and deliverables phases — across which the design explicitly teaches and values managerial and nature-of-science knowledge to foster ownership
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choice** (decide): [Task Management](../elements/task-management.md). Make managerial choices at the start of their project that shape all subsequent phases.
+2. **Execution** (experiment): [Experimentation](../elements/experimentation.md). Carry out their student-driven experiment across weeks while managerial and nature-of-science knowledge is explicitly taught and valued.
+3. **Deliverables** (produce): no wiki element named. Produce deliverables from their project as managerial and nature-of-science knowledge continues to be taught and valued.
+
 ## Related Designs
 - 
 

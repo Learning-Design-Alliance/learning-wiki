@@ -40,6 +40,18 @@ A 14-question open-ended online extra-credit activity (worth 1% of the course gr
 - [Ai Explanations Predominantly Analogies Morse](../claims/ai-explanations-predominantly-analogies-morse.md) [+M]
 - [Perceived Ease Preferred Contexts Versus Second Graders](../claims/perceived-ease-preferred-contexts-versus-second-graders.md) [+M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students first commit to their own explanations of the Morse potential curve, then repeat the tasks with generative AI, juxtapose the paired responses side by side, and critique them by reflecting on ease, usefulness, and AI accuracy against course materials
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-explain the curve** (generate): [Generative Processing](../elements/generative-processing.md). Students explain the Morse potential curve in their own words.
+2. **Explain to second graders** (simplify): [Elaboration](../elements/elaboration.md). Students re-explain the curve for a young audience.
+3. **Explain in preferred contexts** (connect): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Students generate analogies drawn from contexts they choose themselves.
+4. **Repeat with generative AI** (compare-source): no wiki element named. Students prompt generative AI to perform the same explanation tasks.
+5. **Compare paired responses** (contrast): [Comparing Cases](../elements/comparing-cases.md). Students examine their own and the AI's explanations side by side.
+6. **Reflect on ease and usefulness** (evaluate): [Self-Assessment](../elements/self-assessment.md). Students judge how easy and useful each response felt.
+
 ## Related Designs
 - 
 

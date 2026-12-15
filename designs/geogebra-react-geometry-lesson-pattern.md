@@ -47,6 +47,14 @@ The article's lesson pattern begins by relating the subject matter to students' 
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structuring the grade-8 geometry lesson as relating the topic to daily life, exploring it through GeoGebra manipulation, applying it in problem solving, cooperating, and transferring
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relate** (contextualize): [Problem Scenario](../elements/problem-scenario.md). Relates the geometry topic to students' daily life as a contextual problem.
+2. **Explore** (discover): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Has students learn through discovery activities by manipulating GeoGebra software.
+3. **Apply** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Has students apply the concepts in problem solving.
+4. **Cooperate** (communicate): no wiki element named. Has students cooperate and develop communication skills.
+5. **Transfer** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Has students transfer their learning as the final stage of the pattern.
+
 ## Related Designs
 
 - [Explanation assisted REACT strategy: the REACT strategy extended with an explanation principle for context-based learning](explanation-assisted-react-strategy.md)

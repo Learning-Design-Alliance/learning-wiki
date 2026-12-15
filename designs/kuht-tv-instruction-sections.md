@@ -44,6 +44,11 @@ KUHT-TV is the University of Houston's educational TV station, evaluated for ins
 ## Patterns Used
 - [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): running the psychology and biology sections as lecture-centered courses — televised lectures standing in for campus lectures, with twice-weekly discussion periods added in some sections
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Televised lecture viewing** (deliver content): [Lectures](../elements/lectures.md). Watch the course's lectures broadcast over KUHT-TV in place of attending campus lectures.
+2. **Campus discussion periods** (discuss content): [Discussion Sections](../elements/discussion-sections.md). Attend two campus discussion periods a week alongside the televised lectures.
+
 ## Related Designs
 - 
 

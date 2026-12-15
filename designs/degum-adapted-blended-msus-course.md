@@ -44,6 +44,15 @@ A blended-learning musculoskeletal ultrasound curriculum for undergraduates, ada
 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning the 24-session course across modes: Moodle videos and lecture notes online in the pre-course phase, reserving face-to-face time for impulse lectures with live demos and small-group practical training, with a post-course phase closing the sequence
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing MSUS skill acquisition from pre-course e-learning on anatomy and equipment (Learn), through live expert demonstrations (See), small-group hands-on practice with tutors (Practice), to written test and DOPS assessment against a standard (Prove)
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course online study** (Prepare): no wiki element named. Work through Moodle e-learning videos and lecture notes online before the face-to-face course.
+2. **Impulse lectures with live demos** (Model): [Demonstration](../elements/demonstration.md). Attend impulse lectures with live demonstrations of musculoskeletal ultrasound.
+3. **Small-group practical training** (Practice): [Guided Practice](../elements/guided-practice.md). Train transducer handling, orientation views, and joint examinations in small groups with tutors.
+4. **Post-course phase** (Consolidate): no wiki element named. Close the sequence in a post-course phase after the face-to-face course.
+5. **Written test and DOPS** (Assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Take a written test and be assessed with DOPS on practical skills.
 
 ## Related Designs
 - 

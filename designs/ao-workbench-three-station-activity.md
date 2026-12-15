@@ -42,6 +42,12 @@ The final AMSC inquiry is a series of three engineering challenge stations built
 
 - [Group workbench activities raise specific facilitation challenges around participation and assumptions](../claims/workbench-group-facilitation-challenges.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hidden-mirror station** (deduce): [Data Analysis](../elements/data-analysis.md). Students measure focal-point deviation and invert the measurements to deduce a hidden mirror's shape.
+2. **Image-correction station** (troubleshoot): [Experimentation](../elements/experimentation.md). Students improve an aberrated image by stopping down or applying phase-conjugate correction.
+3. **Block-diagram station** (diagram): [Creating Visual Representations](../elements/creating-visual-representations.md). Students trace the optical path of the working AO workbench and produce a block diagram of it.
+
 ## Related Designs
 
 - [AO workbench activity progression from systems outlining to optimization](ao-workbench-activity-progression.md)

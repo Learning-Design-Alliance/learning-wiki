@@ -42,6 +42,14 @@ The article presents a historical account in which electricity was first regarde
 ### Claims
 - [Water Flow Model Popular But Rarely Hardware](../claims/water-flow-model-popular-but-rarely-hardware.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immaterial electricity** (orient): no wiki element named. Begin with early conceptions of electricity as an immaterial spirit or virtue.
+2. **Fluid theories** (materialize): no wiki element named. Trace successive attempts to describe electricity as a material entity, from Cardan's humor through Du Fay's and Franklin's fluids.
+3. **Quantifying current** (formalize): no wiki element named. Follow the concept becoming mathematical through Volta's circuit, Ohm's treatment, and Faraday's definition.
+4. **Water-flow analogy** (concretize): [Analogies](../elements/analogies.md). Arrive at the modern water-and-pipe analogy for current in a wire.
+5. **Interrogate the analogy** (critique): no wiki element named. Examine why the water-flow analogy is used and where it misleads.
+
 ## Related Designs
 - 
 

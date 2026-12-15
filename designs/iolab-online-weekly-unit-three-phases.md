@@ -41,6 +41,15 @@ Each weekly unit of the online course is structured in three phases: "exploratio
 ### Claims
 - [Iolab Lab Student Survey Usefulness Ease](../claims/iolab-lab-student-survey-usefulness-ease.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploration** (Orient): [Assigned Readings](../elements/assigned-readings.md). Read the textbook with web-based notes, videos, and interactive questions, then post an initial discussion-board post.
+2. **Problem-solving** (Interact): [Peer Review](../elements/peer-review.md). Take part in a graded discussion board and peer-review system, replying to teammates and giving feedback to two other students.
+3. **Ongoing feedback** (Support): [Feedback](../elements/feedback.md). Receive teaching assistant and instructor feedback provided throughout the week.
+4. **First draft** (Submit): [Submission](../elements/submission.md). Submit a first draft of the lab report individually.
+5. **Revision** (Improve): [Revision](../elements/revision.md). Revise the first draft into a final lab report.
+6. **Metacognitive reflection** (Reflect): [Self-Assessment](../elements/self-assessment.md). Close the unit with a metacognitive reflection on the lab work alongside the final report.
+
 ## Related Designs
 - 
 

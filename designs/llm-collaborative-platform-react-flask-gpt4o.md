@@ -41,6 +41,14 @@ A web-based collaborative learning platform implemented with React for the front
 ### Claims
 - [Llm Moderator Mean Latency 1 84 Seconds Simulated](../claims/llm-moderator-mean-latency-1-84-seconds-simulated.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Room creation** (setup): no wiki element named. Creates a room with a unique meeting ID.
+2. **Group formation** (grouping): no wiki element named. Joins a dynamically formed group that auto-initiates discussion at capacity.
+3. **AI-moderated discussion** (discussion): [Peer Discussion](../elements/peer-discussion.md). Discusses retrieved passages and Q&A pairs under AI moderation with equitable participation encouraged.
+4. **Hinted interaction** (support): [Provide guidance](../elements/provide-guidance.md). Interacts with the moderator in natural language and receives hints.
+5. **Session feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives generated feedback on the session.
+
 ## Related Designs
 - 
 

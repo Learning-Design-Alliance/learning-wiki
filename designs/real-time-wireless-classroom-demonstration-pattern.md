@@ -40,6 +40,12 @@ This lesson-level pattern uses wireless data monitoring to let a whole class wat
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live-cast setup** (display): [Demonstration](../elements/demonstration.md). The professor casts the smartphone screen running phyphox, connected to the nano board, onto the video projector for the whole class.
+2. **Real-time monitoring** (observe): no wiki element named. The class watches the experiment's measured results live as the experiment runs.
+3. **Making the invisible visible** (reveal): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). The live display makes a hard-to-grasp quantity visible, e.g. free-fall acceleration, to confront a typical students' misconception.
+
 ## Related Designs
 - 
 

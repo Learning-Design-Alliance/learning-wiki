@@ -43,6 +43,12 @@ The article proposes that effective training depends on three major elements: ex
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): a virtual classroom gives realistic stimuli while keeping fine control over difficulty and repetition, with immediate fine-grained feedback
 - [Deliberate Practice](../principles/deliberate-practice.md): difficulty matched to the trainee's current competence, repeated identical stimuli and unambiguous, timely feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Realistic exposure** (immerse): [Simulation](../elements/simulation.md). Faces realistic classroom scenarios and stimuli in the immersive VR simulation.
+2. **Controlled practice** (practice): [Practice](../elements/practice.md). Practices classroom management with difficulty matched to current competence and identical stimuli repeated.
+3. **Fine feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives fine-grained, unambiguous, timely feedback in a closed real-time loop.
+
 ## Related Designs
 - [3B: Breaking Bad Behaviors](../products/3b-breaking-bad-behaviors.md) — the virtual classroom built to combine the three elements
 

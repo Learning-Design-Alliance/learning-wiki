@@ -38,6 +38,15 @@ The CARE-KNOW-DO framework integrates real-life problems into learning through a
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CARE** (engage): [Problem Scenario](../elements/problem-scenario.md). Students engage with significant real-life issues, fostering emotional intelligence and ethical understanding.
+2. **KNOW** (understand): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students understand the issues through curriculum-based knowledge, developing critical thinking and problem-solving.
+3. **DO** (act): [Act](../elements/act.md). Students take action through their insights into sustainable solutions, translating empathy and knowledge into practical action.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

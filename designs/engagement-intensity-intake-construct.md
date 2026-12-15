@@ -40,6 +40,11 @@ The article introduces engagement intensity as a working label for two complemen
 - [Usage Frequency Associates All Five Baseline Ai Perceptions](../claims/usage-frequency-associates-all-five-baseline-ai-perceptions.md) [+M]
 - [Llm Familiarity Weaker Secondary Intake Signal](../claims/llm-familiarity-weaker-secondary-intake-signal.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Intake survey** (profile learners): [Audience Analysis](../elements/audience-analysis.md). Collect reported use and self-rated familiarity as short pre-instruction survey items before instruction begins.
+2. **Intake grouping** (segment): no wiki element named. Segment learners at intake from the two signals as a lightweight learner-modeling input, with no adaptive sequencing or personalized feedback.
+
 ## Related Designs
 - 
 

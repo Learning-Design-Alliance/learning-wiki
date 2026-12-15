@@ -41,6 +41,12 @@ Plotting LHC Discovery is a Data Portfolio activity directed at preparing studen
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build J/psi histogram** (construct): [Data Analysis](../elements/data-analysis.md). Students work from data tables to make a simple mass histogram of the J/psi meson with background events.
+2. **Distinguish signal from background** (identify features): [Data Analysis](../elements/data-analysis.md). Students distinguish the background model from the signal bump at the meson's mass.
+3. **Apply to discovery plots** (transfer): [Data Analysis](../elements/data-analysis.md). Students apply the same feature-identification steps to recent discovery plots such as the 2015 CMS and LHCb plots.
+
 ## Related Designs
 - 
 

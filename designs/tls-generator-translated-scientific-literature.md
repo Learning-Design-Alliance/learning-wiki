@@ -43,6 +43,16 @@ The second CRITICS component is a Teaching and Learning Sequence generator that 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Driving problem** (frame problem): no wiki element named. Learners take up the driving problems/questions that anchor the TLS.
+2. **Competency objectives** (target competencies): no wiki element named. Work is oriented to learning objectives focused on competency acquisition.
+3. **Scientific practices** (practice argumentation): [Argumentation](../elements/argumentation.md). Learners engage in scientific practices including argumentation and critical thinking.
+4. **Activities** (engage): no wiki element named. Science students carry out the activities specified for the sequence.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [CRITICS three-component ecosystem for cross-lingual scientific knowledge transfer](critics-three-component-ecosystem.md)

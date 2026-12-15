@@ -40,6 +40,15 @@ Online modules designed by teachers after SRL&T professional development, integr
 ### Claims
 - [Prompt Level Correlates Student Reflection Responses](../claims/prompt-level-correlates-student-reflection-responses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Module instruction** (instruct): no wiki element named. Work through the teacher's adapted pre-existing teaching materials delivered as an online science module.
+2. **Reflective prompts** (reflect): [Individual Reflection](../elements/individual-reflection.md). Reply to the reflective questions embedded in the module as SRL prompts.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

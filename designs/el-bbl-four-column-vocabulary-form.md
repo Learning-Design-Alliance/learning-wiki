@@ -41,6 +41,13 @@ A worksheet learners completed "for the less familiar words of the intended read
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Familiarity check** (self-assess): [Self-Assessment](../elements/self-assessment.md). Record their familiarity with the highlighted lexicon of the intended reading passages.
+2. **Meaning association** (associate meanings): [Elaboration](../elements/elaboration.md). Capture meaning-associated words for each less familiar word.
+3. **Visualization** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Add visualization of the new vocabulary to engage the spatial learning style.
+4. **Surroundings vocabulary** (connect surroundings): [Integration](../elements/integration.md). Add vocabulary related to their surroundings to engage the tactile learning style.
+
 ## Related Designs
 - 
 

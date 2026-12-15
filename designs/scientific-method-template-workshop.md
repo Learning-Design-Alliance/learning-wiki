@@ -41,6 +41,14 @@ Both groups took a weekly one-hour science workshop for 14 weeks within the scho
 - [Scientific Thinking Workshop Higher Critical Thinking Residual](../claims/scientific-thinking-workshop-higher-critical-thinking-residual.md) [+M]
 - [Scientific Thinking Workshop Higher Scientific Thinking Residual](../claims/scientific-thinking-workshop-higher-scientific-thinking-residual.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observation** (orient): no wiki element named. A template character guides detailed sensory observation of a phenomenon.
+2. **Question** (frame): [Question Formulation](../elements/question-formulation.md). Poses a question that arises from the observation.
+3. **Hypothesis** (predict): no wiki element named. Commits to a hypothesis to be tested.
+4. **Experimentation** (test): [Experimentation](../elements/experimentation.md). Runs an experiment testing the hypothesis against observed outcomes.
+5. **Conclusions** (conclude): no wiki element named. Draws conclusions from the evidence and proposes new questions.
+
 ## Related Designs
 - 
 

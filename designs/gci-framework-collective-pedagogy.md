@@ -45,6 +45,12 @@ The paper's central theoretical proposal adapts Kehler, Page, Pentland, Reeves, 
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): sequencing collective problem-solving so students establish their own reasoning first, AI is then consulted only within a constrained role (surfacing perspectives, critiquing preliminary analyses), and the group critically evaluates every AI output as one voice among many
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collective foundation** (grounding): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students establish their own reasoning together as the collective foundation before AI is consulted.
+2. **Constrained AI consultation** (bridging): no wiki element named. AI is consulted only within a constrained role, such as surfacing perspectives or critiquing preliminary analyses.
+3. **Interrogate AI output** (evaluation): no wiki element named. The group critically evaluates every AI output as one voice among many through collective judgment.
+
 ## Related Designs
 - 
 

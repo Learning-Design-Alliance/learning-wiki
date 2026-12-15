@@ -48,6 +48,15 @@ The article describes an SGL model in which permanent, diverse groups of five to
 - [Group Quiz Grades Exceed High Achievers](../claims/group-quiz-grades-exceed-high-achievers.md) [+M]
 - [Sgl Improved Student Attitudes Sage](../claims/sgl-improved-student-attitudes-sage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Permanent group formation** (organize): no wiki element named. Sit in permanent, diverse instructor-formed groups of five to six by subject major for the whole term.
+2. **Lecture segment** (instruct): no wiki element named. Receive lecture content that is broken up by recurring group work.
+3. **Collaborative data-analysis activity** (analyze): [Data Analysis](../elements/data-analysis.md). Work as a group to interpret figures, build models from data, and design experiments.
+4. **Individual quiz** (accountability): [Individual Response](../elements/individual-response.md). Complete the quiz alone before any group submission is allowed.
+5. **Group quiz** (consensus): [Consensus Discussion](../elements/consensus-discussion.md). Agree on shared answers to complex questions with simple answers.
+6. **Peer evaluation** (evaluate): [Peer Review](../elements/peer-review.md). Assess teammates' contributions as part of the course grade.
+
 ## Related Designs
 - Cooperative Learning
 - Collaborative Learning

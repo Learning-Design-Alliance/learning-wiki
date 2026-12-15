@@ -43,6 +43,17 @@ The intervention is a happiness training workshop "based on the principles of po
 - [Happiness Training Reduces Emotional Exhaustion](../claims/happiness-training-reduces-emotional-exhaustion.md) [+M]
 - [Happiness Training Improves Teaching Effectiveness](../claims/happiness-training-improves-teaching-effectiveness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Positive emotions** (cultivate): no wiki element named. Practice gratitude journaling and mindfulness to build positive emotions.
+2. **Engagement and flow** (engage): no wiki element named. Cover engagement and flow.
+3. **Positive relationships** (connect): no wiki element named. Work on positive relationships.
+4. **Meaning** (explore): no wiki element named. Explore meaning.
+5. **Accomplishment and goal-setting** (set goals): no wiki element named. Work on accomplishment and goal-setting.
+6. **Resilience** (strengthen): no wiki element named. Build resilience.
+7. **Mindfulness and stress reduction** (regulate): no wiki element named. Practice mindfulness and stress reduction.
+8. **Action plan and reflection** (sustain): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Build a Happiness Action Plan for long-term maintenance, then reflect and plan for the future.
+
 ## Related Designs
 - 
 

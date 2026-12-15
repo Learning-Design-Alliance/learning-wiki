@@ -43,6 +43,18 @@ The article describes SDL as organized "in a community of practice involving tea
 - [Sdl Ibl Equal Study Outcomes Pt](../claims/sdl-ibl-equal-study-outcomes-pt.md) [+M]
 - [Pt Self Efficacy Increases Both Conditions](../claims/pt-self-efficacy-increases-both-conditions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify learning needs** (assess needs): no wiki element named. Students identify their own learning needs within the pre-defined competence outcomes.
+2. **Design learning activities** (plan): no wiki element named. Students design their own learning activities to meet those outcomes.
+3. **Carry out learning activities** (practice independently): no wiki element named. Students work through the activities they designed, with responsibility for outcomes shared rather than teacher-led.
+4. **Coached performance** (coach): [Coaching](../elements/coaching.md). The teacher challenges students and provides demand-oriented performance feedback as they perform.
+5. **Monitor progress** (monitor progress): no wiki element named. The teacher monitors each student's learning progress against the shared assessment criteria.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+- [Communities of Practice](../principles/communities-of-practice.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ The SIREN proof-of-concept structure moved students through three phases in thre
 ### Claims
 - [Siren Pre Post Skill Gains Large Effects](../claims/siren-pre-post-skill-gains-large-effects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill-building workshops** (build skills): no wiki element named. Delivers hands-on technical and essential-skills workshops in Weeks 1–2.
+2. **Team research projects** (investigate): [Research](../elements/research.md). Shifts students into team-based investigations using cosmic detectors under advisor and peer-mentor guidance.
+3. **Final symposium** (present): no wiki element named. Closes the program with team presentations at a final symposium in Week 3.
+
 ## Related Designs
 - 
 

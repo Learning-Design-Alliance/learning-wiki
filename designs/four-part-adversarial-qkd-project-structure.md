@@ -41,6 +41,13 @@ A reusable project sequence: individual ideal implementation, group implementati
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual ideal implementation** (build): [Practice](../elements/practice.md). Each learner individually implements an ideal version of the QKD protocol.
+2. **Group practical implementation** (extend): [Practice](../elements/practice.md). Groups implement the protocol with nonidealities, prioritizing clarity of code over efficiency.
+3. **Adversarial Eve development** (attack): [Role-Playing](../elements/role-playing.md). Each group develops Eve code to attack another random group's anonymized Alice-and-Bob protocol.
+4. **Mini-symposium presentation** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Groups present their work in a mini-symposium with a one-minute Q&A.
+
 ## Related Designs
 - 
 

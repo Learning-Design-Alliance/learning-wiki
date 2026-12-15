@@ -42,6 +42,12 @@ The project's summer school and master classes use a cross curriculum strategy i
 
 - [Student-chosen final presentations indicated that all predefined outcomes of the archaeo-astronomy summer school were achieved across ecology, archaeology and astronomy](../claims/summer-school-presentations-covered-all-targeted-areas.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cross-curricular activity** (apply): no wiki element named. Take part in one outdoor activity that targets several subjects at once, such as an excavation explaining stratigraphy through history and geography.
+2. **Project work at monuments** (investigate): no wiki element named. Carry out project based learning activities in the ancient monument landscape.
+3. **Final presentations** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Give student-chosen final presentations showing the predefined outcomes were achieved across ecology, archaeology and astronomy.
+
 ## Related Designs
 - 
 

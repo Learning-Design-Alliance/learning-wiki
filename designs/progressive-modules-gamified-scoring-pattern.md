@@ -43,6 +43,18 @@ The simulator structures practice as progressive difficulty: training begins wit
 ### Claims
 - [Vr Ttts Simulator Strong Positive Validation](../claims/vr-ttts-simulator-strong-positive-validation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic target practice** (build fluency): [Part-task practice](../elements/part-task-practice.md). Begins training with basic target practice to build laser targeting accuracy.
+2. **Increasingly difficult target boards** (ramp difficulty): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Advances through five target boards that increase in difficulty.
+3. **Scored levels** (measure performance): [Assessment Mechanic](../elements/assessment-mechanic.md). Each level measures accuracy and time to produce an overall score and grade.
+4. **Leaderboard standing** (motivate competition): no wiki element named. A persistent leaderboard records and displays top scores across users to introduce competitive motivation.
+5. **Full procedure simulation** (integrate skills): [Simulation](../elements/simulation.md). Advances to complete procedure simulation with placental models.
+6. **Hidden competency assessment** (evaluate competency): [Assess performance](../elements/assess-performance.md). Hidden assessment points enable objective evaluation of procedural competency.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

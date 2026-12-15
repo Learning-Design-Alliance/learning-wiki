@@ -47,6 +47,15 @@ The CoBl model combines traditional face-to-face learning with online instructio
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the course as a roughly 50/50 split of face-to-face sessions and Moodle-based online work, with collaborative online activities (chat, web board, e-mail) carrying the online portion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-instruction** (prepare): no wiki element named. Prepares learners and resources before the instruction phase begins.
+2. **Instruction (nine steps)** (instruct): [Collaborative Learning](../elements/collaborative-learning.md). Runs nine steps of collaborative and thinking-ability activities, split roughly 50/50 between face-to-face sessions and Moodle online work in small groups of 4-6 using chat room, web board, and e-mail.
+3. **Evaluation** (evaluate): [Summative Assessment](../elements/summative-assessment.md). Measures and evaluates learning achievement and thinking ability at the end of the sequence.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - Collaborative Learning
 - [Blended Learning](../patterns/blended-learning.md)

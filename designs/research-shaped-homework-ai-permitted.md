@@ -43,6 +43,12 @@ A homework design in which assignments are "self-contained pieces" of profession
 - [Kt1 Sustained Engagement Research Homework](../claims/kt1-sustained-engagement-research-homework.md) [+M]
 - [Kt1 Exam Low Unaided Performance Warning](../claims/kt1-exam-low-unaided-performance-warning.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research-shaped sheet** (engage): [Whole-task performance](../elements/whole-task-performance.md). Tackle a self-contained assignment that combines several methods, data representations, and workflows as in professional research.
+2. **AI-partnered work** (investigate): no wiki element named. Work the sheet over 1.5 weeks with AI explicitly allowed as a partner.
+3. **Verify results** (check): no wiki element named. Remain responsible for judging whether AI output makes physical sense.
+
 ## Related Designs
 - 
 

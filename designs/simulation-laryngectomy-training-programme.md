@@ -45,6 +45,18 @@ A one-day training programme delivered in an NHS medical simulation suite using 
 - [Self-assessed confidence in managing urgent laryngectomy care improved post-training but the composite gain did not reach statistical significance](../claims/confidence-gains-not-significant-post-simulation.md) [+W]
 - [Trainees rated the training highly, with 69% perceiving the simulation scenarios and debrief as the most useful aspects and the resuscitation scenario particularly valued](../claims/trainees-value-simulation-debrief-most.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic teaching** (instruct): no wiki element named. Teaches anatomical changes, differentiation from tracheostomy, HME use, and Human Factors and crisis resource management.
+2. **Immersive simulation scenarios** (simulate): [Simulation](../elements/simulation.md). Manages urgent laryngectomy care scenarios in a high-fidelity suite with a modified SimMan, prosthetics and actors.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Debriefs the immersive simulation scenarios.
+4. **Clinical skills practice** (practice): [Practice](../elements/practice.md). Practices clinical skills such as stoma care or cleaning a voice prosthesis.
+5. **Expert patient session** (discuss): no wiki element named. Discusses laryngectomy care with an expert PWL patient.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - [Practice With Simulated People](../patterns/practice-with-simulated-people.md)
 

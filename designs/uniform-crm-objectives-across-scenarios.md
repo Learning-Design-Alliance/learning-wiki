@@ -40,6 +40,11 @@ While each simulation case has specific medical-management objectives, all cases
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulation scenario** (perform): [Simulation](../elements/simulation.md). Work through an ED simulation case that embeds the uniform CRM objectives alongside its specific medical-management objectives.
+2. **Facilitated debrief** (reflect): [Debrief](../elements/debrief.md). Review the case with a facilitator who addresses both medical management and the uniform CRM learning objectives.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The practical presentation strategy is defined as "a purposeful educational acti
 ### Claims
 - [Ninth graders taught pre-vocational education with practical presentations had higher raw post-test means than peers taught by lecturing, but the pre-test-adjusted difference was reported at p = 0.053](../claims/practical-presentations-higher-achievement-than-lecturing.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practical presentation** (demonstrates): [Demonstration](../elements/demonstration.md). The teacher (alone, with student help, rotationally, or a guest) performs the practical presentation using illustration means such as samples, drawings, models, movies, and experiments.
+2. **Investigative dialogue** (elicits): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The performance is combined with intellectual dialogue and questions that draw out learners' thinking during the presentation.
+3. **Carry out and apply skills** (applies): [Application](../elements/application.md). Learners carry out and apply the pre-vocational skills in sanitation and environment waste recycling that the presentation demonstrated.
+
 ## Related Designs
 - 
 

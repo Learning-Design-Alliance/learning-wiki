@@ -44,6 +44,18 @@ The experimental intervention organized pathology laboratory teaching around a s
 - [Integrated Pbl Humanities Higher Motivation Self Directed Communication](../claims/integrated-pbl-humanities-higher-motivation-self-directed-communication.md) [+M]
 - [Integrated Pbl Humanities Higher Teaching Satisfaction](../claims/integrated-pbl-humanities-higher-teaching-satisfaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core case launch** (Anchors): [Problem Presentation](../elements/problem-presentation.md). Organizes all pathology laboratory teaching around one representative clinical case of hepatitis B-related liver cirrhosis.
+2. **Group problem framing** (Inquires): [Question Formulation](../elements/question-formulation.md). In small groups, students identify clinical and pathological problems, formulate diagnostic hypotheses, and define their own learning objectives.
+3. **Self-directed learning** (Investigates): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students pursue their learning objectives outside class, exploring the digital pathology slide repository on their own.
+4. **Laboratory microscopy** (Examines): no wiki element named. During the facilitated laboratory session, students examine slides and interpret microscopic morphologic features.
+5. **Humanities-infused discussion** (Reflects): no wiki element named. Group discussions and reflections weave in humanistic elements such as disease burden, ethics, stigma, and social responsibility.
+6. **Structured group presentation** (Consolidates): no wiki element named. Each group presents a structured summary of pathological findings, clinicopathological correlations, and humanistic considerations.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

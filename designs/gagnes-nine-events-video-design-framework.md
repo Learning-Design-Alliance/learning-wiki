@@ -42,6 +42,17 @@ The article designed its interactive educational video based on Gagné's nine ev
 ## Patterns Used
 - [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md): structuring the interactive educational video's sequence for teaching oral medication administration according to the nine events
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gain attention** (engage): [Gain attention](../elements/gain-attention.md). The video opens by gaining learners' attention.
+2. **Describe the goal** (orient): no wiki element named. The video describes the goal of the instruction.
+3. **Stimulate prior knowledge** (activate): no wiki element named. The video stimulates learners' prior knowledge.
+4. **Present material with guidance** (instruct): no wiki element named. The video presents the material while providing guidance.
+5. **Elicit performance** (practice): no wiki element named. The video elicits performance from the learner.
+6. **Provide feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). The video provides feedback on that performance.
+7. **Assess performance** (assess): no wiki element named. The video assesses learner performance of the nursing skill.
+8. **Enhance retention and transfer** (consolidate): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). The video enhances retention and transfer of the skill.
+
 ## Related Designs
 - 
 

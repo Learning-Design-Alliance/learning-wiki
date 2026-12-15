@@ -39,6 +39,15 @@ The article presents a learning experience (LX) design that integrates an immers
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Immersive VR exploration** (experience the phenomenon): [Simulation](../elements/simulation.md). Learners encounter the target scientific phenomenon through an immersive VR simulation with realistic graphics and interactions.
+2. **Inquiry-based learning** (investigate): no wiki element named. The VR simulation is embedded within an inquiry-based learning process in the Physics classroom.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

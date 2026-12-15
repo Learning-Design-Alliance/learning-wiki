@@ -45,6 +45,18 @@ A training sequence based on American Society of Echocardiography recommendation
 - [Residents Focused Echo Agreement Final Eval](../claims/residents-focused-echo-agreement-final-eval.md) [+M]
 - [Echo Agreement Improved Over Timepoints](../claims/echo-agreement-improved-over-timepoints.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing focused echocardiography training from didactic pre-learning and expert observation, through proctored scanning with immediate feedback, to independent imaging and interpretation before final evaluation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lectures** (teach foundations): [Direct instruction](../elements/direct-instruction.md). Covers ultrasound principles, cardiac anatomy and physiology, machine orientation and scanning windows.
+2. **Observation** (demonstrate scanning): [Demonstration](../elements/demonstration.md). Trainees observe echocardiography before beginning the practical phase.
+3. **Proctored scanning (weeks 1-6)** (supervised practice): [Guided Practice](../elements/guided-practice.md). Trainees perform scans under an experienced echocardiographer with immediate feedback.
+4. **Further proctored weeks (7-9)** (taper support): no wiki element named. Trainees continue proctored scanning as the sequence steps down toward independent imaging.
+5. **Independent imaging week** (independent practice): [Practice](../elements/practice.md). Trainees acquire and interpret images on their own.
+6. **Final evaluation** (assess mastery): [Assess performance](../elements/assess-performance.md). Evaluates trainees' imaging and interpretation after the independent phase.
+
 ## Related Designs
 - 
 

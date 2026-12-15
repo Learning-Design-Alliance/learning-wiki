@@ -43,6 +43,11 @@ The STEM-Based Instructional Program, developed within the author-designed elect
 - [Dast Post Test Advantage Experimental Class](../claims/dast-post-test-advantage-experimental-class.md) [+M]
 - [Meta Subject Tasks Post Test Advantage](../claims/meta-subject-tasks-post-test-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical learning activities** (build foundations): no wiki element named. Works through the theoretical learning activities delivered in the once-per-week sessions.
+2. **Practical learning activities** (apply): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carries out the inquiry tasks and engineering tasks that each module combines.
+
 ## Related Designs
 - 
 

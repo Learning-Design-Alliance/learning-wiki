@@ -39,6 +39,15 @@ A MOOC component combining weekly chat-based collaborative activities in which s
 ### Claims
 - [Srl Interventions Increased Chat Activity Participation](../claims/srl-interventions-increased-chat-activity-participation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pair up** (form dyads): no wiki element named. Find a partner via the course forum and scheduled timeslots to work in dyads with a joint activity grade.
+2. **Chat in dyads** (collaborate): [Peer Discussion](../elements/peer-discussion.md). Take part in weekly chat-based collaborative activities, working with the partner toward one answer.
+3. **Agent prompts** (prompt): [Discussion Prompt](../elements/discussion-prompt.md). Receive prompts injected by the conversational agent TIM while discussing with the partner.
+4. **Joint submission** (submit): [Submission](../elements/submission.md). Hand in the team's single joint answer for the activity grade.
+5. **Check analytics** (compare): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). View individual, partner, and cross-group performance graphs in the learning analytics module.
+6. **Adjust strategy** (decide): [Self-Assessment](../elements/self-assessment.md). Compare metrics with peers and decide whether to change learning strategy.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,12 @@ Intro2QC is a single-session outreach workshop for high school STEM students in 
 - [Intro2Qc Positive Informal Feedback](../claims/intro2qc-positive-informal-feedback.md) [+W]
 - [In the Intro2QC programming tutorial, students implementing Hadamard gates on each qubit of an N-qubit circuit observe measurement outputs forming a fairly uniform distribution of all 2N classical bitstrings](../claims/hadamard-uniform-bitstring-distribution.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analogy introduction** (motivates): [Gain attention](../elements/gain-attention.md). Introduces computational hardness through an everyday analogy to rouse curiosity before quantum content.
+2. **Quantum concepts** (teaches concepts): [Demonstration](../elements/demonstration.md). Builds a conceptual basis in superposition, interference and entanglement through demos and discussion.
+3. **Qiskit tutorial** (applies): [Guided Practice](../elements/guided-practice.md). Has students apply the quantum ideas hands-on in an online Qiskit programming tutorial.
+
 ## Related Designs
 
 - [Motivation-first three-part workshop sequence: everyday analogy, quantum concepts via demos, then programming](motivation-first-three-part-workshop-sequence.md)

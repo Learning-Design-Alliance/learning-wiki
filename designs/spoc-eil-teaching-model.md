@@ -51,6 +51,14 @@ The article proposes a blended teaching model combining a small private online c
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning preclass knowledge delivery to the online SPOC and reserving in-person time for evaluative group discussion and interactive competition, with postclass interaction online
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass SPOC self-study** (Deliver content): no wiki element named. Study the course videos independently on the SPOC platform before class.
+2. **Preclass test** (Check readiness): [Practice Testing](../elements/practice-testing.md). Take a test on the SPOC platform before class.
+3. **Evaluative group discussion** (Analyze errors): [Erroneous Examples](../elements/erroneous-examples.md). Discuss evaluative videos and cases that mix correct and incorrect procedures in groups.
+4. **Interactive competition** (Engage actively): [Peer Interaction](../elements/peer-interaction.md). Compete interactively in class, scored by number of speeches.
+5. **Postclass online interaction** (Extend learning): no wiki element named. Interact with peers and instructors online after class.
+
 ## Related Designs
 - 
 

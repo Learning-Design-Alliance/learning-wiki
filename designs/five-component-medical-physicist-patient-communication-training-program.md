@@ -40,6 +40,17 @@ The article presents a training program comprising five sequenced components: a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Communication workshop** (introduce): no wiki element named. Completes a 1-day workshop on clinician-patient communication.
+2. **Communication strategies sessions** (deepen): no wiki element named. Attends two 2-hour sessions on communication strategies for radiation oncology.
+3. **Simulated patient interactions** (practice): [Role-Playing](../elements/role-playing.md). Practices physicist-patient interactions with trained patient actors.
+4. **Faculty-observed consults** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Conducts patient consults observed by faculty, with competencies assessed.
+5. **Toxicity case course** (apply): [Case-Based Learning](../elements/case-based-learning.md). Analyzes treatment toxicity cases in a case-based course.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

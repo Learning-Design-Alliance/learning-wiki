@@ -41,6 +41,16 @@ The Medication Contest is a gamified educational innovation structured in four p
 ### Claims
 - [Contest Phase Two Score Gap Groups](../claims/contest-phase-two-score-gap-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory, lab and escape room** (teach and simulate): [Simulation](../elements/simulation.md). Opens with a theoretical session and practical medication preparation laboratory, then an online escape room simulating clinical scenarios.
+2. **Online 30-question contest** (qualify): [Assess performance](../elements/assess-performance.md). Runs an online 30-question contest on a web platform from which the 50 best performers advance.
+3. **Finalist selection** (select): no wiki element named. Narrows the online qualifiers down to the nine students who reach the final.
+4. **Timed clinical simulation final** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has the nine finalists compete in person in advanced clinical simulations under timed conditions assessing calculation, preparation and administration.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

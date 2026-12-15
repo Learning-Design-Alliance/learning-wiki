@@ -40,6 +40,12 @@ A multi-method assessment package for studying memory expertise: participants re
 ### Claims
 - [Superior Memory Not Driven By Intellect Or Brain Structure](../claims/superior-memory-not-driven-by-intellect-or-brain-structure.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Neuropsychological battery** (assess): [Assess performance](../elements/assess-performance.md). Puts memorizers and control volunteers through neuropsychological measures to rule out intellectual explanations.
+2. **Structural brain imaging** (measure): no wiki element named. Scans brain structure to rule out structural explanations for the memory feats.
+3. **Functional MRI learning trials** (scan): no wiki element named. Runs learning and control trials in the scanner to identify the memorizers' strategy-related brain activity.
+
 ## Related Designs
 - 
 

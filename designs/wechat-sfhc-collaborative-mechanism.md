@@ -49,6 +49,16 @@ The SFHC is a WeChat-based teaching model establishing "an integrated educationa
 - [Sfhc Improved Interprofessional Learning](../claims/sfhc-improved-interprofessional-learning.md) [+M]
 - [Sfhc Improved Licensure Exam Scores](../claims/sfhc-improved-licensure-exam-scores.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): family-supplied real cases and health questions serve as authentic triggers that interns pursue by retrieving literature and answering them under a three-person guidance team
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real-case intake** (Grounds learning): [Problem Scenario](../elements/problem-scenario.md). Family members supply anonymized real cases and health questions that drive the interns' learning.
+2. **Team guidance** (Scaffolds inquiry): [Provide guidance](../elements/provide-guidance.md). A three-person guidance team of a nursing teacher and two doctors supports the interns' work.
+3. **Literature retrieval and answering** (Drives inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Interns retrieve literature to answer the family-raised health questions.
+4. **Full-cycle tracking** (Tracks progress): no wiki element named. Intern training is tracked across the whole cycle of the closed-loop system.
+
 ## Related Designs
 - 
 

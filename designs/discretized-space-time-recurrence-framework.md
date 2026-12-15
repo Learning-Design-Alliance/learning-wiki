@@ -43,6 +43,12 @@ The article's organizing framework formulates classical, stochastic and quantum 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Graphical representation** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Solutions at any future time are computed from any initial condition and represented graphically.
+2. **Continuous limit** (interpret): no wiki element named. The continuous limit is obtained qualitatively at scales where discretization becomes unnoticeable.
+3. **Regime comparison** (compare): [Comparing Cases](../elements/comparing-cases.md). The same scheme is used to compare the classical, stochastic and quantum dynamical regimes.
+
 ## Related Designs
 
 - [Spreadsheet as a recursive-algorithm environment for numerical solutions of evolution equations](spreadsheet-recursive-evolution-equations.md)

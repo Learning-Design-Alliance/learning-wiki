@@ -45,6 +45,12 @@ The learning cycle approach is a student-centered teaching approach based on Pia
 - [Learning Cycle Higher Retention 8 Months](../claims/learning-cycle-higher-retention-8-months.md) [+M]
 - [Learning Cycle No Attitude Difference](../claims/learning-cycle-no-attitude-difference.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Exploration** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Collect and record data from observations, measurements and experiments while the teacher takes a passive role.
+2. **Term introduction** (Define): [Generative Processing](../elements/generative-processing.md). Define science concepts in their own words under teacher guidance.
+3. **Concept implementation** (Apply): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Apply the concepts to new situations.
+
 ## Related Designs
 - 
 

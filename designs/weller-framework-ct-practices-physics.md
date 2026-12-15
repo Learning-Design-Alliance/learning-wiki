@@ -41,6 +41,17 @@ The article adopts Weller et al.'s framework, which categorizes discipline-speci
 ### Claims
 - [K9 Ct Code Interpretation 75 Percent Moderate 45 Outstanding](../claims/k9-ct-code-interpretation-75-percent-moderate-45-outstanding.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Decomposing** (breaks down): no wiki element named. Activities progressively introduce decomposing as a discipline-specific CT skill for physics modeling.
+2. **Translating physics into code** (translates): no wiki element named. Activities progressively introduce translating physics into code.
+3. **Algorithm building** (builds algorithms): no wiki element named. Activities progressively introduce algorithm building.
+4. **Debugging** (fixes errors): no wiki element named. Activities progressively introduce debugging.
+5. **Applying conditional logic** (applies logic): no wiki element named. Activities progressively introduce applying conditional logic.
+6. **Generating and analyzing data** (analyzes data): [Data Analysis](../elements/data-analysis.md). Activities progressively introduce generating and analyzing data.
+7. **Selecting effective data representations** (represents data): no wiki element named. Activities progressively introduce selecting effective data representations.
+8. **Working in groups on computational models** (collaborates): no wiki element named. Activities have students working in groups on computational models.
+
 ## Related Designs
 - 
 

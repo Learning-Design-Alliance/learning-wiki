@@ -44,6 +44,14 @@ The lung cancer lesson taught with BOPPPS to thoracic surgery interns (Fig. 1). 
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): The lesson runs the full BOPPPS closed loop for thoracic surgery interns: a bridge-in connecting anatomy/pathophysiology/diagnostics, heuristic-question pre-assessment, group case discussion as participatory learning, a posttest on difficult theory, and a flow-chart summary
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (connect): [Recall prior knowledge](../elements/recall-prior-knowledge.md). The teacher connects the content to be learned with essential knowledge points such as anatomy, pathophysiology, and diagnostics.
+2. **Pre-assessment** (probe): [Conceptual Questioning](../elements/conceptual-questioning.md). A pretest poses heuristic questions to the interns before the main lesson.
+3. **Participatory learning** (apply): [Case-Based Learning](../elements/case-based-learning.md). Groups discuss a lung cancer case edited from a real inpatient.
+4. **Post-assessment** (assess): [Practice Testing](../elements/practice-testing.md). A posttest targets the difficult theoretical knowledge.
+5. **Summary** (consolidate): no wiki element named. A flow-chart summary closes the session.
+
 ## Related Designs
 - 
 

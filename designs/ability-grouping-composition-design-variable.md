@@ -39,6 +39,15 @@ The article frames grouping composition (homogeneous vs. heterogeneous) as a man
 ### Claims
 - [Ability Grouping Affects Individual Achievement Rt](../claims/ability-grouping-affects-individual-achievement-rt.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify ability levels** (diagnose): no wiki element named. Assess each learner's ability level to set the group's initial conditions before any assignment.
+2. **Compose groups** (structure): no wiki element named. Assign learners to homogeneous (high, middle, low) or heterogeneous group compositions as the design variable.
+3. **Collaborate in groups** (learn together): [Collaborative Learning](../elements/collaborative-learning.md). Work within the assigned composition, where upper-ability members support lower-ability members or groups face high competition.
+
+## Principles Applied
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ A framework guiding faculty supervising residents to write narrative evaluations
 - [Mock Evaluation Utility Improves After Workshop](../claims/mock-evaluation-utility-improves-after-workshop.md) [+M]
 - [Real Evaluation Utility Improves After Workshop](../claims/real-evaluation-utility-improves-after-workshop.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Direct observation** (Observe): no wiki element named. Observe residents during or after direct observation in the clinical setting before applying the framework.
+2. **What/why** (Elicit evidence): no wiki element named. Elicit specific behavioral examples of strength and growth and their salience.
+3. **When/where** (Situate): no wiki element named. Situate the observations in the trainee's training stage and setting.
+4. **How** (Guide improvement): [Provide Feedback](../elements/provide-feedback.md). Prompt actionable next steps for the resident's improvement.
+
 ## Related Designs
 - 
 

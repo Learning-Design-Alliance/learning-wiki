@@ -43,6 +43,11 @@ The article argues that pandemic-era in-presence lab teaching is feasible when t
 - [Students Gel Qc 5 Errors 81 Attempts](../claims/students-gel-qc-5-errors-81-attempts.md) [+M]
 - [Students Rt Pcr Expected Results Majority](../claims/students-rt-pcr-expected-results-majority.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run RT-qPCR** (technique practice): [Experimentation](../elements/experimentation.md). Perform RT-qPCR starting from isolated and characterized RNA, completing the protocol in a few hours.
+2. **Gel-check products** (quality check): no wiki element named. Check their RT-PCR products using low-cost standard agarose gel electrophoresis.
+
 ## Related Designs
 
 - [Model-comparison lab activities require linearly related variables, competing models, simple data collection, and messy data](activity-design-for-model-comparison-labs.md)

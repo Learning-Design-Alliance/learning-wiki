@@ -41,6 +41,13 @@ The article presents metaphorical thinking as a way of organising abstract mathe
 ### Claims
 - [Metaphorical Thinking Improves Teacher Questioning Ability](../claims/metaphorical-thinking-improves-teacher-questioning-ability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Ground in metaphor** (organize): [Metaphors](../elements/metaphors.md). Organize abstract mathematical concepts through concrete structures via conceptual metaphors.
+2. **Connect to questions** (connect): [Structured Questioning](../elements/structured-questioning.md). Connect given statements to posed questions.
+3. **Conjecture and create** (generate): [Generative Processing](../elements/generative-processing.md). Find conjectures and create ideas from the statement-question connections.
+4. **Apply thinking** (apply): no wiki element named. Apply the results of thinking back to the posed questions.
+
 ## Related Designs
 - 
 

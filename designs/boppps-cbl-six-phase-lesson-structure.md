@@ -47,6 +47,15 @@ The article operationalizes BOPPPS-CBL as a lesson-level sequence: bridge-in whe
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): the design's entire lesson sequence is the BOPPPS closed loop—bridge-in linking residents' chest-pain content to pathophysiology, explicit objectives, 30-question pre-assessment, group participatory learning on simulated classic-case consultations, 30-question post-assessment, and a resident-plus-teacher summary—adapted to resident physicians in emergency chest-pain training
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (hook): [Peer Teaching](../elements/peer-teaching.md). Residents present chest-pain content and the teacher connects it to pathophysiology and diagnosis.
+2. **Objectives** (orient): no wiki element named. The session states explicit objectives for the chest-pain lesson.
+3. **Pre-assessment** (diagnose): [Assess performance](../elements/assess-performance.md). Residents complete a 30-question pre-assessment before instruction.
+4. **Participatory learning** (apply): [Case-Based Learning](../elements/case-based-learning.md). Residents spend an hour in group-based participatory learning with simulated consultations on classic cases.
+5. **Post-assessment** (measure): [Assess performance](../elements/assess-performance.md). Residents complete a 30-question post-assessment.
+6. **Summary** (consolidate): [Advance Organizers](../elements/advance-organizers.md). Residents summarize and the teacher provides a learning outline and a flowchart for diagnosing and treating chest pain.
+
 ## Related Designs
 
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](boppps-cbl-clerkship-sequence-pattern.md)

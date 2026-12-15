@@ -39,6 +39,18 @@ The course was entirely organized via the university's Moodle into weekly units 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly virtual lecture** (present): [Lectures](../elements/lectures.md). Attend the virtual lecture that opens each weekly unit.
+2. **Golden-thread chunks** (guide): [Hypertext Navigation](../elements/hypertext-navigation.md). Move through each topic's content released after the lecture in small chunks connected by a golden thread.
+3. **Videos and lecture notes** (study): [Assigned Readings](../elements/assigned-readings.md). Watch the topic videos and read the lecture notes in the sequenced chunks.
+4. **Self-testing tasks** (practice): [Practice Testing](../elements/practice-testing.md). Complete the self-testing tasks that follow the video watching and lecture-note reading.
+5. **Non-mandatory online exercises** (reinforce): no wiki element named. Work through the optional online exercises supplementing each weekly unit.
+6. **Contact possibilities** (support): no wiki element named. Use the contact possibilities students are reminded of each week.
+
+## Principles Applied
+- [Chunking](../principles/chunking.md)
+
 ## Related Designs
 - 
 

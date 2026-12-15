@@ -40,6 +40,14 @@ The intervention is a sport-specific on-field training program delivered once we
 ### Claims
 - [On Field Perceptual Cognitive Training Improves Peripheral Reaction](../claims/on-field-perceptual-cognitive-training-improves-peripheral-reaction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly on-field sessions** (spaced practice): [Spaced Repetition](../elements/spaced-repetition.md). Repeats the on-field session once weekly for eight weeks on top of usual team training.
+2. **Juggle and peripheral reaction** (dual-task practice): [Practice](../elements/practice.md). Juggles while returning passes from the left or right with the outside of the foot.
+3. **Focus and peripheral reaction** (dual-task practice): [Practice](../elements/practice.md). Fixates a ball while detecting and stopping a ball rolled past on the left or right.
+4. **Parallel juggling** (fluency drill): [Drill & Practice](../elements/drill-practice.md). Juggles with yellow tennis balls in parallel with the two reaction exercises.
+5. **Progressive difficulty** (raises challenge): no wiki element named. Takes on harder task versions each week, such as three-ball juggling and more distant passers.
+
 ## Related Designs
 - 
 

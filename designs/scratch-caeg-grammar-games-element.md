@@ -40,6 +40,14 @@ A set of computer-assisted educational games designed in Scratch, a programming 
 - [Caeg Grammar Achievement Posttest Advantage](../claims/caeg-grammar-achievement-posttest-advantage.md) [+M]
 - [Caeg Grammar Attitude Posttest Advantage](../claims/caeg-grammar-attitude-posttest-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demo** (model): [Demonstration](../elements/demonstration.md). Starts each game with a demo before play.
+2. **Goals and rules** (orient): [Provide guidance](../elements/provide-guidance.md). Explains the game's goals and rules to players.
+3. **Story and scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Presents a story and scenario that frames the grammar game.
+4. **Play and decide** (practice): no wiki element named. Plays on a smart board and tablets, individually and in groups of 5 or 6, making decisions.
+5. **Feedback on decisions** (correct): [Provide Feedback](../elements/provide-feedback.md). Gives feedback on the gamer's decisions.
+
 ## Related Designs
 - 
 

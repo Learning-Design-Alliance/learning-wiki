@@ -41,6 +41,13 @@ The laboratory session is divided into three successive steps corresponding to a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory lecture** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Briefly presents membrane electrical properties and voltage clamp before the hands-on steps.
+2. **Step 1: model RC circuit** (ground): [Experimentation](../elements/experimentation.md). Compute and measure capacitive and resistive currents for a model RC circuit.
+3. **Step 2: lipid bilayer** (bridge): [Experimentation](../elements/experimentation.md). Form a lipid bilayer and measure its capacitance and resistance, showing it is electrically equivalent to an RC circuit.
+4. **Step 3: single-channel recording** (extend): [Experimentation](../elements/experimentation.md). Record gramicidin A unitary currents, observing pores acting as electrical switches at the molecular level.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,18 @@ A semester-long (16 weeks) environmental education implementation in which pre-s
 ### Claims
 - [Outdoor Education Posttest Advantage Attitudes Uses Concern](../claims/outdoor-education-posttest-advantage-attitudes-uses-concern.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): running the semester as small stable groups carrying out research projects on assigned environmental issues — formulating research questions, searching scientific resources, and sharing findings — with the lecturer moderating in place of near-peer mentors
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group issue assignment** (Frame): no wiki element named. Small groups of pre-service teachers take on environmental issues assigned from the curriculum.
+2. **Research question formulation** (Focus): [Question Formulation](../elements/question-formulation.md). Each group formulates research questions to guide its inquiry into the assigned issue.
+3. **Scientific resource search** (Investigate): [Research](../elements/research.md). Groups search scientific resources to gather evidence on their environmental issue.
+4. **Outdoor field experience** (Experience): no wiki element named. Groups investigate their issues firsthand on field trips and learn outdoor practices like planting trees and observing birds.
+5. **Post-trip brainstorming** (Discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). After the trips, learners brainstorm together in discussions about what they experienced outdoors.
+6. **Sharing findings** (Report): no wiki element named. Groups share their findings in sessions moderated by the lecturer.
+
 ## Related Designs
 - 
 

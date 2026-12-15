@@ -42,6 +42,14 @@ A spherical video-based virtual reality (SVVR) learning system implemented with 
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each VR chemistry task as a predict → observe (watch the experiment video) → explain cycle, with the two-tier test extending the diagnosis
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (commit): [Prediction](../elements/prediction.md). Students predict the experimental results before seeing the reaction.
+2. **Observe** (watch): [Demonstration](../elements/demonstration.md). Students watch the experiment video in the SVVR scene to see the actual outcome.
+3. **Explain** (reason): [Justification & Argumentation](../elements/justification-argumentation.md). Students explain the principles behind what they observed via microphone.
+4. **Two-tier diagnosis** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Students take the teacher-designed two-tier diagnostic test that extends the POE cycle.
+5. **System follow-up** (respond): no wiki element named. The system checks the answer and proceeds with the corresponding instructional action.
+
 ## Related Designs
 
 - [SVVR-supported writing learning system built with EduVenture VR](svvr-writing-learning-system-eduventure.md)

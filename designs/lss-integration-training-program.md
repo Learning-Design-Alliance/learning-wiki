@@ -45,6 +45,12 @@ An intensive one-to-one tutor and computer-assisted program for dyslexic childre
 - [Lss Training Large Fluency Gains Dyslexia](../claims/lss-training-large-fluency-gains-dyslexia.md) [+M]
 - Lss Training Fluency Over Accuracy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explicit instruction** (teach correspondences): [Direct instruction](../elements/direct-instruction.md). The tutor explicitly teaches letter-speech sound correspondences one-to-one.
+2. **Speeded practice** (automate mappings): [Drill & Practice](../elements/drill-practice.md). The child gets high-exposure practice on the reconfigured touchscreen under progressive time constraints.
+3. **Adaptive advancement** (adapt and advance): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Practice adapts to the child's rate of acquisition, advancing after at least 80% of items are correct.
+
 ## Related Designs
 - 
 

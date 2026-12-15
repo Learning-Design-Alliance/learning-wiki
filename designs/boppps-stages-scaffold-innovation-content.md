@@ -47,6 +47,18 @@ The article recommends structuring innovation content within orientation, nurse-
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring innovation courses for newly recruited nurses as the full six-stage loop from authentic-problem bridge-in through objectives, pre-assessment, participatory learning, post-assessment and reflective summary
 - [Problem-Based Learning](../patterns/problem-based-learning.md): embedding small-group problem-first work with explicit scaffolding for novices inside the participatory-learning phase, judging outcomes on individual gains
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (hook): [Problem Presentation](../elements/problem-presentation.md). Begin the sequence with an authentic practice problem that draws novice nurses into the innovation topic.
+2. **Objectives** (orient): no wiki element named. State assessable objectives so novice learners know what is expected.
+3. **Pre-assessment** (diagnose): no wiki element named. Identify learners' baseline needs before the participatory work begins.
+4. **Participatory learning** (inquire): [Problem-Based Learning](../elements/problem-based-learning.md). Embed small-group PBL inside participatory learning so novices move from problem identification to collaborative solution design.
+5. **Post-assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Assess both learning and the quality of learners' innovation projects.
+6. **Summary** (reflect): no wiki element named. Close the sequence with guided reflection on the learning.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

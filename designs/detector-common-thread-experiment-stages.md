@@ -46,6 +46,15 @@ This pattern organizes a multi-day laboratory course around one physical device 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from taught foundations in lectures through guided laboratory and computer-analysis sessions to students independently running and analyzing data from a real particle physics experiment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (teach basics): [Conceptual Overviews](../elements/conceptual-overviews.md). Build understanding of particle and cosmic ray physics in lecture sessions.
+2. **Conceive the setup** (orient): [Invention](../elements/invention.md). Have students understand the phenomenon and conceive the detector setup themselves.
+3. **Design comprehension and fabrication** (guide building): [Guided Practice](../elements/guided-practice.md). Guide student groups through comprehending the detector design and assembling it in laboratory sessions.
+4. **Characterization** (test parameters): [Experimentation](../elements/experimentation.md). Have students characterize the detector and determine its operating parameters.
+5. **Data taking and analysis** (analyze data): [Data Analysis](../elements/data-analysis.md). Have students take data with the detector and analyze it in computer-analysis sessions.
+6. **Independent run** (release): no wiki element named. Shift students to independently running and analyzing the real experiment.
+
 ## Related Designs
 
 - [A single grating-feedback laser diode setup supporting multiple complementary high-resolution spectroscopy experiments for advanced undergraduates](single-diode-multi-spectroscopy-lab-sequence.md)

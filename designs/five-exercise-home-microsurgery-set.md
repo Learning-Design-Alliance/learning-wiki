@@ -41,6 +41,13 @@ The article defines a reusable set of five simulation exercises, each mapping a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Corneal incisions** (skill practice): [Part-task practice](../elements/part-task-practice.md). Practices corneal incisions on grape skin.
+2. **Capsulorhexis** (skill practice): [Part-task practice](../elements/part-task-practice.md). Performs capsulorhexis on a boiled potato under the lozenge-packet 'anterior chamber'.
+3. **Dexterity drills** (dexterity): [Part-task practice](../elements/part-task-practice.md). Builds manual dexterity by straw-threading and placing poppy seeds with the non-dominant hand.
+4. **Suturing** (skill practice): [Part-task practice](../elements/part-task-practice.md). Practices suturing an orange-peel graft disc.
+
 ## Related Designs
 - 
 

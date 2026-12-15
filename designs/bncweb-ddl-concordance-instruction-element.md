@@ -39,6 +39,13 @@ The CPDL treatment combined BNCweb corpus consultation with PP-based cognitive e
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **DDL training** (prepare): [Procedural Information](../elements/procedural-information.md). A three-hour session a week before instruction familiarizes students with corpus query techniques and concordance interpretation.
+2. **Concordance exploration** (discover): [Data Analysis](../elements/data-analysis.md). Learners generate and interpret concordance lines of the target prepositions from BNCweb.
+3. **Sense-network matching** (map): [Concept Map](../elements/concept-map.md). Learners match the senses they discovered to the PP polysemy networks.
+4. **Fill-in-the-blank practice** (practice): no wiki element named. Learners complete the fill-in-the-blank materials on the target prepositions.
+
 ## Related Designs
 - 
 

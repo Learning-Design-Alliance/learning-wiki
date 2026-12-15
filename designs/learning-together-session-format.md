@@ -41,6 +41,13 @@ The recurring session-level structure runs four phases: "Welcome & Context (10 m
 ### Claims
 - Learning Together Anecdotal Participant Value [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Welcome & Context** (orients): no wiki element named. Opens with a land acknowledgement and a summary of pre-session materials.
+2. **The Prompt** (anchors): [Discussion Prompt](../elements/discussion-prompt.md). Anchors the session with a single prompt, framed as not a debate nor even a conversation.
+3. **Reflection** (reflects): [Structured Discussion](../elements/structured-discussion.md). Participants take turns around a circle, completing it once or twice depending on attendance.
+4. **Closing** (closes): no wiki element named. Closes the session.
+
 ## Related Designs
 - 
 

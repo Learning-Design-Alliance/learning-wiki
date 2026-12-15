@@ -130,6 +130,16 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Multi-iteration thermal expansion activity cycling through model, apparatus, and procedure refinement](../designs/thermal-expansion-iteration-cycle-pattern.md)
 - [A modeling framework for upper-division labs that treats measurement tools and the physical system as two parallel modeling targets](../designs/upper-division-lab-modeling-framework.md)
 - [Video modeling pedagogy with dynamic particle models](../designs/video-modeling-pedagogy-douglas-brown.md)
+- [A five-step Bayesian modeling workflow for teaching-laboratory data analysis](../designs/bayesian-modeling-workflow-teaching-lab.md)
+- [Black-box data-driven modeling sequence: construct, test, then interpret an empirical model before theory is introduced](../designs/black-box-empirical-modeling-sequence.md)
+- [Computational assignments following in-class experiments in Modeling Instruction force and motion](../designs/computation-after-experiments-modeling-instruction.md)
+- [Geometric crank-slider kinematic model predicting non-sinusoidal cart motion](../designs/crank-slider-geometric-kinematic-model.md)
+- [Cyclic model of computer modeling stages culminating in computing experiment](../designs/cyclic-computer-modeling-stages.md)
+- [E&M electrostatics demonstration-based activity where students generate and test models](../designs/em-electrostatics-model-generation-lab.md)
+- [ISLE (Investigative Science Learning Environment): inquiry organized around observational, testing and application experiments](../designs/isle-three-experiment-inquiry-approach.md)
+- [One-dimensional polymer segment model linking configurational entropy to rubber's thermomechanics](../designs/one-dimensional-polymer-segment-model-rubber-entropy.md)
+- [Open-inquiry light-decay laboratory pattern: model proposal, measurement with accessible devices, and validity-range discussion](../designs/open-inquiry-light-decay-lab-pattern.md)
+- [Physical modeling activity structured around the scientific method: observation, hypothesis testing, modeling, forecasting and conclusions](../designs/physical-modeling-scientific-method-cycle.md)
 
 ## Key Sources
 - N.G. Holmes, Carl E. Wieman, D.A. Bonn. (2015). Teaching critical thinking. Proceedings of the National Academy of Sciences. https://doi.org/10.1073/pnas.1505329112

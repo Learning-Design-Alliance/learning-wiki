@@ -39,6 +39,13 @@ The article's Table 1 lesson template for the linear function unit guides studen
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tool familiarisation** (orientation): no wiki element named. Students first familiarise themselves with the Microsoft Math Tool interface.
+2. **Calculator graphing** (explore): [Creating Visual Representations](../elements/creating-visual-representations.md). Students use the graphical calculator to draw a graph of the linear function.
+3. **Manual drawing** (construct): [Representational Drawing](../elements/representational-drawing.md). Students draw the same graph using graph sheet, pencil and eraser.
+4. **Identify features** (describe): no wiki element named. Students identify and describe the y-intercept point and the gradient of the graph they drew.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The online design studio organizes project implementation around four integratio
 ### Claims
 - [Personalized Guidance Learning Needs Better Trend](../claims/personalized-guidance-learning-needs-better-trend.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic design education** (grounding): no wiki element named. Starts project implementation from basic design education methods.
+2. **Practice and interest integration** (connecting): [Integration](../elements/integration.md). Integrates learners' early design practice experience and interests into the projects.
+3. **Commercial needs** (applying): no wiki element named. Turns projects toward the commercial needs of the front line of society.
+4. **Student-driven adaptive technology learning** (adapting): [Adaptive Learning](../elements/adaptive-learning.md). Has students drive their own adaptive learning of advanced technology.
+
 ## Related Designs
 - 
 

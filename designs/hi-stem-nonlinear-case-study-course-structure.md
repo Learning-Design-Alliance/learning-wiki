@@ -39,6 +39,13 @@ The course runs as weekly pairs of two-hour sessions whose "Class content consis
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Framework Introduction** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduce key concepts from each critical theoretical framework.
+2. **Case Analysis** (apply): [Case Study](../elements/case-study.md). Analyze and discuss a current or historical technoscientific case study.
+3. **Framework Return** (reinforce): no wiki element named. Repeatedly return to foundational frameworks across the course.
+4. **Student-Driven Cases** (direct): [Case Study](../elements/case-study.md). Choose case studies based on their own learning desires in the final weeks.
+
 ## Related Designs
 - 
 

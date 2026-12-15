@@ -38,6 +38,14 @@ The NEXUS/Physics course ran as a typical introductory physics course structural
 ### Claims
 - [Violet Expanding Relationship With Physics](../claims/violet-expanding-relationship-with-physics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture group problem-solving** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in groups on problem-solving tasks that build connections between chemistry, biology, and physics.
+2. **Open-ended white-boarding** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Build and share open-ended solutions on whiteboards in student-centered group activities.
+3. **Clicker questions with peer discussion** (discuss): [ConcepTest](../elements/conceptest.md). Answer clicker questions and discuss reasoning with peers while the instructor invites alternative explanations.
+4. **Weekly quiz** (assess): [Practice Testing](../elements/practice-testing.md). Take a weekly quiz on the material covered in lecture.
+5. **Recitation exploration** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Use recitation tasks as starting places to explore the realm of applicability of physics to biology and chemistry rather than following a pre-determined path.
+
 ## Related Designs
 - 
 

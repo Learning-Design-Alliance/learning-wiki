@@ -39,6 +39,13 @@ A stand-alone curriculum unit for secondary school developed by the MINT-Learnin
 ### Claims
 - [Early Physics Small Constant Advantage Hydrostatics](../claims/early-physics-small-constant-advantage-hydrostatics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess): [Assess performance](../elements/assess-performance.md). Complete an identical 13-question multiple-choice pretest before the unit begins.
+2. **Manometer exploration** (explore): [Experimentation](../elements/experimentation.md). Experimentally explore hydrostatic pressure using simple manometers.
+3. **Construct buoyancy explanation** (explain): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Construct an explanation of buoyancy force from the pressure differences with depth observed in the experiments.
+4. **Posttest** (assess): [Assess performance](../elements/assess-performance.md). Complete the identical 13-question multiple-choice posttest after the six lessons.
+
 ## Related Designs
 - 
 

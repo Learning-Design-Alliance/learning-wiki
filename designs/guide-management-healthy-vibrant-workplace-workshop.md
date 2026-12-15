@@ -40,6 +40,14 @@ An original training program developed by a clinical psychologist and a professo
 - [Manager Training Increased Six Of Twelve Sub Competencies](../claims/manager-training-increased-six-of-twelve-sub-competencies.md) [+M]
 - [No Significant Effect On Subordinate Work Engagement](../claims/no-significant-effect-on-subordinate-work-engagement.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-check** (assess): [Self-Assessment](../elements/self-assessment.md). Managers self-check their own management competencies with the SMCIT.
+2. **Announcing strengths** (share): no wiki element named. Managers announce the strengths their self-check surfaced.
+3. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Managers gain ideas about management behaviors through group discussion.
+4. **Presentation** (present): no wiki element named. Groups present the outcomes of their discussion.
+5. **Goals and action plans** (plan): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Managers set personal goals with action plans to improve their everyday management behaviors.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The manual assembles existing open education resource simulations as the virtual
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open the virtual apparatus** (provide apparatus): [Simulation](../elements/simulation.md). Access the hosted OER simulation assigned as the lab's virtual equipment.
+2. **Follow the printed procedure** (guide operation): [Procedural Information](../elements/procedural-information.md). Operate the simulator by working through the printed step-by-step instructions.
+3. **Collect data from the simulator** (record measurements): no wiki element named. Read the graphs inside the simulator as the experiment's data-collection instruments.
+4. **Analyze the results** (interpret data): [Data Analysis](../elements/data-analysis.md). Analyze the data from the virtual version of the classic physics experiment.
+
 ## Related Designs
 - 
 

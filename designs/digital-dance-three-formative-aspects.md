@@ -42,6 +42,16 @@ The article frames digital dance as a gamification method addressing "three form
 ### Claims
 - [Gamified Dance Digital Competence Dimensions Mixed Effects](../claims/gamified-dance-digital-competence-dimensions-mixed-effects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cultural inquiry** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Autonomously inquire into the origin and native language of each chosen dance.
+2. **Guided collaboration** (collaborate): [Digital Tools](../elements/digital-tools.md). Work collaboratively, guided in virtual environments such as Zoom.
+3. **Artistic creation** (create): no wiki element named. Carry out free artistic tasks in digital environments.
+4. **Dance contest** (compete): no wiki element named. Culminate the program by performing in the dance contest.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

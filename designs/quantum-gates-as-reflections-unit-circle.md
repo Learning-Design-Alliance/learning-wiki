@@ -39,6 +39,12 @@ A lesson-level design in which one-qubit gates are interpreted geometrically as 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Geometric gate view** (visualize): [Visual Imagery](../elements/visual-imagery.md). Interprets the X, Z and H gates as Drehspiegelungen of the qubit vector on the unit circle, making gate reversibility immediately evident.
+2. **Truth-table link** (connect): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Gives the same gates as truth tables on the basis states to connect to what learners know from classical informatics.
+3. **Apply gates** (apply): no wiki element named. Learners apply X, Z and H to given qubits and understand that each gate is reversible.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ The programme's hybrid model combines online synchronous instruction with period
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning lectures and small-group teaching to synchronous online delivery while reserving twice-monthly campus days for anatomy, clinical skills and integration, so each mode carries what it does best for remote and mature learners
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online lectures** (instruct): no wiki element named. Attend all didactic lectures delivered synchronously online.
+2. **Online small groups** (discuss): no wiki element named. Join small-group teaching sessions online.
+3. **Campus anatomy days** (immerse): no wiki element named. Come to campus twice a month for anatomy teaching.
+4. **Campus clinical skills** (practice): no wiki element named. Learn clinical skills in person on the twice-monthly campus days.
+5. **Integration days** (integrate): [Integration](../elements/integration.md). Connect online and campus learning with peer-to-peer meetings and faculty advisors.
+
 ## Related Designs
 - 
 

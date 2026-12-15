@@ -39,6 +39,11 @@ The article organizes lecture delivery into modalities contrasting online with o
 ### Claims
 - [Students Prefer Synchronous Lectures Large Course](../claims/students-prefer-synchronous-lectures-large-course.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Synchronous lecture** (live instruction): [Lectures](../elements/lectures.md). Attends the live lecture, where two-way communication with the instructor happens in real time.
+2. **Recorded lecture viewing** (on-demand review): [Lectures](../elements/lectures.md). Views the recorded lecture on demand when unable to attend the synchronous meeting.
+
 ## Related Designs
 - 
 

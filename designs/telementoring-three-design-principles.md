@@ -39,6 +39,14 @@ The article's instructional design was guided by three theoretical principles: d
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial in-person POCUS training** (foundational training): no wiki element named. Receives initial in-person POCUS training before the telementoring sessions begin.
+2. **Telementored practice** (mentored practice): [Guided Practice](../elements/guided-practice.md). Works toward POCUS skill mastery through telementored sessions with expert feedback and progressively fading mentor support.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 
 - [A two-cycle design-based research telementoring program for pediatric POCUS in Uganda using a portable ultrasound device with telementoring software](telementored-pocus-dbr-program-uganda.md)

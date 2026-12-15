@@ -41,6 +41,14 @@ The article assigns each OD3R stage a domain profile: orientation generates moti
 - [All categories of students' scientific attitudes improve after implementation of the OD3R method, with responsibility showing the highest score](../claims/od3r-improves-scientific-attitudes.md) [+W]
 - [Students' practical skill scores in biochemistry rose from an average of 49.5 before to 74 after OD3R implementation, in a one-group pre-post study with no comparison group](../claims/od3r-increases-practical-skills.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Motivates): no wiki element named. Generates affective motivation through lecturer explanation and group discussion.
+2. **Decision** (Plans): [Decision-Making](../elements/decision-making.md). Trains designing group investigations.
+3. **Do** (Executes): [Practice](../elements/practice.md). Builds observation, manipulative, drawing, data interpretation, and teaming skills.
+4. **Discuss** (Communicates): no wiki element named. Develops written reports and presentations with lecturer feedback.
+5. **Review** (Reflects): no wiki element named. Relates the work to scientific attitudes.
+
 ## Related Designs
 
 - [The OD3R method: a five-stage sequence integrating lecture and laboratory work across cognitive, affective, and psychomotor domains](od3r-method-five-stages.md)

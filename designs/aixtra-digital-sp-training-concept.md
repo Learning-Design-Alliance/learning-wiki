@@ -39,6 +39,11 @@ A concept developed by the AIXTRA Competence Center for Training and Patient Saf
 ### Claims
 - [Digital Sp Seminars High Student Acceptance](../claims/digital-sp-seminars-high-student-acceptance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-seminar preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Cases, SPs and technology are readied and students receive the Zoom privacy policy in advance of the digital seminar.
+2. **Simulated SP conversation** (practice): [Role-Playing](../elements/role-playing.md). Students conduct simulated conversations with simulated persons in digital seminars run over video conferencing software.
+
 ## Related Designs
 - 
 

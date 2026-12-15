@@ -39,6 +39,13 @@ The article enumerates the characteristics that distinguish its HHL teaching exa
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analytical walkthrough** (explain): [Worked Examples](../elements/worked-examples.md). Discusses the HHL algorithm analytically, step by step and self-contained.
+2. **Numerical example** (illustrate): [Worked Examples](../elements/worked-examples.md). Gives a numerical example in bra-ket notation mirroring the analytical equations.
+3. **Matlab implementation** (implement): [Demonstration](../elements/demonstration.md). Supplies Matlab code matching the numerical example exactly.
+4. **Qiskit circuit** (run): [Simulation](../elements/simulation.md). Supplies qiskit code for the same example, runnable in IBM simulation and hardware.
+
 ## Related Designs
 - 
 

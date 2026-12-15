@@ -42,6 +42,11 @@ The authors created a physiology online resource on the Xueyin Online MOOC platf
 - [Fc Perceived Contributors Collaborative Learning](../claims/fc-perceived-contributors-collaborative-learning.md) [+M]
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](../claims/boppps-rain-classroom-supplementary-questionnaire-perceptions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class self-study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Follow the Chaoxing Group task list through readings, videos, and exercises to gain basic knowledge before class.
+2. **Formal class** (apply): [Flipped Classroom](../elements/flipped-classroom.md). Carry the basic knowledge gained from the online resource into formal classroom time.
+
 ## Related Designs
 
 - [Flipped classroom physiology course design: pre-class autonomous study plus question-driven in-class discussion around clinical cases](fc-physiology-course-design-pattern.md)

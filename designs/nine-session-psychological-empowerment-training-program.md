@@ -40,6 +40,17 @@ A training program developed from the psychological empowerment literature, cons
 ### Claims
 - [Psychological Empowerment Program Reduces Future Professional Anxiety](../claims/psychological-empowerment-program-reduces-future-professional-anxiety.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Acquaintance and empowerment** (Orient): no wiki element named. Get acquainted and learn the concept of psychological empowerment.
+2. **Future professional anxiety** (Surface): no wiki element named. Address future professional anxiety.
+3. **Stress tolerance** (Strengthen): no wiki element named. Build tolerance for stress.
+4. **Theater acting and role-swapping** (Enact): [Role-Playing](../elements/role-playing.md). Act in theater exercises and swap roles with others.
+5. **Entertainment games** (Practice): no wiki element named. Apply skills through entertainment games.
+6. **Relaxation training** (Regulate): no wiki element named. Learn relaxation techniques.
+7. **Problem-solving skills** (Apply): no wiki element named. Develop problem-solving skills.
+8. **Program evaluation** (Evaluate): no wiki element named. Evaluate the training program.
+
 ## Related Designs
 - 
 

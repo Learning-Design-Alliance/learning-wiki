@@ -44,6 +44,14 @@ In Monmouth University's Entrepreneurship and Small Business Management courses,
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): structuring the semester as team-based launch of a real company — an authentic open-ended problem that teams work through across legal, finance, marketing, and management to produce a tangible venture, with guided milestone tasks and a formal end-of-semester presentation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team setup** (organize): [Team-Based Inquiry](../elements/team-based-inquiry.md). Students form teams with assigned tasks and timelines for the semester's work.
+2. **Run the venture** (operate): [Whole-task performance](../elements/whole-task-performance.md). Teams carry the start-up through all phases of the operation across functional areas.
+3. **Launch the company** (execute): [Act](../elements/act.md). Teams launch a real company using university grant money, with a $1.00 buy-back option afterward.
+4. **CEO guidance** (support): [Provide guidance](../elements/provide-guidance.md). Professor Buzza, acting as CEO, guides and aids the student teams throughout.
+5. **Final presentation** (demonstrate): no wiki element named. Students formally present the company and their process at the end of the semester.
+
 ## Related Designs
 - 
 

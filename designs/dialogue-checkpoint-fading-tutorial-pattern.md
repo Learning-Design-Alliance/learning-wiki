@@ -43,6 +43,18 @@ The tutorial's instructional design pattern combines guided inquiry sequences th
 - [Difficulty Recognizing Laplace Equation Applicability](../claims/difficulty-recognizing-laplace-equation-applicability.md) [+M]
 - [Tutorial Reduces Separation Variables Difficulties](../claims/tutorial-reduces-separation-variables-difficulties.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided inquiry sequence** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Work through guided inquiry sequences that build on each other.
+2. **Hypothetical-student dialogue** (evaluate reasoning): [Erroneous Examples](../elements/erroneous-examples.md). Evaluate dialogues in which hypothetical students present common incorrect reasoning.
+3. **Checkpoint** (reflect): [Self-Assessment](../elements/self-assessment.md). Reflect on the completed section and correct errors at a checkpoint.
+4. **Fading scaffolding** (independent application): [Fading](../elements/fading.md). Move from a scaffolded 2D problem to a less-scaffolded 3D problem as support is reduced.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Check-ins](../principles/check-ins.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

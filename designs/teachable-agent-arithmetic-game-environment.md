@@ -44,6 +44,19 @@ A digital learning game environment of 48 two-player card and board games where 
 - [Teachable Agent Game Significant Math Gains](../claims/teachable-agent-game-significant-math-gains.md) [+M]
 - [Young Students Successful Agent Tutors](../claims/young-students-successful-agent-tutors.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): the in-game teachable agent tutors students by posing situation-specific multiple-choice questions, keeping the learner doing the mathematical reasoning while progression is gated on satisfactory unaided answers and the agent plays sub-optimally (two-step lookahead) to stay within the learner's reach
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play the games** (do): [Learning Mechanic](../elements/learning-mechanic.md). Play two-player card and board games built on a graphical model of arithmetic.
+2. **Teach the agent** (teach): [Peer Teaching](../elements/peer-teaching.md). Teach the agent to play using show-mode and try-mode.
+3. **Answer the agent's questions** (reflect): [Conceptual Questioning](../elements/conceptual-questioning.md). Answer the agent's situation-specific multiple-choice questions that push from game idea to strategic thinking.
+4. **Progress through categories** (advance): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Move through the five categories as difficulty follows the agent's knowledge level and satisfactory answers unlock progression.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

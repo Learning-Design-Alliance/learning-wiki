@@ -45,6 +45,12 @@ A recurring instructional design in which the teacher photocopies daily science 
 - [Newspapers In Education Improved Science Reading Attitude](../claims/newspapers-in-education-improved-science-reading-attitude.md) [+M]
 - [Newspapers In Education Improved Attitude Toward Science](../claims/newspapers-in-education-improved-attitude-toward-science.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily article reading** (read): [Assigned Readings](../elements/assigned-readings.md). Read the teacher's daily photocopied science articles from the Mandarin Daily News.
+2. **Hands-on experiments** (experiment): [Experimentation](../elements/experimentation.md). Carry out hands-on experiments drawn from experiments published in the newspaper.
+3. **Small-group discussion** (discuss): no wiki element named. Discuss and share in weekly small groups organized by the teacher.
+
 ## Related Designs
 - 
 

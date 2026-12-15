@@ -43,6 +43,15 @@ The intervention organized the classroom makerspace into stations matching desig
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the makerspace work as an iterative design cycle in which pre-service teachers move through empathize, define, ideate, and prototype stages to build a visual identity artifact, then test it with kindergarten teachers and revise it based on their feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Empathize** (understand users): no wiki element named. Work in the color-coded empathize area, using its stage-specific tools and activities to understand users.
+2. **Define** (frame problem): no wiki element named. Define the design challenge at the define station before generating ideas.
+3. **Ideate** (generate ideas): no wiki element named. Generate visual identity design ideas with the stage-specific tools and activities at the ideate station.
+4. **Prototype** (build artifact): [Makerspace](../elements/makerspace.md). Build a visual identity artifact using the digital and physical tools at the prototype station.
+5. **Test** (gather feedback): no wiki element named. Test the finished prototype with pre-service kindergarten teachers.
+6. **Revise** (improve design): no wiki element named. Improve the prototype based on the kindergarten teachers' feedback, moving freely between stages.
+
 ## Related Designs
 - 
 

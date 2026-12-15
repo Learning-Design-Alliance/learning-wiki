@@ -39,6 +39,13 @@ A pair of infrared-camera experiments with latex balloons, one filled with air a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Two-balloon setup** (set up): [Experimentation](../elements/experimentation.md). Fill one latex balloon with air and one with pure CO2 for infrared-camera observation.
+2. **Cold-stage viewing** (observe): [Experimentation](../elements/experimentation.md). Watch both balloons first below ambient temperature in an ice bath.
+3. **Warm-stage viewing** (observe): [Experimentation](../elements/experimentation.md). Watch the balloons again above ambient temperature so emission and absorption show separately.
+4. **Air-control comparison** (isolate): [Comparing Cases](../elements/comparing-cases.md). Compare the CO2 balloon with the air balloon at the same temperature to separate the gas effect from the membrane's.
+
 ## Related Designs
 - [Ir Camera Co2 Radiative Balance Sequence](ir-camera-co2-radiative-balance-sequence.md)
 

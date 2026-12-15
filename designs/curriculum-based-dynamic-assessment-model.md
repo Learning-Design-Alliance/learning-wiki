@@ -40,6 +40,12 @@ Curriculum-based dynamic assessment (CBDA) begins with the selection of relevant
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-assessment** (diagnose): [Assess performance](../elements/assess-performance.md). Takes the curriculum-based assessment built from the selected content to establish a baseline before any teaching.
+2. **Dynamic intervention** (mediate): no wiki element named. Receives a dynamic intervention that targets the processing demands of the selected tasks against the learner's processing capabilities.
+3. **Post-assessment** (measure): [Assess performance](../elements/assess-performance.md). Retakes the same curriculum-based assessment after the intervention to gauge change.
+
 ## Related Designs
 
 - [Integrated assessment sequence alternating curriculum-based instruction, dynamic practice sessions, and CRA-based assessments across a semester](integrated-assessment-sequence-pattern.md)

@@ -42,6 +42,13 @@ The SSTP was a six-hour program in four sessions of one and a half hours each, b
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Information** (present): [Direct instruction](../elements/direct-instruction.md). Presents information on the five social skills teaching techniques.
+2. **Video examples** (show): [Demonstration](../elements/demonstration.md). Has teachers watch recorded real-life classroom videos of the techniques.
+3. **Exercises** (practice): [Practice](../elements/practice.md). Has teachers do exercises based on real-life examples.
+4. **Discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Brings teachers together to discuss the techniques and exercises.
+
 ## Related Designs
 - 
 

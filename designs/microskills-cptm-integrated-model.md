@@ -50,6 +50,16 @@ The model embeds "micro-skills training’s video-based, feedback-rich skill tra
 - [Microskills Cptm Minicex All Domains](../claims/microskills-cptm-minicex-all-domains.md) [+M]
 - [Microskills Cptm Dops Mixed](../claims/microskills-cptm-dops-mixed.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pathway-guided clinical work** (structure): [Procedural Information](../elements/procedural-information.md). Work through standardized clinical pathway forms from admission criteria to follow-up.
+2. **Recorded skill practice** (practice): [Practice](../elements/practice.md). Record skill demonstrations and their own practice on mobile phones.
+3. **Structured video review** (reflect): [Video-Based Reflection](../elements/video-based-reflection.md). Review their recordings at least three times using structured reflection forms.
+4. **Group video discussion** (feedback): [Provide Feedback](../elements/provide-feedback.md). Join weekly 30-minute group video review discussions and receive teacher feedback.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

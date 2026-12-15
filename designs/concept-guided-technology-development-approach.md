@@ -42,6 +42,13 @@ The article proposes concept-guided development of technology use, in which scho
 - [Concept Guided Development Promotes Integration](../claims/concept-guided-development-promotes-integration.md) [+M]
 - [Integration Not Dependent On School Concept](../claims/integration-not-dependent-on-school-concept.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reflect on educational concept** (ground): no wiki element named. The team of teachers reflects on the school's educational concept as the starting point for technology use.
+2. **Design learning arrangements** (design): no wiki element named. Teachers design learning arrangements as they see best fit.
+3. **Develop technology use** (develop): no wiki element named. School teams develop forms of technology use in line with the school's educational concept.
+4. **Implement in classroom practice** (integrate): [Technology Integration](../elements/technology-integration.md). The developed forms of technology use are carried out in classroom practice in line with the educational concept.
+
 ## Related Designs
 
 - [Model Driven Design for developing complex blended learning experiences](model-driven-design-blended-learning.md)

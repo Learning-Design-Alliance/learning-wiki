@@ -42,6 +42,13 @@ The framework's answer to which concepts and structures act as organizing princi
 - [Qm Categorization Based On Process](../claims/qm-categorization-based-on-process.md) [+M]
 - [Qm Difficulty Review Measurement Time Evolution](../claims/qm-difficulty-review-measurement-time-evolution.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Required task** (frame): no wiki element named. Begin from the required task of predicting a measurement outcome or time evolution.
+2. **Conceptual pathway** (organize): [Concept Map](../elements/concept-map.md). Move through the map's intertwined concepts, entities, procedures and their formal representations.
+3. **Prediction tools** (compute): no wiki element named. Apply the map's prediction tools to the task at hand.
+4. **Outcome** (predict): no wiki element named. Arrive at the predicted result of measurement or time evolution.
+
 ## Related Designs
 
 - [Learning map systems as an organizing structure integrating curriculum, instruction, and formative assessment](learning-map-systems-organizing-structure.md)

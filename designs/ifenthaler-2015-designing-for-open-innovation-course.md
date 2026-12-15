@@ -41,6 +41,12 @@ Ifenthaler et al. (2015) built the undergraduate course 'Designing for Open Inno
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team formation** (grouping): no wiki element named. Divides students into teams so that assignments can scaffold learning and team formation.
+2. **Team assignments** (practice): [Collaborative Learning](../elements/collaborative-learning.md). Teams complete different assignments to identify competences to develop and acquire collaboration skills.
+3. **Reflective essay** (reflection): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Course closes with a reflective essay consolidating individual, team, and mutual learning.
+
 ## Related Designs
 - Collaborative Learning
 

@@ -43,6 +43,12 @@ The article developed "Four lesson plans of STEM education and four skill practi
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the 14-week research course from taught research foundations (design, instruments) through guided skill-practice exercises applying theory to action, up to producing classroom action research analysis and writing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research foundations** (teach): no wiki element named. Teach research design, instrument construction and quality assessment through the lesson plans.
+2. **Skill practice** (apply): [Practice](../elements/practice.md). Run skill-practice exercises, accompanying the lesson plans, that apply theories to action.
+3. **Action research production** (produce): [Research](../elements/research.md). Have learners produce classroom action research analysis, conclusion and research writing.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ A structured continuing-education program of "four structured 90‐min face‐to
 - [Aesthetics Training Increases Aesthetic Care Psychiatric Nurses](../claims/aesthetics-training-increases-aesthetic-care-psychiatric-nurses.md) [+M]
 - [Aesthetics Training Increases Compassion Competence](../claims/aesthetics-training-increases-compassion-competence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations session** (Introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a lecture-based first session covering the foundations of aesthetics-based care.
+2. **Psychological and spiritual dimensions** (Explore): [Class Discussion](../elements/class-discussion.md). Engage with lectures, videos, and group discussions on the psychological and spiritual dimensions of care.
+3. **Empathy and connectedness** (Practice): [Case-Based Learning](../elements/case-based-learning.md). Analyze scenarios to build empathy and connectedness with patients.
+4. **Between-session reflective assignments** (Reflect): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Complete reflective assignments between sessions in small groups and share lived experiences.
+5. **Reflection on learning** (Consolidate): [Debrief](../elements/debrief.md). Close the program with a final session reflecting on what was learned across the four weeks.
+6. **Take-home booklet** (Support): [Structured pedagogy package: student books, teachers' guides, and teacher professional development](../elements/el-structured-pedagogy-package.md). Receive a booklet summarizing the validated session content for ongoing reference.
+
 ## Related Designs
 - 
 

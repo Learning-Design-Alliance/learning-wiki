@@ -40,6 +40,15 @@ The article frames systematic reviews "as intentional learning experiences that 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Search refinement** (refine search): no wiki element named. Refines the search with the mentor's methodological guidance.
+2. **Borderline screening** (judge inclusion): [Decision-Making](../elements/decision-making.md). Settles borderline include/exclude decisions through joint discussion with the mentor.
+3. **Collaborative coding** (code jointly): no wiki element named. Codes studies together with the mentor, easing the cognitive and emotional burden of evaluative judgment.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

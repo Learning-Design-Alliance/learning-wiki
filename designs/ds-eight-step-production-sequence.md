@@ -39,6 +39,20 @@ The article prescribes a reusable lesson/unit sequence for DS-integrated writing
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft the narrative** (compose): no wiki element named. Write and rewrite the narrative across three drafts.
+2. **Storyboard** (plan): [Graphic Organizers](../elements/graphic-organizers.md). Plan the story visually on storyboard sheets before production.
+3. **Select media and script it** (prepare): [Multi-mode expression](../elements/multi-mode-expression.md). Choose suitable multimedia elements and write scripts to accompany them.
+4. **Record the voice** (narrate): no wiki element named. Record the voice-over for the story.
+5. **Edit in WeVideo** (produce): [Digital Tools](../elements/digital-tools.md). Assemble the recorded narrative and media into a digital story in WeVideo.
+6. **Present in class** (showcase): no wiki element named. Present the finished digital stories to classmates in class.
+7. **Share on Facebook** (publish): no wiki element named. Share the videos with an authentic audience on Facebook.
+8. **Collect feedback** (refine): [Feedback](../elements/feedback.md). Get peer feedback on the videos via Facebook.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 
 - [Minimal-integration illustrated hero's-journey story woven through an existing lecture sequence](illustrated-heros-journey-story-pattern.md)

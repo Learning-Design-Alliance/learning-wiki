@@ -43,6 +43,13 @@ This lesson-level pattern has students collect position data with a motion senso
 - [Endpoint Assignment Opposite Energy Loss Conclusions](../claims/endpoint-assignment-opposite-energy-loss-conclusions.md) [+M]
 - Central Difference Velocity Reveals Bounce Loss [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collect position data** (data collection): [Experimentation](../elements/experimentation.md). Students collect position data with a motion sensor at 50 Hz.
+2. **Export to spreadsheet** (data preparation): no wiki element named. Students export the position vs. time data to a spreadsheet.
+3. **Compute velocity** (computation): [Data Analysis](../elements/data-analysis.md). Students compute velocity themselves from the definition of average velocity rather than using instrument-generated values.
+4. **Discuss discrepant graphs** (discussion): [Class Discussion](../elements/class-discussion.md). Groups whose graphs support opposite answers to the energy-loss question discuss proper analysis of data and implementation of models.
+
 ## Related Designs
 - 
 

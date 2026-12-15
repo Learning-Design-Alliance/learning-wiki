@@ -42,6 +42,17 @@ The Tripartite Framework is a cognitive scaffold that structures perioperative c
 - [Tripartite Course Satisfaction Burden Survey](../claims/tripartite-course-satisfaction-burden-survey.md) [+M]
 - [Open-ended feedback suggested structured observation shifted student descriptions from visible equipment and procedures toward perioperative workflow, patient safety, and team collaboration](../claims/open-ended-feedback-shift-toward-workflow-safety.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Tripartite framing** (structure): no wiki element named. Adopt the three-part scaffold that turns fragmented perioperative knowledge into a systematic reasoning workflow.
+2. **Patient factors** (assess): no wiki element named. Work through the patient's general condition, preoperative diseases, and organ-system pathophysiology.
+3. **Surgical factors** (analyze): no wiki element named. Consider the site anatomy, surgical approach, risks, and anticipated complications.
+4. **Anaesthetic factors** (decide): [Decision-Making](../elements/decision-making.md). Select technique and agents and plan monitoring and management of intraoperative critical incidents.
+5. **Plan synthesis** (integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Combine the three factor sets into an anaesthesia plan spanning preoperative, intraoperative, and postoperative scenarios.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Cyclic experiential cognitive chain replacing the linear BOPPPS sequence, building a three-dimensional disease-anatomy-operation schema](modified-boppps-cyclic-cognitive-chain.md)

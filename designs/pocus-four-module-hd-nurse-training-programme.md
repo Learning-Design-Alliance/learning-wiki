@@ -42,6 +42,14 @@ A blended training programme designed by a Registered Vascular Technologist and 
 ### Claims
 - [Pocus Training Increases Nurse Cannulation Confidence](../claims/pocus-training-increases-nurse-cannulation-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online lecture: duplex physics** (Build foundations): [Conceptual Overviews](../elements/conceptual-overviews.md). Deliver a recorded online lecture covering duplex ultrasonography physics.
+2. **Online lecture: access assessment** (Model assessment): no wiki element named. Teach vascular access assessment with ultrasound in a recorded online lecture.
+3. **Online lecture: protocol and image sharing** (Establish procedure): [Procedural Information](../elements/procedural-information.md). Cover protocol development including image sharing with the metropolitan vascular access team.
+4. **Face-to-face practical assessment** (Assess performance): [Performance-Based Assessment](../elements/performance-based-assessment.md). Provide 6 hours of face-to-face practical assessment per site with sonographer support.
+5. **Follow-up visit** (Reassess and consolidate): no wiki element named. Reassess practical skills on a second site visit four months after the first.
+
 ## Related Designs
 - 
 

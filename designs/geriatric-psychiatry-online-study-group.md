@@ -45,6 +45,15 @@ An interactive, expert-facilitated, asynchronous online study group for psychiat
 - [Osg Perceived Knowledge Mixed](../claims/osg-perceived-knowledge-mixed.md) [~M]
 - [Osg High Satisfaction Recommendation](../claims/osg-high-satisfaction-recommendation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recommended readings** (prepare): [Assigned Readings](../elements/assigned-readings.md). Begin each fourteen-day module with the readings the facilitator recommends.
+2. **Didactic lectures** (instruct): no wiki element named. Access parallel didactic lecture recordings on the web portal.
+3. **Short-answer questions** (respond): [Discussion Prompt](../elements/discussion-prompt.md). Answer the facilitator's short-answer questions in a discussion room.
+4. **Reflective discussion** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Take part in reflective discussion of the module's topics.
+5. **Journal club** (analyze): [Peer Discussion](../elements/peer-discussion.md). Appraise and discuss literature together in the journal club.
+6. **Clinical Corner** (apply): [Case-Based Learning](../elements/case-based-learning.md). Bring cases and questions to the Clinical Corner room.
+
 ## Related Designs
 - 
 

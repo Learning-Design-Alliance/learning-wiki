@@ -41,6 +41,15 @@ A reusable scoring pattern for LLM-driven dialogue games: each round's score is 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dialogue round** (converse): no wiki element named. Plays a round of the LLM-driven dialogue game, sustaining CBT-informed stress-relief conversation with the NPC.
+2. **Safety gate** (gate): no wiki element named. Has the round's response pass a safety gate that zeroes the score when the gate fails.
+3. **Difficulty multiplier** (weight): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Has the round's evaluation scaled by the current difficulty multiplier of 0.8, 1, or 1.2.
+4. **Multi-component evaluation** (assess): [Assess performance](../elements/assess-performance.md). Has the response scored on base quality, off-topic penalty, cognitive restructuring completion, engagement, and progress versus the previous round, capped at 10.
+5. **NPC score feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives the round's interpretable NPC score, with component values in defined ranges updating via structured JSON fields.
+6. **Mini-game interval** (re-engage): no wiki element named. Plays an invoked mini-game, spaced at least five conversation rounds apart so play does not fatigue.
+
 ## Related Designs
 - Reverie Genai Cbt Serious Game
 

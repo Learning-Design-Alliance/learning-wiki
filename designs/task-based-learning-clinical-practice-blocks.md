@@ -41,6 +41,14 @@ A curriculum pattern in which students alternate four-week practice blocks, focu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practice block** (authentic practice): no wiki element named. Complete a four-week practice block learning in actual patient cases through structured bedside training with study guides and case documentation.
+2. **Complaint elaboration** (case elaboration): [Case-Based Learning](../elements/case-based-learning.md). Starting from a patient's complaint, elaborate the underlying disease, differential diagnostics and therapy, deepening basic-science knowledge.
+3. **Study block** (systematic instruction): no wiki element named. Attend a four-week study block acquiring systematic knowledge in seminars and lectures.
+4. **Individual study week** (self-directed study): [Independent Study](../elements/independent-study.md). Use the final week of the study block as free time for individual study, exercising self-responsibility.
+5. **Interdisciplinary examination** (assessment): [Summative Assessment](../elements/summative-assessment.md). Close the study block with an interdisciplinary examination.
+
 ## Related Designs
 - [Duesseldorf List 123 Complaint Items](duesseldorf-list-123-complaint-items.md)
 - [Study Guides Complaint Item Framework](study-guides-complaint-item-framework.md)

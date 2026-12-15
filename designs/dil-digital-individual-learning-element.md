@@ -41,6 +41,14 @@ DIL (Digital Individual Learning for body-and-mind) is an individual preschool t
 ### Claims
 - [Semla Dil Preschool Intervention Null Effects](../claims/semla-dil-preschool-intervention-null-effects.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scaffolded start** (scaffold): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Educators introduce the body-and-mind exercises at each child's level.
+2. **Body-and-mind exercises** (train attention): [Attention](../elements/attention.md). The child trains attention, breath control, and distraction avoidance through metaphors matching the game's characters.
+3. **Teach the agent** (teaching): [Learning Mechanic](../elements/learning-mechanic.md). The child plays the Magical Garden game on a tablet with headphones and teaches early math to the teachable agent.
+4. **Adaptive play** (adjust challenge): [Adaptive Difficulty](../elements/adaptive-difficulty.md). The game adapts task difficulty to the child's performance and delivers feedback.
+5. **Daily cycle** (sustain practice): no wiki element named. The child repeats the routine one hour per day across the six-week intervention.
+
 ## Related Designs
 
 - [Game-based preschool math curriculum exercising intuitive number and geometry skills](game-based-preschool-math-curriculum-india.md)

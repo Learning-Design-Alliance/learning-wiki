@@ -45,6 +45,17 @@ The article presents CDIO-PBL as a combined teaching model in which the conceive
 ## Patterns Used
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): The obstetrics rotation sequence runs theoretical learning through small-group analysis of real patient cases (PBL), rehearses obstetric procedures in simulation, then has students apply the skills on real patients under supervision with end-of-cycle DOPS assessment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case-based theory learning** (Ground knowledge): [Problem-Based Learning](../elements/problem-based-learning.md). Learns obstetric theory through small-group analysis of real patient cases.
+2. **Simulation rehearsal** (Practice procedures): [Simulation](../elements/simulation.md). Rehearses obstetric procedures in simulation before patient contact.
+3. **Supervised application** (Apply skills): [Guided Practice](../elements/guided-practice.md). Applies the rehearsed skills on real patients under supervision.
+4. **End-of-cycle assessment** (Assess and refine): [Performance-Based Assessment](../elements/performance-based-assessment.md). Is assessed on procedural performance at the end of each 2-week cycle.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

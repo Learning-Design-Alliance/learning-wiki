@@ -39,6 +39,14 @@ A recurring laboratory session structure in which small student teams operate de
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Process lecture** (connect): no wiki element named. Attend the paired lecture on the corresponding process so students relate process capabilities to machine architecture.
+2. **Pre-process the part** (prepare): [In-Class Activities](../elements/in-class-activities.md). Teams complete the outlined exercise's pre-processing of the part using the machine software.
+3. **Print and observe** (operate): [In-Class Activities](../elements/in-class-activities.md). Teams print the part while discussing and observing the machine operation.
+4. **Post-process the part** (finish): [In-Class Activities](../elements/in-class-activities.md). Teams carry out post-processing on the printed part at the workbench.
+5. **Inspect the result** (check): no wiki element named. Teams inspect the finished part, judging the outcome of their own work.
+
 ## Related Designs
 - 
 

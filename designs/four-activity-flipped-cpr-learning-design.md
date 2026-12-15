@@ -40,6 +40,17 @@ A longitudinal learning design in NTNU’s bachelor nursing program combining "t
 - [Four Activities Explain 21 Percent Plo](../claims/four-activities-explain-21-percent-plo.md) [+M]
 - [Autonomous Motivation Activities Correlate Plo Cpr](../claims/autonomous-motivation-activities-correlate-plo-cpr.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class MCQs** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Answer multiple-choice questions based on ERC guidelines as a flexible, non-mandatory pre-class activity.
+2. **RQI skills training** (practice skills): [Practice](../elements/practice.md). Train CPR on mannequins with real-time computer-generated feedback from Resuscitation Quality Improvement.
+3. **Team-based learning** (discuss cases): [Case-Based Learning](../elements/case-based-learning.md). Join facilitated team-based learning with case-based discussions in mandatory, scheduled class time.
+4. **Team simulation** (integrate): [Simulation](../elements/simulation.md). Run low- to high-fidelity cardiac-arrest simulations in teams.
+5. **Three-year progression** (advance): no wiki element named. Move across the three study years from basic CPR skills toward communication, teamwork and advanced techniques.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - Flipped Classroom Design Cohesive Unit
 

@@ -40,6 +40,17 @@ The researchers developed four short-term WebQuests — two for data analysis (D
 ### Claims
 - [Webquests Improve Math Retention Delayed Posttest](../claims/webquests-improve-math-retention-delayed-posttest.md) [+M]
 
+## Patterns Used
+- [WebQuest](../patterns/webquest.md): structuring each of the four 3-hour activities as a WebQuest inquiry — introduction and task framing, teacher-curated web resources, scaffolded group process, and conclusion — run in the computer lab for ninth-grade data analysis and probability
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): no wiki element named. Opens the WebQuest by introducing the daily-life situation the quest is built around.
+2. **Task** (Frame the challenge): [Problem Scenario](../elements/problem-scenario.md). Sets a daily-life task with open-ended questions demanding higher-order thinking.
+3. **Process with resources** (Guide inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Has groups work through the process using curated internet resources so no time is wasted searching.
+4. **Group problem-solving** (Investigate): no wiki element named. Students access the WebQuest online and solve it collaboratively in the computer lab.
+5. **Evaluation and conclusion** (Assess and wrap up): no wiki element named. Concludes each quest with an evaluation of the group's work and a closing section.
+
 ## Related Designs
 - 
 

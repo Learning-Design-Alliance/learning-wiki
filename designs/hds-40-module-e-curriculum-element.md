@@ -39,6 +39,14 @@ An Internet-based curriculum consisting of "a moderated listserv and 40 brief mo
 ### Claims
 - [E Curriculum Hds Improves Knowledge Confidence Communication](../claims/e-curriculum-hds-improves-knowledge-confidence-communication.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the case** (Engage): [Case-Based Learning](../elements/case-based-learning.md). Encounter a brief clinical case on herbs and dietary supplements at the start of each module.
+2. **Answer the question** (Retrieve): [Practice Testing](../elements/practice-testing.md). Respond to the module's multiple-choice question before seeing the answer.
+3. **Check the answer** (Feedback): no wiki element named. See the correct answer right away within the same module.
+4. **Explore evidence links** (Investigate): [Hypertext Navigation](../elements/hypertext-navigation.md). Follow the module's links to evidence-based Internet resources about HDS at one's own pace.
+5. **Discuss on the listserv** (Converse): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Post and answer clinical questions in the moderated electronic discussion group.
+
 ## Related Designs
 - 
 

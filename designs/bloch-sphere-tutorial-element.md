@@ -45,6 +45,14 @@ A research-based tutorial on the Bloch sphere developed, validated, and implemen
 - [Bloch Tutorial Certain Outcome Bases](../claims/bloch-tutorial-certain-outcome-bases.md) [+M]
 - [Bloch Tutorial Equivalent States Least Improvement](../claims/bloch-tutorial-equivalent-states-least-improvement.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture background** (Prepare): no wiki element named. Arrives having already received traditional lecture-based instruction on the requisite concepts.
+2. **Construction** (Depict): [Creating Visual Representations](../elements/creating-visual-representations.md). Constructs and depicts single-qubit states on the Bloch sphere using the tutorial's isometric-projection illustrations.
+3. **Measurements** (Calculate): no wiki element named. Identifies measurement outcomes and calculates probabilities for qubit states.
+4. **Geometric intuition** (Intuit): no wiki element named. Develops geometric intuition about sets of states on the sphere.
+5. **QuVis verification** (Verify): [Simulation](../elements/simulation.md). Uses computer-generated QuVis graphics to verify their predictions.
+
 ## Related Designs
 - 
 

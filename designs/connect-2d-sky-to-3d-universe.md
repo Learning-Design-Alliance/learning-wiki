@@ -41,6 +41,12 @@ The Voyage module applies the principle that learners should ”conne ct the two
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Board the starship** (immerse): [Simulation](../elements/simulation.md). Travel in an animated starship through the Solar System and the Milky Way.
+2. **Re-encounter familiar objects** (activate): no wiki element named. Meet again objects first encountered in the earlier module.
+3. **Absorb scale and structure** (learn): no wiki element named. Come to grasp the distance scale and the layout of the local universe.
+
 ## Related Designs
 - 
 

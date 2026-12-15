@@ -39,6 +39,16 @@ From the synthesis of qualitative findings, methods course resources, and teache
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Content first** (build content): no wiki element named. Discuss geometry content such as quadrilaterals before pedagogical practices.
+2. **Easier to advanced** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Flow from easier topics to more advanced topics across the activities.
+3. **Sorting tasks** (classify shapes): [In-Class Activities](../elements/in-class-activities.md). Carry out van Hiele level 0-1 sorting tasks on shapes.
+4. **True-false tasks** (reason): no wiki element named. Advance to van Hiele level 2 true-false tasks.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The article enumerates the didactic design characteristics that guided DETermina
 ### Claims
 - [Determinant Gbl Short Term Score Improvement](../claims/determinant-gbl-short-term-score-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orient to goals** (Set objectives): [State objectives](../elements/state-objectives.md). Anchor the game in clear educational goals aligned with curricular requirements.
+2. **Learning phase** (Play and calculate): [Learning Mechanic](../elements/learning-mechanic.md). Play Maths UNO while announcing determinant values aloud.
+3. **Teacher-controlled feedback** (Correct and reinforce): [Provide Feedback](../elements/provide-feedback.md). Receive teacher-controlled feedback during play.
+
 ## Related Designs
 - 
 

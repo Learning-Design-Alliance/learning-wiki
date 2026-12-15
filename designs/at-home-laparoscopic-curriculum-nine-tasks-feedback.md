@@ -46,6 +46,14 @@ A curriculum of nine sequenced tasks (peg transfer, running the bowel, pattern c
 - [More At Home Laparoscopic Tasks Higher Assessment Score](../claims/more-at-home-laparoscopic-tasks-higher-assessment-score.md) [+M]
 - [Residents Report Skill Improvement At Home Laparoscopic Curriculum](../claims/residents-report-skill-improvement-at-home-laparoscopic-curriculum.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **At-home task practice** (rehearse): [Practice](../elements/practice.md). Residents practice the nine sequenced laparoscopic tasks at home on distributed box trainers.
+2. **Biweekly video submission** (submit work): [Submission](../elements/submission.md). Residents submit videos of their task performance every two weeks as a structured checkpoint.
+3. **Asynchronous feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Residents receive rubric-based and free-form written comments on their task performance.
+4. **End-of-curriculum assessment** (assess): [Assess performance](../elements/assess-performance.md). Residents complete an in-person assessment of laparoscopic skill at the end of the curriculum.
+5. **Debriefing** (reflect): no wiki element named. Residents close the curriculum with an in-person debriefing after the final assessment.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,17 @@ The article's SCT course is a situational teaching pattern in which "teachers pr
 - [Sct Improved Case Diagnosis Accuracy](../claims/sct-improved-case-diagnosis-accuracy.md) [+M]
 - [Sct Shifted Treatment Plan Selection](../claims/sct-shifted-treatment-plan-selection.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case briefing** (present scenario): [Case Study](../elements/case-study.md). The teacher provides background information of typical cases to launch the simulated clinical scenario.
+2. **Patient query** (gather information): [Role-Playing](../elements/role-playing.md). Students question a teacher who is role-playing the patient to elicit case details.
+3. **Group plan discussion** (generate options): [Decision-Making](../elements/decision-making.md). Groups of 8 discuss and analyze feasible restoration plans and propose different solutions.
+4. **Hands-on preparation** (apply skill): [Simulation](../elements/simulation.md). Students perform the chosen preparation or restoration on a head model.
+5. **Group report** (present work): [Performance-Based Assessment](../elements/performance-based-assessment.md). Each group reports orally on its case analysis and chosen treatment plan.
+6. **Plan defense** (justify choices): [Structured Questioning](../elements/structured-questioning.md). Groups defend their plan while the teacher questions them.
+7. **Complication handling** (anticipate problems): [Scenario-Based Learning](../elements/scenario-based-learning.md). Students respond to simulated post-treatment problems in the scenario.
+8. **Scoring and comments** (assess and feedback): [Summative Assessment](../elements/summative-assessment.md). Teacher comments on and scores group work across operating process, preparation, presentation and defense.
+
 ## Related Designs
 
 - [Typical case discussion and scenario simulation class mode: half of class time for case discussion and simulation practice](typical-case-discussion-scenario-simulation-class-mode.md)

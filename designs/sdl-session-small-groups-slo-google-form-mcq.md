@@ -43,6 +43,18 @@ This element is the SDL session format the article implemented for clinical anat
 - [Sdl Posttest Scores Exceed Didactic Lecture Clinical Anatomy](../claims/sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) [+M]
 - [Sdl Four Week Retention Exceeds Didactic Lecture](../claims/sdl-four-week-retention-exceeds-didactic-lecture.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitator introduction** (orient): [Direct instruction](../elements/direct-instruction.md). A facilitator introduces the topic for ten minutes before students begin working.
+2. **Set specific learning objectives** (set goals): no wiki element named. Students draft their own Specific Learning Objectives from the resource material to guide their study.
+3. **Self-directed study** (study): no wiki element named. Students study the topic accordingly for 30 minutes using provided resources such as books, the internet, cadavers, and bones.
+4. **Compare and discuss SLOs** (compare): [Class Discussion](../elements/class-discussion.md). Students compare their SLOs with the facilitator's SLOs and discuss the differences.
+5. **Google Form MCQ** (assess): [Assess performance](../elements/assess-performance.md). Students complete a mandatory single-response MCQ on a Google Form kept live for 10 minutes.
+6. **Answers and explanations** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Answers and explanations are displayed right after the MCQ window closes.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

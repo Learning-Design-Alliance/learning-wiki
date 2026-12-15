@@ -44,6 +44,16 @@ A course activity in which pairs of students create a 5:30 ± 30-second video on
 ### Claims
 - [Video Project Replaces Term Paper Astronomy](../claims/video-project-replaces-term-paper-astronomy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a topic** (launch): no wiki element named. Pairs select an astronomy topic of their own choice for the video.
+2. **Gather credible sources** (research): [Resource Evaluation](../elements/resource-evaluation.md). Students assemble and vet a reference list for the video.
+3. **Produce the video** (create): [Multimedia production project](../elements/multimedia-production-project.md). Pairs combine media into a digital storytelling product on their topic.
+4. **Post and test the video** (submit): [Submission](../elements/submission.md). Students post the finished video and verify it plays on classroom equipment.
+5. **Class viewing days** (present): no wiki element named. The class watches the videos together, with attendance required.
+6. **Evaluate peers' videos** (assess): [Peer Assessment](../elements/peer-assessment.md). Classmates evaluate each other's videos against the grading criteria.
+7. **Instructor grading** (grade): [Summative Assessment](../elements/summative-assessment.md). The instructor grades the video, counting 10% of the course grade.
+
 ## Related Designs
 - 
 

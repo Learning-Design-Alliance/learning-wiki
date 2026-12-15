@@ -40,6 +40,12 @@ SALT (Sort, Assess, Lifesaving interventions, Treatment and/or transport) is a m
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Triage history and purpose** (orient): [Direct instruction](../elements/direct-instruction.md). Learn the history and purpose of triage from the lecture.
+2. **Origin of SALT** (contextualize): [Direct instruction](../elements/direct-instruction.md). Learn where the SALT triage guideline came from.
+3. **SALT algorithm** (instruct): [Direct instruction](../elements/direct-instruction.md). Learn the SALT triage algorithm for assigning casualties to triage priority categories.
+
 ## Related Designs
 - 
 

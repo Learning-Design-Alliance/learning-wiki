@@ -44,6 +44,13 @@ A two-week glaucoma teaching intervention in which fourth-year students used the
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](../claims/deepseek-pbl-minicex-clinical-gains.md) [+M]
 - [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](../claims/deepseek-pbl-satisfaction-and-accuracy-concerns.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass AI case preparation** (prepare): [Problem Scenario](../elements/problem-scenario.md). Students use DeepSeek-R1 before class to prepare the glaucoma case.
+2. **Simulated patient consultation** (practice): [Role-Playing](../elements/role-playing.md). Students conduct simulated patient consultations to practice history-taking and physical examination.
+3. **Group discussion of AI results** (discuss): [Class Discussion](../elements/class-discussion.md). Groups discuss the AI-generated diagnostic results in class.
+4. **Collaborative summary writing** (consolidate): no wiki element named. Students write a summary of the session together.
+
 ## Related Designs
 - 
 

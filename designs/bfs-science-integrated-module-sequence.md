@@ -41,6 +41,15 @@ The curriculum was a seven-day instructional sequence of approximately five hour
 - [Bfs Curriculum Significant Pre Post Gains](../claims/bfs-curriculum-significant-pre-post-gains.md) [+M]
 - [Worksheet Correct Path Incomplete Traces](../claims/worksheet-correct-path-incomplete-traces.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Use** (guided practice): [Guided Practice](../elements/guided-practice.md). Apply BFS in structured tracing tasks.
+2. **Modify** (adaptation): [Problem Scenario](../elements/problem-scenario.md). Adapt BFS to contact-network scenarios.
+3. **Create** (independent application): no wiki element named. Use BFS more independently in subject-area problem-solving activities.
+
+## Principles Applied
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - I Sail Snap Ai Learning Environment
 

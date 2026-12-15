@@ -45,6 +45,16 @@ The SRI program aims "to create independent self-regulated readers who are capab
 ## Patterns Used
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): running its sequence in this setting — teacher models strategies via think-alouds during read-alouds, students practice with a problem/solution checklist (articulation) as regulation fades from teacher to students over two years, ending in exploration through self-chosen books and content-area transfer lessons
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeled read-alouds** (Model strategies): [Modeling](../elements/modeling.md). Watch the teacher model the nine reading strategies via think-alouds while reading aloud award-nominated children's literature three times weekly.
+2. **Independent reading with checklist** (Practice independently): [Independent Study](../elements/independent-study.md). Read self-chosen books and note strategy problems and solutions on a strategy checklist.
+3. **Content-area transfer lessons** (Transfer strategies): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Apply the strategies in weekly transfer lessons in content areas such as science.
+4. **Shifting regulation** (Fade support): [Fading](../elements/fading.md). Take over regulation of strategy use as responsibility gradually shifts from teacher to students.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

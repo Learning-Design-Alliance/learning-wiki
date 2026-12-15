@@ -40,6 +40,12 @@ Each Concept Block is organized as a sequence of GVC groups, each pairing a gram
 ### Claims
 - [Learning In Blocks Cohort Largest Gains](../claims/learning-in-blocks-cohort-largest-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grammar lesson** (teach structure): no wiki element named. Delivers the group's grammar lesson so structural knowledge is in place before any use.
+2. **Vocabulary lesson** (teach lexis): no wiki element named. Introduces the lexical set the conversation task will draw on, covering its minimal lexical requirements.
+3. **Conversation lesson** (apply in use): [Practice](../elements/practice.md). Has learners operationalize the taught grammar rules and lexical sets in contextualized communicative use.
+
 ## Related Designs
 - 
 

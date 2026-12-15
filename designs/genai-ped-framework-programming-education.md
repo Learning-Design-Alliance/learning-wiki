@@ -42,6 +42,16 @@ The GenAI-Ped framework is a structured four-phase approach to guide GenAI integ
 
 - [Overreliance on GenAI risks diminishing higher-order thinking skills and programming logic](../claims/genai-overreliance-risks-hots-programming-logic.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs analysis & objectives** (diagnose & define): no wiki element named. Analyzes learner needs and develops SMART objectives grounded in Bloom's taxonomy.
+2. **GenAI tool analysis** (evaluate tools): no wiki element named. Evaluates and configures GenAI tools before they are used in the course.
+3. **Teaching, assessment & prompt engineering methods** (select methods): [Formative Assessment](../elements/formative-assessment.md). Develops teaching, assessment, and prompt engineering methods aligned with the learning objectives.
+4. **Lesson-level GenAI integration** (integrate GenAI): no wiki element named. Integrates GenAI at the lesson level while preserving foundational programming principles and higher-order thinking skills.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - Universal Design For Learning Principles
 

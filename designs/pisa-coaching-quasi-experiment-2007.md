@@ -40,6 +40,15 @@ A pre-/posttest quasi-experimental study in which "Coaching and pretest effects 
 - [Combined Pretesting Coaching Improves Low Stakes Pisa Performance](../claims/combined-pretesting-coaching-improves-low-stakes-pisa-performance.md) [+M]
 - [Pisa Coaching Track Differential Hauptschule Gymnasium](../claims/pisa-coaching-track-differential-hauptschule-gymnasium.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (Baseline assessment): [Assess performance](../elements/assess-performance.md). Administer the PISA pretest in reading and mathematics before coaching.
+2. **Coaching** (Targeted support): [Provide guidance](../elements/provide-guidance.md). Provide coaching in each content domain between the pre- and posttest.
+3. **Posttest** (Outcome assessment): [Assess performance](../elements/assess-performance.md). Administer the PISA posttest to measure performance after coaching.
+
+## Principles Applied
+- [Pretesting (Prequestions Before Study)](../principles/pretesting.md)
+
 ## Related Designs
 - 
 

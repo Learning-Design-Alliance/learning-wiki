@@ -41,6 +41,17 @@ The article's teaching-learning program operationalizes BBL principles as a recu
 ### Claims
 - [Bbl Program Improves Chemistry Achievement Grade9](../claims/bbl-program-improves-chemistry-achievement-grade9.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Relaxed environment** (settles): [Create a Relaxed Learning Environment](../elements/create-a-relaxed-learning-environment.md). Establishes a safe psychological classroom with free movement, chosen seating, and drinking water.
+2. **Prior-topic review** (reactivates): [Retrieval Practice](../elements/retrieval-practice.md). Reviews the previous topic before continuing to new content.
+3. **KWL opening** (elicits): no wiki element named. Runs KWL at the module's start to record what students know and want to find out.
+4. **Brainstorming** (generates): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Brainstorms for free idea generation around the topic.
+5. **Concept networking** (structures): [Concept Map](../elements/concept-map.md). Organizes concepts in interrelated networks using the formal/perceptive regulator and concept charts.
+6. **Collaborative group work** (collaborates): [Peer Discussion](../elements/peer-discussion.md). Works in collaboration groups where students exchange experiences.
+7. **Role play and debate** (enacts): [Role-Playing](../elements/role-playing.md). Acts through role playing, then debate and discussion.
+8. **Summaries and KWL close** (consolidates): no wiki element named. Produces summaries and completes the KWL at the module's end.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The TLS's formative evaluation consists of two phases. The 'wording' task is a f
 ### Claims
 - [Tls Historical Epistemological Gravitational Physics](../claims/tls-historical-epistemological-gravitational-physics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Wording** (summarize): [Concept Map](../elements/concept-map.md). Students choose words to keep track of the contents discussed, building conceptual maps.
+2. **Crossroads** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Groups choose words, define them, and play a crossword guessing game while the instructor uncovers erroneous conceptions.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

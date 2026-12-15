@@ -46,6 +46,13 @@ In the second half of the course, students worked in groups of 2-4 on final proj
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): running a seven-week block of open-ended group final projects that students choose from an instructor-curated menu, with no lab guides and self-managed coordination, culminating in oral presentations and a journal-style report
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a project** (choose): [Learner Choice](../elements/learner-choice.md). Rank and join a final project selected from a portfolio of six instructor-research-informed options.
+2. **Self-managed teamwork** (coordinate): [Cooperative Learning](../elements/cooperative-learning.md). Coordinate their own time management and division of labor within groups of 2-4.
+3. **Open-ended project work** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carry out the chosen project for seven weeks with no lab guides to follow.
+4. **Present and report** (present): [Performance-Based Assessment](../elements/performance-based-assessment.md). Culminate the project in an oral presentation and a journal-style report.
+
 ## Related Designs
 - 
 

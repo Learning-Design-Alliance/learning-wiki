@@ -44,6 +44,16 @@ The program structures online simulation learning into four phases: pre-learning
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring the web-based PFA lesson as a pre-briefing phase (scenario introduction, participation instructions, learning goals), then an immersive simulation phase (video clips and quiz games), then a closing debriefing phase (self-debriefing), adapted to a self-paced online setting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-learning** (Prepare): no wiki element named. Learners study earthquake and PFA content before the simulation.
+2. **Pre-briefing** (Orient): [Problem Scenario](../elements/problem-scenario.md). Learners are introduced to the scenario, participation instructions, client information, and the five learning goals.
+3. **Simulation** (Enact): [Simulation](../elements/simulation.md). Learners work through 12 video clips and 11 quiz games in the disaster scenario.
+4. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Learners write a self-debriefing via a menu screen.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 
 - [A 4-hour, three-session PFA training program adapted from WHO guidelines with lecture, simulation, and role-playing](who-pfa-4h-three-session-training.md)

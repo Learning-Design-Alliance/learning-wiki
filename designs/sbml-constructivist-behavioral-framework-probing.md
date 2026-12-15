@@ -45,6 +45,19 @@ The article grounds its training design in simulation-based mastery learning com
 - [All 20 enrolled residents completed the full simulation-based mastery learning program for nasolacrimal duct probing](../claims/sbml-nasolacrimal-probing-feasibility-completion.md) [+W]
 - [No significant differences in procedural time or pre- and post-practice rubric scores between participants with and without previous probing experience](../claims/sbml-probing-no-experience-difference.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated procedural practice** (practice): [Simulation](../elements/simulation.md). Engages in hands-on simulation-based procedural practice of the skill.
+2. **Repeated deliberate sessions** (repeat): [Drill & Practice](../elements/drill-practice.md). Repeats simulation sessions as structured deliberate practice to build fluency.
+3. **Expert feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate formative feedback from expert supervisors after each attempt.
+4. **Rubric assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Has performance assessed against a standardized rubric.
+5. **Mastery standard** (certify): [Mastery Learning](../elements/mastery-learning.md). Continues practicing until reaching the predefined competency standard rather than completing fixed training time.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [MOOC-HFS complementary integration framework grounded in flipped classroom and deliberate practice](mooc-hfs-complementary-integration-framework.md)

@@ -41,6 +41,12 @@ The virtual classroom (VC) is a tool for delivering live synchronous e-learning 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Live virtual class** (deliver): [In-Class Activities](../elements/in-class-activities.md). Attend weekly live synchronous sessions where content is delivered and materials such as PDFs and multiple-choice polls are used.
+2. **Peer support** (connect): [Peer Interaction](../elements/peer-interaction.md). Interact in real time with Buddies, Buddy Leaders, and fellow external students during the session.
+3. **Recorded review** (review): no wiki element named. Revisit recorded sessions afterwards at a self-chosen time and pace.
+
 ## Related Designs
 
 - [Workshop plus virtual consultation practice-based professional development for rural teachers](pbpd-virtual-consultation-rural-pattern.md)

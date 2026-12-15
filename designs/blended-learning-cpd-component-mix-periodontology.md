@@ -45,6 +45,15 @@ The article describes the instructional components of the blended-learning Maste
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning the self-paced theoretical work (asynchronous video lectures, online discussions) to online modes and the interactive case-based seminars to in-person time, so each mode does what the other cannot in this part-time CPD programme for working dentists
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Asynchronous video lectures** (deliver theory): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Let working dentists acquire the theoretical content flexibly at their own pace online before interactive sessions.
+2. **Case-based seminars** (build reasoning): [Case-Based Learning](../elements/case-based-learning.md). Bring learners together in person to work through interactive cases that develop critical thinking and clinical reasoning.
+3. **Online discussions** (build knowledge together): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Continue collaboration online so peers jointly construct knowledge after the seminars.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Blended learning professional development model for teacher ICT training (12 face-to-face + 20 online sessions)](blended-pd-model-12f2f-20online.md)

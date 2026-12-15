@@ -45,6 +45,13 @@ This pattern organizes each twice-weekly, 2-hour session into three phases: resi
 - [Cbl Ml Bt Higher Theory Scores Neurology Residents](../claims/cbl-ml-bt-higher-theory-scores-neurology-residents.md) [+M]
 - [Cbl Ml Bt Higher Comprehensive Ability Scores](../claims/cbl-ml-bt-higher-comprehensive-ability-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Micro-lesson preview** (introduce): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Residents preview short micro-lessons on digital platforms introducing the disease and relevant anatomical structures.
+2. **Bedside teaching rotation** (practise): [Practice](../elements/practice.md). Residents rotate through bedside teaching to practise history-taking and physical examination.
+3. **Small-group CBL** (apply): [Case-Based Learning](../elements/case-based-learning.md). Small groups work through cases on clinical presentations, pathophysiology, differential diagnoses, and treatment.
+4. **Teacher summary and feedback** (consolidate): [Provide Feedback](../elements/provide-feedback.md). Teachers close the session with summaries and feedback on the case work.
+
 ## Related Designs
 - 
 

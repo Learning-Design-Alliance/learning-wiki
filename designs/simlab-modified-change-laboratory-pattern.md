@@ -40,6 +40,12 @@ SimLab adapts the Change Laboratory formative intervention — typically up to t
 ### Claims
 - [Simlab Expansive Learning Cycle Progression](../claims/simlab-expansive-learning-cycle-progression.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-situ simulation** (experience): [Simulation](../elements/simulation.md). Take part in an in-situ simulation (or CHAT-guided group interview) of the practice's work.
+2. **Facilitated double stimulation** (reflect): no wiki element named. Examine mirror data against second stimuli in a facilitated expansive learning discussion.
+3. **Between-session reflection** (capture): no wiki element named. Record disturbances and aha moments on reflection walls and in diaries between sessions.
+
 ## Related Designs
 - 
 

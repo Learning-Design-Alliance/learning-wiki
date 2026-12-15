@@ -44,6 +44,15 @@ An instructional element added after iteration 1 in which "a new principle was a
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running the capstone as team inquiry into an authentic industry-partner problem that produces a working digital innovation, revised through weekly milestone feedback and evaluated by an outside audience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join an industry-partner team** (organize): [Collaborative Learning](../elements/collaborative-learning.md). Students work in teams with industry partners, with clear team roles.
+2. **Inquire into the partner problem** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). The capstone runs as team inquiry into an authentic industry-partner problem.
+3. **Build the innovation** (produce): [Act](../elements/act.md). Teams design and implement a working digital innovation such as a mobile application or website.
+4. **Weekly milestone assessment** (assess): [Formative Assessment](../elements/formative-assessment.md). Assessments measure outcomes each week so teams can make improvements.
+5. **Revise from feedback** (refine): [Feedback](../elements/feedback.md). Teams revise the innovation in response to regular milestone feedback.
+6. **Outside-audience evaluation** (evaluate): [Performance-Based Assessment](../elements/performance-based-assessment.md). The finished working innovation is evaluated by an outside audience.
+
 ## Related Designs
 - 
 

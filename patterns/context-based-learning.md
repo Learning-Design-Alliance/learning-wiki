@@ -116,6 +116,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [CSQ approach: Contextual Teaching and Learning integrated with spiritual quotient](../designs/csq-contextual-spiritual-quotient-approach.md)
 - [Explanation assisted REACT strategy: the REACT strategy extended with an explanation principle for context-based learning](../designs/explanation-assisted-react-strategy.md)
 - [GeoGebra-aided REACT geometry lesson pattern: relate to daily life, explore dynamically, apply, cooperate, transfer](../designs/geogebra-react-geometry-lesson-pattern.md)
+- [Contextualized unit design: same fundamental concepts taught through real-world application, video, and authentic tasks](../designs/contextualized-unit-design-real-world-tasks.md)
+- [Cooperative learning, peer tutoring, and problem-based projects combined with real-life-connected content as a school improvement program](../designs/cooperative-peer-tutoring-pbl-improvement-program.md)
+- [Three-phase RME lesson structure: realistic problem introduction, collaborative contextual work, and discussion-based assessment](../designs/rme-three-phase-lesson-structure.md)
 
 ## Key Sources
 - Anne van der Linden, Ralph F. G. Meulenbroeks and Wouter R. van Joolingen. (2022). Learning Newtonian mechanics with an intrinsically integrated educational game. Originally published 2020. [doi:10.48550/arXiv.2206.11627](https://doi.org/10.48550/arXiv.2206.11627)

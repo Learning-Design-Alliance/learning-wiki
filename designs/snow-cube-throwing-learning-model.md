@@ -42,6 +42,17 @@ The SCT learning model is a development of the snowball throwing model in which 
 - [Sct Exploration Beats Direct Expository Mpsa](../claims/sct-exploration-beats-direct-expository-mpsa.md) [+M]
 - [Cube Presentation Engagement Observation](../claims/cube-presentation-engagement-observation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cube throw** (draw problem): [Problem Presentation](../elements/problem-presentation.md). Throw a cube to receive one of the six teacher-designed contextual exploration problems printed on its sides.
+2. **Pair solving** (solve together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in pairs to answer the question on the thrown cube.
+3. **Concept exploration** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Move through the five problem types that explore one concept across cubes carrying the same problem.
+4. **Points competition** (compete): no wiki element named. Compete with other pairs for points on the answered problems.
+5. **Facilitated support** (support): [Provide guidance](../elements/provide-guidance.md). Receive help from the teacher, who supports the activity without leading instruction.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

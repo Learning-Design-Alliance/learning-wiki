@@ -40,6 +40,14 @@ The article presents ADDIE (analysis, design, development, implementation, evalu
 
 - [Structured debriefing is reported to enhance clinical skills and affect patient care outcomes](../claims/structured-debriefing-enhances-clinical-skills.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analyze needs and learners** (diagnose gap): [Audience Analysis](../elements/audience-analysis.md). Run a needs assessment to establish the delineation skills gap and junior residents' needs before any design work.
+2. **Design the course** (structure learning): no wiki element named. Design the course so juniors reach precise tumor and organ-at-risk delineation.
+3. **Develop scenarios and rubrics** (build materials): [Criteria Development](../elements/criteria-development.md). Develop the delineation case scenarios together with the rubrics used to judge learner delineations.
+4. **Implement the training** (deliver program): [Simulation](../elements/simulation.md). Put the simulation-based delineation program into practice for junior radiation oncology residents.
+5. **Evaluate outcomes** (measure impact): [Assess performance](../elements/assess-performance.md). Evaluate the program's effect on delineation performance using a Kirkpatrick-based evaluation.
+
 ## Related Designs
 
 - [ADDIE model as a five-phase instructional design framework](addie-five-phase-instructional-design-model.md)

@@ -40,6 +40,13 @@ The course design divides a three-month course into four profession-oriented uni
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phase 1 steps** (input): no wiki element named. Works through the unit's eight sessions of B2 ESP language content for its tourism profession.
+2. **Task guidelines** (prepare): no wiki element named. Receives clear task guidelines before the SL sessions.
+3. **Active experimentation** (apply): no wiki element named. Applies the unit's language content through active experimentation in class or SL.
+4. **Terminal role-play** (perform): [Role-Playing](../elements/role-playing.md). Acts in role-plays with clients or users from other cultures.
+
 ## Related Designs
 - 
 

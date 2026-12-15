@@ -40,6 +40,17 @@ The article concludes that "The integration of CIRC and guided inquiry (CirGI) c
 ### Claims
 - [Cirgi Raises Metacognitive Skills Versus Conventional](../claims/cirgi-raises-metacognitive-skills-versus-conventional.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Heterogeneous grouping** (organize): no wiki element named. Students are formed into heterogeneous groups as the first step of the CirGi syntax.
+2. **Reading and discussion** (build foundations): no wiki element named. Students carry out reading and writing-based activities accompanied by scientific activities and discuss them in their groups.
+3. **Lecturer-guided investigation** (inquire): [Guided Inquiry](../elements/guided-inquiry.md). The lecturer guides students through an investigation of the Botany content.
+4. **Reporting** (communicate): no wiki element named. Groups report the results of their guided investigation to their peers.
+5. **Reflection** (reflect): no wiki element named. Students reflect on their work to strengthen planning, monitoring and evaluating of their own thinking.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - [Cirgi Learning Model Unification](cirgi-learning-model-unification.md)
 

@@ -44,6 +44,17 @@ The course design sequences digital self-directed learning before in-person appl
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): The course assigns content delivery to self-directed online H5P modules and reserves face-to-face time for what that mode alone supports—discussion, consolidation, and practice-oriented application such as standardized patient consultations with feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-directed online modules** (content delivery): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Work through three sequentially released H5P modules in ILIAS on narrative communication, structured information gathering, and genAI tools.
+2. **Flipped face-to-face sessions** (consolidation): [Class Discussion](../elements/class-discussion.md). Discuss and consolidate the previously covered online content in four in-person sessions.
+3. **Standardized patient practice** (application): no wiki element named. Apply the covered communication content in practice-oriented scenarios with standardized patients.
+4. **Structured feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive structured feedback on their standardized patient consultations.
+5. **AI tool exploration** (exploration): no wiki element named. Explore Ada Health, arriba, and a Character.AI patient chatbot.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 
 - [Blended flipped-classroom course structure: pre-class podcasts, mandatory consolidative tutorials, then hands-on practicals](blended-fc-podcast-tutorial-practical-sequence.md)

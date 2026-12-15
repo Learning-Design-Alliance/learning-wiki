@@ -42,6 +42,12 @@ A study design in which thirty-two second-year undergraduates completed four Rea
 
 - [Higher average LLM use across all tasks is significantly negatively correlated with final grades in undergraduate programming education](../claims/average-llm-use-negative-correlation-final-grades.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **LLM-supported assignments** (practice): [Application](../elements/application.md). Complete four React/TypeScript assignments over nine weeks while using LLMs freely for code generation, explanations, and debugging.
+2. **No-LLM controlled assignment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete a graded week-ten React assignment independently, with LLMs prohibited and only Google and official React documentation allowed.
+3. **Usage survey** (measure): no wiki element named. Report LLM use on code generation, additional explanations, and debugging via Likert items after grades are released.
+
 ## Related Designs
 
 - [Pair-based, discovery-oriented LLM analysis activity following an eight-week disciplinary module](pair-based-discovery-llm-analysis-activity.md)

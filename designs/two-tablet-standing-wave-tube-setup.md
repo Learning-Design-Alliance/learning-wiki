@@ -39,6 +39,13 @@ A low-cost arrangement using two tablets (or smartphones), a glass tube open at 
 ### Claims
 - Harmonic Profiles Observed 404 1212 Hz [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the apparatus** (prepare): no wiki element named. Install SGenerator Lite and oScope Lite and arrange the tube, ~10 W speaker, microphone rod, and spaced styrofoam balls.
+2. **Drive the standing wave** (generate): no wiki element named. Run SGenerator Lite on one tablet as a signal generator driving the speaker in the semi-open tube.
+3. **Probe the pressure profile** (measure): [Experimentation](../elements/experimentation.md). Move the microphone along the tube while oScope Lite on the second tablet reveals maxima and minima of the pressure-variation profile.
+4. **See the air displacement** (visualise): [Concrete Modeling](../elements/concrete-modeling.md). Watch the styrofoam balls spaced along the tube move to show the air-displacement profile of the harmonic mode.
+
 ## Related Designs
 - 
 

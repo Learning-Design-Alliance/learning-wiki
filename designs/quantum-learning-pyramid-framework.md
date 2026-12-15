@@ -44,6 +44,16 @@ The QLP organizes quantum education into four vertically aligned tiers: phenomen
 
 - [The QLP is a conceptual proposal whose effectiveness requires future empirical evaluation](../claims/qlp-requires-empirical-evaluation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phenomenological foundation** (Ground concepts): no wiki element named. Build a phenomenological foundation before mathematical formalism is introduced.
+2. **Computational abstraction** (Formalize): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Move learners from phenomenological grounding into computational abstraction with increasing mathematical rigour.
+3. **Hardware-aware development** (Develop skills): [Practice](../elements/practice.md). Develop quantum programming and algorithm design with awareness of hardware constraints.
+4. **Sociotechnical contextualization** (Contextualize): [Application of Knowledge](../elements/application-of-knowledge.md). Engage horizontally with real world application and relevance of quantum technologies.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [Four progressive tiers plus an engineering layer, each anchored to an open technical bottleneck, with deliberate vertical dependency](bottleneck-anchored-progressive-lab-tiers.md)

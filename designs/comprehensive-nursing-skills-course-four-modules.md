@@ -41,6 +41,13 @@ A 27-class-hour course for an RN-BSN program comprising four modules — nursing
 ### Claims
 - [Simulation Course High Satisfaction Self Confidence](../claims/simulation-course-high-satisfaction-self-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Nursing education progresses** (orient): no wiki element named. Opens the course with the nursing education progresses module before applied work.
+2. **Case study** (analyze): [Case Study](../elements/case-study.md). Works through the case study module applying the nursing process to clinical cases.
+3. **Scenario simulation** (simulate): [Simulation](../elements/simulation.md). Enacts comprehensive care in the laboratory scenario simulation module anchored by four patient cases.
+4. **Clinical nursing case sharing** (share): no wiki element named. Closes the course with learners sharing clinical nursing cases.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,14 @@ Briya combines English learning and digital skills in a single curriculum: "All 
 ## Patterns Used
 - [Explicit instruction in computer basics](../principles/explicit-instruction-computer-basics.md): digital skills are taught to adult novices on English-language devices and software, so each routine is also English practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **English-language digital work** (practice): [Digital Tools](../elements/digital-tools.md). Use devices, software, and online programs that operate in English, so digital literacy work doubles as English practice.
+2. **Read-aloud pronunciation drill** (drill): [Drill & Practice](../elements/drill-practice.md). Read aloud website names, URLs, and email addresses to practice pronunciation.
+
+## Principles Applied
+- [Explicit Instruction: Computer Basics](../principles/explicit-instruction-computer-basics.md)
+
 ## Related Designs
 - [Briya family literacy program](../products/briya-family-literacy-program.md) — the programme this curriculum belongs to
 - [Scaffold adults from beginning users to confident digital citizens with hands-on classes](../strategies/scaffold-confidence-hands-on-digital-literacy-classes.md)

@@ -42,6 +42,13 @@ The MAP system is a technology-based intervention the South Orange County Commun
 - [Workshop Nudging Increases Academic Plan Completion](../claims/workshop-nudging-increases-academic-plan-completion.md) [+M]
 - [One On One Nudging Increases Academic Plan Completion](../claims/one-on-one-nudging-increases-academic-plan-completion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Targeted nudge** (prompt): no wiki element named. Delivers targeted nudges through Sherpa by email, text, portal notice, and robocall.
+2. **Guaranteed counseling** (guide): [Provide guidance](../elements/provide-guidance.md). Guarantees a counseling appointment in a two-hour group workshop or one-on-one session.
+3. **MAP planning tool** (plan): no wiki element named. Gives the student access to the online MAP planning tool to build a semester-by-semester academic plan.
+4. **Counselor approval** (approve): no wiki element named. Requires a counselor to review and approve the student's academic plan.
+
 ## Related Designs
 - 
 

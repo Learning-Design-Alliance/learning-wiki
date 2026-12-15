@@ -39,6 +39,15 @@ The article structures its system development on Kern's 6-step curriculum develo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification** (diagnose): no wiki element named. Identifies the problem the virtual system must address, such as limited specimen types.
+2. **Needs assessment** (assess needs): no wiki element named. Establishes a hierarchical competency framework covering Gram staining through integrated diagnosis.
+3. **Objective formulation** (set objectives): no wiki element named. Formulates objectives such as standardized BSL-2 pathogen handling and cocci identification skills.
+4. **Educational strategies** (design strategies): [Simulation](../elements/simulation.md). Builds the strategy on interactive virtual microscopy with real-time feedback and automated assessment.
+5. **Implementation** (implement): no wiki element named. Puts the system into use for medical students in microbiology laboratory courses.
+6. **Evaluation** (evaluate): [Formative Assessment](../elements/formative-assessment.md). Evaluates effects through the automated assessment module, supporting continuous curriculum improvement.
+
 ## Related Designs
 - 
 

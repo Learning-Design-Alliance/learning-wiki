@@ -39,6 +39,12 @@ The researchers designed an instructional module of classroom activities targeti
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-directed reflection** (reflect individually): [Individual Reflection](../elements/individual-reflection.md). Complete self-directed reflection activities on the targeted protective factors.
+2. **Group sharing** (share stories): no wiki element named. Share in groups to hear other peoples' stories in more depth.
+3. **Identify skills to practice** (identify gaps): [Self-Assessment](../elements/self-assessment.md). Identify which skills they feel need additional practice.
+
 ## Related Designs
 - 
 

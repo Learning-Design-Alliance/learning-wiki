@@ -40,6 +40,13 @@ The article concludes that 3D printing is a "recurso tecnol ´ogico, de inclusi 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative planning** (prepare): no wiki element named. Teachers, researchers and students jointly plan and elaborate the activities.
+2. **Working from shared guides** (guide): [Provide guidance](../elements/provide-guidance.md). Participants work from the publicly distributed experimental guides, 3D models and assembly manuals.
+3. **Implementing the practices** (apply): [Experimentation](../elements/experimentation.md). Students themselves carry out the laboratory experiences with the 3D-printed materials.
+4. **Knowledge formation** (consolidate): no wiki element named. The traversal of learning processes culminates in the formation of knowledge.
+
 ## Related Designs
 - 
 

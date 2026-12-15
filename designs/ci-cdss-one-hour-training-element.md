@@ -40,6 +40,13 @@ A one-hour virtual training was held for clinicians and clinic teams in clinics 
 ### Claims
 - [Ci Cdss Increased Confidence Managing Ci Care](../claims/ci-cdss-increased-confidence-managing-ci-care.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **CI education** (teach): no wiki element named. Teaches CI diagnosis and care knowledge.
+2. **Workflow guidance** (guide): [Procedural Information](../elements/procedural-information.md). Presents appropriate workflow for using the CI-CDSS.
+3. **Feature demonstration** (model): [Demonstration](../elements/demonstration.md). Shows CI-CDSS features and content in action.
+4. **Case-based application** (apply): [Case-Based Learning](../elements/case-based-learning.md). Has learners work through the CI-CDSS content via cases.
+
 ## Related Designs
 - 
 

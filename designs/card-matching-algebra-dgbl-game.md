@@ -39,6 +39,13 @@ The research team designed an online card-matching game in which students match 
 ### Claims
 - [Flow Sustained As Challenge Increases](../claims/flow-sustained-as-challenge-increases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team up in dyads** (compete): no wiki element named. Sit face-to-face in dyads as 2-versus-2 teams for the lesson's competition.
+2. **Card matching** (match): [Learning Mechanic](../elements/learning-mechanic.md). Match equivalent mathematical structures presented in different forms.
+3. **Justify each match** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Justify their reasoning when matching cards to minimise random guessing.
+4. **Rising challenge levels** (advance): no wiki element named. Move through four levels of increasing challenge, from arithmetic expressions to formal algebraic expressions.
+
 ## Related Designs
 - 
 

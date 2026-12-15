@@ -43,6 +43,14 @@ An online module developed in the SmartSparrow Adaptive e-Learning Platform cons
 ### Claims
 - [Expert Videos Elearning Module Higher Final Grades](../claims/expert-videos-elearning-module-higher-final-grades.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch expert videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watch embedded expert videos of histology technique demonstrations.
+2. **Choose activities** (choose): [Decision-Making](../elements/decision-making.md). Exercise student-led choice of which activities to work through.
+3. **Interactive activities** (practice): [Quizzes](../elements/quizzes.md). Work through drop-and-drag morphology activities, multiple choice questions, and roll-over annotated answers.
+4. **Adaptive feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive adaptive feedback and extended feedback from a virtual Biomedical Scientist.
+5. **Analytics-driven adaptation** (adapt): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Have activities adapted to suit the learner as the academic monitors each question.
+
 ## Related Designs
 - 
 

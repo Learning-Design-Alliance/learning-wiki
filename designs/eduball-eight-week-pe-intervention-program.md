@@ -41,6 +41,12 @@ The article's intervention program embedded plays and games using the Eduball se
 ### Claims
 - [Eduball Pe Tct Dp Posttest Eg2 Advantage](../claims/eduball-pe-tct-dp-posttest-eg2-advantage.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Eduball session** (play): [In-Class Activities](../elements/in-class-activities.md). Join weekly 45-minute PE classes built around plays and games with the Eduball set.
+2. **Create and generate** (create): no wiki element named. Create new movement patterns and generate multiple strategies for the tasks.
+3. **Solve problem scenarios** (solve): [Problem Scenario](../elements/problem-scenario.md). Work through problem-based scenarios that combine movement and cognitive challenges.
+
 ## Related Designs
 - Eduball Educational Balls Set
 

@@ -42,6 +42,13 @@ The article's early algebra approach takes functions as the central object of al
 ### Claims
 - [Ea Impact Items Variables Functions Tables Expressions](../claims/ea-impact-items-variables-functions-tables-expressions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Functions first** (Ground algebra): no wiki element named. Treat arithmetic operations as functions so algebra builds on learners' familiar arithmetic.
+2. **Gradual notation** (Introduce symbols): [Fading](../elements/fading.md). Bring in algebraic notation and letters as variables slowly, letting it carry more weight over time.
+3. **Cross-representational work** (Link representations): [Multi-mode expression](../elements/multi-mode-expression.md). Express functional relations across tables, graphs, natural language, and algebraic expressions.
+4. **Context problems** (Apply to contexts): [Problem Presentation](../elements/problem-presentation.md). Explore functional relations in a diversity of extra-mathematical contexts, with equations as only one element.
+
 ## Related Designs
 - 
 

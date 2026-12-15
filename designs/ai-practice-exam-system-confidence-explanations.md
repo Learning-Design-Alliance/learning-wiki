@@ -44,6 +44,12 @@ The article presents a practice exam system deployed in a 1002-student biology c
 - [Confidence Ratings Predict Exam Performance](../claims/confidence-ratings-predict-exam-performance.md) [+M]
 - [High Satisfaction Voluntary Adoption Practice Tool](../claims/high-satisfaction-voluntary-adoption-practice-tool.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Answer practice exam questions** (retrieve): [Practice Testing](../elements/practice-testing.md). Answer multiple-choice questions from a validated bank covering the course learning objectives to prepare for the midterm.
+2. **Rate confidence and explain choice** (self-assess): [Self-Assessment](../elements/self-assessment.md). Indicate a confidence level and provide a written explanation for each answer before proceeding.
+3. **Review AI-generated feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive condition-specific GPT-4o feedback in review mode, conditioned on the answer, explanation, and confidence.
+
 ## Related Designs
 - 
 

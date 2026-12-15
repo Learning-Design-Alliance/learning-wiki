@@ -42,6 +42,16 @@ The article frames a triadic instructional framework in which three practices tr
 ### Claims
 - [Triadic Programme Higher Primary Math Outcomes](../claims/triadic-programme-higher-primary-math-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete manipulation** (construct through action): [Concrete Modeling](../elements/concrete-modeling.md). Learners work with physical manipulatives in guided, open mathematics tasks.
+2. **Fading to symbols** (withdraw support): [Fading](../elements/fading.md). Support with concrete materials is gradually reduced as learners move toward symbolic notation.
+3. **ZPD-calibrated tasks** (calibrate demand): [Scaffolding: adjusting support to the child's level of development](../elements/scaffolding-adjusted-support-within-zpd.md). Learners attempt tasks just beyond their independent capability, with scaffolding then gradually withdrawn.
+
+## Principles Applied
+- [Universal Design For Learning](../principles/universal-design-for-learning.md)
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

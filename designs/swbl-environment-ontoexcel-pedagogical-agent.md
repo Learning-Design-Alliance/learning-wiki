@@ -41,6 +41,11 @@ The SWBL environment is a Semantic Web based learning system built around an ont
 - [Swbl Higher Ict Achievement Than Traditional Teaching](../claims/swbl-higher-ict-achievement-than-traditional-teaching.md) [+M]
 - [Swbl High Satisfaction Pre Service Teachers](../claims/swbl-high-satisfaction-pre-service-teachers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Query the agent** (orient): [Provide guidance](../elements/provide-guidance.md). Queries the pedagogical agent and receives prerequisite and posterior objectives with related learning objects.
+2. **Study the learning objects** (learn): no wiki element named. Reaches the content over the Internet and works through the spreadsheet topics' voice-over videos and PDF documents.
+
 ## Related Designs
 - 
 

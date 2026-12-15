@@ -43,6 +43,12 @@ Educational psychodrama, originating in Jacob Levy Moreno's group psychodrama, i
 - [Psychodramatic Images Most Valued Technique](../claims/psychodramatic-images-most-valued-technique.md) [+M]
 - [Role Playing Structured Use Positively Assessed](../claims/role-playing-structured-use-positively-assessed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Memory** (assimilate): no wiki element named. Learners begin assimilating knowledge through memory, the first of the model's three stages.
+2. **Play** (enact playfully): no wiki element named. Learners assimilate knowledge through play, using games and active teaching techniques.
+3. **Dramatization** (embody): [Role-Playing](../elements/role-playing.md). Learners assimilate knowledge through dramatization, using techniques such as role-playing, role reversal and psychodramatic images.
+
 ## Related Designs
 - 
 

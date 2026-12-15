@@ -45,6 +45,16 @@ The module organizes learning into the PBL stages of Chua, Tan, and Liu (2016) a
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): The module runs the problem-first PBL cycle — meeting the problem, problem analysis and learning issues, self-directed discovery and reporting, then solution presentation and evaluation — in small facilitator-guided groups on ill-structured biotechnology socioscientific cases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meeting the problem** (encounter): [Problem Presentation](../elements/problem-presentation.md). Students meet an ill-structured socioscientific problem, identifying farmers' problems with corn stem borer and pet cloning.
+2. **Problem analysis and learning issues** (analyze): no wiki element named. Groups analyze the problem and surface learning issues, describing the socioscientific issue.
+3. **Discovery and reporting** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students gather information on transgenic plants and cloning, compiling and discussing it as evidence.
+4. **Solution presentation and evaluation** (decide): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Groups present and discuss decisions, comparing and evaluating alternative solutions by their pros and cons.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

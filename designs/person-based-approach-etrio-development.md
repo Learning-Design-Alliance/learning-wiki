@@ -41,6 +41,12 @@ An intervention-development methodology that grounds design in the perspectives 
 ### Claims
 - [Etrio Divergent User Group Preferences](../claims/etrio-divergent-user-group-preferences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (ground): [Audience Analysis](../elements/audience-analysis.md). Ground the module design in user contexts and lived experiences through iterative qualitative research with stakeholders.
+2. **Iterative design review** (refine): no wiki element named. Review draft modules with advisory-group and think-aloud feedback driving continuous refinement.
+3. **Acceptability and feasibility evaluation** (evaluate): no wiki element named. Evaluate the modules for acceptability and feasibility, integrating feedback from actual intervention use.
+
 ## Related Designs
 - 
 

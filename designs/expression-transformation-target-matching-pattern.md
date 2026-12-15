@@ -39,6 +39,15 @@ The core design pattern of FH2T is a transformation puzzle: "The program present
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Puzzle setup** (present): no wiki element named. Receives a starting expression paired with a mathematically equivalent target expression.
+2. **Valid transformations** (manipulate): [Learning Mechanic](../elements/learning-mechanic.md). Drags and transforms the original expression using mathematically valid operations.
+3. **Match the target** (solve): no wiki element named. Keeps applying valid moves until the expression matches the target form.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [Diagnostic computer-based arithmetical puzzle task implemented in Imagine Logo](imagine-logo-arithmetical-puzzle-task.md)

@@ -42,6 +42,13 @@ The reformed section gave up one of its three weekly lectures so students could 
 ### Claims
 - [Reformed Exam Averages Higher By 8 5 7 5 13 2 Percent](../claims/reformed-exam-averages-higher-by-8-5-7-5-13-2-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly recitation** (Small-group session): [Discussion Sections](../elements/discussion-sections.md). Attend a weekly recitation of about 25 students led by a graduate TA with an undergraduate learning assistant.
+2. **Group problem solving** (Collaborative work): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Work in small groups to solve a single quantitative problem.
+3. **Tutorial or ranking task** (Structured activity): no wiki element named. Work through a research-inspired tutorial or ranking task during the session.
+4. **Participation credit** (Low-stakes credit): no wiki element named. Receive nominal participation credit for the session's work, with no new content introduced.
+
 ## Related Designs
 - 
 

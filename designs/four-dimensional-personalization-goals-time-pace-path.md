@@ -39,6 +39,15 @@ The four-dimensional personalization framework structures personalized study pla
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Specify preferences** (capture preferences): no wiki element named. Learners state their goals, time, pace, and path preferences through interface controls or natural-language input.
+2. **Generate study plan** (generate plan): no wiki element named. The system turns the stated four-dimension preferences into an individualized study plan.
+3. **Adapt the plan** (adapt plan): [Adaptive Learning](../elements/adaptive-learning.md). AdaptMate reuses the same four dimensions when determining modifications to the learner's plan.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 
 - [Dual tailoring: simultaneous individualization of readings along interest and comprehension-level dimensions within an AI-mediated workflow](dual-tailoring-ai-readings-framework.md)

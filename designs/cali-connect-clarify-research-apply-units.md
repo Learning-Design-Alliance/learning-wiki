@@ -43,6 +43,13 @@ Each CALI unit follows a four-phase lesson framework delivered over three weeks,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Connect** (activate): no wiki element named. Link content to students' lives.
+2. **Clarify** (build knowledge): [Assigned Readings](../elements/assigned-readings.md). Focus on reading secondary sources.
+3. **Research** (investigate): no wiki element named. Teach primary sources in social studies or experiments in science.
+4. **Apply** (apply): no wiki element named. Make connections through projects and writing.
+
 ## Related Designs
 - 
 

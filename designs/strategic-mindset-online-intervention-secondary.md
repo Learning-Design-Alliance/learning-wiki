@@ -41,6 +41,17 @@ A scalable, cost-effective online exercise (~40 minutes) that adolescents can se
 - [Strategic Mindset Field Intervention Moderated By Preparedness](../claims/strategic-mindset-field-intervention-moderated-by-preparedness.md) [+M]
 - Peer Engagement Moderates Strategic Mindset Intervention [+M]
 
+## Patterns Used
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): running a short self-administered sequence that reframes study difficulties as a matter of strategy rather than ability, has students internalize the reframe through peer testimonials and identifying their own strategy-eliciting questions, and elicits a commitment to act on it, so self-prompting cascades into better strategy use and exam performance
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Common challenges** (engage): no wiki element named. Students learn about the common challenges that secondary school students often face.
+2. **Peer testimonials** (model): [Modeling](../elements/modeling.md). Students hear other students' testimonials about using the strategic mindset psychology to overcome challenges and learn better.
+3. **Scientific evidence** (inform): [Assigned Readings](../elements/assigned-readings.md). Students read scientific evidence supporting the strategic mindset approach.
+4. **Personal prompt questions** (prompt): [Question Formulation](../elements/question-formulation.md). Students identify their own strategy-eliciting questions to self-prompt during learning.
+5. **Commitment** (commit): no wiki element named. Students commit to more effective learning approaches.
+
 ## Related Designs
 - 
 

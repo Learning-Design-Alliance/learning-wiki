@@ -47,6 +47,13 @@ The article enumerates three design insights that emerged as pushing the simulat
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): the collision-carts simulation runs an animated world view of cart collisions alongside synchronized data tables, graphs, and symbolic equations, with '????' symbolic hints before each collision eliciting predictions so students translate across representations to interpret momentum and kinetic energy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Consistent world view** (explore): [Simulation](../elements/simulation.md). Run cart collisions in a world view matching classroom pen-and-paper conventions.
+2. **Predict before collision** (predict): [Prediction](../elements/prediction.md). Commit to a collision outcome while the symbolic hint still shows '????'.
+3. **Multiple representations** (interpret): [Data Analysis](../elements/data-analysis.md). Collect data and interpret momentum and kinetic energy across the table, graphs, and symbolic equations.
+4. **Game concept test** (test): [Provide Feedback](../elements/provide-feedback.md). Type answers into the game's input fields and read the feedback text to check their concepts.
+
 ## Related Designs
 
 - [Simple pendulum simulation with parameter sliders, analytical-overlay graph, and enhanced large-angle version](ai-generated-pendulum-simulation.md)

@@ -39,6 +39,15 @@ Kern's six-step approach is a widely used medical education framework comprising
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem identification and general needs** (diagnose needs): no wiki element named. Identifies the problem and assesses general needs before any design choice is made.
+2. **Targeted needs assessment** (assess learners): [Audience Analysis](../elements/audience-analysis.md). Assesses the targeted needs of the medical students the curriculum will serve.
+3. **Goals and objectives** (set goals): no wiki element named. Formulates the goals and objectives that organize the MiLeMed curriculum.
+4. **Educational strategy selection** (choose strategies): no wiki element named. Selects educational strategies grounded in the assessed needs.
+5. **Implementation** (enact): no wiki element named. Carries the designed curriculum into practice by sequentially addressing each step.
+6. **Evaluation and feedback** (evaluate): no wiki element named. Evaluates the curriculum and feeds results back to adjust and improve it.
+
 ## Related Designs
 - 
 

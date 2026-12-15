@@ -42,6 +42,17 @@ The article's flipped electronics course ran for "30 weeks (120 classes)" with "
 - [Flipped Electronics Retained Effectiveness](../claims/flipped-electronics-retained-effectiveness.md) [+M]
 - [Flipped Teaching Improves Learning Strategies](../claims/flipped-teaching-improves-learning-strategies.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preview videos** (deliver content): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch the week's pre-recorded videos and complete the worksheets before class.
+2. **Group discussion** (discuss progress): [Peer Discussion](../elements/peer-discussion.md). Meet in groups of three or four to discuss their progress.
+3. **Stage presentations** (present to peers): no wiki element named. Take turns presenting on the stage during morning study.
+4. **Progress planning** (plan pacing): no wiki element named. Communicate with the teacher to discuss the weekly progress plan thoroughly.
+5. **Exam preparation** (self-directed preparation): [Independent Study](../elements/independent-study.md). Prepare for formal exams with autonomy over pacing and preparation.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

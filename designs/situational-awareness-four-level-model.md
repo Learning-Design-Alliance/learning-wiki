@@ -41,6 +41,12 @@ The article defines situational awareness as a patient-safety competency concern
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group role play** (enact): [Role-Playing](../elements/role-playing.md). Groups role play common clinical scenes to build situational awareness while practicing nursing skills and patient-centered communication.
+2. **Predict disease course** (predict): [Prediction](../elements/prediction.md). Within the played-out scene, students predict the next steps in the patient's disease.
+3. **Teacher scoring** (assess): [Assess performance](../elements/assess-performance.md). The teacher scores students' predictions of the disease's next steps as the measure of their situational awareness.
+
 ## Related Designs
 - 
 

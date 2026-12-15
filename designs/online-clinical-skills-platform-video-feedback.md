@@ -41,6 +41,17 @@ A website constructed for the clinical skills course as a teaching resource data
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): the platform runs the learn–practice–prove arc for hands-on clinical skills: students self-study skills theory via the online courseware, rehearse in group practice, then submit video performances within two weeks that the instructor assesses against a unified scoring rubric with detailed feedback
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-study theory** (learn): no wiki element named. Students self-study clinical skills theory through the platform's online courseware.
+2. **Group practice** (rehearse): [Practice](../elements/practice.md). Learners rehearse the hands-on clinical skill procedures in group practice.
+3. **Video submission** (prove): [Submission](../elements/submission.md). Students upload video recordings of their skill performances within two weeks after group practice.
+4. **Rubric grading** (assess): [Assess performance](../elements/assess-performance.md). The instructor grades each uploaded video against a unified scoring rubric.
+5. **Detailed feedback** (refine): [Feedback](../elements/feedback.md). Students obtain the instructor's detailed comments to improve their clinical skill procedures.
+
 ## Related Designs
 - [Feedback Centric Multisource Clinical Skills Curriculum](feedback-centric-multisource-clinical-skills-curriculum.md)
 

@@ -45,6 +45,13 @@ A stand-alone weekly 2-hour lab course attached to an introductory electricity-a
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): the second-half lab activities, where students connect measurements with explicit models of the apparatus, use them to generate predictions, collect and analyze data, and evaluate and refine the models based on discrepancies (e.g., capacitor discharge, current-loop off-axis and fringing effects)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab data analysis** (prepare): [Data Analysis](../elements/data-analysis.md). First-half pre-labs introduce data analysis concepts and tools before the lab session.
+2. **Model-based prediction** (predict): no wiki element named. Students connect measurements with explicit models of the apparatus and use them to generate predictions.
+3. **Data collection and analysis** (measure): [Experimentation](../elements/experimentation.md). Students collect and analyze data on the conventional apparatus.
+4. **Model evaluation and refinement** (refine): [Model Revision](../elements/model-revision.md). Students evaluate and refine their models based on discrepancies between predictions and data.
+
 ## Related Designs
 - 
 

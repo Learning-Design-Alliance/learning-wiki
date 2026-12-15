@@ -40,6 +40,13 @@ The article proposes organizing the entire first-year laboratory course around a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Oscillations-and-waves theme** (frame): no wiki element named. Carry out the whole first-year lab course inside one coherent physical theme.
+2. **Pendulum experiments** (build statistics): [Data Analysis](../elements/data-analysis.md). Build statistical skills through pendulum experiments.
+3. **Mass-spring experiments** (ground theory): [Experimentation](../elements/experimentation.md). Ground simple harmonic motion theory with a single degree of freedom.
+4. **Cumulative technique revision** (accumulate techniques): [Practice](../elements/practice.md). Revise prior data-treatment techniques and take on new ones with each experiment.
+
 ## Related Designs
 
 - [Deepening laboratory for motivated and talented students as a pilot toward design-based research](deepening-laboratory-pilot-design-based-research.md)

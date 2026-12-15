@@ -43,6 +43,12 @@ A time-limited eight-station OSCE-style assessment built on the OSATS examinatio
 - [Sim Assessment Junior Senior Score Difference](../claims/sim-assessment-junior-senior-score-difference.md) [+M]
 - [Sim Assessment Reliability Alpha Icc Generalizability](../claims/sim-assessment-reliability-alpha-icc-generalizability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (Orient): no wiki element named. Receive a 30-minute briefing before entering the assessment stations.
+2. **Simulated stations** (Perform): [Simulation](../elements/simulation.md). Rotate through eight time-limited stations performing procedures on bio-hybrid models and LapSim virtual-reality simulators.
+3. **Scoring** (Assess): [Assess performance](../elements/assess-performance.md). Have operative performance scored on a modified Procedure-Based Assessment checklist plus OSATS tool.
+
 ## Related Designs
 - 
 

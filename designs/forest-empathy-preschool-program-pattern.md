@@ -42,6 +42,16 @@ A semester-long interdisciplinary program (January to June 2002) comprising seve
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Trees** (acquire knowledge): no wiki element named. Children begin the semester in the first thematic unit, building knowledge of the forest through the program's designed activities.
+2. **Animals** (foster care): [Role-Playing](../elements/role-playing.md). Children develop feelings of care and responsibility for non-human beings, using literature and role-playing to build empathy.
+3. **Risks to the forest** (form values): no wiki element named. Children form values and rules of pro-environmental behaviour through inductive discussion and values-education strategies, creating the rules themselves rather than receiving them as absolute truths.
+4. **Protection of the forest** (take action): [Application](../elements/application.md). Children strengthen environmentally friendly action through eco-management actions such as cleaning the forest and planting trees.
+
+## Principles Applied
+- [Building Empathy](../principles/building-empathy.md)
+
 ## Related Designs
 - 
 

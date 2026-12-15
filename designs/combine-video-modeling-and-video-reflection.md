@@ -39,6 +39,11 @@ The voLeA learning environment pairs video modeling (presenting very good and ve
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video modeling** (demonstrate): [Modeling](../elements/modeling.md). Watch very good and very detrimental communicative behaviour patterns, linked with targeted explanations that promote action schemata.
+2. **Video reflection** (analyze): [Video-Based Reflection](../elements/video-based-reflection.md). Complete work assignments identifying key points, justifying selections, and analyzing video scenes against criteria.
+
 ## Related Designs
 - 
 

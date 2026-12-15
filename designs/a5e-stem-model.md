@@ -48,6 +48,14 @@ The A-5E-STEM model combines the 5E instructional cycle for integrated STEM with
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the integrated STEM unit as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, with Toulmin argumentation embedded in each phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engage** (hook): [Problem Presentation](../elements/problem-presentation.md). Open the cycle with an authentic real-world problem that has no immediately obvious solution.
+2. **Explore** (investigate): no wiki element named. Investigate the problem through hands-on experience activities designed for the phase.
+3. **Explain** (argue): [Argument Construction](../elements/argument-construction.md). Make claims and provide evidence, linking facts to claims.
+4. **Elaborate** (extend): [Argumentation](../elements/argumentation.md). Develop STEM knowledge by continuing Toulmin argumentation in this phase of real-world problem solving.
+5. **Evaluate** (assess): no wiki element named. Close the cycle by evaluating learning from the integrated STEM unit.
+
 ## Related Designs
 
 - [The 5E+AI instructional model: the 5E cycle as organizational framework with generative AI supporting content generation, simulation-based training, and feedback optimization](5e-ai-instructional-model-framework.md)

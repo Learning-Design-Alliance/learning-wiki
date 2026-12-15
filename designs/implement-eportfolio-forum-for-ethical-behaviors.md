@@ -40,6 +40,14 @@ The article recommends these two e-learning methods for ethics education in nurs
 - [Eportfolio Forum Increase Ethical Behavior Scores](../claims/eportfolio-forum-increase-ethical-behavior-scores.md) [+M]
 - [Virtual Methods Decrease Professional Belonging](../claims/virtual-methods-decrease-professional-belonging.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario engagement** (present scenarios): no wiki element named. Learners work through expert-approved ethics scenario content on the e-learning platform.
+2. **Portfolio documentation** (document practice): no wiki element named. Nursing students record their ethical experiences and reflections in an electronic portfolio.
+3. **Forum discussion** (discuss ethics): no wiki element named. Students discuss the ethical scenarios with peers in the online discussion forum.
+4. **Professor guidance** (give feedback): [Provide Feedback](../elements/provide-feedback.md). The professor gives feedback or guidance to students during the intervention.
+5. **Behavior assessment** (assess behavior): [Assess performance](../elements/assess-performance.md). Students' ethical behavior is scored to track change over the five-week intervention.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,13 @@ A 30-minute interactive e-learning module developed under Storyline 3 and hosted
 ### Claims
 - Peer Instructor Blended Bls Learning Path [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Precourse questionnaire** (pre-assess): no wiki element named. Complete the precourse questionnaire before being given access to the module.
+2. **Platform registration** (enroll): no wiki element named. Register on the Joomla-based study platform to enter the module.
+3. **Interactive e-learning module** (teach interactively): no wiki element named. Work through the BLS-AED subjects from identifying cardiorespiratory arrest to using an AED, presented interactively with no time limit.
+4. **Hands-on practice session** (apply): [Practice](../elements/practice.md). Attend the follow-up 1-hour practice session for certification, since e-learning cannot replace hands-on practice.
+
 ## Related Designs
 - 
 

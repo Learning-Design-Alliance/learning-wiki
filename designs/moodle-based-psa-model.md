@@ -43,6 +43,13 @@ The PSA model is an automated, Moodle-delivered assessment design built from "pa
 - Psa Averages Surpass Final Exam Averages [+M]
 - [Psa Student Feedback Reduced Anxiety High Setu](../claims/psa-student-feedback-reduced-anxiety-high-setu.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Workshop practice** (practice): no wiki element named. Work practice problems in weekly workshops that resemble the upcoming PSA tasks.
+2. **Scenario task** (apply): [Problem Scenario](../elements/problem-scenario.md). Tackle a parameterised, scenario-based task at its scheduled point in the term.
+3. **Supervised unique sitting** (assess): [Assess performance](../elements/assess-performance.md). Complete an equivalent but unique version of the task under supervised, camera-on conditions.
+4. **Automated marking** (score): no wiki element named. Have responses across the varied question formats marked automatically under partial scoring rules.
+
 ## Related Designs
 - 
 

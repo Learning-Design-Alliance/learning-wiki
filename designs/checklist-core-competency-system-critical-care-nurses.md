@@ -41,6 +41,11 @@ A structured training and evaluation system developed "guided by checklist manag
 - [Checklist Competency Training Exam Scores Improved](../claims/checklist-competency-training-exam-scores-improved.md) [+M]
 - [Checklist Competency Training Higher Satisfaction Critical Care Nurses](../claims/checklist-competency-training-higher-satisfaction-critical-care-nurses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Checklist-based training** (train): no wiki element named. Nurses receive structured training on core competencies — knowledge, skills, communication, and practice — under a group leader responsibility system.
+2. **Level-specific evaluation** (assess): [Assess performance](../elements/assess-performance.md). Ward head nurses, teaching instructors, and quality control officers deliver level-specific assessment against the competency indicators.
+
 ## Related Designs
 - 
 

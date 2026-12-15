@@ -46,6 +46,14 @@ The article uses the 5E instructional model (engagement, exploration, explanatio
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): organizing the mobile app development mathematics lessons into the five Engage–Explore–Explain–Elaborate–Evaluate phases, with each stage mapped to app development activities
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engagement** (Arouse interest): [Retrieval](../elements/retrieval.md). Reviews prior area knowledge and arouses interest through calculation games.
+2. **Exploration** (Design): [Creating Visual Representations](../elements/creating-visual-representations.md). Students design game interfaces on paper.
+3. **Explanation** (Explain): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students explain their game designs.
+4. **Elaboration** (Extend): [Application](../elements/application.md). Extends learning to complex cases such as null values.
+5. **Evaluation** (Assess): [Self-Assessment](../elements/self-assessment.md). Students test their games and reflect on them.
+
 ## Related Designs
 
 - [Mobile CT framework adapting Brennan and Resnick's CT framework for App Inventor-based mathematics learning](mobile-ct-framework-app-inventor-math.md)

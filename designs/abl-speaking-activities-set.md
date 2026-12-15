@@ -40,6 +40,17 @@ The article describes five speaking activities drawn from Holmes (2003) and the 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Getting to Know You Interview** (icebreaker): [Peer Interaction](../elements/peer-interaction.md). Students interview a partner in English to get to know each other with little teacher supervision.
+2. **Simon Says** (command game): no wiki element named. Students listen to and physically carry out commands in the Simon Says game.
+3. **It's in the Bag** (tactile guessing): no wiki element named. Students guess and describe everyday items by touch from the bag.
+4. **One-Minute Team Speaking** (impromptu speaking): no wiki element named. Teams give impromptu one-minute talks on suggested topics.
+5. **Detective** (lie detection): [Question Formulation](../elements/question-formulation.md). Students ask questions to detect which statements are lies.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 
 - [Drama sessions structured in three stages: warm-up, impersonation, and assessment](drama-three-stage-session-structure.md)

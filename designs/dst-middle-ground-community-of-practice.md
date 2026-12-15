@@ -42,6 +42,17 @@ The article frames digital storytelling as an educational technology that "estab
 - Dst Moon Video Groups Outperform Baseline [+M]
 - [Group4 Lowest Proficiency Largest Gains](../claims/group4-lowest-proficiency-largest-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group video inquiry** (engage): [Team-Based Inquiry](../elements/team-based-inquiry.md). Work in groups on videomaking tasks tied to inquiry-based astronomy content.
+2. **Negotiate concepts** (negotiate): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Negotiate concepts across different life experiences, sociocultural backgrounds and proficiencies.
+3. **Co-construct knowledge** (co-construct): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Construct shared disciplinary knowledge as the teacher joins a community of practice with them.
+4. **Adapt beliefs to video** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Adapt their prior beliefs about STEM-A to a video format through the videomaking process.
+
+## Principles Applied
+- [Communities of Practice](../principles/communities-of-practice.md)
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - 
 

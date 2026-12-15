@@ -39,6 +39,16 @@ The article proposes a synthesised conceptual framework (Figure 2) consisting of
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online self-learning (Module 1)** (acquire): no wiki element named. Students self-learn the key marketing concepts online before class.
+2. **Assessment module (Module 2)** (assess): no wiki element named. Students are checked on the concepts through quizzes, self-assessments and formal exams.
+3. **Collaborative module (Module 3)** (apply): [Collaborative Learning](../elements/collaborative-learning.md). Students do higher-order collaborative work in class with peer and instructor support, culminating in a marketing plan.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 
 - [Flipped classroom as constructivist blended learning that moves lower-order Bloom's levels outside class](flipped-classroom-constructivist-blended-model.md)

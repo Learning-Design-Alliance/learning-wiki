@@ -40,6 +40,12 @@ HERO-QA is the audit pipeline the article uses to generate and compare answers g
 
 - [Across 1.77M answer-pair comparisons, explicit contradiction is rare (0.06%) while compatible differences in detail dominate (57.3% complementary) among non-absent pairs](../claims/contradiction-rare-complementary-dominates.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hierarchical retrieval** (grounding): no wiki element named. Pulls the relevant handbook text using hierarchical BM25 and dense retrieval with reranking, or the full text for short handbooks.
+2. **Answer generation with abstention** (generating): no wiki element named. Produces answers grounded in the retrieved handbook text and returns NOT ADDRESSED when evidence is insufficient.
+3. **Structured-output judging** (judging): [Comparing Cases](../elements/comparing-cases.md). Compares answer pairs from different handbooks and assigns each a relationship label, divergence topic, and significance rating.
+
 ## Related Designs
 
 - [Five-stage retrieval-grounded textbook synthesis pipeline producing 686K source-grounded books (32B tokens)](retrieval-grounded-textbook-synthesis-pipeline.md)

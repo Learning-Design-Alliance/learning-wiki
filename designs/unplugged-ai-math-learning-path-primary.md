@@ -46,6 +46,13 @@ A structured, replicable sequence of four two-hour unplugged modules: introducti
 - [Ai Path Strengthens Frequency And Set Reasoning](../claims/ai-path-strengthens-frequency-and-set-reasoning.md) [+M]
 - [Unplugged Ai Path High Engagement](../claims/unplugged-ai-path-high-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to AI** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Builds AI concepts on mathematical elements already in primary curricula.
+2. **Classification principles** (practice): [Concrete Modeling](../elements/concrete-modeling.md). Has students classify Monster families in hands-on unplugged activities.
+3. **Classification representations** (represent): [Creating Visual Representations](../elements/creating-visual-representations.md). Has students classify mushrooms and fish with Euler-Venn diagrams, tables, and decision trees, including a floor-based decision tree.
+4. **Final assessment with reflection** (assess): [Summative Assessment](../elements/summative-assessment.md). Closes the four-module sequence with a final assessment and reflection.
+
 ## Related Designs
 - 
 

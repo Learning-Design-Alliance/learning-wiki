@@ -42,6 +42,12 @@ Each of the three videos follows a common internal structure: "a short introduct
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory introduction** (present theory): [Direct instruction](../elements/direct-instruction.md). Watch a short introductory segment laying out the relevant theory for the experiment.
+2. **Scenario-based procedure** (demonstrate procedure): [Demonstration](../elements/demonstration.md). Observe the experimental procedure carried out within a scenario specific to each experiment.
+3. **Measurement instructions** (guide measurement): [Procedural Information](../elements/procedural-information.md). Follow the appropriate set of instructions to take the necessary measurements.
+
 ## Related Designs
 - 
 

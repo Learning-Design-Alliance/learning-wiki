@@ -41,6 +41,14 @@ The study used a within-session crossover structure: each program received both 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-quiz** (baseline check): no wiki element named. Take an identical quiz covering both content blocks before instruction.
+2. **First block: escape room** (active instruction): [Mission-Based Learning](../elements/mission-based-learning.md). Learn the first content block through the escape room format.
+3. **First block: lecture** (direct instruction): [Lectures](../elements/lectures.md). Learn the same first-block content in a lecture format.
+4. **Crossover swap** (reverse formats): no wiki element named. Receive the opposite format for the second content block within the same session.
+5. **Post-quiz** (outcome measure): [Assess performance](../elements/assess-performance.md). Retake the identical quiz to measure knowledge gains across both blocks.
+
 ## Related Designs
 - 
 

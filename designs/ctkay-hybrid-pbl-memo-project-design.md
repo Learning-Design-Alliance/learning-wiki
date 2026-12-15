@@ -42,6 +42,22 @@ The authors embedded a partial PBL project in the Financial Accounting Principle
 
 ### Claims
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running a partial PBL project in the accounting course: authentic company problems launched as entry-document memos with driving questions, followed by sustained student inquiry into what they need to learn, and culminating in tangible products (reports, presentations) assessed with rubrics and peer evaluation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive the memo** (present problem): [Problem Presentation](../elements/problem-presentation.md). Encounter an authentic company problem delivered as an entry-document memo from the Finance Manager.
+2. **Frame learning needs** (formulate questions): [Question Formulation](../elements/question-formulation.md). Use the memo's driving questions to identify what they need to learn.
+3. **Investigate with documents** (self-directed inquiry): no wiki element named. Work through the problem using the invoices, bills, receipts and vouchers attached to each memo.
+4. **Produce reports and present** (demonstrate solution): [Performance-Based Assessment](../elements/performance-based-assessment.md). Record transactions, prepare financial statements and present interpretations to the class.
+5. **Evaluate peers** (peer assessment): [Peer Review](../elements/peer-review.md). Judge teammates' contributions as part of the project's assessment.
+6. **Receive course marks** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Have the project work counted toward 30% of the course grade via rubrics.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

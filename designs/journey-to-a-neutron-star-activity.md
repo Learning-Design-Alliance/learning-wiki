@@ -41,6 +41,13 @@ A guided V-SeMo activity in which learners investigate light deflection in the v
 ### Claims
 - [Geodesic Automation Manipulation](../strategies/geodesic-automation-manipulation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the astronauts' mission** (frame): [Mission-Based Learning](../elements/mission-based-learning.md). Meet the activity's tasks as to-do lists embedded in the story of two astronauts.
+2. **Construct geodesics** (investigate): [Simulation](../elements/simulation.md). Investigate light deflection by constructing geodesics in the equatorial plane of the Schwarzschild spacetime.
+3. **Check answers** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Have their task answers checked automatically while working through the to-do lists.
+4. **Discover far-side visibility** (conclude): no wiki element named. Discover that observers can in part see the side of the neutron star facing away from them.
+
 ## Related Designs
 - 
 

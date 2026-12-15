@@ -45,6 +45,13 @@ The training sessions lasted between two and two-and-a-half hours, held during w
 ## Patterns Used
 - [Concept Attainment](../patterns/concept-attainment.md): the session's core sequence runs the concept-attainment pattern twice — trainees infer the hazard concept from labelled picture examples via the reception strategy and via group-based selection strategy, then apply the concept to their actual work tasks in a closing discourse
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline pre-test** (assess): [Assess performance](../elements/assess-performance.md). Establish trainees' prior knowledge before the session begins.
+2. **Reception concept attainment** (present): [Visual Imagery](../elements/visual-imagery.md). Trainees individually infer the hazard concept from labelled picture examples in PowerPoint presentations.
+3. **Selection concept attainment** (practice): no wiki element named. Trainees in small groups work with printed pictures and information cards to identify the hazard concept.
+4. **Closing discourse** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Trainees are guided through a discourse relating the attained concept to their actual work tasks.
+
 ## Related Designs
 - 
 

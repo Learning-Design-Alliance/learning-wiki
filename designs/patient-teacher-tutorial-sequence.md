@@ -42,6 +42,12 @@ The PTT sequence is a framework for organizing medical student learning in outpa
 - [In Sequence Tutorial Higher Posttest](../claims/in-sequence-tutorial-higher-posttest.md) [+M]
 - [Patient Tutorial Interaction Significant](../claims/patient-tutorial-interaction-significant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Patient encounter** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). The student's encounter with a patient activates prior knowledge and sets a learning agenda.
+2. **Teacher review** (diagnose): [Formative Assessment](../elements/formative-assessment.md). The student reviews the patient case with the teacher, who identifies gaps.
+3. **Independent tutorial** (reinforce): no wiki element named. The student works independently through a self-contained, brief learning resource to cement the learning from the patient and preceptor.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ ICQUIP ("Integrating Quantitative and Conceptual Understanding in Physics") is a
 ### Claims
 - [Quantitative Before Conceptual Problem Pairing](../claims/quantitative-before-conceptual-problem-pairing.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeling** (demonstrate): [Modeling](../elements/modeling.md). The instructor models expert problem-solving that treats qualitative analysis as the first step before quantitative work.
+2. **Coaching in recitations** (guide practice): [Guided Practice](../elements/guided-practice.md). Students practice interpreting symbolic equations and drawing qualitative inferences with coaching and scaffolding in interactive recitations.
+3. **Weaning on homework** (fade support): [Fading](../elements/fading.md). Support is withdrawn as students solve integrated conceptual and quantitative problems independently on individual homework.
+
 ## Related Designs
 - 
 

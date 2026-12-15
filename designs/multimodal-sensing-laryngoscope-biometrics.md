@@ -42,6 +42,12 @@ The system's data-acquisition layer streams real-time performance and physiologi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instrumented VR simulation** (perform): [Simulation](../elements/simulation.md). Perform airway management in VR while the headset, pressure-sensing laryngoscope and biometric vest sense the procedure.
+2. **Real-time data streaming** (capture): no wiki element named. Stream pressure profiles, tool position, heart rate variability and respiratory rate at 10 Hz as the tip nears goal anatomical structures.
+3. **Offline performance analysis** (assess): [Assess performance](../elements/assess-performance.md). Analyze the captured streams offline to measure technical and cognitive performance.
+
 ## Related Designs
 
 - Hybrid Vr Airway Management Training System

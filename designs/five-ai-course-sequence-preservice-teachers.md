@@ -40,6 +40,14 @@ The article evaluates a five-course AI sequence for pre-service teachers at a Sh
 ### Claims
 - [Ai Courses Significant Total Ai Competency Gain](../claims/ai-courses-significant-total-ai-competency-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to AI technology** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Build foundational AI knowledge as the entry course of the sequence.
+2. **AI programming language** (Practice): no wiki element named. Develop hands-on programming skill in Python and Scratch.
+3. **AI education technology** (Bridge): no wiki element named. Move learners from technical principles toward applying AI tools in educational settings.
+4. **Teaching AI for primary school students** (Apply): no wiki element named. Design micro-courses with AI tools for teaching primary school students.
+5. **Interdisciplinary teaching applications of AI** (Synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Integrate AI across disciplines while considering ethics, governance, and societal impact.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,18 @@ A lesson/unit-level design in which an established communicative second language
 - [Literacy Methods Higher Posttest Spanish Achievement](../claims/literacy-methods-higher-posttest-spanish-achievement.md) [+M]
 - [Literacy Methods Delayed Posttest Advantage Persists](../claims/literacy-methods-delayed-posttest-advantage-persists.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reading-strategy instruction** (Teach strategies): [Direct instruction](../elements/direct-instruction.md). Explicitly teaches a set of reading strategies (scanning, skimming, predicting, cognates, etc.) layered onto the communicative curriculum.
+2. **Guided strategy practice** (Practice with support): [Guided Practice](../elements/guided-practice.md). Has students practice each strategy on a small portion of an extended reading before tackling the whole text alone.
+3. **Independent reading with organizer** (Consolidate comprehension): [Graphic Organizers](../elements/graphic-organizers.md). Has students complete the extended reading independently and record key information on a graphic organizer.
+4. **Writing-process instruction** (Teach the process): [Direct instruction](../elements/direct-instruction.md). Explicitly teaches the five-step writing process that students are then expected to follow in their assignments.
+5. **Drafting with recasts** (Correct while drafting): [Provide Feedback](../elements/provide-feedback.md). Provides written corrective recast feedback on a few sentences per student during in-class drafting.
+6. **Complete writing assignment** (Produce writing): [Practice](../elements/practice.md). Has students produce a multi-paragraph written response to a shared prompt using the writing process.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 - 
 

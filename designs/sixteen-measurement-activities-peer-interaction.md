@@ -41,6 +41,12 @@ The study designed and implemented sixteen activities based on the dimensions of
 ### Claims
 - [Metacognitive Knowledge Expressions Peer Interactions Measurement Activities](../claims/metacognitive-knowledge-expressions-peer-interactions-measurement-activities.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening measurement activities** (practice): [In-Class Activities](../elements/in-class-activities.md). Carry out the easier hands-on measurement tasks that open the series, such as selecting objects of appropriate length or covering a surface.
+2. **Peer interaction within tasks** (interact): [Peer Interaction](../elements/peer-interaction.md). Engage with peers while working through each measurement activity.
+3. **Progression to harder activities** (advance): no wiki element named. Move through increasingly difficult activities across length, area, weight, and volume, one per day over about ten weeks.
+
 ## Related Designs
 - 
 

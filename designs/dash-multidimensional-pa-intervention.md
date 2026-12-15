@@ -39,6 +39,13 @@ A multi-dimensional school-based physical activity program delivered during offi
 ### Claims
 - [Pa Intervention Maintains Academic Performance Cluster Rct](../claims/pa-intervention-maintains-academic-performance-cluster-rct.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **PE lessons** (builds fitness): [Physical Education](../elements/physical-education.md). Joins regular physical activity classes with two physical education lessons per week.
+2. **Moving-to-music** (varies movement): no wiki element named. Takes one weekly moving-to-music class.
+3. **In-class breaks** (restores attention): [Exercise Breaks](../elements/exercise-breaks.md). Takes regular activity breaks incorporated into the main school curriculum.
+4. **Infrastructure adaptation** (adapts setting): no wiki element named. Learns within school infrastructure adapted for activity.
+
 ## Related Designs
 - 
 

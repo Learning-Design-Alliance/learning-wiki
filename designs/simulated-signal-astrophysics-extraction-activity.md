@@ -41,6 +41,13 @@ A classroom activity casting students as gravitational-wave astronomers who use 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Astronomer role** (frame): [Role-Playing](../elements/role-playing.md). Casts students as gravitational-wave astronomers who use scientific theory.
+2. **Detected signal** (engage): [Problem Scenario](../elements/problem-scenario.md). Presents a detected signal whose underlying physical system must be inferred.
+3. **Chirp-mass and distance estimation** (analyze): [Data Analysis](../elements/data-analysis.md). Uses simulated signal measurements and relevant equations to determine chirp masses and astronomical distances.
+4. **Scientific process** (consolidate): [Inquiry](../elements/inquiry.md). Has students experience the scientific process underpinning gravitational-wave astronomy.
+
 ## Related Designs
 - 
 

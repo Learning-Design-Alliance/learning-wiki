@@ -38,6 +38,9 @@ The researchers designed a six-week (Grade 11) and eight-week (Grade 10) blended
 
 ### Claims
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): splitting each weekly Oriental Music period into 30 minutes of in-person instruction and 50 minutes of Moodle-based online work for Grade 10/11 O-Level students
+
 ## Related Designs
 - 
 

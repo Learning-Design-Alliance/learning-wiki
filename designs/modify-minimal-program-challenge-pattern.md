@@ -50,6 +50,14 @@ The QRC's instructional pattern is a minimal, transparent computer realization o
 - [Hidden variables that skip preparing certain pair classes violate the Bell and CHSH inequality in half of all runs](../claims/hidden-variables-violate-bell-50-percent.md) [+W]
 - [An initial QRC deployment terminated artificially created pseudoscience debates on several popular web portals](../claims/qrc-deployment-terminated-online-debates.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive minimal program** (Orient): [Simulation](../elements/simulation.md). Encounter a minimal, transparent computer realization of the experiment as the starting artifact.
+2. **Adopt favored model** (Commit): no wiki element named. Choose their own favored local hidden variable model to embody in the program.
+3. **Modify the code** (Construct): [Model Revision](../elements/model-revision.md). Edit only the hidden-variable construction and measurement parts, leaving the random angle choice unaltered.
+4. **Run the simulation** (Test): [Experimentation](../elements/experimentation.md). Run the modified simulation on the fixed setup of restricted angles and 800 photon pairs.
+5. **Confront the violation** (Confront): no wiki element named. See their model's statistics violate the Bell inequality and judge the model against that evidence.
+
 ## Related Designs
 
 - [Three-module progression of increasing difficulty from Bell-Wigner to original Bell to CHSH inequalities](three-module-bell-inequality-progression.md)

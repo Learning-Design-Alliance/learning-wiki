@@ -41,6 +41,14 @@ This design pattern addresses the validity critique that unfocused WCF studies c
 ### Claims
 - [Unfocused Wcf Gains Do Not Extend To Delayed Posttest](../claims/unfocused-wcf-gains-do-not-extend-to-delayed-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided writing task** (guided writing): no wiki element named. Write a guided task whose textbook topic requires the grammatical structures under study.
+2. **Written corrective feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive unfocused written corrective feedback limited to grammar rules already studied or being studied.
+3. **Revision** (revise): [Revision](../elements/revision.md). Revise the writing so learner errors are addressed.
+4. **Repeated task cycle** (reinforce): [Practice](../elements/practice.md). Repeat the write-feedback-revise cycle across multiple tasks so errors are addressed repeatedly.
+5. **Delayed posttest** (assess): no wiki element named. Complete a delayed posttest whose errors align with those targeted during revision.
+
 ## Related Designs
 - 
 

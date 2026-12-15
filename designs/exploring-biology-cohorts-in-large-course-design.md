@@ -41,6 +41,11 @@ Exploring Biology serves ~200 students per semester using a cohorts-in-large-cou
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Large lecture** (common instruction): no wiki element named. All ~200 students meet together in large lecture for the first hour.
+2. **Discussion section** (small-group discussion): [Discussion Sections](../elements/discussion-sections.md). Students split into ~20-student sections that build community, networking, and belonging.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,11 @@ The article defines sight translation, citing Gonzalez, Vasquez and Mikkelson (2
 ### Claims
 - [Sight Translation Exercises Improve Reading Comprehension Iranian Efl](../claims/sight-translation-exercises-improve-reading-comprehension-iranian-efl.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the source text** (comprehend): no wiki element named. Works from a written source-language text to build reading comprehension.
+2. **Render it orally** (produce): [Whole-task performance](../elements/whole-task-performance.md). Renders the text aloud in the target language for the receivers present.
+
 ## Related Designs
 - 
 

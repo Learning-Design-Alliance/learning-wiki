@@ -41,6 +41,12 @@ A quasi-experimental study at Lee Kong Chian School of Medicine comparing two co
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Download and study the pre-class materials before the session.
+2. **iRAT** (assess readiness): [Assess performance](../elements/assess-performance.md). Take the individual readiness assurance test, graded in one condition and ungraded in the other.
+3. **End-of-year examination** (assess mastery): [Summative Assessment](../elements/summative-assessment.md). Sit the end-of-year examination on the covered content.
+
 ## Related Designs
 - 
 

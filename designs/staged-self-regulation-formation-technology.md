@@ -44,6 +44,19 @@ The article proposes a technology of self-regulation formation implemented throu
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): the design stages the hand-over of regulation in its engineering-language courses: teacher-led external regulation, joint checking with the teacher and comparison with a standard serve as modelled self-assessment, after which students take over monitoring and checking their own (and peers') work as the regulation function is transferred to them
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnostic** (baseline assessment): [Assess performance](../elements/assess-performance.md). Measures each student's initial level of self-regulation at the start of study.
+2. **Preparatory** (set expectations): [Provide guidance](../elements/provide-guidance.md). Presents the requirements students must meet throughout the long formation process.
+3. **External regulation** (teacher-led control): [Guided Practice](../elements/guided-practice.md). The teacher regulates students' learning activity, modelling how work is checked and controlled.
+4. **Comparison with the standard** (modelled self-assessment): [Comparing Cases](../elements/comparing-cases.md). Students compare work against a standard or sample, with the teacher, as modelled self-assessment.
+5. **Final regulation** (shared checking): [Self-Assessment](../elements/self-assessment.md). Students begin judging work themselves, checking their own and a neighbor's work against the sample.
+6. **Regulation** (hand-over): [Self-Monitoring](../elements/self-monitoring.md). Students take over monitoring and checking of their own and peers' work as the regulation function is transferred to them.
+7. **Consolidation** (make it habitual): no wiki element named. Consolidates self-regulation so it operates as the normal mode of learning rather than imposed control.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

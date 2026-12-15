@@ -42,6 +42,14 @@ The article frames the combined model as addressing two complementary deficits: 
 - [3D Visualization Pbl Higher Practical Scores Pcc](../claims/3d-visualization-pbl-higher-practical-scores-pcc.md) [+M]
 - [3D Visualization Pbl Higher Satisfaction Pcc](../claims/3d-visualization-pbl-higher-satisfaction-pcc.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **3D reconstruction** (spatial grounding): [Simulation](../elements/simulation.md). Learners rotate and translate a 3D reconstruction of the tumor to analyze its three-dimensional shape and anatomical relationships.
+2. **PBL seminar** (problem-solving): [Problem Scenario](../elements/problem-scenario.md). Learners solve problems around real cases in a student-led, teacher-supported seminar using case materials and guiding questions.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

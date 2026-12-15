@@ -39,6 +39,12 @@ A unit-level laboratory design in which the same experiments (inverse square law
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Light experiment** (visualize): [Experimentation](../elements/experimentation.md). Perform each experiment with visible light so the wave properties can be observed directly.
+2. **Matched microwave run** (extend): [Experimentation](../elements/experimentation.md). Repeat the identical experiment with microwave equipment, reading radiation intensity from meters instead of viewing.
+3. **Cross-spectrum comparison** (compare): [Comparing Cases](../elements/comparing-cases.md). Set light and microwave results side by side to see the same laws govern both.
+
 ## Related Designs
 
 - [Real Time Lab Visualization Not Simulations](../strategies/real-time-lab-visualization-not-simulations.md)

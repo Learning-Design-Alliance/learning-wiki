@@ -42,6 +42,14 @@ A compulsory e-learning module developed with clinical, didactic and research ex
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Chapter study** (present content): no wiki element named. Works through the seven chapters' narrated slide text, self-developed videos and background literature covering ICU introduction, assessment, interventions and collaboration.
+2. **Interactive assignments** (practice): no wiki element named. Completes the interactive assignments built into the chapters alongside the literature and videos.
+3. **End-of-chapter quiz** (check understanding): [Immediate Feedback](../elements/immediate-feedback.md). Takes the short quiz closing each chapter and receives direct feedback on performance.
+4. **Community forum** (discuss): [Class Discussion](../elements/class-discussion.md). Exchanges with lecturers and fellow students in the online community forum.
+5. **Final online exam** (certify mastery): [Final Exam](../elements/final-exam.md). Sits the 25-question online exam and must earn a passing mark before starting the clinical ICU rotation.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The article presents task-based language teaching as an approach using "tasks as
 ### Claims
 - [Tblt Beats Traditional Esp Vocabulary](../claims/tblt-beats-traditional-esp-vocabulary.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-task** (Activate): no wiki element named. Activates schemata and topic-related vocabulary before the task.
+2. **Task cycle** (Perform): [Learning Tasks](../elements/learning-tasks.md). Has learners work in pairs or groups on a meaning-focused task toward a non-linguistic outcome.
+3. **Post-task** (Consolidate): no wiki element named. Provides form-focused work and reporting after the task.
+
 ## Related Designs
 - 
 

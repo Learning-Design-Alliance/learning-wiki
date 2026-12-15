@@ -45,6 +45,15 @@ CLE Model III is a structured instructional sequence that "begins with a reading
 - [Students report significantly higher satisfaction after learning through CLE Model III](../claims/cle-model-iii-increases-student-satisfaction.md) [+W]
 - [English reading ability scores rose significantly from pre-test to post-test in one uncontrolled pre-post study of eleventh-grade Thai students after CLE Model III instruction](../claims/cle-model-iii-improves-reading-ability.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (Prepare): [Advance Organizers](../elements/advance-organizers.md). Contextualize the topic, map it, survey text organization, establish genre, and deal with unfamiliar vocabulary before reading.
+2. **Reflections** (Plan): no wiki element named. Reflect on the starter text to produce a writing plan.
+3. **Note-taking** (Record): [Generative Processing](../elements/generative-processing.md). Take notes on the text individually and in groups.
+4. **First draft** (Draft): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Synthesize their notes into new text as a first draft.
+5. **Editing** (Refine): [Revision](../elements/revision.md). Review, redraft, and polish the first draft.
+6. **Final copy** (Finalize): no wiki element named. Produce the final copy and elaborate on it, working individually and in groups.
+
 ## Related Designs
 
 - [Concentrated language encounter (CLE) instructional process](concentrated-language-encounter-process.md)

@@ -42,6 +42,15 @@ The article introduces a novel family of goal-conditioned agents (GC-agents) tha
 - [Pedagogy Pragmatism Increase Gc Agent Efficiency](../claims/pedagogy-pragmatism-increase-gc-agent-efficiency.md) [+M]
 - [Mixing Demonstrations Instructions Superior](../claims/mixing-demonstrations-instructions-superior.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teaching signal** (Communicate): no wiki element named. The teacher delivers a teaching signal to the learner, either as a demonstration or as a language instruction.
+2. **Goal inference** (Predict): [Prediction](../elements/prediction.md). The learner attempts to predict the underlying goal associated with the teaching signal using Bayesian Goal Inference.
+3. **Inference retry** (Iterate): no wiki element named. The learner retries the inference until it successfully infers the goal behind the signal.
+4. **Signal integration** (Store and structure): no wiki element named. Demonstrations are stored in the learner's replay buffer while instructions supply a curriculum of subgoals.
+5. **Goal pursuit** (Practice): no wiki element named. The learner acts in the environment to pursue the goal it predicted from the teaching signal.
+6. **Policy update** (Learn): no wiki element named. The learner updates its policy from the goal-pursuit experience using reinforcement learning.
+
 ## Related Designs
 - 
 

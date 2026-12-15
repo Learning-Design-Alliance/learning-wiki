@@ -41,6 +41,13 @@ An instructional intervention consisting of a 16-hour seminar about the Quantum 
 - [Quantum Learning No Self Efficacy Gain](../claims/quantum-learning-no-self-efficacy-gain.md) [+M]
 - [Quantum Learning Significant Posttest Difference](../claims/quantum-learning-significant-posttest-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline): [Assess performance](../elements/assess-performance.md). Administer the Science Teaching Self-Efficacy Belief Questionnaire and the Self-Awareness Inventory before the intervention.
+2. **Quantum Learning seminar** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Run a 16-hour seminar introducing the Quantum Learning Model and its techniques before the laboratory application.
+3. **Laboratory experiments** (apply): [Experimentation](../elements/experimentation.md). Carry out laboratory experiments arranged according to the model within the Science Teaching Laboratory Practices-II course over 8 weeks.
+4. **Post-test** (measure): [Assess performance](../elements/assess-performance.md). Readminister the self-efficacy and self-awareness measures after the 8-week application.
+
 ## Related Designs
 - 
 

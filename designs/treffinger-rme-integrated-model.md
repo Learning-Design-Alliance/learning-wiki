@@ -40,6 +40,15 @@ The article describes an integrated teaching model in which the Treffinger creat
 ### Claims
 - [Treffinger Rme Better Creative Thinking And Math Outcome Simultaneously](../claims/treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic tools** (build foundations): no wiki element named. Learners pick up the basic creative tools through reality-based activity.
+2. **Practice with process** (guided practice): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Learners practice the creative process on realistic problems in group discussion of 4-5 members, toward originality.
+3. **Working with problem** (apply): no wiki element named. Learners work on problems under guidance, hierarchy and interconnection principles, toward flexibility.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - 
 

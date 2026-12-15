@@ -40,6 +40,17 @@ The article describes a lesson-level design in which mathematics instructional m
 ### Claims
 - [Rme Culture Based Better Critical Thinking Posttest](../claims/rme-culture-based-better-critical-thinking-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the contextual issue** (orient): [Problem Presentation](../elements/problem-presentation.md). Encounter and make sense of a contextual issue drawn from local cultural contexts such as pela gandong and masohi.
+2. **Solve the contextual problem** (solve): [Real-World Math](../elements/real-world-math.md). Work the mathematics (e.g., area and perimeter) inside the cultural context framing the task.
+3. **Compare answers in small groups** (compare): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Compare and discuss answers with peers in small groups.
+4. **Class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Bring answers and reasoning before the whole class for shared discussion.
+5. **Draw conclusions** (conclude): no wiki element named. Draw conclusions from the contextual problem work and discussion.
+
+## Principles Applied
+- [Cultural & Life Experiences Connections](../principles/cultural-life-experiences-connections.md)
+
 ## Related Designs
 
 - [Three-phase RME lesson structure: realistic problem introduction, collaborative contextual work, and discussion-based assessment](rme-three-phase-lesson-structure.md)

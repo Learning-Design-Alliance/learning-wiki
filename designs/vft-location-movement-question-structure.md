@@ -42,6 +42,16 @@ The demonstrated VFTs follow a reusable lesson-level pattern: pupils virtually t
 ## Patterns Used
 - [Physically Active Lessons](../patterns/physically-active-lessons.md): structuring each VFT session so curriculum content segments alternate with whole-class movement bouts that embody the content (simulated travel and destination actions), keeping pupils physically active throughout rather than appending exercise as a break
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Virtual travel** (transport): [Act It Out](../elements/act-it-out.md). Pupils virtually travel between mapped locations while performing standing movements that simulate the journey.
+2. **Location videos** (present): no wiki element named. At each destination pupils watch videos that carry the curriculum content.
+3. **Destination actions** (embody): [Act It Out](../elements/act-it-out.md). Pupils perform whole-class movement bouts enacting the actions tied to each destination.
+4. **Objective questions** (respond): [Structured Questioning](../elements/structured-questioning.md). Pupils answer questions and view media aligned to the teaching objectives.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 
 - [Physically Active Vft Google Tour Builder](physically-active-vft-google-tour-builder.md)

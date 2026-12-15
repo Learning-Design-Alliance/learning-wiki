@@ -45,6 +45,17 @@ The article describes PoBL as implemented through eight principles: "the organiz
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): running its two six-week group projects, in which third-year educational technology students launch from a real-world educational problem, investigate and apply course concepts, and produce authentic artifacts that are presented and evaluated
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Organize groups** (Forming teams): [Cooperative Learning](../elements/cooperative-learning.md). Students are assigned to mixed-ability groups and briefed on the rules for working together.
+2. **State subjects** (Framing the problem): no wiki element named. Each group states the subject of its project, launching from a real-world educational problem.
+3. **Design the project** (Planning the work): [Application of Knowledge](../elements/application-of-knowledge.md). Groups plan a project grounded in course concepts that applies instructional design procedures.
+4. **Apply the project** (Investigating and building): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Groups carry out the project over six weeks, systematically investigating their educational problem.
+5. **Present and evaluate** (Showing and judging results): [Performance-Based Assessment](../elements/performance-based-assessment.md). Groups produce authentic artifacts and present them, and the projects are evaluated.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [The Collaborative Project-Based Teaching Model for culturally relevant physics learning through Gudeg](collaborative-project-based-teaching-gudeg-model.md)

@@ -44,6 +44,17 @@ The article adopts Arends' (2008) five-phase Problem Based Learning syntax: orie
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running its course sequence through Arends' five-phase problem-centred PBL syntax (orientation, organizing, investigation, presenting, evaluating) to develop problem-solving and scientific writing skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation to the problem** (orient): [Problem Presentation](../elements/problem-presentation.md). Orient students to the problem that will drive the lesson.
+2. **Organizing students** (organize): no wiki element named. Organize students into groups and learning tasks for the investigation.
+3. **Individual and group investigation** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Guide individual and group research into the problem.
+4. **Developing and presenting the work** (develop, present): [Solution Development](../elements/solution-development.md). Develop and present works such as reports.
+5. **Analyzing and evaluating the process** (evaluate): no wiki element named. Analyze and evaluate the problem-solving process.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

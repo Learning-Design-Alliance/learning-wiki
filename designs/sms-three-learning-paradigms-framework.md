@@ -41,6 +41,15 @@ The article argues SMS can facilitate learning from three major learning paradig
 ### Claims
 - [Sms Support Higher Posttest Programming](../claims/sms-support-higher-posttest-programming.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Review messages** (Reinforce & retain): no wiki element named. Receive SMS reviews that repeat key programming concepts to move content from short-term to long-term memory.
+2. **Hint messages** (Guide & support): [Provide guidance](../elements/provide-guidance.md). Receive SMS hints that coach and scaffold understanding and completion of assignments.
+3. **Triggering questions** (Provoke & engage): no wiki element named. Receive SMS triggering questions that stimulate learner-centered engagement and collaboration outside class.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

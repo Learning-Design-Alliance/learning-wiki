@@ -43,6 +43,15 @@ The article proposes that improving calibration with grades requires support on 
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running the calibration sequence as a cycle in which students first commit to their own grade estimate, then compare it against the actual grade received, and finally critique the mismatch by reflecting on its causes to revise future estimates
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Grade estimate** (generate estimate): [Self-Assessment](../elements/self-assessment.md). Students provide a grade estimate before receiving the actual grade.
+2. **Check mismatch** (compare): no wiki element named. Students check whether there is a mismatch between their initial estimate and their actual grade.
+3. **Reflect on miscalibration** (diagnose cause): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Students reflect on the cause of their miscalibration to improve future estimates.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 - 
 

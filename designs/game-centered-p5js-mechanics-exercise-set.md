@@ -42,6 +42,14 @@ The article presents six required hour-long activities plus one optional extra-c
 - Euler Cromer Energy Drift Trapezoidal Fix Exercise [+M]
 - [Spring Exercise Period Amplitude Independence](../claims/spring-exercise-period-amplitude-independence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planetoids start** (launch): no wiki element named. Begin the sequence with the Planetoids game-like programming activity.
+2. **Sequenced build-up** (progress): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Work through the exercises in order because each builds off the previous one.
+3. **Optional challenges** (extend): no wiki element named. Take on the optional challenges embedded in the activities.
+4. **Submit for feedback** (assess): [Submission](../elements/submission.md). Submit exercise work on the companion site where teachers view it and give feedback.
+5. **Extra-credit energy** (enrich): no wiki element named. Optionally attempt the harder extra-credit energy exercise.
+
 ## Related Designs
 
 - [Scaffolded open-ended computational final project assessed with a seven-dimension rubric](scaffolded-computational-final-project-rubric.md)

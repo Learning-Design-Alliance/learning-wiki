@@ -44,6 +44,14 @@ An informal online learning environment teaching volume through a six-task narra
 ## Patterns Used
 - [AI Tutoring](../patterns/ai-tutoring.md): running the six-task narrative volume sequence through a conversational side-panel AI guide whose RL policy selects hints, guided prompts, and reminders to keep learners doing the reasoning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (assess): [Assess performance](../elements/assess-performance.md). Learners take a pretest on volume before starting the storyline.
+2. **Narrative volume tasks** (situate): [Problem Scenario](../elements/problem-scenario.md). Learners work through a six-task narrative storyline about whether a box of chocolates weighs more than 320 oz.
+3. **AI guide support** (guide): [Provide guidance](../elements/provide-guidance.md). A side-panel AI guide responds to learner messages with hints, acknowledgments, encouragement, or guided prompts.
+4. **Inactivity reminders** (re-engage): no wiki element named. The guide sends periodic reminder messages when learners have been inactive for 120 seconds.
+5. **Post-quiz** (assess): [Assess performance](../elements/assess-performance.md). Learners complete a post-quiz whose results trigger real-time RL updates.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ Experiment 4 has students drop a golf ball, tennis ball and coffee filter from a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Record drop videos** (collect data): [Experimentation](../elements/experimentation.md). Drop a golf ball, tennis ball and coffee filter from about 1.829 m and record slow-motion phone video of the falls.
+2. **Calibrate the video** (set scale): no wiki element named. Calibrate the tracker software's distance scale using a 1.829 m stick.
+3. **Mark positions** (extract data): [Data Analysis](../elements/data-analysis.md). Mark the ball's y-position frame by frame in the tracker video analysis software.
+4. **Fit graphs and compute g** (analyze data): [Data Analysis](../elements/data-analysis.md). Fit displacement-time and velocity-time graphs, calculate the gravitational constant from the quadratic term, and compare with g = -9.81 m/s2.
+5. **Terminal velocity analysis** (extend analysis): [Data Analysis](../elements/data-analysis.md). Check whether quadratic fitting fails for the coffee filter and extract terminal velocity from a linear fit of the last data points.
+
 ## Related Designs
 - 
 

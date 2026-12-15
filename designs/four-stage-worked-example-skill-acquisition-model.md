@@ -43,6 +43,17 @@ The article describes the worked-example approach as a procedure that "usually i
 ## Patterns Used
 - [Direct Instruction](../patterns/direct-instruction.md): sequencing the acquisition of cognitive skills (e.g., urn-model problems) as an explicit-teaching progression: instructional explanations communicate principles, worked examples model solutions, initial problem-solving provides guided practice with self-assessment checks, and extensive practice hands over once learners demonstrate unaided accuracy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instructional explanations** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive instructional explanations communicating basic knowledge of principles and concepts.
+2. **Worked example study** (model): [Worked Examples](../elements/worked-examples.md). Study worked examples with self-explanation prompts.
+3. **Initial problem-solving** (guide): [Guided Practice](../elements/guided-practice.md). Turn to initial problem-solving, which deepens understanding and can serve self-assessment.
+4. **Self-assessment checkpoint** (assess): [Self-Assessment](../elements/self-assessment.md). Self-assess level of understanding to decide whether to restudy examples or proceed to Stage 4.
+5. **Extensive practice** (automate): [Drill & Practice](../elements/drill-practice.md). Practice extensively to enhance problem-solving speed and accuracy.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

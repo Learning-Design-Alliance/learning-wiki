@@ -44,6 +44,12 @@ POL is described as education in which "the student actively participates in the
 - [Pol Increases Intrapersonal Entrepreneurial Competences](../claims/pol-increases-intrapersonal-entrepreneurial-competences.md) [+M]
 - [Pol Increases Interpersonal Entrepreneurial Competences](../claims/pol-increases-interpersonal-entrepreneurial-competences.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Detect a real need** (frame problem): [Problem Scenario](../elements/problem-scenario.md). Teams detect and respond to a real need or problem within a given time.
+2. **Propose a solution and plan** (propose solution): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Working in groups, teams propose a solution together with a plan and an organization of tasks.
+3. **Carry out the project** (perform project): [Whole-task performance](../elements/whole-task-performance.md). Student groups carry out a real improvement of society, learning by doing while practising transversal competences.
+
 ## Related Designs
 - Problem Based Learning
 

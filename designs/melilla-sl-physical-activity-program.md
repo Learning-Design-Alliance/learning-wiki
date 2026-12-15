@@ -45,6 +45,15 @@ A service learning program implemented in three PETE courses at the University o
 ## Patterns Used
 - [Service-Learning](../patterns/service-learning.md): structuring the PETE courses as a service project serving Melilla's disadvantaged community, running the pattern's phases from initial contact with community problems through reflection and an action plan linked to academic content to executing the service tasks
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concrete experience** (experience): no wiki element named. Students make initial contact with the problems of Melilla's disadvantaged population.
+2. **Reflection** (action planning): [Reflection](../elements/reflection.md). Students reflect on the experience and produce an action plan linked to academic contents.
+3. **Active experimentation** (execution): [Act](../elements/act.md). Students execute the service tasks, providing healthy, recreational, and educational physical activity to the community.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

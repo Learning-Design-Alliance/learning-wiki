@@ -39,6 +39,14 @@ The article introduces a five-step interaction framework that translates Generat
 - [Structured Prompting Improves Open Ended Ai Learning](../claims/structured-prompting-improves-open-ended-ai-learning.md) [+M]
 - [Prompted Ai Raises Overall Post Test Score](../claims/prompted-ai-raises-overall-post-test-score.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clarify** (Identify key points): [Conceptual Overviews](../elements/conceptual-overviews.md). Asks the AI for the 2–3 most important key points of the topic being reviewed.
+2. **Organize** (Structure the material): no wiki element named. Has learners organize the clarified key points into a coherent structure as the second step of the sequence.
+3. **Integrate** (Connect to real contexts): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Prompts for a real-world example that ties the course content to contexts beyond the material.
+4. **Differentiate** (Distinguish confused concepts): no wiki element named. Asks about a commonly confused concept so learners can separate it from the target concept.
+5. **Correct** (Fix misconceptions): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Asks for the most important misconception so learners can correct flawed understanding during review.
+
 ## Related Designs
 - 
 

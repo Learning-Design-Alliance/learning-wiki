@@ -46,6 +46,16 @@ The experimental condition embedded a conversational generative AI partner withi
 - [The clearest AI-assisted advantages appeared on the stakeholder engagement, alternatives, implementation, and monitoring decision-making steps](../claims/ai-advantages-stakeholder-alternatives-implementation-monitoring.md) [+W]
 - [Between-group effect sizes on decision-making gains were large for AI-assisted versus traditional instruction and moderate-to-large for AI-assisted versus inquiry-only](../claims/ai-assisted-effect-sizes-large-vs-traditional.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded inquiry** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate climate change as a socio-scientific issue within the inquiry-based learning sequence.
+2. **AI questioning partner** (challenge): no wiki element named. Answer the embedded AI partner's probing questions instead of receiving answers from it.
+3. **Claim verification** (verify): no wiki element named. Check the AI's claims against sources while working through the inquiry.
+4. **Socio-scientific decision-making** (decide): [Decision-Making](../elements/decision-making.md). Work through decision-making steps toward decisions on the climate-change issue.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

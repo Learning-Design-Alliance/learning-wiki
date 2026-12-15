@@ -39,6 +39,12 @@ A manualized group CBT intervention adapted from Sze and Wood (2007) and Cully a
 ### Claims
 - [Cbt Reduces Academic Stress Rural Economics Students](../claims/cbt-reduces-academic-stress-rural-economics-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reframe thoughts** (Identify and change): [Emotion Regulation](../elements/emotion-regulation.md). Work with a therapist in group sessions on how thoughts affect mood to identify and change dysfunctional thoughts.
+2. **Act and set goals** (Practice and plan): no wiki element named. Engage in pleasant activities and goal setting as ways actions affect mood.
+3. **Build social support** (Connect and communicate): no wiki element named. Work on how relationships and social support affect emotions, including assertive communication.
+
 ## Related Designs
 - 
 

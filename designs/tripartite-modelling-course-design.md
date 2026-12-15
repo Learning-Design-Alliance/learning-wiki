@@ -42,6 +42,12 @@ The university course follows a tripartite concept and 'is divided into a prepar
 - [University Course Improves Adaptive Intervention Knowledge](../claims/university-course-improves-adaptive-intervention-knowledge.md) [+M]
 - [Course Participation Predicts Posttest Knowledge](../claims/course-participation-predicts-posttest-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparation** (teach basics): [Conceptual Overviews](../elements/conceptual-overviews.md). Six sessions teach basics and theories such as instrumental genesis and cognitive load theory.
+2. **Practical** (try out): [Practice](../elements/practice.md). Pre-service teachers try out self-developed tasks with learners in two practical sessions.
+3. **Reflection** (analyse & revise): no wiki element named. Four sessions analyse written observations against the theory taught and revise the tasks.
+
 ## Related Designs
 - 
 

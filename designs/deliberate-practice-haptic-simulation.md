@@ -40,6 +40,18 @@ The school extended its existing deliberate-practice-based simulation approach t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set explicit outcomes** (orient): no wiki element named. Define explicit learning outcomes and focus learners on the psychomotor skills to be acquired.
+2. **Practise in haptic simulation** (practise): [Simulation](../elements/simulation.md). Train operative dental procedures through repeated performance in haptic simulation.
+3. **Repeat at assigned difficulty** (repetition): [Drill & Practice](../elements/drill-practice.md). Perform tasks purposefully and repetitively with consciously assigned task difficulty.
+4. **Immediate feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Give learners immediate feedback on each attempt.
+5. **Reflect in action** (reflect): no wiki element named. Reflect in action on performance to shape the next attempt.
+6. **Evaluate towards mastery** (assess): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). Evaluate performance towards mastery learning and increase the degree of difficulty.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 - 
 

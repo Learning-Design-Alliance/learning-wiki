@@ -39,6 +39,12 @@ This pattern reorganizes a course so that, for each topic, the instructor first 
 ### Claims
 - [Qualitative First Organization Higher Final Exam Scores](../claims/qualitative-first-organization-higher-final-exam-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept introduction** (introduce): [Direct instruction](../elements/direct-instruction.md). For each topic, the instructor first introduces the ideas before any complicated calculation work.
+2. **Qualitative discussion** (develop understanding): [Class Discussion](../elements/class-discussion.md). Learners develop qualitative understanding of each topic while computationally complicated problem solving is deferred.
+3. **Calculation practice** (practice): [Practice](../elements/practice.md). In the final 40% of the quarter, learners review and work calculations across all topics.
+
 ## Related Designs
 
 - [Model-based general relativity course structure: step-by-step introduction from sphere to spacetime sector models](model-based-gr-course-progression.md)

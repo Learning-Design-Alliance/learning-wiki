@@ -42,6 +42,12 @@ The Appointment module lets the instructor specify available time slots, "as sho
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Book a slot** (schedule): no wiki element named. The student books one of the instructor's calendar slots, as short as five minutes, and receives automatic invitations and reminders.
+2. **Meet the instructor** (interact): [Provide Feedback](../elements/provide-feedback.md). In the booked meeting the instructor resolves misunderstandings and gives the student feedback.
+3. **Merged appointment** (connect peers): [Peer Interaction](../elements/peer-interaction.md). Students with similar issues are merged into one appointment, enabling peer interaction and future peer discussions.
+
 ## Related Designs
 - 
 

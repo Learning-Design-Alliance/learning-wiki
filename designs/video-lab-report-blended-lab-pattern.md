@@ -46,6 +46,14 @@ In this blended introductory mechanics course (N=355), traditional lectures were
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): assigning course parts by mode: lectures largely moved to online videos while some in-person lecturing is retained, and labs moved out of the classroom to authentic at-home activities with online video reports and peer evaluation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online video lectures** (content delivery): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Learners get mechanics content through online videos with some formal lecturing retained.
+2. **Authentic lab activity** (observe): [Experimentation](../elements/experimentation.md). Learners perform authentic observational activities out of the classroom in place of traditional labs.
+3. **Analyze and model** (analyze): [Data Analysis](../elements/data-analysis.md). Learners analyze and model their observations using Tracker and VPython.
+4. **Video lab report** (produce): [Submission](../elements/submission.md). Learners produce a five-minute video lab report in colloquium-talk style and upload it to YouTube.
+5. **Peer evaluation** (evaluate): [Peer Review](../elements/peer-review.md). Learners anonymously evaluate each other's uploaded video lab reports.
+
 ## Related Designs
 - 
 

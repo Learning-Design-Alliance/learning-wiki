@@ -42,6 +42,15 @@ The intervention is a 45-minute immersive VR-based training delivered via a head
 - [Virtual patient simulations were delivered via immersive systems (nine studies) or desktop-based platforms (ten studies), all as single-session interventions](../claims/vp-technology-modalities-single-session.md) [~W]
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](../claims/modality-effect-stronger-in-virtual-reality.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the 45-minute immersive VR session as a standardized TeamSTEPPS prebriefing, immersion in the 360° filmed surgical-error scenario, and a postbriefing debrief in which participants interpret the HFACS/TENTS-related factors behind the depicted incident
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **TeamSTEPPS prebriefing** (prepare): no wiki element named. Runs a standardized prebriefing grounded in TeamSTEPPS principles before the VR scenario.
+2. **Immersive VR scenario** (immerse): [Simulation](../elements/simulation.md). Immerses surgeons in 360° filmed scenes of a surgical error via a head-mounted display.
+3. **Postbriefing debrief** (debrief): [Debrief](../elements/debrief.md). Holds a postbriefing debrief in which participants interpret the factors behind the depicted incident.
+
 ## Related Designs
 
 - [VIVEPAPER chemotherapy spill-management VR module](vivepaper-chemotherapy-spill-vr-module.md)

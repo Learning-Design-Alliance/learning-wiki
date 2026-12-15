@@ -41,6 +41,12 @@ The article specifies the implemented technologies behind the smart teaching eco
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Activity logging** (monitor): no wiki element named. Captures students' activity logs and analysis results in the dashboard's database to support data-driven instructional intervention.
+2. **Open-ended assignment** (assess): [Submission](../elements/submission.md). Learners submit open-ended assignments that are vectorized with Qwen-7B and checked by cosine similarity against reference documents.
+3. **Adaptive feedback loop** (adapt): no wiki element named. A reinforcement learning model adjusts learning tasks and personalized exercises in response to the learner's data.
+
 ## Related Designs
 
 - [AI Expert Feedback Ecology: a closed-loop cognition framework linking AI Twins, AI Tutors, dashboards, and learners](ai-expert-feedback-ecology.md)

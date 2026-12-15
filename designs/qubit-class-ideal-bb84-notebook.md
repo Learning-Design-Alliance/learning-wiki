@@ -41,6 +41,16 @@ A Python Jupyter notebook in which students implement the ideal BB84 QKD protoco
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Implement Alice's preparation** (encode): [Simulation](../elements/simulation.md). Use the Qubit class's prepare methods to encode random bit strings in randomly chosen polarization bases.
+2. **Model Eve's interception** (intercept): [Simulation](../elements/simulation.md). Run the Eve cell to eavesdrop on the quantum channel and see the effect on the qubits.
+3. **Bob measures the qubits** (measure): [Simulation](../elements/simulation.md). Apply the measure methods in chosen bases to obtain Bob's raw bit string.
+4. **Sift the key** (sift): [Data Analysis](../elements/data-analysis.md). Compare Alice's and Bob's basis strings to sift the shared key.
+
+## Principles Applied
+- [Design tools so productive usage is guaranteed by affordances and constraints rather than instructions](../principles/productive-usage-guaranteed-by-design.md)
+
 ## Related Designs
 - 
 

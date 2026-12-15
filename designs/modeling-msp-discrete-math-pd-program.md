@@ -39,6 +39,16 @@ A year-long, 135-contact-hour professional development program in which 42 teach
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Summer intensives** (Immersion): [Modeling](../elements/modeling.md). Teachers open the year-long program in two 40-hour summer workshops built around a models-and-modeling perspective.
+2. **Saturday sessions** (Continuation): no wiki element named. Learning continues across the school year through nine additional 8-hour Saturday sessions.
+3. **Problem-based modeling tasks** (Application): [Problem Scenario](../elements/problem-scenario.md). Teachers work through high cognitive demand tasks framed as problem-based-learning scenarios.
+4. **Tool-rich investigation** (Exploration): [Simulation](../elements/simulation.md). Teachers investigate with simulation tools, probeware, data analysis, and graphical/visualization tools.
+5. **Curriculum design teams** (Collaborative design): no wiki element named. Cross-school teams design the fourth-year discrete mathematics curriculum structure and tasks.
+6. **Pilot and iterate** (Refinement): no wiki element named. Teams pilot the course and iterate lessons using videotaped practice and student work samples as evidence.
+7. **Shared artifacts** (Exchange): no wiki element named. Teachers share their practice videos and student work samples with the project via the Sharepoint site.
+
 ## Related Designs
 - 
 

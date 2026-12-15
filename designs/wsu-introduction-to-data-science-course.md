@@ -40,6 +40,14 @@ An Introduction to Data Science course co-developed and co-delivered by one MIS 
 - [Ids Course Survey High Satisfaction Coteaching](../claims/ids-course-survey-high-satisfaction-coteaching.md) [+W]
 - [Ids Course Outcomes Strongest Tools Communication](../claims/ids-course-outcomes-strongest-tools-communication.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Data hacking** (Builds skills): [Data Analysis](../elements/data-analysis.md). Learners practice manipulating, managing, and preprocessing real data as the first major part of the course.
+2. **Math and statistics foundations** (Builds foundations): no wiki element named. Learners build probability and statistics foundations needed for later analytics work.
+3. **Predictive analytics** (Applies models): [Data Analysis](../elements/data-analysis.md). Learners run and interpret predictive analytics models as the final major part of the course.
+4. **Interactive labs** (Practices concepts): [Guided Practice](../elements/guided-practice.md). Learners practice the discussed concepts in each part of the course through labs using real data.
+5. **Course project** (Integrates learning): no wiki element named. Learners carry out practice in analyzing real-life datasets through a course project.
+
 ## Related Designs
 - 
 

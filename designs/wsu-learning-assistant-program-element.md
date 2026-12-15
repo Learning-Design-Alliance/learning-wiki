@@ -46,6 +46,15 @@ A program in which experienced and talented undergraduates, identified by a prev
 - [La Model Maintains Ctsr Gains](../claims/la-model-maintains-ctsr-gains.md) [+M]
 - [Positive Student Evaluations Of Las](../claims/positive-student-evaluations-of-las.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Selection** (identify): no wiki element named. Are chosen by a previous instructor as talented undergraduates with teaching potential.
+2. **Facilitation** (guide): no wiki element named. Facilitate student learning during group activities in inquiry-based science courses.
+3. **Lesson planning** (prepare): no wiki element named. Help plan and implement lessons for the courses they support.
+4. **Coordination meeting** (coordinate): no wiki element named. Attend a weekly meeting to coordinate their work across the program.
+5. **Training discussion group** (develop): [Class Discussion](../elements/class-discussion.md). Participate in a weekly discussion group for LA training.
+6. **Reflective journal** (reflect): no wiki element named. Keep a weekly reflective journal or portfolio on their teaching and learning.
+
 ## Related Designs
 
 - [Adapted Engineering LA Program pedagogy workshop with weekly online reflections](engineering-la-pedagogy-workshop-element.md)

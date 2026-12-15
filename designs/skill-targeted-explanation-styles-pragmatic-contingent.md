@@ -40,6 +40,12 @@ The article defines two skill-targeted explanation styles for LLM rewrites of Py
 - [Llm Error Rewrites Subjective Not Objective Gains](../claims/llm-error-rewrites-subjective-not-objective-gains.md) [+M]
 - [Llm Rewrites Lower Perceived Cognitive Load](../claims/llm-rewrites-lower-perceived-cognitive-load.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Debugging task** (engage): no wiki element named. Works as a novice or more experienced programmer on a buggy Python program in a crowdsourced debugging task.
+2. **Rewritten error message** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives an LLM rewrite of the interpreter error, pragmatic or contingent per assessed proficiency level.
+3. **Repair the code** (apply): no wiki element named. Interprets the rewritten message and uses it to repair the buggy code.
+
 ## Related Designs
 - 
 

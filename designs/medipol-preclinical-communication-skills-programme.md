@@ -41,6 +41,14 @@ A three-year vertically structured, obligatory preclinical course within the Bas
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theory sessions** (teach principles): [Conceptual Overviews](../elements/conceptual-overviews.md). First-year students receive six hours of theoretical instruction in basic communication principles.
+2. **Drama work** (rehearse): no wiki element named. Each student completes four hours of drama work rehearsing communication behaviour.
+3. **Simulated patient interviews** (practice): [Practice](../elements/practice.md). Each student completes four hours of simulated patient interviews to take the history of the chief complaint.
+4. **Assessment** (assess): [Assess performance](../elements/assess-performance.md). Student performance is measured through written exams, direct observation, and OSCEs.
+5. **Self-assessment** (self-assess): [Self-Assessment](../elements/self-assessment.md). Students judge their own performance, currently in a pilot stage.
+
 ## Related Designs
 - 
 

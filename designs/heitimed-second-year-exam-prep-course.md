@@ -42,6 +42,15 @@ A voluntary, peer-guided examination preparation course for second-year (third a
 - [Peerguided Course Prepost Mcq Gain International Students](../claims/peerguided-course-prepost-mcq-gain-international-students.md) [+W]
 - [Peerguided Course Qualitative Benefits International Students](../claims/peerguided-course-qualitative-benefits-international-students.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening pre-test** (prime retrieval): [Practice Testing](../elements/practice-testing.md). Each weekly session opens with a five-question multiple-choice pre-test on the material.
+2. **Student presentations** (explain): [Peer Teaching](../elements/peer-teaching.md). Students present content to their peers to deliver essential examination knowledge and practice presenting in German.
+3. **Tutor explanations** (instruct): [Provide guidance](../elements/provide-guidance.md). Tutors explain the content to deliver essential examination knowledge.
+4. **Interactive exercises** (practice): [Practice](../elements/practice.md). Learners apply the session content in interactive exercises.
+5. **Uncertainty discussion** (clarify): [Peer Discussion](../elements/peer-discussion.md). The group discusses the points students are uncertain about.
+6. **Final post-test** (assess): [Assess performance](../elements/assess-performance.md). The semester ends with a post-test re-using all 60 questions to measure knowledge gain.
+
 ## Related Designs
 - 
 

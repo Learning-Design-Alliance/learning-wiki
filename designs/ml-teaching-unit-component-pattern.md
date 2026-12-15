@@ -39,6 +39,14 @@ The author's teaching units pair each machine learning theme, such as a new algo
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical presentation** (present theory): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents each machine learning theme's theory, paired with a Physics or Astronomy problem.
+2. **Notebook lecture** (guide practice): [In-Class Activities](../elements/in-class-activities.md). Has learners complete 10-15 minute mini assignments inside a fillable Jupyter notebook lecture.
+3. **Ungraded quizzes** (check understanding): [ConcepTest](../elements/conceptest.md). Poses ungraded multiple-choice quizzes in a think/pair/share format.
+4. **Reading** (build background): [Assigned Readings](../elements/assigned-readings.md). Has learners work through mixed reading resources on the theme.
+5. **Homework** (apply independently): [Learning Tasks](../elements/learning-tasks.md). Assigns homework mixing coding and non-coding tasks such as writing pseudocode.
+
 ## Related Designs
 
 - [Computational thinking tasks using Jupyter Notebooks in the physics laboratory](ct-jupyter-notebook-physics-lab-element.md)

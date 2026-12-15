@@ -40,6 +40,16 @@ The intervention was organized as "four phases" spanning two academic years, wit
 ### Claims
 - [Tsae Principles Feasible Regular Lessons](../claims/tsae-principles-feasible-regular-lessons.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Phase 1: Teacher-modeled foundations** (model): [Modeling](../elements/modeling.md). Teacher models classical Chinese word interpretation strategies through pre-class videos and online games.
+2. **Phase 3: Independent integration** (consolidate): no wiki element named. Students integrate all classical Chinese knowledge and strategies from previous phases to independently read the module's texts.
+3. **Phase 4: Student-led learning** (release): [Gradual Release](../elements/gradual-release.md). Students prepare pre-class teaching videos and lead in-class activities for self-selected texts.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

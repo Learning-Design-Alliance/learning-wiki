@@ -44,6 +44,13 @@ The German particle physics outreach programme operates four age-graded formats:
 ### Claims
 - [Borgelt 2024 Outreach Reached 620 Students](../claims/borgelt-2024-outreach-reached-620-students.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Kinder Uni lecture** (spark interest): [Gain attention](../elements/gain-attention.md). Introduces particle physics to children under 11 through an entertaining, minimally abstract lecture with audience participation.
+2. **School science clubs** (sustain interest): no wiki element named. Meets ages 10-13 weekly in school science clubs to keep pupils engaged before the age-15 subject choice.
+3. **Cloud chamber workshops** (hands-on encounter): no wiki element named. Brings ages 12-16 into cloud chamber workshops as the intermediate step of the progression.
+4. **Masterclasses** (data work): [Data Analysis](../elements/data-analysis.md). Engages students over 16 for a full day in intensive work with authentic scientific data from particle physics experiments.
+
 ## Related Designs
 - 
 

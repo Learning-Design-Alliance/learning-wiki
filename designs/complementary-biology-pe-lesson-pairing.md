@@ -44,6 +44,12 @@ In this pattern, two subjects' lessons are designed to complement each other: "t
 ## Patterns Used
 - [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): The design runs the pattern's phases in its setting: a short formal introduction presents the biology concept (muscle build-up, cardiovascular system, endurance), the practical PE phase has students physically enact and visualise it through exercise, and observation/reflection connects the bodily experience back to the theoretical content
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical introduction** (present concept): [Conceptual Overviews](../elements/conceptual-overviews.md). A short formal introduction presents the biology concept that the paired lessons share.
+2. **Practical PE phase** (enact concept): [Act It Out](../elements/act-it-out.md). Students physically enact and visualise the biology concept through exercise, applying the scientific input to their physical perceptions.
+3. **Observation and reflection** (connect experience): [Integration](../elements/integration.md). Learners observe and reflect, connecting the bodily experience back to the theoretical content learned in biology.
+
 ## Related Designs
 - 
 

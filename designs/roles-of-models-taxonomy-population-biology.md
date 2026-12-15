@@ -40,6 +40,13 @@ The article organizes the contributions of theory within Strong Inference into a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn the scheme** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Students receive instruction in Strong Inference and the nature of scientific evidence so they can situate each model within the scheme.
+2. **Classify each paper's model** (apply): no wiki element named. Students use the scheme as the central classification tool to classify each paper's model.
+3. **Quiz classification** (formative check): [Formative Assessment](../elements/formative-assessment.md). Quizzes ask students to classify each paper's model within the scheme.
+4. **Final exam** (summative check): [Summative Assessment](../elements/summative-assessment.md). The final exam asks students to classify each paper's model within the scheme.
+
 ## Related Designs
 - 
 

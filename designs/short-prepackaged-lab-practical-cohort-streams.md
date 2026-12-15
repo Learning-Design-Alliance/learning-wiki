@@ -43,6 +43,11 @@ A lesson-level design in which all time-consuming preparative steps (plasmid pre
 - [Students Gel Qc 5 Errors 81 Attempts](../claims/students-gel-qc-5-errors-81-attempts.md) [+M]
 - [Students Rt Pcr Expected Results Majority](../claims/students-rt-pcr-expected-results-majority.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-lab preparation** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Engages before arrival with pre-lab workflow plans, Supporting Information materials, and streamed presentations of the scientific and preparative content.
+2. **Short lab practical** (practice): [In-Class Activities](../elements/in-class-activities.md). Completes the hands-on steps of gel preparation, sample analysis, RT-PCR and electrophoresis within the under-3-hour session.
+
 ## Related Designs
 - 
 

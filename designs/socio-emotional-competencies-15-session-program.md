@@ -43,6 +43,12 @@ A classroom program teaching socio-emotional competencies across three content b
 - [Socio Emotional Program Improved Messy Social Skills](../claims/socio-emotional-program-improved-messy-social-skills.md) [+M]
 - [Socio Emotional Program Improved Eq I Emotional Intelligence](../claims/socio-emotional-program-improved-eq-i-emotional-intelligence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-knowledge and group cohesion** (builds self-awareness): no wiki element named. Works through lessons 1–7 on personal knowledge, self-esteem, empathy, and group cohesion.
+2. **Emotions and regulation** (regulates emotions): [Emotion Regulation](../elements/emotion-regulation.md). Covers lessons 8–11 on perceiving, expressing and self-regulating emotions with relaxation.
+3. **Assertiveness and conflict resolution** (resolves conflict): no wiki element named. Covers lessons 12–15 on assertive communication and peaceful conflict resolution.
+
 ## Related Designs
 - 
 

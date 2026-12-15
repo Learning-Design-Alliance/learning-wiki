@@ -39,6 +39,13 @@ The core quantum course at SPT begins in the second (spring) semester of the thi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations lectures** (present theory): [Lectures](../elements/lectures.md). First-semester lectures cover the physical and mathematical foundations of quantum mechanics.
+2. **Practical problem sessions** (reinforce practice): [Practice](../elements/practice.md). Weekly sessions reinforce lecture knowledge as students solve problems independently or with the professor's help.
+3. **Solution presentations** (demonstrate mastery): no wiki element named. Students present their problem solutions to the professor via an online whiteboard.
+4. **Advanced topics lectures** (extend theory): [Lectures](../elements/lectures.md). Second-semester lectures cover atomic and molecular structure and quantum scattering.
+
 ## Related Designs
 - 
 

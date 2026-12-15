@@ -42,6 +42,13 @@ A teaching sequence for introductory physics in which the dynamic law is deduced
 - Bernoulli Deduction Dynamic Law Equilibrium [+S]
 - Quantity Of Motion Rest Condition [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Laws of rest first** (build foundations): no wiki element named. Students work with the law of the lever and the principle of virtual velocities before the dynamic law appears.
+2. **Motion as rest** (redefine motion): no wiki element named. Motion is defined as a succession of states of rest, grounding the new concept in the equilibrium ideas just learned.
+3. **Frozen oscillator** (illustrate): [Simulation](../elements/simulation.md). A mass-spring-mass oscillator representing an elastic collision is simulated or animated so instants of the motion can be frozen.
+4. **Deduce the dynamic law** (deduce): no wiki element named. The equilibrium law is applied at each frozen instant to show the spring's push or pull on the masses is F = ∆(mv)/∆t.
+
 ## Related Designs
 
 - [Teaching special relativity as the solution to the troubles of Newtonian dynamics](sr-as-solution-to-newtonian-dynamics-troubles.md)

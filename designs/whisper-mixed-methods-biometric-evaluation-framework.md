@@ -39,6 +39,13 @@ The article proposes an evaluation design for measuring the impact of personaliz
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline survey** (profile): no wiki element named. Complete pre-session surveys, including the Big Five Inventory, to establish an affective and personality baseline.
+2. **Instrumented study session** (measure): no wiki element named. Study in the controlled research room while eye-tracking, facial expression recognition, and posture coding capture cognitive and emotional data.
+3. **Retention quiz** (assess): [Assess performance](../elements/assess-performance.md). Measure learning outcomes through retention quizzes after the study session.
+4. **Follow-up interview** (reflect): no wiki element named. Take part in semi-structured interviews providing qualitative feedback that is triangulated with the biometric and behavioral data.
+
 ## Related Designs
 - 
 

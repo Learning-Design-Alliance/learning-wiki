@@ -42,6 +42,13 @@ Scaffolded COT is a prompt-engineering structure the authors name and develop fo
 - [Scaffolded Cot Human Level Agreement Gpt35 Grading](../claims/scaffolded-cot-human-level-agreement-gpt35-grading.md) [+M]
 - [Scaffolded Cot Significance By Rater](../claims/scaffolded-cot-significance-by-rater.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Write explanation** (Produce work): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). The student writes a written explanation of physics reasoning that will be graded against a rubric.
+2. **Select relevant text** (Locate evidence): [Assess performance](../elements/assess-performance.md). The grading prompt forces the LLM to first select the most relevant portion of the student answer.
+3. **Compare to rubric** (Judge against criteria): [Assess performance](../elements/assess-performance.md). The LLM explicitly compares the selected student text to the rubric's per-item explanation before grading.
+4. **State grade** (Conclude score): [Assess performance](../elements/assess-performance.md). Following the fixed scaffold of quoted rubric text, quoted student text, and similarity statements, the LLM outputs a binary partial-credit score.
+
 ## Related Designs
 
 - [LLM-assisted partial-credit grading and feedback workflow with grading confidence index](llm-partial-credit-grading-confidence-workflow.md)

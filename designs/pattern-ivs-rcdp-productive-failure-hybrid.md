@@ -41,6 +41,17 @@ A debriefing structure the article describes as hybrid: "The IVS software genera
 ### Claims
 - [Cl Vpe Higher Interactive Than Video](../claims/cl-vpe-higher-interactive-than-video.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **IVS simulation scenario** (perform): [Simulation](../elements/simulation.md). Learners work through the team-based IVS simulation, which pauses at each step of the scenario while they remain free to commit mistakes.
+2. **In-the-moment correction** (correct errors): [Provide Feedback](../elements/provide-feedback.md). During the scenario the facilitator addresses only inappropriate actions, such as contraindicated medications, as they occur.
+3. **Stepwise pause discussion** (guide reflection): [Debrief](../elements/debrief.md). At each pause the facilitator guides the team's collaborative reflective discussion of what happened and the next action.
+4. **Post-simulation mistake debrief** (learn from mistakes): [Debrief](../elements/debrief.md). After the simulation the team discusses missed or misordered steps so mistakes become learning in a safe environment.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

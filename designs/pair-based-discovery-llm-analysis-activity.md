@@ -44,6 +44,17 @@ The intervention's design combined two pedagogical principles: Vygotsky's Zone o
 - [Output Evaluation Competence Gains](../claims/output-evaluation-competence-gains.md) [+M]
 - [Novice Overgeneralization Llm Incapability](../claims/novice-overgeneralization-llm-incapability.md) [~M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students first commit to their own manual analysis of the newspaper article, then juxtapose it with the LLM-generated analysis and critically adjudicate the two in pairs
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Disciplinary module** (build foundations): no wiki element named. Complete an eight-week instructional module on text linguistics concepts to build the knowledge needed to evaluate LLM outputs.
+2. **Manual analysis** (apply): [Practice](../elements/practice.md). In pairs, manually analyze a newspaper article and commit to their own analysis before seeing the LLM's.
+3. **LLM verification** (verify): [Question Formulation](../elements/question-formulation.md). Create their own prompts, without prompt-engineering instruction, so an LLM verifies their manual analysis.
+4. **Compare analyses** (compare): [Comparing Cases](../elements/comparing-cases.md). Set the AI-generated analysis against their own manual analysis of the article.
+5. **Paired adjudication** (adjudicate): [Peer Discussion](../elements/peer-discussion.md). Discuss interpretations of LLM outputs and critically adjudicate between the two analyses with a partner.
+
 ## Related Designs
 
 - [Eight-week MI module sequence with assignments and compact assessment rubric](eight-week-mi-module-sequence-rubric.md)

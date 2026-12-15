@@ -40,6 +40,15 @@ The scientific heuristic method is a mathematics teaching approach the article c
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Controlled discovery** (explore): [Guided Discovery](../elements/guided-discovery.md). Make controlled discoveries from teacher-created situations instead of receiving mathematics as a finished body of knowledge.
+2. **Free inquiry and discussion** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Inquire and discuss freely with peers, reacting to situations and scrutinizing assumptions as further realities are revealed.
+3. **Post-lesson practice** (apply): no wiki element named. Work practice tasks after the lesson to apply what was learned.
+
+## Principles Applied
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

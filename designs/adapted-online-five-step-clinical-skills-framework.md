@@ -40,6 +40,12 @@ The article adapted George's five-step method for teaching clinical skills to fu
 ### Claims
 - [Blended Group Beat Face To Face Psychomotor Transfer](../claims/blended-group-beat-face-to-face-psychomotor-transfer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Overview lecture** (present): [Direct instruction](../elements/direct-instruction.md). Attend a voice-recorded or live Zoom lecture that replaces the lecture-hall overview.
+2. **Video demonstration** (model): [Demonstration](../elements/demonstration.md). Watch a video demonstration of the skill with stepwise discussion in place of the tutor's demonstration and explanation.
+3. **Consolidation** (practice): [Practice](../elements/practice.md). Consolidate the skill through self-demonstration on visible body parts or models built from household items.
+
 ## Related Designs
 - 
 

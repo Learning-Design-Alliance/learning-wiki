@@ -47,6 +47,12 @@ This pattern organizes a single-day learning event around multiple distinct clin
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its simulation day as a preparatory lecture orienting teams to scenario objectives and roles, real-time role-based enactment of clinical cases, and a closing structured debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preparatory lecture** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). A traditional lecture orients teams to the scenarios' objectives and their roles before enactment.
+2. **Role-based case enactment** (enact): [Simulation](../elements/simulation.md). Small teams assume healthcare-team roles and rotate through clinical emergency scenarios, including one with a live standardized patient.
+3. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). The day closes with a structured debriefing on the scenarios just performed.
+
 ## Related Designs
 
 - [Sequential simulation as a linked patient-journey design with team-based participation and interprofessional exposure](sequential-simulation-patient-journey-theory.md)

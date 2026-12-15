@@ -44,6 +44,14 @@ The program is an educational intervention embedded in modified physical educati
 ## Patterns Used
 - [Social Emotional Learning](../patterns/social-emotional-learning.md): delivering a sustained, teacher-led programme that explicitly teaches each named social-emotional skill in turn (90 minutes each) with demonstration, active rehearsal, feedback and reinforcement, embedded in the youth school's PE classes
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill description** (orient): no wiki element named. Describes each targeted social-emotional skill (90 minutes each) before it is modelled.
+2. **Demonstration** (model): [Demonstration](../elements/demonstration.md). Shows the skill, e.g. by video, so learners can observe it performed.
+3. **Practice** (rehearse): [Practice](../elements/practice.md). Has learners rehearse each skill through role play and cooperative group learning.
+4. **Feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Gives learners feedback on their rehearsal of the skill.
+5. **Reinforcement** (reinforce): no wiki element named. Reinforces learners' use of the skill so the training sticks.
+
 ## Related Designs
 - 
 

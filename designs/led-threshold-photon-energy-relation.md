@@ -41,6 +41,13 @@ The EPO8 method rests on relating the smallest voltage U* at which an LED emits 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diffraction measurement** (collect data): [Experimentation](../elements/experimentation.md). Measure each LED's wavelength independently by diffraction to obtain its frequency before any regression.
+2. **Threshold voltage** (measure): [Experimentation](../elements/experimentation.md). Find the smallest voltage U* at which each LED emits visible light.
+3. **Plot and regress** (analyze data): [Data Analysis](../elements/data-analysis.md). Plot qeU* against the measured frequency ν and run a linear regression whose slope is the Planck constant.
+4. **Uncertainty evaluation** (evaluate): no wiki element named. Judge whether measurement inaccuracies or the constant-A approximation contribute the larger uncertainty.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ An instructional-lab measurement element: students perform choice reaction-time 
 ### Claims
 - [Reaction Time Practice Effect Plateaus Physics Students](../claims/reaction-time-practice-effect-plateaus-physics-students.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Machine familiarization** (practice): no wiki element named. Familiarize with the machine for 20-25 minutes before taking their reaction time.
+2. **Reaction-time measurement** (measure): no wiki element named. Perform choice reaction-time tasks, responding to a stimulus corresponding to a displayed character among random displays.
+3. **Class-level estimates** (analyze): [Data Analysis](../elements/data-analysis.md). Estimate each class's mean reaction time and deviation from the mean with fitted Gaussians.
+
 ## Related Designs
 - 
 

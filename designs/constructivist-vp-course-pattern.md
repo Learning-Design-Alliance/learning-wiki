@@ -40,6 +40,11 @@ The course was structured around five stated constructivist principles: "Learnin
 ### Claims
 - [Vp Course Improves History Taking Clinical Reasoning](../claims/vp-course-improves-history-taking-clinical-reasoning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VP case session** (practice): [Case-Based Learning](../elements/case-based-learning.md). Tackle a weekly virtual-patient abdominal-pain case targeting a specific aspect of history taking and clinical reasoning, learning by doing with room for safe error and permanent feedback.
+2. **Guided small-group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the case in small groups guided by questions, connecting prior and new knowledge.
+
 ## Related Designs
 - 
 

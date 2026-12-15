@@ -43,6 +43,14 @@ A three-tier instructional pattern combining online pre-class materials, in-clas
 - [Blended Cbl Higher Posttest Urology](../claims/blended-cbl-higher-posttest-urology.md) [+M]
 - [Blended Cbl Self Perceived Competency Gains](../claims/blended-cbl-self-perceived-competency-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students study lecture videos, reference papers, and guidelines distributed via the Rain Classroom platform before class.
+2. **Keyword extraction** (orient): [Class Discussion](../elements/class-discussion.md). Students take a first pass through the real clinical scenario, discussing and extracting its key terms.
+3. **Standardized cases** (apply): [Case Study](../elements/case-study.md). Students work through standardized clinical cases in interactive case discussion.
+4. **Inquiry-based thinking** (debate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students push into open inquiry and debate the cases student-to-student and teacher-to-student.
+5. **Post-class consolidation** (consolidate): no wiki element named. The platform pushes automated, personalized review to each student after class.
+
 ## Related Designs
 - 
 

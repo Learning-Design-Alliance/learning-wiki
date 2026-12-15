@@ -43,6 +43,20 @@ A 3-hour curriculum combining a 15-minute palliative medicine didactic on the SP
 ### Claims
 - [Simulation Breaking Bad News Improves Obgyn Resident Self Perceived Preparedness](../claims/simulation-breaking-bad-news-improves-obgyn-resident-self-perceived-preparedness.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each standardized patient encounter as a simulated bad-news case closed by a structured faculty debrief using the PEARLS tool
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **SPIKES didactic** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). A short palliative medicine didactic presents the SPIKES protocol as the framework residents will apply.
+2. **Standardized patient encounter** (practice): [Simulation](../elements/simulation.md). Residents practice delivering bad news in standardized patient encounters across four scenarios.
+3. **PEARLS debrief** (reflect): [Debrief](../elements/debrief.md). Faculty debrief each encounter using the PEARLS tool with immediate feedback.
+4. **Patient panel** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Residents explore the patient experience in a discussion with community panelists.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Three-hour simulation-based tourniquet training program (ATLS/TCCC/STB-based)](three-hour-tourniquet-simulation-training-program.md)

@@ -44,6 +44,16 @@ G-Jump integrates the Triple Jump Exercise with gamification following the Werba
 - [Gjump Tje Follow Up Above Control](../claims/gjump-tje-follow-up-above-control.md) [+M]
 - [Gjump High Satisfaction Vidakis](../claims/gjump-high-satisfaction-vidakis.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): no wiki element named. Students receive a detailed guidebook and attend an orientation session to ensure familiarity with the process.
+2. **First Jump** (assess recall): [Assess performance](../elements/assess-performance.md). Learners take a points-based competitive closed-book case MCQ test.
+3. **Second Jump** (analyze case): [Case-Based Learning](../elements/case-based-learning.md). Learners complete an open-book case analysis scored for response quality and search strategy.
+4. **Third Jump** (reflect): no wiki element named. Learners write a structured reflective narrative scored by two evaluators.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

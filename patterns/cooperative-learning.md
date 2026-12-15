@@ -252,6 +252,7 @@ This pattern is scoped to small-group work where each member's individual learni
 - [Implement active learning techniques including peer collaboration, presentations, debates, and online discussion forums in writing and research instruction](../strategies/active-learning-techniques-writing-research-strategy.md)
 - [Make student oral presentations of laboratory results the central activity](../strategies/student-oral-talks-central-activity-strategy.md)
 - [Invest in cooperative learning methods such as Think-Pair-Share and Jigsaw to promote critical and creative thinking in higher education](../strategies/invest-in-cl-tps-jigsaw-cct.md)
+- [A set of seven Cooperative Learning activities for developing EFL oral fluency](../designs/seven-cooperative-learning-activities-efl-fluency.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

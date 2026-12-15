@@ -45,6 +45,17 @@ The course replaced collected problem-set solutions with a learner-controlled ho
 ## Patterns Used
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): structuring the weekly homework reports as plan–monitor–adjust prompts (goals before practice, effectiveness reflection, next steps) that make regulation explicit and are read by the instructor
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose problems** (select): [Decision-Making](../elements/decision-making.md). Students pick which problems to work from a suggested list organized by learning outcome and sorted by difficulty.
+2. **Work chosen problems** (practice): no wiki element named. Learners work the problems they selected on their own, with pacing and effort under their control.
+3. **Self-evaluate difficulty** (judge): [Self-Assessment](../elements/self-assessment.md). In the weekly report, students rate how difficult the problems they attempted were.
+4. **Plan–monitor–adjust reflection** (regulate): [Self-Monitoring](../elements/self-monitoring.md). Students respond to scaffolded prompts on goals before practice, effectiveness during or after, and next steps.
+5. **Submit weekly report** (submit): [Submission](../elements/submission.md). Learners hand in the one-page report each week and receive credit for submitting it.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

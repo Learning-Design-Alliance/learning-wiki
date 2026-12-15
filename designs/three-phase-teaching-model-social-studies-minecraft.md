@@ -42,6 +42,12 @@ A teaching model resulting from design-based research iterations that organizes 
 ### Claims
 - [Dbr Iteration Disjointed Gaming Academic Transitions](../claims/dbr-iteration-disjointed-gaming-academic-transitions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). The teacher lectures on the topic with a past orientation, vague intersubjectivity, and domain-specific skills.
+2. **Reconstruction** (Reconstruct): [Creating Visual Representations](../elements/creating-visual-representations.md). Learners engage in collaborative design in Minecraft and role-play scriptwriting with a present orientation and fragmented intersubjectivity.
+3. **Transformation** (Transform): [Role-Playing](../elements/role-playing.md). Learners carry out role-playing and video recording with a future orientation and focused intersubjectivity.
+
 ## Related Designs
 - 
 

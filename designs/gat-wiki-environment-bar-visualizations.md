@@ -41,6 +41,14 @@ A self-designed wiki environment on energy sources in which awareness informatio
 
 - [Providing combined cognitive and behavioral group awareness information positively affects cognitive and behavioral learning processes and outcomes in social media, per the editorial's report of Ollasch et al., but its emotional effects were not consistently positive.](../claims/combined-cognitive-behavioral-ga-positive-cognitive-behavioral.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bar-function briefing** (orient): [Provide guidance](../elements/provide-guidance.md). Receive an explanation of what the knowledge and participation bars show, without being told how to act on that group-awareness information.
+2. **Reading the awareness bars** (inform): no wiki element named. Take in yellow knowledge bars and blue participation bars displayed in the forum header and beside threads.
+3. **Threaded forum discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Contribute across the discussion threads on energy types, with contributions counted at individual, whole-group, and subgroup levels.
+4. **Content selection** (select): no wiki element named. Choose content from the discussion forums to use in the wiki article.
+5. **Collaborative writing** (co-construct): [Shared Documents](../elements/shared-documents.md). Collaboratively write the shared wiki article on energy sources.
+
 ## Related Designs
 
 - [Group formation system with automatic grouping panel, group composition visualization, and Wordcloud group-awareness tool](wordcloud-group-formation-system-element.md)

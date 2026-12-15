@@ -39,6 +39,17 @@ The article presents Johann Bernoulli's 1696 solution to the Brachistochrone pro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite check** (prepare): no wiki element named. Ensure students already understand Snell's Law and light changing mediums so the analogy will land.
+2. **Problem presentation** (situate): [Problem Presentation](../elements/problem-presentation.md). Introduce the Brachistochrone problem as the framing device for the lesson.
+3. **Optical reframing** (analogize): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Recast the mechanics problem as a light path through an optically homogeneous medium.
+4. **Connect to least action** (bridge): no wiki element named. Link the light-path analogy to the Principle of Least Action via the ball-and-cycloid comparison.
+5. **Simulation exploration** (explore): no wiki element named. Let learners manipulate the many degrees of freedom of a Brachistochrone simulation.
+
+## Principles Applied
+- [Analogical Reasoning](../principles/analogical-reasoning.md)
+
 ## Related Designs
 - 
 

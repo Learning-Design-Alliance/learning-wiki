@@ -41,6 +41,12 @@ A thirteen-day summer school course within the Deutsche SchülerAkademie, the ma
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prerequisite entry** (qualify): no wiki element named. Arrive with basic knowledge of vector and differential calculus.
+2. **Pre-course talk preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Independently prepare talks on first-year university vector calculus and linear algebra from a reading list before the course.
+3. **Artistic project creation** (create): no wiki element named. Create their own artistic projects related to Klee and vector fields.
+
 ## Related Designs
 - 
 

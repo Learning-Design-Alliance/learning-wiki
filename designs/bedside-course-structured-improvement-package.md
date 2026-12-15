@@ -43,6 +43,13 @@ A bundle of course revisions introduced in WS 13/14 in a fourth-year internal me
 - [Self Assessment Improves After Structured Measures](../claims/self-assessment-improves-after-structured-measures.md) [+M]
 - [Lecturer Assessment Improves Diagnosis Therapy Only](../claims/lecturer-assessment-improves-diagnosis-therapy-only.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **E-case preparation** (prepare): [Case-Based Learning](../elements/case-based-learning.md). Work through the voluntary interactive e-learning cases to prepare for the bedside course.
+2. **Bedside interviewing** (practice): [Practice](../elements/practice.md). Take histories and examine patients at the bedside using the scripts' history sheets and interview instructions.
+3. **E-case follow-up** (consolidate): [Case-Based Learning](../elements/case-based-learning.md). Return to the voluntary e-learning cases to follow up on the bedside course.
+4. **Clinical assessment** (assess): [Assess performance](../elements/assess-performance.md). Have clinical abilities measured through self- and external assessments.
+
 ## Related Designs
 - 
 

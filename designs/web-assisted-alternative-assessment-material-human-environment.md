@@ -39,6 +39,13 @@ A website (built with Adobe Flash and Adobe Dreamweaver CS6) containing web-assi
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Explore concept maps** (Orient): [Concept Map](../elements/concept-map.md). Work through web-assisted concept maps, structured grids, word association and meaning-analysis tables on the unit's content.
+2. **Practice with instant feedback** (Practice): [Immediate Feedback](../elements/immediate-feedback.md). Drag concepts into place and get told immediately whether the placement is right or must be retried.
+3. **Clear objectives as gates** (Assess): [Assess performance](../elements/assess-performance.md). Answer objective statements as agree/disagree and keep working until each objective is answered correctly before advancing.
+4. **Report results** (Submit): no wiki element named. Receive their results and have them emailed to the teacher.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,18 @@ The article's learning-context modeling approach maintains student-level learnin
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Signal aggregation** (assess): [Assess performance](../elements/assess-performance.md). Aggregates mastery, attempt-history, time-on-task, spacing, and help-seeking signals into a student-level learning state.
+2. **Spaced review** (sequence review): [Spaced Repetition](../elements/spaced-repetition.md). Recommends review when the student's spacing intervals indicate material is due.
+3. **Teacher escalation** (escalate): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Surfaces students whose signals warrant instructor attention to the teacher.
+4. **Tailored scaffolding** (scaffold): [Provide guidance](../elements/provide-guidance.md). Delivers the scaffolding type that fits the student's current context.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+- [Help Seeking](../principles/help-seeking.md)
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 
 - [Intelligent tutoring systems as three-model architectures operationalizing formative assessment](its-three-core-components-architecture.md)

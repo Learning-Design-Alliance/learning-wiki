@@ -40,6 +40,13 @@ The article concludes that providing access to appropriate books and maximizing 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Parent training** (prepare coaches): [Provide guidance](../elements/provide-guidance.md). Parents attend a training session to learn paired reading plus comprehension, fluency, and vocabulary strategies.
+2. **Ongoing support** (sustain implementation): no wiki element named. Parents receive ongoing support such as periodic telephone calls as they implement the strategies.
+3. **Weekly book delivery** (supply texts): [Assigned Readings](../elements/assigned-readings.md). Children receive weekly books matched to their interests and reading level.
+4. **Paired reading** (practice reading): no wiki element named. Children read at home with their parents, implementing paired reading and complementary strategies.
+
 ## Related Designs
 - 
 

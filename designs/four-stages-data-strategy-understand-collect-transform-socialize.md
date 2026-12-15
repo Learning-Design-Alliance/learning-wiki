@@ -42,6 +42,13 @@ This pattern describes how school-based data work is organized in NCS partner hi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand** (orient): no wiki element named. The strategist knows the research, the data systems, and which teams need what data.
+2. **Collect** (gather): no wiki element named. The strategist finds and downloads the data that teams need.
+3. **Transform** (analyze): [Data Analysis](../elements/data-analysis.md). The strategist cleans, merges, and builds graphs, rosters, tables, and reports that spur teams to action.
+4. **Socialize** (facilitate): [Team-Based Inquiry](../elements/team-based-inquiry.md). The strategist brings data to teams, plans meetings, and helps individuals understand what the data means.
+
 ## Related Designs
 - [Ncs Partner High School Team Structures](ncs-partner-high-school-team-structures.md)
 

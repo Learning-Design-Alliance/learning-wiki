@@ -41,6 +41,14 @@ The article uses nine tales of virtue, fictional stories based on King Bhumibol 
 ### Claims
 - [Dr Ta Higher Ethical Awareness Than Traditional](../claims/dr-ta-higher-ethical-awareness-than-traditional.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing reading lessons around each virtue tale via DR-TA: activating predictions before reading, reading with comprehension activities, and follow-up tasks that extend the story's moral lesson into learners' daily lives
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read virtue tales** (input): [Assigned Readings](../elements/assigned-readings.md). Learners read nine fictional tales of virtue, based on the King's teachings, as reading material.
+2. **DR-TA comprehension** (practice): no wiki element named. Moral content in the tales is encountered through DR-TA comprehension activities.
+
 ## Related Designs
 - 
 

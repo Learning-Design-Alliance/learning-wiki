@@ -40,6 +40,12 @@ The article proposes that pre-operative preparation combining mental rehearsal c
 - [Patient Specific Mental Rehearsal 3D Models Better Cat Challenging Anatomy](../claims/patient-specific-mental-rehearsal-3d-models-better-cat-challenging-anatomy.md) [+M]
 - Model Rehearsal Fewer Vital Structure Damages Challenging Anatomy [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study patient-specific anatomy** (Orient): no wiki element named. Explores the interactive 3D anatomical model matched to the case's anatomical variation.
+2. **Mental rehearsal** (Rehearse): [Visual Imagery](../elements/visual-imagery.md). Mentally walks through the expert-derived rehearsal checklist for the complex procedure.
+3. **Repeated self-paced rehearsal** (Consolidate): [Practice](../elements/practice.md). Repeats the model-based rehearsal in the surgeon's own time on a personal computer.
+
 ## Related Designs
 - 
 

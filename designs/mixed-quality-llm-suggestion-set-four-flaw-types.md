@@ -45,6 +45,13 @@ A structured set of eight GPT-4.1-generated revision suggestions per student pro
 - [GenAI feedback limitations require students to exercise evaluative judgement](../claims/genai-limitations-require-evaluative-judgement.md) [+W]
 - [AI output errors are frequent: 44.5% fabricated references in drafted research proposals and 5–13% unsafe chatbot medical answers](../claims/ai-output-error-rates-fabricated-unsafe.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draft proposal** (produce): no wiki element named. Writes a data analysis proposal draft that the suggestion set will be personalized to.
+2. **Receive mixed suggestions** (deliver feedback): [Provide Feedback](../elements/provide-feedback.md). Presents eight GPT-4.1-generated revision suggestions, four sound and four flawed, in a fixed interleaved order.
+3. **Evaluate each suggestion** (critique): [Resource Evaluation](../elements/resource-evaluation.md). Judges each suggestion's soundness to spot the fabricated, irrelevant, invalid, or mismatched ones.
+4. **Accept or reject with justification** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Records a written justification for each accept-or-reject decision on a suggestion.
+
 ## Related Designs
 - 
 

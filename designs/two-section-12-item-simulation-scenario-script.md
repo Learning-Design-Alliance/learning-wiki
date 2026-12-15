@@ -39,6 +39,14 @@ The authors drafted the scenario from a script template that organizes the infor
 ### Claims
 - [Postvention Scenario Cvi All Items 090 Or Higher](../claims/postvention-scenario-cvi-all-items-090-or-higher.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan the scenario** (structure planning): no wiki element named. Draft the simulation scenario using a two-section, 12-item script template that directs planning before development.
+2. **Specify prior knowledge** (ground content): no wiki element named. Document the necessary prior knowledge and learning objective the scenario rests on.
+3. **Prepare the activity** (set up simulation): no wiki element named. Prepare the simulated activity according to national and international recommendations on high-fidelity clinical simulation.
+4. **Run the simulation** (deliver practice): [Simulation](../elements/simulation.md). Carry out the high-fidelity simulation with undergraduate health students and health professionals.
+5. **Debrief** (reflect): [Debrief](../elements/debrief.md). Conduct the debriefing grounded in the scenario's theoretical foundation.
+
 ## Related Designs
 - Suicide Postvention High Fidelity Simulation Scenario
 

@@ -42,6 +42,16 @@ To facilitate the tasks and performance of tutors and participants and make the 
 ## Patterns Used
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): the course sequence the manuals support runs knowledge preparation (pre-course manuals and materials), case analysis in facilitated tutorial groups, practice in structured practical activities, and supervised application in clinical practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Study pre-course manuals, lectures and slide sets provided before the course begins.
+2. **Case analysis in tutorial groups** (analyze): [Case-Based Learning](../elements/case-based-learning.md). Analyze tutorial-group cases in facilitated tutorial groups using the tutor manual's detailed guides.
+3. **Structured practical activities** (practice): [Practice](../elements/practice.md). Apply knowledge through structured practical activities with cases, checklist instructions and role-play tips.
+4. **Supervised clinical practice** (apply): [Application](../elements/application.md). Perform breastfeeding support skills under supervision in clinical practice.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

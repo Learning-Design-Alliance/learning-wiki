@@ -41,6 +41,16 @@ The article proposes learner-LLM co-decomposition as an approach to scaffolding 
 ### Claims
 - [Dbox Higher Test Correctness Than Baseline](../claims/dbox-higher-test-correctness-than-baseline.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Decompose** (Lead): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The learner actively builds a step tree capturing their thought process in code or natural language.
+2. **Assess nodes** (Evaluate): no wiki element named. The LLM evaluates the status of the nodes in the learner's step tree.
+3. **Minimal guidance** (Scaffold): [Provide guidance](../elements/provide-guidance.md). The LLM gives only the guidance that is essential, keeping support within the learner's ZPD.
+4. **Lead independently** (Foster independence): no wiki element named. The learner stays the lead decomposer, building decomposition skill with the LLM receding to a minimal scaffold.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

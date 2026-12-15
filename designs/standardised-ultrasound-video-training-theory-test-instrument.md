@@ -39,6 +39,11 @@ The study's training and assessment materials: a standardised video training ses
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video training** (present): [Demonstration](../elements/demonstration.md). Watch a standardised video covering gallbladder, liver, and pancreas normal findings and pathologies.
+2. **Theory test** (assess): [Assess performance](../elements/assess-performance.md). Complete a 54-question digital multiple-choice theory test under a 30-second per-question limit.
+
 ## Related Designs
 - 
 

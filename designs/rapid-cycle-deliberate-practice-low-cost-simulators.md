@@ -43,6 +43,17 @@ The OBLS in-person training incorporates "rapid-cycle deliberate practice utiliz
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): structuring the OBLS in-person training as short simulator-based practice cycles with immediate instructor feedback, repetition, and debriefing so small interdisciplinary groups build proficiency in maternal emergency protocols
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulator practice** (practice): [Simulation](../elements/simulation.md). Practice emergency protocols on custom low-cost maternal simulators in small instructor-led groups.
+2. **Instructor feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate instructor feedback within each short practice cycle.
+3. **Repeat to proficiency** (repetition): [Drill & Practice](../elements/drill-practice.md). Repeat short cycles until proficient in emergency protocols.
+4. **Debrief** (reflection): [Debrief](../elements/debrief.md). Debrief critical events after the practice cycles.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

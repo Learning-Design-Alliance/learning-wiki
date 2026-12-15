@@ -40,6 +40,13 @@ The FTW is delivered as a series of seven sessions — Imagineering, Modelling, 
 ### Claims
 - [Ftw Start Far Future Box4](../claims/ftw-start-far-future-box4.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Far-future start** (envision): [Role-Playing](../elements/role-playing.md). Open in Box 4 by examining new activity and technology in the far future through Imagineering, Modelling and Role-play.
+2. **Retrofit** (connect back): no wiki element named. Circle to Box 3, retrofitting the far-future visions back toward earlier boxes.
+3. **Everyday to Futurefit** (ground and adapt): no wiki element named. Move through Boxes 1 and 2, examining everyday present activity and fitting it to the near future.
+4. **Requirements** (derive requirements): no wiki element named. Return to Box 4 and derive requirements for emerging technology from the envisioned activities.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,17 @@ A lesson-level design pattern for delivering a sociolinguistics course through e
 ### Claims
 - [El Sociolinguistic Posttest Beats Face To Face](../claims/el-sociolinguistic-posttest-beats-face-to-face.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Goals and pre-test** (Set objectives, measure entry): [Assess performance](../elements/assess-performance.md). Establishes operational, measurable goals and administers a pre-test before instruction.
+2. **Arouse motivation** (Capture attention): no wiki element named. Arouses learners' motivation as the sequence moves into communicative language work.
+3. **Communicative language and materials** (Present content): no wiki element named. Delivers communicative language and descriptions of the teaching materials.
+4. **Assignments and real examples** (Show and assign): no wiki element named. Gives assignments together with real examples for learners to work from.
+5. **Problem-solving** (Apply to problems): no wiki element named. Engages learners in problem-solving after working with the real examples.
+6. **Questioning** (Probe understanding): no wiki element named. Guides learners through questioning before the post-test.
+7. **Post-test** (Measure outcomes): [Summative Assessment](../elements/summative-assessment.md). Administers a post-test at the end of the instructional sequence.
+8. **Follow-up activities** (Extend and consolidate): no wiki element named. Closes the sequence with follow-up activities after the post-test.
+
 ## Related Designs
 - 
 

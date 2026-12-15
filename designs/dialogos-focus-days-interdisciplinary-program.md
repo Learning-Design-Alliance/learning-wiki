@@ -40,6 +40,9 @@ The DIALOGOS Center initiated a program in four schools in a mid-size Israeli to
 
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](../claims/subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) [+W]
 
+## Patterns Used
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): sequencing each focus day so students first frame an authentic controversial societal issue (e.g., vaccination mandates), then build the relevant disciplinary ideas in math, science, and philosophy sessions, and finally integrate them in facilitated small-group deliberation producing a joint product
+
 ## Related Designs
 
 - [Interdisciplinary Societal Dilemma Units](interdisciplinary-societal-dilemma-units.md)

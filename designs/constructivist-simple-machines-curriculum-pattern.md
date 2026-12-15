@@ -41,6 +41,13 @@ The article defines a curriculum for Grade 1-3 consisting of lessons, worksheets
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lesson** (introduce): no wiki element named. Teach simple-machine concepts through constructivist, hands-on instruction.
+2. **Worksheet** (practice): [Practice](../elements/practice.md). Have students practice the technical and non-technical skills targeted for each topic.
+3. **Project** (apply): [Application](../elements/application.md). Have students build structures and artefacts that apply the simple-machine concepts.
+4. **Homework** (extend): [Practice](../elements/practice.md). Extend topic practice at home while deliberately developing team skills.
+
 ## Related Designs
 - 
 

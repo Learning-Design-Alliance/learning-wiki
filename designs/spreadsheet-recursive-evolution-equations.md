@@ -42,6 +42,12 @@ The spreadsheet is the computer support selected for the numerical analysis, cho
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Write recursion formulas** (implement): no wiki element named. Write the recurrence relation in the spreadsheet using relative references, with fixed parameters as absolute references.
+2. **Iterate the computation** (compute): [Simulation](../elements/simulation.md). Copy and paste the previous line to iterate the recurrence toward an approximate solution of the dynamical law.
+3. **Graph the solutions** (visualize): [Creating Visual Representations](../elements/creating-visual-representations.md). Represent the approximate solutions graphically at any future time.
+
 ## Related Designs
 
 - [Discretized space-time recurrence framework for classical, stochastic and quantum evolution](discretized-space-time-recurrence-framework.md)

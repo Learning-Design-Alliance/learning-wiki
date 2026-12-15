@@ -43,6 +43,14 @@ A newly designed one-time 90-minute course implemented in the compulsory module 
 - [Both Formats Equal Knowledge Gain](../claims/both-formats-equal-knowledge-gain.md) [+M]
 - [Online Course Time Efficiency](../claims/online-course-time-efficiency.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **5A instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Presents the 5A's brief intervention model through shared graphics and explanations in both variants.
+2. **Role-play practice (seminar)** (practise): [Role-Playing](../elements/role-playing.md). In the seminar variant, students rehearse counselling in threes with rotating doctor, patient and observer roles.
+3. **Structured feedback (seminar)** (feedback): [Provide Feedback](../elements/provide-feedback.md). Instructors give structured feedback on the role-plays and remain available for questions.
+4. **Video example (online)** (model): no wiki element named. In the online variant, students watch a 14-minute narrated video example with a Prezi mind-map presentation.
+5. **Pocket card** (transfer aid): no wiki element named. Every student receives a pocket card summarising the 5A's model and the Fagerström test for later use.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The article organizes its analysis around five instructional design principles f
 - [Task Selections Match Instructional Design Principles](../claims/task-selections-match-instructional-design-principles.md) [+M]
 - [Principle Adherence No Correlation With Outcomes](../claims/principle-adherence-no-correlation-with-outcomes.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter at lowest level** (orient): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts at the lowest complexity level and builds up gradually.
+2. **Example first** (anchor): [Worked Examples](../elements/worked-examples.md). Starts with example study before attempting any problems.
+3. **Alternate examples and problems** (study): no wiki element named. Studies several examples, possibly alternated with problems, rather than solving problems only.
+4. **New level, new example** (re-anchor): [Worked Examples](../elements/worked-examples.md). Starts each new complexity level with example study as difficulty builds.
+5. **Shift to problem solving** (transition): no wiki element named. Moves from example study to solving problems once knowledge has increased.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The article enumerates four design principles guiding the Quantum Dice, aligned 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Formulate hypotheses** (predict): [Prediction](../elements/prediction.md). Students formulate hypotheses about the quantum dice before running them.
+2. **Perform tests** (test): [Experimentation](../elements/experimentation.md). Students perform tests with the dice and observe the outcomes.
+3. **Refine understanding** (refine): [Model Revision](../elements/model-revision.md). Students refine their understanding based on the observed outcomes.
+
 ## Related Designs
 - 
 

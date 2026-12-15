@@ -39,6 +39,10 @@ A lesson-level classification presenting conditionals in order of high-to-low pr
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Probability-ordered presentation** (presents): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the four conditional types in order from factual to counterfactual, each paired with its probability band and verb-phrase structure.
+
 ## Related Designs
 
 - [Pitch-level and intonation-contour framework for English If-clauses (Discourse Intonation Model perspective)](pitch-levels-intonation-contours-if-clauses.md)

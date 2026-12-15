@@ -41,6 +41,13 @@ A classroom activity casting students as LIGO data analysts, introducing compact
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take the analyst role** (frame): [Role-Playing](../elements/role-playing.md). Casts students as LIGO data analysts working simulated noisy data linked to the Einstein's Messengers documentary.
+2. **Signal and noise** (ground): no wiki element named. Introduces compact binary coalescence sources and the concept of signal versus noise in measurements.
+3. **Data filtering** (practice): [Data Analysis](../elements/data-analysis.md). Students filter the noisy data to determine the likelihood of detecting a signal.
+4. **Matched filtering** (connect): [Data Analysis](../elements/data-analysis.md). Applies matched filtering as LIGO scientists would when searching for gravitational waves.
+
 ## Related Designs
 
 - [Students filter real collider events by quality criteria to produce clean mass plots](student-event-filtering-mass-plot.md)

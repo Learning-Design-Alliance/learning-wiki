@@ -45,6 +45,13 @@ AaLplus (living anatomy plus) is a compulsory near-peer teaching program at Heid
 - [Aalplus Osce Pass Rates](../claims/aalplus-osce-pass-rates.md) [+M]
 - [Aalplus High Self Assessed Confidence](../claims/aalplus-high-self-assessed-confidence.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Near-peer teaching of basic skills** (teach): [Peer Teaching](../elements/peer-teaching.md). Near-peer tutors teach basic medical skills — history taking, physical examination, venepuncture — to preclinical students.
+2. **Small-group hands-on practice** (practice): [Guided Practice](../elements/guided-practice.md). In small groups led by two tutors, learners practice the skills with standardized patients, checklists, dummies, and case vignettes.
+3. **Formative OSCE** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Sessions end with learners demonstrating the learned clinical skills in a formative OSCE.
+4. **Structured in-depth feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). After the OSCE, learners receive structured in-depth feedback on their performance.
+
 ## Related Designs
 - Peer Teaching
 

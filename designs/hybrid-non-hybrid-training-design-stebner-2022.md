@@ -44,6 +44,12 @@ The study trained 243 fifth-grade students from two German secondary schools acr
 - [Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes](../claims/far-transfer-metacognitive-regulation-mental-effort.md) [+M]
 - [The four aggregated non-hybrid training groups did not differ on the dependent variables of the analyses](../claims/non-hybrid-groups-no-difference-dependent-variables.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hybrid metacognitive training** (Train metacognitive skills): [Metacognitive Strategies](../elements/metacognitive-strategies.md). For the first 15 weeks of 90-minute sessions, students train metacognitive skills in hybrid conditions paired with conducting experiments or text highlighting, or in a non-hybrid condition.
+2. **Strategy crossover** (Train a new strategy): [Cognitive Strategies](../elements/cognitive-strategies.md). In the second 15 weeks, all groups receive non-hybrid training in a cognitive strategy they had not been trained in before.
+3. **Transfer testing** (Assess transfer): [Transfer Tasks](../elements/transfer-tasks.md). At T2 and T3, students are tested on spontaneous transfer of metacognitive skills and content knowledge acquisition in science learning tasks.
+
 ## Related Designs
 - 
 

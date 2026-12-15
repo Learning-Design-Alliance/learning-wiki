@@ -43,6 +43,13 @@ This framework organizes an advanced historical-reconstruction project along fou
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Think as Newton did** (reconstruct reasoning): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Build step by step all of Newton's knowledge and reasoning.
+2. **Work as Newton did** (perform experiments): [Experimentation](../elements/experimentation.md). Perform the whole series of Newton's original experiments with prisms.
+3. **Deduce as Newton did** (draw conclusions): no wiki element named. Deduce about the nature of light and colours.
+4. **Present to the public** (communicate publicly): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present results and physics demonstrations to the general public to test communication abilities.
+
 ## Related Designs
 - 
 

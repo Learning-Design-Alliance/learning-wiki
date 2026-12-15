@@ -40,6 +40,12 @@ The pilot's core materials were a detailed worksheet and low-cost equipment. The
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided lab work** (Supports doing): [Guided Practice](../elements/guided-practice.md). Students carry out the measurement and thermodynamics lab activities while a detailed worksheet gives them operative explanations, formulas, and hints.
+2. **Record and calculate** (Captures data): [Data Analysis](../elements/data-analysis.md). Students write their measures and perform uncertainty-reducing calculations in the dedicated spaces of the worksheet.
+3. **Teacher assessment** (Judges work): [Assess performance](../elements/assess-performance.md). Each student hands in their personal completed worksheet, which the teacher assesses.
+
 ## Related Designs
 - 
 

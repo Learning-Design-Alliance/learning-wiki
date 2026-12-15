@@ -40,6 +40,16 @@ A training session of at least 1 hour delivered by a single instructor to groups
 - [Structured Training Reduces Anesthesia Use First Arterial Puncture](../claims/structured-training-reduces-anesthesia-use-first-arterial-puncture.md) [+M]
 - [Structured Training No Difference Self Reported Confidence](../claims/structured-training-no-difference-self-reported-confidence.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical instruction** (Teach content): [Direct instruction](../elements/direct-instruction.md). Receive instruction from a single instructor using a reviewed slide deck.
+2. **Simulator practice** (Build skill): [Simulation](../elements/simulation.md). Practice individually on an artificial arm simulator until self-reported confidence.
+3. **Peer communication practice** (Rehearse interaction): no wiki element named. Practice a standardized communication script in pairs with peers.
+4. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Take part in a structured debriefing following French simulation guidelines.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 
 - [Eight-session hybrid PBL plus scenario-based simulation curriculum for OR MDRPI prevention](hybrid-pbl-simulation-mdrpi-curriculum.md)

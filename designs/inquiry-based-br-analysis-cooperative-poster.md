@@ -41,6 +41,19 @@ A place-based unit design in which "a teaching–learning system based on a heur
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): student teams launch from problem-solving activities around their selected biosphere reserve, sustain inquiry by analyzing official information sources, and consolidate the research process into a cooperative scientific poster as the tangible final product
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group inquiry** (investigate): [Team-Based Inquiry](../elements/team-based-inquiry.md). In small groups, analyze official information available on their selected Spanish biosphere reserve.
+2. **Problem-solving** (solve): no wiki element named. Take an active role in problem-solving activities about their selected reserve.
+3. **Poster elaboration** (consolidate): [Creating Visual Representations](../elements/creating-visual-representations.md). Cooperatively elaborate a scientific poster as the final product of the research process.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+- [Collaborative Learning](../principles/collaborative-learning.md)
+
 ## Related Designs
 - 
 

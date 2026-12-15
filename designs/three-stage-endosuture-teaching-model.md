@@ -47,6 +47,12 @@ The article describes a methodological teaching model in which competence in end
 - [Staged Simulation Increases Endosuture Stitches](../claims/staged-simulation-increases-endosuture-stitches.md) [+M]
 - [Endosuture Proficiency Classification Progression](../claims/endosuture-proficiency-classification-progression.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test (V.1)** (baseline assessment): [Assess performance](../elements/assess-performance.md). Evaluates each surgeon's previous endosuture proficiency without any orientation.
+2. **Concept teaching (V.2)** (concept teaching): [Conceptual Overviews](../elements/conceptual-overviews.md). Teaches the videosurgery concepts (ergonomics, triangulation, ambidexterity, stereotaxy, hapticity, fulcrum effect) and has learners execute tasks immediately.
+3. **Training station (V.3)** (guided training): [Guided Practice](../elements/guided-practice.md). Provides preceptor-guided training culminating in a final timed, photographed task.
+
 ## Related Designs
 - 
 

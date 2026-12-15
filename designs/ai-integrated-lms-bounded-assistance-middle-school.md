@@ -41,6 +41,16 @@ The article proposes a middle-school LMS that couples standard capabilities (cou
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Routine coursework in the LMS** (organizes coursework): [Learning Management Systems](../elements/learning-management-systems.md). Works through organized assignments, assessments, and communication embedded in everyday coursework.
+2. **Bounded AI learning support** (supports learners): [Provide Feedback](../elements/provide-feedback.md). Receives structured, safe AI assistance layered onto day-to-day classroom work.
+3. **Formative feedback and adaptive practice** (feedback, practice): [Adaptive Learning](../elements/adaptive-learning.md). Gets formative feedback and works through practice sequences adapted to current performance.
+4. **Study planning** (plans study): no wiki element named. Plans ongoing study with platform support to build planning and help-seeking habits.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 
 - [Four-step formative assessment cycle: create assignments, assist students through immediate feedback, assess class performance, analyze answers together](four-step-formative-assessment-cycle-assistments.md)

@@ -43,6 +43,16 @@ A structured training program of "eight sessions (16 h), one session per week" t
 - [Intervention Improves Attributions Self Regulation Motivation](../claims/intervention-improves-attributions-self-regulation-motivation.md) [+M]
 - [Intervention Improves English Performance Large Effect](../claims/intervention-improves-english-performance-large-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test and material handout** (Assess and equip): [Assess performance](../elements/assess-performance.md). Measures students before training and gives each student the expert-reviewed training material.
+2. **Weekly sessions** (Structure the program): no wiki element named. Delivers the intervention as eight weekly 16-hour sessions.
+3. **Mini-lectures** (Explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents core content on attributions, self-regulation, and motivation.
+4. **Case analyses** (Apply concepts): [Case-Based Learning](../elements/case-based-learning.md). Has students analyze cases to work with the targeted attributions and skills.
+5. **Scenario-based discussions** (Discuss and problem-solve): [Problem Scenario](../elements/problem-scenario.md). Engages students in discussing structured scenarios.
+6. **Skill-building workshops** (Practice skills): no wiki element named. Trains goal setting, time management, and distraction control.
+7. **Seminars** (Deepen understanding): no wiki element named. Explores expectancy–value theory in seminar format.
+
 ## Related Designs
 - 
 

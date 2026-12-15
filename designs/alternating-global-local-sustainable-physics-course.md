@@ -41,6 +41,14 @@ The course alternates two threads: a global perspective on climate change and a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Climate-change lecture** (introduce): no wiki element named. Attend lectures on climate-change physics in the global thread.
+2. **Problem-solving tutorial** (practice): [Guided Practice](../elements/guided-practice.md). Solve problems applying the physics presented in the lecture.
+3. **Building-design lecture** (introduce): no wiki element named. Attend lectures on sustainable building construction in the specialized thread.
+4. **Alternating progression** (alternate): no wiki element named. Keep moving between the two threads as concepts are progressively introduced.
+5. **Cross-thread connection** (connect): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Link the shared physics concepts and complementary viewpoints across the two threads.
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 

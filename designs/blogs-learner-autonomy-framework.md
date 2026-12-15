@@ -40,6 +40,17 @@ Drawing on Benson's (2007) definition of learner autonomy as "the ability of lea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Decision making** (choose): [Decision-Making](../elements/decision-making.md). Students decide what to post, write, delete, add, or change in their own blog.
+2. **Taking responsibility** (own): no wiki element named. Students take responsibility for one aspect of learning — their reading skill — and its documents.
+3. **Transfer and personalization** (apply): [Application](../elements/application.md). Students transfer and personalize formally learned language in their own blog writing.
+4. **Reflection** (reflect): [Individual Reflection](../elements/individual-reflection.md). Students reflect on their language use and their learning process.
+
+## Principles Applied
+- [Autonomy](../principles/autonomy.md)
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

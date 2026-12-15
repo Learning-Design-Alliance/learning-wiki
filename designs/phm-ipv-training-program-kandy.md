@@ -42,6 +42,13 @@ A four-day training program designed by gender-based violence experts according 
 - [Ipv Training Increased Phm Identification](../claims/ipv-training-increased-phm-identification.md) [+M]
 - [Ipv Training Increased Knowledge](../claims/ipv-training-increased-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expert-led training** (instruct): no wiki element named. Attend four days of IPV training from trained community physicians, using Sinhala materials matched to professional requirements.
+2. **Role-play and case practice** (practice): [Role-Playing](../elements/role-playing.md). Build practical skills for identifying and assisting IPV sufferers through role-playing and case reports.
+3. **Referral networking** (connect): no wiki element named. Learn to network with local women's groups and social services so IPV sufferers can be referred.
+4. **Field handbook** (reference): no wiki element named. Take away a 52-page field handbook to guide IPV identification and referral in community work.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ The study employs a conceptual framework, adapted from the authors' prior work o
 ## Patterns Used
 - [Transfer of Learning](../principles/transfer-of-learning.md): problem posing proceeds by horizontal transfer (new context, same approach) and vertical transfer (greater complexity, deeper concepts)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Framework and prompt training** (prepare): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Receive training that introduces the horizontal/vertical transfer framework and prompt-engineering techniques before posing any problems.
+2. **Horizontal transfer posing** (pose): [Question Formulation](../elements/question-formulation.md). With Gen AI as a guide, pose a new problem by changing its representation or context while keeping the approach the same.
+3. **Vertical transfer posing** (deepen): [Question Formulation](../elements/question-formulation.md). With Gen AI as a guide, pose a problem that alters complexity and requires applying concepts more deeply.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - [Three-phase Gen AI problem-posing activity](three-phase-gen-ai-problem-posing-activity.md) — the activity in which students applied this framework
 - [Prompt engineering training before Gen AI self-study](../strategies/prompt-engineering-training-before-gen-ai-self-study.md)

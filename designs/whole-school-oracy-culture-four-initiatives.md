@@ -39,6 +39,13 @@ A key feature of the School 21 approach is developing a whole school oracy cultu
 ### Claims
 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assemblies** (engage): [Peer Interaction](../elements/peer-interaction.md). Students sit in the round and engage in interactive activities in whole-school assemblies.
+2. **Daily coaching groups** (discuss): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students meet daily in coaching groups of twelve with one teacher, using talking points and open questions.
+3. **E-portfolios** (present): no wiki element named. Students present their best work to a panel of parents, coach and governor.
+4. **Story of learning** (recount): no wiki element named. Students recount their successes to visitors as their 'story of learning'.
+
 ## Related Designs
 - 
 

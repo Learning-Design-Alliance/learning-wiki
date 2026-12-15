@@ -40,6 +40,13 @@ In the Tec21 first year, each semester is divided into three 5-week periods, and
 ### Claims
 - [Cbl Total Argumentative Exam Higher](../claims/cbl-total-argumentative-exam-higher.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Challenge launch** (frame problem): no wiki element named. Professors define the challenge, its extension, and the deliverables that anchor the block.
+2. **Disciplinary components** (build foundations): no wiki element named. Students work 12 h per week through the block's fixed physics, math, and computing content.
+3. **Challenge solution work** (apply concepts): [Application of Knowledge](../elements/application-of-knowledge.md). Students build the challenge solution by applying as many academic concepts as possible.
+4. **Report and defense** (demonstrate learning): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students complete two challenge deliverables, ending with a report and an individual oral presentation/interview in week five.
+
 ## Related Designs
 - 
 

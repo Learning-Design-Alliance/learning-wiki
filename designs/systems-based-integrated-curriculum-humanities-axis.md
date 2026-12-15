@@ -43,6 +43,14 @@ The new curriculum implemented in 2019 at BMS-UNESP replaced the traditional thr
 - [New Curriculum Basic Sciences Pooled Superiority](../claims/new-curriculum-basic-sciences-pooled-superiority.md) [+M]
 - [New Curriculum Public Health Pooled Superiority](../claims/new-curriculum-public-health-pooled-superiority.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-clinical cycle** (foundation): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Study basic sciences in systems-based courses that integrate traditional subjects.
+2. **Clerkship** (application): [Practice](../elements/practice.md). Apply learning through clinical clerkships in years 4–6.
+
+## Principles Applied
+- [Community-Based Learning](../principles/community-based-learning.md)
+
 ## Related Designs
 - 
 

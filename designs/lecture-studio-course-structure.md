@@ -43,6 +43,12 @@ The Lecture/Studio format is a hybrid of the traditional lecture/lab/recitation 
 - [Csem Gains Lecture Studio Larger](../claims/csem-gains-lecture-studio-larger.md) [+M]
 - [Ipls Biological Focus No Fci Decrease](../claims/ipls-biological-focus-no-fci-decrease.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **JiTT reading** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete a Just-in-Time Teaching reading assignment whose feedback shapes the upcoming lecture.
+2. **Lecture** (deliver content): [Lectures](../elements/lectures.md). Attend the retained 50-minute lecture, informed by the reading feedback.
+3. **Studio session** (apply and practice): [In-Class Activities](../elements/in-class-activities.md). Work in studio groups of 3-4 on PALS activities in the fused lab/recitation session that follows each lecture.
+
 ## Related Designs
 
 - [Studio-format IPLS course adapting Modeling Instruction discursive structures and positioning life-science students as experts](ipls-studio-course-positioning-students-as-experts.md)

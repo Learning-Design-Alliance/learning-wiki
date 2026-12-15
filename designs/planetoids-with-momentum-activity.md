@@ -45,6 +45,14 @@ A STEMcoding project activity in which "students take an asteroids-like code and
 ## Patterns Used
 - [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): planting a subtly buggy version of the collision code that students must run, detect, and explain, turning the wrong output into the verification assessment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Starter code setup** (scaffold): [Provide guidance](../elements/provide-guidance.md). Receive the provided starter code and directions including the correct final-velocity code.
+2. **Modify the collision code** (build): no wiki element named. Modify the asteroids-like code until the ship can collide and stick to the goo blob.
+3. **Implement and verify** (verify): [Self-Assessment](../elements/self-assessment.md). Implement the momentum-conservation final-velocity code, measure the final velocity, and check it against expectation.
+4. **Run the buggy version** (provoke): no wiki element named. Run a subtly wrong version that recomputes vx2 from the updated vx1 and see a different, wrong answer.
+5. **Explain the wrong answer** (assess): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Explain why the buggy version gives a different, wrong answer.
+
 ## Related Designs
 - 
 

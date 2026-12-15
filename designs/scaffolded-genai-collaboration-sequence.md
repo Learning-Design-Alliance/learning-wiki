@@ -39,6 +39,14 @@ In the music example, an introductory composition course is mostly taught with G
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unaided proficiency building** (Build fundamentals): no wiki element named. Teaches the introductory composition course mostly with GenAI prohibited so students develop unaided proficiency.
+2. **Scaffolded brainstorming with GenAI** (Guide ideation): no wiki element named. Scaffolds the first steps of the collaboration process as students brainstorm the theme, feel, and instrumentation with GenAI.
+3. **Co-writing melody and harmony** (Co-create music): no wiki element named. Has students collaborate with GenAI on the actual writing of melody and harmony as a later scaffolded step.
+4. **Written reflection on collaboration** (Evaluate output): [Self-Assessment](../elements/self-assessment.md). Accompanies the assignment with a written reflection on the collaboration process, including attitudes and opinions on the output.
+5. **Advanced deeper collaboration** (Deepen co-creation): no wiki element named. Revisits the outcome in later courses so students can have a deeper collaboration with GenAI.
+
 ## Related Designs
 - 
 

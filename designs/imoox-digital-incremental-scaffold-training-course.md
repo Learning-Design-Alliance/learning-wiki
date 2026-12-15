@@ -43,6 +43,15 @@ An asynchronous online professional development course, hosted on the Moodle-bas
 - [Online Training Raises Pst Attitude And Intention Digital Scaffolds](../claims/online-training-raises-pst-attitude-and-intention-digital-scaffolds.md) [+M]
 - [Online Training Raises Pst Tpack And Subjective Norm](../claims/online-training-raises-pst-tpack-and-subjective-norm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introductory unit** (orient): no wiki element named. Begin with the introductory unit that opens the eight-lesson course.
+2. **Basic module** (build foundations): [Digital Learning](../elements/digital-learning.md). Work through lessons 2–5 on student heterogeneity, scaffolding didactics, and inclusive digital learning through videos and interactive tasks.
+3. **Scaffold design tasks** (apply): [Digital Tools](../elements/digital-tools.md). Design digital incremental scaffolds in scaffold design tasks.
+4. **Quizzes and feedback** (refine): [Provide Feedback](../elements/provide-feedback.md). Take quizzes and use feedback opportunities to check and correct understanding.
+5. **Lesson self-assessment** (verify): [Self-Assessment](../elements/self-assessment.md). Pass a self-assessment for each lesson to verify knowledge transfer.
+6. **Advanced module** (extend): no wiki element named. Complete at least one advanced module (lessons 6–8) on the biology competencies.
+
 ## Related Designs
 - 
 

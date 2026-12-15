@@ -39,6 +39,12 @@ The e-learning was developed using intervention mapping, described by the articl
 ### Claims
 - [Elearning Only Confidence To Refer Gain 12Week](../claims/elearning-only-confidence-to-refer-gain-12week.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch demonstrations** (Model): [Demonstration](../elements/demonstration.md). Watch video demonstrations of a credible source and of the target behaviour.
+2. **Practice with feedback** (Rehearse): [Provide Feedback](../elements/provide-feedback.md). Complete written practice of the consultation behaviour and receive feedback on it.
+3. **Reflect and plan** (Consolidate): no wiki element named. Engage in self-reflection on valued self-identity and then form action plans.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ The article's training artifact is an "11 minute professional quality training p
 - [Training Video Increases Rating Scale Accuracy](../claims/training-video-increases-rating-scale-accuracy.md) [+M]
 - [Training Video Increases Inter Rater Reliability](../claims/training-video-increases-inter-rater-reliability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch training video** (present): [Conceptual Overviews](../elements/conceptual-overviews.md). Watch an eleven-minute video covering the five fundamental issues of rating scale use.
+2. **Reframe scale values** (reframe): no wiki element named. Contrast academic grading norms with NIH scale values so a mid-range score reads as good rather than mediocre.
+3. **Practice items** (practice): [Practice Testing](../elements/practice-testing.md). Answer practice items on scale values and weakness definitions with correct answers provided.
+4. **Review proposals** (apply): no wiki element named. Move directly into reviewing grant proposals so the trained scale meanings stay fresh.
+
 ## Related Designs
 - 
 

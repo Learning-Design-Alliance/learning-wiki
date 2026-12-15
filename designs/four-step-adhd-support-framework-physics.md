@@ -39,6 +39,13 @@ The article organizes its recommendations into four strategies instructors can u
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Open dialogue** (elicits needs): no wiki element named. Instructors initiate open dialogue about students' needs, abilities, and interests rather than waiting for students to disclose.
+2. **Scaffolded content** (scaffolds learning): [Provide guidance](../elements/provide-guidance.md). The instructor scaffolds course content to help students stay on track.
+3. **Multiple formats** (offers options): no wiki element named. The instructor provides course resources in multiple formats so students have options in how and when they learn.
+4. **Accommodations as equity** (affirms equity): no wiki element named. The instructor demonstrates understanding that accommodations promote equity.
+
 ## Related Designs
 - 
 

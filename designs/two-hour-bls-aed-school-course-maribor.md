@@ -40,6 +40,11 @@ A course for classes of up to 30 seventh- and ninth-grade students, identical th
 ### Claims
 - [Bls Aed Course Improves Schoolchildren Knowledge](../claims/bls-aed-course-improves-schoolchildren-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive lecture** (instruct): [Direct instruction](../elements/direct-instruction.md). An emergency physician presents the principles of BLS and AED to the whole class, supported by an overhead presentation.
+2. **Practical workshop** (practice): [Simulation](../elements/simulation.md). Each student practises on their own training torso manikin while a training AED guides them through a simulated cardiac arrest.
+
 ## Related Designs
 - 
 

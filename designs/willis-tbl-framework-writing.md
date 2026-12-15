@@ -43,6 +43,15 @@ Willis' framework for task-based learning organizes instruction into three compo
 - [Tbl Writing Posttest Beats Common Method](../claims/tbl-writing-posttest-beats-common-method.md) [+M]
 - [Tbl Writing Within Group Gains](../claims/tbl-writing-within-group-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-task** (prepare): [Provide guidance](../elements/provide-guidance.md). Sets a written task with useful words, phrases and background knowledge highlighted before the task cycle begins.
+2. **Task** (engage): no wiki element named. Learners discuss the end product that was introduced orally or through reading.
+3. **Planning** (draft): [Application](../elements/application.md). Learners draft the written product collaboratively.
+4. **Peer exchange** (review): [Peer Review](../elements/peer-review.md). Learners exchange drafts for peer suggestions.
+5. **Report** (share): no wiki element named. Learners redraft, finalize the product and report it to the class audience.
+6. **Language focus** (consolidate): no wiki element named. Instruction attends to accuracy after the fluency work of the task cycle.
+
 ## Related Designs
 - 
 

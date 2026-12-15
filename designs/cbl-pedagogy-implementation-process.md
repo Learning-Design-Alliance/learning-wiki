@@ -41,6 +41,16 @@ CBL is a teaching model in which students analyse clinical cases and design trea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Establish the case** (present): [Problem Scenario](../elements/problem-scenario.md). Establishes the clinical case that students will analyse.
+2. **Group case analysis** (analyze): [Case Study](../elements/case-study.md). Students work in groups to analyse the case and design treatment strategies.
+3. **Brainstorming** (generate): no wiki element named. Groups brainstorm ideas about the case while the teacher prompts and guides.
+4. **Identify instruction goals** (direct): no wiki element named. Instruction goals are identified to focus the students' case work.
+5. **New findings** (discover): [Guided Inquiry](../elements/guided-inquiry.md). Students uncover new findings as the teacher acts as a prompter and guide.
+6. **Exchange results** (share): no wiki element named. Groups exchange and respond to one another's analyses and results.
+7. **Consensus into practice** (consolidate): [Application of Knowledge](../elements/application-of-knowledge.md). The class reaches learning consensus and integrates it into clinical practice.
+
 ## Related Designs
 - 
 

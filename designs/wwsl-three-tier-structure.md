@@ -39,6 +39,13 @@ The project is organised in tiers: a WWSL Coordination Center supports the offic
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Register** (Enroll): no wiki element named. Participants register through the Coordination Center and their Research Group Site for a given lab study.
+2. **Access resources and data** (Connect): no wiki element named. Students use their sites to access WWSL resources and experimental data from all setups.
+3. **Conduct the study** (Investigate): [Research](../elements/research.md). Students carry out collaborative experimental research remotely, with setups handling data storage, processing and analysis.
+4. **Record and report** (Document): no wiki element named. Students maintain an electronic-lab-book-style site for access, control and preparation of reports.
+
 ## Related Designs
 - 
 

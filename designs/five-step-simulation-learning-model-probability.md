@@ -44,6 +44,14 @@ The article builds its learning environment on Cobb's 3R logic (randomize-repeat
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each simulation activity so learners first commit to a prediction about the real-life probability problem, then observe actual outcomes by running the model and producing data, and finally reconcile prediction with results in the evaluation phase
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem** (situate): [Problem Presentation](../elements/problem-presentation.md). Learners are introduced to real-life problems.
+2. **Prediction** (estimate): [Prediction](../elements/prediction.md). Learners take estimations for the solution.
+3. **Model** (construct): [Simulation](../elements/simulation.md). Learners create a simulation consisting of reasonable random processes.
+4. **Test** (run): [Experimentation](../elements/experimentation.md). Learners produce data from the created model.
+5. **Evaluation** (conclude): [Data Analysis](../elements/data-analysis.md). Learners query the distribution of the data and reach a conclusion to generalization.
+
 ## Related Designs
 - 
 

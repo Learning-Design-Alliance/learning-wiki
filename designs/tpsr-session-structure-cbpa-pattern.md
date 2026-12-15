@@ -41,6 +41,16 @@ The article describes a four-part lesson structure adapted from the TPSR model f
 ### Claims
 - Active Values Program Element [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Awareness raising** (awaken): no wiki element named. Opens the lesson by raising learners' awareness as the first part of the adapted TPSR structure.
+2. **Active responsibility** (energize): [Exercise Breaks](../elements/exercise-breaks.md). Embeds classroom-based physical activity — active breaks and physically active learning tied to motor development and curriculum content.
+3. **Group meeting** (discuss): no wiki element named. Brings learners together in a group meeting to talk through the lesson and responsibility.
+4. **Self- and co-assessment** (assess): [Self-Assessment](../elements/self-assessment.md). Closes the lesson with learners judging their own and each other's responsibility and learning.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 - 
 

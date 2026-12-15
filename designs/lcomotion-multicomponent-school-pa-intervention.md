@@ -44,6 +44,14 @@ The LCoMotion intervention targeted physical activity across the whole school da
 ## Patterns Used
 - [Physically Active Lessons](../patterns/physically-active-lessons.md): Teachers were trained to incorporate physical activity into academic lessons using whole-body movement games, running lessons as alternating seated teaching and whole-class movement bouts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Active lessons** (energize lessons): [Exercise Breaks](../elements/exercise-breaks.md). Alternate seated teaching with whole-class movement bouts in academic lessons.
+2. **Structured recess** (sustain activity): no wiki element named. Join scheduled recess activities run by trained volunteer students and teachers.
+3. **Activity homework** (extend practice): no wiki element named. Complete daily 5–10 minute physical activity homework booklets.
+4. **Active transport** (travel actively): no wiki element named. Take part in a two-week cycling campaign promoting active transportation.
+5. **Activity tracking** (monitor progress): no wiki element named. Track accumulated class activity time with the custom activity watch.
+
 ## Related Designs
 - 
 

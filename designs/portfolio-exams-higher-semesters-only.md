@@ -39,6 +39,11 @@ The article's proposed portfolio examination system applies only to advanced stu
 ### Claims
 - [Continuous Portfolio Comprehensive Overview](../claims/continuous-portfolio-comprehensive-overview.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundational study** (build foundations): no wiki element named. Complete a 2-3 semester foundational study period so basic competences are established before the portfolio system.
+2. **Portfolio examination** (demonstrate competence): [Portfolio](../elements/portfolio.md). In the higher semesters, demonstrate competences through authentic project work in blockchain-based portfolio examinations.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ An LLM-based automated environment built with ChatGPT (GPT-4o) that integrates t
 ### Claims
 - [Prompt Design With Role And Hints For Llm Assessment](../strategies/prompt-design-with-role-and-hints-for-llm-assessment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Generated problem** (pose problem): [Problem Scenario](../elements/problem-scenario.md). The system generates a problem aligned with educational intentions, targeting knowledge misuse in a practical case.
+2. **Descriptive answer** (respond): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). The learner produces a descriptive answer to the generated task.
+3. **Automated scoring** (score): [Assess performance](../elements/assess-performance.md). The scoring prompt evaluates the learner's descriptive answer.
+4. **Score rationale and feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). The learner receives the score rationale and feedback in Explanation and Good Points sections.
+
 ## Related Designs
 - 
 

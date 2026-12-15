@@ -45,6 +45,14 @@ The proposed course comprises seven modules, each with learning outcomes, intera
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the seven modules move learners from taught foundations in systematic review methodology and meta-analysis through building-block manuscript work threaded across all modules, culminating in producing a manuscript as the final authentic research artifact in Module 7
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations modules** (instruct): no wiki element named. Establishes foundational systematic review methodology and meta-analysis through taught content before advanced work.
+2. **Module interactive work** (practice): no wiki element named. Completes the interactive elements included in each of the seven modules.
+3. **Progression gate** (assess): [Mastery Progression](../elements/mastery-progression.md). Must successfully complete each module's interactive elements before advancing to the next module.
+4. **Manuscript building blocks** (synthesize): no wiki element named. Builds manuscript preparation block by block as an ongoing thread running across all modules.
+5. **Manuscript production** (produce): no wiki element named. Produces a manuscript as the final authentic research artifact in Module 7.
+
 ## Related Designs
 
 - [Ten-module AI-guided asynchronous PD program on proportional reasoning with eight designed AI-mediated mechanisms](ai-guided-pd-proportional-reasoning-modules.md)

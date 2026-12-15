@@ -40,6 +40,18 @@ The intervention is a global-scope, semester-period training organized as sequen
 - [Srl Intervention Greater Academic Performance](../claims/srl-intervention-greater-academic-performance.md) [+M]
 - [Paired Prepost Srl Variables Mixed](../claims/paired-prepost-srl-variables-mixed.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning from lecture** (trains note-taking): [Cognitive Strategies](../elements/cognitive-strategies.md). The session trains note-taking and conditional reasoning for learning from lecture.
+2. **Learning from reading** (trains reading): [Cognitive Strategies](../elements/cognitive-strategies.md). The session trains the SQ3R strategy for learning from reading.
+3. **Learning from discussion** (trains discussion): [Class Discussion](../elements/class-discussion.md). The session trains classroom discussion roles and habits.
+4. **Self-management** (trains self-management): no wiki element named. The session trains goal setting, study-area setup, and help-seeking.
+5. **Writing strategies** (trains writing): no wiki element named. The session trains essay preparation steps.
+6. **Motivational strategies** (trains motivation): no wiki element named. The session trains mastery self-talk, interest enhancement, emotional regulation, and the CRAFT method.
+
+## Principles Applied
+- [Self-Regulated Learning](../principles/self-regulated-learning.md)
+
 ## Related Designs
 - 
 

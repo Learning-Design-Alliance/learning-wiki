@@ -42,6 +42,14 @@ VSSPlus is described as a post-reading variant of Haggard's Vocabulary Self-Coll
 - [Vssplus Outperformed Vss Post Vat](../claims/vssplus-outperformed-vss-post-vat.md) [+M]
 - [Vssplus Pre Post Vat Gain](../claims/vssplus-pre-post-vat-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the text** (engage with source material): [Assigned Readings](../elements/assigned-readings.md). Read a selected reading material that the strategy then works on post-reading.
+2. **Self-select words** (choose target vocabulary): no wiki element named. Pick their own vocabulary items from the text they have just read.
+3. **Answer word questions** (interrogate each word): no wiki element named. Respond to three questions posed about each self-collected word.
+4. **Explore with tools** (generate word knowledge): [Generative Processing](../elements/generative-processing.md). Use e-Dictionaries, Wordsift, Thinglink, podcasts and wikis to work out meanings, synonyms and definitions.
+5. **Discuss in teams** (share and consolidate): [Class Discussion](../elements/class-discussion.md). Talk through selected words in small teams with the instructor facilitating.
+
 ## Related Designs
 - 
 

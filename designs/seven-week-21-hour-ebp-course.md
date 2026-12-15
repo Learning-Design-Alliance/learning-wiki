@@ -41,6 +41,14 @@ An interactive EBP course delivered weekly over seven weeks in three-hour sessio
 - [Ebp Course Improves Ace Scores](../claims/ebp-course-improves-ace-scores.md) [+M]
 - [Ebp Course Improves Fresno Scores](../claims/ebp-course-improves-fresno-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **EBP definition** (orient): no wiki element named. Opens the syllabus by covering the definition of evidence-based practice.
+2. **Search strategies** (search): [Research](../elements/research.md). Covers PICO, Boolean operators, and scientific databases for finding literature.
+3. **Study types and evidence quality** (appraise): [Resource Evaluation](../elements/resource-evaluation.md). Covers review and epidemiological study types and appraising the quality of evidence.
+4. **PET process** (apply): no wiki element named. Covers the PET process for applying evidence to clinical practice.
+5. **Assessment and certificate** (certify): [Summative Assessment](../elements/summative-assessment.md). Awards a certificate for scoring at least 70% on assessments and attending at least 70% of sessions.
+
 ## Related Designs
 - 
 

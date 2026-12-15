@@ -43,6 +43,21 @@ The article describes the data lifecycle as the full arc of participatory scienc
 
 ## Patterns Used
 - [Inquiry-Based Learning](../principles/inquiry-based-learning.md): students move through the lifecycle from defining research questions to collecting, interpreting and acting on their own data
+- [Participatory Action Research](../patterns/participatory-action-research.md): youth run the full research cycle on their own campus bird-monitoring issue—building expertise, defining questions, collecting and interpreting data, then deciding and acting to help the birds—with adults supporting rather than directing
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Develop expertise** (prepare): no wiki element named. Build the know-how needed to participate in the bird-monitoring project before inquiry begins.
+2. **Define research questions** (frame): [Question Formulation](../elements/question-formulation.md). Students define their own research questions to guide the investigation.
+3. **Collect data** (gather): [Investigate](../elements/investigate.md). Gather authentic bird-monitoring data on campus as one stage of a larger arc.
+4. **Interpret data** (analyze): [Data Analysis](../elements/data-analysis.md). Make sense of the collected data, since data alone do not dictate action.
+5. **Share data** (communicate): no wiki element named. Communicate findings beyond the project team as part of the lifecycle.
+6. **Make decisions** (decide): no wiki element named. Negotiate an environmental decision about the campus predator-prey problem, where values shape the choice.
+7. **Take action** (act): [Act](../elements/act.md). Act on decisions, such as helping the birds by expanding research efforts on campus and beyond.
+8. **Evaluate and reassess** (evaluate): no wiki element named. Evaluate outcomes of actions and reassess goals to continue the lifecycle.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
 
 ## Related Designs
 - [A school-based CCS project enacting the full data lifecycle with youth-led decisions](school-ccs-data-lifecycle-project-design.md) — the project design built on this framework

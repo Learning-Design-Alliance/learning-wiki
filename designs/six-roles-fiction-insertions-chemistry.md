@@ -41,6 +41,15 @@ During a pilot year the teacher employed science fiction excerpts in six distinc
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discrepant-event introduction** (introduces topics): [Cognitive Conflict](../elements/cognitive-conflict.md). Introduces a chemistry topic through a discrepant fictional event.
+2. **Post-instruction exemplars** (exemplifies concepts): no wiki element named. Presents fiction excerpts as exemplars of embodied concepts after traditional instruction.
+3. **Small-group debate** (provokes debate): no wiki element named. Supplies fictional artifacts for small group student debates.
+4. **Lecture complement** (complements lecture): no wiki element named. Uses fiction excerpts to complement lecture.
+5. **Follow-up application** (applies concepts): no wiki element named. Provides venues for follow-up applications after teaching concepts.
+6. **Formative assessment** (assesses understanding): [Formative Assessment](../elements/formative-assessment.md). Uses fictional artifacts in student prompts facilitating formative assessments.
+
 ## Related Designs
 - 
 

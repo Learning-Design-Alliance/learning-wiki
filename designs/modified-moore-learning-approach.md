@@ -44,6 +44,14 @@ A learning approach that motivates students to learn mathematical proving active
 - [Modified Moore No Difference Understanding Proving](../claims/modified-moore-no-difference-understanding-proving.md) [~M]
 - [Positive Disposition Modified Moore Low Pma Struggle](../claims/positive-disposition-modified-moore-low-pma-struggle.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Independent problem start** (launch inquiry): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students think independently and begin with a simple problem, improving a solution together with its supporting reason.
+2. **Compose the proof** (construct): [Argument Construction](../elements/argument-construction.md). Students write their own proofs instead of passively copying the lecturer's.
+3. **Written communication** (record): no wiki element named. Students communicate their ideas in written form on a board or in article form.
+4. **Present and defend** (present): [Justification & Argumentation](../elements/justification-argumentation.md). Students orally present and defend their work in front of the class with little lecturer guidance.
+5. **Convince peers** (persuade): no wiki element named. Students compose relevant reasons and convince their classmates.
+
 ## Related Designs
 - 
 

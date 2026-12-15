@@ -39,6 +39,15 @@ In this pattern, students first take a diagnostic test through the expert system
 
 ### Claims
 
+## Patterns Used
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): diagnosing each student's lacking RBT cognitive level via WBES reports and routing them into the matching tier of the six-level supportive education sequence
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **WBES diagnostic test** (diagnose): [Assess performance](../elements/assess-performance.md). Students take a diagnostic test through the expert system that reports mastery per RBT cognitive process level.
+2. **Routing to the lacking level** (route): no wiki element named. Each student is placed at the RBT level he or she lacks, as determined by the WBES reports.
+3. **Six-level supportive education** (remediate): no wiki element named. The teacher runs supportive education organized into six levels matching the RBT processes over two weeks.
+
 ## Related Designs
 - 
 

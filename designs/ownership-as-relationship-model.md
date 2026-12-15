@@ -39,6 +39,12 @@ The ownership-as-relationship model treats ownership as a dynamic relationship b
 ### Claims
 - [Knowledge Types Map To Project Phases](../claims/knowledge-types-map-to-project-phases.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose topic and team** (Initiate): no wiki element named. Students choose their project topic and team, beginning the ownership relationship.
+2. **Execute the research** (Investigate): [Research](../elements/research.md). Students carry out the research, contributing to the project and developing emotional responses and new knowledge.
+3. **Create deliverables** (Produce): no wiki element named. Students create the project's deliverables, synthesizing their work into final products.
+
 ## Related Designs
 - 
 

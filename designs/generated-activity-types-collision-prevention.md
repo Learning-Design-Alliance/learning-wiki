@@ -46,6 +46,15 @@ During each training session the algorithm selects target words from the P, S, a
 
 - [Five-phase retrieval practice session crossing question format and level of thinking](five-phase-retrieval-practice-session-format-by-level-of-thinking.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Target word selection** (selects words): no wiki element named. The algorithm picks target words from the P, S, and L sets for each training session.
+2. **Activity generation** (generates practice): [Practice](../elements/practice.md). The system generates vocabulary activities optimizing predicted learning gains.
+3. **Varied vocabulary practice** (practices words): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). The learner works through seven activity types including multiple-choice matching, spelling, listening, semantic sorting, and fill-in-the-blank.
+4. **Distractor discrimination** (sharpens discrimination): no wiki element named. The learner distinguishes the target word from distractors chosen to exclude synonyms and favor paronyms.
+5. **Stage progression** (advances stages): no wiki element named. The learner's words move through the tutor's acquisition stages as performance improves.
+6. **Spaced review** (retains vocabulary): no wiki element named. Supplemental computer-based spaced repetition activities support long-term vocabulary retention.
+
 ## Examples
 -
 

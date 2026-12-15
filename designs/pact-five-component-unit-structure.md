@@ -41,6 +41,14 @@ The PACT program organizes a 10-day content unit around five interrelated compon
 ### Claims
 - [Pact Fidelity Component Variation](../claims/pact-fidelity-component-variation.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Comprehension canopy** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens the unit with a video and an overarching question that is reviewed daily.
+2. **Essential words** (introduce vocabulary): no wiki element named. Introduces high-utility concepts on day one and reviews them across the unit.
+3. **Knowledge acquisition** (build knowledge): no wiki element named. Has students acquire the unit's content knowledge through the text-based content instruction.
+4. **Team comprehension checks** (check understanding): [Immediate Feedback](../elements/immediate-feedback.md). Has teams complete comprehension checks with scratch-off answer sheets for immediate feedback.
+5. **Knowledge application** (apply): no wiki element named. Culminates in a day-nine team-based application activity on complex historical questions.
+
 ## Related Designs
 - 
 

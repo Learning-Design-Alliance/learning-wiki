@@ -41,6 +41,14 @@ Students built an L-shaped apparatus in which "The load was applied at one end o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build the apparatus** (construct): no wiki element named. Students design and build the L-shaped thrust-measurement apparatus from materials and equipment already available in the lab.
+2. **Measure thrust** (measure): no wiki element named. A load applied at one end of the arm is measured at the other end by balancing the moment (F1R1 = F2R2).
+3. **Acquire the signal** (record): no wiki element named. The piezoelectric load cell signal is conditioned, digitized, and saved by LabView scripts at 2 kHz.
+4. **Calibrate the data** (correct): [Data Analysis](../elements/data-analysis.md). Students correct the voltage-discharge decay by measuring the decay constant and multiplying the recorded data by an exponential function.
+5. **Feed the trajectory simulation** (apply): no wiki element named. The saved MATLAB data file is used as trajectory-simulation input.
+
 ## Related Designs
 - 
 

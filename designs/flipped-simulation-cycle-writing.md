@@ -45,6 +45,19 @@ A lesson-level instructional pattern combining flipped learning with simulation-
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its lesson as a briefing on the scenario, an immersive web-based simulation with roles and negotiation, and a structured three-phase debriefing (facts, emotions, generalisation) adapted to EFL communication practice
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Moves theory and background (videos, readings, grammar) outside the classroom before class.
+2. **Scenario briefing** (orient): [Problem Scenario](../elements/problem-scenario.md). Briefs learners on the scenario before immersion in the English language.
+3. **In-class minor simulations** (practise): [In-Class Activities](../elements/in-class-activities.md). Uses class time for minor-scale simulations, debates and forums aligned with problem-based learning.
+4. **Web-based simulation** (enact): [Simulation](../elements/simulation.md). Immerses teams in a large-scale web-based simulation with roles, negotiation and decision-making.
+5. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Debriefs the experience in three phases: facts, emotions, generalisation to real life.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - Flipped Classroom Cycle
 

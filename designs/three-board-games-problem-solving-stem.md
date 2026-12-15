@@ -44,6 +44,12 @@ The study's instructional artifacts are three board games designed by the resear
 - [Board Gbl Increased Problem Solving Behavior](../claims/board-gbl-increased-problem-solving-behavior.md) [+M]
 - [Problem-solving skill scores rose only slightly from pre-test to post-test after single GBL lessons, in one uncontrolled pre-post study](../claims/board-gbl-small-increase-problem-solving-skill.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Game missions** (engage): no wiki element named. Teams play the purpose-built board game at the beginning of the first class and take on its given missions or challenges.
+2. **Problem-solving process** (solve): [Problem Solving](../elements/problem-solving.md). Players find the solutions for the given missions by using the problem-solving process.
+3. **Follow-up activities** (extend): no wiki element named. After the game, other learning activities cover the content the game did not include.
+
 ## Related Designs
 
 - [A four-component game-based learning model for problem-solving competency: problem-solving concept, learning process, learning content, and game mechanics](gbl-model-problem-solving-four-components.md)

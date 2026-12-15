@@ -41,6 +41,14 @@ The authors' explanatory account of why PBL works and why it had gone stale: "th
 - [Pbl2 0 Increased Interaction](../claims/pbl2-0-increased-interaction.md) [+M]
 - [Pbl Reviews Retention Not Acquisition](../claims/pbl-reviews-retention-not-acquisition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Universal preparation** (prepare): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Every student prepares all of the case's learning objectives, bolstering their fund of knowledge before the day-two discussion.
+2. **Day-two case discussion** (interact): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Prepared students discuss the case together in small groups, engaging in dynamic, interactive problem solving.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

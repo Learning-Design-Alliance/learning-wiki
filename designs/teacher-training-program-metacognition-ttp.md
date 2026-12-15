@@ -43,6 +43,14 @@ The TTP is an Erasmus+ partnership intervention preparing elementary teachers to
 - [Metacognition Program Hm Increase Experimental Not Control](../claims/metacognition-program-hm-increase-experimental-not-control.md) [+M]
 - [Teacher Mait Improved After Training](../claims/teacher-mait-improved-after-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online training sessions** (train): [Metacognition](../elements/metacognition.md). Teachers attend seven 90-minute online sessions on enhancing children's metacognitive skills and metacognitively aware instruction.
+2. **Think-aloud demonstration** (model): [Demonstration](../elements/demonstration.md). Teachers demonstrate reading strategies aloud in their classrooms during the implementation weeks.
+3. **Prediction and questioning exercises** (practice): [Prediction](../elements/prediction.md). Teachers run prediction and questioning exercises and the REI method with their students.
+4. **Reflective diaries and suggestions** (reflect): no wiki element named. After each implementation, teachers write reflective diaries and bring practical suggestions to the next training session.
+5. **Action research cycles** (refine): no wiki element named. Teacher feedback drives cycles that refine the classroom activities.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ A customized AI tutor implemented with Google's Gemini Gems feature, configured 
 - [Gem Multimodal Force Diagram Notation Feedback](../claims/gem-multimodal-force-diagram-notation-feedback.md) [+M]
 - [Gem Socratic Electromagnetic Induction Reasoning](../claims/gem-socratic-electromagnetic-induction-reasoning.md) [+M]
 
+## Patterns Used
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): the Gem's tutor persona runs the force-diagram and electromagnetic-induction tasks as question-only dialogue, eliciting the student's own reasoning and probing errors with follow-up questions rather than giving answers
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the tutor** (Configure): no wiki element named. Upload the shared Knowledge files to their own instance of the Gem so the tutor is grounded in course materials.
+2. **Force-diagram task** (Practice with feedback): [Provide Feedback](../elements/provide-feedback.md). Work a dynamics force-diagram task while the tutor gives feedback on course-specific two-subscript notation.
+3. **Induction task** (Reason through dialogue): [Structured Questioning](../elements/structured-questioning.md). Reason conceptually and quantitatively about electromagnetic induction as the tutor questions them Socratically.
+
 ## Related Designs
 - 
 

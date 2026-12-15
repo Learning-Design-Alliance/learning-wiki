@@ -40,6 +40,16 @@ The article's core explanatory idea is that random sampling reflects area: "the 
 ### Claims
 - 
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): having students physically enact the probabilistic Monte Carlo sampling by tearing a painted blank to generate random points, then tabulating counts inside vs. outside the circle and comparing the point ratio to the area ratio to estimate Pi
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the figures** (prepare): no wiki element named. Start from a bounding square of known area containing the target circle.
+2. **Tear the painted blank** (enact): [Act It Out](../elements/act-it-out.md). Tear a painted blank to generate random points across the square.
+3. **Tabulate the counts** (record): [Data Analysis](../elements/data-analysis.md). Tabulate the counts of points inside vs. outside the circle.
+4. **Compare ratios to estimate Pi** (estimate): [Data Analysis](../elements/data-analysis.md). Compare the point ratio to the area ratio to estimate Pi.
+
 ## Related Designs
 - 
 

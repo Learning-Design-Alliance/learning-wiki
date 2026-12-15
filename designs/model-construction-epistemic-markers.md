@@ -42,6 +42,15 @@ In phase 3 of the KBM unit, the teacher and researcher codesigned custom Model C
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Build on peer models** (reflect): no wiki element named. Students view and reflect on models peers have uploaded to Knowledge Forum, marking what they learned from them.
+2. **Generate new inquiries** (question): [Question Formulation](../elements/question-formulation.md). Students raise new questions sparked by examining peer models.
+3. **Revise models** (improve): [Model Revision](../elements/model-revision.md). Students propose modifications to models on the basis of emerging ideas or new information.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Three-phase principle-based pedagogical design scaffolding low-achieving students into Knowledge Building](three-phase-kb-design-low-achievers.md)

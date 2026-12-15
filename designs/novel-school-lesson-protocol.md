@@ -43,6 +43,16 @@ The novel lesson is a short school activity defined by five features: the whole 
 ### Claims
 - [Novelty Effect Requires Novel Class Not Relocation](../claims/novelty-effect-requires-novel-class-not-relocation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unexpected move** (surprise): no wiki element named. The whole class is unexpectedly taken from its classroom to a place not usually used for lessons.
+2. **Novel lesson** (teach): no wiki element named. An unknown skilled teacher gives a short 20-minute lesson with novel, age-appropriate content.
+3. **Active participation** (engage): [In-Class Activities](../elements/in-class-activities.md). Students take part actively and stay attentive throughout the lesson.
+4. **Return to classroom** (transition): no wiki element named. Learners go back to their habitual classroom after the activity.
+
+## Principles Applied
+- [Memory Consolidation](../principles/memory-consolidation.md)
+
 ## Related Designs
 - 
 

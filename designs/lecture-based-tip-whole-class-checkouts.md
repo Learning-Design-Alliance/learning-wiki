@@ -43,6 +43,13 @@ An adaptation of Tutorials in Introductory Physics for large-enrollment settings
 - [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): running TIP guided-inquiry worksheets in small groups with whole-class checkouts replacing instructor-intensive group checkouts
 - [Peer Instruction](../patterns/peer-instruction.md): interspersing Peer Instruction conceptual-question votes and peer discussions between the tutorial activities
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **TIP tutorial worksheet** (group inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Proceed through TIP guided-inquiry worksheets in small groups at round tables.
+2. **Whole-class checkout** (class checkout): no wiki element named. Close the tutorial with a whole-class checkout instead of instructor-intensive individual group checkouts.
+3. **Micro-lecture** (content delivery): [Lectures](../elements/lectures.md). Hear a short micro-lecture interspersed between TIP activities.
+4. **Peer Instruction vote** (vote and discuss): [Peer Instruction](../elements/peer-instruction.md). Vote on conceptual questions and discuss answers with peers between tutorial activities.
+
 ## Related Designs
 - 
 

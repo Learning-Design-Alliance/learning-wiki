@@ -40,6 +40,13 @@ The mCME V.2.0 intervention combined four components delivered by mobile phone: 
 - [Sms Daily Quizzes Motivate Cme Study](../claims/sms-daily-quizzes-motivate-cme-study.md) [+M]
 - [Daily Readings Low Utilization 18 Percent](../claims/daily-readings-low-utilization-18-percent.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Daily SMS quiz** (Prompt retrieval): [Quizzes](../elements/quizzes.md). Answer a daily multiple-choice quiz question tied to a specific module of the HMU online courses.
+2. **Linked readings** (Extend information): [Assigned Readings](../elements/assigned-readings.md). Read daily linked readings providing additional information on the quiz topic.
+3. **Course reminders** (Direct to study): no wiki element named. Receive regular reminders to access the HMU online courses for self-study.
+4. **Performance feedback** (Compare performance): [Provide Feedback](../elements/provide-feedback.md). Receive feedback comparing their individual performance against their peers' performance.
+
 ## Related Designs
 - 
 

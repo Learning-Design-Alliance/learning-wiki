@@ -39,6 +39,17 @@ The article presents high-fidelity clinical simulation, using the SimMan simulat
 ### Claims
 - [Pgy1 High Prevalence Anchoring Premature Closure Search Satisfying](../claims/pgy1-high-prevalence-anchoring-premature-closure-search-satisfying.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **High-fidelity simulation** (Immerses): [Problem Scenario](../elements/problem-scenario.md). Recreates a clinical problem in a simulated environment with engineered complexity, uncertainty and temporal demands, with actors as team members.
+2. **Think-aloud verbal probes** (Elicits reasoning): [Probing](../elements/probing.md). Surfaces participants' thought processes during the scenario through a modified think-aloud technique of verbal probes.
+3. **Cognitive-error questionnaire** (Assesses errors): no wiki element named. Has participants rate cognitive errors in diagnosis synthesis and treatment decisions on a Likert-scale questionnaire.
+4. **Advocacy-inquiry debrief** (Reflects): [Debrief](../elements/debrief.md). Pairs observations of actions with inquiry into participants' thought processes.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

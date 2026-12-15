@@ -40,6 +40,14 @@ The MasterOSCE program was a two-day revision course for final-year medical stud
 ### Claims
 - [Near Peer Revision Positive Influence Osce Preparation](../claims/near-peer-revision-positive-influence-osce-preparation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core-topic lectures** (instruct): [Direct instruction](../elements/direct-instruction.md). Teach broad core topics to the whole cohort.
+2. **Small-group seminars** (target gaps): [Peer Discussion](../elements/peer-discussion.md). Work through concern areas such as ethics and dermatology in small groups.
+3. **'Ask the panel' session** (coach technique): [Provide guidance](../elements/provide-guidance.md). Put questions on OSCE technique to the near-peer panel.
+4. **Videos and interactive modules** (reinforce): no wiki element named. Revisit content through videos and interactive modules among the teaching modalities.
+5. **Revision notes** (consolidate): no wiki element named. Revise from notes made available online and in a course booklet.
+
 ## Related Designs
 - 
 

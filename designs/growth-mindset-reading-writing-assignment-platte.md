@@ -40,6 +40,14 @@ An intervention material in which primary school children "read an adapted scien
 - [Growth Mindset Reading Writing Raises Mindset Beliefs Primary](../claims/growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) [+M]
 - [Mindset Praise No Learning Performance Effect Primary](../claims/mindset-praise-no-learning-performance-effect-primary.md) [~M]
 
+## Patterns Used
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): the design runs the reframe phase through the adapted 'You Can Grow Your Intelligence' article presenting ability as malleable, and the self-persuade phase through the saying-is-believing advice letter in which children elaborate the reframe in their own words for a struggling classmate
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read mindset article** (builds belief): [Assigned Readings](../elements/assigned-readings.md). Children read an adapted scientific article describing the brain as malleable and strengthenable through practice.
+2. **Write advice letter** (self-persuasion): [Persuasion](../elements/persuasion.md). Children complete a self-persuasion writing task advising a classmate who is struggling with a hard subject.
+
 ## Related Designs
 - 
 

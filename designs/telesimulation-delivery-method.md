@@ -44,6 +44,15 @@ Telesimulation is "a process by which telecommunication and simulation resources
 - [Telesimulation Mci Course Feasible](../claims/telesimulation-mci-course-feasible.md) [+M]
 - [Telesimulation Learner Favorability](../claims/telesimulation-learner-favorability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Remote broadcast** (connect): [Communication Channels](../elements/communication-channels.md). Off-site learners connect to the broadcasting institution through telecommunication links and screen-sharing software.
+2. **Interactive simulation** (practice): [Simulation](../elements/simulation.md). Learners act through live interactive scenarios or recorded first-person simulation streamed in real time.
+3. **Debrief** (reflect): no wiki element named. Learners and instructors at both institutions interact and debrief the scenario together in real time.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

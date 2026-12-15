@@ -41,6 +41,16 @@ The curriculum's structured sequence for teaching even difficult emotions: (1) n
 ### Claims
 - Steps For Life Gains On Non Maturing Skills [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Name the emotion** (label): [Feelings Vocabulary](../elements/feelings-vocabulary.md). Learners name the target emotion as the opening step of the question-based sequence.
+2. **Recognize the emotion** (recognize): [Structured Questioning](../elements/structured-questioning.md). Questions lead learners to spot the emotion in external signs and then in their own internal experience.
+3. **Trace stages and causes** (explain): [Structured Questioning](../elements/structured-questioning.md). Learners work through the emotion's stages and then question what causes it.
+4. **Consider other people** (empathize): no wiki element named. Learners extend the cause analysis to what drives emotions in other people.
+5. **Review usual reactions** (reflect): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students voice their usual ways of reacting while the teacher records every answer without criticism.
+6. **Estimate consequences** (evaluate): [Structured Questioning](../elements/structured-questioning.md). Guided questions have students estimate the consequences of each reported behavior.
+7. **Choose the best ideas** (decide): no wiki element named. The circle class weighs the reported options and chooses the best ideas for handling the emotion.
+
 ## Related Designs
 - 
 

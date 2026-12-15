@@ -43,6 +43,12 @@ The course is a first-semester introductory physics for life sciences course "ta
 - [CSEM learning gains in the Lecture/Studio-format second-semester IPLS course were strikingly larger than any gains measured in the course's traditional format](../claims/csem-gains-lecture-studio-larger.md) [+W]
 - [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](../claims/ipls-biological-focus-no-fci-decrease.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Life-science-relevant materials** (situate): no wiki element named. Work through adapted IPLS curricula and new materials that make physics relevant to life science students.
+2. **Argumentation** (argue): [Argumentation](../elements/argumentation.md). Engage in physics through argumentation, positioned as experts.
+3. **Whiteboard consensus** (reach consensus): [Consensus Discussion](../elements/consensus-discussion.md). Take part in whiteboard meetings to reach classroom consensus.
+
 ## Related Designs
 
 - [BLiSS Physics: a reformed introductory physics for the life sciences studio course](bliss-physics-ipls-studio-course.md)

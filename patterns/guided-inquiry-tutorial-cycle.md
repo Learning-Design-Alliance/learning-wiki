@@ -119,6 +119,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [EMBE-R: a four-phase inquiry-based strategy for eliminating prerequisite misconceptions and building new chemistry concepts](../designs/embe-r-four-phase-strategy.md)
 - [Lecture-based adaptation of Tutorials in Introductory Physics with whole-class checkouts and micro-lectures](../designs/lecture-based-tip-whole-class-checkouts.md)
+- [Flipped-classroom course pattern combining online pre-class lectures, readiness pre-tests, case-based group discussion, and same-day feedback](../designs/flipped-epidemiology-course-pattern.md)
+- [GAIQ pre-discussion, group-discussion, post-discussion activity sequence](../designs/gaiq-pre-group-post-worksheet-sequence.md)
+- [Lecture-Tutorial implementation pattern: targeted interactive lecture with TPS checks, followed by collaborative in-class worksheet work and a whole-class debrief](../designs/lecture-tutorial-implementation-sequence.md)
+- [Mathematical tutorial design: students construct equations from physical shapes and shapes from equations, then confront their pretest answers](../designs/mathematical-tutorial-construction-sequence.md)
+- [Double-slit experiment QuILT: a guided-inquiry tutorial with pre-test, warm-up, simulation-based main tutorial, homework, and post-test](../designs/quilt-double-slit-experiment-tutorial.md)
 
 ## Key Sources
 - Lisabeth Marie Santana, Caitlin Hickman, Joshua Bilak and Chandralekha Singh. (2023). Investigating and Improving Student Understanding of Conductors and Insulators. Educ. Sci. 13(3), 242. https://doi.org/10.3390/educsci13030242

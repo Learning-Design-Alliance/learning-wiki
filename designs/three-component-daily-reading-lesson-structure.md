@@ -43,6 +43,12 @@ The researcher-provided intervention delivered 35-minute small-group sessions (4
 ### Claims
 - Svr Framework Multicomponent Reading Intervention [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word and concept building** (builds vocabulary): no wiki element named. Teaches vocabulary knowledge and social studies concepts in a short 3–10 minute opening segment.
+2. **Text reading** (reads passages): [Assigned Readings](../elements/assigned-readings.md). Reads a narrative or expository passage, alternating fluency-texts with repeated reading and stretch-texts with scaffolded questioning.
+3. **Word study** (practices decoding): [Part-task practice](../elements/part-task-practice.md). Practices decoding multi-syllable words to build automaticity in a 6–10 minute closing segment.
+
 ## Related Designs
 - 
 

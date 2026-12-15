@@ -40,6 +40,12 @@ Intro to Measurement is an introductory laboratory course at UC Berkeley designe
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Thermal expansion investigation** (experiment): [Experimentation](../elements/experimentation.md). Students iteratively improve a semester-long thermal expansion experiment, building modeling, experiment-design, and data-analysis skills.
+2. **Independent research project** (inquire independently): [Independent Study](../elements/independent-study.md). Students take responsibility for their own seven-week research projects, carrying out self-directed open-ended inquiry.
+3. **Guided weekly reflections** (reflect): [Reflection](../elements/reflection.md). Students reflect every week with guidance to iteratively improve themselves and build self-regulated learning.
+
 ## Related Designs
 - 
 

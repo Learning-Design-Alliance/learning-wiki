@@ -41,6 +41,17 @@ The model represents a sample of 40 molecules (20 of liquid A, 20 of liquid B) w
 - Separation Probability 350000 Years [+M]
 - Macroscopic States Microstate Counts Increase [+M]
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): having students shuffle a cardboard-disk box whose colored-side rules reproduce the probabilistic mixing of molecules in the glass, then count disks to observe the emergent mixture
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the separated state** (represent): [Concrete Modeling](../elements/concrete-modeling.md). Lay out 40 cardboard disks whose two coloured sides encode which half of the glass each of the 20 liquid-A and 20 liquid-B molecules occupies.
+2. **Clarify what a model is** (frame): no wiki element named. Discuss what the word model means for this stand-in that is not the real glass.
+3. **Shuffle the box** (simulate): [Simulation](../elements/simulation.md). Shuffle the disks to simulate thermal motion once the separating film is removed.
+4. **Count the mixture** (observe): [Data Analysis](../elements/data-analysis.md). Count the disks to see how the two liquids have mixed.
+5. **Interpret the probabilities** (interpret): no wiki element named. Read the mixed outcome as the same probabilistic problems posed by the mental experiment of the glass, grounding entropy statistically.
+
 ## Related Designs
 - 
 

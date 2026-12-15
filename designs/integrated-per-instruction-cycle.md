@@ -42,6 +42,14 @@ The article's recurring lesson-level cycle for integrating content, pedagogy, an
 ### Claims
 - [Gs Circuits Posttest Full Performance](../claims/gs-circuits-posttest-full-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Take pretests on the physics to be studied and on what introductory students might believe.
+2. **Research-based instruction** (instruct): no wiki element named. Receive instruction using published research-based curricula for the content unit.
+3. **PER literature discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the education research literature related to the unit's curricula.
+4. **Physics homework** (practice): no wiki element named. Complete physics-focused homework on the unit's content.
+5. **Tri-area post-test** (assess): [Summative Assessment](../elements/summative-assessment.md). Take a post-test covering physics, pedagogy, and research and how they intersect.
+
 ## Related Designs
 - 
 

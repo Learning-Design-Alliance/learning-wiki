@@ -42,6 +42,17 @@ The article characterizes problem-based learning (PBL) as "an educational approa
 - [Pbl Knowledge Scores Chinese Physical Diagnostics Meta Analysis](../claims/pbl-knowledge-scores-chinese-physical-diagnostics-meta-analysis.md) [+M]
 - [Pbl Skill Scores Chinese Physical Diagnostics Meta Analysis](../claims/pbl-skill-scores-chinese-physical-diagnostics-meta-analysis.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the intervention's sequence as classic PBL in Chinese physical diagnostics courses: real problems first, with students in tutor-led small groups acquiring clinical knowledge and skills through problem solving
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Real problem** (context): [Problem Presentation](../elements/problem-presentation.md). Present real problems as the context for acquiring knowledge and developing skills.
+2. **Tutor-led small-group solving** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students learn the subject through problem solving in a tutor-led small group.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Barrows' six essential elements of problem-based learning](barrows-six-essential-elements-pbl.md)

@@ -42,6 +42,12 @@ An online experiment with an "across-subject experimental design" in which 447 p
 - [Participants acquired knowledge to a similar degree from AI-generated and human-made teaching videos as measured by multiple-choice exam results](../claims/ai-videos-similar-exam-results.md) [+W]
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](../claims/human-made-videos-small-advantage-learning-experience.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch teaching videos** (present content): no wiki element named. Complete two treatment conditions presenting different mixes of AI-generated and human-made teaching videos.
+2. **Rate learning experience** (capture reactions): no wiki element named. Rate their learning experience after each video.
+3. **Take the exam** (measure learning): [Assess performance](../elements/assess-performance.md). Take a multiple-choice exam on the management course content at the end of the session.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The course used MIRO as an interactive class collaboration space built around tw
 ### Claims
 - Ne290 Remote Tool Effectiveness Miro Slack [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instructors' timeline** (orient): no wiki element named. Encounter the instructors' timeline of historical events that anchors the shared MIRO board.
+2. **Meta-timeline posts** (respond): [Virtual Whiteboards](../elements/virtual-whiteboards.md). Post reflection assignments onto the student 'response' or 'meta' timeline in the shared collaboration space.
+3. **Bringing history to life** (contribute): no wiki element named. Add content they feel brings the history to life, including milestones on an expanded timeline and responses to lectures.
+4. **Linking the timelines** (connect): [Integration](../elements/integration.md). Explore the connection between the instructors' timeline of events and their own response timeline.
+
 ## Related Designs
 - 
 

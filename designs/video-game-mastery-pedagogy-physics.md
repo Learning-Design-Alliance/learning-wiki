@@ -45,6 +45,20 @@ The article proposes a pedagogical model that has students work on learning phys
 - [Ames Completion First Exam Grade Distribution](../claims/ames-completion-first-exam-grade-distribution.md) [~M]
 - [Mini Practice Exam Second Exam Grade Distribution](../claims/mini-practice-exam-second-exam-grade-distribution.md) [~M]
 
+## Patterns Used
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): structuring its physics homework as leveled mastery checks: students get unlimited attempt-feedback-retry cycles on slightly varied problems until they pass at 100%, with clear next-level criteria and grade points paid for accuracy rather than activity
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter a level** (set goals): no wiki element named. The learner starts a level whose success criteria — what it takes to reach the next level — are defined up front.
+2. **Attempt the problems** (practice): [Practice](../elements/practice.md). The learner works physics homework problems pitched to keep skill level and challenge in balance.
+3. **Read the feedback** (inform): [Provide Feedback](../elements/provide-feedback.md). The learner receives feedback while working, not only at the end.
+4. **Retry without penalty** (repeat): [Drill & Practice](../elements/drill-practice.md). The learner re-attempts the task on slightly changed problems, as many times as needed, until it is no longer difficult.
+5. **Master and win the level** (certify mastery): no wiki element named. The learner passes the assignment at 100%, advancing to the next level and earning guaranteed high scores plus bonus points for on-time completion.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

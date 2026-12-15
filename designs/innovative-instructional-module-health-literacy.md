@@ -41,6 +41,17 @@ A three-hour curriculum module for fifth-year medical clerks comprising two 80-m
 - [Health Literacy Module Attitude Gain](../claims/health-literacy-module-attitude-gain.md) [+M]
 - [Health Literacy Module Skill Gain](../claims/health-literacy-module-skill-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-survey** (baseline measure): [Assess performance](../elements/assess-performance.md). Complete a pre-survey of health literacy knowledge, attitude, and skill before instruction.
+2. **Session 1: foundations** (present content): [Direct instruction](../elements/direct-instruction.md). Receive didactic teaching, observational learning, and inquiry-based learning on assessing patient health literacy, empathy, and respect.
+3. **Simulation video observation** (demonstrate): [Demonstration](../elements/demonstration.md). Observe doctor-patient communication, teach-back, and shared decision-making modeled in original simulation videos.
+4. **Board game role-play** (practice): [Role-Playing](../elements/role-playing.md). Play physician, patient, and observer roles in a card-based board game to practice teach-back and shared decision-making.
+5. **Post-survey** (measure change): [Assess performance](../elements/assess-performance.md). Complete a post-survey to measure gains in knowledge, attitude, and skill.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

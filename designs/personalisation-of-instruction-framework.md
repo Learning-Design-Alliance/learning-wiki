@@ -44,6 +44,15 @@ Personalisation of instruction is an instructional design in which problem conte
 - [Personalisation Instruction Improves Attitudes Word Problems](../claims/personalisation-instruction-improves-attitudes-word-problems.md) [+M]
 - [Personalisation Significant On Each Attitude Subscale](../claims/personalisation-significant-on-each-attitude-subscale.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interest inventory** (elicit preferences): no wiki element named. Learners supply the personal preferences and interests that will be woven into their problem content.
+2. **Personalised contexts** (contextualize): [Contextualization](../elements/contextualization.md). Word-problem content is reframed around familiar referents drawn from each learner's own experience.
+3. **Solve word problems** (apply): no wiki element named. Learners work through mathematics word problems set in these personalised contexts to build skill and positive attitudes.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 
 - [Personalised feedback as individualised, performance-specific information across cognitive, psychomotor and affective domains](personalised-feedback-individualised-performance-specific-information.md)

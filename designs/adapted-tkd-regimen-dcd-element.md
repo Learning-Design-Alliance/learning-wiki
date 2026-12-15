@@ -44,6 +44,16 @@ A 12-week adapted Taekwondo program developed by the research team, delivered as
 - [Adapted Tkd Improves Ehc Movement Time Dcd](../claims/adapted-tkd-improves-ehc-movement-time-dcd.md) [+M]
 - [Adapted Tkd No Balance Reaction Time Accuracy Gains](../claims/adapted-tkd-no-balance-reaction-time-accuracy-gains.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Opens each weekly supervised session with a warm-up.
+2. **Stretching** (loosen): no wiki element named. Stretches before technique work begins.
+3. **Body punching** (practice striking): no wiki element named. Practices body punching with and without a moving focus mitt.
+4. **Blocking** (practice defense): no wiki element named. Drills blocking techniques as an isolated skill.
+5. **Kicking** (practice kicking): no wiki element named. Practices kicking techniques in fighting stance, with more time than beginner classes.
+6. **Cool-down** (recover): no wiki element named. Closes the session with a cool-down.
+7. **Daily home exercises** (reinforce): [Drill & Practice](../elements/drill-practice.md). Repeats exercises daily at home between sessions, with parents logging the practice.
+
 ## Related Designs
 - 
 

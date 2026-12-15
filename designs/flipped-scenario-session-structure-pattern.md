@@ -45,6 +45,17 @@ A reusable lesson-level structure for flipped sessions in basic-science medical 
 - [Flipped Classroom Clinical Scenarios Higher Theory Posttest](../claims/flipped-classroom-clinical-scenarios-higher-theory-posttest.md) [+M]
 - [Flipped Classroom Practical Performance Gain](../claims/flipped-classroom-practical-performance-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class media study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Students study teacher-prepared videos and pamphlets shared via messaging apps before attending class.
+2. **Entry quiz** (assess): [Quizzes](../elements/quizzes.md). Each session opens with a five-question FCQ quiz checking students' understanding.
+3. **Mini-lecture** (instruct): [Lectures](../elements/lectures.md). The teacher delivers a 20-minute mini-lecture.
+4. **Small-group scenario discussion** (apply): [Problem Scenario](../elements/problem-scenario.md). Small groups discuss a clinical scenario presented via video projector and handouts.
+5. **Group presentations** (present): no wiki element named. Randomly selected groups present their responses to the scenario.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

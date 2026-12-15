@@ -40,6 +40,13 @@ An instructional element in which a researcher-created Twitter learning communit
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (set rules): no wiki element named. Students learn the rules for using the Twitter learning community before the course activities begin.
+2. **In-class learning** (teach content): [In-Class Activities](../elements/in-class-activities.md). Students are taught the week's learning resource in person.
+3. **Weekly Twitter discussion** (discuss online): [Communication Channels](../elements/communication-channels.md). Students discuss the course content each week in the researcher-created Twitter learning community.
+4. **Online teacher guidance** (answer questions): [Provide guidance](../elements/provide-guidance.md). The teacher guides students in the Twitter community by answering their questions.
+
 ## Related Designs
 - 
 

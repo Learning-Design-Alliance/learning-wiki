@@ -39,6 +39,11 @@ An interactive applet illustrates the metadata characterization: it represents a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Manipulate the secant** (explore): [Simulation](../elements/simulation.md). Interact with a graphical function and a secant line whose second point is controlled by the parameter h.
+2. **Watch the limit emerge** (observe): no wiki element named. See the secant approach the tangent as h shrinks, experiencing the derivative as a limiting process.
+
 ## Related Designs
 - [Metadata variables that support teachers' resource selection](../strategies/metadata-variables-support-teacher-resource-selection.md) — the metadata scheme this applet illustrates
 

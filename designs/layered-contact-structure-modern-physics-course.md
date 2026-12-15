@@ -40,6 +40,15 @@ The course was structured as "lectures, recitations, tutorials and oﬃce hours"
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (content presentation): [Lectures](../elements/lectures.md). The whole class meets together for lectures.
+2. **Recitation** (section practice): [Discussion Sections](../elements/discussion-sections.md). Learners attend recitations in four roughly equal sections.
+3. **Peer tutorial** (close interaction): [Peer Teaching](../elements/peer-teaching.md). Learners join six tutorial sections led by advanced undergraduates for closer interaction.
+4. **Office hours** (individual support): no wiki element named. Learners use office hours as part of the layered contact time.
+5. **Individual homework** (independent practice): no wiki element named. Learners complete homework on their own.
+6. **Collaborative homework** (team application): [Collaborative Learning](../elements/collaborative-learning.md). Groups of four tackle technically advanced applications in sequentially ordered exercises.
+
 ## Related Designs
 - 
 

@@ -49,6 +49,12 @@ A lesson-level pattern in which students rotate in parallel through brief intera
 ## Patterns Used
 - [Station Rotation Cycle](../patterns/station-rotation-cycle.md): running the lesson as small groups rotating on a timed schedule through brief interactive starter stations, each introducing one concept, and closing with a whole-class mini-synthesis of what was learned
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Starter station rotation** (spark interest): [Gain attention](../elements/gain-attention.md). Small groups rotate on a timed schedule through brief interactive starter stations, each introducing one concept relevant to later activity components.
+2. **Question writing** (generate questions): [Question Formulation](../elements/question-formulation.md). After each station, students write down questions and observations that facilitators collect.
+3. **Mini-synthesis** (share learning): no wiki element named. The lesson closes with a whole-class mini-synthesis so the knowledge gained at the stations becomes shared.
+
 ## Examples
 -
 

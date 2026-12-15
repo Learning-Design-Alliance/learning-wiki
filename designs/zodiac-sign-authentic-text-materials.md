@@ -40,6 +40,12 @@ The instructional material evaluated in the study: 12 short printed texts about 
 
 - [Iranian intermediate EFL learners who learned adjectives through authentic tasks outperformed learners who studied dictionary extracts on a vocabulary post-test](../claims/authentic-task-outperformed-dictionary-extract-adjectives.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read zodiac text** (presents input): [Assigned Readings](../elements/assigned-readings.md). Reads one of 12 short printed texts about the zodiac signs, one per session.
+2. **Dictionary lookup** (builds vocabulary): no wiki element named. Looks unknown adjectives up in their dictionaries while reading.
+3. **Write personal description** (applies vocabulary): [Application](../elements/application.md). Writes a short description of a classmate or family member born under the same sign.
+
 ## Related Designs
 - 
 

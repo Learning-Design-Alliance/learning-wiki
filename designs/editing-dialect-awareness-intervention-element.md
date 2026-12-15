@@ -40,6 +40,14 @@ A short 4-week intervention delivered 15–20 minutes per day, four days per wee
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screen for NMAE use** (diagnose): no wiki element named. Identify which NMAE features a student uses on the DELV-S or in a written narrative.
+2. **Dialect awareness** (contrast): [Comparing Cases](../elements/comparing-cases.md). Learn how home (informal) and school (formal) language differ through contrastive analysis.
+3. **Clothing metaphor** (analogize): [Analogies and prior knowledge activation](../elements/analogies-and-prior-knowledge-activation.md). Frame informal versus formal language with the informal/formal clothing metaphor.
+4. **Literature with both registers** (exemplify): [Assigned Readings](../elements/assigned-readings.md). Read literature that models formal and informal speech.
+5. **Editing practice** (practice): no wiki element named. Edit writing repeatedly to shift the copula, plurals, and past tense toward School English.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ A researcher-provided secondary intervention delivered daily for approximately 5
 ### Claims
 - [Tier2 Middle School Reading Small Effects](../claims/tier2-middle-school-reading-small-effects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word study and fluency** (Automate decoding): [Drill & Practice](../elements/drill-practice.md). Practice word study and fluency through REWARDS Intermediate lessons and partner repeated reading.
+2. **Vocabulary and comprehension** (Build comprehension): [Assigned Readings](../elements/assigned-readings.md). Emphasize vocabulary and comprehension while reading REWARDS Plus Social Studies and novels.
+3. **Applying strategies independently** (Transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Maintain the vocabulary and comprehension emphasis with a focus on applying strategies to independent reading.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,19 @@ StudentResearcher is a virtual learning environment incorporating "simulations, 
 - [Studentresearcher 2014 Midterm Outperformed 2013](../claims/studentresearcher-2014-midterm-outperformed-2013.md) [+M]
 - [Studentresearcher Activity Exam Grade Correlation](../claims/studentresearcher-activity-exam-grade-correlation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch video lectures** (instruct): [Provide guidance](../elements/provide-guidance.md). Work through the lecture videos and slides that teach the quantum mechanics content.
+2. **Explore the simulation** (explore): [Simulation](../elements/simulation.md). Interact with the quantum physics simulation tool to investigate the phenomena being taught.
+3. **Play the SGE games** (play): [Learning Mechanic](../elements/learning-mechanic.md). Play the Stern-Gerlach experiment games embedded in the learning path.
+4. **Answer multiple-choice questions** (assess): [Quizzes](../elements/quizzes.md). Answer the multiple-choice questions checking understanding of the material.
+5. **Do reshuffling exercises** (practice): [Drill & Practice](../elements/drill-practice.md). Rework proofs and calculations through the reshuffling exercises.
+6. **Use Peerwise questions** (peer-author): no wiki element named. Answer and work with questions authored by fellow students in Peerwise.
+7. **Prepare for the oral exam** (certify): no wiki element named. Use the environment voluntarily as course material in preparation for the oral exam.
+
+## Principles Applied
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

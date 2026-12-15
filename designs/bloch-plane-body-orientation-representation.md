@@ -43,6 +43,12 @@ The framework represents quantum states as orientations of students' bodies on a
 ### Claims
 - [Kinesthetic Qubit Game First Hand Experience](../claims/kinesthetic-qubit-game-first-hand-experience.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Become the qubit** (represent state): [Act It Out](../elements/act-it-out.md). Rotate their body on the painted Bloch-plane circle to the angle of the target quantum state.
+2. **Dice measurement** (measure stochastically): [Learning Mechanic](../elements/learning-mechanic.md). Throw a biased die so the outcome follows Born's rule, then re-orient to the resulting eigenstate and announce it.
+3. **Entangled pairs** (entangle): [Act It Out](../elements/act-it-out.md). Hold hands and spin with a partner so their outcomes stay anti-correlated in any direction until measured.
+
 ## Related Designs
 - 
 

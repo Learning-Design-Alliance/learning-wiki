@@ -39,6 +39,15 @@ The article distils eight best practices that distinguish the UFV program from o
 ### Claims
 - [Ufv Mentoring Improved Intrapersonal Competences Prepost](../claims/ufv-mentoring-improved-intrapersonal-competences-prepost.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **One-to-one mentoring sessions** (guide): no wiki element named. Meet individually with an expert mentor across six one-hour sessions.
+2. **Experiential competence work** (develop): [Practice](../elements/practice.md). Work through a set itinerary of intrapersonal competences using experiential learning.
+3. **Gradable deliverables** (submit and assess): [Submission](../elements/submission.md). Produce mandatory gradable deliverables that count toward the final grade.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

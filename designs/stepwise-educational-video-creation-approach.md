@@ -41,6 +41,15 @@ The article summarizes "our approach to creating educational videos" (Fig 1) as 
 - [Video Length 5 20 Minutes](../claims/video-length-5-20-minutes.md) [+M]
 - [Video Interactivity Time On Task Mixed](../claims/video-interactivity-time-on-task-mixed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose topic** (Select): no wiki element named. Choose a durable topic unlikely to become obsolete.
+2. **Set objectives** (Define): no wiki element named. Identify specific learning objectives and a target length for the video.
+3. **Plan** (Prepare): no wiki element named. Pick software and plan the video through storyboarding, privacy review, and equipment testing.
+4. **Produce** (Create): [Multimedia production project](../elements/multimedia-production-project.md). Consider adding activities, then produce the video with images and webcam use.
+5. **Review** (Check): [Review](../elements/review.md). Watch the final product with a reviewer before finalizing.
+6. **Publish** (Deliver): no wiki element named. Make the finished video available to learners.
+
 ## Related Designs
 - 
 

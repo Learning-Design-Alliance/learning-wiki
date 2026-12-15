@@ -40,6 +40,14 @@ A teacher-delivered supplement to a district science unit (NSRC Land and Water k
 - [Morphological Instruction Sentence Combining Gains](../claims/morphological-instruction-sentence-combining-gains.md) [+M]
 - [Morphological Instruction Extended Writing Transfer Limited](../claims/morphological-instruction-extended-writing-transfer-limited.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word-structure focus** (focus): [Attention](../elements/attention.md). Scripted lessons direct learners to the structure of multi-morpheme science words such as erosion and conservation.
+2. **Define morphemes** (explain): [Direct instruction](../elements/direct-instruction.md). The script defines the science words and their morphemes while students identify stems.
+3. **Match to definitions** (practice): [Practice](../elements/practice.md). Students match related words to their definitions.
+4. **Sentence completion** (apply): no wiki element named. Students complete sentences with the appropriate grammatical forms of the instructed words.
+5. **Sentence writing** (produce): [Practice](../elements/practice.md). Students write their own sentences using the instructed words.
+
 ## Related Designs
 - 
 

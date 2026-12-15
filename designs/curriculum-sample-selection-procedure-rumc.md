@@ -42,6 +42,13 @@ A medical school admission procedure in which applicants complete a 4-week onlin
 - [Curriculum Sample Selection Lower Dropout](../claims/curriculum-sample-selection-lower-dropout.md) [+M]
 - [Selection Additional Value Strongest Lower Pu Gpa](../claims/selection-additional-value-strongest-lower-pu-gpa.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online course** (study): no wiki element named. Complete a 4-week online course (80 h) built from regular-curriculum content.
+2. **Multiple-choice test** (assess): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Sit an on-site multiple choice test weighted 70% of the final score.
+3. **Essay** (assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Write an essay weighted 30% of the final score.
+4. **Ranking & admission** (select): no wiki element named. Final scores are ranked to admit the top-scoring applicants.
+
 ## Related Designs
 - 
 

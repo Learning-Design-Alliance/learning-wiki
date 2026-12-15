@@ -144,6 +144,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three-stage listening lesson: pre-listening, while-listening, post-listening](../designs/three-stage-listening-lesson.md)
 - [Video-based tutorials on propagating waves](../designs/video-based-wave-propagation-tutorials.md)
 - [YouTube-integrated lesson routine for EFL course content](../designs/youtube-integrated-efl-lesson-routine.md)
+- [Flipped-course pattern: pre-class videos with monitored quiz forms, in-class group activities, and after-class group work](../designs/flipped-course-video-quiz-inclass-activity-pattern.md)
 
 ## Key Sources
 - Asogwa UD, Ofoegbu TO, Eseadi C, Ogbonna CS, Eskay M, Nji GC, Ngwoke OR, Nwosumba VC, Onah BI. (2020). The effect of a video-guided educational technology intervention on the academic self-concept of adolescent students with hearing impairment: Implications for physical education. Medicine. https://doi.org/10.1097/MD.0000000000021054

@@ -42,6 +42,13 @@ The SIMULATE URS curriculum is an expert-developed, Delphi-refined multi-modalit
 - [Simulate Curriculum Osats Improvement Or Transfer](../claims/simulate-curriculum-osats-improvement-or-transfer.md) [+M]
 - [Simulate Curriculum High Educational Value Ratings](../claims/simulate-curriculum-high-educational-value-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lectures** (teach fundamentals): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend didactic lectures covering ureteric access, guidewires, lasers, and semi-rigid and flexible ureteroscopy.
+2. **VR simulator tasks** (virtual practice): [Simulation](../elements/simulation.md). Work through tasks and cases on the URO-Mentor VR simulator.
+3. **Bench model practice** (bench practice): [Practice](../elements/practice.md). Practise endoscopic skills on the Uro-Scopic Trainer and Advanced Scope Trainer bench models.
+4. **Cadaver practice** (authentic practice): [Whole-task performance](../elements/whole-task-performance.md). Perform ureteroscopy on fresh frozen cadavers where locally available.
+
 ## Related Designs
 - 
 

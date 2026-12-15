@@ -39,6 +39,14 @@ A reusable PBL session pattern in which each patient case is divided into two ap
 ### Claims
 - [Rubric Performance Improves Across Pbl Sessions](../claims/rubric-performance-improves-across-pbl-sessions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Core time 1: case opening** (engage): [Problem Scenario](../elements/problem-scenario.md). Students receive the patient's history and physical examination findings in their small tutor-led group.
+2. **Core time 2: case discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). The group discusses investigation findings and treatment plans for the same case.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

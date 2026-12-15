@@ -41,6 +41,17 @@ The intervention was an adaptation of the PHAST Reading Program delivered in sma
 ### Claims
 - [Intervention Increases Mean Op Reliance](../claims/intervention-increases-mean-op-reliance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group sessions** (deliver): [Small-Group Instruction](../elements/small-group-instruction.md). Receive the 70-hour add-on intervention in small instructional groups of 5-8 students during the school year.
+2. **Decoding basics** (instruct): [Direct instruction](../elements/direct-instruction.md). Get direct instruction in letter-sound correspondences, phonological analysis and blending.
+3. **Strategy teaching** (instruct): no wiki element named. Learn four word-identification strategies to remediate decoding deficits.
+4. **Varied practice** (practice): [Drill & Practice](../elements/drill-practice.md). Spend roughly three-quarters of intervention time on repeated varied practice of decoding and word identification.
+5. **Comprehension work** (extend): [Direct instruction](../elements/direct-instruction.md). Add formal comprehension strategy work only in lessons 44-70, limited to 5-10 minutes per lesson.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

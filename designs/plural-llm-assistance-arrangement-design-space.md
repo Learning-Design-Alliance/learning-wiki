@@ -41,6 +41,11 @@ This framework treats LLM assistance as a design space defined by arrangement ra
 - [Tutor Plus Peers Strongest Unassisted Math Accuracy](../claims/tutor-plus-peers-strongest-unassisted-math-accuracy.md) [+M]
 - [Role Specialized Duo Preserves Idea Diversity](../claims/role-specialized-duo-preserves-idea-diversity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the agents** (orient): no wiki element named. Learners are introduced to each agent's strengths and tendencies so they can calibrate trust in the support.
+2. **Work within the arrangement** (practice): [Provide guidance](../elements/provide-guidance.md). Learners solve math problems or write essays with support arranged as tutor plus peers or a role-specialized duo.
+
 ## Related Designs
 - 
 

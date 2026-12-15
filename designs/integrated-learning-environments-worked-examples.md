@@ -41,6 +41,17 @@ The article applies the concept of integrated learning environments (Reinmann & 
 - [Worked Examples Improve Near Transfer Research Methods](../claims/worked-examples-improve-near-transfer-research-methods.md) [+M]
 - [Elaboration Intervention Necessary Far Transfer](../claims/elaboration-intervention-necessary-far-transfer.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic task context** (situate): [Problem Scenario](../elements/problem-scenario.md). Learners work within authentic, relevant tasks drawn from a real empirical study.
+2. **Worked example study** (model): [Worked Examples](../elements/worked-examples.md). Learners study a structure-emphasizing set of twelve worked examples based on a real study.
+3. **Increasing complexity** (sequence): [Worked Examples](../elements/worked-examples.md). Learners progress through the example set ordered by elaborative sequencing of increasing complexity.
+4. **Multiple perspectives** (broaden): no wiki element named. Learners integrate multiple perspectives on the study to avoid inert knowledge.
+5. **Transfer to new problems** (transfer): no wiki element named. Learners apply the statistical knowledge to new problems beyond the worked examples.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - 
 

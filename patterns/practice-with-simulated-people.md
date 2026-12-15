@@ -375,6 +375,15 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Attach skills-training models to a simulated patient so students attend to the person and practice communication during the procedure](../strategies/attach-model-to-simulated-patient-for-communication.md)
 - [Blended interprofessional pediatric emergency training combining in-house guidelines, profession-specific virtual patients, and simulation-based team training](../designs/blended-interprofessional-pediatric-emergency-training.md)
 - [The eight-day ACP facilitator qualification standard of ACP Germany and ACP Swiss with SP-supported training](../designs/eight-day-acp-facilitator-qualification-standard.md)
+- [Blended flipped classroom with roleplay for psychiatric nursing](../designs/blended-flipped-roleplay-psychiatric-nursing.md)
+- [Simulation-based EOL communication workshop with professional actors and facilitated video-based debriefing at the Israel Center for Medical Simulation](../designs/eol-simulation-workshop-msr.md)
+- [Multi-layered GPT-4o/Claude 3.5 Sonnet OSCE simulation chatbot with automated scoring and text feedback](../designs/gpt4o-claude-osce-simulation-chatbot.md)
+- [HeiConf-based digital SP teaching model at TheSiMa (Mannheim)](../designs/heiconf-digital-sp-teaching-model-thesima.md)
+- [Mind mapping based on standardized patient program: a two-phase clinical patient-education intervention](../designs/mind-mapping-standardized-patient-program-two-phases.md)
+- [Two-day communication skills course structured along the phases of an assessment interview with guided role-play practice ('the playground')](../designs/professional-claimant-communication-course-design.md)
+- [Standardized learner (SL) simulation debriefer training course delivered by video conference](../designs/sl-simulation-debriefer-training-course.md)
+- [SPEED standardized-patient training intervention: 2-day program of didactics, seven SP encounters, SP feedback, and group debriefing](../designs/speed-sp-training-intervention.md)
+- [Student-led peer-assisted mock OSCE (MOSCE) at the University of Ottawa](../designs/uottawa-student-led-mosce.md)
 
 ## Related Patterns
 - [Case-Based Learning](case-based-learning.md)

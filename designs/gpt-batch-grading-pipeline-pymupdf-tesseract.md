@@ -39,6 +39,13 @@ An automated batch-grading pipeline implemented via the API using the GPT-5.4 mo
 ### Claims
 - [Invalid Ai Evaluations Evidence Accessibility](../claims/invalid-ai-evaluations-evidence-accessibility.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Report submission** (submit work): [Submission](../elements/submission.md). Learners submit laboratory reports as anonymized PDFs under a standardized rubric.
+2. **Text extraction** (extract text): no wiki element named. Uncompressed PDFs are processed with PyMuPDF for embedded digital text and TesseractOCR for characters in graphical elements.
+3. **Rubric-based grading** (assess performance): [Assess performance](../elements/assess-performance.md). GPT-5.4 grades each report against the course's own 10-point rubric with a structured checklist.
+4. **Feedback report** (give feedback): [Provide Feedback](../elements/provide-feedback.md). The pipeline returns per-item scores, justifications, strengths and weaknesses, and an overall summary.
+
 ## Related Designs
 - 
 

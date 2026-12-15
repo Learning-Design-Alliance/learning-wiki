@@ -41,6 +41,19 @@ Across all three tiers, instruction followed a balanced evidence-based Swedish r
 ### Claims
 - [Rti Group Favorable Reading Development Nonsignificant](../claims/rti-group-favorable-reading-development-nonsignificant.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn letter-sound correspondences** (Teach decoding): [Direct instruction](../elements/direct-instruction.md). Receive explicit, systematic teaching of grapheme-phoneme correspondence.
+2. **Secure correct decoding** (Automate decoding): no wiki element named. Practice decoding so that word guessing is counteracted and correct decoding is secured.
+3. **Read texts repeatedly** (Build fluency): [Drill & Practice](../elements/drill-practice.md). Reread texts to build fluency, framed as a motivational activity.
+4. **Work with words** (Strengthen word knowledge): no wiki element named. Take part in word activities that are both implicit and explicit.
+5. **Apply comprehension strategies** (Build comprehension): no wiki element named. Use reading comprehension strategies while working with texts.
+6. **Illustrate and dramatize texts** (Engage with texts): [Role-Playing](../elements/role-playing.md). Illustrate and dramatize the texts they have read.
+
+## Principles Applied
+- [Phonics](../principles/phonics.md)
+- [Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale](../principles/harmonize-opposites-in-educational-change.md)
+
 ## Related Designs
 - Three Tier Rti Model Swedish Context
 

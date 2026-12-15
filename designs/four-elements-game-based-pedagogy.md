@@ -42,6 +42,17 @@ The article designs its game by observing four elements of game-based pedagogy. 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive engagement** (analyze): [Problem Scenario](../elements/problem-scenario.md). Presents challenging patient safety situations in the surgical unit for analytical thinking and adaptation.
+2. **Behavioral engagement** (participate): no wiki element named. Shapes active participation and problem-solving during play.
+3. **Social engagement** (collaborate): [Peer Interaction](../elements/peer-interaction.md). Operates through peer interaction, group play, and competition.
+4. **Affective engagement** (motivate): no wiki element named. Uses curiosity, excitement, points, and competition to make learning enjoyable and motivating.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Engagement](../principles/engagement.md)
+
 ## Related Designs
 - 
 

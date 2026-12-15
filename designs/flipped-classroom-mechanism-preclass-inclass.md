@@ -46,6 +46,16 @@ The review proposes that flipped classrooms work by reordering instructional flo
 - [Flipped Classroom Theoretical Knowledge Medical Education](../claims/flipped-classroom-theoretical-knowledge-medical-education.md) [+W]
 - [Flipped Classroom Procedural Skills Medical Education](../claims/flipped-classroom-procedural-skills-medical-education.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class content review** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Learners review core concepts before class via videos or readings.
+2. **In-class application** (apply): [In-Class Activities](../elements/in-class-activities.md). Class time is spent on problem solving, case discussion, and skills practice.
+3. **Facilitated feedback** (facilitate): [Feedback](../elements/feedback.md). Instructors give real-time feedback and scaffolding based on learners' preparation and in-class performance.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md)
+
 ## Related Designs
 - 
 

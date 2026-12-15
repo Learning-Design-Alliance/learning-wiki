@@ -39,6 +39,12 @@ The El-Poems program organizes four online sessions into three sequenced compone
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Raise awareness** (inform): [Direct instruction](../elements/direct-instruction.md). A theoretical session promotes knowledge about the importance of proper posture.
+2. **Build motivation** (motivate): [Modeling](../elements/modeling.md). One session addresses attitudes, social influence, and self-efficacy through group discussion and modeling.
+3. **Develop skills** (practice): [Practice](../elements/practice.md). Two practical sessions rehearse posture during playing, lifting and carrying, stretching, and warming up.
+
 ## Related Designs
 
 - [A four-component media literacy program for weight-control product digital marketing: Unmasking the Tricks, Digital Sleuths, Armor Up, Creative Crusaders](four-component-weight-control-media-literacy-program.md)

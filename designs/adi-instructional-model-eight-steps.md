@@ -49,6 +49,20 @@ ADI is an inquiry-based instructional model that gives "a more central place to 
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its laboratory investigations as an inquiry cycle in which student groups plan and conduct their own methods, gather and analyze evidence, and communicate conclusions through argumentation sessions and written reports
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task and research question** (framing): [Question Formulation](../elements/question-formulation.md). Each investigation opens with identification of the task and research question that the groups will pursue.
+2. **Developing a method** (planning): [Experimentation](../elements/experimentation.md). Student groups design and carry out their own method for the laboratory investigation.
+3. **Tentative argument** (drafting): [Argument Construction](../elements/argument-construction.md). Groups generate a tentative argument with claim, evidence and justification from their data.
+4. **Argumentation session** (negotiating): [Argumentation](../elements/argumentation.md). Groups communicate and defend their conclusions to one another in an argumentation session.
+5. **Reflective discussion** (sensemaking): no wiki element named. The class discusses the investigation together to consolidate what the argumentation session surfaced.
+6. **Investigation report** (writing): no wiki element named. Each student individually writes an investigation report of the group's work.
+7. **Double-blind peer review** (critiquing): [Peer Review](../elements/peer-review.md). Groups review one another's written reports under double-blind conditions before returning them.
+8. **Report revision** (revising): no wiki element named. Students revise their individual reports in response to the peer review.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

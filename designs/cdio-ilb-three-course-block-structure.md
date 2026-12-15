@@ -41,6 +41,9 @@ An integrated learning block (ILB) is formed by the interconnectivity of at leas
 ### Claims
 - [First Year Cdio Ilb Twelve Teams Three Projects](../claims/first-year-cdio-ilb-twelve-teams-three-projects.md) [+M]
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): three coordinated same-semester engineering courses each teach their own discipline's content while all feed one shared industry-driven design project with unified learning outcomes, so students integrate the separate course content in a single engineering-system deliverable
+
 ## Related Designs
 - 
 

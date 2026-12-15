@@ -39,6 +39,15 @@ This is a simplified deterministic reinforcement learning paradigm combined with
 ### Claims
 - [Feedback Learning Intact Genetic Id Groups](../claims/feedback-learning-intact-genetic-id-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adjusted instructions** (orient): [Provide guidance](../elements/provide-guidance.md). Receives written and oral instructions adjusted to the participant's receptive language skills.
+2. **Practice trials** (prepare): [Guided Practice](../elements/guided-practice.md). Completes two practice trials before starting the scored task.
+3. **Picture choice** (choose): [Decision-Making](../elements/decision-making.md). Views a pair of pictures and chooses one of the options on each trial.
+4. **Win/loss feedback** (reinforce): [Reinforcement](../elements/reinforcement.md). Gets a thumbs up with sound for wins or a thumbs down with matched sound for losses.
+5. **Contingency reversal** (adapt): no wiki element named. Encounters an unannounced reversal of the reward contingency after four consecutive wins and must relearn which option pays.
+6. **Block progression** (persist): no wiki element named. Works through five achievable blocks capped at a maximum of 25 trials.
+
 ## Related Designs
 - 
 

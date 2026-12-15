@@ -46,6 +46,16 @@ A lesson-level simulation design in which resident subgroups of four rotate hand
 - [Dwgj Cbl Higher Self Reported Clinical Reasoning](../claims/dwgj-cbl-higher-self-reported-clinical-reasoning.md) [+M]
 - [DwGJ residents reported higher course satisfaction and perceived learning outcomes, while ratings of instructors' teaching attitudes did not differ between groups](../claims/dwgj-higher-satisfaction-instructor-ratings-null.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on case practice** (practice): [Simulation](../elements/simulation.md). Residents in subgroups of four rotate hands-on and observer roles while working through a case scenario on the SimMan simulator.
+2. **Roundtable debrief** (reflect): [Debrief](../elements/debrief.md). The subgroup moves to a DwGJ roundtable where a hands-on member recounts how the case evolved.
+3. **Facilitated analysis** (analyze): no wiki element named. Using Plus/Delta and Advocacy and Inquiry, the instructor guides deeper analysis of the case and offers solutions.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 
 - [Four-phase simulation-with-CBL session design for CPR training](four-phase-simulation-cbl-session-design-cpr.md)

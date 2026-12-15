@@ -41,6 +41,12 @@ The package combined an "evidence-based booklet" "consisting of six parts" (adul
 ### Claims
 - [Cme Seminar Booklet Pamphlet Increased Physician Ohc Knowledge](../claims/cme-seminar-booklet-pamphlet-increased-physician-ohc-knowledge.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Booklet self-study** (Build foundations): no wiki element named. Physicians read an evidence-based booklet covering six parts of oral health knowledge before the seminar.
+2. **Interactive CME seminar** (Teach content): no wiki element named. A half-day interactive CME seminar on oral health care follows the booklet reading.
+3. **Reminder pamphlet** (Sustain retention): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). A pamphlet summarizing the booklet's most important parts is distributed to intervention centers as a reminder.
+
 ## Related Designs
 - 
 

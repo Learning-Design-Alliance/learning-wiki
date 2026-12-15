@@ -39,6 +39,18 @@ In the studied course, the first 60 minutes of each laboratory section were devo
 ### Claims
 - [Framework Orientation Higher Class Gains Validity](../claims/framework-orientation-higher-class-gains-validity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Context-rich problem** (frame problem): [Problem Scenario](../elements/problem-scenario.md). Presents a context-rich problem set in a biology or health science context for the weekly lab exercise.
+2. **Group problem-solving** (solve together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Groups of 2–3 spend 30–50 minutes solving the problem, consulting instructors, textbooks, and notebooks.
+3. **Metacognitive rubric** (self-diagnose): [Metacognitive Reflection](../elements/metacognitive-reflection.md). Individually rates understanding of problem description, solution construction, and logical progression, noting strengths and struggles.
+4. **Instructor review and follow-up** (feedback): no wiki element named. Instructor reviews the solution, the reflection is submitted for completion credit, and fast finishers get conceptual follow-up questions.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+- [Self-monitoring](../principles/self-monitoring.md)
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Weekly lab group problem-solving exercise with context-rich problems and written self-diagnosis reflections](ipls-weekly-group-problem-solving-reflection-exercise.md)

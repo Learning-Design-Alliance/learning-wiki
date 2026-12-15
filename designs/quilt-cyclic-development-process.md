@@ -40,6 +40,13 @@ The article describes a four-stage iterative development cycle for its tutorial:
 - [Photon Polarization Basis State Difficulty](../claims/photon-polarization-basis-state-difficulty.md) [+M]
 - [Bob Knows Photon Polarization Difficulty](../claims/bob-knows-photon-polarization-difficulty.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preliminary version** (build): no wiki element named. Builds a preliminary tutorial version from theoretical task analysis and difficulty research.
+2. **Individual implementation** (pilot): no wiki element named. Implements the tutorial individually with students in think-aloud interviews and expert faculty feedback.
+3. **Impact assessment** (assess): [Assess performance](../elements/assess-performance.md). Assesses the tutorial's learning impact and students' remaining difficulties.
+4. **Refinement** (refine): [Revision](../elements/revision.md). Modifies each interviewed version based on student feedback before in-class administration.
+
 ## Related Designs
 - 
 

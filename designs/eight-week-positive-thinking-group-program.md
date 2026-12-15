@@ -43,6 +43,13 @@ A group-based program delivering positive thinking training to older adults in "
 - [Pt Training Resilience Iranian Older Adults](../claims/pt-training-resilience-iranian-older-adults.md) [+M]
 - [Pt Training Life Satisfaction Iranian Older Adults](../claims/pt-training-life-satisfaction-iranian-older-adults.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly group session** (deliver): no wiki element named. Attends one 90-minute session per week for eight consecutive weeks.
+2. **Lecture and media** (instruct): no wiki element named. Receives positive thinking content through interactive lecturing with PowerPoint presentations and audio and video clips.
+3. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Reflects on the session content through group discussion.
+4. **Reflective homework** (reflect): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Completes written homework for reflection that is discussed at the next session.
+
 ## Related Designs
 
 - [Seven-session HAPA-based group teaching program for older adults with hypertension](hapa-seven-session-hypertension-teaching-program.md)

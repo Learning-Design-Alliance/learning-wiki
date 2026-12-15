@@ -46,6 +46,13 @@ A short-term supplemental reading intervention for at-risk first graders consist
 - [Short Term Intervention Decodable Word Fluency Growth](../claims/short-term-intervention-decodable-word-fluency-growth.md) [+M]
 - [Short Term Intervention Spelling Far Transfer Growth](../claims/short-term-intervention-spelling-far-transfer-growth.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group session** (Grouping): [Small-Group Instruction](../elements/small-group-instruction.md). Meets in a small group of three or four at-risk first graders for a 40-minute scripted lesson.
+2. **Phonemic awareness and phonics** (Explicit teaching): no wiki element named. Works through 15 minutes of scripted phonemic awareness and phonics instruction.
+3. **Word and vocabulary work** (Word practice): no wiki element named. Practices sight words, decodable words, vocabulary, and prereading comprehension strategies.
+4. **Timed and choral reading** (Fluency practice): no wiki element named. Reads with timed and choral repetition to build fluency, followed by comprehension discussion.
+
 ## Related Designs
 - 
 

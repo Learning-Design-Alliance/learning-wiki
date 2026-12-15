@@ -41,6 +41,13 @@ The article's pedagogical framework holds that "the best way to learn computatio
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the core methods** (explain): [Direct instruction](../elements/direct-instruction.md). Work through the detailed lecture notes that explain the core methods.
+2. **Start from the simple code** (orient): no wiki element named. Begin from a simple, clarity-first codebase whose internals are open to inspection.
+3. **Code it up** (build): no wiki element named. Code the methods up yourself or make substantial modifications to the internals of the existing code.
+4. **Variations and enhancements** (extend): no wiki element named. Take on the variations and enhancements that the code leaves as exercises.
+
 ## Related Designs
 - 
 

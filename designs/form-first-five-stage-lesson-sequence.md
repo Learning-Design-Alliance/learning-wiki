@@ -39,6 +39,13 @@ A lesson-level sequence in which form precedes meaning: "learners are exposedtoo
 ### Claims
 - [Meaning First Beats Form First Posttest Vocabulary](../claims/meaning-first-beats-form-first-posttest-vocabulary.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Oral repetition** (form repetition): [Drill & Practice](../elements/drill-practice.md). Learners repeat the target words aloud as the teacher models pronunciation and provides corrections before any meaning is given.
+2. **Sentence reading aloud** (contextual practice): [Practice](../elements/practice.md). Learners read sample sentences containing the target words aloud.
+3. **Meaning explanation** (meaning explanation): [Explicit Teaching](../elements/explicit-teaching.md). The teacher explicitly explains each word's frequently used meaning, keeping the stage focused on comprehension rather than production.
+4. **Picture discussion** (elicits production): [Class Discussion](../elements/class-discussion.md). Learners discuss pictures, finally producing the new words after comprehension-focused stages.
+
 ## Related Designs
 - 
 

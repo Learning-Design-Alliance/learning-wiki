@@ -40,6 +40,16 @@ The 4Cs is a mandatory longitudinal simulation-based curriculum for approximatel
 ### Claims
 - [Idse Improves Five Of Seven Intern Attitude Areas](../claims/idse-improves-five-of-seven-intern-attitude-areas.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mixed-discipline group session** (attend): no wiki element named. Join a mandatory four-hour session in a mixed-discipline group of four.
+2. **Simulation scenario** (practice): [Simulation](../elements/simulation.md). Manage a common critical care scenario on the Sim Man 3G in about 10–15 minutes.
+3. **PEARLS debriefing** (reflect): [Debrief](../elements/debrief.md). Examine the scenario in a roughly 45-minute PEARLS-model debriefing led by a faculty dyad.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

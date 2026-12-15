@@ -43,6 +43,12 @@ The workshop pattern combines a one-hour large-group primer on decision-science 
 - [Deliberate Getting Lost Evoked Biases First Hand](../claims/deliberate-getting-lost-evoked-biases-first-hand.md) [+M]
 - [Outdoor Experiential Workshop Improved Decision Making Quiz Scores](../claims/outdoor-experiential-workshop-improved-decision-making-quiz-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Primer** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Introduces the targeted decision-science concepts before the experience.
+2. **Guided outdoor activity** (experience): no wiki element named. Has learners hike while near-peer leaders secretly enact the decision-making error.
+3. **Debrief** (reflect): [Debrief](../elements/debrief.md). Reveals the deception and collectively processes the experience, connecting it to clinical practice.
+
 ## Related Designs
 - 
 

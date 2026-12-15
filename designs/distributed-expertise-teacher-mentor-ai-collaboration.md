@@ -40,6 +40,17 @@ The article conceptualizes workshop interactions among teachers, mentors, and AI
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mentor support** (Guide): [Provide guidance](../elements/provide-guidance.md). Mentors surround the teacher's design work with cognitive, skill, and affective support such as explanation, walkthroughs, and questioning.
+2. **Prompt writing** (Externalize): no wiki element named. Teachers externalize their tacit design knowledge by writing prompts for the AI.
+3. **Prototype demonstration** (Demonstrate): [Demonstration](../elements/demonstration.md). Teachers demonstrate prototypes of the AI-powered learning technology they are designing.
+4. **Output review** (Evaluate): no wiki element named. Teachers review the AI's outputs, with the AI acting as a mediational artifact that shapes their thinking.
+5. **Knowledge integration** (Integrate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Mentor, teacher, and AI knowledge are integrated and reconfigured through the workshop interaction.
+
+## Principles Applied
+- [Distributed Cognition](../principles/distributed-cognition.md)
+
 ## Related Designs
 
 - [AI-supported e-mentoring model integrating human mentoring with AI-driven support across engagement, analysis, feedback, and reflection cycles](ai-supported-e-mentoring-model-ismael-2026.md)

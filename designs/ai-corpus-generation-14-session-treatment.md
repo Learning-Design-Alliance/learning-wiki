@@ -43,6 +43,16 @@ The intervention is a 14-session treatment in which the experimental group learn
 - [Aidc Improved Grammar Knowledge](../claims/aidc-improved-grammar-knowledge.md) [+M]
 - [Aidc Improved Willingness To Write](../claims/aidc-improved-willingness-to-write.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet AI for corpora** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Learners are introduced to AI and its role in corpus generation for language learning.
+2. **Guided practice with AI** (Familiarize): [Guided Practice](../elements/guided-practice.md). Guided practice sessions familiarize learners with AI interaction and corpus generation processes.
+3. **Explore and experiment with corpus data** (Inquire): no wiki element named. Learners move from collaborative exploration to independent experimentation with AI-generated corpus data.
+4. **Refine from corpus feedback** (Revise): [Model Revision](../elements/model-revision.md). Learners refine their approach based on corpus-analysis feedback.
+5. **Reflection periods** (Reflect): no wiki element named. Reflection periods are built into the treatment sessions.
+6. **Corpus-based writing application** (Apply): [Practice](../elements/practice.md). Learners apply corpus data to their writing assignments.
+7. **Grammatical evaluation** (Assess): [Assess performance](../elements/assess-performance.md). Learners' grammar and writing are evaluated.
+
 ## Related Designs
 - 
 

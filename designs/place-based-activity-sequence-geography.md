@@ -45,6 +45,15 @@ The experimental activities formed a multi-week sequence in which students inves
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): structuring the multi-week place-based sequence as an authentic project: investigating a real local site, consulting stakeholders, and producing solution proposals and awareness products (brochures, posters, clean-up activities) presented to an audience with feedback
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Site visit** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students take a trip to a public picnic area and note its positive and negative aspects.
+2. **Stakeholder consultation** (gather evidence): [Research](../elements/research.md). Students consult stakeholders, interviewing visitors to the local site.
+3. **Group solution proposals** (propose solutions): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Student groups create solution proposals for the site.
+4. **Negotiation with officials** (negotiate): no wiki element named. Students negotiate their proposals with officials and receive feedback.
+5. **Oral and written reports** (present): no wiki element named. Students present their work in oral and written reports.
+6. **Awareness products** (act): [Act](../elements/act.md). Students produce brochures, posters, clean-up activities and tree protection on campus.
+
 ## Related Designs
 - 
 

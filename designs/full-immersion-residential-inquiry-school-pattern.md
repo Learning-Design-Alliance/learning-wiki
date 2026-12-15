@@ -40,6 +40,14 @@ A reusable lesson/unit-level design: a residential multi-day program organized a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Morning lessons** (Ground): [Conceptual Overviews](../elements/conceptual-overviews.md). Give background on the theme through participatory lessons.
+2. **Afternoon laboratories** (Investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate experimental situations in small groups without an authority's solution.
+3. **Evening session** (Apply): no wiki element named. Carry out astronomical observation or problem solving.
+4. **Peer presentations** (Share): no wiki element named. Present work to peers for sharing knowledge.
+5. **Insight labs seminars** (Orient): no wiki element named. Close the program with seminars by young physicists oriented to science degrees.
+
 ## Related Designs
 
 - [Detector-as-common-thread course design: students progress through all stages of a real particle physics experiment](detector-common-thread-experiment-stages.md)

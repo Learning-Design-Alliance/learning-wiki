@@ -40,6 +40,12 @@ A fiber crafts course facilitated within a weekly design studio at a K-8 public 
 - [Weaving Performs Variables Conditionals Functions](../claims/weaving-performs-variables-conditionals-functions.md) [+M]
 - [Fabric Manipulation Performs Variables Conditionals Functions](../claims/fabric-manipulation-performs-variables-conditionals-functions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a craft unit** (select): no wiki element named. Students self-select into either the weaving or the fabric manipulation unit.
+2. **Plan on grid paper** (plan): [Creating Visual Representations](../elements/creating-visual-representations.md). Students draft their personal designs on grid paper before implementing them.
+3. **Craft the design** (make): no wiki element named. Students weave personal designs on looms or sew 3D shapes, tracing the checkered matrix template onto fabric.
+
 ## Related Designs
 
 - [Fiber crafts course (weaving and fabric manipulation) as a context for computational learning with middle school youth](fiber-crafts-course-computational-learning.md)

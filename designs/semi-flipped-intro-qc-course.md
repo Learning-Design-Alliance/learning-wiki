@@ -39,6 +39,15 @@ An undergraduate introductory quantum computing course taught with a "student-ce
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read ahead** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Read the quantum text and Qiskit textbook before class to come prepared.
+2. **Discuss in class** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the prepared material in small groups or as a class.
+3. **Work problems and answer questions** (apply): [In-Class Activities](../elements/in-class-activities.md). Work problems and answer questions in small groups or as a class.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

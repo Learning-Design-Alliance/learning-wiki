@@ -46,6 +46,13 @@ A structured programme embedding comics in Slovene language and art lessons for 
 ## Patterns Used
 - [Narrative-Based Learning](../patterns/narrative-based-learning.md): sequencing pupils from studying comics' characteristics as exemplars to creating their own comics and working back with literary texts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study comics' characteristics** (Exemplars): no wiki element named. Learns comics' basic characteristics and speech bubbles as exemplars.
+2. **Create comics** (Production): [Creating Visual Representations](../elements/creating-visual-representations.md). Creates their own comics applying the characteristics studied.
+3. **Detect text incoherence** (Error analysis): no wiki element named. Detects incoherence in texts.
+4. **Work with literary texts** (Application): no wiki element named. Works actively with literary texts.
+
 ## Related Designs
 - 
 

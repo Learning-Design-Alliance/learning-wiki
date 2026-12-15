@@ -43,6 +43,20 @@ A design framework in which MR applications for hands-on STEM experiments are de
 - [Novice Expert Gaze Differences Electric Circuit](../claims/novice-expert-gaze-differences-electric-circuit.md) [+M]
 - [Mental Model Diversity Correlates With Electricity Expertise](../claims/mental-model-diversity-correlates-with-electricity-expertise.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sort novices and experts** (profile learners): [Audience Analysis](../elements/audience-analysis.md). Divide participants into novices and experts via a conceptual knowledge test.
+2. **Eye-tracked experimentation** (capture approaches): [Experimentation](../elements/experimentation.md). Capture the overview-building and problem-solving phases of the hands-on experiment with eye-tracking.
+3. **Semi-structured interviews** (elicit mental models): no wiki element named. Interview participants on their approaches, mental models and wishes for the MR application.
+4. **Joint evaluation** (analyze data): no wiki element named. Jointly evaluate knowledge, models, eye-tracking and interviews into areas of interest, gaze heatmaps and learning paths.
+5. **MR design** (design application): no wiki element named. Design the MR application from step 4 findings, applying CTML principles to avoid cognitive overload.
+6. **Implementation** (build application): no wiki element named. Implement the designed MR application.
+7. **Usability study** (test with users): no wiki element named. Run a usability study with think-aloud and a system usability scale.
+8. **Revision** (iterate design): no wiki element named. Revise the MR application, with the usability-revision cycle repeatable.
+
+## Principles Applied
+- [User-Centered Design for Learning](../principles/user-centered-design-for-learning.md)
+
 ## Related Designs
 - 
 

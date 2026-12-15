@@ -40,6 +40,11 @@ Before teaching about disparities, the teacher is directed to diagnose the learn
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnose the need** (diagnose): [Audience Analysis](../elements/audience-analysis.md). The teacher applies the four-way taxonomy to each case to identify whether the need is a knowledge gap, inadequate skill, attitude barrier, or adverse circumstance.
+2. **Teach to the diagnosis** (teach): no wiki element named. The teacher selects the teaching strategy matched to the diagnosed need category.
+
 ## Related Designs
 - 
 

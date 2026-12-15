@@ -40,6 +40,16 @@ The authors developed a course and methodic recommendations on material of Engli
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge tasks** (build knowledge): [Practice Testing](../elements/practice-testing.md). Learners work test and creative tasks covering lexical and grammatical material.
+2. **Speech situations** (apply language): [Application](../elements/application.md). Learners use language material to express their thoughts in dialogues and monologues.
+3. **Heuristic analysis** (guide discovery): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners analyze problems, see the structure of an object, and weigh alternative decisions with heuristic methods.
+4. **New solutions** (create solutions): [Solution Development](../elements/solution-development.md). Learners create essentially new ways of solving a problem.
+5. **Game activity** (engage playfully): no wiki element named. Learners use elements of game activity in their language work.
+6. **Question-answer control** (check learning): [Formative Assessment](../elements/formative-assessment.md). Learners answer questions as a form of control over their progress.
+7. **Creative performance** (demonstrate independence): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners show their formed creative independence by making up dialogues, writing compositions and letters, and translating texts and verses.
+
 ## Related Designs
 
 - [Didactic model for forming students' creative independence in foreign-language teaching](didactic-model-creative-independence-foreign-language.md)

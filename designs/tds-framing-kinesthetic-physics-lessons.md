@@ -38,6 +38,12 @@ The article uses Brousseau's Theory of Didactical Situations (TDS), a design and
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Adidactical situation** (engage): [Problem Scenario](../elements/problem-scenario.md). Students autonomously take on a novel problem with specified solution conditions and an expected progression towards the knowledge.
+2. **Milieu feedback** (refine): no wiki element named. Learners refine their concepts through feedback from the material and social milieu rather than from the teacher.
+3. **Institutionalization** (formalize): no wiki element named. Only after the adidactical situation has run does the class turn to the teacher to make the knowledge official.
+
 ## Related Designs
 - 
 

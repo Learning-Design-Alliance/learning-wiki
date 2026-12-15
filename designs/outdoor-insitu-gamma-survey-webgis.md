@@ -41,6 +41,14 @@ A 4-hour outdoor activity in which students wear the NaI(Tl) detector in a backp
 ### Claims
 - Ground Coverage Dependent Radionuclide Concentrations [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Survey setup** (orient): no wiki element named. Start from a pre-loaded map of measurement points in Google Maps, using the GammaTOUCH app and adhering to the acquisition procedure.
+2. **Field acquisition** (collect data): [Research](../elements/research.md). Wear the NaI(Tl) detector in a backpack and perform 180 s acquisitions at sampling points covering different ground coverage types, recording GPS coordinates, photos and measurement IDs.
+3. **Convert to concentrations** (analyze): [Data Analysis](../elements/data-analysis.md). Convert the acquired results to K, U and Th concentrations via the Window Analysis Method.
+4. **Share on Web-GIS** (share): [Act](../elements/act.md). Share the results as a kml file on an open access Web-GIS platform.
+5. **Discuss spatial patterns** (discuss): [Class Discussion](../elements/class-discussion.md). Discuss the shared results to understand how radioactivity is spatially distributed and how it relates to the ground coverage type.
+
 ## Related Designs
 - 
 

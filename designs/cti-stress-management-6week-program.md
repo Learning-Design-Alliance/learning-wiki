@@ -40,6 +40,14 @@ The CTI is a 6-week program (2 hours, twice per week) for undergraduates with hi
 - [Cti Reduces Stress Posttest Adult Education Undergraduates](../claims/cti-reduces-stress-posttest-adult-education-undergraduates.md) [+M]
 - [Cti Stress Reduction Persists Followup](../claims/cti-stress-reduction-persists-followup.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Determine learning objectives** (sets objectives): no wiki element named. Determines the learning objectives that guide participants towards thinking critically so they could deal with stress.
+2. **Teach through questioning** (teaches): [Structured Questioning](../elements/structured-questioning.md). Teaches critical thinking strategies through Socratic questioning, generating, reasoning, analyzing, inferring, evaluating, and interpreting.
+3. **Practice before assessment** (practices): no wiki element named. Has participants practice the critical thinking skills before assessment of their learning.
+4. **Review, refine, and improve** (refines): no wiki element named. Has participants review, refine, and improve their thinking.
+5. **Provide feedback and assessment of learning** (assesses): [Provide Feedback](../elements/provide-feedback.md). Provides feedback and assessment of learning, with stress measured on the 10-item Perceived Stress Scale.
+
 ## Related Designs
 - 
 

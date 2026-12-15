@@ -41,6 +41,13 @@ The programme taught speaking skills through "nine units comprising eleven lesso
 ### Claims
 - [Three Phase Task Based Cognitive Speaking Strategy](three-phase-task-based-cognitive-speaking-strategy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Function-focused unit** (orient): no wiki element named. Works through a unit organised around one main spoken function or genre.
+2. **Communicative tasks** (practice): [In-Class Activities](../elements/in-class-activities.md). Performs tasks such as describing and finding differences across the lessons.
+3. **Peer exchange and narration** (interact): [Peer Interaction](../elements/peer-interaction.md). Exchanges information in information-gap tasks and narrates stories to peers.
+4. **Role-play** (perform): [Role-Playing](../elements/role-playing.md). Enacts social and interactional spoken functions through role-play.
+
 ## Related Designs
 - 
 

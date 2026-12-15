@@ -44,6 +44,14 @@ The whisper exam is a summative assessment in which third-year medical students 
 - [Whisper Exam Feasible Summative Collaborative Assessment](../claims/whisper-exam-feasible-summative-collaborative-assessment.md) [+M]
 - [Whisper Exam Teamwork Constructive Enjoyable](../claims/whisper-exam-teamwork-constructive-enjoyable.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preceding lab course** (prepare): [Case-Based Learning](../elements/case-based-learning.md). Completes the case-based laboratory course in hygiene, microbiology and virology that covers the assessed learning objectives.
+2. **Pairing** (team up): no wiki element named. Partners with a seatmate from the preceding laboratory course for the examination.
+3. **Key-feature questions** (respond): no wiki element named. Works through four clinical case vignettes comprising 20 key-feature questions in the 60-minute digital exam.
+4. **Whisper consensus** (agree): [Consensus Discussion](../elements/consensus-discussion.md). Discusses each item at low voice with the partner and settles on one joint final response.
+5. **Team scoring** (certify): [Assess performance](../elements/assess-performance.md). Is passed or failed together with the partner against the cut score of 12 of 20 correct answers.
+
 ## Related Designs
 - 
 

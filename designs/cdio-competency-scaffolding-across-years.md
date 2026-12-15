@@ -41,6 +41,18 @@ The article describes acquiring CDIO competencies through instructional scaffold
 ### Claims
 - [Cdio Ilb Three Course Block Structure](cdio-ilb-three-course-block-structure.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First-year I-O foundation** (foundations): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Starts with implement-operate competencies only, the simplest slice of the CDIO cycle.
+2. **First ILB project (term 2)** (apply): [Whole-task performance](../elements/whole-task-performance.md). Carries out a 16-credit hands-on group project as a first full design experience.
+3. **Gap year** (breathe): no wiki element named. Steps away from major project work before the next ILB so the load does not pile up.
+4. **Second and third year D-I-O** (extend): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Adds design competencies on top of the first-year implement-operate base.
+5. **Second and third ILB projects (terms 4 and 6)** (escalate): [Whole-task performance](../elements/whole-task-performance.md). Takes on progressively harder CDIO-ILB projects across the middle years.
+6. **Fourth-year C-D-I-O integration** (integrate): no wiki element named. Brings the whole conceive-design-implement-operate cycle together in the final year.
+
+## Principles Applied
+- [Sequencing](../principles/sequencing.md)
+
 ## Related Designs
 - 
 

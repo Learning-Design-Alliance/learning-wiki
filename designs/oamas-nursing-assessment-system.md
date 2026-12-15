@@ -41,6 +41,15 @@ The course team developed a comprehensive assessment and evaluation system combi
 ### Claims
 - [Oamas Blended Course Design Pattern](oamas-blended-course-design-pattern.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **In-class question-answer** (recall practice): [Retrieval Practice](../elements/retrieval-practice.md). Answers questions in class as a weighted process evaluation.
+2. **Chapter quiz** (check understanding): [Quizzes](../elements/quizzes.md). Completes a chapter quiz for process evaluation.
+3. **Topic discussion** (elaborate ideas): no wiki element named. Takes part in graded topic discussion.
+4. **Group activities** (collaborate): no wiki element named. Works with classmates on weighted group activities.
+5. **Clinical noviceship** (perform clinically): no wiki element named. Demonstrates nursing practice in the clinical noviceship.
+6. **Final exam** (certify mastery): [Final Exam](../elements/final-exam.md). Sits the cumulative final exam carrying most of the grade.
+
 ## Related Designs
 - 
 

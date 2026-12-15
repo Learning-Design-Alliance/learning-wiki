@@ -42,6 +42,15 @@ The animation project is the parental engagement component of Mind the Gap: "fiv
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Invite a grown-up** (recruit): no wiki element named. Each child invites a parent or guardian to the workshops via a wanted poster aimed at fathers and male guardians.
+2. **Plan the story** (plan): no wiki element named. Family pairs plan the story their animated film will tell.
+3. **Watch modelling** (model): [Modeling](../elements/modeling.md). The practitioner models the animation techniques families will go on to use.
+4. **Trial the equipment** (practise): no wiki element named. Families trial the equipment and try animation techniques hands-on with practitioner support.
+5. **Film and edit** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Children and their parents film and edit their animated film together.
+6. **Set goals and reflect** (reflect): [Self-Assessment](../elements/self-assessment.md). Goal and reflection sheets standardise the metacognitive elements as the practitioner helps participants reflect on how they are learning.
+
 ## Related Designs
 - 
 

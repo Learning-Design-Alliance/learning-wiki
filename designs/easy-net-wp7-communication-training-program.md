@@ -44,6 +44,15 @@ A 2-month communication training course for a 10-member clinical audit team, div
 - [Training Increased Communication Knowledge Scores](../claims/training-increased-communication-knowledge-scores.md) [+M]
 - [Communication Training Improved Ici Audit Team](../claims/communication-training-improved-ici-audit-team.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline questionnaire** (assess baseline): [Assess performance](../elements/assess-performance.md). Complete a questionnaire before training so the course's effectiveness can be evaluated against a later measure.
+2. **Advance familiarization** (familiarize): [Assigned Readings](../elements/assigned-readings.md). Read the training materials e-mailed beforehand to get familiar with the upcoming topics.
+3. **Lectures** (present concepts): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend face-to-face lectures by specialized psychologists covering verbal, paraverbal, and nonverbal communication, listening, styles, and group dynamics.
+4. **Focus groups** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Take part in focus-group discussions on the communication topics during the training phase.
+5. **Role-play workshops** (practice): [Role-Playing](../elements/role-playing.md). Rehearse real-life communication problems through role-playing activities in the workshops.
+6. **Post-course questionnaire** (measure change): [Summative Assessment](../elements/summative-assessment.md). Complete a questionnaire after the course so the training's effectiveness can be evaluated.
+
 ## Related Designs
 - 
 

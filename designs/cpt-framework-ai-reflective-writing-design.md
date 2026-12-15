@@ -43,6 +43,15 @@ The Cognitive Process Theory of writing (CPT) conceptualizes writing as an inter
 - [Cpt Scaffolding Improves Reflection Depth During Tool Use](../claims/cpt-scaffolding-improves-reflection-depth-during-tool-use.md) [+M]
 - [Limited Transfer Delayed Post Test Reflection](../claims/limited-transfer-delayed-post-test-reflection.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Planning** (Generate and organize ideas): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Uses the CA to support idea generation and organization before writing.
+2. **Translation** (Turn ideas into text): [Writing Prompts](../elements/writing-prompts.md). Uses the sidebar and extracted key concepts to help convert planned ideas into coherent reflective text.
+3. **Reviewing** (Evaluate the written text): [Provide Feedback](../elements/provide-feedback.md). Uses the writing feedback page to evaluate structure and depth of the reflective text.
+
+## Principles Applied
+- [Process-based Writing](../principles/process-based-writing.md)
+
 ## Related Designs
 - 
 

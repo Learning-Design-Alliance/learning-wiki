@@ -43,6 +43,12 @@ A recurring component of the first hour of each lab section in a first-semester 
 ### Claims
 - [Reflection Responses Classify By Orientation And Major](../claims/reflection-responses-classify-by-orientation-and-major.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem launch** (present): [Problem Presentation](../elements/problem-presentation.md). Introduce a context-rich problem to each lab group at the start of the lab period.
+2. **Group solving with support** (guide): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Have groups of two or three students cooperatively solve the problem while the instructor and learning assistant tutor verbally.
+3. **Written self-diagnosis** (reflect): [Individual Reflection](../elements/individual-reflection.md). Submit written reflections, using a rubric, on which part of the problem-solving process they struggled with.
+
 ## Related Designs
 
 - [Weekly pre-laboratory cooperative group problem-solving exercise with metacognitive self-monitoring rubric](prelab-group-problem-solving-metacognitive-rubric-exercise.md)

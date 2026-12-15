@@ -45,6 +45,17 @@ The article proposes a co-mentorship model in which AI tools and human mentors p
 - [Ai Error Debugging Builds Student Skepticism](../claims/ai-error-debugging-builds-student-skepticism.md) [+W]
 - [Three Ai Failure Modes Project Based Learning](../claims/three-ai-failure-modes-project-based-learning.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem framing** (frame): [Problem Scenario](../elements/problem-scenario.md). Human mentors frame the project problem and supply domain intuition and a complete project vision.
+2. **Tactical implementation** (scaffold): [Provide guidance](../elements/provide-guidance.md). AI provides just-in-time tactical support with code scaffolding, hyperparameter suggestions, and quick explanations.
+3. **Debugging AI errors** (critique): no wiki element named. Students debug AI errors and critically evaluate AI outputs, building skepticism.
+4. **Validation of AI outputs** (validate): no wiki element named. Human mentors with domain expertise validate AI outputs and strategic decisions.
+5. **Conceptual mentoring** (explain): [Coaching](../elements/coaching.md). With routine tasks handled by AI, human mentors focus on higher-level reasoning and conceptual explanation.
+
+## Principles Applied
+- [Mentoring and Coaching](../principles/mentoring-and-coaching.md)
+
 ## Related Designs
 - 
 

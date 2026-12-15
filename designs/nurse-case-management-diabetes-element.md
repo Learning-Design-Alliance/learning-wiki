@@ -39,6 +39,13 @@ Case management in this article follows a model including "basic assessment; imp
 ### Claims
 - [Se Cm Added To Dsme Greater Hba1C Reduction T2Dm](../claims/se-cm-added-to-dsme-greater-hba1c-reduction-t2dm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Basic assessment** (assess): no wiki element named. Starts case management with a basic assessment of the participant.
+2. **Improvement planning** (plan): no wiki element named. Builds an improvement plan for the participant's self-management.
+3. **Monthly follow-up** (support): no wiki element named. Sustains implementation of the plan through monthly office and telephone sessions with the nurse case manager.
+4. **Quarterly group sessions** (demonstrate): [Demonstration](../elements/demonstration.md). Joins group sessions every 3 months on realistic activity and nutrition, goal setting, barrier strategies, and food preparation demonstrations.
+
 ## Related Designs
 - 
 

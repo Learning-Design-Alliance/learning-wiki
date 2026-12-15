@@ -45,6 +45,14 @@ The module's instructional design cycles students through active, learner-center
 ### Claims
 - [Readiness Module Osce Gains Five Outcomes](../claims/readiness-module-osce-gains-five-outcomes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario analysis** (case framing): [Case-Based Learning](../elements/case-based-learning.md). Analyze realistic skills-based clinical cases for the station theme.
+2. **Small-group discussion** (explores ideas): [Peer Discussion](../elements/peer-discussion.md). Discuss the scenario in structured small groups.
+3. **Simulation practice** (builds skill): [Simulation](../elements/simulation.md). Practice skills on models and with standardized patients in the practitioner role.
+4. **Peer observation** (gives feedback): [Peer Review](../elements/peer-review.md). Alternating into the observer/evaluator role, observe a practicing peer with a structured checklist and give feedback.
+5. **Reflective debriefing** (consolidates learning): [Debrief](../elements/debrief.md). Reflect with the instructor to close the gap between knowledge and performance.
+
 ## Related Designs
 - [Clinical Readiness Module Pediatric Dentistry](clinical-readiness-module-pediatric-dentistry.md)
 

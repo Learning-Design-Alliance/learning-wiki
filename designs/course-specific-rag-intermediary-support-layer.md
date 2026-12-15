@@ -42,6 +42,16 @@ The article proposes that course-specific RAG systems occupy an intermediary spa
 - [Students Avoid Help Seeking Despite Need](../claims/students-avoid-help-seeking-despite-need.md) [+M]
 - [Students Prefer Independent Problem Solving First](../claims/students-prefer-independent-problem-solving-first.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Independent attempt** (attempts alone): no wiki element named. The student first works through the problem on their own before turning to any support channel.
+2. **Ask the course-specific RAG** (guides): [Provide guidance](../elements/provide-guidance.md). The student initiates help-seeking by asking Beacon for private, immediate guidance grounded in approved teaching materials.
+3. **Engage formal academic support** (hands off): no wiki element named. With confidence built and initial guidance in hand, the student takes remaining needs to lecturers or tutors.
+
+## Principles Applied
+- [Help Seeking](../principles/help-seeking.md)
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 
 - [Four educational design objectives for course-specific AI support: course-specificity, independent learning, transparency and trust, and complementing existing teaching](four-design-objectives-course-specific-ai.md)

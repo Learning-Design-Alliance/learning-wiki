@@ -42,6 +42,12 @@ At the master's level, the department pairs education study with disciplinary sp
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): having candidates study education and their special subject separately, then combine both in one integrative artifact—a thesis on the special subject discussed in light of educational principles
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Education study** (foundation): no wiki element named. Devote about one-half of their time to studying the subject of education.
+2. **Specialization study** (specialize): no wiki element named. Devote the other half of their time to the outside subject in which they wish to specialize.
+3. **Integrative thesis** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Write a thesis on the special subject that discusses it in the light of educational principles.
+
 ## Related Designs
 
 - [Vermont education program pattern combining education courses, two outside subjects, secondary methods, and an educational thesis](uvm-education-requirements-pattern.md)

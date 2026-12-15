@@ -40,6 +40,13 @@ The feedback system is a Hybrid-AI framework that "combines data-driven forecast
 ### Claims
 - Propact Dyadic Forecast Driven Adaptivity Framework [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pair debugging** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Work in dyads pair programming on debugging tasks.
+2. **State forecasting** (monitor): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Have JVA, JME, and ME predicted over a 30-second horizon and discretized against personal resting baselines.
+3. **Triggered feedback** (intervene): [Provide Feedback](../elements/provide-feedback.md). Receive one of five feedback tools, chosen by a top-down hierarchical policy, when predicted states hit predefined trigger conditions.
+4. **Last-resort hint** (scaffold): [Provide guidance](../elements/provide-guidance.md). Get a task-based hint only when less intrusive scaffolds fail under sustained extreme mental effort.
+
 ## Related Designs
 
 - [Hybrid micro-level personalization framework combining learner-driven preferences with system-driven Bloom's Taxonomy cognitive assessment](hybrid-micro-personalization-framework.md)

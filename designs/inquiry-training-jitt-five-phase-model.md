@@ -41,6 +41,17 @@ The article describes an instructional model that combines the Inquiry Training 
 ### Claims
 - [It Jitt Higher Problem Solving Than Cooperative](../claims/it-jitt-higher-problem-solving-than-cooperative.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Expose Problems** (pre-class exposure): [Problem Presentation](../elements/problem-presentation.md). Expose learners to problems via pre-class web assignments so classroom time can start from the experiment phase.
+2. **Find Problems** (hypothesis formulation): [Prediction](../elements/prediction.md). Have learners find problems by formulating hypotheses before in-class work.
+3. **Experiment in Class** (data and experiments): [Experimentation](../elements/experimentation.md). Review data and conduct experiments in class with the lecturer acting as facilitator and director.
+4. **Formulate Explanations** (organize and explain): no wiki element named. Organize findings and formulate explanations for the phenomena investigated.
+5. **Analyze the Process** (present and reflect): no wiki element named. Analyze the research process through student presentations to peers.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

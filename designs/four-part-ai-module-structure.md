@@ -41,6 +41,13 @@ The article's modules for high schools are split into four parts: Part 0 reviews
 - [Ai Projects Foster Creativity](../claims/ai-projects-foster-creativity.md) [+W]
 - [Ai Learning Motivates Stem Students](../claims/ai-learning-motivates-stem-students.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Part 0: Background review** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Reviews course background material in the context of the module's problem.
+2. **Part 1: Data collection and exploration** (explore data): [Data Analysis](../elements/data-analysis.md). Covers collection and exploration of relevant datasets through data visualization and feature engineering.
+3. **Part 2: Model design and training** (build model): [Experimentation](../elements/experimentation.md). Covers design and training of an AI model or experimenting with an existing model.
+4. **Part 3: Real-world application** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Applies the AI model to real-world situations to obtain tangible results.
+
 ## Related Designs
 - 
 

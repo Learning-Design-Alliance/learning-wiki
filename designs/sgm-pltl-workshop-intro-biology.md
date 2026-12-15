@@ -46,6 +46,15 @@ The SGM program is a PLTL-model supplement to two team-taught introductory biolo
 - [Sgm Attendance Urm Higher](../claims/sgm-attendance-urm-higher.md) [+M]
 - [Pltl Sgm Urm Persistence Equal Non Urm](../claims/pltl-sgm-urm-persistence-equal-non-urm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (receive instruction): no wiki element named. Attends the introductory biology lectures that the SGM workshops supplement.
+2. **Workshop** (collaborate): [Team-Based Inquiry](../elements/team-based-inquiry.md). Works in groups of three to seven on faculty-generated challenge questions.
+3. **Pre-quiz session** (rehearse): no wiki element named. Attends pre-quiz sessions in addition to the twice-weekly workshops.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ A virtual emergency department built in Second Life in which the examinee's phys
 ### Claims
 - [Virtual Traditional Oral Exam No Significant Performance Difference](../claims/virtual-traditional-oral-exam-no-significant-performance-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the virtual ED** (situate): [Simulation](../elements/simulation.md). Enters a Second Life virtual emergency department as their physician avatar from a remote location.
+2. **Interview the patient avatar** (role-play): [Role-Playing](../elements/role-playing.md). Interviews a patient avatar controlled by the remote faculty proctor.
+3. **Review diagnostic data** (inform): [Data Analysis](../elements/data-analysis.md). Reads vital signs, laboratory reports, and imaging displayed in-world in real time to guide clinical reasoning.
+4. **Scored mock oral exam** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Completes the full mock oral examination scored with ABEM instruments.
+
 ## Related Designs
 - 
 

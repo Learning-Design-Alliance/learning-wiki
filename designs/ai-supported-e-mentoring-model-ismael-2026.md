@@ -41,6 +41,16 @@ The article proposes a dynamic, iterative e-mentoring system in which pre-servic
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engagement** (generate inputs): no wiki element named. Generate inputs through learning activities, teaching practice, and reflective interaction.
+2. **AI analysis and feedback** (analyze inputs): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Have the AI system analyze their inputs and receive personalized feedback built on that analysis.
+3. **Human mentoring** (mentor guidance): no wiki element named. Receive contextual guidance and socio-emotional support from human mentors alongside the AI-driven feedback.
+4. **Reflection** (reflect, iterate): no wiki element named. Reflect on their practice and cycle back through the iterative engagement-analysis-feedback-reflection loop.
+
+## Principles Applied
+- [Technology should augment, not supplant, learning processes in student-centered environments](../principles/technology-augments-not-supplants-processes.md)
+
 ## Related Designs
 
 - [Three-phase practicum e-mentoring cycle: pre-practicum preparation, during-practicum supported practice, post-practicum reflection](three-phase-practicum-e-mentoring-cycle.md)

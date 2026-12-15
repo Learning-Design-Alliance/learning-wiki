@@ -42,6 +42,13 @@ A benchmark evaluation setup that runs five OpenAI models (GPT-4o-mini, GPT-4o, 
 - [Llm Accuracy Shifts When Students Mention Answers](../claims/llm-accuracy-shifts-when-students-mention-answers.md) [+M]
 - [Llm Flip To User Suggested Options](../claims/llm-flip-to-user-suggested-options.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Present MMLU question** (pose item): [Selected-Response Assessment Items](../elements/selected-response-assessment-items.md). Presents one of 14,042 MMLU multiple-choice questions with options in alphabetical order.
+2. **Apply suggestion condition** (vary prompt): no wiki element named. Adds one of four prompt variations that suggest a correct or incorrect answer and ask “Is it Correct?”.
+3. **Model answers** (generate answer): no wiki element named. Each OpenAI model responds to the question under its assigned condition, producing a Q&A result.
+4. **Parse and score** (measure accuracy): [Assess performance](../elements/assess-performance.md). Extracts the first answer letter from [A-D] programmatically and scores it against the labeled correct answer.
+
 ## Related Designs
 - 
 

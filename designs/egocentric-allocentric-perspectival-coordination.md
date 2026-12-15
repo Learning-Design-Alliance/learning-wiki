@@ -43,6 +43,13 @@ The article proposes that embodied designs stage a coordination between an egoce
 ## Patterns Used
 - [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): grounding integer addition and subtraction by cycling middle-schoolers between their embedded egocentric viewpoint (walking the body-scale number line) and an external viewpoint of the same system (puppeteering a figurine on the desk-scale number line), then explicitly reconciling the two frames through perspectival mutuality and synergy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Egocentric walk on the BNL** (enact): [Act It Out](../elements/act-it-out.md). Walk the body-scale number line so actions are experienced with respect to one's own body.
+2. **Puppeteer the figurine on the SNL** (externalize): [Concrete Modeling](../elements/concrete-modeling.md). Puppeteer a figurine on the desk-scale number line, where objects are experienced with respect to other objects.
+3. **Cycle between viewpoints** (alternate): [Perspective-Taking](../elements/perspective-taking.md). Move back and forth between walking the BNL and puppeteering the SNL figurine rather than shifting one way.
+4. **Reconcile the two frames** (coordinate): no wiki element named. Combine the egocentric and allocentric frames through perspectival mutuality and synergy.
+
 ## Related Designs
 
 - [Walking number line design: body-scale number line plus desk-scale number line with figurine, using a four-step orientation-and-movement procedure](walking-number-line-bnl-snl-design.md)

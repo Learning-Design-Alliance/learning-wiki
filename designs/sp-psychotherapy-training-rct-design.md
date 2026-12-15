@@ -42,6 +42,14 @@ The protocol specifies a single-center RCT in which "In each experiment, 68 bach
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Random assignment** (allocate): no wiki element named. Students are randomly assigned 1:1 to the experimental and control groups.
+2. **Baseline role-play** (pretest): [Role-Playing](../elements/role-playing.md). Completes a first 20-minute role-play, videotaped to capture baseline competence.
+3. **Post role-play** (posttest): [Role-Playing](../elements/role-playing.md). Completes a second 20-minute videotaped role-play as the post measurement.
+4. **Follow-up role-play** (retention check): [Role-Playing](../elements/role-playing.md). Completes a third 20-minute videotaped role-play at the 3-month follow-up.
+5. **Blinded competence rating** (assess): [Assess performance](../elements/assess-performance.md). Independent raters blinded to condition score the videotaped performances on standardized competence measures.
+
 ## Related Designs
 - 
 

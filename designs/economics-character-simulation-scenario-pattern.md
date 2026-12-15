@@ -41,6 +41,16 @@ The article's simulation is a lesson-level role-play design in which students ac
 - [Simulation Improves Character Education Economics](../claims/simulation-improves-character-education-economics.md) [+M]
 - [Simulation Character Very Good Category](../claims/simulation-character-very-good-category.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rules** (frame): no wiki element named. Set the scenario rules under which students choose roles and the simulation pauses and resumes.
+2. **Players** (adopt roles): [Role-Playing](../elements/role-playing.md). Take on a good or bad economic-actor role as buyer/consumer, seller/producer, or government.
+3. **Situation scenes** (enact): [Simulation](../elements/simulation.md). Play through staged economic situations such as honest transactions, cheating, monopoly/oligopoly actions, and government control.
+4. **Pause and suggest** (correct): [Provide Feedback](../elements/provide-feedback.md). Stop the simulation when a mistake occurs, receive teacher suggestions, and resume the activity.
+
+## Principles Applied
+- [Character Education](../principles/character-education.md)
+
 ## Related Designs
 - 
 

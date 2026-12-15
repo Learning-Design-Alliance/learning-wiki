@@ -41,6 +41,17 @@ A three-section workshop design in which beginners trace the fundamental researc
 ### Claims
 - [Difficult But Interesting Workshop Ratings](../claims/difficult-but-interesting-workshop-ratings.md) [+M]
 
+## Patterns Used
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): making the invisible, probabilistic collision mechanism behind Brownian motion experienceable by having students play a dice-game random walk whose outcomes they compare against the Tracker movies and then map onto molecular motion and protein dynamics in cells
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set a problem** (orient): [Question Formulation](../elements/question-formulation.md). Beginners set the research problem they will pursue through the workshop.
+2. **Quantitative analysis** (analyze): [Data Analysis](../elements/data-analysis.md). Students analyze Brownian-particle movies in Tracker to examine random motion quantitatively.
+3. **Build a hypothesis** (hypothesize): no wiki element named. Students form a collision hypothesis to explain the observed Brownian motion.
+4. **Verify with a simple model** (verify): [Experimentation](../elements/experimentation.md). Students run a dice-game random-walk experiment to test their hypothesis.
+5. **Connect to cells** (transfer): no wiki element named. Students connect the random-walk result to protein dynamics in cells.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The article's rationale for distractors is cognitive conflict: distractor lines 
 ### Claims
 - [Proof Blocks Distractors No Significant Gain](../claims/proof-blocks-distractors-no-significant-gain.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Write the proof** (practice): no wiki element named. Writes a proof by induction, choosing among proof lines.
+2. **Hit a distractor** (provoke conflict): [Cognitive Conflict](../elements/cognitive-conflict.md). Selects a distractor line tied to a common misconception and experiences cognitive conflict.
+3. **Targeted feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Gets targeted feedback explaining why the selected distractor line is incorrect.
+4. **Resolve and assimilate** (consolidate): no wiki element named. Figures out or is told which proof line is correct, assimilating the knowledge.
+
 ## Related Designs
 - 
 

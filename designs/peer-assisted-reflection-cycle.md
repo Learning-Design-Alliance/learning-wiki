@@ -44,6 +44,14 @@ PAR is a formative-assessment-based approach in which students use peer feedback
 ## Patterns Used
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): running its weekly cycle as repeated produce–self-assess–peer-feedback–revise iterations on open-ended homework, with students submitting a packet of initial attempt, reflection, peer feedback, and revised work each week
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Independent problem attempt** (produce): [Individual Response](../elements/individual-response.md). Completes an open-ended homework problem outside of class.
+2. **Confidence self-reflection** (self-assess): [Self-Assessment](../elements/self-assessment.md). Reflects on the solution attempt by indicating confidence.
+3. **Peer feedback exchange** (exchange feedback): [Peer Feedback](../elements/peer-feedback.md). Trades the initial attempt with a peer and exchanges feedback during class.
+4. **Revision** (revise): [Revision](../elements/revision.md). Revises the work outside of class in light of the peer feedback.
+5. **Packet submission** (submit): [Submission](../elements/submission.md). Submits a packet of initial attempt, reflection, peer feedback, and revised work at the end of the week-long cycle.
+
 ## Related Designs
 - 
 

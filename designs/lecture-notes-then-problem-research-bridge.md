@@ -40,6 +40,11 @@ The package pairs each computational assignment with handbook theory chapters, m
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read the theory** (prepare): [Assigned Readings](../elements/assigned-readings.md). Reads the handbook theory chapters paired with each assignment to build intuition before problem-solving.
+2. **Attempt the problem** (apply): [Practice](../elements/practice.md). Attempts the computational assignment, applying the theory just studied.
+
 ## Related Designs
 - 
 

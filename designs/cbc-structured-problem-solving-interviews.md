@@ -42,6 +42,12 @@ CBC casework proceeds through "a series of stages comprised of meetings coupled 
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running the consultation as a staged problem-solving cycle — needs identification (understand the problem), co-constructed plan development and implementation (devise and carry out the plan), and plan evaluation (look back) — adapted from student instruction to teacher-parent behavioral intervention planning
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs Identification/Analysis Interview** (identify needs): [Interviews](../elements/interviews.md). Identifies and analyzes the student's behavioral needs while building on strengths.
+2. **Plan Development and Implementation Interview** (co-construct plans): [Interviews](../elements/interviews.md). Co-constructs intervention plans with teachers and parents and carries them out.
+3. **Plan Evaluation Interview** (evaluate progress): [Interviews](../elements/interviews.md). Evaluates the intervention plans and the student's progress.
+
 ## Related Designs
 
 - [Four-week antenatal orientation interviews training delivered through home visits to prospective parent couples](antenatal-orientation-interviews-training.md)

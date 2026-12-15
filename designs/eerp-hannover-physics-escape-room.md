@@ -46,6 +46,14 @@ A spectral educational escape room in physics covering mechanics, optics, electr
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): running the physics review as a time-boxed, story-framed escape room in which vet students solve a sequential chain of mandatory and optional physics puzzles whose answers are checked and scored by victory points
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the story-framed room** (Frame): no wiki element named. Begin a time-boxed, story-framed escape room challenge with a clear objective.
+2. **Solve mandatory physics puzzles** (Core activity): [Learning Mechanic](../elements/learning-mechanic.md). Work through the sequential chain of mandatory physics puzzles across the disciplines.
+3. **Take on optional Eurogame puzzles** (Extend): no wiki element named. Optionally attempt extra Eurogame puzzles to earn additional victory points.
+4. **Have answers checked and scored** (Score): [Assess performance](../elements/assess-performance.md). Have puzzle answers checked and scored by the victory point system.
+5. **Pass or fail the examination** (Certify): [Summative Assessment](../elements/summative-assessment.md). Complete the ERP examination, which is judged only as pass or fail.
+
 ## Related Designs
 - 
 

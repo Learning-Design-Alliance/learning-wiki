@@ -39,6 +39,15 @@ The PUMP (Pittsburgh Urban Mathematics Project) Algebra curriculum embedded the 
 ### Claims
 - [Algebra Tutor 1997 15 100 Percent Gains](../claims/algebra-tutor-1997-15-100-percent-gains.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): running the Algebra Cognitive Tutor as the software-tutoring strand of the course, with students working under the tutor in the computer lab two days a week while classroom instruction handles the rest
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Classroom algebra days** (Core instruction): no wiki element named. Work through the redesigned non-technology text materials in collaborative classroom practices three days a week.
+2. **Computer-lab tutoring days** (Tutored practice): [Provide guidance](../elements/provide-guidance.md). Use the Algebra Cognitive Tutor in the computer lab on the other two days of the week.
+3. **Redesigned assessments** (Assess mastery): [Assess performance](../elements/assess-performance.md). Complete the new kinds of assessments built into the redesigned course.
+
 ## Related Designs
 - 
 

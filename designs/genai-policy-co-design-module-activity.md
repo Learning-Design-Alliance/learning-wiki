@@ -43,6 +43,14 @@ A 3-4-week course module on GenAI in education within an undergraduate course, T
 ### Claims
 - [Genai Policy Interconnected System Seven Themes](../claims/genai-policy-interconnected-system-seven-themes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Curated resources** (orient): [Guided Inquiry](../elements/guided-inquiry.md). Engage curated starter resources on GenAI in education provided in the first week.
+2. **GenAI brainstorm** (generate): no wiki element named. Use GenAI tools to brainstorm policy ideas.
+3. **Individual policy design** (draft): [Justification & Argumentation](../elements/justification-argumentation.md). Write an individual policy of at least five justified elements and receive feedback before discussion.
+4. **Group policy discussion** (negotiate): [Consensus Discussion](../elements/consensus-discussion.md). Join a small-group discussion to develop a collective policy.
+5. **Reflection debrief** (reflect): no wiki element named. Complete a reflection debrief and written assignment after the discussion.
+
 ## Related Designs
 - 
 

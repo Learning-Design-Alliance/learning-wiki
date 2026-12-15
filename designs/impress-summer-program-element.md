@@ -44,6 +44,12 @@ IMPRESS (Integrating Metacognitive Practices and Research to Ensure Student Succ
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Laboratory experiments** (authentic practice): [Experimentation](../elements/experimentation.md). Students work in small groups of 3-4 through intensive laboratory experiments as authentic science practice.
+2. **Reflective practice** (metacognitive reflection): [Reflection](../elements/reflection.md). Students reflect on the science and themselves through reflective practices.
+3. **Group discussion** (community building): [Peer Discussion](../elements/peer-discussion.md). Students discuss in small groups and with the whole class to develop a supportive community.
+
 ## Related Designs
 
 - [IMPRESS summer bridge program](impress-summer-bridge-program.md)

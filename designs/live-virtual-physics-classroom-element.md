@@ -38,6 +38,14 @@ A live virtual classroom implementation in which an instructor presented weekly 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly live lesson** (content delivery): [Lectures](../elements/lectures.md). The instructor presents the week's physics topic online to the distance-education students.
+2. **Ask at misunderstanding points** (clarification): no wiki element named. Students ask questions at the points where they misunderstand.
+3. **Watch problem solving** (modeling): [Demonstration](../elements/demonstration.md). Students watch the instructor solve problems in detail online.
+4. **Recorded lesson review** (review): no wiki element named. Students follow the recorded lessons whenever they want.
+5. **Midterm and final exams** (assessment): [Summative Assessment](../elements/summative-assessment.md). Students take midterm, final and make-up exams.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,16 @@ A cost-effective online simulation paradigm for studying entrustment decisions: 
 - [Medical students vary randomly in entrustment behavior and trustworthiness assessments, while avatar trustees produced no random effects](../claims/participant-variability-avatar-null-random-effects.md) [+W]
 - [A Duchenne smile versus a neutral expression does not increase medical students' trustworthiness ratings of avatar trustees](../claims/duchenne-smile-no-trustworthiness-effect.md) [-W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read entrustment scenario** (situate): [Problem Scenario](../elements/problem-scenario.md). Reads each of 36 narrative clinical entrustment scenarios, presented in randomized order.
+2. **View avatar videos** (observe): [Simulation](../elements/simulation.md). Watches two 5-second videos of avatar trustees displaying standardized facial expressions.
+3. **Entrustment decision** (decide): [Decision-Making](../elements/decision-making.md). Decides dichotomously whether to entrust the clinical task to the trustee.
+4. **Trustworthiness rating** (rate): no wiki element named. Rates the trustee's trustworthiness on a 4-point Likert scale from 0 to 3.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,12 @@ The article organizes its 20-hour Web-based reading strategy program around Ande
 - [Web Based Strategy Training Improved Hypertext Comprehension](../claims/web-based-strategy-training-improved-hypertext-comprehension.md) [+M]
 - [Strategy Use Frequency Increased After Web Training](../claims/strategy-use-frequency-increased-after-web-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cognitive stage** (Explicit teaching): [Direct instruction](../elements/direct-instruction.md). The teacher explicitly explains each reading strategy and learners verbalize and apply it.
+2. **Associative stage** (Supported practice): [Guided Practice](../elements/guided-practice.md). Learners complete strategy tasks on their own with teacher support to build fluency.
+3. **Autonomous stage** (Independent application): no wiki element named. Learners apply all four strategies by themselves while reading hypertexts.
+
 ## Related Designs
 - 
 

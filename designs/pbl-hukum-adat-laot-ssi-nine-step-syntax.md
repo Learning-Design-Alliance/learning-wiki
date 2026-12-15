@@ -44,6 +44,18 @@ A nine-step lesson syntax (Table 1) embeds Acehnese customary coastal law, Hukum
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): the design's nine-step lesson syntax runs problem-based learning's phases—problem orientation, collaborative exploration and investigation, meaning-making, and presentation of findings—adapted to ecosystem topics with Hukum Adat Laȏt as local-wisdom context
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction & orientation** (orient): [Problem Presentation](../elements/problem-presentation.md). Opens the lesson by introducing the ecosystem topic and the problem framed by Hukum Adat Laȏt.
+2. **Collaboration & exploration** (explore together): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students work in groups to explore the socio-scientific ecosystem issue.
+3. **Making meaning** (construct understanding): no wiki element named. Learners discuss and negotiate meaning from their exploration of the issue.
+4. **Investigation** (gather field evidence): [Inquiry](../elements/inquiry.md). Moves learning out of the classroom to investigate the issue with local customary-law authorities.
+5. **Findings presentation** (communicate results): no wiki element named. Groups present and defend the findings of their investigation.
+6. **Evaluation & closing** (assess and wrap up): no wiki element named. The lesson concludes with evaluation of learning and closing activities.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

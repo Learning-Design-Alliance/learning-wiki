@@ -40,6 +40,12 @@ The article's organizing framework inverts the dominant LLM-as-tutor paradigm: "
 ### Claims
 - [Learning By Teaching Llm Improves Assignments Projects](../claims/learning-by-teaching-llm-improves-assignments-projects.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unsolvable question** (gap-setting): no wiki element named. Tackles a question the LLM cannot solve independently, opening a knowledge gap only the student can bridge.
+2. **Teach the LLM** (drives learning): no wiki element named. Teaches the LLM to solve the question in the reversed student-as-instructor role, re-encoding the material in their own explanations.
+3. **Construct understanding** (builds mastery): [Generative Processing](../elements/generative-processing.md). Is pushed to understand the materials behind the given question, converting passive consumption into active knowledge construction.
+
 ## Related Designs
 - 
 

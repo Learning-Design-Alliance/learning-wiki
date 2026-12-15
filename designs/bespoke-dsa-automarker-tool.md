@@ -42,6 +42,15 @@ A purpose-built client–server automated assessment tool for C++ programming ex
 - [Automarker Survey Favourable Formative Perceptions](../claims/automarker-survey-favourable-formative-perceptions.md) [+M]
 - [Automarker Clues Extremely Helpful 30 Responses](../claims/automarker-clues-extremely-helpful-30-responses.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reach the automarker** (access): no wiki element named. Students reach the stand-alone marking server through the institutional network or the institution's VPN.
+2. **Start from the template** (scaffold): no wiki element named. Learners write their C++ solution on the well-defined code template the machine can handle.
+3. **Upload the attempt** (submit): [Submission](../elements/submission.md). Students upload their exercise code to the automarker for marking.
+4. **Automated test-case marking** (assess): [Assess performance](../elements/assess-performance.md). The server compiles the code and executes it over 10 test cases against the teacher's model solution, scoring 0-10 and flagging possible infinite loops.
+5. **Read mark and clues** (feedback): no wiki element named. Learners receive their mark plus clues on why code fails, which respondents rated extremely helpful.
+6. **Resubmit until deadline** (revise and resubmit): [Reassessment](../elements/reassessment.md). Students revise their code and resubmit endlessly until the deadline.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ An integrated proposal for teaching fractions and decimals in elementary school 
 - [Storytelling improved comparing fractions, equivalent fractions, creating and manipulating representations, and problem solving, with no significant difference for part-whole interpretation or number-line use](../claims/storytelling-specific-fraction-skills-gains.md) [+M]
 - [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](../claims/early-fraction-foundations-given-rational-number-difficulty.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Everyday contexts** (activate prior knowledge): no wiki element named. Grounds fraction learning in children's existing knowledge from real-world contexts.
+2. **Storytelling introduction** (introduce concepts): no wiki element named. Introduces fraction concepts through storytelling rather than manipulatives alone.
+3. **Conceptual understanding** (build understanding): [Concrete Modeling](../elements/concrete-modeling.md). Visualizes fractions through many models before any rules are taught.
+4. **Procedures** (teach procedures): [Procedural Information](../elements/procedural-information.md). Teaches fraction procedures only after conceptual understanding, before written algorithms.
+5. **Mental calculation** (build fluency): no wiki element named. Emphasizes mental calculation and estimation as core practice.
+6. **Decimals** (extend to decimals): no wiki element named. Moves on to decimal teaching only after fractions have been taught.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,14 @@ The experiment is structured as a cumulative sequence: students first observe th
 ### Claims
 - Pdh Error Signal Theory Agreement Discrepancies [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Oscillator tuning curve** (observe): [Observation](../elements/observation.md). Students first observe the oscillator tuning curve.
+2. **Cavity resonance and coupling** (observe): [Observation](../elements/observation.md). Students then observe the cavity resonance and coupling conditions.
+3. **Reflection coefficient quadratures** (observe): [Observation](../elements/observation.md). Students observe the real and imaginary parts of the reflection coefficient via mixing.
+4. **Modulation sidebands** (observe): no wiki element named. Students observe modulation sidebands, connecting frequency modulation to sideband generation.
+5. **Pound-Drever-Hall locking** (implement): [Act](../elements/act.md). Students finally implement the Pound-Drever-Hall technique (locking interferometrically in an abbreviated session).
+
 ## Related Designs
 - 
 

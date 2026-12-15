@@ -46,6 +46,15 @@ A lab/programming assignment in which students estimate the energy needed to hea
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): students construct a finite-difference heat-flow model of the forged rod, use it to predict surface temperatures at 15/30/45 s, collect IR-thermometer data at the forge to test those predictions, and revise the model (adding a radiation term) until the simulation–data discrepancy is resolved
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Estimate energy need** (estimate energy): no wiki element named. Estimate the energy needed to heat an automotive leaf spring in the forge.
+2. **Compute power density** (compute power): no wiki element named. Compute the power input per unit area delivered by the coals.
+3. **Build VPython model** (construct model): [Simulation](../elements/simulation.md). Build a finite-difference VPython heat-flow model of the forged rod.
+4. **Predict temperatures** (predict outcomes): no wiki element named. Use the model to predict surface temperatures at 15, 30, and 45 seconds of heating.
+5. **Measure at the forge** (collect data): [Experimentation](../elements/experimentation.md). Measure temperatures at notched positions with an IR thermometer and observe the ferromagnetic/paramagnetic transition of iron.
+6. **Revise the model** (revise model): [Model Revision](../elements/model-revision.md). Add a radiation term and iterate until the simulation–data discrepancy is resolved.
+
 ## Related Designs
 
 - [VPython computational modeling homework in introductory mechanics](vpython-computational-modeling-homework-mechanics.md)

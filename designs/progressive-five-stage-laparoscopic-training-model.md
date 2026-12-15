@@ -40,6 +40,14 @@ The article's training design is a three-month progressive sequence of five stag
 - [Progressive Laparoscopic Training Reduced Task Times](../claims/progressive-laparoscopic-training-reduced-task-times.md) [+M]
 - [Laparoscopic Program High Satisfaction Interest](../claims/laparoscopic-program-high-satisfaction-interest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Knowledge acquisition** (build foundation): no wiki element named. Starts the three-month progressive sequence with foundational knowledge acquisition.
+2. **Box trainer training** (develop basics): [Part-task practice](../elements/part-task-practice.md). Develops basic laparoscopic techniques through repeated box trainer practice.
+3. **VR simulation** (familiarize workflows): [Simulation](../elements/simulation.md). Familiarizes trainees with workflows and emergency scenarios in virtual reality.
+4. **Ex vivo organ training** (apply skills): [Practice](../elements/practice.md). Has trainees practice on ex vivo organs to bridge simulation toward clinical work.
+5. **Animal-based surgery** (authentic performance): no wiki element named. Moves trainees into animal-based surgical training on complex procedures.
+
 ## Related Designs
 
 - [LaparoscopyBoxx home trainer with SurgTrac instrument tracking and the LS-CAT self-assessment form](laparoscopyboxx-surgtrac-lscat-setup.md)

@@ -41,6 +41,13 @@ The article developed two e-learning modules using the ADDIE model, built in Art
 - [Osri Overall Score Improvement Elearning](../claims/osri-overall-score-improvement-elearning.md) [+M]
 - [Vdc Communication Jargon Reduction](../claims/vdc-communication-jargon-reduction.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced Moodle access** (deliver): no wiki element named. Work through the two modules on Moodle in self-directed, asynchronous use over four weeks.
+2. **DPR case training** (train): [Case-Based Learning](../elements/case-based-learning.md). Interpret radiographs across five patient-based cases using high-resolution annotated images.
+3. **Virtual clinic role-play** (practice): [Role-Playing](../elements/role-playing.md). Practice patient-centered communication through role-play scripts and interactive patient simulations.
+4. **Star-rating feedback** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Read the three-star patient satisfaction rating as immediate feedback on communication.
+
 ## Related Designs
 
 - [CLINIC E-LEARNING: a Moodle-based learning management system for a 9-hour clinical research module](clinic-elearning-moodle-clinical-research-module.md)

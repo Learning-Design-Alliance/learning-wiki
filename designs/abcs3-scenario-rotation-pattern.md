@@ -41,6 +41,14 @@ The seminar's core structural pattern is a timed rotation: the 60 full participa
 ### Claims
 - [Abcs3 Satisfaction Varied Across Scenarios](../claims/abcs3-satisfaction-varied-across-scenarios.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Form small groups** (team up): no wiki element named. The 60 participants are divided into ten groups (I-X) of six people.
+2. **Start at assigned scenario** (enter station): no wiki element named. Each group begins the rotation at a different one of the ten scenario rooms.
+3. **Work scenario under time pressure** (practice hands-on): [Simulation](../elements/simulation.md). Six participants and two instructors work team-based diagnostic and therapeutic decisions and hands-on procedural skills within the strict 30-minute limit.
+4. **Rotate on the alarm** (switch stations): no wiki element named. An electronic alarm signals each group to move to the next scenario room.
+5. **Complete the full rotation** (cover all): no wiki element named. Groups repeat the rounds until every group has attended all ten scenarios.
+
 ## Related Designs
 - 
 

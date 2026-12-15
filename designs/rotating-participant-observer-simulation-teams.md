@@ -41,6 +41,12 @@ A session-level design in which each 60-minute simulation session divides eight 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First simulation scenario** (participate): [Simulation](../elements/simulation.md). Team A participates in a 15-minute simulation while Team B observes from the one-way mirror area.
+2. **Rotating role switch** (rotate): [Simulation](../elements/simulation.md). Teams swap participant and observer roles for a second 15-minute scenario.
+3. **Whole-group debriefing** (reflect): [Debrief](../elements/debrief.md). All eight students join a 30-minute debriefing with a faculty expert and debriefer.
+
 ## Related Designs
 - 
 

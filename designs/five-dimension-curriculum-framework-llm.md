@@ -41,6 +41,13 @@ The article proposes a metric-driven offline curriculum framework that decompose
 ### Claims
 - [No Universal Curriculum Strategy Llm](../claims/no-universal-curriculum-strategy-llm.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Difficulty scoring** (measure): no wiki element named. Scores each fixed training data point on five difficulty families spanning problem-side and model-side perspectives.
+2. **Schedule construction** (sequence): no wiki element named. Reorders the fixed dataset into forward, reverse, single-tier, or group-based difficulty schedules under a fixed budget.
+3. **Offline fine-tuning** (train): no wiki element named. Runs supervised fine-tuning on the reordered data while objective, budget, and optimization procedure stay constant.
+4. **Attribution evaluation** (assess): [Assess performance](../elements/assess-performance.md). Examines solution accuracy and internal model states to attribute performance differences to data ordering alone.
+
 ## Related Designs
 - 
 

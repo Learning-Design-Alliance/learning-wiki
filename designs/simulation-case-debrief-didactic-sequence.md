@@ -45,6 +45,16 @@ The session pattern runs two ~30-minute simulation cases, an immediate ~30-40 mi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First simulation case** (practice): [Simulation](../elements/simulation.md). Learners manage a ~30-minute procedural sedation complication case while instructors track critical actions tied to the educational objectives.
+2. **Second simulation case** (repeat practice): [Simulation](../elements/simulation.md). Learners run a second complication case, with embedded prompts so any objectives missed in the first can still be completed.
+3. **PEARLS debrief** (reflect): [Debrief](../elements/debrief.md). The group reviews the learning objectives and discusses in detail any that required prompts or were missed.
+4. **Didactic presentation** (reinforce): no wiki element named. A PowerPoint didactic distributed before or after the session augments any learning objectives the cases missed.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

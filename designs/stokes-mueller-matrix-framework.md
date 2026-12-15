@@ -41,6 +41,13 @@ The article presents the classical Stokes-vector formalism: four Stokes paramete
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stokes–Mueller framework** (present formalism): [Conceptual Overviews](../elements/conceptual-overviews.md). Presents the Stokes parameters, degree of polarization, and Mueller-matrix action of optical devices as the organizing framework.
+2. **Device matrices** (provide tools): [Provide guidance](../elements/provide-guidance.md). Supplies the ready-made Mueller matrices for the rotating polarizer and retarder that the lab uses.
+3. **Derive expected intensities** (predict outcomes): [Prediction](../elements/prediction.md). Students apply the framework, doing the matrix multiplication ideally with their own programs, to derive the detector intensities they expect.
+4. **Compare with measurements** (check predictions): [Data Analysis](../elements/data-analysis.md). Students check their derived intensities against the measurements taken in the lab.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ An instructional design in which two pediatric emergency themes (anaphylaxis in 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline measurement): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Sit a piloted MCQ on the two pediatric emergency themes before any teaching.
+2. **High-fidelity simulation** (experiential practice): [Simulation](../elements/simulation.md). Manage one emergency theme (anaphylaxis in a teenager or SVT in an infant) in a high-fidelity simulation.
+3. **Case-based discussion** (guided analysis): [Case-Based Learning](../elements/case-based-learning.md). Work through the other emergency theme in a case-based discussion using identical scenario material.
+4. **Post-test** (learning assessment): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Repeat the piloted MCQ test immediately after the simulation and discussion teaching.
+5. **Retention test** (delayed assessment): [Multiple-choice retrieval practice questions with competitive alternatives](../elements/multiple-choice-retrieval-questions-with-competitive-alternatives.md). Retake the MCQ test 4–6 months later to measure retained knowledge.
+
 ## Related Designs
 - 
 

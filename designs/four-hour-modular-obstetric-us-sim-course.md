@@ -41,6 +41,15 @@ A short-term simulation training course designed "to enable residents to conduct
 ### Claims
 - [Obstetric Sim Oucat Score Gains](../claims/obstetric-sim-oucat-score-gains.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing the obstetric ultrasound course as a one-hour standardized didactic lecture (Learn), instructor demonstration with real-time 3D guidance (See), and deliberate one-hour-per-module simulator practice in small groups with on-demand feedback and a standardized checklist (Practice), adapted to first-year residents learning mid-trimester scanning on the U/S Mentor
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **See** (Shows expert performance): [Demonstration](../elements/demonstration.md). Watch instructor demonstration supported by real-time 3D anatomical guidance.
+2. **Practice** (Deliberate skill rehearsal): [Simulation](../elements/simulation.md). Deliberately practice one hour per task module on the U/S Mentor simulator in small groups.
+3. **Prove** (Checks task mastery): no wiki element named. Perform all core tasks under supervision against a standardized checklist.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ This instructional pattern sequences a rotation around the six BOPPPS stages: st
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): Sequences the rotation as a closed BOPPPS loop: the pre-rotation micro-lectures and pre-clinical test gate serve as bridge-in/objectives/pre-assessment, the in-rotation CBL/PBL/TBL sessions are the participatory learning phase, and Mini-CEX/DOPS with individualised feedback form the post-assessment and summary
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-rotation micro-lectures** (pre-teach): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Complete micro-lectures on basic orthopaedic knowledge through an online chatting group at least two weeks in advance.
+2. **Pre-test gate** (gatekeeping): [Assess performance](../elements/assess-performance.md). Pass a pre-clinical learning test before being allowed to begin the rotation.
+3. **In-rotation micro-lectures** (instruct): [Lectures](../elements/lectures.md). Receive a new set of micro-lectures delivered four times during the rotation.
+4. **Participatory learning** (apply): [Case-Based Learning](../elements/case-based-learning.md). Learn through the in-rotation CBL/PBL/TBL sessions.
+5. **Post-assessment** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Be evaluated through Mini-CEX and DOPS as the post-assessment.
+6. **Individualised feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive individualised feedback after the assessments.
+
 ## Related Designs
 - 
 

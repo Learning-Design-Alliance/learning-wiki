@@ -40,6 +40,15 @@ The study's method for measuring eighth-grade mathematics teaching at national s
 ### Claims
 - Videotaped Lessons Slightly Idealized [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sample lessons** (Select): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Randomly sample eighth-grade mathematics lessons at national scale for the study.
+2. **Videotape lessons** (Capture): [Research Data Collection Methods](../elements/research-data-collection-methods.md). Record the sampled lessons under standardized camera procedures followed by trained videographers.
+3. **Train coders** (Calibrate): no wiki element named. Train coders across countries on shared tapes so they can apply the coding scheme consistently.
+4. **Cycle of analysis** (Analyze): no wiki element named. Code the videotaped lessons through repeated passes that link qualitative description with quantitative analysis.
+5. **Check reliability** (Validate): no wiki element named. Verify codes meet minimum reliability thresholds, dropping codes that fall below after repeated training.
+6. **Re-analyze** (Revisit): no wiki element named. Return to earlier videotaped lessons and re-code them under a new coding scheme.
+
 ## Related Designs
 - 
 

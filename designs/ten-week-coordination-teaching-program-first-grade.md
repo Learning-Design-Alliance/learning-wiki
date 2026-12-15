@@ -40,6 +40,12 @@ A physical education program built on the educational method through coordinatio
 - [Coordination Program Significant Pre Post Motor Gains](../claims/coordination-program-significant-pre-post-motor-gains.md) [+M]
 - [Post Test Experimental Outperforms Control Motor Tests](../claims/post-test-experimental-outperforms-control-motor-tests.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Motor pre-test** (baseline assessment): [Assess performance](../elements/assess-performance.md). Are measured on motor skills before the coordination program starts.
+2. **Coordination activity sessions** (practice): [Physical Education](../elements/physical-education.md). Take part in coordination-based Games and Physical Activities lessons five course-hours per week in activity classes, sports halls, and the school yard.
+3. **Motor post-test** (outcome assessment): [Assess performance](../elements/assess-performance.md). Are measured again on motor tests so gains against the control group can be shown.
+
 ## Related Designs
 - 
 

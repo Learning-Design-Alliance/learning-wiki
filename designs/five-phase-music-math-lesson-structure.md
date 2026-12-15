@@ -40,6 +40,15 @@ Each integrated lesson followed a five-phase model in which the instructional fo
 ### Claims
 - [Music Math Process Ability Gains Time Series](../claims/music-math-process-ability-gains-time-series.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Music focus** (ground): no wiki element named. The integrated lesson opens with music as the instructional focus.
+2. **Shifting balance** (bridge): [Fading](../elements/fading.md). The focus progressively balances and then privileges mathematics over the music scaffold.
+3. **Mathematics only** (consolidate): no wiki element named. Teachers focus only on mathematics topics with music excluded.
+
+## Principles Applied
+- [Transfer of Learning](../principles/transfer-of-learning.md)
+
 ## Related Designs
 - 
 

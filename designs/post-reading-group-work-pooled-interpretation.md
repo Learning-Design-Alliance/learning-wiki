@@ -46,6 +46,12 @@ After the detailed work of a text is completed, the article recommends returning
 
 - [Socratic Seminar](../elements/socratic-seminar.md)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Detailed text work** (prepare): no wiki element named. Complete detailed work on the text individually, producing the efforts that will later be pooled.
+2. **Small-group pooling** (pool): [Consensus Discussion](../elements/consensus-discussion.md). Pool individual efforts in small groups of at most five to arrive at the best interpretation of the text.
+3. **Whole-class discussion** (share): [Class Discussion](../elements/class-discussion.md). Return to global understanding as the groups' interpretations move into whole-class discussion.
+
 ## Examples
 -
 

@@ -43,6 +43,16 @@ A standardized training procedure in which residents receive a teaching video, p
 - [Vpf Vef Significant Pre Post Improvement](../claims/vpf-vef-significant-pre-post-improvement.md) [+M]
 - [Vpf Superior Wound Dressing Change](../claims/vpf-superior-wound-dressing-change.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): running its Learn–See–Practice–Prove phases as video preparation, a week of self-practice in the training room, and final scoring against a standardized marking table, adapted to self-scheduled residency training
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Video preparation** (demonstrate): [Demonstration](../elements/demonstration.md). Residents receive a teaching video to prepare for the target clinical skill.
+2. **Self-practice** (practice): [Practice](../elements/practice.md). Residents practice the skill alone in the multi-camera-equipped training room during a self-scheduled hour.
+3. **Submission** (submit): [Submission](../elements/submission.md). Residents submit their recorded performance for scoring at the end of the practice hour.
+4. **Scoring and feedback** (assess & feedback): [Provide Feedback](../elements/provide-feedback.md). Peer or expert scorers rate the recording and residents receive scores plus feedback on the standardized marking table.
+
 ## Related Designs
 - 
 

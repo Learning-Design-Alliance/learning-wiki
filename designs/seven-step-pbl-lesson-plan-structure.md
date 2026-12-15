@@ -42,6 +42,16 @@ The article's instructional program for the experimental group organized each pr
 - [Pbl Raises Student Teacher Self Efficacy](../claims/pbl-raises-student-teacher-self-efficacy.md) [+M]
 - [Pbl Raises Achievement 24 Percent Variance](../claims/pbl-raises-achievement-24-percent-variance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Topic introduction** (launch): no wiki element named. Introduces the project topic to the students to open each project-based lesson.
+2. **Group organization** (team up): no wiki element named. Organizes students into the groups that will carry out the project together.
+3. **Project planning** (plan): no wiki element named. Has the groups plan their project before applying it.
+4. **Project application** (inquire and build): no wiki element named. Has the groups apply and work through their planned project.
+5. **Presentation planning** (prepare to share): no wiki element named. Has the groups plan how they will present their project.
+6. **Project presentation** (perform): no wiki element named. Has each group present its completed project to the class.
+7. **Project evaluation** (evaluate): [Assess performance](../elements/assess-performance.md). Evaluates the project at the end of the lesson sequence.
+
 ## Related Designs
 
 - [Seven-step PBL lesson plan structure](seven-step-pbl-lesson-plan.md)

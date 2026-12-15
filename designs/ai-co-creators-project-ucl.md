@@ -43,6 +43,13 @@ The AI Co-Creators project is a student-staff co-creation initiative exploring g
 - [Co Creation Initiative Explored Generative Ai Assessments](../claims/co-creation-initiative-explored-generative-ai-assessments.md) [+W]
 - [Co Designed Evaluation Criteria Challenges Thematic Analysis](../claims/co-designed-evaluation-criteria-challenges-thematic-analysis.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AI impact dialogue** (dialogue): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students and staff discuss the impact of AI in order to use AI tools more effectively.
+2. **Co-design criteria** (co-design): [Criteria Development](../elements/criteria-development.md). Students and staff co-design the assessment criteria that AI-generated output will be judged against.
+3. **Generate AI output** (produce): no wiki element named. ChatGPT-generated output is produced from the programme's diverse coursework assessments.
+4. **Evaluate AI output** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). The student-staff partnership evaluates the ChatGPT-generated output against the co-designed criteria.
+
 ## Related Designs
 - 
 

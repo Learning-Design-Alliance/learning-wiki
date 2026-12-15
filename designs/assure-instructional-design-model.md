@@ -40,6 +40,15 @@ The Assure model is a six-stage instructional design framework the article uses 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analyze learners** (analyze learners): [Audience Analysis](../elements/audience-analysis.md). Analyze learners' age, input skills, and learning styles to decide the most suitable method and material selection.
+2. **State objectives** (state objectives): no wiki element named. State the objectives the web-assisted materials should achieve.
+3. **Select media and materials** (select media): no wiki element named. Select the media and materials that fit the learners and objectives.
+4. **Utilize media and materials** (utilize materials): no wiki element named. Utilize the selected media and materials in the web-assisted instruction.
+5. **Require learner participation** (require participation): no wiki element named. Require learners to participate actively in the web-assisted activities.
+6. **Evaluate and revise** (evaluate, revise): [Assess performance](../elements/assess-performance.md). Evaluate learning through activity-based tasks with branching and revise the instruction.
+
 ## Related Designs
 
 - [Six-phase AI-assisted instructional design pipeline under the Curriculum as Code paradigm](six-phase-curriculum-as-code-pipeline.md)

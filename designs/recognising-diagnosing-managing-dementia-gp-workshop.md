@@ -42,6 +42,11 @@ A tailored continuing-medical-education workshop developed by the Wicking Dement
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recognising and diagnosing dementia** (instruct): [Direct instruction](../elements/direct-instruction.md). A face-to-face presentation by medical educators covers recognising and diagnosing dementia.
+2. **Managing dementia in general practice** (instruct): [Direct instruction](../elements/direct-instruction.md). The presentation then turns to managing dementia in general practice.
+
 ## Related Designs
 - 
 

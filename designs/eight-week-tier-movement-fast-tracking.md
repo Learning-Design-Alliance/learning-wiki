@@ -45,6 +45,14 @@ The study's RTI protocols allowed movement across tiers every 8 weeks in tandem 
 ## Patterns Used
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): running first-grade reading intervention as a three-tier RTI system in which screening, core instruction, and 8-week progress-monitoring cycles feed decision rules that escalate non-responders (including fast-tracking to Tier 3) and exit responders after two consecutive successful periods
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Screening** (placement): [Assess performance](../elements/assess-performance.md). The learner is screened at each 8-week session against local-norm 40th-percentile cut points to set their tier.
+2. **Tier instruction** (core instruction): no wiki element named. The learner receives first-grade reading intervention at the intensity of their assigned tier.
+3. **Progress monitoring** (monitoring): [Progress Tracking](../elements/progress-tracking.md). The learner's response is progress-monitored across the 8-week cycle on four measures against sample-mean growth slopes.
+4. **Escalation** (intensification): no wiki element named. The learner who remains below the 40th percentile on three of four measures with below-mean growth slopes moves to a more intensive tier, fast-tracked to Tier 3 if most needy.
+5. **Exit** (de-escalation): [Fading](../elements/fading.md). The learner successful for two consecutive 8-week periods is exited to a less intensive tier.
+
 ## Related Designs
 
 - [Dynamic RTI versus Typical RTI: two models for timing assignment to multi-tier reading intervention](dynamic-vs-typical-rti-assignment-models.md)

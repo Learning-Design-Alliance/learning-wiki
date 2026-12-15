@@ -42,6 +42,17 @@ sources:
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the electricity-and-magnetism lectures as 5-10 minute recorded segments interrupted by machine-graded multiple-choice questions, with weekly homework sets as the follow-up application
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch lecture segments** (instruct): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Watch recorded Introductory Physics II lectures delivered as short recorded segments.
+2. **Answer embedded questions** (check): [Quizzes](../elements/quizzes.md). Answer machine-graded multiple choice questions interspersed within the lecture segments.
+3. **Study the e-Textbook** (read): [Assigned Readings](../elements/assigned-readings.md). Read the course e-Textbook to build on the lecture content.
+4. **Explore TEAL simulations** (explore): [Simulation](../elements/simulation.md). Interact with TEAL simulations and answer their concept questions.
+5. **Watch problem-solving sessions** (model): [Demonstration](../elements/demonstration.md). Observe experts solving problems in videotaped problem solving sessions.
+6. **Complete weekly homework** (apply): [Assess performance](../elements/assess-performance.md). Work through machine-graded weekly homework sets as follow-up application of the lectures.
+7. **Take exams** (certify): [Summative Assessment](../elements/summative-assessment.md). Sit three midterm exams and a final exam, scoring above 60% to earn certification.
+8. **Discuss on the board** (discuss): [Class Discussion](../elements/class-discussion.md). Converse with other learners on the course's threaded discussion board.
+
 ## Related Designs
 - 
 

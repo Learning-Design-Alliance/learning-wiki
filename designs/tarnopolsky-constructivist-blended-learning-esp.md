@@ -41,6 +41,14 @@ Tarnopolsky's constructivist blended learning approach combines traditional meth
 
 - [Blended learning or flipped classroom models may combine e-learning and traditional modalities](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the ESP course as a blend that assigns online work (regular Internet research on professional sites in English) and in-person work (role-plays, case studies, simulations) to the mode each suits
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Internet research** (input): [Research](../elements/research.md). Regularly research professional sites in English to construct knowledge and skills.
+2. **ESP activities** (output): [Practice](../elements/practice.md). Carry out role-plays, case studies, and simulations that integrate the four skills.
+
 ## Related Designs
 
 - [Mixed objectivist and constructivist instructional design model for intensive blended courses](mixed-objectivist-constructivist-blended-design-model.md)

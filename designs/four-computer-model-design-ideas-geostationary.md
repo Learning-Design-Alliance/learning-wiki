@@ -39,6 +39,13 @@ The article enumerates four design ideas the authors believe raised the effectiv
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Realistic 3D view** (orient): [Simulation](../elements/simulation.md). Students view a simple, realistic 3D Earth that anchors the orbit model to the real world.
+2. **Geostationary comparison** (compare): [Comparing Cases](../elements/comparing-cases.md). Students comparatively visualize a permanent geostationary satellite against Earth.
+3. **Non-geostationary examples** (contrast): [Non-Examples](../elements/non-examples.md). Students examine non-geostationary orbits differing in rotation sense, period, and plane.
+4. **Incorrect model discourse** (provoke): [Erroneous Examples](../elements/erroneous-examples.md). Students reason through an intentionally incorrect physics model to spark conceptual discourse.
+
 ## Related Designs
 - Ejs Geostationary Earth Orbit Satellite 3D Model
 

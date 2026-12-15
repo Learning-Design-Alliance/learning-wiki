@@ -40,6 +40,16 @@ The MSWeight intervention is "a multi-modal educational intervention (MME) guide
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Web course** (shapes attitudes): no wiki element named. Targets learners' attitudes toward weight management counseling before skills practice.
+2. **Role-play** (practice): [Role-Playing](../elements/role-playing.md). Has students practice counseling skills through role-play.
+3. **Standardized web-patient encounter** (feedback): no wiki element named. Gives students practice with a standardized web-patient plus structured feedback on the encounter.
+4. **Preceptor-facilitated clerkship** (observation): no wiki element named. Provides observation, instruction, and feedback during clerkship teaching to build skills and reinforce confidence.
+
+## Principles Applied
+- [Multimodal Instruction](../principles/multimodal-instruction.md)
+
 ## Related Designs
 - Msweight Multimodal Wmc Curriculum
 

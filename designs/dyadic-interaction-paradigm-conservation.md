@@ -43,6 +43,13 @@ A two-session procedure for studying conceptual certainty and peer influence. Ch
 ### Claims
 - Conserver Superiority Specific To Conservation [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Children are pretested on conservation of length and weight to sort conservers from nonconservers.
+2. **Pairing** (group): no wiki element named. Each dyad is formed with one conserver and one nonconserver from the same classroom and sex.
+3. **Dyadic discussion** (confront): [Consensus Discussion](../elements/consensus-discussion.md). The pair discusses disagreed answers until they reach a common solution.
+4. **Posttest** (assess): [Summative Assessment](../elements/summative-assessment.md). The child who changed his answer takes a posttest on conservation.
+
 ## Related Designs
 - 
 

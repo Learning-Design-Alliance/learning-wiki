@@ -39,6 +39,11 @@ Chapter 10 supplies eight worksheets that operationalize the module's concepts a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unit concept** (instruct): no wiki element named. Works through a module unit that presents a concept such as superposition.
+2. **Worksheet activity** (reinforce): [Practice](../elements/practice.md). Completes the tied Activities sheet — a game, simulation, or lab — to reinforce that unit's concept.
+
 ## Related Designs
 - 
 

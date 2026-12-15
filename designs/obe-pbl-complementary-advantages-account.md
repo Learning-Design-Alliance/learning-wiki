@@ -42,6 +42,16 @@ The article proposes that OBE's "reverse design" supplies clear direction and pu
 - [Obe Pbl Higher Theoretical Assessment Psychiatry](../claims/obe-pbl-higher-theoretical-assessment-psychiatry.md) [+M]
 - [Obe Pbl Teaching Satisfaction Psychiatry](../claims/obe-pbl-teaching-satisfaction-psychiatry.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preset outcomes** (orients): [Learning Objectives](../elements/learning-objectives.md). OBE's reverse design supplies clear direction and purpose from preset outcomes.
+2. **Problem-driven application** (engages): [Problem-Based Learning](../elements/problem-based-learning.md). Learners apply knowledge within PBL's problem-driven, engaging context.
+3. **Dynamic feedback** (corrects): [Formative Assessment](../elements/formative-assessment.md). Teachers detect and correct learner deviations from the preset path.
+
+## Principles Applied
+- [Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale](../principles/harmonize-opposites-in-educational-change.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

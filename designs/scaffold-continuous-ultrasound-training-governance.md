@@ -44,6 +44,18 @@ The article recommends organizing ultrasound education as a scaffolded, governed
 - [Perceived Ultrasound Competence Associated With Practical Education And Tests](../claims/perceived-ultrasound-competence-associated-with-practical-education-and-tests.md) [+M]
 - [Internship Ultrasound Training Less Integrated 44 2 Percent](../claims/internship-ultrasound-training-less-integrated-44-2-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Start early with a plan** (Orients): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Begins ultrasound education in medical school with a scaffolded plan that ramps up complexity over time.
+2. **Continuous support** (Scaffolds): [Provide guidance](../elements/provide-guidance.md). Offers ongoing support throughout the continuum rather than leaving learners to train independently.
+3. **Practical training on patients** (Applies): [Practice](../elements/practice.md). Has learners perform real ultrasound scans on patients as the core structured component.
+4. **Required scan numbers** (Automatizes): no wiki element named. Builds scanning competence through repeated scanning over time until fluency develops.
+5. **Competence tests** (Assesses): [Assess performance](../elements/assess-performance.md). Tests learners' scanning competence, which the survey linked to perceived competence.
+6. **Govern the continuum** (Governs): no wiki element named. Governs training across medical school and internship so learning stays integrated and supported.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - Mastery Learning
 - Scaffolding

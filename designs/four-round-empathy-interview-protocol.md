@@ -40,6 +40,14 @@ The study's data-collection instrument: semi-structured interviews with physics 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Round 1: noticing struggles** (elicit): [Interviews](../elements/interviews.md). Ask faculty to recount episodes of noticing student struggles.
+2. **Round 2: defining empathy** (define): [Interviews](../elements/interviews.md). Ask faculty to articulate what empathy means to them.
+3. **Round 3: empathy examples** (illustrate): [Interviews](../elements/interviews.md). Ask faculty for concrete instances of empathy received and given, cognitive and affective.
+4. **Round 4: communication and roles** (reflect): [Interviews](../elements/interviews.md). Ask faculty to describe how they communicate about struggles and how they see their role.
+5. **Member checking** (verify): no wiki element named. Return transcripts to participants so they can verify their accounts.
+
 ## Related Designs
 - 
 

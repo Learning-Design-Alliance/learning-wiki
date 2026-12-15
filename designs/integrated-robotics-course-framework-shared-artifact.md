@@ -45,6 +45,15 @@ The framework organizes mechanical assembly, electrical setup, simulation, polic
 ## Patterns Used
 - [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): it runs separate mechanical, electrical, and computational tracks as discipline foundations that converge on one shared robot artifact learners integratively build and deploy
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Parallel disciplinary tracks** (Build foundations): no wiki element named. Work through separate mechanical, electrical, and computational tracks on one shared robot, balancing team collaboration with individual accountability.
+2. **Dependency-gated progression** (Sequence work): no wiki element named. Advance through the tracks in an order set by technical dependencies rather than by topic difficulty alone.
+3. **Simulation and policy learning** (Train in sim): [Simulation](../elements/simulation.md). Learn reinforcement-learning policies in simulation before touching hardware.
+4. **System identification** (Bridge sim to real): no wiki element named. Measure the physical robot and identify its system parameters to connect simulated and real behavior.
+5. **Physical deployment** (Integrate and perform): no wiki element named. Deploy the learned policy on the shared robot artifact learners have integratively built.
+6. **Layered performance checkpoints** (Check progress): [Performance-Based Assessment](../elements/performance-based-assessment.md). Demonstrate observable robot behavior at layered checkpoints across the course.
+
 ## Related Designs
 
 - [Five design principles: one artifact, dependency sequencing, progressive sim-hardware integration, scaffolded bounded choice, and paired collaboration with individual evidence](five-principles-robotics-course-framework.md)

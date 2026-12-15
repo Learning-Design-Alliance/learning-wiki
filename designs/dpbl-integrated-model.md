@@ -44,6 +44,17 @@ DPBL is a conceptual framework combining direct instruction with problem-based l
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): its whole lesson sequence in the Computer Networks subject: the lecturer first presents theory and objectives, then poses the problem for small groups to solve, closing with evaluation and conclusion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (present): [Direct instruction](../elements/direct-instruction.md). The lecturer presents the theory and objectives for the lesson.
+2. **Identification** (pose): [Problem Presentation](../elements/problem-presentation.md). The lecturer presents the problem for the small groups to tackle.
+3. **Application and solution** (solve): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Students work in small groups on the problem while the lecturer monitors group activities.
+4. **Evaluation and conclusion** (close): no wiki element named. The lesson closes with evaluation and conclusion.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 
 - [Three-phase DPBL lesson sequence: introduction and identification, application and solution, evaluation and conclusion](dpbl-three-phase-lesson-sequence.md)

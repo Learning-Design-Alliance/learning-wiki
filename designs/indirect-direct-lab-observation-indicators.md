@@ -42,6 +42,13 @@ The Instructor's assessment rests on two broad categories of indicators, indirec
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative lab work** (engage): [Peer Interaction](../elements/peer-interaction.md). Work together on the experimental task while the Instructor observes the group's dynamics and involvement.
+2. **Ask questions** (inquire): [Question Formulation](../elements/question-formulation.md). Direct questions to the Instructor, whose nature (understanding-seeking versus solution-seeking) becomes an assessment indicator.
+3. **Respond to instructor challenges** (answer): [Structured Questioning](../elements/structured-questioning.md). Handle the technical and comprehension points the Instructor puts to the group or to an individual.
+4. **Receive grade** (assess): [Summative Assessment](../elements/summative-assessment.md). Be graded in broad categories based on the Instructor's indirect and direct observations of the session.
+
 ## Related Designs
 - 
 

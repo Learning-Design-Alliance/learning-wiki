@@ -39,6 +39,12 @@ A prompting protocol for correcting LLM multimodal errors, described as follows:
 ### Claims
 - [Structured Dialogue Corrects 82 Percent Llm Errors](../claims/structured-dialogue-corrects-82-percent-llm-errors.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Describe** (elicit observation): no wiki element named. The model is prompted to describe what it observes in the figure or graph before any correction.
+2. **Correct** (correct errors): [Provide Feedback](../elements/provide-feedback.md). The researcher corrects any misidentified visual elements, limited to observable properties without physics hints.
+3. **Solve** (solve problem): no wiki element named. After correction, the model is prompted to solve the physics problem.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,17 @@ The article proposes a hybrid training model integrating two complementary pathw
 - [AATS certification requires substantial prior cardiac surgery experience and at least 50 supervised robotic cases](../claims/aats-certification-prerequisites-supervised-cases.md) [+W]
 - [Surgeons' previous experience and participation in structured training programmes are associated with shorter robot-assisted learning curves](../claims/experience-and-training-programmes-shorten-learning-curves.md) [+W]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring its stepwise progression — theoretical instruction, simulation-based training, supervised clinical practice, and structured follow-up — so surgeons in both the certification and fellowship pathways learn, rehearse on simulators, then perform under supervision with ongoing maintenance
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Entry requirements** (Screening): no wiki element named. Sets the prior experience and supervised-case thresholds surgeons must meet to enter a pathway.
+2. **Theoretical instruction** (Instruction): no wiki element named. Delivers the theoretical component of the curriculum before hands-on training begins.
+3. **Simulation-based training** (Simulated practice): [Simulation](../elements/simulation.md). Has trainees rehearse robotic cardiac surgery skills in simulation before operating on patients.
+4. **Supervised clinical practice** (Guided practice): [Guided Practice](../elements/guided-practice.md). Has trainees perform live robotic cases under supervision while progressing toward safe, independent practice.
+5. **Structured follow-up** (Consolidation): no wiki element named. Tracks and supports surgeons after the pathway to sustain safe, independent clinical practice.
+
 ## Related Designs
 
 - [CBC structured training pathway divided into basic (pre-clinical) and advanced (clinical) phases](cbc-basic-advanced-training-phases.md)

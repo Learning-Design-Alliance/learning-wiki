@@ -41,6 +41,18 @@ The article's sequencing algorithm formulates personalized problem selection as 
 ### Claims
 - [Adaptive Problem Sequencing Exam Gain 0 15Sd](../claims/adaptive-problem-sequencing-exam-gain-0-15sd.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial state estimation** (placement): no wiki element named. A random forest model trained via pilot study initializes the learner's belief state over continuous knowledge states.
+2. **Problem solving with chatbot** (practice): [Drill & Practice](../elements/drill-practice.md). The learner attempts the assigned Python problem, interacting with the chatbot and usually needing several serious attempts.
+3. **Signal-based belief update** (estimation): [Assess performance](../elements/assess-performance.md). LLM-derived signals such as serious-attempt counts and chat-interaction quality update the particle-filter belief state.
+4. **Adaptive problem selection** (sequencing): [Adaptive Difficulty](../elements/adaptive-difficulty.md). Model predictive control selects the difficulty level, out of four, of the learner's next problem.
+5. **Certification exam** (assessment): [Summative Assessment](../elements/summative-assessment.md). The learner's Python and data science skills are judged by a government-endorsed certification exam.
+
+## Principles Applied
+- [Adaptive Learning](../principles/adaptive-learning.md)
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - 
 

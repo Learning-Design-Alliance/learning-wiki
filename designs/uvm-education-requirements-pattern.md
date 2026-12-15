@@ -39,6 +39,13 @@ The program's requirements interleave education study with subject-matter study 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Education courses** (ground): no wiki element named. Study psychology, principles of instruction, history of education, and one other full course in education.
+2. **Outside subjects** (specialize): no wiki element named. Take two courses in each of two subjects given in other departments, interleaved with education study across the degree.
+3. **Secondary methods** (prepare): no wiki element named. Take two courses in secondary methods for teaching a school subject.
+4. **Educational thesis** (synthesize): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Write a thesis treating a subject studied in the University from the educational point of view, accepted by both the subject professor and the dean.
+
 ## Related Designs
 
 - [University of Vermont Department of Education organized so education strengthens teaching of other subjects](uvm-education-department-organization-1910.md)

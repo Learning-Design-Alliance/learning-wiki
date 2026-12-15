@@ -39,6 +39,15 @@ The ASSURE model is the instructional design framework the authors used to struc
 ### Claims
 - [Tam Validation Blended Workshop Older Adults](../claims/tam-validation-blended-workshop-older-adults.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analyze learners** (diagnose learners): [Audience Analysis](../elements/audience-analysis.md). Analyze older adults' visual, cognitive and emotional characteristics before designing materials.
+2. **State objectives** (set goals): [Objective](../elements/objective.md). State the objectives that anchor the workshop's activities and materials.
+3. **Select methods and materials** (choose methods): no wiki element named. Select quality materials, attractive text colors and images, and clear instructions attentive to older adults.
+4. **Utilize materials** (deliver): no wiki element named. Implement the workshop face-to-face or blended using the selected materials.
+5. **Require learner response** (elicit responses): no wiki element named. Require older-adult learners to respond actively during the digital-literacy instruction.
+6. **Evaluation and revision** (evaluate, revise): no wiki element named. Evaluate the workshop and revise it for older-adult learners.
+
 ## Related Designs
 - 
 

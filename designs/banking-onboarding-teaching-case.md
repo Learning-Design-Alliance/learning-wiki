@@ -42,6 +42,16 @@ A fictitious retail-bank customer onboarding process (registration, fraud assess
 - [At the implementation checkpoint, several groups added an explicit human-approval step after encountering local-LLM structured-output reliability limitations](../claims/cp5-human-approval-step-added.md) [+W]
 - [Checkpoint artifacts prompted Master-level student groups to revise initial AI overestimates after baseline simulation evidence accumulated](../claims/cp4-evidence-driven-ai-revision.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **As-is case engagement** (orient): [Case Study](../elements/case-study.md). Work with Document A's as-is onboarding process, a fictitious bank facing a scalability crisis.
+2. **AI redesign brief** (redesign): no wiki element named. Take up Document B's redesign brief proposing AI agents for registration extraction and fraud screening.
+3. **Design and implement variants** (build): no wiki element named. Design and implement AI-augmented process variants across the full lifecycle.
+4. **Implementation checkpoint** (checkpoint): no wiki element named. Submit implementation artifacts, with several groups adding an explicit human-approval step after hitting LLM reliability limits.
+5. **Baseline simulation** (evidence): [Simulation](../elements/simulation.md). Accumulate baseline simulation evidence on the process variants.
+6. **Evidence-driven revision** (revise): [Model Revision](../elements/model-revision.md). Revise initial AI overestimates once checkpoint artifacts and simulation evidence accumulate.
+7. **Trust and governance reasoning** (evaluate): no wiki element named. Reason about when agent output can be trusted autonomously and when a human must stay in the loop.
+
 ## Related Designs
 
 - [Evolving-artifact course organization: each module's output becomes the next module's input](evolving-artifact-module-chain.md)

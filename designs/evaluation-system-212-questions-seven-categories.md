@@ -38,6 +38,14 @@ The evaluation system provides continuous feedback and was elaborated to ensure 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Practical tasks** (apply): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete practical tasks after each lesson, applying operations to given images.
+2. **Control questions** (check recall): [Retrieval Practice](../elements/retrieval-practice.md). Answer control questions measuring memorisation of text, definitions and theorems.
+3. **Test questions** (measure understanding): [Quizzes](../elements/quizzes.md). Answer test questions from the 212-question bank that measure understanding of the lesson.
+4. **Immediate results** (give feedback): [Immediate Feedback](../elements/immediate-feedback.md). See results and right answers immediately after answering.
+5. **Trial tests** (rehearse exam): [Practice Testing](../elements/practice-testing.md). Take three trial tests after the course to ensure successful exams.
+
 ## Related Designs
 - 
 

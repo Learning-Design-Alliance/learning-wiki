@@ -40,6 +40,11 @@ The article frames self-determination not merely as a personal competency but as
 ### Claims
 - [Self Determination Instruction Increased Targeted Skill Capacity](../claims/self-determination-instruction-increased-targeted-skill-capacity.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-determination instruction** (builds strategies): no wiki element named. Teaches problem-solving and study planning skills in connection with the general curriculum content they are meant to give access to.
+2. **Strategy deployment** (enables access): [Application](../elements/application.md). Students deploy the taught strategies to participate in standards-based academic work and reach the general curriculum.
+
 ## Related Designs
 - 
 

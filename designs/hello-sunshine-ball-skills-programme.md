@@ -44,6 +44,13 @@ A structured, age-based ball skills curriculum for kindergarten physical educati
 - [Hs Ope Greater Fitness Gains Than Free Play](../claims/hs-ope-greater-fitness-gains-than-free-play.md) [+M]
 - [Anxious Withdrawal Interaction Hs Fp Lower Than Ope](../claims/anxious-withdrawal-interaction-hs-fp-lower-than-ope.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Warm-up** (prepare): no wiki element named. Children begin each PE class with a 5-minute warm-up.
+2. **Guided ball-skills session** (practice): [Guided Practice](../elements/guided-practice.md). Skilled PE teachers guide children through predetermined game scenarios teaching 'ball sense,' dribbling, passing, and gameplay.
+3. **Cool-down** (settle): no wiki element named. Children end each PE class with a 5-minute cool-down activity.
+4. **Outdoor autonomous play** (choose): [Decision-Making](../elements/decision-making.md). In outdoor classes children do pre-set ball skills and choose optional area ball games with high autonomy.
+
 ## Related Designs
 - 
 

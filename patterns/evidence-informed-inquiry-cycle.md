@@ -136,6 +136,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Puzzle-based card-sorting and sequencing activities organizing the sequential EBM decision-making pathway](../designs/puzzle-card-sorting-ebm-sequence-pattern.md)
 - [Stellenbosch 12-week fully online EBM module for Family Medicine registrars](../designs/stellenbosch-12-week-online-ebm-module.md)
 - [TCLEBL: an integrated team-, case-, lecture- and evidence-based learning model for medical postgraduate education](../designs/tclebl-integrated-learning-model.md)
+- [Integrate EBM, clinical decision-making, nutrition, exercise, and personalized patient care in one active collaborative session rather than separately](../designs/integrate-ebm-nutrition-decision-making-active-session.md)
+- [Online-only eight-week competency-based medical course with virtual patient encounters (Microsoft Teams, BYOD)](../designs/online-only-competency-course-teams-virtual-patients.md)
+- [WeChat-based school-family-hospital collaborative communication mechanism (SFHC)](../designs/wechat-sfhc-collaborative-mechanism.md)
 
 ## Key Sources
 - Albarqouni Loai, Hoffmann Tammy, Glasziou Paul. (2018). Evidence-based practice educational intervention studies: a systematic review of what is taught and how it is measured. BMC Medical Education. https://doi.org/10.1186/s12909-018-1284-1

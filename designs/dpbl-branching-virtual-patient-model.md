@@ -43,6 +43,18 @@ D-PBL is a variant of problem-based learning that replaces linear paper cases wi
 ### Claims
 - [Dpbl Outperforms Linear Pbl Related Exam Questions](../claims/dpbl-outperforms-linear-pbl-related-exam-questions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter the virtual patient case** (situate): [Problem Scenario](../elements/problem-scenario.md). Work through a branching virtual patient case presented as interconnected web pages.
+2. **Discuss the case step** (explore): [Peer Discussion](../elements/peer-discussion.md). Discuss the current case step fully in the small group before any options are offered.
+3. **Research independently** (investigate): no wiki element named. Carry out independent research between the weekly face-to-face small-group sessions.
+4. **Debate alternative actions** (argue): [Justification & Argumentation](../elements/justification-argumentation.md). Consider and debate alternative courses of action at each decision point, prompted by the facilitator.
+5. **Vote on the path** (decide): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Take a majority vote to settle on the group's course of action.
+6. **Follow the chosen branch** (experience): [Hypertext Navigation](../elements/hypertext-navigation.md). Move along the selected path to the next node and live with the consequences of the decision.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

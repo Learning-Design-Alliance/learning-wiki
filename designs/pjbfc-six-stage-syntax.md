@@ -43,6 +43,15 @@ The article lays out PjBFC as a six-step sequence beginning "Pre-class Students 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing its research methods course from pre-class video foundations through in-class analysis and lecturer-monitored project planning to students independently producing research proposal artifacts
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video** (prepare): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Students watch learning videos before the synchronous session.
+2. **Confirmation and analysis** (consolidate): [Class Discussion](../elements/class-discussion.md). The class confirms, discusses, and analyzes the video content.
+3. **Set project theme and goals** (frame): no wiki element named. Students set the theme and goals of their project.
+4. **Plan with monitoring** (guided planning): [Guided Practice](../elements/guided-practice.md). Students plan how the project will be completed while the lecturer monitors.
+5. **Complete projects** (produce): no wiki element named. Students independently complete their research proposal projects.
+6. **Report and present** (present): no wiki element named. Students report on and present their completed projects.
+
 ## Related Designs
 - 
 

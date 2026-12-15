@@ -43,6 +43,14 @@ The article proposes a step model (Figure 1) describing how a reading habit deve
 - [Er Book Completion Gains](../claims/er-book-completion-gains.md) [+M]
 - [Positive Reading Attitude Baseline](../claims/positive-reading-attitude-baseline.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access to books** (provides access): no wiki element named. Learners enter a healthy library with a variety of books in genre and level, easy access, and freedom to select.
+2. **Enjoyment while reading** (fosters enjoyment): [Create a Low-Stress Environment](../elements/create-a-low-stress-environment.md). Readers experience enjoyment and a sense of accomplishment as they choose and abandon books in a low-anxiety situation.
+3. **Positive reading attitude** (builds attitude): no wiki element named. Enjoyable reading experiences lead readers to form a positive reading attitude.
+4. **Motivation to read more** (drives motivation): no wiki element named. The positive attitude turns into motivation to read more books.
+5. **Reading habit** (establishes habit): no wiki element named. Sustained motivated reading culminates in a reading habit, independent readers, and language development.
+
 ## Related Designs
 - 
 

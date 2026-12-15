@@ -41,6 +41,14 @@ The FOCUS Intervention is a comprehensive co-requisite program in which students
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Selection** (admit): no wiki element named. A faculty panel selects applicants based on criteria such as repeated developmental failure and first-generation status.
+2. **Pretest** (diagnose): [Assess performance](../elements/assess-performance.md). Students complete a mandatory THEA pretest at the university testing center before the program.
+3. **Concurrent enrollment** (accelerate): no wiki element named. Students bypass the traditional developmental sequence and take developmental math and credit-bearing College Algebra at the same time.
+4. **Wrap-around support** (support): [Provide guidance](../elements/provide-guidance.md). Students participate in required seminars, mentoring, and tutoring as academic support services alongside their courses.
+5. **Posttest** (certify): [Summative Assessment](../elements/summative-assessment.md). Students complete a mandatory THEA posttest at the university testing center at the end.
+
 ## Related Designs
 
 - [FOCUS curriculum design: backward design, just-in-time developmental sequencing, and deconstruct/reconstruct](focus-curriculum-design-pattern.md)

@@ -40,6 +40,16 @@ A semester-long course taught at MIT to graduate students and advanced undergrad
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): its cumulative project runs a design cycle—students propose a novel AM capability, prototype it, and evaluate it—after lectures and labs build the knowledge the challenge requires
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fundamentals lectures** (Build core knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Learn the fundamentals of additive manufacturing of polymers, metals, ceramics and emerging materials through in-depth technical analysis.
+2. **Special topics lectures** (Extend to frontiers): no wiki element named. Cover evolving special topics such as comparison with conventional manufacturing and emerging applications.
+3. **Laboratory sessions** (Gain hands-on experience): [Application](../elements/application.md). Operate and characterize desktop AM machines to get hands-on machine experience.
+4. **Cumulative project** (Integrate and create): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Propose, prototype, and evaluate a novel AM capability in an integrative design-for-AM project.
+
 ## Related Designs
 - 
 

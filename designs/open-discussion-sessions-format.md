@@ -41,6 +41,12 @@ A reusable lesson/unit-level design in which students meet weekly in a non-class
 ### Claims
 - [Open Discussion Sessions Significant Speaking Gains](../claims/open-discussion-sessions-significant-speaking-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Instructor introduction** (orient): no wiki element named. The instructor opens each 50-minute session with a ten-minute introduction.
+2. **Small-group discussion** (explore): [Open-Ended Discussion](../elements/open-ended-discussion.md). Students discuss student-chosen topics in small groups of seven guided by an instructor.
+3. **Whole-group summary and conclusion** (consolidate): no wiki element named. The whole group closes the session with a fifteen-minute summary and conclusion.
+
 ## Related Designs
 - 
 

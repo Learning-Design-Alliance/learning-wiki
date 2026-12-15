@@ -42,6 +42,13 @@ The transformed course includes standardized optics workstations 'that can be ad
 ### Claims
 - [Weekly Survey 83 Percent Helpful 65 Percent Enjoyed](../claims/weekly-survey-83-percent-helpful-65-percent-enjoyed.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lab-skill warm-up** (Build skills): [In-Class Activities](../elements/in-class-activities.md). Works through short activities on uncertainty, computer-aided data analysis, and LabVIEW in lecture time before each lab section.
+2. **Optics experiment** (Investigate): [Experimentation](../elements/experimentation.md). Conducts optics experiments at a standardized workstation furnished with power supply, oscilloscope, and waveform generator.
+3. **Screencast support** (Demonstrate): [Demonstration](../elements/demonstration.md). Watches on-demand YouTube screencasts demonstrating common activities like importing data into Mathematica.
+4. **Data analysis and automation** (Analyze): [Data Analysis](../elements/data-analysis.md). Imports and analyzes experimental data in Mathematica and automates measurements with LabVIEW.
+
 ## Related Designs
 - 
 

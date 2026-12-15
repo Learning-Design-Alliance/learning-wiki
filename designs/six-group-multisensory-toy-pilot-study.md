@@ -44,6 +44,14 @@ The pilot study is the article's empirical component: "The study targets childre
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Group assignment** (allocate): no wiki element named. Children are assigned across six groups — two control groups with traditional toys and four test groups with multi-sensory toys.
+2. **Pre-test** (baseline): [Assess performance](../elements/assess-performance.md). Children complete a pre-test assessment before the play sessions to establish starting levels.
+3. **Play sessions** (engage): no wiki element named. Children play with their group's assigned toys in standardized sessions with controlled length, setting, and no external distractions.
+4. **Post-test** (measure): [Assess performance](../elements/assess-performance.md). Children complete a post-test assessment after the play sessions to measure change.
+5. **Observation and feedback** (gather evidence): no wiki element named. Engagement metrics, observational studies, and educator and parent feedback are collected on the intervention.
+
 ## Related Designs
 - 
 

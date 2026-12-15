@@ -40,6 +40,15 @@ The framework's organizing architecture assigns personalization to three special
 ### Claims
 - [Facet Single Iteration Sufficient](../claims/facet-single-iteration-sufficient.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learner simulation** (simulate learner): no wiki element named. The learner agent emits a transcript of attempted solution steps, misconceptions, and affective cues.
+2. **Didactical adaptation** (adapt instruction): [Provide guidance](../elements/provide-guidance.md). The teacher agent consumes the transcript and produces a one-page worksheet with tasks, scaffolds, hints, and motivational comments.
+3. **Automated evaluation** (evaluate performance): [Assess performance](../elements/assess-performance.md). The evaluator returns rubric-aligned scores and diagnostics.
+
+## Principles Applied
+- [Personalization](../principles/personalization.md)
+
 ## Related Designs
 - Facet Multi Agent Framework
 

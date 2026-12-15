@@ -39,6 +39,14 @@ A community-hub lesson module targets the objective "Explain what happens when a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Submit default model** (simulate): [Simulation](../elements/simulation.md). Learners submit a default model to MESA-Web.
+2. **Reproduce figures** (analyze): [Data Analysis](../elements/data-analysis.md). Learners reproduce Figures 5 and 6 in a Jupyter notebook.
+3. **Annotated drawing** (represent): [Representational Drawing](../elements/representational-drawing.md). Learners annotate the evolution in a drawing.
+4. **Peer explanation** (explain): [Peer Teaching](../elements/peer-teaching.md). Learners explain the evolution to another learner using only their drawing.
+5. **Further analysis** (extend): [Data Analysis](../elements/data-analysis.md). A Jupyter workbook supports additional analysis.
+
 ## Related Designs
 - 
 

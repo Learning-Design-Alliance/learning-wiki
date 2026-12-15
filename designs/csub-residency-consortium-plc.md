@@ -39,6 +39,13 @@ The CSUB Teacher Residency Consortium is a professional learning community that 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Monthly convening** (convene): no wiki element named. All residency coordinators meet monthly as one professional learning community.
+2. **Cross-program alignment** (align): no wiki element named. Coordinators align residency practices across the seven programs.
+3. **Practice exchange** (share): [Peer Discussion](../elements/peer-discussion.md). Coordinators share successful practices, exchange ideas, and support each other through challenges.
+4. **Cross-pollination** (connect): no wiki element named. The lead coordinator carries ideas between the institution and the national residency community.
+
 ## Related Designs
 - 
 

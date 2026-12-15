@@ -42,6 +42,18 @@ CoTAL is an LLM-based approach to formative assessment scoring defined as an app
 - [Cotal Rules Task Qwk Gain](../claims/cotal-rules-task-qwk-gain.md) [+M]
 - [Cotal Debugging Task Qwk Gain](../claims/cotal-debugging-task-qwk-gain.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): gating LLM scoring behind human-set rubrics and consensus scoring, with every AI score evaluated by humans against criteria and teachers/students making the refinement decisions
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assessment & rubric development** (Align assessments): [Criteria Development](../elements/criteria-development.md). Humans drive assessment and rubric development, aligning assessments and rubrics with curriculum goals.
+2. **Prompt co-development** (Optimize prompts): [Assess performance](../elements/assess-performance.md). Prompts are co-developed and optimized via response scoring with inter-rater reliability, few-shot CoT exemplars, and active learning against a validation set.
+3. **Classroom deployment & critique** (Deploy & refine): [Formative Assessment](../elements/formative-assessment.md). The refined prompt is deployed in classrooms, with teacher and student critique refining questions, rubrics, and prompts.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

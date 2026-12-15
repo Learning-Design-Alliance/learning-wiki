@@ -43,6 +43,16 @@ The article frames flipped learning as a constructivist-inspired approach in whi
 - [Flipped Learning Higher Exam Scores Preservice Teachers](../claims/flipped-learning-higher-exam-scores-preservice-teachers.md) [+M]
 - [Positive Student Perceptions Flipped Learning](../claims/positive-student-perceptions-flipped-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class preparation** (Builds fundamentals): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Learners study videos or presentations of the course content at home before the face-to-face session.
+2. **In-class collaborative activities** (Internalises new tasks): [Peer Collaboration](../elements/peer-collaboration.md). Learners work through collaborative activities with the lecturer and peers to internalise new tasks in class.
+3. **Instructor scaffolding** (Adjusts support): no wiki element named. The instructor adjusts support within learners' zone of proximal development during class interaction.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 
 - [Blended learning as a student-centred combination of face-to-face and online instruction](blended-learning-conceptual-framework.md)

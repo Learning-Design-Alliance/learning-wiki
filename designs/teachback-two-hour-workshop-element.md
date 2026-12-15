@@ -39,6 +39,13 @@ A single 2-h group workshop for 7–8 nurses, run by two facilitators with a col
 ### Claims
 - [Telenurse Teachback Intervention Enabled Use](../claims/telenurse-teachback-intervention-enabled-use.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to Teach-Back** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens the workshop with a first module introducing Teach-Back.
+2. **Distracted-caller video** (illustrate): [Demonstration](../elements/demonstration.md). Shows a video of a distracted caller to illustrate the universal precautions approach.
+3. **Strategy handouts** (scaffold): [Provide guidance](../elements/provide-guidance.md). Equips nurses with handouts of strategies and phrases for calls.
+4. **Telephone role play** (practice): [Role-Playing](../elements/role-playing.md). Has nurses role play calls back-to-back to simulate the telephone, swapping roles and partners.
+
 ## Related Designs
 - 
 

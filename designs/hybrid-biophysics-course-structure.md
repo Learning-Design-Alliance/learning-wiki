@@ -41,6 +41,12 @@ The course was divided into three components: case studies applying physical app
 - [Current Topics Biophysics High Student Satisfaction](../claims/current-topics-biophysics-high-student-satisfaction.md) [+M]
 - [Biophysics Course Performance Unrelated To Major](../claims/biophysics-course-performance-unrelated-to-major.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case studies** (analyze cases): [Case Study](../elements/case-study.md). Learners work through case studies applying physical approaches to biological problems, such as how high a tree can grow.
+2. **Applications** (apply knowledge): [Application of Knowledge](../elements/application-of-knowledge.md). Foundational physics is introduced first, then followed by biological uses such as biophotonics, nuclear physics, and MRI.
+3. **Guest presentations** (meet practitioners): no wiki element named. Learners hear guest lectures from industry and university researchers, making up about 1/8 of lecture hours.
+
 ## Related Designs
 
 - [Our Place in the Universe: an interdisciplinary common core course using astronomy history to teach rational thinking](our-place-in-universe-hku-course.md)

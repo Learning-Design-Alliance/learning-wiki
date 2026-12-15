@@ -40,6 +40,12 @@ The study material comprises four 45–55-second fictitious interview videos on 
 ### Claims
 - [Descriptive Video Evaluation Slight Expert Favor](../claims/descriptive-video-evaluation-slight-expert-favor.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Watch interview videos** (present stimulus): no wiki element named. View four 45–55-second fictitious interview videos on meat consumption reduction in which the interviewee's expertise varies.
+2. **Rate trustworthiness** (evaluate sources): [Resource Evaluation](../elements/resource-evaluation.md). Rate the source and information trustworthiness of each video on nine-point scales.
+3. **Complete questionnaires** (measure dispositions): no wiki element named. Complete adapted French questionnaires measuring self-efficacy, epistemic justification, intellectual humility, and reasoning style.
+
 ## Related Designs
 - 
 

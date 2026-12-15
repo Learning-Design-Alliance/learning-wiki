@@ -41,6 +41,13 @@ The article introduces a teaching framework built on three concepts: "CM of a sy
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foundations** (prerequisites): no wiki element named. Introduce the centre of mass definition, Newton's second law and gravitational force equations before the referential discussion.
+2. **CM-referential trajectories** (simulate motion): [Simulation](../elements/simulation.md). Compute bodies' motions from Newton's second law with gravitational forces, solved numerically with the Euler method, on solar-system examples with real ephemerides.
+3. **Absolute trajectories** (change frame): no wiki element named. Transform the trajectories between the CM frame and an inertial frame via simple translation equations to obtain the absolute trajectory of the same bodies.
+4. **Geocentric vs Heliocentric** (compare models): no wiki element named. Understand trajectories in the different reference frames as the Geocentric versus Heliocentric models.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,15 @@ A five-part guardrail package governing student GenAI use in PBL courses: tool r
 - [Privacy and data protection was a critical governance theme, raised by over half the expert panel](../claims/privacy-data-protection-genai-governance-theme.md) [+W]
 - [Universities converge on privacy-oriented data guardrails, warning against entering sensitive data into consumer AI tools and encouraging institutionally approved services](../claims/genai-privacy-data-guardrails-convergence.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Approved tool access** (restrict tools): no wiki element named. Work only within institutionally approved AI tools, provided to ensure equitable access.
+2. **Data protection** (protect data): no wiki element named. Keep personal and protected health information out of every AI tool.
+3. **AI-use disclosure** (document use): no wiki element named. Log when and how AI tools were used.
+4. **Output validation** (validate outputs): [Resource Evaluation](../elements/resource-evaluation.md). Check AI outputs for accuracy and bias before relying on them.
+5. **Primary-source anchoring** (ground claims): no wiki element named. Anchor all literature claims in primary sources rather than AI-generated text.
+6. **Code provenance** (mark provenance): no wiki element named. Mark AI-assisted code segments with comments.
+
 ## Related Designs
 
 - [Aligned Generative AI Course Policy framework for deciding allowed and unallowed GenAI use per task](aligned-generative-ai-course-policy-framework.md)

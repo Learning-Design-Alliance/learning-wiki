@@ -42,6 +42,15 @@ The intervention protocol comprises 12 weekly sessions in which "Each of the ses
 ### Claims
 - [Imagery Self Efficacy Intervention Improved Pst Indicators](../claims/imagery-self-efficacy-intervention-improved-pst-indicators.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Open each session by covering its aims, theoretical basis, and the skill's importance.
+2. **Exercises and tasks** (Practice): [Practice](../elements/practice.md). Run exercises and tasks to enhance imagery skills and physical self-efficacy.
+3. **Reflective discussion** (Reflect): [Class Discussion](../elements/class-discussion.md). Integrate reflection through interactive discussions.
+
+## Principles Applied
+- [Reflection](../principles/reflection.md)
+
 ## Related Designs
 
 - [Narrative medicine education program combining theoretical sessions with clinical practice (parallel charts, diary exchange, reflective writing)](narrative-medicine-theory-practice-program.md)

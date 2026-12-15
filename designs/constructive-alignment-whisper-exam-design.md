@@ -44,6 +44,12 @@ The article applies the principle of constructive alignment to justify the whisp
 ## Patterns Used
 - [Constructive Alignment](../patterns/constructive-alignment.md): The design's whole rationale is constructive alignment: it justifies the whisper exam by aligning the stated learning objectives, the preceding case-based teaching, and the assessment format so the exam validly reflects achievement of those objectives
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Communicate objectives** (orient): [State objectives](../elements/state-objectives.md). Instructors clearly communicate the learning objectives that the teaching and assessment must align to.
+2. **Case-based teaching** (teach): [Case-Based Learning](../elements/case-based-learning.md). Learners cover the assessed clinical topics in the preceding laboratory course mostly in a case-based format.
+3. **Whisper exam** (assess): [Summative Assessment](../elements/summative-assessment.md). Learners complete the collaborative whisper exam, whose format validly reflects their achievement of the objectives.
+
 ## Related Designs
 - 
 

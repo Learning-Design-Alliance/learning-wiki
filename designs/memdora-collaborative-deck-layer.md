@@ -43,6 +43,15 @@ Memdora's collaborative layer lets users publish decks publicly, to friends, or 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): each follower keeps independent FSRS-6 scheduling state, so a shared deck does not impose a shared review schedule
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discover and follow** (Access): no wiki element named. Browse the Discover feed and follow a teacher's or community's published deck.
+2. **Receive shared deck** (Share): [Shared Documents](../elements/shared-documents.md). Get the owner's card additions, edits, and removals synced into their own copy of the deck.
+3. **Review on own schedule** (Practice): [Spaced Repetition](../elements/spaced-repetition.md). Study the shared cards under one's own FSRS-6 scheduling state, independent of other followers.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - [Memdora](../products/memdora.md) — the flashcard app this layer belongs to
 - [Memdora 17 interaction-type taxonomy](memdora-17-interaction-type-taxonomy.md)

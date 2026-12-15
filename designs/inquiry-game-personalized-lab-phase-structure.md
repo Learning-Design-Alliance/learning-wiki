@@ -43,6 +43,16 @@ A laboratory-session design in which each of three laboratories moves through th
 - [Game Based Learning Best In Eeg Monitored Microcontroller Labs](../claims/game-based-learning-best-in-eeg-monitored-microcontroller-labs.md) [+M]
 - [Personalized Phase Third Lab Highest Interest Engagement](../claims/personalized-phase-third-lab-highest-interest-engagement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Fixing notions** (fix notions): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Students fix the laboratory's notions through inquiry-based learning before touching the circuits.
+2. **Game-based circuit building** (apply): [Simulation](../elements/simulation.md). Students use the Tinkercad website to develop a circuit from a provided schema in a game-based phase.
+3. **Personalized design** (design): no wiki element named. Students apply personalized learning by coming up with their own vision of resolving the problem, with the professor guiding their personal journey.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+- [Gamification](../principles/gamification.md)
+
 ## Related Designs
 - 
 

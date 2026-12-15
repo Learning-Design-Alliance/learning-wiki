@@ -44,6 +44,15 @@ The researchers designed an e-learning model using Facebook Markup Language (FBM
 - [Fbml Elearning Improves Cognitive Attainment](../claims/fbml-elearning-improves-cognitive-attainment.md) [+M]
 - [Fbml Elearning Improves Skill Performance](../claims/fbml-elearning-improves-skill-performance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Join the closed group** (onboard): no wiki element named. Students create profiles and enter the closed Facebook group for the course.
+2. **Study the lectures** (instruct): no wiki element named. Students work through the twelve lectures uploaded on the course's Facebook page.
+3. **Ask questions in chat** (support): no wiki element named. Students raise questions through the chat panel on the page.
+4. **Discuss and publish blogs** (collaborate): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Students join discussion groups and publish blogs within the closed group.
+5. **Take e-tests** (assess): [Assess performance](../elements/assess-performance.md). Students complete the e-tests created in Google Drive.
+6. **Receive notifications** (notify): no wiki element named. Students get course updates through the Twitter feed.
+
 ## Related Designs
 - 
 

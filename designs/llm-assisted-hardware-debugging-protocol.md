@@ -43,6 +43,13 @@ The paper proposes a protocol following Katz and Anderson's troubleshooting mode
 - [Hardware Debugging Takes Multiple Prompts](../claims/hardware-debugging-takes-multiple-prompts.md) [+M]
 - [Llm Debugging Requires Consistent Human Feedback](../claims/llm-debugging-requires-consistent-human-feedback.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the system** (orient): [Provide guidance](../elements/provide-guidance.md). The LLM summarizes datasheets and expected component functionality so the student builds an accurate understanding of the hardware.
+2. **Test the system** (probe): [Experimentation](../elements/experimentation.md). The LLM helps the student draft test plans to exercise the circuit and observe its behavior.
+3. **Locate the bug** (diagnose): no wiki element named. The LLM generates multiple potential root causes for the student to weigh against the test evidence.
+4. **Fix the bug** (repair): no wiki element named. The LLM reminds the student of hardware context while fixing and verifying the bug.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,13 @@ A program-level instructional pattern in which an intensive school moves gradual
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the school from lecture-settled foundations through hands-on lab practice into faculty-mentored group projects that produce authentic analyses of real data problems
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lectures** (settle foundations): [Lectures](../elements/lectures.md). Settle foundational content in the lecture-heavy first days.
+2. **Hands-on labs** (consolidate content): [Guided Practice](../elements/guided-practice.md). Let learners apply lecture content in hands-on labs with instructor support.
+3. **Project proposal** (frame problems): [Problem Presentation](../elements/problem-presentation.md). Have core faculty propose projects with steps of differing difficulty and a possible open-ended final goal.
+4. **Mentored group projects** (independent application): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Devote the closing days to faculty-mentored group work producing authentic analyses of real data problems.
+
 ## Related Designs
 - 
 

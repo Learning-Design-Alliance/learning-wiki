@@ -50,6 +50,15 @@ This pattern operationalizes the six BOPPPS stages on the Rain Classroom platfor
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): The design's entire session structure runs the six BOPPPS phases—clinical vignette bridge-in, measurable objectives, pre-assessment quiz, participatory learning with real-time quizzes and case discussions, post-assessment, and misconception-addressing summary—adapted to Rain Classroom-supported nephrology clerkship sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (Hook): [Gain attention](../elements/gain-attention.md). Opens the session with a clinically relevant vignette.
+2. **Objectives** (Orient): no wiki element named. Sets clear measurable objectives for the session.
+3. **Pre-assessment** (Diagnose): [Formative Assessment](../elements/formative-assessment.md). Runs a short quiz to check learners' starting knowledge.
+4. **Participatory learning** (Engage): [In-Class Activities](../elements/in-class-activities.md). Learners work through real-time quizzes, bullet-screen comments, and small-group case discussions.
+5. **Post-assessment** (Check): [Assess performance](../elements/assess-performance.md). Assesses learners on the newly taught content.
+6. **Summary** (Consolidate): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Summarizes the session while addressing misconceptions revealed in the post-assessment.
+
 ## Related Designs
 
 - [BOPPPS-based pre-anesthesia care workshop with pre-class preparation, scenario-based participatory learning, and real-time feedback](boppps-pre-anesthesia-workshop-design.md)

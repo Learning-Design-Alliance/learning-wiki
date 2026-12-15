@@ -43,6 +43,17 @@ The article describes a technology ecosystem for dynamic combinations of individ
 - [After pairing, both groups favored saving progress over abrupt transitions and trusted data-informed future pairing over student-only ratings.](../claims/claim-post-pairing-progress-and-data-informed-pairing.md) [+W]
 - [During pairing, both teachers and students favored shared decision-making over full student control for roles, partners, and collaboration content.](../claims/claim-shared-control-roles-and-content.md) [+W]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): running individual algebra practice through step-based ITSs, with the orchestration tool deciding when peer (human) tutoring takes over
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual ITS practice** (practice individually): no wiki element named. Practice algebra equation solving individually in the intelligent tutoring system.
+2. **Data-informed pairing decision** (assess readiness): no wiki element named. Let the orchestration tool turn knowledge-tracing data into real-time pairing suggestions for the teacher.
+3. **Shared pairing decisions** (share control): [Collaborative Decision-Making](../elements/collaborative-decision-making.md). Share with the teacher the decisions about roles, partners, and collaboration content.
+4. **Peer-tutoring collaboration** (collaborate): [Peer Teaching](../elements/peer-teaching.md). Switch into the peer-tutoring system to work on the algebra content together.
+5. **Save progress and re-pair** (transition): no wiki element named. Save progress when leaving paired work so the next pairing can be data-informed rather than abrupt.
+
 ## Related Designs
 
 - [A three-stage design space for hybrid control in dynamic pairing: before, during, and after pairing up.](theory-three-stage-hybrid-control-design-space.md)

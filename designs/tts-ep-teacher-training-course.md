@@ -47,6 +47,13 @@ TTS-EP is a five-hour intensive university teacher training course implemented b
 ## Patterns Used
 - [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): structuring the five-hour course as a three-part psychodramatic cycle — a needs-evaluation focus group as preparatory warm-up, a central phase enacting four psychodramatic techniques on teachers' own curricular content, and a closing effectiveness focus group for reflection and assessment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Needs-evaluation focus group** (warm-up): no wiki element named. Opens the psychodramatic cycle by evaluating the participating teachers' needs through facilitated focus-group dialogue.
+2. **Technique-content association** (associate): no wiki element named. Teachers select content from their own academic curricula to pair with each psychodramatic technique.
+3. **Psychodramatic technique training** (enact): [Act It Out](../elements/act-it-out.md). Teachers train in four psychodramatic techniques by enacting them on their own curricular content.
+4. **Effectiveness focus group** (reflect): no wiki element named. Closes the cycle as teachers reflect on and assess the effectiveness of the training in a final focus group.
+
 ## Related Designs
 - 
 

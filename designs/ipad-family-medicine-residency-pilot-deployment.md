@@ -42,6 +42,15 @@ A technology-deployment pilot in which 25 participants (20 preceptors, 5 residen
 - [Ipad Curriculum Access Lower Than Other Uses](../claims/ipad-curriculum-access-lower-than-other-uses.md) [+M]
 - [Majority Positive Ipad Teaching Learning Ratings](../claims/majority-positive-ipad-teaching-learning-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Device deployment** (provision): no wiki element named. Participants receive 3G-enabled iPads with data plans and pre-loaded medical and general apps such as drug references and calculators.
+2. **Half-day launch workshop** (orient): [Provide guidance](../elements/provide-guidance.md). A half-day educational workshop orients participants to the tablet, the installed apps and the Triple C curricular framework.
+3. **Peer-led workshops and coaching** (support): [Provide guidance](../elements/provide-guidance.md). Two peer-led workshops and periodic coaching meetings sustain support in using the devices over six months.
+4. **Curriculum access** (access): no wiki element named. Residents and preceptors use the iPads to reach the Triple C competency-based curriculum and assessment resources.
+5. **Point-of-care use** (apply): [Application](../elements/application.md). Preceptors and residents use the tablets for clinical teaching and learning at the point of care.
+6. **Evaluation checkpoints** (evaluate): no wiki element named. Participants' experience with the deployment is evaluated at the beginning, at four months and at the end of the study.
+
 ## Related Designs
 - 
 

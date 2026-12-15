@@ -41,6 +41,19 @@ The program was an eight-week outdoor physical education intervention delivered 
 - [Outdoor Pe Knowledge Retention Four Months](../claims/outdoor-pe-knowledge-retention-four-months.md) [+M]
 - [Experimental Group More Correct Answers Posttest](../claims/experimental-group-more-correct-answers-posttest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Outdoor games** (Play): no wiki element named. Play outdoor games as the primary methodological tool across the program.
+2. **Brainstorming** (Activate): no wiki element named. Generate ideas around the theme of the city's green spaces.
+3. **Environmental paths** (Explore): no wiki element named. Follow environmental paths through the schoolyard, park, and forest to encounter green-space concepts.
+4. **Semantic mapping** (Organize): [Concept Map](../elements/concept-map.md). Build semantic maps of environmental concepts such as ecosystem and food chain.
+5. **Problem-solving** (Apply): no wiki element named. Work through problems grounded in fundamental environmental concepts.
+6. **Role-playing games** (Enact): [Role-Playing](../elements/role-playing.md). Adopt roles in games built on environmental concepts.
+7. **Dramatization** (Embody): [Act It Out](../elements/act-it-out.md). Dramatize environmental processes and concepts physically.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

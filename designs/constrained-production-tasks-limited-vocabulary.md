@@ -44,6 +44,13 @@ Two novel controlled production instruments for eliciting Korean passive sentenc
 - [The syntactic-priming task with noncanonical word order is the best single predictor of age among the four sentence-production conditions](../claims/priming-noncanonical-best-predictor-of-age.md) [+W]
 - [Working-memory capacity correlates positively with accuracy on all four sentence-production conditions](../claims/wm-positively-correlated-all-production-conditions.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **View stimulus picture** (present): no wiki element named. Views a two-part picture whose arguments are the humanized color symbols.
+2. **Hear prime and prompt** (prime): [Sentence Starters](../elements/sentence-starters.md). Hears the examiner describe the prime or initiate the first noun phrase.
+3. **Produce target sentence** (elicit): [Generation](../elements/generation.md). Produces a target passive sentence for the pictured event.
+4. **Code the response** (score): [Assess performance](../elements/assess-performance.md). Has the utterance scored correct only as a fully marked passive.
+
 ## Related Designs
 - 
 

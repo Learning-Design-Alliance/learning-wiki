@@ -42,6 +42,12 @@ A custom-built VR environment (Unreal Engine 4.26, HTC Vive Pro 2) in which part
 - [Mission Boundary Crossing Impairs Vr Sequence Memory Accuracy](../claims/mission-boundary-crossing-impairs-vr-sequence-memory-accuracy.md) [+M]
 - [Spatial Boundary Null Effect Vr Accuracy](../claims/spatial-boundary-null-effect-vr-accuracy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR salesperson role-play** (immerse): [Role-Playing](../elements/role-playing.md). Participants act as salespersons interacting with customers across distinct booths in the custom-built VR environment.
+2. **Object delivery with order memory** (encode): no wiki element named. Participants deliver objects while remembering the order in which objects appeared, across mission and spatial boundary conditions.
+3. **Recency discrimination test** (assess): [Retrieval](../elements/retrieval.md). Memory is assessed outside VR after each encoding block with a computer-based recency discrimination test with confidence ratings.
+
 ## Related Designs
 - 
 

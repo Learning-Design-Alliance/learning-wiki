@@ -41,6 +41,13 @@ The article describes a repeatable process for converting faculty values into as
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Negotiated list** (negotiate): [Consensus Building](../elements/consensus-building.md). Faculty construct a negotiated list of the scientific practices and core ideas of the introductory courses.
+2. **Elaboration** (elaborate): no wiki element named. Faculty elaborate the listed practices and core ideas into practice statements and knowledge statements.
+3. **Worked example study** (exemplify): [Worked Examples](../elements/worked-examples.md). Faculty study concrete examples of blended performance expectations before drafting their own.
+4. **Blending** (blend): no wiki element named. Faculty blend the practice and knowledge statements into performance expectations for the course.
+
 ## Related Designs
 - 
 

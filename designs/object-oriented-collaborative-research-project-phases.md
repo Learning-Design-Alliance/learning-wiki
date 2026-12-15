@@ -42,6 +42,16 @@ The redesigned Bachelor Thesis course organized small groups to set up, conduct,
 ### Claims
 - [Productive Interactions Discourse And Object Oriented Forms](../claims/productive-interactions-discourse-and-object-oriented-forms.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): the thesis course is run as small stable groups adopting authentic client-proposed research topics and carrying out their own empirical study under as-needed supervision that fades, culminating in each group publicly delivering a research article and presentation
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Project initiation** (Orient): [Problem Scenario](../elements/problem-scenario.md). Groups form around client-proposed topics and produce a project plan for an external client's problem.
+2. **Research preparation** (Plan): [Research](../elements/research.md). Develop a research plan and instruments as shared intermediate objects.
+3. **Construction** (Build): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Conduct the empirical study together, producing drafts of the envisioned problem solution.
+4. **Delivery** (Report): no wiki element named. Deliver a final research article and presentation slides to the external client.
+
 ## Related Designs
 
 - [Five-phase online collaborative learning experience with projects and case studies](five-phase-cscl-course-experience.md)

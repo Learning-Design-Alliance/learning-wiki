@@ -39,6 +39,14 @@ A task deployed in an undergraduate introductory physics course in which student
 
 - [Disciplinary AI interaction competencies are observable in student response artifacts and scorable with rubrics grounded in student data and expert knowledge](../claims/ai-interaction-competencies-observable-scorable.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Remora-shark problem** (engage): [Problem Scenario](../elements/problem-scenario.md). Take up the challenge of building the most accurate free body diagram of a remora attached to a shark, working with GenAI.
+2. **Prompt GenAI** (inquire): no wiki element named. Drive the interaction with student-authored prompts, self-reporting the prompting conversation rather than submitting logs.
+3. **Produce final diagram** (construct): [Representational Drawing](../elements/representational-drawing.md). Submit a final free body diagram whose accuracy requires forces specific to remora biology.
+4. **Critique GenAI** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). Document reasoning about what GenAI got wrong and why so cognitive contribution is distinguishable from AI output.
+5. **Assumption reflection** (reflect): no wiki element named. Close the task by reflecting on assumptions as the last of five process artifacts.
+
 ## Related Designs
 
 - Water Balloon Physics Image Task

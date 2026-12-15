@@ -41,6 +41,16 @@ The article frames expert understanding as knowing "how the domain principles ar
 - [Self Explanation Analogy Conceptual Gains Classroom Physics](../claims/self-explanation-analogy-conceptual-gains-classroom-physics.md) [+M]
 - [Mixed Problem Solving Transfer Worked Example Conditions](../claims/mixed-problem-solving-transfer-worked-example-conditions.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study examples with principles** (ground): [Worked Examples](../elements/worked-examples.md). Study worked examples together with written descriptions, graphic illustrations, and formulae of the underlying principles.
+2. **Self-explanation path** (explain): [Self-Explanation](../elements/self-explanation.md). Generate inferences relating the worked example to the principles and concepts of the problem, one of the design's two learning paths.
+3. **Analogical comparison path** (compare): [Comparing Cases](../elements/comparing-cases.md). Compare problems to abstract the schema linking abstract principles to problem features, the design's other learning path.
+4. **Transfer to new contexts** (apply): no wiki element named. Solve problems in new contexts using the principle-feature understanding built along either path.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+
 ## Related Designs
 - 
 

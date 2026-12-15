@@ -44,6 +44,15 @@ The article's lesson design combines an individual iVR learning situation with t
 ## Patterns Used
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): The design's lesson sequence runs the cognitive apprenticeship phases—modeling, coaching and scaffolding in iVR, then articulation, reflection and exploration in teacher-led classroom modules—adapted to vocational technical troubleshooting
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Modeling** (demonstrates): [Modeling](../elements/modeling.md). Learners begin in individual iVR sessions, where the modeling phase requires them to act.
+2. **Coaching** (guides practice): no wiki element named. Learners act in iVR while the coaching phase supports their technical troubleshooting practice.
+3. **Scaffolding** (fades support): no wiki element named. The scaffolding phase keeps learners acting in iVR, with modules arranged so the phases complement each other.
+4. **Articulation** (elicits reasoning): no wiki element named. Learners move to teacher-led classroom modules, where articulation requires cognitive processing with learning material.
+5. **Reflection** (compares performance): no wiki element named. In teacher-led classroom sessions, learners reflect on their troubleshooting with the accompanying learning modules.
+6. **Exploration** (extends inquiry): no wiki element named. The exploration phase takes place in the classroom with learning material, requiring cognitive processing rather than iVR actions.
+
 ## Related Designs
 
 - Cognitive Apprenticeship

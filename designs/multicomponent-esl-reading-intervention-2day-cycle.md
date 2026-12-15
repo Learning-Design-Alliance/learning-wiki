@@ -47,6 +47,19 @@ A research intervention delivered in small groups of two to four students in dai
 - [Multicomponent Reading Intervention Null Effect Middle School Severe Readers](../claims/multicomponent-reading-intervention-null-effect-middle-school-severe-readers.md) [+M]
 - [No Significant Growth Severe Adolescent Readers Either Condition](../claims/no-significant-growth-severe-adolescent-readers-either-condition.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group session** (deliver): [Small-Group Instruction](../elements/small-group-instruction.md). Receives the daily intervention lesson in a group of two to four students.
+2. **Letter-sound review** (retrieve): [Retrieval](../elements/retrieval.md). Recalls letter-sound correspondences at the start of decoding days.
+3. **Decoding rules** (teach): no wiki element named. Learns decoding rules through explicit teaching.
+4. **Word and sentence reading** (practice): no wiki element named. Repeatedly reads words and sentences to build word-level skill.
+5. **Text reading** (apply): [Whole-task performance](../elements/whole-task-performance.md). Applies decoding, fluency, and comprehension skills while reading decodable, novel, and expository text.
+6. **Dictation** (encode): no wiki element named. Writes sounds and words from memory on encoding days.
+7. **Vocabulary and comprehension strategies** (extend): no wiki element named. Receives integrated vocabulary instruction and comprehension strategy teaching alongside the word-level work.
+
+## Principles Applied
+- [Phonics](../principles/phonics.md)
+
 ## Related Designs
 
 - [Weekly instructional cycle combining whole-class fluency instruction with ability-differentiated small-group practice](weekly-fluency-cycle-ability-differentiated-practice.md)

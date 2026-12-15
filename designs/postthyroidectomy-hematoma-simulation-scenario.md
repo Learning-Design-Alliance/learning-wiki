@@ -42,6 +42,12 @@ A high-fidelity mannequin (SimMan 3G) simulation in which a 68-year-old male pre
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Setup** (prepare): no wiki element named. Stage the SimMan 3G mannequin, monitors, airway and tracheostomy equipment, and the hematoma moulage packet before teams enter.
+2. **Simulation** (perform): [Simulation](../elements/simulation.md). Teams gather history, prioritize bedside hematoma decompression before operating-room arrangements, and manage confederates playing a ward nurse and an agitated family member.
+3. **Debriefing** (reflect): [Debrief](../elements/debrief.md). Take part in a guided debriefing session with guiding questions after the crisis scenario.
+
 ## Related Designs
 - 
 

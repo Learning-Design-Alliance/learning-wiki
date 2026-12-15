@@ -41,6 +41,16 @@ A problem-based learning activity adapted from a forest fire prevention case stu
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Frame** (present problem): no wiki element named. Introduce the forest fire prevention case so students derive a resource allocation solution for wildfire response.
+2. **Model** (analyze data): [Data Analysis](../elements/data-analysis.md). Partition historical fire locations into clusters using K-means to identify regions most prone to burning.
+3. **Program** (build solution): [Guided Practice](../elements/guided-practice.md). Work with US forest fire data from 2000 to 2016 in the Apache Zeppelin notebook, with teacher and technical assistant support.
+4. **Decide** (make decisions): [Decision-Making](../elements/decision-making.md). Use cluster centroids to allocate firefighting infrastructure and make data-informed fire management decisions.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

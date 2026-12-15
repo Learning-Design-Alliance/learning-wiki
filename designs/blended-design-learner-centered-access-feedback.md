@@ -41,6 +41,16 @@ The article's design was based on principles from the self-regulated and self-di
 ### Claims
 - [Student Perceptions Blended Rich Content Accessibility Guidance Motivation](../claims/student-perceptions-blended-rich-content-accessibility-guidance-motivation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access weekly materials** (access): [Independent Study](../elements/independent-study.md). Work through weekly-grouped materials in varied formats at their own convenience.
+2. **Self-evaluation tests** (self-evaluation): [Self-Assessment](../elements/self-assessment.md). Take end-of-material tests and use the visible scores to evaluate their own learning.
+3. **Projects and forums** (participation): no wiki element named. Communicate through project work and forums for active participation.
+4. **Receive feedback** (feedback): [Feedback](../elements/feedback.md). Monitor their learning and receive feedback through the asynchronous communication channels.
+
+## Principles Applied
+- [Self-Directed Learning](../principles/self-directed-learning.md)
+
 ## Related Designs
 - 
 

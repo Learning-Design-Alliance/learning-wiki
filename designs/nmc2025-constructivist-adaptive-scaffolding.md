@@ -41,6 +41,18 @@ The article grounds NMC2025 in constructivist and inquiry-based learning models,
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pose the broad question** (frame): [Question Formulation](../elements/question-formulation.md). Open each inquiry cycle from a broad question.
+2. **Hypothesize and design the experiment** (plan): [Experimentation](../elements/experimentation.md). Generate hypotheses and design experiments to test them.
+3. **Set simulation parameters** (decide): [Decision-Making](../elements/decision-making.md). Actively input, justify, and revise simulation parameters as choices the AI requests rather than proceeding autonomously.
+4. **Receive adaptive AI feedback** (scaffold): [Adaptive Learning](../elements/adaptive-learning.md). Get feedback tailored to their inputs, with knowledge gaps diagnosed or subtler optimization tips offered for stronger inputs.
+5. **Observe outcomes** (investigate): [Simulation](../elements/simulation.md). Run the simulation, observe consequences, and iterate, with the AI accommodating student-initiated deviations.
+6. **Reflect and revise** (consolidate): no wiki element named. Reflect on observations and revise parameters and understanding based on evidence and feedback.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

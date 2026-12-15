@@ -40,6 +40,17 @@ The educational design used a design-thinking process comprising five phases: "d
 ### Claims
 - [Ccs Bridges Model Three Bridges](ccs-bridges-model-three-bridges.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its five phases as an iterative design cycle on an authentic local challenge: professionals launch the urban-development problem, students investigate via resident interviews and place photography, ideate many solutions, build physical/digital models, and test and present them to developers and architects for feedback and revision
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Discovery** (introduce problem): [Problem Presentation](../elements/problem-presentation.md). Professionals present the problem and students learn the urban-developer perspective, interview residents, and photograph good, bad, and developable places.
+2. **Definition** (scope and empathize): [Perspective-Taking](../elements/perspective-taking.md). Students develop problem scoping and empathy with local community members.
+3. **Ideation** (generate ideas): no wiki element named. Students generate many ideas for the challenge.
+4. **Experimentation and model construction** (build models): [Concrete Modeling](../elements/concrete-modeling.md). Students build models using LEGO, miniature and outdoor models, and digital tools such as Minecraft.
+5. **Testing and presentation** (elicit feedback): no wiki element named. Students present their models and elicit feedback from urban developers and architects.
+
 ## Related Designs
 - 
 

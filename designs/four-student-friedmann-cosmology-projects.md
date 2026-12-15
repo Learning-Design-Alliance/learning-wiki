@@ -40,6 +40,13 @@ The article describes four student projects that use numerical solutions of the 
 ### Claims
 - Numerical Friedmann Reproduces Wmap Age Horizon [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Textbook grounding** (prepares): no wiki element named. Arrives already familiar with the theory presentation in Ryden's textbook before starting the projects.
+2. **EXCEL parameter instruction** (scaffolds): [Provide guidance](../elements/provide-guidance.md). Gives less advanced students instruction on creating and using parameters in EXCEL.
+3. **Matter Only test case** (verifies): no wiki element named. Debugs the numerical solution by checking it against the analytical Matter Only solution.
+4. **Four cosmology projects** (applies): [Application of Knowledge](../elements/application-of-knowledge.md). Computes ages and distance factors from numerical Friedmann solutions to build understanding of high-redshift phenomena.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,12 @@ ELBRCS is a reading comprehension strategy for narrative texts that combines cog
 ### Claims
 - [Elbrcs Significant Interaction Rct Scores](../claims/elbrcs-significant-interaction-rct-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided questioning** (deepen comprehension): [Conceptual Questioning](../elements/conceptual-questioning.md). The facilitator asks guided questions that push students toward deep comprehension of the narrative.
+2. **Affective sharing** (evoke feeling): no wiki element named. Orally and in writing, students focus on the beauty of plots and share the feelings the text triggers.
+3. **Fading to independence** (fade support): [Fading](../elements/fading.md). The facilitator guides students until they can use the strategy on their own.
+
 ## Related Designs
 - 
 

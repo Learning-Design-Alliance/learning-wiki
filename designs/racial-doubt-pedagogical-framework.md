@@ -39,6 +39,17 @@ The article's organizing framework holds that the first step in teaching race-re
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Racial doubt** (challenge assumptions): [Cognitive Conflict](../elements/cognitive-conflict.md). Challenges students' preconceived assumptions, stereotypes, and experiences from the onset of the course.
+2. **Disequilibrium** (destabilize beliefs): no wiki element named. Places current categorical beliefs in disequilibrium with new information.
+3. **Active-learning exercises** (operationalize doubt): no wiki element named. Operationalizes racial doubt through active-learning exercises that lower classification confidence.
+4. **Reevaluation** (reevaluate assumptions): no wiki element named. Opens students to reevaluating assumptions about racial categories and to structural inequality.
+5. **Safe discussion** (discuss): no wiki element named. Discusses the challenged views within an intellectually safe environment.
+
+## Principles Applied
+- [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
+
 ## Related Designs
 - [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)
 

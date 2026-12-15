@@ -43,6 +43,12 @@ The article recommends that language educators incorporate Padlet into their tea
 - [Efl Learners Positive Perceptions Padlet Collaboration](../claims/efl-learners-positive-perceptions-padlet-collaboration.md) [+M]
 - [Padlet Groups Equivalent Low Baseline Pretest](../claims/padlet-groups-equivalent-low-baseline-pretest.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Facilitator briefing** (instruct): [Provide guidance](../elements/provide-guidance.md). A facilitator gives the groups instructions on the collaborative project before work begins.
+2. **Group project work on Padlet** (collaborate): [Peer Collaboration](../elements/peer-collaboration.md). Groups complete all the weekly project activities together on shared Padlet walls.
+3. **Peer feedback** (refine): [Peer Review](../elements/peer-review.md). Peers give one another feedback on their project work as part of the activities.
+
 ## Related Designs
 - 
 

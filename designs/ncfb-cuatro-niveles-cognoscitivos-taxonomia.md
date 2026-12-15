@@ -40,6 +40,13 @@ El Núcleo de Conocimientos y Formación Básicos (NCFB) del bachillerato de la 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Posesión de información** (recall): no wiki element named. Answers reactivos at the first NCFB level, showing possession of the information.
+2. **Comprensión** (comprehend): no wiki element named. Answers items that draw on the learner's comprehension of the topic.
+3. **Elaboración conceptual** (elaborate): no wiki element named. Works through items at the conceptual-elaboration level of the taxonomy.
+4. **Solución de problemas** (solve): [Problem Solving](../elements/problem-solving.md). Uses acquired knowledge and reasoning to develop a sequence of steps toward a solution.
+
 ## Related Designs
 - 
 

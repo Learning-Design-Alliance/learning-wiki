@@ -48,6 +48,19 @@ The article frames its intervention as a theory-based instructional model aligni
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](../claims/competency-based-multiactor-ept-improved-performance.md) [+W]
 - [Personalised video-assisted feedback does not significantly improve theoretical knowledge scores compared to structured self-debriefing](../claims/personalised-video-feedback-knowledge-not-significant.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Role-play immersion** (immerse): [Role-Playing](../elements/role-playing.md). Learners act through a high-fidelity simulated ward round by playing clinical roles.
+2. **Video reflection** (reflect): [Video-Based Reflection](../elements/video-based-reflection.md). Learners review the recorded ward-round performance as reflection-on-action.
+3. **Structured debrief** (debrief): [Debrief](../elements/debrief.md). Learners examine what happened in the round through structured debriefing.
+4. **Targeted feedback** (feedback): [Feedback](../elements/feedback.md). Learners receive targeted feedback on their ward-round performance.
+5. **Refinement cycle** (refine): [Revision](../elements/revision.md). Learners refine their performance and re-enter the cycle of simulation and feedback.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Reflection](../principles/reflection.md)
+- [Deliberate Practice](../principles/deliberate-practice.md)
+
 ## Related Designs
 
 - [HVRS as a complementary simulation-based learning environment grounded in experiential learning and deliberate practice](hvrs-complementary-simulation-theory.md)

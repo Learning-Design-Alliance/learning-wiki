@@ -40,6 +40,18 @@ The highly structured course design assigns "daily and weekly active-learning ex
 - [High Structure Reduces Failure Intro Biology](../claims/high-structure-reduces-failure-intro-biology.md) [+M]
 - [Practice Points Did Not Inflate Grades](../claims/practice-points-did-not-inflate-grades.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clicker questions** (probe understanding): [ConcepTest](../elements/conceptest.md). Answer clicker questions in peer-instruction format.
+2. **Practice exams** (rehearse): [Practice Testing](../elements/practice-testing.md). Complete weekly online practice exams that peers grade.
+3. **Reading quizzes** (reinforce basics): [Quizzes](../elements/quizzes.md). Take open-book reading quizzes on basic vocabulary and concepts.
+4. **Notes summaries** (foster metacognition): no wiki element named. Write class notes summaries aimed at metacognition.
+5. **Group exercises** (apply skills): [In-Class Activities](../elements/in-class-activities.md). Work in-class group exercises with random-call participation replacing Socratic lecturing.
+
+## Principles Applied
+- [Active Learning](../principles/active-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

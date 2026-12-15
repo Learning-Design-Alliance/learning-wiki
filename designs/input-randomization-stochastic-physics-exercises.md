@@ -42,6 +42,12 @@ The article presents a method for incorporating a stochastic point of view into 
 
 - [Randomized projectile motion exercises yield non-uniform output distributions even with uniform inputs](../claims/uniform-inputs-nonuniform-outputs-projectile.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Randomize inputs** (set up): no wiki element named. Randomize some inputs of the physics exercise, usually with uniform distributions.
+2. **Apply the system model** (solve): no wiki element named. Work the exercise with the same system model as the deterministic approach.
+3. **Treat outputs statistically** (analyze): [Data Analysis](../elements/data-analysis.md). Treat outputs as random variables and determine their distributions, expected values, variances, and relative standard deviations.
+
 ## Related Designs
 - 
 

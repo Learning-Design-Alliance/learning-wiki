@@ -45,6 +45,12 @@ A planetarium program developed over an academic year by two junior-year undergr
 
 - [The completed planetarium show drew turnout on par with other ETSU shows and overwhelmingly positive audience feedback](../claims/appalachian-show-positive-audience-reception.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Year-long show development** (produce): [Multimedia production project](../elements/multimedia-production-project.md). Two junior-year undergraduates, mentored by faculty, spend an academic year researching, scripting, and coding a brand-new planetarium show linking Appalachian folk science to college astronomy.
+2. **Public presentation** (perform): [Public Display](../elements/public-display.md). The completed show is staged twice in the planetarium for public, K-12, and community audiences.
+3. **Audience feedback** (evaluate): no wiki element named. Audience response to the finished show is gathered and judged overwhelmingly positive.
+
 ## Related Designs
 
 - [Seasonal four-part scaffold: structuring a show as one step outward into the cosmos per Earth season](seasonal-four-part-cosmic-scaffold.md)

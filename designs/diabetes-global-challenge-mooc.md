@@ -43,6 +43,15 @@ A 6-week open online course offered three times (spring 2014 – fall 2015) on t
 - [Mooc Health Professionals Report Educational Benefits](../claims/mooc-health-professionals-report-educational-benefits.md) [+M]
 - [Developing Countries Greater Clinical Practice Impact](../claims/developing-countries-greater-clinical-practice-impact.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll** (access): no wiki element named. Sign up with internet access and enter the online course room.
+2. **Guided lessons** (instruct): no wiki element named. Follow instructor-guided video lectures together with the course reading materials.
+3. **Multiple choice questions** (check): [Assess performance](../elements/assess-performance.md). Answer multiple choice questions on the lesson content.
+4. **Assignments** (apply): no wiki element named. Complete the course assignments alongside the tests.
+5. **Discussion forum** (discuss): [Class Discussion](../elements/class-discussion.md). Take part in the course's online discussion forum.
+6. **Certification** (certify): [Summative Assessment](../elements/summative-assessment.md). Reach the required level on the on-line tests to gain optional certification.
+
 ## Related Designs
 - 
 

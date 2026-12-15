@@ -41,6 +41,12 @@ The study's measurement battery combines three instruments to operationalise its
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Sealed pedometer wear** (track activity): no wiki element named. Children wear sealed NL-1000 pedometers over five consecutive days, switching between labelled School and Home devices at the start and end of the school day.
+2. **CNS Vital Signs battery** (test cognition): [Assess performance](../elements/assess-performance.md). Children complete the web-based CNS Vital Signs battery on school computers or in libraries with researcher assistance, yielding Composite Memory, Executive Function, Psychomotor Speed and Reaction Time.
+3. **e-asTTle reading and maths tests** (test achievement): [Assess performance](../elements/assess-performance.md). Children sit timed e-asTTle reading and maths tests to measure academic performance.
+
 ## Related Designs
 - 
 

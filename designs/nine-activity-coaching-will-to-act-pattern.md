@@ -41,6 +41,15 @@ The article enumerates nine activities implementing the final coaching stage in 
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Road map** (Orient): [Advance Organizers](../elements/advance-organizers.md). Students receive a one-sheet seminar road map listing the art period, artists, and key works to keep at hand at all times.
+2. **Artist presentation** (Present): no wiki element named. Each student chooses one artist from the road-map list and prepares a presentation on that artist's listed works.
+3. **Reproduction study** (Examine): [Visual Imagery](../elements/visual-imagery.md). Students study reproductions of paintings as the primary source, since original paintings are rarely accessible.
+4. **Analytical tables** (Analyze): [Graphic Organizers](../elements/graphic-organizers.md). Students do analytical work by filling in tables about the artists.
+5. **Games and reports** (Reinforce): no wiki element named. Students play games and give reports, and work with official museum websites.
+6. **Portfolio assembly** (Consolidate): no wiki element named. Each student assembles a personal Portfolio of History of Visual Arts combining road maps and artists' portfolios for quick recall.
+
 ## Related Designs
 
 - [Four-stage coaching cycle applied to teaching history of visual arts](four-stage-coaching-cycle-visual-arts.md)

@@ -40,6 +40,13 @@ QEP's next major project is a 3-hour tutorial workshop debuting at the IEEE Inte
 - [Qep Workshop Anecdotal Engagement](../claims/qep-workshop-anecdotal-engagement.md) [+M]
 - [Modular Adaptable Ethics Resources](modular-adaptable-ethics-resources.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mini-lecture** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Receive mini-lectures introducing quantum ethics principles and responsible innovation.
+2. **Large-group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Join large-group discussions reasoning about specific ethical issues.
+3. **Small-group case studies** (apply): [Case Study](../elements/case-study.md). Work through case studies in small groups, applying ethical decision-making tools to realistic dilemmas.
+4. **Reflection** (reflect): no wiki element named. Reflect in small groups on the cases and the issues they raise.
+
 ## Related Designs
 - 
 

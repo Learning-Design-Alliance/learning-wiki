@@ -42,6 +42,16 @@ The article describes integrating computation into the physics curriculum throug
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Entry-level course** (supported start): [Scaffolding](../elements/scaffolding.md). Builds first computational skills in students with no programming experience through successive support steps.
+2. **Intermediate course** (skill progression): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Advances sophomore and junior STEM learners to more complex computational physics problems.
+3. **Upper-level course** (independent application): [Fading Scaffolding](../elements/fading-scaffolding.md). Has advanced students take on research-level problems like modeling black hole and neutron star collisions as supports are removed.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+- [Scaffolding and Fading](../principles/scaffolding-and-fading.md)
+
 ## Related Designs
 - 
 

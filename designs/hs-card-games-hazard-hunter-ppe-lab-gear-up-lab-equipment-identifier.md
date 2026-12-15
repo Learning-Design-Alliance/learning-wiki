@@ -43,6 +43,16 @@ The article describes three card games designed for laboratory health and safety
 - [Card Games Increase Perceived Hs Knowledge](../claims/card-games-increase-perceived-hs-knowledge.md) [+M]
 - [Card Games Positive Student Experience](../claims/card-games-positive-student-experience.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (Orient): no wiki element named. Opens the 1-hour induction session in the main teaching laboratory before the three games.
+2. **Hazard Hunter** (Match symbols): [Learning Mechanic](../elements/learning-mechanic.md). Groups spend 15 minutes playing a matching card game for GHS hazard symbols.
+3. **PPE Lab Gear Up** (Apply PPE): [Problem Scenario](../elements/problem-scenario.md). Groups spend 15 minutes playing a scenario-based game dressing a character in appropriate PPE.
+4. **Lab Equipment Identifier** (Match equipment): [Learning Mechanic](../elements/learning-mechanic.md). Groups spend 15 minutes playing a matching pairs game pairing liquid-measurement equipment with its accuracy category.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - 
 

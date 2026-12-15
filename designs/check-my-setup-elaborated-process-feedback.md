@@ -40,6 +40,14 @@ In UED's Initial Experiment, students can request immediate, specific feedback o
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial Experiment design** (setup): [Experimentation](../elements/experimentation.md). Design an experiment in the constrained design interface.
+2. **Check My Setup** (request check): [Immediate Feedback](../elements/immediate-feedback.md). Request feedback on the experimental design at any time while building it.
+3. **Automated design check** (diagnose): [Provide Feedback](../elements/provide-feedback.md). Receive elaborated task- and process-level feedback on four design aspects.
+4. **Act on feedback** (revise): no wiki element named. Follow the feedback's guidance on what to do, how to do it, and where to go next.
+5. **Follow-Up Experiment** (transfer assessment): [Performance-Based Assessment](../elements/performance-based-assessment.md). Apply what was learned from the feedback in a near-transfer experiment with no button.
+
 ## Related Designs
 - 
 

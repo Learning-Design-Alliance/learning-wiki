@@ -41,6 +41,12 @@ The article adopts the Gulf of Envisioning framework (Subramonyam et al.) to exp
 ### Claims
 - [Reusable Prompt Template For Llm Code Generation](reusable-prompt-template-for-llm-code-generation.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Describe the problem** (frame intent): no wiki element named. Scaffold learners' ability to describe the problem, specifying computational intent in natural language.
+2. **Phrase the prompt** (communicate intent): [Provide guidance](../elements/provide-guidance.md). Scaffold learners' ability to phrase prompts effectively to the LLM.
+3. **Assess the output** (evaluate output): no wiki element named. Scaffold learners' ability to assess the quality of the LLM-generated code.
+
 ## Related Designs
 - 
 

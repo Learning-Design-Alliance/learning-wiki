@@ -42,6 +42,13 @@ A structured, model-based program for adolescent basketball players in which eac
 - [Mental Toughness Program Significant Gains All Mtq48 Scales](../claims/mental-toughness-program-significant-gains-all-mtq48-scales.md) [+M]
 - [Rm Manova Group Time Interaction Mental Toughness](../claims/rm-manova-group-time-interaction-mental-toughness.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skill description** (Explain): [Conceptual Overviews](../elements/conceptual-overviews.md). Coaches and researchers explain and discuss the target 4C skill with the athletes.
+2. **Skill demonstration** (Model): [Demonstration](../elements/demonstration.md). The mental toughness skill is demonstrated so the adolescent athletes can observe it before attempting it.
+3. **Skill practice** (Practice): [Guided Practice](../elements/guided-practice.md). Athletes practice the skill during regular training while their coaches support them.
+4. **Consolidation** (Consolidate): no wiki element named. Acquired skills are consolidated through imagery, breathing, active games, and homework across the weekly sessions.
+
 ## Related Designs
 - 
 

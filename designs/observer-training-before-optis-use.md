@@ -39,6 +39,13 @@ The article recommends that a three-step, eight-hour observer training programme
 ### Claims
 - Optis Inter Observer Reliability Improved Training [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study the protocol** (prepare): [Assigned Readings](../elements/assigned-readings.md). Individually study the OPTIS protocol and user manual.
+2. **Observe a recorded lesson** (observe): [Observation](../elements/observation.md). Watch and rate at least one 45-minute video-recorded lesson.
+3. **Compare ratings** (calibrate): [Peer Review](../elements/peer-review.md). Compare and discuss their ratings with other observers to align category understanding.
+4. **Use OPTIS** (apply): no wiki element named. Observe classrooms with OPTIS only after training is complete, to reach good to very good reliability.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,15 @@ The iGEM-based ACBL program is organized as six sequential stages. Figure 1 "ill
 ## Patterns Used
 - [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): running its iGEM teams as small groups carrying out open-ended research projects under faculty tutor guidance through project design, implementation, and a public presentation
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Recruitment** (Select learners): no wiki element named. Recruit medical undergraduates into the iGEM-based competition program as the first of six sequential stages.
+2. **Academic training** (Build foundations): no wiki element named. Have faculty tutors guide students through literature reading to prepare them for research work.
+3. **Project design** (Plan research): [Research](../elements/research.md). Have small iGEM teams design open-ended research projects under faculty tutor guidance.
+4. **Implementation** (Carry out): [Experimentation](../elements/experimentation.md). Carry out the designed research project, including experimental design and execution, over multiple semesters.
+5. **Presentation** (Share publicly): no wiki element named. Present the team's project publicly as the culminating stage of the research work.
+6. **Research grant applications** (Extend further): no wiki element named. Apply for research grants as the final stage, extending the work beyond the competition itself.
+
 ## Related Designs
 - 
 

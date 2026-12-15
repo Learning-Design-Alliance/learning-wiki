@@ -40,6 +40,13 @@ The program's faculty believe this cohort "will respond better to a firm hand an
 ### Claims
 - [Weakest 10 Percent Research Program 22 Papers](../claims/weakest-10-percent-research-program-22-papers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mentored research project** (practice): [Guided Practice](../elements/guided-practice.md). Carry out a research project with heavy faculty mentoring.
+2. **High-standard grading** (assess): [Assess performance](../elements/assess-performance.md). Grade the project against the A-only bar, giving borderline work a B.
+3. **Publication gate** (certify): no wiki element named. Put forward only A work as publishable, with dishonesty immediately disqualifying a project.
+4. **Persist and repeat** (repeat): [Mastery Progression](../elements/mastery-progression.md). Repeat the research project the following semester until it earns an A.
+
 ## Related Designs
 - 
 

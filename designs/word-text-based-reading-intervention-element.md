@@ -42,6 +42,12 @@ A researcher-developed reading treatment in which "lessons with text-based readi
 - [Word Text Intervention Experimental Word Reading Gain](../claims/word-text-intervention-experimental-word-reading-gain.md) [+M]
 - [Word Text Intervention Oral Reading Fluency Gain](../claims/word-text-intervention-oral-reading-fluency-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Word reading and fluency** (build fluency): no wiki element named. Builds multisyllable word reading and fluency through word reading components in small-group lessons.
+2. **Comprehension with stretch texts** (develop comprehension): [Assigned Readings](../elements/assigned-readings.md). Prioritizes comprehension through stretch texts, goal setting, and morphology instruction.
+3. **Continued comprehension and morphology** (extend comprehension): [Assigned Readings](../elements/assigned-readings.md). Continues comprehension work with stretch texts, goal setting, and morphology instruction.
+
 ## Related Designs
 - 
 

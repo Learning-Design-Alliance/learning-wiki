@@ -43,6 +43,17 @@ The article describes a curriculum redesign in which pharmacology is integrated 
 ## Patterns Used
 - [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): restructuring the curriculum so pharmacology is woven with pathophysiology, microbiology and neurosciences across years 2–3 and delivered through patient cases in working groups, replacing the discipline-based lecture programme
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Early integrated PBL entry** (Orients): [Spiral Curriculum](../elements/spiral-curriculum.md). Enters PBL modules woven through the medical curriculum from the start rather than a standalone lecture programme.
+2. **Cross-disciplinary revisit** (Deepens): [Spiral Curriculum](../elements/spiral-curriculum.md). Revisits pharmacology across years 2–3 alongside pathophysiology, microbiology and neurosciences.
+3. **Patient-case group work** (Inquires): [Problem-Based Learning](../elements/problem-based-learning.md). Solves written patient cases collaboratively in working groups as the driver of learning.
+4. **Expert-supervised practice** (Guides): no wiki element named. Attempts prescribing decisions with support from clinical pharmacologists.
+5. **Fifth-year CPT consolidation** (Applies): no wiki element named. Consolidates rational prescribing in a dedicated clinical pharmacology and therapeutics course.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -44,6 +44,16 @@ A curriculum pattern combining three small-group sessions with a clinical exerci
 - [Prognosis Curriculum Improved Communication Skills](../claims/prognosis-curriculum-improved-communication-skills.md) [+M]
 - [Prognosis Curriculum Increased Prognostic Tool Use](../claims/prognosis-curriculum-increased-prognostic-tool-use.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prognostic tools sessions** (Teach): [Case-Based Learning](../elements/case-based-learning.md). Teaches prognostic tools through case-based small-group sessions.
+2. **Communication role play** (Rehearse): [Role-Playing](../elements/role-playing.md). Rehearses prognosis communication through role play with standardized patients.
+3. **Real-patient exercise** (Apply): [Guided Practice](../elements/guided-practice.md). Has residents assess a real patient's prognosis and use it to frame a clinical decision.
+4. **Reflection and feedback** (Reflect): no wiki element named. Closes the exercise with resident reflection and group feedback.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The training apparatus combines two digital components. First, "universally appl
 ### Claims
 - [Digital Assisted Skill Scores Post Training](../claims/digital-assisted-skill-scores-post-training.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan the track** (Plan): [Provide guidance](../elements/provide-guidance.md). Use the BTPS system to fuse images, reconstruct in 3D, and plan the needle track with quantitative measurements.
+2. **Guided puncture practice** (Practice): [Guided Practice](../elements/guided-practice.md). Puncture with the needle guided by the coplanar template mounted on the adjustable navigation frame toward the imaging target.
+3. **Post-training skill scoring** (Assess): [Assess performance](../elements/assess-performance.md). Have digital-assisted puncture skill scores measured after training.
+
 ## Related Designs
 - 
 

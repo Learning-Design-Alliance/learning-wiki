@@ -42,6 +42,13 @@ The editors established review criteria asking responding authors to structure t
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Select focus** (choose): no wiki element named. Identify 2–3 manuscripts of interest and specify the perspective the commentary will take.
+2. **Enter the context of need** (situate): no wiki element named. Work within the defined context of flexible learning, online learning, and disrupted, resource-limited settings.
+3. **Answer the four aspects** (respond): [Discussion Prompt](../elements/discussion-prompt.md). Answer each aspect's question — impact/value, application, limitations, future suggestions — from their own perspective.
+4. **Write the commentary** (compose): no wiki element named. Produce a 500–1000 word commentary applying the review criteria to the previously published articles.
+
 ## Related Designs
 
 - [Seven-question reflection framework used to structure the anniversary articles](seven-question-retrospective-reflection-framework.md)

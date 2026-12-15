@@ -42,6 +42,17 @@ A required, formative 15-minute simulation for groups of six second-year student
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Run the simulation case** (engage): [Simulation](../elements/simulation.md). Manage a high-fidelity infant mannequin presenting to the emergency department with fever, cough and inconsolability.
+2. **Adopt assigned roles** (participate): [Role-Playing](../elements/role-playing.md). Three students actively manage the case while three observe, then roles swap for a second case.
+3. **Get confederate support** (scaffold): [Provide guidance](../elements/provide-guidance.md). Struggling students receive help through a nurse confederate and telephone consultation.
+4. **Debrief with faculty** (reflect): [Debrief](../elements/debrief.md). Review the case with faculty who observed via one-way mirror using a standardized guide.
+
+## Principles Applied
+- [Debriefing](../principles/debriefing.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

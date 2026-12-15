@@ -41,6 +41,11 @@ A clinical skills boot camp within the Connecticut Area Health Education Center 
 - [Boot Camp Across Module Knowledge Gain](../claims/boot-camp-across-module-knowledge-gain.md) [+M]
 - [Boot Camp Favorable Trainee Ratings](../claims/boot-camp-favorable-trainee-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced online modules** (Build foundations): no wiki element named. Work through six online self-paced learning modules before the school year begins.
+2. **In-person experiential training** (Apply skills): [Practice](../elements/practice.md). Attend a one-day in-person experiential training session with some lectures introducing core principles and practices.
+
 ## Related Designs
 
 - [One-day PMH training program for primary care physicians (four modules with PHQ-9/GAD-7 hands-on practice and case vignettes)](telangana-one-day-pmh-training-program-pcps.md)

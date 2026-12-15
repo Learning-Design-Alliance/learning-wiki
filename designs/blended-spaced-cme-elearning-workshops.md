@@ -46,6 +46,16 @@ The SRCC embodies a blended CME pattern in which independent online study of mod
 - [Blended Learning](../patterns/blended-learning.md): assigning each module block to self-directed online study while reserving the face-to-face weekend workshops for interactive reinforcement, with the online part run self-driven with minimal supervision
 - [Spaced Learning](../patterns/spaced-learning.md): distributing the module blocks and workshops across the six-month programme with work-based learning activities filling the gaps between sessions
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-directed online module study** (Deliver foundations): [Independent Study](../elements/independent-study.md). Studies each module block independently on the e-learning platform with minimal supervision.
+2. **Face-to-face workshop** (Reinforce interactively): [In-Class Activities](../elements/in-class-activities.md). Attends a scheduled weekend workshop that reinforces the module block just studied online.
+3. **Work-based learning** (Apply in practice): [Application](../elements/application.md). Applies the learning in daily clinical practice between sessions.
+4. **Spaced repetition across the programme** (Distribute over time): [Spaced Learning](../elements/spaced-learning.md). Repeats the online–workshop–work cycle across the six-month programme with gaps filled by work-based activities.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - Srcc Certificate Course Element
 

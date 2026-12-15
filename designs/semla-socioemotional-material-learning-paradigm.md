@@ -42,6 +42,17 @@ SEMLA (socioemotional and material learning) is a group-based preschool pedagogy
 ### Claims
 - [Semla Dil Preschool Intervention Null Effects](../claims/semla-dil-preschool-intervention-null-effects.md) [-M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Overarching problem** (frame problem): [Problem Scenario](../elements/problem-scenario.md). Take up the overarching problem that drives the group's investigation.
+2. **Hands-on investigation** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate with diverse materials and artefacts through measuring, estimation, and construction activities.
+3. **Small-group collaboration** (collaborate): [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md). Interact face-to-face in a small group while working on the shared problem.
+4. **Teacher scaffolding** (support): [Provide guidance](../elements/provide-guidance.md). Receive questions, comments, and information from the teacher during the collaborative investigation.
+5. **Verbal reflection** (reflect): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Reflect on the investigation through teacher-mediated verbal discussion.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 - 
 

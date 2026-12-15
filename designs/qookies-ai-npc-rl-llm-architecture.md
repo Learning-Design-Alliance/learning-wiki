@@ -41,6 +41,12 @@ The game's non-player character is controlled by two AI models: a generative cha
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Play the game** (perform): no wiki element named. Plays Qookies while the action AI, initialized without prior task-specific knowledge, learns from their gameplay observation.
+2. **Verbal explanation** (explain): [Provide guidance](../elements/provide-guidance.md). Hears the chatbot explain the level's underlying quantum concepts in dialogue without being told the solution.
+3. **Visual demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). Watches the scaffolding model demonstrate the action visually, grounded in the current game state.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ A lesson-level activity of five core elements with optional extensions, typicall
 ### Claims
 - [Ai Ethical Complexity Context Dependent](../claims/ai-ethical-complexity-context-dependent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the tools** (orient): no wiki element named. Students first build understanding of the generative AI tools the scenarios involve.
+2. **Rank scenarios** (decide): [Decision-Making](../elements/decision-making.md). Small groups rank the scenarios from most ethical to least ethical.
+3. **Identify boundaries** (delimit): no wiki element named. Groups identify the key boundaries separating AI use that supports learning from use that undermines it.
+4. **Connect to frameworks** (calibrate): no wiki element named. Students compare their judgments with the institution's formal definition of academic integrity.
+5. **Class discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The instructor facilitates whole-class discussion of the groups' rankings and boundaries.
+
 ## Related Designs
 - 
 

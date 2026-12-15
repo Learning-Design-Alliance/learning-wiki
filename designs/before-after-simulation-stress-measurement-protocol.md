@@ -40,6 +40,13 @@ A measurement protocol for stress in simulation-based training: STAI-Y administe
 - [Cortisol Fold Increase Higher Hf Than Ps](../claims/cortisol-fold-increase-higher-hf-than-ps.md) [+M]
 - [Cortisol Aucg Related To Stai Y Both Groups](../claims/cortisol-aucg-related-to-stai-y-both-groups.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Baseline measures** (measure baseline): no wiki element named. Arrive, give the first saliva samples, and complete the STAI-Y before the session.
+2. **Simulation training** (experience): [Simulation](../elements/simulation.md). Take part in the simulation-based clinical training session under measurement.
+3. **Post-training sampling** (track recovery): no wiki element named. Provide the remaining saliva samples in the thirty minutes after the training.
+4. **Post-session measures** (measure outcome): no wiki element named. Repeat the STAI-Y after the session and complete the NASA-TLX at the end.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,18 @@ A self-learning environment developed in a qualitative design-research study, im
 ## Patterns Used
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the variables-as-generalizers content as a short video that pauses for embedded response prompts (open-response or drag-and-drop), gives immediate feedback or re-watch invitations, and ends with follow-up application tasks
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Worked-example video** (models): [Worked Examples](../elements/worked-examples.md). Watch a 6:25-minute video presenting the e-scooter exploration task as a worked example with explanations.
+2. **Embedded prompts** (elicits): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Answer embedded open-response or drag-and-drop prompts at the video's pause points.
+3. **Feedback or re-watch** (corrects): [Immediate Feedback](../elements/immediate-feedback.md). Receive audio feedback on incorrect responses or an invitation to re-watch the segment.
+4. **Self-explanation prompts** (deepens): [Generative Processing](../elements/generative-processing.md). Respond to deepening self-explanation prompts distinguishing generalizers from placeholders (HSP condition).
+5. **Follow-up tasks** (applies): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Complete follow-up application tasks after the video ends.
+6. **Pair work** (collaborates): no wiki element named. Work through the material in pairs.
+
+## Principles Applied
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md)
+
 ## Related Designs
 - 
 

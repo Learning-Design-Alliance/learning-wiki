@@ -39,6 +39,13 @@ A trans-generational activity for schools and families in which Belgian citizens
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Design a postcard** (create): no wiki element named. Participants design their own postcard, or use an existing one, to send as a greeting.
+2. **Send greetings to the South Pole** (connect): no wiki element named. Citizens send their greetings to scientists spending December at the South Pole.
+3. **Receive a return postcard** (engage): no wiki element named. Participants receive a postcard sent back from the South Pole carrying a unique post stamp.
+4. **Wonder about the scientists** (question): [Question Formulation](../elements/question-formulation.md). The exchange invites participants to question why they could send a postcard there and what the scientists were doing and under which conditions.
+
 ## Related Designs
 - 
 

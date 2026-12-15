@@ -40,6 +40,15 @@ DICE includes 6 major steps that cover the major stages of a scientific investig
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Identify the health problem** (Framing): [Problem Scenario](../elements/problem-scenario.md). Groups identify a real health problem as the starting point of their scientific investigation.
+2. **Design the investigation** (Planning): [Simulation](../elements/simulation.md). Groups design their study and run simulations, repeating three sub-parts to calibrate power and sample size before moving on.
+3. **Generate the sample** (Producing): no wiki element named. Groups generate a unique sample of data from a common seed set so all groups replicate the study under the same conditions.
+4. **Analyze the sample** (Estimating): [Data Analysis](../elements/data-analysis.md). Groups analyze their generated sample according to the analysis plan they designed.
+5. **Interpret the findings** (Reasoning): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Groups interpret their findings carefully, drawing conclusions from their estimated models.
+6. **Write and present the abstract** (Communicating): no wiki element named. Groups write a short abstract of their study and present it in class.
+
 ## Related Designs
 - 
 

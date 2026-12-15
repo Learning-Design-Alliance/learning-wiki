@@ -42,6 +42,13 @@ The article organizes workbench teaching as a progression of activity types of i
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Systems outline warm-up** (orient): [Advance Organizers](../elements/advance-organizers.md). Learners sketch a short systems outline and block diagram of the workbench before deeper activities.
+2. **Station investigations** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners move through multiple stations investigating wavefront sensing and beam correction.
+3. **Re-alignment challenge** (design): no wiki element named. Learners take on a design challenge to re-align the optical system.
+4. **Systems optimization** (optimize): [Whole-task performance](../elements/whole-task-performance.md). Learners optimize the full system and measure its performance quantitatively.
+
 ## Related Designs
 
 - [Adaptive Optics Workbench activity: three engineering-challenge stations on a working AO system](ao-workbench-three-station-activity.md)

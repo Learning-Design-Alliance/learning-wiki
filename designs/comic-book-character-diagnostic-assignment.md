@@ -43,6 +43,12 @@ An instructional element in which students select an instructor-approved graphic
 - [Comic Book Diagnostic Assignment Quiz Gain](../claims/comic-book-diagnostic-assignment-quiz-gain.md) [+M]
 - [Prior constructivist-inspired abnormal psychology assignments (mock client interviews, famous-person diagnoses, novels, historical figures, song lyrics) were reported favourably by students](../claims/constructivist-anp-assignments-favourably-reported.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Graphic novel selection** (choose material): [Submission](../elements/submission.md). Students pick a graphic novel from the syllabus list or with comic-store assistance and submit it for instructor approval.
+2. **Character selection** (set focus): [Decision-Making](../elements/decision-making.md). The learner chooses one character from the approved comic to serve as the client for evaluation.
+3. **Written psychological report** (demonstrate skill): [Performance-Based Assessment](../elements/performance-based-assessment.md). The learner produces a full psychological report running from demographics and psychosocial history through differential diagnosis, multiaxial diagnoses, and treatment recommendations to prognosis.
+
 ## Related Designs
 - 
 

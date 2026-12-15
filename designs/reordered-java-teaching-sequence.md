@@ -41,6 +41,12 @@ The article proposes replacing the conventional book order (history, syntax, the
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Java-vs-C syntax differences** (differentiate syntax): no wiki element named. Teaches only the syntax differences, building on students' existing C foundation.
+2. **System-class demonstrations** (demonstrate classes): [Demonstration](../elements/demonstration.md). Demonstrates String and JFrame through small programs so students see the benefits of object-oriented programming.
+3. **Object-oriented concepts** (formalize concepts): no wiki element named. Introduces encapsulation, construction methods, static variables, inheritance and polymorphism through one evolving example.
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ The authors propose that the large effect sizes arise because "FC ensures prepar
 ### Claims
 - [Boppps Fc Cbl Large Effect Satisfaction Self Directed Learning](../claims/boppps-fc-cbl-large-effect-satisfaction-self-directed-learning.md) [~W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): the intervention's sessions run the full BOPPPS lesson loop (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary), which the design credits with giving the flipped-classroom and case-based work explicit phase structure for residents
+
 ## Related Designs
 - 
 

@@ -44,6 +44,13 @@ The intervention's instructional pattern combines gamified hands-on activities, 
 ## Patterns Used
 - [Real-Time Data Representation](../patterns/real-time-data-representation.md): capturing students' live in-app interactions as data traces and displaying them in real-time visualizations so learners link their micro-level actions to macro-level patterns and clusters
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Hands-on app activity** (explore): [Learning Mechanic](../elements/learning-mechanic.md). Carry out gamified hands-on activities in pairs, anchoring social media mechanism concepts in individual and collective actions.
+2. **Real-time visualization** (visualize): no wiki element named. Watch live visualizations turn their individual data traces into visible macro-level patterns and clusters.
+3. **Reflective tasks** (reflect): no wiki element named. Link the app experience to their own everyday social media use at the end of each workshop.
+4. **Letter to decision makers** (advocate): no wiki element named. Write a letter to decision makers aimed at promoting critical consciousness.
+
 ## Related Designs
 - 
 

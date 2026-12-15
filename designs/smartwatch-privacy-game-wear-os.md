@@ -42,6 +42,14 @@ A maze-narrative game for Android Wear OS watches in which players traverse four
 - [Smartwatch Privacy Game Screen Lock Increase](../claims/smartwatch-privacy-game-screen-lock-increase.md) [+M]
 - [Smartwatch Posttest Treatment Understanding Self Efficacy](../claims/smartwatch-posttest-treatment-understanding-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Maze traversal** (navigate): [Gamification](../elements/gamification.md). Plays through the maze-narrative, traversing four levels and collecting coins.
+2. **Villager questions** (question): [Conceptual Questioning](../elements/conceptual-questioning.md). Answers functionality questions posed by villager NPCs encountered along the way.
+3. **Timed settings challenges** (practise): [Simulation](../elements/simulation.md). Configures permissions, GPS and screen lock under thief-triggered time pressure in a simulated settings interface for safe practice.
+4. **Customised challenges** (adapt): no wiki element named. Meets challenges dynamically customised around their recent behaviour read from monitoring-app logs.
+5. **Feedback reflection** (reflect): [Provide Feedback](../elements/provide-feedback.md). Reflects through the educational feedback loop on privacy-protective settings behaviour.
+
 ## Related Designs
 - 
 

@@ -46,6 +46,14 @@ The research feedback experimental teaching model (RFETM) is a reform of basic m
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): students ground themselves in each experiment's theory and practice it on the virtual simulation platform during pre-class self-study, then run the real research-derived experiments in the teaching projects
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class theory study** (prepare): no wiki element named. Ground themselves in each experiment's theory during pre-class self-study.
+2. **Virtual simulation practice** (simulate): [Simulation](../elements/simulation.md). Practice each experiment on the virtual simulation platform before class.
+3. **Research-derived experiments** (perform): [Experimentation](../elements/experimentation.md). Run the real experiments derived from the institution's research in the teaching projects.
+4. **Optional projects** (extend): no wiki element named. Take the last two optional projects after completing the eight mandatory ones.
+5. **Teaching assessment** (assess): no wiki element named. Have their experimental learning judged under the model's teaching assessment.
+
 ## Related Designs
 - 
 

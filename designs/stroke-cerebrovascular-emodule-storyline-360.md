@@ -43,6 +43,11 @@ An eModule teaching stroke recognition, cerebral arterial anatomy, and the relat
 - [Emodule More Engaging Enjoyable Useful Than Wiki](../claims/emodule-more-engaging-enjoyable-useful-than-wiki.md) [+M]
 - [No Quiz Difference Immediate Emodule Vs Wiki](../claims/no-quiz-difference-immediate-emodule-vs-wiki.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Clinical case work** (apply): [Case-Based Learning](../elements/case-based-learning.md). Learners work through stroke cases using clinically relevant neuroimaging to link arterial anatomy to presentation.
+2. **Interactive questions** (practice): [Practice Testing](../elements/practice-testing.md). Learners respond to drag-and-drop, multiple-choice and click-and-point questions embedded in the module.
+
 ## Related Designs
 - 
 

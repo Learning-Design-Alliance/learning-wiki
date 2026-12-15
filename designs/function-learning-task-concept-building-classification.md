@@ -39,6 +39,12 @@ A computer-paced laboratory task, unrelated to course content, used to index eac
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training trials** (practice): no wiki element named. Predict Beros released from Zebon absorbed across 200–260 training trials to reach the learning criterion.
+2. **No-feedback test** (transfer): [Transfer Tasks](../elements/transfer-tasks.md). Complete 36 no-feedback test trials with novel inputs.
+3. **Classification** (classify): [Assess performance](../elements/assess-performance.md). Extrapolation MAE is compared against the exemplar model's benchmark to classify the learner as exemplar or abstraction.
+
 ## Related Designs
 - 
 

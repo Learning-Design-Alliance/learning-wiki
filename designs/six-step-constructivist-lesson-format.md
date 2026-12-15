@@ -39,6 +39,15 @@ The article operationalized its constructivist learning environment through a fi
 ### Claims
 - [Constructivist Environment Higher Basic Science Achievement Nigeria](../claims/constructivist-environment-higher-basic-science-achievement-nigeria.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Revision and grouping** (prepare): no wiki element named. Reviews earlier material and organizes learners into groups of 8-10.
+2. **Group exploration** (explore): no wiki element named. Learners work in groups on explorations and share ideas.
+3. **Group discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Groups reconvene for a discussion facilitated by the teacher.
+4. **Teacher elaboration** (explain): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). The teacher elaborates the content while correcting students' misconceptions.
+5. **Concept development** (extend): [Question Formulation](../elements/question-formulation.md). Major concepts are developed further through student questions.
+6. **Evaluation** (assess): no wiki element named. The lesson closes with a chalkboard summary and assignments.
+
 ## Related Designs
 - 
 

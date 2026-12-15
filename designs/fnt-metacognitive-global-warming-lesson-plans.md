@@ -42,6 +42,13 @@ The study's instructional element is a set of five lesson plans on global warmin
 ### Claims
 - [Fnt Metacognitive Outperforms Traditional Global Warming](../claims/fnt-metacognitive-outperforms-traditional-global-warming.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pretest** (measure baseline): no wiki element named. Administer the instruments before the three weeks of teaching.
+2. **FNT metacognitive lessons** (teach): [Metacognitive Strategies](../elements/metacognitive-strategies.md). Learn global warming through five lesson plans, three hours a week, answering metacognitive questions at each stage of the FNT method.
+3. **Immediate posttest** (assess learning): no wiki element named. Administer the instruments directly after the three weeks of teaching.
+4. **Delayed posttest** (assess retention): no wiki element named. Administer the behavior instrument four weeks after the immediate posttest.
+
 ## Related Designs
 - 
 

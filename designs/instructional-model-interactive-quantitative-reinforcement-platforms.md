@@ -42,6 +42,11 @@ The article proposes an instructional model serving as "a basic structural unit 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Diagnostic stage** (assess): [Assess performance](../elements/assess-performance.md). Answers multiple-choice diagnostic questions, with hint and NA options, to establish their starting point in quantitative competences.
+2. **Reinforcement stage** (practice): no wiki element named. Works through sequenced exercises of increasing difficulty, receiving immediate explanatory feedback after each response.
+
 ## Related Designs
 - 
 

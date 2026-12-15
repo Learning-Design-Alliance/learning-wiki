@@ -40,6 +40,12 @@ The ASP learners' program is a week-long outreach design in which selected high 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Congregate at venue** (Gathering): no wiki element named. Learners from nearby high schools come together at a selected host school serving as the daily venue for the week-long program.
+2. **Join an activity group** (Assignment): [In-Class Activities](../elements/in-class-activities.md). Learners are placed into groups, each assigned to one of the parallel hands-on physics activity strands.
+3. **Rotate through strands** (Rotation): no wiki element named. Groups move between the parallel activity strands so that each group of learners experiences the different sets of activities on offer.
+
 ## Related Designs
 - [Active Learning](../principles/active-learning.md)
 

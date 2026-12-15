@@ -41,6 +41,12 @@ A simulation design merging the world view of many spring-mass systems excited b
 ### Claims
 - [Existing Resonance Simulations Approximate Static Curves](../claims/existing-resonance-simulations-approximate-static-curves.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe the world view** (experience): [Simulation](../elements/simulation.md). Watch many spring-mass systems excited by different driving frequencies.
+2. **Associate with the resonance graph** (associate): no wiki element named. Connect the transient instantaneous oscillation of each mass to the resulting resonance graph.
+3. **Compare damping runs** (compare): [Comparing Cases](../elements/comparing-cases.md). Compare steady-state amplitudes across damping levels shown together.
+
 ## Related Designs
 - 
 

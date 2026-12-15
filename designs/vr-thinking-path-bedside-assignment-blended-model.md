@@ -51,6 +51,13 @@ The article's blended training model combines three components: VR simulations o
 ## Patterns Used
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing nurses from studying treatment knowledge in the all-in-one VR materials, through practicing decisions in VR simulations and thinking-path map exercises, to performing real pre-treatment patient education in bedside assignments evaluated by preceptors
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR materials study** (study): no wiki element named. Nurses study oral cancer treatment knowledge in the all-in-one VR educational materials.
+2. **VR decision practice** (practice): [Simulation](../elements/simulation.md). Nurses practice treatment decisions in VR simulations of oral cancer treatments.
+3. **Thinking-path map** (map): [Representational Drawing](../elements/representational-drawing.md). Nurses draw decision paths on printed treatment algorithms using the thinking-path tracking map method.
+4. **Bedside assignment** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Nurses perform real pre-treatment patient education in bedside assignments that preceptors evaluate.
+
 ## Related Designs
 
 - [All-in-one VR educational materials covering oral cancer treatments (surgery, radiotherapy, chemotherapy, molecular-targeted therapy, immunotherapy, tracheostomy care)](all-in-one-vr-oral-cancer-treatment-materials.md)

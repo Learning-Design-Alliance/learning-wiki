@@ -49,6 +49,15 @@ The article describes a teaching pattern that "divides the teaching process into
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): organizes the entire residency teaching sequence as the six BOPPPS phases—bridge-in with pre-class materials, objectives, pre-assessment, participatory learning via flipped-classroom presentations and skill practice, post-assessment simulating the clinical exam, and summary—adapted to obstetrics/gynecology standardized training
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bridge-in** (prepare): [Flipped Classroom](../elements/flipped-classroom.md). Distributes assessment materials two weeks before class with guided group preview.
+2. **Objective/outcome** (orient): no wiki element named. Sets the objectives and expected outcomes for the teaching session.
+3. **Pre-assessment** (diagnose): [Assess performance](../elements/assess-performance.md). Assesses residents' baseline before the participatory learning phase begins.
+4. **Participatory learning** (practice): [In-Class Activities](../elements/in-class-activities.md). Combines the flipped classroom format with resident presentations and skill operations as the main focus.
+5. **Post-assessment** (evaluate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Simulates a clinical practice ability assessment before residents leave the department.
+6. **Summary** (consolidate): no wiki element named. Closes the sequence so the whole process forms a complete and rigorous closed loop.
+
 ## Related Designs
 
 - [BOPPPS-PBL integrated teaching model: BOPPPS structure scaffolding PBL within the participatory learning phase](boppps-pbl-integrated-model.md)

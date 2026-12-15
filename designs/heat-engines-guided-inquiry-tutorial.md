@@ -40,6 +40,15 @@ A guided-inquiry tutorial used in upper-division thermal physics courses at Scho
 - [Difficulty Reasoning Impossible Situations](../claims/difficulty-reasoning-impossible-situations.md) [+M]
 - [Differential Versus Net Change Confusion](../claims/differential-versus-net-change-confusion.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Encounter impossible engines** (provoke): no wiki element named. Presents students with extreme, physically impossible engine cases (QL = 0 and W = 0) to reason about.
+2. **Show the Second Law violation** (justify): [Justification & Argumentation](../elements/justification-argumentation.md). Has students demonstrate explicitly that a QL = 0 engine would violate the Second Law of Thermodynamics.
+3. **Consider the efficiency limit** (inquire): [Guided Inquiry](../elements/guided-inquiry.md). Guides small groups to work out the limit on thermodynamic efficiency imposed by the first and second laws.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

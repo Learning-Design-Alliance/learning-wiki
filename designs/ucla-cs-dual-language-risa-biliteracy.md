@@ -43,6 +43,14 @@ UCLA-CS is a dual-language school offering content instruction in Spanish, Korea
 
 - [Dual language programs improved English literacy achievement, with a potentially positive effects rating based on one study](../claims/dual-language-programs-improve-literacy-achievement.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Analyze reading data** (Diagnose): [Data Analysis](../elements/data-analysis.md). Students analyze their Spanish and English reading data as part of the fall RISA.
+2. **Reflect on reader identity** (Self-assess): [Self-Assessment](../elements/self-assessment.md). Students reflect on their bilingual or multilingual reader selves.
+3. **Set goals** (Plan): no wiki element named. Students set reading goals based on their self-assessment.
+4. **Track progress** (Monitor): no wiki element named. Students track their progress over time in longitudinal bar graphs.
+5. **Share with families** (Communicate): no wiki element named. Students present their reading plans and reflections to families in conferences.
+
 ## Related Designs
 
 - [Four core competencies and three core beliefs guiding teaching and learning at UCLA-CS](ucla-cs-four-core-competencies.md)

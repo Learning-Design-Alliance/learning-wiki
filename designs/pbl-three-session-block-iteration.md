@@ -42,6 +42,18 @@ The course organizes each problem into a repeating block: a background session, 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-session research** (prepare): no wiki element named. Research background literature independently before each session.
+2. **Background session** (orient): [Problem-Based Learning](../elements/problem-based-learning.md). Open each problem block with a facilitated background session on the biomedical problem.
+3. **Hypothesis development** (hypothesize): no wiki element named. Develop hypotheses and begin designing experiments to test them with facilitators.
+4. **Design detail session** (design): no wiki element named. Flesh out experimental design details in a final session.
+5. **Articulation assignments** (articulate): no wiki element named. Complete written and oral assignments as further articulation practice.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - Pbl Critical Thinking Experimental Design Graduate Course
 

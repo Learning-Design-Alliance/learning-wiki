@@ -45,6 +45,15 @@ The video project is the key component of a cross-cultural communication course:
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Plan the interview** (prepare): no wiki element named. Complete planning questionnaires to prepare for the interview.
+2. **Videotape the interview** (produce): [Multimedia Projects](../elements/multimedia-projects.md). Videotape a five- to seven-minute interview with a native or experienced speaker.
+3. **Present to the class** (perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Give a 15-minute class presentation with commentary on the interview.
+4. **Self-assess** (reflect): [Self-Assessment](../elements/self-assessment.md). Include a self-assessment reflection as part of the presentation.
+5. **Assess peers** (peer assess): [Peer Review](../elements/peer-review.md). Complete peer assessment checklists on a 5-point Likert scale.
+6. **Confer with the teacher** (get feedback): [Feedback](../elements/feedback.md). Receive support, guidance, conferencing, and skills teaching across the week-by-week activities.
+
 ## Examples
 -
 

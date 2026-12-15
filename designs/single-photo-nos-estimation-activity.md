@@ -43,6 +43,14 @@ A classroom-ready activity in which students start from one authentic, serendipi
 - Sunrise Photo Earth Radius Upper Bound 4 2 Rt [+M]
 - Refraction Corrected Radius Bound 1 7 Rt [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Serendipitous observation** (engage): [Gain attention](../elements/gain-attention.md). Start from one authentic, serendipitous observation — a sunrise photograph of Mont Blanc's shadow on a cloud layer.
+2. **Hypothesis formulation** (hypothesize): no wiki element named. Formulate hypotheses about what the photograph can reveal.
+3. **Geometric and mathematical modelling** (model): no wiki element named. Build a geometric and mathematical model of the shadow using trigonometry and order-of-magnitude estimation.
+4. **Uncertainty analysis** (quantify): [Data Analysis](../elements/data-analysis.md). Approximate and analyse the uncertainty in the estimate.
+5. **Comparison with external data** (validate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Compare the estimated radius with the accepted value and interpret the discrepancy.
+
 ## Related Designs
 - 
 

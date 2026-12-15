@@ -41,6 +41,12 @@ A coupled pendulum apparatus with two bobs on a common rail, coupled by "a short
 ### Claims
 - Slow Even Mode Depends On Coupling Length [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Vary the coupling** (manipulate): [Experimentation](../elements/experimentation.md). Slide the twisted-wire connector up or down to set the coupling strength between the two pendula.
+2. **Displace and record** (generate and capture): [Experimentation](../elements/experimentation.md). Displace a bob and record the resulting oscillations using Tracker video analysis.
+3. **Read the time trace** (analyze): [Data Analysis](../elements/data-analysis.md). Examine the recorded time trace to see the beating between the system's normal modes.
+
 ## Related Designs
 - 
 

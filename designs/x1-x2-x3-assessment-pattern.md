@@ -46,6 +46,12 @@ A three-part response structure for assessments that permit web and GenAI use. X
 - [Only 44.0% of attempted practice-exam triads were substantively complete, and attempts declined across questions](../claims/practice-exam-triad-completion-44-percent.md) [~W]
 - [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](../claims/genai-coursework-descriptive-attainment.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **X1 sourced extract** (document): no wiki element named. Provide a concise extract from the sourced answer with source identification, timestamp, and a mandatory full-screen screenshot.
+2. **X2 own answer** (produce): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Write their own answer to the question and account for how it differs from the sourced answer.
+3. **X3 reflect and rate** (evaluate): [Resource Evaluation](../elements/resource-evaluation.md). Reflect on what was learned and give a bounded quality rating of the sourced answer with justification.
+
 ## Related Designs
 - 
 

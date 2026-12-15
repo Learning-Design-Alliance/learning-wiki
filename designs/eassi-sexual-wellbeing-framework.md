@@ -39,6 +39,13 @@ The EASSi framework is introduced in section two of the e-learning resource "as 
 ### Claims
 - [Elearning Language Improvement Maintained](../claims/elearning-language-improvement-maintained.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engagement** (opens conversation): [Discussion Prompt](../elements/discussion-prompt.md). Opens a routine sexual wellbeing discussion with every patient.
+2. **Assessment** (gathers context): [Structured Questioning](../elements/structured-questioning.md). Asks about treatment type and relationship status to tailor support.
+3. **Support** (informs and coaches): [Provide guidance](../elements/provide-guidance.md). Gives information on common sexual challenges and coping strategies.
+4. **Signposting** (refers onward): no wiki element named. Points patients to other support options including online self-management.
+
 ## Related Designs
 - 
 

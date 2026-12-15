@@ -39,6 +39,12 @@ The Data Portfolio ranks its activities into three levels of sophistication, pro
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Level 1: introductory data work** (introduce): [Data Analysis](../elements/data-analysis.md). Learners begin with introductory activities that deal with relatively few data points.
+2. **Level 2: larger datasets and masterclasses** (deepen): [Data Analysis](../elements/data-analysis.md). Learners analyze substantially large sets of data, requiring more analysis, in masterclasses.
+3. **Level 3: extended inquiry** (extend): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Learners take up very large datasets for longer-term study with a wider range of inquiry.
+
 ## Related Designs
 - 
 

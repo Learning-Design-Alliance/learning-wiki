@@ -39,6 +39,16 @@ The MHH OSCE is the final examination of the second-year module 'Diagnostic Meth
 ### Claims
 - [Nc Quota Best Overall Osce Reversal](../claims/nc-quota-best-overall-osce-reversal.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Final examination** (certify mastery): [Final Exam](../elements/final-exam.md). Sit the OSCE as the final examination of the 'Diagnostic Methods' module at the end of the second academic year.
+2. **Timed station circuit** (perform timed): [Performance-Based Assessment](../elements/performance-based-assessment.md). Move through the nine stations within the 95-minute course, keeping to each station's time limit.
+3. **Clinical examination stations** (assess examination): [Performance-Based Assessment](../elements/performance-based-assessment.md). Perform internal medicine and neurological examinations for 125 points.
+4. **X-ray diagnosis station** (assess interpretation): [Performance-Based Assessment](../elements/performance-based-assessment.md). Complete the structured X-ray diagnosis task for 25 points.
+5. **Practical skills stations** (assess skills): [Performance-Based Assessment](../elements/performance-based-assessment.md). Carry out practical skills such as blood collection and intramuscular injection for 50 points.
+6. **Standardised patient consultation** (assess communication): [Simulation](../elements/simulation.md). Take anamnesis and deliver a diagnosis to a standardised patient for 100 points.
+7. **Scoring and pass decision** (certify outcome): [Assess performance](../elements/assess-performance.md). Pass on sixty percent of points, with strong stations compensating weaker ones.
+
 ## Related Designs
 - 
 

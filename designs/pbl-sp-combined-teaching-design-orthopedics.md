@@ -46,6 +46,17 @@ A combined instructional design in which Problem-Based Learning is paired with s
 - [Pbl Sp Higher Practical Overall Exam Scores Orthopedic Residents](../claims/pbl-sp-higher-practical-overall-exam-scores-orthopedic-residents.md) [+M]
 - [Pbl Sp Greater Clinical Problem Handling Improvement](../claims/pbl-sp-greater-clinical-problem-handling-improvement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Preclass questions** (prepare): [Conceptual Questioning](../elements/conceptual-questioning.md). Students receive 6–9 thought-provoking questions one week before class.
+2. **Group preview** (discuss): [Peer Discussion](../elements/peer-discussion.md). Students preview and discuss the preclass questions in groups.
+3. **Key points** (instruct): no wiki element named. The teacher presents key points during class.
+4. **SP demonstration** (demonstrate): [Demonstration](../elements/demonstration.md). The teacher demonstrates clinical diagnostics through the standardized patient.
+5. **Guided discussion** (consolidate): [Class Discussion](../elements/class-discussion.md). The teacher guides discussion of the preclass questions.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

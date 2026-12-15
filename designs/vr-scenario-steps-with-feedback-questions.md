@@ -40,6 +40,15 @@ The training follows an enumerated competency sequence: greet the older adult an
 ### Claims
 - [Vr Training Round1 Knowledge Self Efficacy](../claims/vr-training-round1-knowledge-self-efficacy.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Greet and explain** (initiate care): [Simulation](../elements/simulation.md). Greet the virtual older adult and explain the oral care in the VR patient scene.
+2. **Safety inspection** (inspect environment): [Simulation](../elements/simulation.md). Inspect the virtual environment for safety before giving care.
+3. **Denture cleaning** (select products): [Decision-Making](../elements/decision-making.md). Choose and use the proper denture cleaning products.
+4. **Natural teeth cleaning** (perform care): [Guided Practice](../elements/guided-practice.md). Assist cleaning of natural teeth, including moisturizing oral rinses, as a guided competency step.
+5. **Post-simulation questions** (assess knowledge): [Assess performance](../elements/assess-performance.md). Answer four questions covering denture storage, interdental cleaning aids, fluoride toothpaste selection, and dental check-up frequency.
+6. **Guided feedback** (correct answers): [Provide Feedback](../elements/provide-feedback.md). Receive system-generated feedback steering the participant to the correct answer.
+
 ## Related Designs
 - 
 

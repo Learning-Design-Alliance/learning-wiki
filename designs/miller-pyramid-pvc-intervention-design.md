@@ -40,6 +40,14 @@ The article structures its PVC educational intervention as a synthesis of instru
 - [Nir Visualization Highest First Attempt Pvc Success](../claims/nir-visualization-highest-first-attempt-pvc-success.md) [+M]
 - [All Groups Knowledge Gains No Between Group Difference](../claims/all-groups-knowledge-gains-no-between-group-difference.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical information** (teach): [Direct instruction](../elements/direct-instruction.md). Acquire the theoretical concepts and skills for peripheral venous catheterization through face-to-face instruction.
+2. **Pre-test** (measure): [Assess performance](../elements/assess-performance.md). Take a pre-test before the hands-on portion of the intervention.
+3. **Demonstration** (model): [Demonstration](../elements/demonstration.md). Observe demonstrations of the skill in the simulated laboratory environment.
+4. **Group-specific intervention** (practice): [Guided Practice](../elements/guided-practice.md). Practice what they have learned while receiving instructor mentoring.
+5. **Post-intervention survey** (evaluate): no wiki element named. Complete a survey two weeks after the intervention.
+
 ## Related Designs
 - 
 

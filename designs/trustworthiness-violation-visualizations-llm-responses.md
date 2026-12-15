@@ -43,6 +43,13 @@ The article co-designed six visualizations that help learning engineers trace wh
 - [Trustworthiness metrics and visualizations surfaced previously overlooked pedagogical risks and enabled more deliberate reasoning about trade-offs between competing objectives](../claims/trustworthiness-tools-surface-risks-enable-tradeoff-reasoning.md) [+W]
 - [Making trustworthiness metrics and visualizations explicit increased inter-rater reliability among learning engineers evaluating LLM responses](../claims/trustworthiness-metrics-visualizations-increase-expert-agreement.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **At-a-glance comparison** (compare): [Comparing Cases](../elements/comparing-cases.md). See which metrics each response violates and where two responses differ before reading either closely.
+2. **Trace violations** (locate): no wiki element named. Trace each metric violation to the specific text span responsible.
+3. **Verify flags** (verify): no wiki element named. Check flagged violations against the source text before acting on them.
+4. **Deliberate judgment** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Rate responses with deliberate reasoning about trade-offs between competing objectives.
+
 ## Related Designs
 - 
 

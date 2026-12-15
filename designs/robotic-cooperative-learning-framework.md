@@ -45,6 +45,16 @@ The article proposes a framework in which robotics used as a mechanical platform
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lecture** (instruct): no wiki element named. Delivers the content that students will immediately apply in the lab.
+2. **Cooperative teaming** (organize): [Cooperative Learning](../elements/cooperative-learning.md). Places students into teams of three or four working toward shared robotic builds.
+3. **Rotating roles** (differentiate): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Has each member take builder, parts specialist, programmer, and tester turns.
+4. **Hands-on build and program** (apply): no wiki element named. Students construct and program robots, learning difficult concepts through play.
+
+## Principles Applied
+- [Cooperative Learning](../principles/cooperative-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,12 @@ The GAS is the article's core anti-collusion design for distanced online testing
 - [Theorem1 Collusion Gain Upper Bound](../claims/theorem1-collusion-gain-upper-bound.md) [+M]
 - [Dot Final Exam Collusion Gain Three Orders Reduction](../claims/dot-final-exam-collusion-gain-three-orders-reduction.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Competence estimation** (estimate): [Assess performance](../elements/assess-performance.md). Has their competence estimated from GPA, earlier quizzes, or a first portion of the exam.
+2. **Similar-competence grouping** (group): no wiki element named. Is placed with similar-competence students who all receive the same sequence of questions.
+3. **Low-overlap exam** (assess): [Summative Assessment](../elements/summative-assessment.md). Answers the group's shared question sequence, with cross-group question overlap minimized and questions drawn from an enlarged pool.
+
 ## Related Designs
 - 
 

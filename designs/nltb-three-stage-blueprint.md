@@ -43,6 +43,12 @@ A replicable instructional design system with three sequenced stages and explici
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): its three stages run the gated sequence in this setting: documented unaided reasoning before any AI contact, AI constrained to challenging the student's position rather than producing answers or drafts, and student evaluation integrating AI-augmented thinking into a final position
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Unaided reasoning** (secure agency): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students engage the problem fully without AI and document their own reasoning before any AI contact.
+2. **Constrained AI challenge** (adversarial probing): [Cognitive Conflict](../elements/cognitive-conflict.md). Students share their Stage 1 reasoning, ask AI to challenge it, and probe responses with answers, summaries, and drafts barred.
+3. **Integrated position** (evaluate and integrate): [Position Development](../elements/position-development.md). Students metacognitively compare original versus AI-augmented thinking and construct an integrated, evaluated position.
+
 ## Related Designs
 - 
 

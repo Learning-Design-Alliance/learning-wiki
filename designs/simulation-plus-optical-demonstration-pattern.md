@@ -45,6 +45,11 @@ The paper's teaching pattern pairs numerical simulations with physical optical d
 - [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [+M]
 - [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Numerical simulation** (visualize): [Simulation](../elements/simulation.md). See the abstract signal-processing operation computed in a numerical simulation.
+2. **Hands-on optical experiment** (concretize): [Hands-on Learning](../elements/hands-on-learning.md). Meet the same operation performed with real optical components, from the Mach-Zehnder interferometer to the 4f spatial-filtering setup.
+
 ## Related Designs
 
 - [Correlation as convolution with the functionally inverted signal, explained via the Fourier transform](correlation-as-inverted-convolution-fourier-framework.md)

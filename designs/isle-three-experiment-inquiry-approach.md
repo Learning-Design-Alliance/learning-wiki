@@ -41,6 +41,15 @@ ISLE is an approach to physics teaching in which students build and test physics
 - [Ai Gem Scaffolds Isle Epistemic Core](../claims/ai-gem-scaffolds-isle-epistemic-core.md) [+M]
 - [Ai Facilitation Fragile Invents Data](../claims/ai-facilitation-fragile-invents-data.md) [-M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): students construct explanatory models from observed phenomena, derive predictions, test them with experiments that put the models at risk, and revise until discrepancies resolve before applying the surviving model
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe phenomena** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Run observational experiments, looking for patterns in phenomena and proposing multiple explanations.
+2. **Test explanations** (falsify): [Hypothesis Testing](../elements/hypothesis-testing.md). Put each proposed explanation at risk in hypothetico-deductive form, aiming to falsify it.
+3. **Apply the model** (apply): [Application](../elements/application.md). Use the surviving model to solve a practical problem.
+
 ## Related Designs
 
 - [Modeling-based inquiry as a classroom process running from mental models to consensus models and experimental testing](modeling-process-mental-to-consensus-models.md)

@@ -47,6 +47,15 @@ The paper proposes that teachers can integrate agent-based programming with scie
 - [Students shifted from canonical representations toward invented, visually communicative models of acceleration, using co-variation of turtle variables such as pen-width with step-size](../claims/invented-communicative-models-covariation.md) [+W]
 - [In the two-car rate problem, all students produced ViMAP models with appropriate and non-redundant variables, evidencing multiplicative reasoning via repeat and step-size commands](../claims/two-car-problem-multiplicative-vimap-models.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embodied modeling** (Grounds commands): [Concrete Modeling](../elements/concrete-modeling.md). Experience step-size and other commands through out-of-computer embodied and physical modeling so they become experientially real.
+2. **Inventing measures** (Invents criteria): [Invention](../elements/invention.md). Devise the class's own measures and norms for what counts as a good model, starting with Inventing Measures.
+3. **Building ViMAP models** (Programs models): [Simulation](../elements/simulation.md). Build agent-based ViMAP models of motion, with each norm's development paralleling new computational practices.
+4. **Judging good models** (Sets standards): [Criteria Development](../elements/criteria-development.md). Negotiate classroom-wide sociomathematical norms for what counts as an acceptable mathematical solution or good model.
+5. **Predicting with formulas** (Applies predictively): [Prediction](../elements/prediction.md). Derive the total-distance formula and use it to predict and verify outcomes, such as winning a bet.
+6. **Refining models** (Improves quality): [Model Revision](../elements/model-revision.md). Shift from canonical representations toward invented, visually communicative models of acceleration using co-variation of turtle variables.
+
 ## Related Designs
 - 
 

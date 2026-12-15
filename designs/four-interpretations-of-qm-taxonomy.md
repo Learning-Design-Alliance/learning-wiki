@@ -41,6 +41,13 @@ The article organizes epistemological discussion around four interpretations of 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Four interpretations** (frame viewpoints): [Perspective-Taking](../elements/perspective-taking.md). Learners take up four rival interpretations of quantum mechanics as alternative viewpoints on the same phenomena.
+2. **Classifying stances** (distinguish): [Comparing Cases](../elements/comparing-cases.md). Learners distinguish each interpretation by its ontological stance toward the photon and its realist or positivist epistemology.
+3. **Empirical equivalence** (provoke): no wiki element named. Learners confront that internally consistent, ontologically rival views all predict the same experimental result.
+4. **Conceptual discussion** (discuss): no wiki element named. Learners discuss wave-particle duality and epistemological attitudes toward quantum theory with no interpretation ruled out.
+
 ## Related Designs
 - [Cognitive Flexibility](../principles/cognitive-flexibility.md)
 

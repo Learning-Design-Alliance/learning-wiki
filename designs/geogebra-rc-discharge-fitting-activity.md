@@ -43,6 +43,15 @@ A laboratory activity in which the discharge curve of a capacitor in an RC circu
 - Geogebra Manual Fitting Time Constant Rc Circuit [+M]
 - Slider Envelope Uncertainty Estimation [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Display the discharge curve** (experiment): [Experimentation](../elements/experimentation.md). Drive the RC circuit with a square wave generator and display the capacitor discharge curve on an analog oscilloscope.
+2. **Digitize the curve** (capture): no wiki element named. Photograph the oscilloscope screen with a smartphone and import the image into GeoGebra.
+3. **Sample the curve** (collect data): [Data Analysis](../elements/data-analysis.md). Sample the curve by clicking points, taking at least 10 measures of potential as a function of time.
+4. **Manual exponential fit** (fit model): [Model Revision](../elements/model-revision.md). Superimpose an analytically defined exponential and adjust its slider-defined time constant to match the sampled points.
+5. **Estimate uncertainty** (bound uncertainty): [Data Analysis](../elements/data-analysis.md). Estimate the fit's uncertainty with upper and lower envelope curves.
+6. **Compare with automatic regression** (check fit): [Comparing Cases](../elements/comparing-cases.md). Compare the manual fit with the automatic exponential regression (RegExp).
+
 ## Related Designs
 - 
 

@@ -41,6 +41,13 @@ Drawing on literature on undergraduate research (Osborn and Karukstis), the arti
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mentored visit** (Supports): no wiki element named. Students undertake the research visit with a mentor providing active support.
+2. **Original investigation** (Investigates): [Research](../elements/research.md). Students carry out original research, with faculty responsible for its originality.
+3. **Quality assurance** (Validates): no wiki element named. The work is checked for acceptability so it meets research standards.
+4. **Dissemination** (Communicates): no wiki element named. Students communicate their findings through a report and a poster.
+
 ## Related Designs
 - 
 

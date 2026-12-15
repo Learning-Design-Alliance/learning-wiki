@@ -39,6 +39,15 @@ The article defines scenario-based learning as "a learning model, based on havin
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the scenario** (present): [Problem Scenario](../elements/problem-scenario.md). Reads a weekly online text scenario drawn from true or real-life-like professional stories tied to school practice.
+2. **Take on a role** (immerse): [Role-Playing](../elements/role-playing.md). Puts him/herself into an actor/actress within the framework of the scenario.
+3. **Plot goals and behaviors** (solve): no wiki element named. Displays the goals and behaviors for solving the problems come across in the scenario.
+4. **Research solutions** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Thinks about real events, transfers knowledge to them, and researches solutions.
+5. **Discuss solutions** (discuss): [Knowledge-Building Discourse](../elements/knowledge-building-discourse.md). Responds to the scenario and discusses solutions with others in the online environment.
+6. **Structure knowledge** (consolidate): no wiki element named. Comes to structure professional knowledge through the scenario work.
+
 ## Related Designs
 - 
 

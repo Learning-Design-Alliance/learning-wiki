@@ -40,6 +40,16 @@ The protocol's theoretical framework specifies a single causal chain closing the
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assessment evidence** (elicit): [Assessment](../elements/assessment.md). Collects evidence of the student's understanding that feeds the learner model.
+2. **Learner model** (select): [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md). The updated model informs the choice of task and feedback for the student.
+3. **Task and feedback** (practice): [Provide Feedback](../elements/provide-feedback.md). The student works on the chosen task with feedback carrying task information.
+4. **Mastery change** (consolidate): no wiki element named. The work is expected to change conceptual mastery, transfer and retention.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

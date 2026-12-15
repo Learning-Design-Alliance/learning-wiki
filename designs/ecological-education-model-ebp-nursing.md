@@ -39,6 +39,13 @@ The article constructs a competency-oriented ecological education model grounded
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Input: prior competencies** (Baseline): no wiki element named. Operationalizes students' entering evidence-based practice competencies as input variables in the IEO framework.
+2. **Ecological environment** (Immersion): no wiki element named. Places learners in a multilayered ecosystem of physical, classroom, and practice environments, including BPSO guidelines and resources.
+3. **Progressive pathway** (Development): [Competency-Based Learning](../elements/competency-based-learning.md). Moves learners across four years from evidence-based awareness toward comprehensive application of evidence-based practice.
+4. **Output: competency outcomes** (Demonstration): no wiki element named. Treats evidence-based practice competency — seeking, appraisal, synthesis, and application — as the outcome the pathway produces.
+
 ## Related Designs
 
 - [Four-year progressive competency development pathway structures EBP learning from awareness to application](four-year-progressive-ebp-pathway.md)

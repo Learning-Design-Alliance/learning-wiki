@@ -42,6 +42,15 @@ This pattern structures a one-day workshop as a progression of visual art activi
 - [Art Workshop Increased Physics Interest Ks4](../claims/art-workshop-increased-physics-interest-ks4.md) [+W]
 - [Consolidation in the Montessori maths curriculum is achieved through cumulative material sequences, repetition and automatisation, with progressively less concrete representations](../claims/montessori-consolidation-cumulative-sequence.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Traditional drawing base** (Ground): [Representational Drawing](../elements/representational-drawing.md). Begin the workshop with an initial range of drawing exercises on a traditional base.
+2. **Experimental development** (Progress): no wiki element named. Develop the drawing exercises gradually from the traditional base to increasingly experimental forms.
+3. **Sculpture, photography, performance** (Extend): no wiki element named. Carry the progression beyond drawing into sculpture, photography and performance activities.
+4. **Physics discussions and critiques** (Interleave): no wiki element named. Interleave the art activities with physics discussions and critiques of the work.
+5. **Cumulative ideas sheet** (Consolidate): [Graphic Organizers](../elements/graphic-organizers.md). Accumulate the outcomes of all activities on a single A1 ideas sheet.
+6. **Cross-connections** (Reinforce): no wiki element named. Draw cross-connections between activities so scientific concepts reinforce from one activity to another.
+
 ## Related Designs
 
 - [Modular exercise sequence progressing from cognitive visualization to combined haptic-visual drawing](exploring-3d-anatomy-modular-exercise-progression.md)

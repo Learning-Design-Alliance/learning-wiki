@@ -43,6 +43,15 @@ This design pattern uses a computer-based Reversi game with three conditions cro
 ## Related Patterns
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (baseline assessment): [Assess performance](../elements/assess-performance.md). Take a pre-test covering identical, near-transfer, and far-transfer problem categories to establish a baseline score.
+2. **Training games** (load-varied practice): [Learning Mechanic](../elements/learning-mechanic.md). Play computer-based Reversi games under an assigned condition that varies disc display (extraneous load) and hint availability (intrinsic load).
+3. **Post-test** (measure gains): [Assess performance](../elements/assess-performance.md). Take a post-test on the same problem categories so pre- to post-test score gains index the germane load assigned during training.
+
+## Principles Applied
+- [Cognitive Load Theory](../principles/cognitive-load-theory.md)
+
 ## Examples
 -
 

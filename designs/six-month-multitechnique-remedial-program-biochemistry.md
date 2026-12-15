@@ -42,6 +42,14 @@ A structured remedial program in which the Biochemistry faculty "designed an exc
 - [Remedial Training Improved Formative Summative Biochemistry Scores](../claims/remedial-training-improved-formative-summative-biochemistry-scores.md) [+M]
 - [Grade Incentives Fa Strongest Remediation Predictor Or 6 19](../claims/grade-incentives-fa-strongest-remediation-predictor-or-6-19.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation and enrollment** (prepare): [Provide guidance](../elements/provide-guidance.md). Eligible students scoring ≤ 40% in their second FA give informed consent and attend an orientation session with mentors before enrolling.
+2. **Daily multi-technique sessions** (practice): [Practice](../elements/practice.md). Attend daily one-hour remedial sessions spanning mind maps, role play, viva, seminars, small group discussions, poster making, independent study, and previous years' papers.
+3. **Weekly tests with grade incentives** (assess): [Practice Testing](../elements/practice-testing.md). Take weekly tests, quick revisions, and assignments with grade incentives added to formative assessment scores.
+4. **Weekly compliance monitoring and rewards** (monitor): [Assess performance](../elements/assess-performance.md). Have compliance monitored weekly through rubric scoring, earning added scores and chocolates as rewards.
+5. **Continuous tailoring of modules** (adapt): [Formative Assessment](../elements/formative-assessment.md). Experience modules continuously adjusted by mentors based on feedback and ongoing evaluation of the students.
+
 ## Related Designs
 - 
 

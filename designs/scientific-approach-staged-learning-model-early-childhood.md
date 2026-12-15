@@ -45,6 +45,17 @@ The article describes a scientific approach learning model in which children are
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its kindergarten science activities as a staged observe→question→experiment→associate→communicate inquiry cycle in which teachers scaffold observation and questioning rather than transfer knowledge
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observing** (Pose problems): [Guided Inquiry](../elements/guided-inquiry.md). Formulate problems by observing with all the senses while the teacher scaffolds.
+2. **Questioning** (Hypothesize): [Question Formulation](../elements/question-formulation.md). Form hypotheses through questioning and confirm prior against new knowledge.
+3. **Experimenting** (Collect data): [Experimentation](../elements/experimentation.md). Collect data by experimenting in play-based activities.
+4. **Associating** (Analyze): no wiki element named. Analyze problems by associating new knowledge with existing knowledge.
+5. **Communicating** (Conclude): no wiki element named. Conclude by communicating findings to others.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

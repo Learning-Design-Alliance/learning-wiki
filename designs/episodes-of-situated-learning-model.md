@@ -41,6 +41,16 @@ The ESL model (Rivoltella, 2013) is a Teaching and Learning Activity that, like 
 - [Esl Reduces Teacher Led Class Management](../claims/esl-reduces-teacher-led-class-management.md) [+M]
 - [Esl Increases Student Engagement All Components](../claims/esl-increases-student-engagement-all-components.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class content linking** (Prepare): [Flipped Classroom](../elements/flipped-classroom.md). Students link contents before class through activities aimed at increasing interest and curiosity.
+2. **Anticipatory phase** (Discover): no wiki element named. Students engage in problem-solving and discovery.
+3. **Operational phase** (Produce): [In-Class Activities](../elements/in-class-activities.md). Students produce and share a product.
+4. **Restructuring phase** (Consolidate): [Model Revision](../elements/model-revision.md). Teachings are revised, corrected, and re-formed.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

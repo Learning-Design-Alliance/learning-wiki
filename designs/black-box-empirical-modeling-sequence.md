@@ -45,6 +45,17 @@ This lesson-level pattern postpones the thermodynamic description while students
 - Predictive Test Empirical Model [+M]
 - Gamma Combined Water Calorimeter Response [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running the construct–test–revise modeling arc in an empirical, black-box setting: students build a model from their own data, use it to predict outcomes for new experimental conditions, and compare predictions against measurements until the data collapse, with theory introduced only after the model is validated
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Black-box model construction** (construct model): [Guided Discovery](../elements/guided-discovery.md). Students treat the apparatus as a black box and infer relationships among heating time, power, water mass, and temperature rise from their own data, with structured guidance.
+2. **Rescale to data collapse** (transform data): [Data Analysis](../elements/data-analysis.md). Students rescale their variables and graphs until the data collapse onto a common relationship.
+3. **Predictive test** (test model): [Hypothesis Testing](../elements/hypothesis-testing.md). Students confront additional experimental conditions not used in model construction as a predictive test of their empirical model.
+4. **Thermodynamic interpretation** (introduce theory): no wiki element named. Thermodynamic theory is introduced only after the model is built and tested, with instructor-mediated discussion supporting interpretation.
+5. **Separating component contributions** (refine model): no wiki element named. Students decompose their empirical model to separate the component contributions.
+
 ## Related Designs
 - 
 

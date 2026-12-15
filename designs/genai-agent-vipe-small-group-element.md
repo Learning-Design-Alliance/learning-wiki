@@ -41,6 +41,16 @@ The element is a generative artificial intelligence-based agent (genAI agent) pl
 - [Genai Controversial Viewpoints Counter Groupthink](../claims/genai-controversial-viewpoints-counter-groupthink.md) [+M]
 - [Genai Agent Vipe Small Groups Counters Groupthink](../claims/genai-agent-vipe-small-groups-counters-groupthink.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Team assembly** (form teams): no wiki element named. Newly formed interprofessional student teams rapidly come together for the VIPE session.
+2. **Collaborative problem-based learning** (collaborate): no wiki element named. Teams work through a problem together in small-group processes during the VIPE session.
+3. **GenAI controversy** (provoke): [Cognitive Conflict](../elements/cognitive-conflict.md). The embedded genAI agent introduces controversy into the team's discussion.
+4. **Groupthink-resistant decisions** (decide): no wiki element named. The team reaches decisions with groupthink countered by the agent's controversy.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ Team-based learning (TBL) is an alternative pedagogical approach sharing many si
 ## Patterns Used
 - [Team Based Learning](../patterns/team-based-learning.md): structuring the undergraduate medical course around the readiness-assurance sequence—individual tests (IRAT), team retests (TRAT) with immediate feedback and discussion—in facilitated small teams
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Individual readiness test (IRAT)** (gauge knowledge): [Individual Response](../elements/individual-response.md). Take the individual readiness assurance test to gauge the breadth and depth of their knowledge.
+2. **Team retest (TRAT)** (verify together): [Collaborative Learning](../elements/collaborative-learning.md). Retake the readiness test as a team within a facilitated small group.
+3. **Feedback and discussion** (consolidate understanding): [Immediate Feedback](../elements/immediate-feedback.md). Receive immediate feedback on their answers and discuss them to settle what they know.
+
 ## Related Designs
 - 
 

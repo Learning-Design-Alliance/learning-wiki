@@ -42,6 +42,18 @@ RANDAI is a learning model produced by integrating Minangkabau Randai cultural v
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): its six-stage sequence runs PBL's problem-centred phases—analyzing a problem wrapped in kaba stories, then narrating, doing, and assessing the solution—adapted to pre-service biology teacher education
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reciting** (Orient): [Problem Presentation](../elements/problem-presentation.md). Introduces the problem to learners, wrapped in a kaba story as the starting point for learning the material.
+2. **Analyzing the problem** (Analyze): [Problem Scenario](../elements/problem-scenario.md). Has learners analyze the problem presented in the kaba story.
+3. **Narrating the solution** (Propose): no wiki element named. Has learners voice their proposed solution to the analyzed problem.
+4. **Doing the solution** (Apply): [Application of Knowledge](../elements/application-of-knowledge.md). Has learners carry out the solution they narrated.
+5. **Assessing the solution** (Evaluate): no wiki element named. Has learners evaluate the solution they carried out.
+6. **Implementing the solution** (Transfer): no wiki element named. Has learners take the assessed solution into use beyond the problem itself.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

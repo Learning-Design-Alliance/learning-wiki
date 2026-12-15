@@ -43,6 +43,14 @@ The article argues that expert labeling is ideal but costly and not scalable, wh
 - [Technologist Initial Training 62 Percent Accurate Segmentation](../claims/technologist-initial-training-62-percent-accurate-segmentation.md) [+M]
 - [Supplementary Training No Significant Metric Change](../claims/supplementary-training-no-significant-metric-change.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial training** (Prepare): [Provide guidance](../elements/provide-guidance.md). Put technologists through upfront training with a curriculum, sessions, and software workflow instructions for annotation.
+2. **Segmentation practice** (Practice): no wiki element named. Practice fine organ-segmentation on cross-sectional imaging, reaching about 62 percent accurate segmentation after initial training.
+3. **Sustained annotation** (Perform): no wiki element named. Produce weak labels on annotation tasks during clinical downtime as the trained workforce's ongoing output.
+4. **Supplementary training** (Extend): no wiki element named. Receive additional training sessions, which produced no significant change in segmentation metrics.
+5. **Label refinement** (Refine): no wiki element named. Have technologists' weak labels improvised upon by radiologists or used for weakly supervised learning.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,16 @@ A nutrition educational board game with 90 checks (food check, sports check, tre
 - [Board Game Attitude Gains Partial](../claims/board-game-attitude-gains-partial.md) [+M]
 - [Board Game Behavior Gains Easy To Adjust](../claims/board-game-behavior-gains-easy-to-adjust.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Skills briefing** (prepare): [Provide guidance](../elements/provide-guidance.md). Join a teacher-led discussion of playing skills before the activities begin.
+2. **Board play** (play): [Learning Mechanic](../elements/learning-mechanic.md). Move pieces by dice and collect food cards or draw task cards.
+3. **Checks and tasks** (apply): [Application](../elements/application.md). Work through food checks, sports checks, treasure boxes, the supermarket, the hospital, and the food problem tasks.
+4. **Testing stations** (assess): [Assess performance](../elements/assess-performance.md). Land on testing stations that check knowledge of the six nutrients.
+
+## Principles Applied
+- [Game-based Learning](../principles/game-based-learning.md)
+
 ## Related Designs
 - [Game Based Learning](../principles/game-based-learning.md)
 

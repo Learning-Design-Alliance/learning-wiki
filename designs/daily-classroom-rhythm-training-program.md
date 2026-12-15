@@ -42,6 +42,16 @@ A teacher-delivered rhythm training program of four short daily tasks totalling 
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing rhythm practice as short daily 5-minute sessions sustained across a 10-week schedule rather than massed training
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rhythmic vitamins** (drill): [Drill & Practice](../elements/drill-practice.md). Repeat short rhythmic sequences with fingers, hands, thighs, and feet from projected videos.
+2. **Synchronized to music** (drill): [Drill & Practice](../elements/drill-practice.md). Perform the same rhythmic sequences synchronized to metric instrumental music.
+3. **Moving in rhythm** (practice): [Practice](../elements/practice.md). Move their bodies in rhythm to music.
+4. **Moving-to-the-beat game** (game): [Learning Mechanic](../elements/learning-mechanic.md). Play a two-minute game in which they move to the beat.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

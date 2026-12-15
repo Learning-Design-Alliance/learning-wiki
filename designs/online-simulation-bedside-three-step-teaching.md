@@ -44,6 +44,12 @@ A blended training sequence in which interns first learn theory online, then pra
 - [Cpr Training Improves Teamwork Clinical Thinking](../claims/cpr-training-improves-teamwork-clinical-thinking.md) [+M]
 - [Cpr Training Result Level Good Scores](../claims/cpr-training-result-level-good-scores.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online theory** (foundation): no wiki element named. Interns first learn the theory online before any hands-on team CPR work.
+2. **Simulator practice** (bridge): [Simulation](../elements/simulation.md). Interns practice team CPR on a high-fidelity simulator in preset scenarios, in a safe environment before real patients.
+3. **Bedside practice** (application): no wiki element named. Interns enter real bedside clinical practice, applying team CPR with actual patients.
+
 ## Related Designs
 - 
 

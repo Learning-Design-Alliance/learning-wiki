@@ -41,6 +41,13 @@ Writing-intensive curricula demand substantial instructor time for assignment de
 ### Claims
 - [Research Lab Block Variation Thesis Scores](../claims/research-lab-block-variation-thesis-scores.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First draft** (produce): no wiki element named. Students in the capstone series produce and submit a first draft of their writing.
+2. **Peer review** (critique): [Peer Review](../elements/peer-review.md). Peers examine one another's drafts in sessions facilitated by teaching assistants.
+3. **Second draft** (revise): no wiki element named. Students rework their drafts in light of peer comments before instructor feedback.
+4. **Instructor feedback** (refine): [Feedback](../elements/feedback.md). Instructors give feedback on the revised drafts, their burden reduced by the peer-review stage.
+
 ## Related Designs
 - 
 

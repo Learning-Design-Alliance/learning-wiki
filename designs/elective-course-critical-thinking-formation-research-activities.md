@@ -41,6 +41,15 @@ An elective course, 'Critical thinking formation during learning and research ac
 ### Claims
 - [Cctdi Total Increase Hybrid Experimental Group](../claims/cctdi-total-increase-hybrid-experimental-group.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problematic lecture** (provoke): no wiki element named. Engage with problematic lectures that challenge students' existing thinking during face-to-face and online lessons.
+2. **Thematic discussion** (discuss): [Class Discussion](../elements/class-discussion.md). Analyze and reflect on course topics through thematic discussions.
+3. **Exercises and problem solving** (practice): no wiki element named. Work through exercises, solving pedagogical problems and cases with support.
+4. **Situational analysis and business games** (apply): no wiki element named. Apply concepts through situational analysis, cases, and business games.
+5. **Research project** (investigate): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carry out research projects within the hybrid model over one semester.
+6. **Presentation and consultation** (demonstrate): no wiki element named. Present project work and receive consultation on it.
+
 ## Related Designs
 - 
 

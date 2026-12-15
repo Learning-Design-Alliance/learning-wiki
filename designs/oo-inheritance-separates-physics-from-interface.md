@@ -40,6 +40,12 @@ The article's organizing framework is Java's object-oriented class structure: a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Prebuilt hierarchy** (scaffolds): no wiki element named. Works within the Applet → PhysicsApplet → LaplaceGUI inheritance chain with all interface methods already defined and hidden.
+2. **Complete the structure** (implements): [Practice](../elements/practice.md). Writes the still-undefined physics methods solve() and Energy() in a Laplace daughter class.
+3. **Instantiate the class** (runs): no wiki element named. Instantiates the completed Laplace class once every required abstract method is defined.
+
 ## Related Designs
 - Physicsapplet Java Class Library
 

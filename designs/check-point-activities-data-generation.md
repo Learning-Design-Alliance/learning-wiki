@@ -39,6 +39,13 @@ This course-level design pattern addresses SPOL's data-generation problem: stude
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-paced study** (learn): no wiki element named. Learns offline or logs in irregularly, pacing study around work and family commitments.
+2. **Periodic return** (re-engage): no wiki element named. Periodically returns to the learning system because check-point activities are embedded in it.
+3. **Check-point activity** (checkpoint): [Check In](../elements/check-in.md). Completes embedded check-points such as quizzes, posting, or reflecting that surface current understanding and progress.
+4. **Progress scanned and recorded** (record): no wiki element named. Has learning progress, study pace, and knowledge and skill state consistently scanned and recorded for learning analytics.
+
 ## Related Designs
 - 
 

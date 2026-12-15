@@ -43,6 +43,15 @@ GAG is a critical-thinking card game for English Language classes. Groups of at 
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): groups commit to a truth-value card for each drawn statement, defend it against peers' debunking in scored justification rounds, then revise over-generalised statements (e.g. 'Christians make good parents' → 'Some Christians make good parents') and generate their own about Nigerian ethnic groups
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Deal the cards** (set up): no wiki element named. Groups of at least four students receive the four truth-value cards they will play with.
+2. **Draw a statement** (prompt): [Discussion Prompt](../elements/discussion-prompt.md). A volunteer draws a statement about ethnic and religious groups from a box for the groups to judge.
+3. **Commit and justify** (defend): [Justification & Argumentation](../elements/justification-argumentation.md). Groups raise the card matching their judgement and support it with reasons or examples to earn points.
+4. **Debunk rivals** (challenge): [Rebuttals](../elements/rebuttals.md). Other groups debunk a group's assertion to take its points.
+5. **Revise the generalisation** (revise): [Model Revision](../elements/model-revision.md). Students modify over-generalised statements into qualified ones.
+6. **Generate new statements** (produce): no wiki element named. Groups write their own statements about Nigerian ethnic groups.
+
 ## Related Designs
 - 
 

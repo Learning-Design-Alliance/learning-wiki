@@ -42,6 +42,14 @@ The intervention was an after school science club offered for two years, meeting
 ### Claims
 - [Assc Improves Science Attainment](../claims/assc-improves-science-attainment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly club sessions** (participate): no wiki element named. Attend the after-school club meeting weekly for one hour across two years.
+2. **Hands-on experiments** (experiment): [Experimentation](../elements/experimentation.md). Informally engage in experiments in engineering, chemical production and biological analysis.
+3. **Design and explore** (inquire): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Design their own experiments and explore phenomena drawn from national curriculum topics.
+4. **Collaborative discussion** (discuss): [Peer Discussion](../elements/peer-discussion.md). Work collaboratively and discuss findings with fellow students.
+5. **Everyday-life connections** (connect): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Relate everyday life experiences to the science they are learning.
+
 ## Related Designs
 - 
 

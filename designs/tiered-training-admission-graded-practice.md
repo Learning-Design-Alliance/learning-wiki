@@ -43,6 +43,14 @@ The program's tiered training pattern comprises "a three-level model comprising 
 ### Claims
 - Pdca Increases Etl First Pass Success Str [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Admission assessment** (entry screening): [Assess performance](../elements/assess-performance.md). Assesses trainees at entry as the first level of the tiered model.
+2. **Graded simulation practice** (skill building): [Simulation](../elements/simulation.md). Drills intubation scenarios monthly on high-fidelity simulators.
+3. **Proficiency gate** (certify readiness): [Performance-Based Assessment](../elements/performance-based-assessment.md). Requires passing three simulation assessments at set success, time, and complication criteria before clinical work.
+4. **First assistant** (guided assisting): [Guided Practice](../elements/guided-practice.md). Has trainees serve as first assistant for five supervised intubations.
+5. **Supervised main operator** (independent operation): [Whole-task performance](../elements/whole-task-performance.md). Moves trainees to main operator after scoring at least 80, with the first three cases supervised by a senior physician.
+
 ## Related Designs
 
 - [Tiered laparoscopic training curriculum with proficiency-based stratification and hierarchical skill progression](tiered-laparoscopic-training-curriculum-pattern.md)

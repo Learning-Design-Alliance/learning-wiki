@@ -40,6 +40,12 @@ Gaze displays are "visualizations of where a student looks while executing a tas
 - [Gaze Display No Posttest Effect Oct Teaching](../claims/gaze-display-no-posttest-effect-oct-teaching.md) [+M]
 - [Teachers Self Rated More Adaptive With Gaze Display](../claims/teachers-self-rated-more-adaptive-with-gaze-display.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Gaze-tracked task execution** (perform): no wiki element named. The student executes an OCT image interpretation task while the eye tracker records where they look.
+2. **Live gaze display** (surface): no wiki element named. The student's gaze is shown to the teacher in real time on a separate monitor during the one-to-one session.
+3. **Misconception-responsive support** (adapt): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). The teacher spots the student's covert misconception in the gaze display and adapts support accordingly.
+
 ## Related Designs
 - 
 

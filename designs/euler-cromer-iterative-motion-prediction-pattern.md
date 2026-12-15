@@ -41,6 +41,16 @@ The article teaches a four-step algorithm applied locally in space and time: com
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set up the system** (initialize): no wiki element named. Specify the system's initial position, velocity, and net force before running the model.
+2. **Compute the net force** (calculate): no wiki element named. Find the net force on the system at its current state.
+3. **Update velocity** (accelerate): no wiki element named. Apply Newton's second law to get the new velocity.
+4. **Update position** (advance): no wiki element named. Move the system forward using the newly updated velocity.
+5. **Repeat the cycle** (iterate): [Simulation](../elements/simulation.md). Loop the force–velocity–position update so the computer simulates the motion step by step.
+6. **Vary the model** (experiment): [Experimentation](../elements/experimentation.md). Change initial conditions or net force and observe the qualitatively different simulations that result.
+7. **Generalize across models** (compare): [Comparing Cases](../elements/comparing-cases.md). See the shared algorithmic core across the no-forces, balanced-forces, and unbalanced-forces models.
+
 ## Related Designs
 - 
 

@@ -38,6 +38,15 @@ An interactive Internet-based CME tutorial built on the newest American Heart As
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authenticate** (verify access): no wiki element named. Sign in with their number and secure password, checked against the HR database.
+2. **Pre-test** (measure baseline): [Assess performance](../elements/assess-performance.md). Complete a pre-test that is automatically uploaded to the LMS.
+3. **Objectives** (orient): no wiki element named. Work through the objectives section that opens the tutorial.
+4. **CPR algorithm** (instruct): [Procedural Information](../elements/procedural-information.md). Study the CPR algorithm section on the newest basic life support guidelines.
+5. **Simulation** (practice): [Problem Scenario](../elements/problem-scenario.md). Apply the algorithm in a simple simulation with examples and scenario-based feedback.
+6. **Post-test** (certify): [Assess performance](../elements/assess-performance.md). Complete the post-assessment required to receive CME credit.
+
 ## Related Designs
 - 
 

@@ -43,6 +43,12 @@ Each of the six sessions followed a common three-part structure: facilitators pr
 ## Patterns Used
 - [Workshop Model](../patterns/workshop-model.md): running each faculty session as a short facilitator presentation of local data, a protected small-group block testing and reflecting on the materials, and a whole-group share/discussion
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Local data share** (anchor): no wiki element named. Facilitators open each session by presenting local data or department-sourced materials.
+2. **Small-group testing** (test & reflect): [Team-Based Inquiry](../elements/team-based-inquiry.md). Faculty test and reflect on the materials together in small groups.
+3. **Collective discussion** (discuss): [Class Discussion](../elements/class-discussion.md). The whole group discusses the materials and small-group work together.
+
 ## Related Designs
 - 
 

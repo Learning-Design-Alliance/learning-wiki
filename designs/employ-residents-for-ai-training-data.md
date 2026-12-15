@@ -42,6 +42,13 @@ The article recommends that for preparing datasets for artificial intelligence d
 - [Residents High Prostate Segmentation Accuracy](../claims/residents-high-prostate-segmentation-accuracy.md) [+M]
 - [Novice Inter Reader Variability Higher](../claims/novice-inter-reader-variability-higher.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Initial introduction** (orient): [Provide guidance](../elements/provide-guidance.md). Residents receive an initial introduction before any data collection begins.
+2. **Reader evaluation** (assess): [Assess performance](../elements/assess-performance.md). Each reader is evaluated before starting segmentation work.
+3. **Segmentation work** (practice): [Guided Practice](../elements/guided-practice.md). Residents segment prostate scans to produce accurate labels for AI training.
+4. **Continuous expert feedback** (support): [Provide Feedback](../elements/provide-feedback.md). An expert gives continuous feedback while residents segment.
+
 ## Related Designs
 - 
 

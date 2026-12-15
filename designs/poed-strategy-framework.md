@@ -44,6 +44,15 @@ The POED strategy extends the Predict-Observe-Explain-Evaluate (POEE) strategy b
 ## Patterns Used
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the design's core sequence runs the POE cycle's phases—students commit to a prediction, observe the outcome in VR scenes, then explain and reconcile it with their prediction—before its added two-tier diagnostic test replaces the evaluation step
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (predict): [Prediction](../elements/prediction.md). Students commit to a prediction about the outcome before observing it.
+2. **Observe** (observe): [Simulation](../elements/simulation.md). Students observe the actual outcome of the reaction in the VR scenes.
+3. **Explain** (explain): no wiki element named. Students explain the observed outcome and reconcile it with their earlier prediction.
+4. **Two-tier diagnostic test** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Students take a two-tier test that first verifies factual knowledge and then requires conceptual justification, diagnosing their misconceptions.
+5. **Remediate** (reconstruct): [Model Revision](../elements/model-revision.md). After incorrect answers, students choose between retrying or reading supplementary learning materials to construct correct knowledge and concepts.
+6. **Mastery gate** (gate): [Assess performance](../elements/assess-performance.md). Students progress only once they have passed both tiers of the diagnostic test.
+
 ## Related Designs
 - 
 

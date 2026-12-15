@@ -39,6 +39,14 @@ The article proposes a recursive psychological and behavioral process set in mot
 ### Claims
 - [Attitudes Behaviors Mediate Gpa Effect](../claims/attitudes-behaviors-mediate-gpa-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Belonging reappraisal** (reappraise): [Belonging](../elements/belonging.md). Targeted messages tell transitioning students that belonging worries are normal, short-lived, and that support is available.
+2. **Well-being lift** (free capacity): no wiki element named. Greater well-being frees mental capacity for academic work.
+3. **Engagement behaviors** (engage): no wiki element named. Improved well-being shows up as attendance and discipline behaviors.
+4. **Achievement gains** (perform): no wiki element named. Shifts in beliefs and behaviors improve academic performance over time.
+5. **Reinforced beliefs** (reinforce): no wiki element named. Better performance feeds back to strengthen positive beliefs, restarting the cycle.
+
 ## Related Designs
 - 
 

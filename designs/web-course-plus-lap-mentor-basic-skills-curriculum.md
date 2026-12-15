@@ -39,6 +39,13 @@ The intervention element is a two-part curriculum: a web-based theoretical cours
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Web theory course** (build knowledge): no wiki element named. Work self-guided through the online Basics in Gynecological Laparoscopy theory course.
+2. **Theory test** (check knowledge): [Assess performance](../elements/assess-performance.md). Take the test included at the end of the theory course.
+3. **Simulator basic-skills practice** (train skills): [Part-task practice](../elements/part-task-practice.md). Practice each of the nine basic skills tasks five times on the LAP Mentor simulator.
+4. **Recorded rehearsal evaluation** (evaluate performance): no wiki element named. Have the simulator rehearsals recorded for further evaluation.
+
 ## Related Designs
 - 
 

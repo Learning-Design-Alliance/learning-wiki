@@ -41,6 +41,13 @@ Each Reading Success Academy small-group session was organized around a focus le
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Focus lesson** (prepare): [Pre-Reading Activities](../elements/pre-reading-activities.md). Students predict content, complete anticipation guides, preview text features, and set a purpose before reading.
+2. **Mini-lesson** (teach): no wiki element named. Students receive focused instruction before working through the passage.
+3. **Instructional passage** (apply): no wiki element named. Students read the passage and complete the required during-reading activities.
+4. **Post-reading** (consolidate): no wiki element named. Students revisit predictions, analyze or evaluate the passage, and build upon key ideas.
+
 ## Related Designs
 
 - Reading Success Academy Intervention

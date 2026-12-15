@@ -42,6 +42,12 @@ The article proposes a teaching strategy in which "each speaking lesson was divi
 - [Task Based Cognitive Program Outperforms Regular Instruction Speaking](../claims/task-based-cognitive-program-outperforms-regular-instruction-speaking.md) [+M]
 - [Experimental Group Prepost Speaking Gain](../claims/experimental-group-prepost-speaking-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-task** (prepare): [Attention](../elements/attention.md). Uses planning, consciousness raising and teaching to prepare learners and draw their attention to target form before the task.
+2. **During-task** (perform): [Whole-task performance](../elements/whole-task-performance.md). Learners carry out the communicative task focusing on meaning while the teacher facilitates, records performance and assigns peer observers.
+3. **Post-task** (evaluate): [Provide Feedback](../elements/provide-feedback.md). Learners evaluate recordings of their performance and receive supportive feedback to remedy errors and raise awareness of accuracy and restructuring.
+
 ## Related Designs
 - 
 

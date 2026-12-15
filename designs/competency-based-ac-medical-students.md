@@ -45,6 +45,18 @@ A one-day assessment center developed to measure four core competencies of the m
 - [Ac Discriminant Basic Clinical Osce](../claims/ac-discriminant-basic-clinical-osce.md) [+M]
 - [Ac Element Construct Validity Low](../claims/ac-element-construct-validity-low.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-report questionnaire** (self-report): [Self-Assessment](../elements/self-assessment.md). Completes a self-report questionnaire that serves as the basis for the structured interview.
+2. **Structured interview** (probes competencies): no wiki element named. Answers questions in a 30-min structured interview grounded in the questionnaire responses.
+3. **Group discussion** (assesses interaction): [Class Discussion](../elements/class-discussion.md). Takes part in a 45-min group discussion while a rater observes communicative behavior.
+4. **Role play** (assesses performance): [Role-Playing](../elements/role-playing.md). Acts through a 15-min role play while a rater observes behavior.
+5. **Behavior rating** (quantifies behavior): [Assess performance](../elements/assess-performance.md). Has behaviors rated on 5-point scales by trained post-doctoral faculty raters.
+6. **Personal feedback** (reports results): [Provide Feedback](../elements/provide-feedback.md). Receives personal feedback based on the ratings from each element.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

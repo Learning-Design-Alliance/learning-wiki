@@ -41,6 +41,11 @@ Based on the study's findings, the authors recommend that teacher educators inte
 ### Claims
 - [Mtis Treatment Improves Preservice Mathematics Ability](../claims/mtis-treatment-improves-preservice-mathematics-ability.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Math-enhanced lesson lecture** (present content): [Direct instruction](../elements/direct-instruction.md). Receives a lecture on the seven components of a math-enhanced lesson within the methods course.
+2. **Micro-teaching labs** (practice teaching): [Peer Teaching](../elements/peer-teaching.md). Delivers micro-teachings to peers in lab sections of the methods course.
+
 ## Related Designs
 - 
 

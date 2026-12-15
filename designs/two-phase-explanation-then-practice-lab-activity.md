@@ -40,6 +40,11 @@ A lesson-level design for laboratory experiences with everyday materials, in whi
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical explanation** (explain): [Direct instruction](../elements/direct-instruction.md). Laboratory staff explain the theoretical foundations of the observed phenomenon and how the experiment is realized.
+2. **Practical realization** (perform): [Hands-on Learning](../elements/hands-on-learning.md). Learners themselves realize the experiment with easily available everyday materials, applying what was just explained.
+
 ## Related Designs
 - 
 

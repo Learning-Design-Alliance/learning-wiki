@@ -43,6 +43,12 @@ The article uses Laurillard's conversational framework, adopted by the FutureLea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Develop understanding** (builds concepts): no wiki element named. Learners first develop understanding of critically evaluating online health care information resources.
+2. **Apply in scaffolded environment** (supported application): [Practice](../elements/practice.md). Learners apply their understanding through scaffolded activities such as the poll task on resource evaluation concepts.
+3. **Progress to complex tasks** (independent transfer): no wiki element named. Learners take on more complex individual or small-group tasks.
+
 ## Related Designs
 - 
 

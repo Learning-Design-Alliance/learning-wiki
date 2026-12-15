@@ -44,6 +44,13 @@ The reviewed evidence indicates that a program model pairing full-time technical
 - [Year Up Positive Short Term Earnings](../claims/year-up-positive-short-term-earnings.md) [+M]
 - [Year Up No Effect Medium Term Earnings](../claims/year-up-no-effect-medium-term-earnings.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Occupational training** (build skills): no wiki element named. Completes six months of full-time occupational and technical training aligned to employer needs.
+2. **Employer internship** (apply): [Application](../elements/application.md). Works a six-month internship placement in the selected occupational field.
+3. **Wraparound supports** (support): [Provide guidance](../elements/provide-guidance.md). Receives advising, mentoring, and financial assistance throughout the program.
+4. **Job placement** (transition): no wiki element named. Gets career planning, job search, and placement services after the program.
+
 ## Related Designs
 - [Year Up Program Element](../products/year-up.md)
 

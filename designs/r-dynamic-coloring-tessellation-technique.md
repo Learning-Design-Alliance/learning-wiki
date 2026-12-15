@@ -40,6 +40,12 @@ The article defines r-dynamic coloring: "By an r-dynamic coloring of a graph G, 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Draw the dual graph** (represent): [Representational Drawing](../elements/representational-drawing.md). Learners represent the block paving tessellation as a dual graph.
+2. **Bound the chromatic number** (bound): no wiki element named. Learners determine lower and upper bounds for the r-dynamic chromatic number.
+3. **Color the tessellation** (apply): no wiki element named. Learners apply the r-dynamic coloring so that no two adjacent block paving share the same colors.
+
 ## Related Designs
 - 
 

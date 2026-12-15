@@ -46,6 +46,14 @@ A one-day training for primary care physicians and a staff member, delivered by 
 - [Mini Cog Ad8 Use Increased Post Training](../claims/mini-cog-ad8-use-increased-post-training.md) [+M]
 - [Physician Community Referrals Increased](../claims/physician-community-referrals-increased.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Come as a team** (prepare): no wiki element named. Bring an office staff member so dementia care becomes team-based.
+2. **Interactive clinical sessions** (teach): [Case-Based Learning](../elements/case-based-learning.md). Cover screening, diagnosis, treatment, and community resources through discussion with cases.
+3. **Watch tool demonstrations** (model): [Demonstration](../elements/demonstration.md). Observe examples of cognitive tool administration and scoring.
+4. **Take home tools** (equip): no wiki element named. Leave with a binder, pocket card, and online materials to use in practice.
+5. **Follow-up support** (sustain): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Receive bi-monthly e-newsletters and post-training outreach from Project C.A.R.E. personnel.
+
 ## Related Designs
 - 
 

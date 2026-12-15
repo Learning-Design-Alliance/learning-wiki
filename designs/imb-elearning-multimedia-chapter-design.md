@@ -40,6 +40,13 @@ The program's instructional design combined several media and interaction format
 ### Claims
 - [Oral Health Elearning Feasible Acceptable Overseas Workers](../claims/oral-health-elearning-feasible-acceptable-overseas-workers.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Cartoons and videos** (inform): no wiki element named. Delivers informed evidence on oral health in an easy-to-understand, engaging way.
+2. **Interactive quizzes** (practice): [Quizzes](../elements/quizzes.md). Learners answer interactive quizzes built into the chapters.
+3. **Self-check list** (self-assess): [Self-Assessment](../elements/self-assessment.md). The second chapter has learners check their own risk factors against a list.
+4. **Test of understanding** (assess): [Summative Assessment](../elements/summative-assessment.md). The final chapter tests learners' understanding of the material.
+
 ## Related Designs
 - 
 

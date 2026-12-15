@@ -49,6 +49,19 @@ The article proposes a classroom sequence in which AI diagnostic feedback become
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): constraining the AI to issue-level diagnosis that never rewrites the work, having students commit their own writing before any AI output, and requiring both student interpretation and structured teacher review (confirm, correct, supplement, re-explain) of the AI feedback before reassessment proceeds
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task submission** (commit work): [Submission](../elements/submission.md). Students commit their own writing before any AI output is generated.
+2. **AI diagnosis** (diagnose issues): [Feedback](../elements/feedback.md). AI produces issue-level diagnosis that separates problem diagnosis from revision suggestions without rewriting the composition.
+3. **Student interpretation** (interpret feedback): no wiki element named. Students restate problems, explain effects, identify uncertainties, and specify a revision plan before revising.
+4. **Independent revision** (revise writing): [Revision](../elements/revision.md). Students independently revise their compositions based on their interpretation of the AI diagnosis.
+5. **Structured teacher review** (verify feedback): [Provide Feedback](../elements/provide-feedback.md). The teacher confirms, corrects, supplements, and re-explains the AI feedback after revision.
+6. **Reassessment** (re-evaluate work): [Reassessment](../elements/reassessment.md). Students' revised writing is reassessed after the structured teacher review.
+7. **Reflection** (reflect on learning): [Reflection](../elements/reflection.md). Students reflect on the diagnostic-review cycle after reassessment.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

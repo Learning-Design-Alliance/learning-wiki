@@ -42,6 +42,16 @@ The article's experimental teaching intervention follows a repeating session str
 - [3D Printing Pbl Higher Post Class Theoretical Scores](../claims/3d-printing-pbl-higher-post-class-theoretical-scores.md) [+M]
 - [3D Printing Pbl Higher Survey Scores Nine Dimensions](../claims/3d-printing-pbl-higher-survey-scores-nine-dimensions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case presentation** (present problem): [Problem Presentation](../elements/problem-presentation.md). The lecturer presents a selected clinical case with its complete clinical and imaging data.
+2. **Question posing** (focus inquiry): [Structured Questioning](../elements/structured-questioning.md). The lecturer poses questions built on the disease's characteristics to drive the session.
+3. **Model printing** (make tangible): [Concrete Modeling](../elements/concrete-modeling.md). Participants take part in printing a 1:1 intracranial vascular model of the case.
+4. **Group discussion** (construct solutions): [Team-Based Inquiry](../elements/team-based-inquiry.md). Groups list clinical characteristics, propose treatment methods, and consult books about problems found.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - Problem Based Learning
 

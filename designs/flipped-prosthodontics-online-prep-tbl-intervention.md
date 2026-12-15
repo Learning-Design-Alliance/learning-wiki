@@ -41,6 +41,16 @@ The study's flipped format required participants to "self-learn knowledge-based 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Online self-study** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Self-learn knowledge-based content through online videos and text hosted on the university e-learning system before sessions.
+2. **Small-group quizzes** (practice): [Practice Testing](../elements/practice-testing.md). Complete eight to ten multiple-choice quizzes in small groups during sessions while the teacher facilitates rather than lectures.
+3. **Team-based learning session** (apply): no wiki element named. Join a common team-based learning session held one week after the final sessions.
+4. **Readiness assurance tests** (assess): [Assess performance](../elements/assess-performance.md). Take individual (IRAT) and team (TRAT) readiness assurance tests converted to scores from 0 to 100.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

@@ -42,6 +42,14 @@ The approach externalizes complex cognition in learning clinical reasoning by co
 - [Cognitive Representation Improves Dual Mapping Performance](../claims/cognitive-representation-improves-dual-mapping-performance.md) [+M]
 - [No Significant Pretest Posttest Difference Clinical Reasoning](../claims/no-significant-pretest-posttest-difference-clinical-reasoning.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated case** (situate): [Problem Scenario](../elements/problem-scenario.md). Interact with a simulated problem context to obtain case information before representing it.
+2. **Argument mapping** (externalize): [Argument Construction](../elements/argument-construction.md). Articulate critical case information as data nodes in an argument map.
+3. **Hypothesize and justify** (reason): [Justification & Argumentation](../elements/justification-argumentation.md). Generate hypotheses and reason with justification links in the argument map.
+4. **Concept mapping** (reveal): [Concept Mapping](../elements/concept-mapping.md). Represent the knowledge constructed from the problems as concepts and relationships in a concept map.
+5. **Cross-linking maps** (integrate): no wiki element named. Connect the argument map and concept map so problem solving links to constructed knowledge.
+
 ## Related Designs
 - 
 

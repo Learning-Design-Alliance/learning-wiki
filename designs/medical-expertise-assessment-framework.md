@@ -45,6 +45,17 @@ A competency-oriented, workplace-based assessment framework in which students do
 ## Patterns Used
 - [Authentic Assessment](../patterns/authentic-assessment.md): judges clinical competence through workplace tasks on real patients (Mini-CEX, documented case presentations) with transparent rating criteria and individual feedback, accumulated in a portfolio before the final 'Medical Expertise' judgement
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case documentation** (Document): no wiki element named. Students document every case from their practice block using predetermined questions.
+2. **Doctor presentation** (Assess and feed back): [Provide Feedback](../elements/provide-feedback.md). Students present the documented case to a doctor and receive checklist-based assessment with individual feedback.
+3. **Tutorial presentation** (Present and rate): [Assess performance](../elements/assess-performance.md). Students present cases in twice-weekly tutorials where medical tutors rate their case presentation and moderation.
+4. **Mini-CEX** (Perform): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students must pass at least one Mini-CEX per practice block, performed predominantly on the patient.
+5. **Portfolio accumulation** (Accumulate): no wiki element named. Students collect all passed assessments in a portfolio counting toward the final 'Medical Expertise' transcript.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - Task Based Learning Clinical Practice Blocks
 

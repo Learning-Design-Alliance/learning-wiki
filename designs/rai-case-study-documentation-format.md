@@ -41,6 +41,12 @@ A documentation template the authors used to comprehensively document each case 
 ### Claims
 - Stakeholder First Case Study Workshop Pattern [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Case study documentation** (grounding): [Case Studies](../elements/case-studies.md). Work through a case study comprehensively documented in six parts before any matrices or handouts.
+2. **Stakeholder matrix co-creation** (co-creating): [Graphic Organizers](../elements/graphic-organizers.md). Fill in unfilled matrices mapping benefits, harms, tensions, and mitigation strategies between stakeholders.
+3. **Concept interpretation** (interpreting): no wiki element named. Interpret RAI concepts within the case rather than learning their formal definitions.
+
 ## Related Designs
 - 
 

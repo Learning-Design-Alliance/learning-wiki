@@ -39,6 +39,12 @@ The article relies on the notion of mini-games, defined as gameful activities th
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mystery story reading** (frame): [Assigned Readings](../elements/assigned-readings.md). Reads in class the mystery story in which the mini-games are embedded.
+2. **Tutorial mini-games** (scaffold): [Guided Practice](../elements/guided-practice.md). Plays the mini-games in a tutorial version without time pressure or rewards.
+3. **Full mini-games** (practice): [Practice](../elements/practice.md). Plays the full version with time pressure, rewards, between-learner competition, and vivid CF adapted to the game fantasy.
+
 ## Related Designs
 - 
 

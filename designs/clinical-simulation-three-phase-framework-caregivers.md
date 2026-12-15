@@ -43,6 +43,13 @@ The review describes clinical simulation in health as an educational strategy th
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its caregiver-training simulation as the same three-phase arc — briefing participants on scenario objectives and roles (preparation/pre-briefing), running the simulated case (participation), and closing with reflective discussion (debriefing)
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-simulation** (Prepare): [Practice](../elements/practice.md). Delivers educational materials and skills training to caregivers before the scenario.
+2. **Pre-briefing** (Brief): no wiki element named. Facilitator and participants interact to establish clear scenarios, objectives and learning roles.
+3. **Participation** (Enact): [Simulation](../elements/simulation.md). Caregivers carry out the proposed simulated clinical scenario.
+4. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Participants take part in a discussion/reflection process during or after the scenario.
+
 ## Related Designs
 
 - [Simulation setting design framework: construction, application and assessment stages with briefing, intrassimulation and debriefing](simulation-setting-design-stages-framework.md)

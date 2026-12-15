@@ -43,6 +43,12 @@ A series of lessons on holography for secondary level II and basic university co
 - [Movie Hologram Misconceptions](../claims/movie-hologram-misconceptions.md) [+M]
 - [Concept Maps Apparatus Over Physics Basics](../claims/concept-maps-apparatus-over-physics-basics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scratch hologram introduction** (Motivate and introduce): [Gain attention](../elements/gain-attention.md). Learners create simple, freely floating figures with scratch holograms as a motivating entry into the topic.
+2. **Transition to physical holograms** (Bridge to physics): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). The series moves from scratch holograms to physical holograms via interference at thin layers and the Fresnel zone plate.
+3. **Supported exploration of the phases** (Support understanding): [Simulation](../elements/simulation.md). Moiree models and computer simulations support learners through the lesson phases.
+
 ## Related Designs
 - 
 

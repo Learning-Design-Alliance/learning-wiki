@@ -40,6 +40,13 @@ A pilot evaluation protocol in which ChatGPT-generated submissions, formatted by
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **AI submission preparation** (generate): [Submission](../elements/submission.md). ChatGPT generates submissions that an independent research assistant formats to resemble student work.
+2. **Blinded pooling** (mix): no wiki element named. The AI-generated assessments are combined with deidentified past student assessments into one pool.
+3. **Blinded rubric marking** (assess): [Assess performance](../elements/assess-performance.md). Blinded discipline-expert academics mark the pooled assessments against standardized rubrics.
+4. **Second-marker consensus** (moderate): no wiki element named. A second-marker consensus process resolves remarks that differ by more than 10 marks.
+
 ## Related Designs
 - 
 

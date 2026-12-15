@@ -44,6 +44,13 @@ The intervention combined two components delivered by an experienced specialist 
 - [Lean Teamwork Training Reduced Glitch Rate](../claims/lean-teamwork-training-reduced-glitch-rate.md) [+M]
 - [Who Timeout Full Compliance Rose Active Group](../claims/who-timeout-full-compliance-rose-active-group.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Lean concepts training** (Introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend a half-day session covering lean process engineering concepts such as Muda, Poka-Yoke, Kaizen, flow, Just in time, process mapping and PDCA cycles.
+2. **Lean project-group coaching** (Support): [Coaching](../elements/coaching.md). Work in staff project groups applying lean methods with frequent on-site coaching from the specialist team.
+3. **Teamwork and human-error training** (Teach): no wiki element named. Attend one of three sessions on the psychology of human error and aviation CRM-based teamwork content such as situational awareness sharing, flat hierarchy, communication protocols and checklists.
+4. **In-theatre coaching** (Apply): [Coaching](../elements/coaching.md). Receive in-theatre coaching spread over six weeks supporting WHO checklist completion and other non-technical skills.
+
 ## Related Designs
 - 
 

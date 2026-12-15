@@ -45,6 +45,17 @@ The course pattern organizes clinical communication training into three four-wee
 - [Simulation Course Posttest Higher Than Control Ancova](../claims/simulation-course-posttest-higher-than-control-ancova.md) [+M]
 - [Simulation Course High Satisfaction](../claims/simulation-course-high-satisfaction.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Each four-week unit runs the Learn–See–Practice–Prove arc: weekly sessions move from conceptual introduction via narration and Q&A, through video simulation observation of expert performance, to hands-on role-play with simulated patients giving immediate feedback, and culminate in a tested counseling encounter assessed by OSCE-accredited examiners against a fixed standard
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction** (introduce): no wiki element named. The week opens with the unit's topic delivered through narration and Q&A.
+2. **Video simulation observation** (observe & discuss): [Simulation](../elements/simulation.md). Learners watch a video simulation of the counseling skill and discuss it in small groups.
+3. **Role-play with simulated patients** (practice): [Role-Playing](../elements/role-playing.md). Learners do hands-on counseling role-play with trained simulated patients who give immediate feedback.
+4. **Tested counseling encounter** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Learners are tested in a live counseling encounter.
+5. **Debriefing** (reflect): [Debrief](../elements/debrief.md). A senior dietitian leads a debriefing of the encounter.
+
 ## Related Designs
 
 - [Seven-step problem-based learning sequence for analyzing CPR scenarios in virtual groups](seven-step-pbl-cpr-scenario-sequence.md)

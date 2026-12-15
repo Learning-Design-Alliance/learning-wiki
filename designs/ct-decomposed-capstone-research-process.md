@@ -46,6 +46,15 @@ The article presents a structured systematic process that decomposes the undergr
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing capstone students through structured, scaffolded research-shaped procedures (choice menus, logic circuits, fill-in-the-blank topic statements, question decomposition) that bridge them from guided steps to independently conducting and reporting an authentic research project
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Context selection** (choose): [Decision-Making](../elements/decision-making.md). Ranks prior courses to select a research context.
+2. **Philosophy logic circuit** (route): [Structured Questioning](../elements/structured-questioning.md). Steps through a three-question philosophy logic circuit that maps the project to qualitative or quantitative research.
+3. **Subject selection** (choose): [Decision-Making](../elements/decision-making.md). Selects a subject across five categories mapped to ten methodologies.
+4. **Topic statement** (scaffold): [Provide guidance](../elements/provide-guidance.md). Completes fill-in-the-blank topic statements to formulate the project topic.
+5. **Question decomposition** (formulate): [Question Formulation](../elements/question-formulation.md). Decomposes the research question into PRQs and SRQs.
+6. **Independent research and reporting** (conduct): [Research](../elements/research.md). Conducts and reports the authentic capstone research project independently.
+
 ## Related Designs
 - 
 

@@ -45,6 +45,17 @@ A lesson-level pattern in which a humorous everyday question is reformulated in 
 - Students Struggle Quantitative Model From Table Data [+M]
 - Power And Bernoulli Approaches Coincide [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reformulate the question** (frame): [Question Formulation](../elements/question-formulation.md). Reformulates a humorous everyday question in scientific terms.
+2. **Model the situation** (model): no wiki element named. Models the situation with explicit, crude simplifications.
+3. **Semi-quantitative estimation** (estimate): no wiki element named. Answers the question through Fermi-type semi-quantitative estimation.
+4. **Compare solution methods** (cross-check): no wiki element named. Cross-checks the answer by comparing alternative solution methods.
+5. **New questions emerge** (iterate): [Question Formulation](../elements/question-formulation.md). Successive questioning lets new questions emerge, keeping the inquiry open-ended.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

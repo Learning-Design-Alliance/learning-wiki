@@ -40,6 +40,14 @@ The article's lesson pattern engages students actively at each reading phase: "S
 - [Metacognitive Strategy Posttest Comprehension Advantage](../claims/metacognitive-strategy-posttest-comprehension-advantage.md) [+M]
 - [Ancova Metacognitive Strategy Effect](../claims/ancova-metacognitive-strategy-effect.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Predict** (activates): [Prediction](../elements/prediction.md). Learners guess what the text will hold before the reading process begins.
+2. **Build questions** (prepares): [Question Formulation](../elements/question-formulation.md). Learners construct their own questions to carry into the reading.
+3. **Handle difficult words** (clarifies): [Metacognitive Strategies](../elements/metacognitive-strategies.md). While reading, learners highlight difficult words and resolve their meanings from dictionaries and sentence context.
+4. **Connect and answer** (connects): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Readers associate the text with what they already know and answer the questions they formulated.
+5. **Summarise and assess** (consolidates): [Review And Summarizing](../elements/review-and-summarizing.md). After reading, learners make a summary and an overall assessment of the key ideas.
+
 ## Related Designs
 - 
 

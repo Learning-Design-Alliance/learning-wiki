@@ -41,6 +41,13 @@ The Polya Problem-Solving Model (1957) is described as "one of the earliest prob
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): its four-week current electricity treatment runs the heuristic's stages — understand the problem, devise a plan, carry it out, look back — as the explicitly taught problem-solving sequence
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the problem** (Comprehend): no wiki element named. The learner makes sense of the current electricity problem before any solving begins.
+2. **Devise a plan** (Plan): [Solution Development](../elements/solution-development.md). The learner devises a plan that will lead to the solution.
+3. **Carry out the plan** (Execute): [Problem Solving](../elements/problem-solving.md). The learner carries out the plan to work the physics problem to a solution.
+4. **Looking back** (Reflect): no wiki element named. The learner looks back over the solution and the way it was reached.
+
 ## Related Designs
 - 
 

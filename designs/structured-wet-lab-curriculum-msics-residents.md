@@ -43,6 +43,14 @@ A stepwise pre-operative skills curriculum introduced in March 2013 at the study
 - [Wet Lab Training Lower Intraoperative Complications Msics](../claims/wet-lab-training-lower-intraoperative-complications-msics.md) [+M]
 - [Wet Lab Training Reduces Pc Rupture Vitreous Loss](../claims/wet-lab-training-reduces-pc-rupture-vitreous-loss.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Foam suturing** (Automate coordination): [Part-task practice](../elements/part-task-practice.md). Residents suture on foam under the Leica microscope for two classes to build hand–eye coordination before touching tissue.
+2. **Goat-eye practice** (Practice steps): [Practice](../elements/practice.md). Residents repeat the scleral tunnel, anterior chamber entry, and capsulotomy on goat eyes over six weeks.
+3. **Wet-laboratory training** (Consolidate skills): [Practice](../elements/practice.md). Residents complete two months of wet-laboratory training as the final preparation before entering the operating theater.
+4. **Supervised operating** (Guided performance): [Guided Practice](../elements/guided-practice.md). Only after finishing the wet-laboratory curriculum do residents operate in the theater under supervision.
+5. **Monthly wet-lab training** (Maintain fluency): no wiki element named. Residents keep returning to the wet laboratory for 6 hours each month through their first two residency years.
+
 ## Related Designs
 - 
 

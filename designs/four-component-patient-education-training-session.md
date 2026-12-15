@@ -42,6 +42,13 @@ The article's intervention is a 2.5-hour session with four components printed in
 - [Short Training Improves Physiotherapy Osce Patient Education](../claims/short-training-improves-physiotherapy-osce-patient-education.md) [+M]
 - [Training Raises Student Self Efficacy Patient Education](../claims/training-raises-student-self-efficacy-patient-education.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teaching** (present content): [Direct instruction](../elements/direct-instruction.md). Teaches theory and evidence on patient education with video examples and discussion.
+2. **Simulated practice** (apply skills): [Role-Playing](../elements/role-playing.md). Students in pairs plan and perform assessment, implementation and evaluation with a structured simulated patient.
+3. **Feedback** (give feedback): [Provide Feedback](../elements/provide-feedback.md). Provides structured feedback from physiotherapists and students on the simulated practice.
+4. **Discussion and report** (reflect): [Debrief](../elements/debrief.md). Examines cases and barriers after the practice and feedback experience.
+
 ## Related Designs
 - 
 

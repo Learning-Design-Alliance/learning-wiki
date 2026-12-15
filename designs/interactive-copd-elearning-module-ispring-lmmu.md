@@ -40,6 +40,12 @@ An asynchronous e-learning module on COPD developed with iSpring Suite and deliv
 ### Claims
 - [Access Barriers Dropout Interactive Module Zambia](../claims/access-barriers-dropout-interactive-module-zambia.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Interactive interfaces** (Explore): no wiki element named. Move asynchronously through the module's drag-and-drop interfaces, interactive X-ray images, and puzzle.
+2. **Virtual patient (dissonance)** (Challenge): [Case-Based Learning](../elements/case-based-learning.md). Step through a 10-step virtual patient COPD exacerbation case, choosing among different question paths.
+3. **Quizzes (refinement)** (Refine): [Quizzes](../elements/quizzes.md). Complete 3 multiple-choice quizzes whose feedback consolidates and refines understanding.
+
 ## Related Designs
 
 - [Two interactive e-learning modules: DPR interpretation and a virtual dental clinic for communication skills](dpr-vdc-interactive-elearning-modules.md)

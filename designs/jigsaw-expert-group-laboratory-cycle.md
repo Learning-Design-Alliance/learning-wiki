@@ -46,6 +46,13 @@ The article's Jigsaw implementation organises a 15-week laboratory course into f
 ## Patterns Used
 - [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): running its expert-then-teach jigsaw cycle: each member becomes expert on one sub-topic (with its experiments) in a topic-based expert group and teaches it back to the heterogeneous home group so every member covers the whole shared theme
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **First Jigsaw activities** (distribute): [Jigsaw](../elements/jigsaw.md). Learners join five-person heterogeneous Jigsaw groups formed by academic achievement to take up the shared theme.
+2. **Expert groups** (specialise): [Expert Groups](../elements/expert-groups.md). Each member studies one sub-topic and performs its related experiments in a topic-based expert group.
+3. **Second Jigsaw activities** (teach back): [Peer Teaching](../elements/peer-teaching.md). Each member teaches their sub-topic back to the heterogeneous home group so every member covers the whole theme.
+4. **Rotating experiments** (apply): [Experimentation](../elements/experimentation.md). All groups run experiments by turns, with 10 hours for experiments per field.
+
 ## Related Designs
 - Cooperative Learning
 

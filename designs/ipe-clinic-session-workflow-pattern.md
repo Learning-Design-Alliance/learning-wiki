@@ -44,6 +44,14 @@ The clinic's recurring session structure functions as a reusable instructional p
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): [Provide guidance](../elements/provide-guidance.md). Volunteers receive a pre-clinic orientation before the session begins.
+2. **Form IPE team** (team up): no wiki element named. Volunteers form an interprofessional team drawing on each school's role for the session.
+3. **Patient assessment** (perform): no wiki element named. The team completes a patient assessment with interpreter support.
+4. **Report to faculty** (report): [Submission](../elements/submission.md). The team reports its assessment to the supervising faculty clinician.
+5. **Diagnosis and care plan** (plan care): [Team-Based Inquiry](../elements/team-based-inquiry.md). The team identifies a diagnosis and creates a plan of care addressing social determinants of health with social service staff and the interpreter.
+
 ## Related Designs
 - 
 

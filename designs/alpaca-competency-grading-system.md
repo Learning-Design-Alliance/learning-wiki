@@ -44,6 +44,21 @@ ALPaCA is a competency-based grading model for calculus-based introductory physi
 - [Alpaca Dfw Rates Decreased Cohorts](../claims/alpaca-dfw-rates-decreased-cohorts.md) [+M]
 - [Alpaca Grade Distribution Shift](../claims/alpaca-grade-distribution-shift.md) [+M]
 
+## Patterns Used
+- [Competency-Based Learning](../patterns/competency-based-learning.md): structuring the whole course grade around demonstrated proficiency in six stated content areas, with criterion-referenced grades per area, required demonstration on more than one assessment, and repeated opportunities to show competence, combined into a final grade via geometric mean
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Course engagement** (engage): no wiki element named. Completes homework and participates in class, which count toward the grade alongside the six content areas.
+2. **Weekly content quizzes** (assess): [Quizzes](../elements/quizzes.md). Takes weekly quizzes, each covering a single content area, to demonstrate proficiency.
+3. **Cumulative exams** (demonstrate): [Assess performance](../elements/assess-performance.md). Accumulates points across cumulative exams that are converted into grades for each content area.
+4. **Retake opportunities** (remediate): [Mastery criterion with remediation and retesting](../elements/mastery-criterion-remediation.md). Uses subsequent assessment opportunities after failing an initial attempt, since proficiency must be shown on more than one assessment.
+5. **Comprehensive final** (capstone assessment): [Final Exam](../elements/final-exam.md). Sits the comprehensive final with individual and group portions used in the initial implementation.
+6. **Continual improvement** (improve): no wiki element named. Keeps improving competency in every content area because the final grade is the geometric mean of the eight grades.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 - 
 

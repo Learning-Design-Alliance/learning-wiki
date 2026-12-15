@@ -42,6 +42,13 @@ A researcher-developed software package covering ecosystems, biological variety,
 
 - Web Assisted Six Hats Increased Science Achievement [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening animations** (engage): no wiki element named. Opens the material with animations that attract interest in the unit.
+2. **Lecture content** (present): [Visual Imagery](../elements/visual-imagery.md). Presents lecture content in written and visual formats prepared according to the dual coding theory.
+3. **Six thinking hats** (elicit thinking): no wiki element named. After each sub-topic, students select the hat matching their thinking style.
+4. **Assessment** (assess): [Assess performance](../elements/assess-performance.md). Students answer multiple-choice questions in an assessment section.
+
 ## Related Designs
 - 
 

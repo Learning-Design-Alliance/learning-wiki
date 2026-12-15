@@ -45,6 +45,15 @@ The article recommends that, given the unique demands of orthopedic education, p
 - [3D Pbl Improves Theoretical Scores Orthopedics](../claims/3d-pbl-improves-theoretical-scores-orthopedics.md) [+M]
 - [3D Pbl Improves Operational Scores Orthopedics](../claims/3d-pbl-improves-operational-scores-orthopedics.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **3D content** (present): no wiki element named. Learners study orthopedic anatomical structures through appropriately selected 3D content.
+2. **PBL scenario** (inquire): [Problem-Based Learning](../elements/problem-based-learning.md). Learners work through designed PBL scenarios to build theoretical knowledge and practical orthopedic skills.
+3. **Curricular integration** (embed): [Integration](../elements/integration.md). The 3D and PBL elements are integrated into the existing orthopedic training curriculum.
+
+## Principles Applied
+- [Problem-based Learning](../principles/problem-based-learning.md)
+
 ## Related Designs
 - 
 

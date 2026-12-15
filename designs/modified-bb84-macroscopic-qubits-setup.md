@@ -41,6 +41,13 @@ A simplified BB84 quantum key distribution implementation for pre-university stu
 ### Claims
 - [Cognitive Conflict Hacking Bb84](../claims/cognitive-conflict-hacking-bb84.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Assemble the setup** (build): no wiki element named. Assemble a simplified BB84 experiment from off-the-shelf optics and electronics at the students' skill level.
+2. **Run the protocol** (transmit): [Concrete Modeling](../elements/concrete-modeling.md). Transmit information using polarization-encoded macroscopic laser pulses as stand-in "qubits" over a classical channel.
+3. **Side-channel attack** (hack): [Cognitive Conflict](../elements/cognitive-conflict.md). Exploit the intentional security loophole to intercept and measure a fraction of the qubits.
+4. **Expose no-cloning** (reveal): no wiki element named. Confront why the hack worked, exposing the role of the no-cloning theorem.
+
 ## Related Designs
 
 - [AR-enhanced BB84 quantum cryptography experiment with real-time polarization visualizations on HoloLens 2](ar-bb84-quantum-cryptography-experiment.md)

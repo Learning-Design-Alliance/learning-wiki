@@ -41,6 +41,12 @@ The activity sequences three steps: qualitative observation of a color gradient 
 ### Claims
 - Tomato Juice Absorbance Linear Then Deviates [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Qualitative observation** (noticing): [Observation](../elements/observation.md). Learners observe the color gradient across the cuvettes of the dilution series.
+2. **Spectral measurement** (quantifying): [Experimentation](../elements/experimentation.md). Learners measure transmission and absorbance of the samples with a spectrometer.
+3. **Plotting and fitting** (analyzing): [Data Analysis](../elements/data-analysis.md). Learners plot absorbance versus concentration and fit linear models to the spectral data.
+
 ## Related Designs
 - 
 

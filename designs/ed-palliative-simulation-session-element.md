@@ -39,6 +39,15 @@ A 1-hour simulation session embedded in an emergency medicine residency program,
 ### Claims
 - [Em Resident Simulation Palliative Confidence Gains](../claims/em-resident-simulation-palliative-confidence-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Simulated case** (perform/observe): [Simulation](../elements/simulation.md). A randomly chosen resident manages the end-of-life case on the high-fidelity mannequin with the standardized daughter while peers watch by live video.
+2. **Facilitated debriefing** (reflect): [Debrief](../elements/debrief.md). The whole group debriefs the case with a faculty lead-debriefer and resident associate debriefer, working through predetermined palliative-care points and the EPEC Rapid tool.
+
+## Principles Applied
+- [Simulations & Immersive Virtual Environments](../principles/simulations-immersive-virtual-environments.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - [Ed Palliative Simulation Session Element](ed-palliative-simulation-session-element.md)
 

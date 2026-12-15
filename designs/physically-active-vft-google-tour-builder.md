@@ -39,6 +39,12 @@ Virtual Field Trips are physically active lessons combining curriculum content w
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Follow the virtual journey** (navigate): no wiki element named. Travel the plotted journey through locations worldwide on the interactive whiteboard via Google Tour Builder.
+2. **On-the-spot movement** (enact): [Act It Out](../elements/act-it-out.md). Stand and complete movements simulating travel and actions at each Olympic location visited.
+3. **Embedded questions** (respond): [Practice Testing](../elements/practice-testing.md). Answer the questions embedded in the pre-built journey content as the tour progresses.
+
 ## Related Designs
 
 - [Vfts Flexible Cross Curricular Tool](../claims/vfts-flexible-cross-curricular-tool.md)

@@ -39,6 +39,13 @@ An interactive compact disk learning package containing motion graphic animation
 ### Claims
 - [Motion Graphic Video Improves Science Achievement](../claims/motion-graphic-video-improves-science-achievement.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning Objective** (orient): no wiki element named. Learners start in the Learning Objective division to see what the CD will teach.
+2. **Materials** (instruct): [Multimedia Learning](../elements/multimedia-learning.md). Learners watch motion graphic animation videos explaining light definition, properties of light and light in daily life.
+3. **Exercise** (practice): [Practice Testing](../elements/practice-testing.md). Learners answer multiple-choice and matching exercises suited to primary learners.
+4. **Help** (support): no wiki element named. Learners turn to the Help section for assistance while using the package.
+
 ## Related Designs
 - 
 

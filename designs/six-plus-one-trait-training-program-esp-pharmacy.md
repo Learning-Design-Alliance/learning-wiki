@@ -45,6 +45,13 @@ A researcher-constructed training program based on the 6+1 traits model, aiming 
 - [ESP university students taught with the 6+1 trait writing model had a higher critical thinking post-test mean than control-group peers, with no between-group test reported](../claims/six-plus-one-trait-model-critical-thinking-posttest-advantage.md) [+W]
 - [ESP university students taught with the 6+1 trait writing model had a higher writing post-test mean than control-group peers, with no between-group test reported](../claims/six-plus-one-trait-model-writing-posttest-advantage.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Paragraph writing sessions** (practice writing): [Practice](../elements/practice.md). Spend six of the ten sessions working through the paragraph-writing topics of the 6+1 trait program.
+2. **Essay writing sessions** (extend practice): [Practice](../elements/practice.md). Continue through four sessions on essay writing.
+3. **Participation evaluation** (assess progress): [Assess performance](../elements/assess-performance.md). Are evaluated on their contribution and participation in the paragraph and essay writing.
+4. **Self-evaluation** (self-assess): [Self-Assessment](../elements/self-assessment.md). Evaluate their own writings.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,13 @@ INSIGHT (Information on Schooling with Generative AI and Helpful AI Tools) is a 
 - [Insight Training No Change Behavioural Intention](../claims/insight-training-no-change-behavioural-intention.md) [~M]
 - [Insight Rated Helpful Relevant Lesson Planning](../claims/insight-rated-helpful-relevant-lesson-planning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Introduction to AI** (orient): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens the session with theoretical input giving in-service teachers a basic understanding of AI-based technologies.
+2. **Hands-on ML training** (practice): [Guided Practice](../elements/guided-practice.md). Teachers train an ML system themselves with Google's Teachable Machine in a hands-on session.
+3. **LLM-supported individualised instruction** (apply): no wiki element named. A session on the pedagogically meaningful use of LLMs for individualised instruction.
+4. **Supporting students' AI competencies** (extend): no wiki element named. A session on teacher-guided support of students' AI competencies, including critical reflection on opportunities and limitations.
+
 ## Related Designs
 - [KISS-Pro openHPI MOOC for AI teacher PD](kiss-pro-openhpi-mooc-ai-teacher-pd.md) — the open, self-paced version of this training
 

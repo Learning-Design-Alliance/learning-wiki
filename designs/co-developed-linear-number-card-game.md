@@ -40,6 +40,14 @@ A classroom number game in which pairs of children place number food cards in or
 - [Number Board Game No Condition Effect Young Children](../claims/number-board-game-no-condition-effect-young-children.md) [+M]
 - [Board Game High Engagement Enjoyment Attendance](../claims/board-game-high-engagement-enjoyment-attendance.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pair play in quiet corner** (situate): no wiki element named. Play the number game in small pairs in a quiet corner of the classroom.
+2. **Experimenter prompting** (prompt): [Provide guidance](../elements/provide-guidance.md). An experimenter prompts the pair to find the successive or preceding number.
+3. **Placing number cards** (play): [Learning Mechanic](../elements/learning-mechanic.md). Pairs place number food cards in order on the mat to feed the monster.
+4. **Checking card order** (check): no wiki element named. The experimenter checks the children's card order with scaffolded support.
+5. **Interval progression** (advance): no wiki element named. Sessions move from the 1-10 interval to the harder 6-15 interval.
+
 ## Related Designs
 - 
 

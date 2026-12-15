@@ -43,6 +43,13 @@ A preclinical training configuration in which participants at the Symani surgeon
 - [Robotic Microsurgery Time Decreases Across Sessions](../claims/robotic-microsurgery-time-decreases-across-sessions.md) [+M]
 - [Sarms Quality Improves Motion Speed Significant](../claims/sarms-quality-improves-motion-speed-significant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Take position at the surgeon console** (Orient): no wiki element named. Sit in the ergonomically designed chair at the Symani console and hold the manipulators.
+2. **Configure the visualization and instruments** (Prepare): no wiki element named. View the 2 mm PVA vessel models through the VITOM 3D exoscope with motion scaling set and NanoWrist instruments mounted.
+3. **Perform anastomoses on artificial vessels** (Practice): [Simulation](../elements/simulation.md). Carry out microvascular anastomoses on 2 mm PVA vessel models using footswitch-controlled instrumentation.
+4. **Repeat across sessions** (Consolidate): no wiki element named. Perform nine anastomoses over three sessions so speed and quality improve with repetition.
+
 ## Related Designs
 - 
 

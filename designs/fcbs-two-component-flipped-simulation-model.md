@@ -45,6 +45,19 @@ FCBS is described as "a specific type of flipped learning that emphasizes clinic
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Its simulation component runs the three-phase arc: preparatory activities before simulation (per INACSL) orient learners, learners enact CPR practice on simulators, and a debriefing phase lets them react and reflect on their performance
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class video learning** (exposure): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Learners study practical CPR topics through video outside the classroom.
+2. **Preparatory briefing** (orientation): no wiki element named. Preparatory activities orient learners before the simulation.
+3. **Simulation practice** (enactment): [Simulation](../elements/simulation.md). Learners enact CPR practice on simulators.
+4. **Debriefing** (reflection): [Debrief](../elements/debrief.md). Learners react and reflect on their practice.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+- [Active Learning](../principles/active-learning.md)
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Debriefing](../principles/debriefing.md)
+
 ## Related Designs
 - 
 

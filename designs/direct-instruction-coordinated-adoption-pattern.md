@@ -41,6 +41,15 @@ Ackerman Elementary achieved the highest coherence ratings among the 11 field st
 ### Claims
 - [Instructional Program Coherence Framework](../theories/instructional-program-coherence-framework.md) [+S]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scripted lesson** (Delivers instruction): [Direct instruction](../elements/direct-instruction.md). Students receive mathematics and reading lessons from a common scripted instructional framework.
+2. **Matching assessment** (Measures progress): [Assess performance](../elements/assess-performance.md). Students are assessed with assessments matched to the scripted lessons they received.
+3. **Literacy supplement** (Extends reading): no wiki element named. Students read from classroom libraries as part of the schoolwide literacy/library supplement.
+
+## Principles Applied
+- [Direct Instruction](../principles/direct-instruction.md)
+
 ## Related Designs
 - 
 

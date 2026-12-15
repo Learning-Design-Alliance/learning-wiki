@@ -46,6 +46,13 @@ The article recommends opening game development programs with a general introduc
 - [Lecture Reduced Gamedev Misconception Score 30 Percent](../claims/lecture-reduced-gamedev-misconception-score-30-percent.md) [+M]
 - [Lecture Increased Motivation To Create Games](../claims/lecture-increased-motivation-to-create-games.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Opening lecture** (present realities): [Lectures](../elements/lectures.md). Begin the specialization program with an expert-led lecture presenting the game development process realistically.
+2. **Open discussion** (discuss openly): [Open-Ended Discussion](../elements/open-ended-discussion.md). Join conversational discussion with industry professionals, with no prior preparation required.
+3. **Reality check** (confront misconceptions): no wiki element named. Have naïve beliefs about game production challenged and revised.
+4. **Informed progression** (orient decisions): no wiki element named. Make career decisions with realistic expectations before entering later technical courses.
+
 ## Related Designs
 - 
 

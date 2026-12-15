@@ -44,6 +44,17 @@ A prototype mLearning system built on open source technologies (FreeSWITCH for v
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): distributing its IVR quiz questions and explanations over time with daily SMS prompts, repeating items until they are retired after two correct answers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation** (prepare): no wiki element named. Attends a 3-hour orientation that prepares participants to use the phone-based system.
+2. **Daily SMS prompt** (prompt): no wiki element named. Receives a daily SMS prompt and texts back when ready to start a session.
+3. **IVR question answering** (practice): [Practice Testing](../elements/practice-testing.md). Answers audio-recorded multiple choice questions via telephone keypad.
+4. **Heard explanations** (feedback): [Immediate Feedback](../elements/immediate-feedback.md). Hears detailed explanations after each answer.
+5. **Spaced repetition to mastery** (repeat): [Spaced Learning](../elements/spaced-learning.md). Repeats questions and explanations over time, retiring each question after two correct answers.
+
+## Principles Applied
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

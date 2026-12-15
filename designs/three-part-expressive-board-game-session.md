@@ -40,6 +40,12 @@ Each 90-minute session was "divided into three parts": first, players select and
 ### Claims
 - [Four Themes Board Game Improves Interpersonal Communication](../claims/four-themes-board-game-improves-interpersonal-communication.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Guided sentence selection** (guided practice): [Guided Practice](../elements/guided-practice.md). Players select and say sentences from 13 basic cards matched to a role.
+2. **Open expression prompts** (elicit expression): no wiki element named. Turntable-driven advanced cards prompt verbal and non-verbal expression of inner feelings.
+3. **Real-world message delivery** (transfer): [Enhance retention and transfer](../elements/enhance-retention-and-transfer.md). Players write a message to a real person, seal it, and deliver it at home.
+
 ## Related Designs
 - 
 

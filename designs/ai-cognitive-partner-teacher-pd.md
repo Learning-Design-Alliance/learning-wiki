@@ -43,6 +43,18 @@ The study conceptualizes generative AI not as a content-delivery tool but as "a 
 - [Ai Guided Pd Integrated Mc Ck Pck Engagement](../claims/ai-guided-pd-integrated-mc-ck-pck-engagement.md) [+M]
 - [Nonjudgmental Ai Tone Risk Taking](../claims/nonjudgmental-ai-tone-risk-taking.md) [+M]
 
+## Patterns Used
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): Sequencing the PD so teachers first commit their own explanations and lesson ideas, the AI then responds only within a bounded 'cognitive partner' role, and teachers retain interpretive authority—critically evaluating the AI's prompts, feedback, and simulated student reasoning before revising
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Commit own ideas** (Elicit ideas): no wiki element named. Teachers first commit their own explanations and lesson ideas before the AI enters the exchange.
+2. **Contingent prompting** (Prompt explanation): [Structured Questioning](../elements/structured-questioning.md). The AI responds to teachers' ideas within a bounded cognitive-partner role, prompting explanation.
+3. **AI feedback** (Give feedback): [Provide Feedback](../elements/provide-feedback.md). The AI gives contingent feedback inside repeated cycles of explanation, feedback, and revision.
+4. **Rehearsal with simulated students** (Simulate students): [Role-Playing](../elements/role-playing.md). The AI simulates student reasoning so teachers can rehearse within their zone of proximal development.
+5. **Evaluate & revise** (Critique, revise): no wiki element named. Teachers retain interpretive authority, critically evaluating the AI's prompts, feedback, and simulated student reasoning before revising.
+6. **Guided reflection** (Reflect): no wiki element named. Teachers close each cycle with AI-guided reflection on their own learning.
+
 ## Related Designs
 - 
 

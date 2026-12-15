@@ -40,6 +40,14 @@ A template project directory for Visual Studio Code distributed to each team to 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Orientation lecture** (instruct): no wiki element named. Learners receive a 30-minute lecture that accompanied distribution of the SDD template.
+2. **Demonstration** (model): [Demonstration](../elements/demonstration.md). Learners observe a one-hour demonstration of the workflow before attempting it in their teams.
+3. **Template distribution** (equip): [Provide guidance](../elements/provide-guidance.md). Each team receives a pre-configured VS Code project whose copilot-instructions.md holds workflow and project-specific rules.
+4. **AI-agent development** (practice): no wiki element named. Teams initiate development tasks using AI agents, supported by the custom instructions and specification templates.
+5. **Artifact documentation** (document): no wiki element named. AI-generated reports and specs are stored in the docs/ directory's done/, investigate/, and review/ subdirectories.
+
 ## Related Designs
 
 - [Clover: an instrumented AI code completion tool with attention checks](clover-instrumented-code-completion-tool.md)

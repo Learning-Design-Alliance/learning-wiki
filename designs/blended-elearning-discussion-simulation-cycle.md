@@ -41,6 +41,13 @@ The revised course integrates three components into a cohesive learning cycle: (
 - [Metra Course Nontechnical Skill Gains](../claims/metra-course-nontechnical-skill-gains.md) [+M]
 - [Metra Course Technical Skill Gains](../claims/metra-course-technical-skill-gains.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-course e-learning** (Build foundations): [Pre-Seminar Preparation](../elements/pre-seminar-preparation.md). Cover foundational helicopter knowledge and safety management online before the course.
+2. **Scenario-driven group discussion** (Discuss challenges): [Scenario-Based Learning](../elements/scenario-based-learning.md). Work through challenges such as emergency landings, in-flight fires, and crew resource management in small multidisciplinary groups.
+3. **Simulator training** (Practice emergencies): [Simulation](../elements/simulation.md). Fly scripted emergency scenarios in the hands-on MeTra simulator.
+4. **Targeted debrief** (Reflect on performance): [Debrief](../elements/debrief.md). Review performance after the scripted emergency scenarios.
+
 ## Related Designs
 - 
 

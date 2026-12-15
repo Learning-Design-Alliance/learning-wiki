@@ -46,6 +46,17 @@ The article advances a four-step account of mathematical modeling linked to Poly
 ## Patterns Used
 - [Worked Examples](../patterns/worked-examples.md): the core intervention has learners study heuristic worked examples — dialogues between fictitious students who work through the four modeling phases, including detours and errors — to build modeling competency and strategy knowledge
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Understand the problem** (orient): [Worked Examples](../elements/worked-examples.md). Learners study the dialogue segment where the two fictitious students make sense of the reality-based modeling task.
+2. **Mathematize it** (translate): [Worked Examples](../elements/worked-examples.md). Learners follow the fictitious students as they negotiate turning the real situation into mathematical terms.
+3. **Work mathematically** (compute): no wiki element named. Learners watch the students make realistic attempts, go a little wrong, and discuss their detours and mistakes to sensitize them to pitfalls.
+4. **Explain the result** (interpret): [Worked Examples](../elements/worked-examples.md). Learners study how the fictitious students ultimately solve the problem adequately and explain the result.
+
+## Principles Applied
+- [Error Analysis](../principles/error-analysis.md)
+- [Modeling](../principles/modeling.md)
+
 ## Related Designs
 - 
 

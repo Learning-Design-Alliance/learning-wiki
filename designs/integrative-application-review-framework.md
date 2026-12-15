@@ -45,6 +45,14 @@ A review framework in which the initial admissions review considers only the de-
 - [Integrative Review Erases Ur Differential](../claims/integrative-review-erases-ur-differential.md) [~M]
 - [Integrative More Interviews Confounded](../claims/integrative-more-interviews-confounded.md) [~W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **De-identify statements** (anonymize): no wiki element named. Personal statements are pulled from applications, de-identified, and stored centrally before any review.
+2. **Verify requirements** (verify): no wiki element named. A single unblinded committee member checks each applicant against the minimum program requirements.
+3. **Bias training** (prepare): no wiki element named. Reviewers complete mandatory implicit bias training before they review or interview.
+4. **Blind rubric review** (assess): [Assess performance](../elements/assess-performance.md). Reviewers score only the de-identified personal statement against a vetted rubric with open-ended prompts.
+5. **Consensus vote** (select): no wiki element named. A seven-reviewer consensus process and recommend-to-interview vote decide who is invited to interview.
+
 ## Related Designs
 - 
 

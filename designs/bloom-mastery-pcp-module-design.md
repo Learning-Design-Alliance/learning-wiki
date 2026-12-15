@@ -43,6 +43,18 @@ A six-module instructional sequence organized by the Revised Bloom's taxonomy (R
 ## Patterns Used
 - [Mastery Learning](../patterns/mastery-learning.md): gating progress through each module: students scoring below the 80% criterion on the formative assessment review the instructional material and retake it before advancing to the summative assessment
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Bloom-ordered modules** (sequence): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Complete the six modules from Remember to Create in order of increasing complexity.
+2. **Module study** (instruct): no wiki element named. Study the module's instructional material, drawing PCPs in the applied modules.
+3. **Formative assessment** (check): [Formative Assessment](../elements/formative-assessment.md). Take the FA that ends each module.
+4. **FA feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receive feedback on answers after each FA attempt.
+5. **Remediate and retake** (remediate): [Mastery criterion with remediation and retesting](../elements/mastery-criterion-remediation.md). If the FA score is below 80%, review the instructional material and retake the FA.
+6. **Summative assessment** (assess): [Summative Assessment](../elements/summative-assessment.md). Advance to the module's SA once the FA criterion is met.
+
+## Principles Applied
+- [Mastery Learning](../principles/mastery-learning.md)
+
 ## Related Designs
 
 - Btpl Open Pcp Literacy Test

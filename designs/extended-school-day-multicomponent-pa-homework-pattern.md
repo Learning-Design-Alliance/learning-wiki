@@ -42,6 +42,15 @@ The protocol describes a school-based programme delivered during an extended sch
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Varied physical activities** (energize): no wiki element named. Takes part in varied physical activities chosen with teachers and students.
+2. **Homework with activity breaks** (support): [Exercise Breaks](../elements/exercise-breaks.md). Does homework with 3–5 minute activity breaks every 30 minutes.
+3. **Walking with audiobooks** (listen): [Audiobooks](../elements/audiobooks.md). Walks while listening to audiobooks.
+
+## Principles Applied
+- [Physical Activity](../principles/physical-activity.md)
+
 ## Related Designs
 - 
 

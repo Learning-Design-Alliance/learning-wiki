@@ -40,6 +40,13 @@ The e-learning delivery system evaluated in this study organised content into Le
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learning Object content** (deliver content): [Multimedia Learning](../elements/multimedia-learning.md). Work through each Learning Object's content in interactive multimedia formats delivered asynchronously on NAVID.
+2. **Synchronous sessions** (live instruction): no wiki element named. Attend live sessions alongside the asynchronous Learning Object content.
+3. **Formative assessment** (check learning): [Formative Assessment](../elements/formative-assessment.md). Complete the formative assessment module at the end of each Learning Object.
+4. **Summative assessment** (judge mastery): [Summative Assessment](../elements/summative-assessment.md). Complete the summative assessment module that closes each Learning Object.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,13 @@ The article embeds finite sampling as the last step of the instructional sequenc
 ### Claims
 - [Four Quantum Superposition Measurement Difficulties](../claims/four-quantum-superposition-measurement-difficulties.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical probabilities** (derive): no wiki element named. Obtain theoretical probabilities from eigenstate amplitudes.
+2. **Simulated measurement** (sample): [Simulation](../elements/simulation.md). Draw frequencies from a finite number of simulated measurements, varying trials and realization independently of the Hamiltonian.
+3. **Compare probabilities and frequencies** (compare): [Data Analysis](../elements/data-analysis.md). Compare theoretical probabilities with sampled frequencies to see counts fluctuate across finite realizations.
+4. **Fluctuation-scale estimate** (quantify): no wiki element named. Optionally compute the binomial standard-error estimate to size the fluctuations.
+
 ## Related Designs
 
 - [Five-activity predict-observe-explain sequence from Hamiltonian structure to finite measurement statistics](hamiltonian-to-sampling-activity-sequence.md)

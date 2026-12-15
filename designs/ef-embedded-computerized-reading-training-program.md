@@ -39,6 +39,13 @@ A computerized cognitive training program for primary students in which exercise
 ### Claims
 - [Computerized Ef Training Enhanced Comprehension Relevant Processes](../claims/computerized-ef-training-enhanced-comprehension-relevant-processes.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Training sessions** (deliver): no wiki element named. Attend nine computerized training sessions twice a week during teaching hours.
+2. **Videotaped explanations** (demonstrate): [Demonstration](../elements/demonstration.md). Watch videotaped explanations and demonstrations that standardize how each activity is delivered.
+3. **Metacognitive framing** (frame): no wiki element named. Have the exercises proposed through a metacognitive approach.
+4. **Executive function exercises** (practice): [Practice](../elements/practice.md). Complete digitalized exercises requiring executive processes such as identifying incongruences in the text and ordering events.
+
 ## Related Designs
 - 
 

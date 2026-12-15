@@ -42,6 +42,16 @@ A digital learning module comprising three online micro-cases (URTI, UTI, acute 
 - [Uti Case Significant Sct Improvement](../claims/uti-case-significant-sct-improvement.md) [+M]
 - [Single Session Dcbl No Significant Overall Sct Change](../claims/single-session-dcbl-no-significant-overall-sct-change.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enter micro-case** (engage): [Case-Based Learning](../elements/case-based-learning.md). Work through one of three online clinical micro-cases.
+2. **Choose at node** (decide): [Decision-Making](../elements/decision-making.md). Select a response option at each branching decision node.
+3. **Triggered feedback** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receive pre-authored, expert-reviewed formative feedback triggered by the selection.
+4. **Script formation** (refine): no wiki element named. Build and refine illness scripts through the case-feedback loop.
+
+## Principles Applied
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

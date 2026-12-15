@@ -40,6 +40,14 @@ The article plans a research and development project in five phases. "This resea
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Appraise existing instruments** (Review): [Resource Evaluation](../elements/resource-evaluation.md). Identify and critically appraise existing CPD impact instruments through a systematic review.
+2. **Build the new instrument** (Development): [Criteria Development](../elements/criteria-development.md). Build a new global instrument with a seven-person Development Committee and an e-Delphi process checking face validity, acceptability and utility.
+3. **Test reliability and validity** (Validation): no wiki element named. Assess the instrument's reliability via test-retest with 50 physicians and its validity via a before-and-after study with a randomly selected control group.
+4. **Explore acceptability** (Inquiry): no wiki element named. Explore acceptability of the instrument through interviews and focus groups.
+5. **Plan implementation** (Consensus): no wiki element named. Use consensus-building methods to develop an implementation plan with decision makers.
+
 ## Related Designs
 - 
 

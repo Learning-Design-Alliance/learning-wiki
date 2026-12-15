@@ -43,6 +43,18 @@ The article describes the mastery method, pioneered by Benjamin Bloom in the 196
 ## Patterns Used
 - [Mastery Learning](../patterns/mastery-learning.md): running its homework as a gate-correct-recheck cycle: each problem set elicits criterion-referenced responses, a correctness threshold gates progression, shortfalls trigger additional learning opportunities, and a parallel problem set rechecks the same material until mastery
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Problem set** (assess): [Formative Assessment](../elements/formative-assessment.md). Students complete a problem set on the current material.
+2. **Correctness feedback** (inform): [Provide Feedback](../elements/provide-feedback.md). Learners receive correctness feedback on their completed set.
+3. **Mastery gate** (gate): [Mastery Progression](../elements/mastery-progression.md). A correctness threshold (often 100%) gates progression to the next topic.
+4. **Additional learning opportunities** (remediate): [Provide guidance](../elements/provide-guidance.md). Shortfalls trigger additional learning opportunities, such as solution videos.
+5. **Parallel recheck** (recheck): [Formative Assessment](../elements/formative-assessment.md). A parallel problem set rechecks the same material until mastery is achieved.
+
+## Principles Applied
+- [Mastery Learning](../principles/mastery-learning.md)
+- [Formative Assessment](../principles/formative-assessment.md)
+
 ## Related Designs
 - 
 

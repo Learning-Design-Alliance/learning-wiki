@@ -45,6 +45,16 @@ The paper provides reusable curriculum artifacts: an eight-week module sequence 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Descriptor benchmarking** (benchmark representations): no wiki element named. Complete the first assignment, benchmarking descriptors to justify material representations.
+2. **Leakage and dataset-shift diagnosis** (diagnose data validity): [Data Analysis](../elements/data-analysis.md). Work the second assignment, diagnosing leakage and dataset shift in public materials datasets.
+3. **Uncertainty-aware active learning** (apply uncertainty): [Decision-Making](../elements/decision-making.md). Carry out the third assignment, using uncertainty to guide active learning choices.
+4. **Rubric-based assessment** (assess competencies): no wiki element named. Have performance scored on the compact 0-2 rubric across seven competencies.
+
+## Principles Applied
+- [Competency-Based Assessment](../principles/competency-based-assessment.md)
+
 ## Related Designs
 
 - [Pair-based, discovery-oriented LLM analysis activity following an eight-week disciplinary module](pair-based-discovery-llm-analysis-activity.md)

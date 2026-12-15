@@ -43,6 +43,19 @@ A computational essay is "a genre of scientific writing that combines live code,
 - [Essay Corpus Coding And Narrative Features](../claims/essay-corpus-coding-and-narrative-features.md) [+M]
 - [Self Reported Conceptual Gains From Essays](../claims/self-reported-conceptual-gains-from-essays.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Framed assignment** (orient): [Provide guidance](../elements/provide-guidance.md). A written project description and rubric scaffold set the essay task before work begins.
+2. **Pose a question** (frame): [Question Formulation](../elements/question-formulation.md). Each student defines a self-chosen research question to pursue through simulation.
+3. **Start from a seed** (build): [Simulation](../elements/simulation.md). Learners extend a stripped-down seed simulation of their chosen physical system.
+4. **Study exemplars** (model): [Worked Examples](../elements/worked-examples.md). Learners examine complete example essays in an online showroom before writing their own.
+5. **Draft with support** (develop): [Provide guidance](../elements/provide-guidance.md). Students build the essay while attending weekly drop-in help sessions.
+6. **Present to a mock group** (communicate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students present their work as in a research group and field questions.
+7. **Rubric-scored essay** (judge): [Summative Assessment](../elements/summative-assessment.md). The finished essay is scored against the rubric and must clear the pass threshold.
+
+## Principles Applied
+- [Scaffolding](../principles/scaffolding.md)
+
 ## Related Designs
 
 - [Computational Letter writing assignment in a Jupyter notebook addressed to an external reader](computational-letter-jupyter-assignment.md)

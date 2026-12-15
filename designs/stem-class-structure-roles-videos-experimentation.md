@@ -39,6 +39,15 @@ A lesson-level structure for the proposed STEM class that "begins with a pre-tes
 ### Claims
 - [Interest Dimensions Methodology Participation Attitude Significant](../claims/interest-dimensions-methodology-participation-attitude-significant.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-test** (diagnose): no wiki element named. Assess students' previous knowledge of physics and their interest in the subject before instruction begins.
+2. **Role-based teams** (organize): [Differentiated Team Roles](../elements/differentiated-team-roles.md). Form teams of four to five students in which each member takes a specific role that changes as the class progresses.
+3. **Concept videos** (present): [Conceptual Overviews](../elements/conceptual-overviews.md). Show short videos on the history of physics and concept videos to introduce the session's ideas.
+4. **Group reflection** (reflect): no wiki element named. Reflect together as a group on the video content.
+5. **Hands-on experimentation** (experiment): [Experimentation](../elements/experimentation.md). Run hands-on experiments with the 3D kit and Phyphox app.
+6. **Post-test** (assess): [Summative Assessment](../elements/summative-assessment.md). End each session with a post-test.
+
 ## Related Designs
 - 
 

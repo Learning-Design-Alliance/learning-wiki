@@ -39,6 +39,12 @@ The study's reading materials consisted of two graded reader series, the Oxford 
 ### Claims
 - Short Daily Er Supported By Outside Reading [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Level placement** (assess level): [Assess performance](../elements/assess-performance.md). A pre-study graded reader placement test sets each learner's optimal reading level.
+2. **Book selection** (choose text): [Decision-Making](../elements/decision-making.md). Participants pick what to read from roughly 100 books stocked at their assigned level.
+3. **Daily extensive reading** (build fluency): no wiki element named. Learners read self-selected graded readers daily, supported by outside reading, toward general language and writing gains.
+
 ## Related Designs
 
 - [15-week university extensive reading course with free choice of graded readers and book reports](er-course-graded-readers-book-reports.md)

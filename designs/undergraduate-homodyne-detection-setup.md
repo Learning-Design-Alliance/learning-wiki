@@ -39,6 +39,13 @@ A laboratory optical setup implementing homodyne detection for measuring quadrat
 ### Claims
 - [Students Reconstruct Wigner Vacuum Coherent States](../claims/students-reconstruct-wigner-vacuum-coherent-states.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Operate pre-aligned setup** (perform measurement): [Experimentation](../elements/experimentation.md). Control the piezoelectric on the pre-aligned homodyne setup to perform quadrature measurements within a two-hour shift.
+2. **Record phase-scan data** (capture data): no wiki element named. Record photodiode data with an oscilloscope while the dove-prism PZT scans the local oscillator phase.
+3. **Reconstruct Wigner functions** (analyze data): [Data Analysis](../elements/data-analysis.md). Reconstruct Wigner functions of vacuum and coherent states from the measured quadrature data.
+4. **Emulate exotic states** (extend via simulation): [Simulation](../elements/simulation.md). Measure states beyond the He-Ne laser's reach through emulation rather than experiment.
+
 ## Related Designs
 - 
 

@@ -42,6 +42,15 @@ Three complete take-home homework packages for an undergraduate quantum software
 - [Chatgpt Completes All 150 Qiskit Homework Sessions](../claims/chatgpt-completes-all-150-qiskit-homework-sessions.md) [-M]
 - [Why Qiskit Deterrence Layers Failed](../claims/why-qiskit-deterrence-layers-failed.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Personalized configuration** (personalize): no wiki element named. Receives a seeded, per-student circuit configuration generated from their deterministic student identifier.
+2. **Circuit construction** (produce): [Performance-Based Assessment](../elements/performance-based-assessment.md). Builds their seeded basis-state, QFT, or Deutsch–Jozsa circuits with customized mappings and oracle masks.
+3. **JSON submission** (submit): [Submission](../elements/submission.md). Submits exact JSON outputs at the assignment's structured checkpoint.
+4. **Autograded checking** (assess): [Assess performance](../elements/assess-performance.md). Is autograded against hidden deterministic references and circuit metrics.
+5. **Reflection** (reflect): no wiki element named. Writes reflections on their circuit work and results.
+6. **Optional hardware run** (extend): [Experimentation](../elements/experimentation.md). Optionally executes their circuits on IBM Quantum hardware.
+
 ## Related Designs
 - 
 

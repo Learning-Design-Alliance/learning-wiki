@@ -45,6 +45,12 @@ An interactive VR lecture created with Enduvo software and delivered on Meta Que
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](../claims/vr-technical-issues-cybersickness.md) [-W]
 - [VR lecture rated more enjoyable, more effective, and less boring than slideshow lecture](../claims/vr-lecture-enjoyment-effectiveness-boredom.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **VR lecture** (present): [Lectures](../elements/lectures.md). Delivers the ultrasound-guided lumbar puncture lecture in VR on Quest 2 headsets.
+2. **3D model exploration** (explore): no wiki element named. Lets learners manipulate 3D models of the ultrasound probe, lumbar puncture tray, and layered anatomy.
+3. **Assessment questions** (assess): no wiki element named. Has learners answer the same assessment questions as the matched slideshow lecture.
+
 ## Related Designs
 - 
 

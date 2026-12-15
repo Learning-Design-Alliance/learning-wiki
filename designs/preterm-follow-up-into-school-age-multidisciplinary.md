@@ -44,6 +44,12 @@ The article recommends that follow-up of preterm children in risk outpatient cli
 - [Children with high-grade IVH scored significantly lower than very preterm controls on national assessments at ages 8 to 9, 10 to 11, and 12 to 13 years](../claims/high-grade-ivh-lower-scores-all-ages.md) [+W]
 - [Summer-born very preterm children who enter school a year earlier are more likely to underachieve at age 5, with male sex also associated with increased risk](../claims/birth-season-and-sex-attainment.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Continued follow-up** (monitor): [Assess performance](../elements/assess-performance.md). Risk-clinic follow-up of preterm children continues past preschool into the school years.
+2. **Identify difficulties** (identify): [Specific Learning Disabilities](../elements/specific-learning-disabilities.md). Education and psychology professionals on the multidisciplinary staff identify reading, writing and mathematics difficulties.
+3. **Address difficulties** (remediate): no wiki element named. Learning difficulties identified at follow-up are addressed.
+
 ## Related Designs
 - 
 

@@ -203,6 +203,7 @@ This pattern is scoped to a course organised around a competency map with criter
 - Modular technical training where prior experience allows early demonstration and faster progression.
 - [Promote student agency by letting students decide the pace of their work and whether to complete it independently or collaboratively](../strategies/student-agency-pace-and-work-mode.md)
 - [Simulation-based assessment gate requiring three passed assessments before clinical intubation practice](../strategies/simulation-assessment-gate-clinical-practice.md)
+- [ALPaCA: Assessment of Learning Proficiency and Competency Achievement grading system](../designs/alpaca-competency-grading-system.md)
 
 ## Key Sources
 - Le, C., Wolfe, R. E., & Steinberg, A. (2014). *The past and the promise: Today's competency education movement*. Jobs for the Future.

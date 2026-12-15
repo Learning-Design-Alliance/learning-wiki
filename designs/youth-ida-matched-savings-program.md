@@ -39,6 +39,13 @@ A 5-year educational individual development account program run with U.S. Bank f
 ### Claims
 - [Financial Fitness Camp 12 Point Gain](../claims/financial-fitness-camp-12-point-gain.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enroll and save** (commit): no wiki element named. Open a matched IDA and save $10 monthly toward college, with the program matching at 2:1 for 5 years.
+2. **Financial fitness camp** (instruct): [Provide guidance](../elements/provide-guidance.md). Attend a 1-week camp covering the five Financial Fitness for Life themes.
+3. **Stock market game** (simulate): [Simulation](../elements/simulation.md). Play a stock market simulation game as part of the camp.
+4. **Apply savings to tuition** (transfer): no wiki element named. Have accumulated matched savings sent directly to an accredited college for tuition.
+
 ## Related Designs
 - 
 

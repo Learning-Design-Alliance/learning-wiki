@@ -43,6 +43,13 @@ Authentic assessment, a term first expressed by Wiggins (1989), is an alternativ
 ## Patterns Used
 - [Authentic Assessment](../patterns/authentic-assessment.md): assessing prospective teachers' scientific research skills through extended authentic group research tasks, with process-focused portfolios and journals and self-, peer- and teacher assessment providing criteria and feedback rather than secluded skill tests
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic research task** (engage): [Whole-task performance](../elements/whole-task-performance.md). Carry out extended group research tasks that apply scientific research skills in real-world contexts.
+2. **Process documentation** (document): no wiki element named. Record ongoing progress in portfolios and journals so the process counts as much as the product.
+3. **Self- and peer assessment** (evaluate): [Peer Review](../elements/peer-review.md). Judge their own and each other's work against shared criteria and feedback.
+4. **Teacher assessment** (judge): [Assess performance](../elements/assess-performance.md). Have the teacher assess the real-world research performances students actually carried out.
+
 ## Related Designs
 - 
 

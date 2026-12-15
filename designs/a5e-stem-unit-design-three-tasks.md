@@ -42,6 +42,12 @@ A three-task design pattern for A-5E-STEM science units. The first task "begins 
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): structuring the science unit's instruction as the five-phase Engage–Explore–Explain–Elaborate–Evaluate cycle, with learning content and hands-on activities designed for each E and argumentation integrated into the appropriate phases
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic problem** (anchor): [Problem Scenario](../elements/problem-scenario.md). Opens the unit with an authentic problem situation connecting STEM subjects and lacking an obvious solution.
+2. **E-phase activities** (develop): [Learning Tasks](../elements/learning-tasks.md). Learners work through learning content and hands-on experience activities designed for each E of the 5E cycle.
+3. **Argumentation** (integrate): [Argumentation](../elements/argumentation.md). Learners use the argumentation model to integrate STEM subjects into the appropriate E phases.
+
 ## Related Designs
 - 
 

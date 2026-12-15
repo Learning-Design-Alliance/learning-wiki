@@ -40,6 +40,13 @@ The article frames scientific induction as a classroom process in which students
 ### Claims
 - [Shared Tangible Phenomena Foster Ell Discourse Contributions](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Observe phenomena** (Problematize): [Inquiry](../elements/inquiry.md). Observe physical phenomena that problematize the content.
+2. **Collect evidence** (Author): [Research](../elements/research.md). Collect evidence so students become authors of evidence-based claims.
+3. **Postulate and test claims** (Test): [Experimentation](../elements/experimentation.md). Postulate and test claims about mechanisms.
+4. **Communicate claims** (Account): [Argumentation](../elements/argumentation.md). Communicate evidence-based claims to peers for evaluation.
+
 ## Related Designs
 - 
 

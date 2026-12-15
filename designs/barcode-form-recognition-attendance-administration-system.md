@@ -42,6 +42,13 @@ An administrative toolkit for large classes: portable hand-held barcode scanners
 - [Rapid Marking Feedback Within 30 Minutes Class Of 240](../claims/rapid-marking-feedback-within-30-minutes-class-of-240.md) [+M]
 - [The streamlined administration system coped with an unexpected 50% increase in class size by 2009-10](../claims/administration-system-coped-with-50-percent-class-size-increase.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Enrol and register** (enrolment): no wiki element named. Completes paper enrolment forms and laboratory registers that are batch-scanned and read by optical form recognition.
+2. **Barcode check-in** (attendance): no wiki element named. Has lecture attendance recorded by scanning the matriculation-card barcode with a portable hand-held scanner.
+3. **Sit MCQ paper** (assessment): no wiki element named. Completes multiple-choice answer sheets that are batch-scanned and machine-read for continuous assessment.
+4. **Rapid feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receives rapid marking feedback on continuous assessment within 30 minutes even in a class of 240.
+
 ## Related Designs
 
 - [Self-developed learning platform with barcode-based assignment tracking in a personalized learning school](barcode-learning-platform-assignment-tracking.md)

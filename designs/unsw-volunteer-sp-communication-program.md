@@ -42,6 +42,12 @@ A volunteer SP program implemented in 2015 at the University of New South Wales,
 ### Claims
 - [Volunteer Sp Cst Higher Osce Total Than Roleplay](../claims/volunteer-sp-cst-higher-osce-total-than-roleplay.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Embedded course sessions** (situate): no wiki element named. Take clinical skills sessions embedded within the year 1–2 organ-system and discipline-specific courses.
+2. **End-of-course communication session** (dedicate): no wiki element named. Reach the final session of each course, which is set aside for communication skills training.
+3. **Simulated patient interaction** (enact): [Role-Playing](../elements/role-playing.md). Practise communication by interacting with a volunteer simulated patient playing a realistic role from a pre-written scenario.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ A hands-on think-aloud problem-solving activity built around "an inverting ampli
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Task setup** (present problem): [Problem Scenario](../elements/problem-scenario.md). Receive the circuit diagram, the op-amp data sheet, and the gain equation, and take up the task of making the circuit function as predicted.
+2. **Discrepant output** (provoke conflict): [Cognitive Conflict](../elements/cognitive-conflict.md). Run the preset circuit and encounter an output clipped by the power rails and slightly distorted by the slew rate limit instead of functioning as predicted.
+3. **Think-aloud debugging** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Investigate the fault hands-on and talk through their reasoning along whatever pathway they choose toward making the circuit function as predicted.
+4. **Reconcile the discrepancy** (revise): [Model Revision](../elements/model-revision.md). Revise their model of the op-amp's functional limits and of the apparatus to reconcile the observed clipping and distortion.
+5. **Harder second activity** (extend): no wiki element named. Optionally repeat the resolution task on the harder version of the circuit at gain 100.
+
 ## Related Designs
 - 
 

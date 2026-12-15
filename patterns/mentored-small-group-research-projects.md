@@ -122,6 +122,18 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Six-stage academic competition-based learning program structure](../designs/igem-six-stage-acbl-program.md)
 - [Use project-based learning with immersive night-sky observation to build student autonomy in astronomy](../designs/pbl-immersive-astronomy-observation.md)
 - [Semester research arc: proposal, weekly mentored work, notebook documentation, and public seminar presentation](../designs/proposal-to-seminar-research-arc.md)
+- [Accel Kitchen: a university accelerator-facility outreach workshop for junior and senior high school students](../designs/accel-kitchen-workshop-program.md)
+- [Freshman Projects: a required first-year research course with mentor-led small groups](../designs/freshman-projects-luc-first-year-research-course.md)
+- [Informal learning through guided astronomy project work in place of lectures](../designs/iayc-informal-guided-project-work.md)
+- [CURE course structure of shared lecture, cohort seminars, team tutorials, and research teams of four](../designs/lecture-seminar-tutorial-team-cure-structure.md)
+- [Two-week hybrid workshop combining online lessons with in-person detector assembly and a full research cycle](../designs/ninas-atomicas-workshop-structure.md)
+- [Object-oriented collaborative research project pattern with phased knowledge-object development](../designs/object-oriented-collaborative-research-project-phases.md)
+- [16-week outdoor education program for pre-service classroom teachers](../designs/outdoor-education-program-16-week-preservice.md)
+- [Phy Ex course pattern: semester-long open experimental research projects in pairs with theory phase, disputatio and reports](../designs/phy-ex-open-experimental-project-structure.md)
+- [QCaMP student research projects in weeks 3–4](../designs/qcamp-project-based-learning-projects.md)
+- [Quantum Rules! outreach lab visit at Leiden University](../designs/quantum-rules-outreach-lab-visit.md)
+- [Scientific thinking and medical research: a three-credit introductory course-based research experience through PBL](../designs/scientific-thinking-medical-research-cre-course.md)
+- [Three-phase structure for a virtual research-training program: live interactive sessions, guided project selection, then mentored project work and presentation](../designs/three-phase-online-research-training-structure.md)
 
 ## Key Sources
 - Calor, S. M., Dekker, R., van Drie, J. P., & Volman, M. L. L. (2022). Scaffolding small groups at the group level: Improving the scaffolding behavior of mathematics teachers during mathematical discussions. *Journal of the Learning Sciences, 31*(3), 369-407. [https://doi.org/10.1080/10508406.2021.2024834](https://doi.org/10.1080/10508406.2021.2024834)

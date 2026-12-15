@@ -46,6 +46,20 @@ The article develops a modified version of a previously used teaching model in w
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): The design explicitly structures its whole sequence on Kolb's experiential learning cycle: concrete simulation experience, debriefing to extract principles, and a changed second attempt (repeat simulation) with faculty support, repeated across sessions with a more complex scenario 15 days later
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each 2 h guided activity runs the fixed three-phase arc: a briefing orients learners to the scenario, a 20 min high-fidelity simulation enacts a realistic critical care case, and a structured three-step debriefing consolidates the experience
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Briefing** (Orient): no wiki element named. Orients learners to the scenario before the simulation begins.
+2. **First simulation** (Enact): [Simulation](../elements/simulation.md). Enacts a realistic critical care case in a 20 min high-fidelity simulation.
+3. **First debriefing** (Reflect): [Debrief](../elements/debrief.md). Consolidates the simulation experience through a structured three-step debriefing.
+4. **Skill reinforcement** (Practice): no wiki element named. Reinforces skills in a 30 min session with personalized faculty support.
+5. **Second simulation** (Retry): [Simulation](../elements/simulation.md). Repeats the same scenario so learners perform it differently after debriefing.
+6. **Final debriefing** (Consolidate): [Debrief](../elements/debrief.md). Closes the activity with a final debriefing of the repeated attempt.
+7. **Spaced repeat** (Revisit): [Spaced Repetition](../elements/spaced-repetition.md). Repeats a more complex scenario 15 days later with faculty support.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

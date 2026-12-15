@@ -46,6 +46,14 @@ A low-cost apparatus for the introductory mechanics laboratory consisting of "a 
 - [Cycloid P4 Minimum Descent Time Verified](../claims/cycloid-p4-minimum-descent-time-verified.md) [+M]
 - Cycloid Arclength Theory Experiment Under One Percent [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reshape the track** (vary): [Experimentation](../elements/experimentation.md). Students reshape the flexible track between fixed points O and A to set up a new descent path.
+2. **Time the descent** (measure): no wiki element named. Students release the ball down the shaped path while the light barriers trigger the timer.
+3. **Record eight paths** (collect): no wiki element named. Students log descent times and path lengths for each of the eight track shapes.
+4. **Identify the fastest curve** (analyze): [Data Analysis](../elements/data-analysis.md). Students compare times across the paths to find the minimum-time curve.
+5. **Compare with theory** (validate): [Data Analysis](../elements/data-analysis.md). Students compare measured and theoretical arclengths to assess experimental error.
+
 ## Related Designs
 
 - [Brachistochrone problem framing: among infinitely many paths between two fixed points, the minimum-time curve is a cycloid](brachistochrone-cycloid-minimum-time-framework.md)

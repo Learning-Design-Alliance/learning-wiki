@@ -41,6 +41,13 @@ An activity from the Project ASTRO book showing how scientists get information a
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Scenario framing** (frame): [Problem Scenario](../elements/problem-scenario.md). Sets up the activity as helping ESA choose a landing site on the hidden Venus surface.
+2. **Probing the hidden surface** (gather data): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Probe the covered shoe-box model through its holes with the color-encoded stick.
+3. **Drawing the topographic map** (interpret): [Representational Drawing](../elements/representational-drawing.md). Turn the probe results into a topographic map of the modeled Venus surface.
+4. **Landing-site presentation** (present): no wiki element named. Present their best landing site in front of the class.
+
 ## Related Designs
 - 
 

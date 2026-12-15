@@ -43,6 +43,14 @@ A computational essay is "a type of essay or report that explicitly incorporates
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Students select an open-ended electromagnetism question (from suggested prompts or their own) and carry it through an extended 4–6 week project with scaffolds and help-desk advising, culminating in a presentation to peers
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Choose a question** (frame inquiry): [Question Formulation](../elements/question-formulation.md). Selects an open-ended electromagnetism question from suggested prompts or their own.
+2. **Work with scaffolds** (scaffold work): [Provide guidance](../elements/provide-guidance.md). Draws on a project description, an example essay, pre-built Jupyter simulations, suggested questions, and staffed help-desk hours.
+3. **Extended investigation** (investigate openly): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Carries the question through an extended 4–6 week project, working singly or in pairs.
+4. **Write the computational essay** (build argument): [Argument Construction](../elements/argument-construction.md). Writes an essay combining ordinary prose with live code blocks whose output drives the argument.
+5. **Present to peers** (present & assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Presents the completed essay to peers and receives a pass/fail grade.
+
 ## Related Designs
 
 - [Computational Letter writing assignment in a Jupyter notebook addressed to an external reader](computational-letter-jupyter-assignment.md)

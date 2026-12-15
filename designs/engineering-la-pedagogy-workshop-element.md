@@ -39,6 +39,13 @@ The Engineering LA Program replaced the College of Science's 2-credit pedagogy c
 ### Claims
 - [La Program Socio Technical Learning Perceptions](../claims/la-program-socio-technical-learning-perceptions.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-term workshop meeting** (orient): no wiki element named. LAs attend a 4-hour pre-term workshop meeting before the term begins.
+2. **Weekly article reading** (prepare): [Assigned Readings](../elements/assigned-readings.md). Each week LAs read a short article about learning and pedagogy.
+3. **Weekly written reflection** (connect): [Reflection](../elements/reflection.md). LAs relate the article to their teaching experiences in a 250-word written reflection.
+4. **In-term workshop meetings** (reinforce): no wiki element named. LAs return for two 2-hour workshop meetings held during the term.
+
 ## Related Designs
 
 - [Learning Assistant program for interdisciplinary science content courses for elementary education majors](wsu-learning-assistant-program-element.md)

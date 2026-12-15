@@ -41,6 +41,15 @@ The article recommends that "teachers implement SSCS + MS learning model in scho
 ### Claims
 - [Sscs Ms Creative Thinking Low Academic 36 Percent](../claims/sscs-ms-creative-thinking-low-academic-36-percent.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Collaborative problem solving** (collaborative solving): no wiki element named. Students work through problems together as the core of the SSCS model.
+2. **Underlining** (marking): no wiki element named. Students underline key content as an added metacognitive strategy.
+3. **Self-assessing** (self-evaluation): [Self-Assessment](../elements/self-assessment.md). Students judge their own work to become self-conscious, independent learners.
+
+## Principles Applied
+- [Fostering Creative Thinking](../principles/fostering-creative-thinking.md)
+
 ## Related Designs
 - 
 

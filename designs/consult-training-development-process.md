@@ -41,6 +41,13 @@ The CONSULT Training was developed through a four-phase process: "(1) a stakehol
 - [Survey 82 Forty Percent No Prior Training](../claims/survey-82-forty-percent-no-prior-training.md) [+M]
 - [Post Webinar Survey Awareness Commitment](../claims/post-webinar-survey-awareness-commitment.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Stakeholder Survey** (assess needs): [Audience Analysis](../elements/audience-analysis.md). Surveys stakeholders to identify researchers' training needs and learning preferences before content design.
+2. **Content Development** (build content): no wiki element named. Develops the CONSULT Training content collaboratively with lay and researcher advisory groups.
+3. **Iterative Piloting** (test and refine): [Formative Assessment](../elements/formative-assessment.md). Pilots the content iteratively to establish acceptability, usability, and accessibility before launch.
+4. **Dissemination and Evaluation** (deliver and evaluate): no wiki element named. Disseminates the training and conducts an initial evaluation of it.
+
 ## Related Designs
 - Consult Elearning Four Modules
 

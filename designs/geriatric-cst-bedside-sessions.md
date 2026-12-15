@@ -46,6 +46,13 @@ The intervention was a geriatric clinical skills training (CST) of "four 2.5-hou
 - [Geriatric Cst Knowledge Score Improved](../claims/geriatric-cst-knowledge-score-improved.md) [+M]
 - [Geriatric Cst Osce Pass Rate](../claims/geriatric-cst-osce-pass-rate.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Self-preparation** (prepare): [Assigned Readings](../elements/assigned-readings.md). Studies the textbook on performing and interpreting the validated instruments before the first session.
+2. **Interactive introduction** (introduce): [Conceptual Overviews](../elements/conceptual-overviews.md). Begins each 2.5-hour session with a 45-minute interactive introduction to that session's geriatric assessment domain.
+3. **Supervised bedside practice** (practice): [Guided Practice](../elements/guided-practice.md). Works in small groups of four to five with real patients at the bedside using validated instruments (MMSE, BADL) under a clinician experienced in geriatric medicine.
+4. **Consolidating assessment** (consolidate): [Application](../elements/application.md). Brings the assessment domains together in a complete geriatric assessment in the final session.
+
 ## Related Designs
 - 
 

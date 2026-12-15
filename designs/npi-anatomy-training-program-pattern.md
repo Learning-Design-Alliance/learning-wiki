@@ -46,6 +46,19 @@ An eight-session elective training program, run at the end of the second semeste
 ## Patterns Used
 - [Peer Teaching](../patterns/peer-teaching.md): structuring the training sessions as reciprocal peer teaching in which trainee near-peer instructors alternate roles as teacher and student, with peer evaluation, to build their teaching and feedback skills
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Selection** (admits trainees): no wiki element named. Selects top first-year anatomy students by grade threshold to train as near-peer instructors.
+2. **Didactic foundations** (teaches content): no wiki element named. Covers the basics of didactics, pedagogic approaches, teaching methods, and constructivist learning theory.
+3. **Reciprocal peer teaching** (builds skills): [Peer Teaching](../elements/peer-teaching.md). Has trainees alternate roles as teacher and student to build teaching and feedback skills.
+4. **Peer evaluation** (gives feedback): [Peer Review](../elements/peer-review.md). Requires ongoing verbal and written peer evaluations using student-developed rubrics.
+5. **Reflection and feedback methods** (refines practice): [Feedback](../elements/feedback.md). Trains reflective writing and feedback methods for giving effective feedback.
+6. **Advanced dissection** (practices skills): [Practice](../elements/practice.md). Develops anatomy dissection and prosection skills through advanced cadaveric dissection.
+7. **Culminating performance** (demonstrates mastery): no wiki element named. Caps the program with a CBL session or mini-lecture plus prosection.
+
+## Principles Applied
+- [Peer Learning](../principles/peer-learning.md)
+
 ## Related Designs
 - 
 

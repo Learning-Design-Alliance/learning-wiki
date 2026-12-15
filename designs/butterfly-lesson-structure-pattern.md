@@ -41,6 +41,13 @@ Each Butterfly lesson follows a recurring structure: the excerpt is read aloud b
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Teacher-read excerpt** (orientation): no wiki element named. The teacher reads the excerpt aloud at the start so pupils gain the gist and context.
+2. **Random-question discussion** (check understanding): [Class Discussion](../elements/class-discussion.md). The teacher leads class discussion, picking individuals at random to check understanding and surface misconceptions.
+3. **Corrected aloud reading** (guided practice): [Guided Practice](../elements/guided-practice.md). Pupils read a section aloud with mistakes corrected while the teacher revisits spelling, pronunciation and grammatical rules.
+4. **Writing with new vocabulary** (apply vocabulary): [Practice](../elements/practice.md). Pupils spend a period of writing using new vocabulary, such as dictation or composing sentences.
+
 ## Related Designs
 - Butterfly Phonics Intervention Element
 

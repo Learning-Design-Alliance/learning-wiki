@@ -43,6 +43,16 @@ The article articulates a design model for early mathematics and science activit
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): structuring early math and science activities as a modified 5E cycle that begins with authentic everyday problems, moves through hands-on investigation with teacher guidance, and ends with students analyzing, discussing, extending and applying what they learned
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Authentic problem** (anchor): no wiki element named. Begin the activity with an authentic everyday problem, such as fairly sharing cookies.
+2. **Teacher-guided questioning** (guide): [Structured Questioning](../elements/structured-questioning.md). Teachers pose questions and suggest procedures to ensure exposure to key constructs.
+3. **Hands-on investigation** (investigate): [Guided Inquiry](../elements/guided-inquiry.md). Children investigate with materials and observe phenomena within the teacher-guided inquiry.
+4. **Analyze and apply** (consolidate): no wiki element named. Students analyze, discuss, extend, and apply what they learned to close the activity.
+
+## Principles Applied
+- [Inquiry-based Learning](../principles/inquiry-based-learning.md)
+
 ## Related Designs
 - 
 

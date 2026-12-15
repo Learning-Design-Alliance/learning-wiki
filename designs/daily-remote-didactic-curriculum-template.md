@@ -41,6 +41,14 @@ A structured daily schedule (Table 1) for residents working remotely during the 
 ### Claims
 - [Remote Curriculum Continued Resident Education Covid](../claims/remote-curriculum-continued-resident-education-covid.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Faculty case teleconference** (opens): [Direct instruction](../elements/direct-instruction.md). Residents open the day with a faculty-led teleconference in case presentation format.
+2. **Prerecorded webinar viewing** (delivers): [Pre-Class Video/Lecture](../elements/pre-class-videolecture.md). Residents independently view a prerecorded webinar.
+3. **Assigned reading** (prepares): [Assigned Readings](../elements/assigned-readings.md). Residents complete assigned reading on the next day's faculty teleconference topic.
+4. **Midday question review** (consolidates): [Continuous Review](../elements/continuous-review.md). A chief resident leads a midday teleconference reviewing questions on the earlier faculty topic.
+5. **In-training exam questions** (practices): [Practice Testing](../elements/practice-testing.md). Residents independently complete and review 50 in-training exam questions.
+
 ## Related Designs
 - 
 

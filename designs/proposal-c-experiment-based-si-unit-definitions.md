@@ -43,6 +43,11 @@ Proposal C is the paper's alternative introduction text, built on the premise th
 - [Students modestly preferred Proposal C over Proposal B, and both substantially over Proposal A, for wording clarity and motivation](../claims/students-prefer-proposal-c-over-constants-list.md) [+W]
 - [The authors argue that beginning STEM students grasp units based on experiments more easily than units based on deﬁning constants](../claims/experiment-based-units-easier-for-beginning-students.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Experimental unit realizations** (introduces units): [Direct instruction](../elements/direct-instruction.md). Presents each familiar SI unit through a brief description of an experiment that could realize it.
+2. **Joule coherence section** (connects units): [Knowledge Synthesis](../elements/knowledge-synthesis.md). Shows energy coherence and scalability across many orders of magnitude.
+
 ## Related Designs
 
 - [Three interchangeable introductions to the redeﬁned SI: constants list, base units in terms of constants, and experiment-based realizations](three-proposals-si-introduction-pattern.md)

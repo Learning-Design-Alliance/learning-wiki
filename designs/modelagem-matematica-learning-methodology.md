@@ -40,6 +40,12 @@ The article treats mathematical modeling as building and working on models that 
 ### Claims
 - [Modeling Motivates And Concretizes Statistics Content](../claims/modeling-motivates-and-concretizes-statistics-content.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Reality** (ground): [Problem Scenario](../elements/problem-scenario.md). Students contact problems from their everyday reality so that models have meaning for them.
+2. **Reflection** (analyze): [Reflection](../elements/reflection.md). Students analyze the reality in which they are immersed while constructing statistical and mathematical knowledge.
+3. **Planned action** (act): [Simulation](../elements/simulation.md). Students create and simulate models of the real using software.
+
 ## Related Designs
 - 
 

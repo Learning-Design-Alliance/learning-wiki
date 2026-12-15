@@ -40,6 +40,12 @@ The article develops a 'decision making about the future' learning outcome frame
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Study environmental change** (investigate): no wiki element named. Learners study the nature and rate of anthropogenic environmental change in a data-intensive learning environment.
+2. **Identify future challenges** (anticipate): no wiki element named. Learners identify likely future challenges and opportunities for sustainability.
+3. **Make decisions** (decide): [Decision-Making](../elements/decision-making.md). Learners make decisions about the future.
+
 ## Related Designs
 - 
 

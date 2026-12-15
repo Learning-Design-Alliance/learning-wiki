@@ -47,6 +47,17 @@ A 1-day simulation course developed by the ECMO Faculty at King's College Hospit
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its scenario training as a prebrief (seminar on simulation principles and human factors plus manikin-and-circuit orientation), immersive ECMO crisis scenarios, and structured debriefing
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Precourse workbook** (Prepare): [Assigned Readings](../elements/assigned-readings.md). Works through the purpose-designed 52-page ECMO workbook before attending the practical component.
+2. **Self-assessment** (Retrieve): [Practice Testing](../elements/practice-testing.md). Answers the workbook's self-assessment questions to check their own ECMO knowledge before the course.
+3. **Prebrief and orientation** (Orient): no wiki element named. Attends a seminar on simulation principles and human factors and is introduced to the manikin and circuit.
+4. **Troubleshooting workshop** (Practice): no wiki element named. Practises isolated circuit troubleshooting skills in a dedicated workshop.
+5. **Scenario training** (Enact): [Simulation](../elements/simulation.md). Manages immersive ECMO crisis scenarios such as sweep-gas failure and circuit disconnection.
+6. **Debriefing** (Reflect): [Debrief](../elements/debrief.md). Takes part in structured debriefing after the ECMO scenarios.
+7. **Case-based discussion** (Discuss): [Case-Based Learning](../elements/case-based-learning.md). Analyses ECMO cases in a facilitated group discussion.
+8. **Assessment and evaluation** (Assess): [Assess performance](../elements/assess-performance.md). Completes the course assessment and evaluation questionnaires.
+
 ## Related Designs
 - 
 

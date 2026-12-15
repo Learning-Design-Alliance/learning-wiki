@@ -40,6 +40,11 @@ Students as Researchers is presented as a radical alternative to conventional st
 ### Claims
 - [Student Consultation Embeds Unwitting Manipulation](../claims/student-consultation-embeds-unwitting-manipulation.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Research their own schooling** (investigate): [Research](../elements/research.md). Students undertake research on their own schooling rather than being positioned as data sources for others.
+2. **Act as agents of change** (transform): no wiki element named. Students act on their findings to improve their schooling and exercise democratic agency.
+
 ## Related Designs
 
 - [UK high school Students as Researchers partnership running since 1996](uk-high-school-students-as-researchers-since-1996.md)

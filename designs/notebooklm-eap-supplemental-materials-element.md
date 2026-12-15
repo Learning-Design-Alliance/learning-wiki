@@ -39,6 +39,12 @@ A set of AI-generated supplemental materials — videos, podcasts, infographics 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Access materials** (distribute): no wiki element named. Reach the AI-generated supplemental set through LMS links, organized by curriculum area and class.
+2. **Engage with multimedia** (supplement): no wiki element named. Watch, listen to, and view videos, podcasts, and infographics aligned to the course's intended learning outcomes.
+3. **Receive individualized feedback** (provide feedback): [Provide Feedback](../elements/provide-feedback.md). Get individualized feedback reports generated from student work and score sheets.
+
 ## Related Designs
 - 
 

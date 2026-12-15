@@ -39,6 +39,12 @@ The framework organizes teaching around two complementary knowledge maps: an AI 
 ### Claims
 - [Demand For Power Specific Hands On Ai Examples](../claims/demand-for-power-specific-hands-on-ai-examples.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Concept-task pairing** (couple): no wiki element named. Meets each core AI concept deliberately coupled to a representative power-system task.
+2. **Anchored AI workflow** (apply): [Application of Knowledge](../elements/application-of-knowledge.md). Works the same generic AI workflow anchored in a recognizable power-system problem.
+3. **Tiered complexity climb** (ramp complexity): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Advances through three tiers of increasing conceptual and engineering complexity, from foundational supervised learning to research-edge methods.
+
 ## Related Designs
 - 
 

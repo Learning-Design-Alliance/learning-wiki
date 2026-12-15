@@ -40,6 +40,14 @@ A 3-hour interprofessional communication training for third-year medical student
 - [Ipe Training Improves Total Gicc 15 Scores](../claims/ipe-training-improves-total-gicc-15-scores.md) [+M]
 - [Ipe Content Method Satisfaction Ratings](../claims/ipe-content-method-satisfaction-ratings.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Small-group role-play** (practice): [Role-Playing](../elements/role-playing.md). Groups role-play and video-record a good or bad example of conflict resolution for one of two conflict cases.
+2. **Worksheet evaluation** (assess): [Peer Review](../elements/peer-review.md). Students evaluate the performers in the role-play using a worksheet.
+3. **Facilitated small-group discussion** (debrief): [Peer Discussion](../elements/peer-discussion.md). Groups discuss improvements to the role-play with a facilitator.
+4. **Small-group presentations** (share): no wiki element named. Small groups present their discussions and work to peers.
+5. **Whole-class discussion** (consolidate): [Class Discussion](../elements/class-discussion.md). The whole class holds an overall presentation and discussion.
+
 ## Related Designs
 - 
 

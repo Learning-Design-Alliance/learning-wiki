@@ -40,6 +40,13 @@ The balance model is a meaningful context that stimulates and structures student
 ### Claims
 - [Balance Model Intervention Improves Algebraic Reasoning](../claims/balance-model-intervention-improves-algebraic-reasoning.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Meet the mobile model** (anchor): [Concrete Modeling](../elements/concrete-modeling.md). A hanging mobile makes equality tangible, so both sides of an equation are seen as the same quantity in balance.
+2. **Small-group discovery** (explore): [Guided Inquiry](../elements/guided-inquiry.md). Small groups work with the model, discovering ways to maintain balance.
+3. **Classroom strategy talk** (verbalize): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Classroom discussion collects students' own wordings of the balance-keeping strategies they found.
+4. **Move to formal equations** (formalize): no wiki element named. The six-lesson sequence progresses from informal model-based reasoning to formal linear equations.
+
 ## Related Designs
 - 
 

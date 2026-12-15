@@ -44,6 +44,15 @@ The 'Learn, See, Practice, Prove, Do, Maintain' framework is an evidence-based p
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the laparoscopic skills course as the full Learn–See–Practice–Prove–Do–Maintain sequence, from didactics and expert demonstration through simulator practice with feedback, standard-based assessment before live operating, supervised clinical performance, and career-long maintenance
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Learn** (acquire content): [Direct instruction](../elements/direct-instruction.md). Receives didactic instruction in the cognitive stage of the framework.
+2. **See** (observe experts): [Demonstration](../elements/demonstration.md). Watches lectures, demonstrations and video of the procedural skill before attempting it.
+3. **Practice** (rehearse skill): [Simulation](../elements/simulation.md). Practices laparoscopic skills on a virtual simulator with feedback.
+4. **Prove** (demonstrate mastery): [Summative Assessment](../elements/summative-assessment.md). Passes a standard-based simulator assessment before progressing to live operating.
+5. **Do** (perform supervised): [Guided Practice](../elements/guided-practice.md). Operates on patients under supervision in clinical practice.
+6. **Maintain** (sustain skill): no wiki element named. Maintains the skill throughout the trainee's career.
+
 ## Related Designs
 - 
 

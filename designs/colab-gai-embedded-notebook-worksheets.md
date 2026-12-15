@@ -41,6 +41,14 @@ A lesson-level design in which Colab Python notebooks serve as in-class workshee
 ### Claims
 - [Gai Utility Ranked Task Focused Work Highest](../claims/gai-utility-ranked-task-focused-work-highest.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Read tutorial cells** (orient): [Provide guidance](../elements/provide-guidance.md). Work through markdown tutorial cells with suggested GAI chat prompts embedded in the notebook.
+2. **Explore with sliders** (build intuition): [Simulation](../elements/simulation.md). Adjust parameters with slider bars and watch real-time plots to reinforce concepts.
+3. **Generate code with GAI** (practice): [Guided Practice](../elements/guided-practice.md). Fill in empty cells by generating code with GAI assistance.
+4. **Work in groups** (collaborate): [In-Class Activities](../elements/in-class-activities.md). Complete the active-learning worksheet in small groups during class.
+5. **Submit notebook** (submit): [Submission](../elements/submission.md). Submit the completed notebook at the end of the session.
+
 ## Related Designs
 - 
 

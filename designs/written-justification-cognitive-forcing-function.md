@@ -45,6 +45,15 @@ The article adapts the HCI principle of strategic friction to academic writing b
 - [Friction-based interventions may widen gaps because justification helps students apply domain knowledge they already have but does not support what they lack](../claims/friction-may-widen-domain-knowledge-gaps.md) [~M]
 - [Non-selective acceptance of all eight AI suggestions was less frequent in the justification condition (15.6%) than in the selection-only (30.8%) and batch (32.3%) conditions](../claims/justification-reduces-wholesale-acceptance.md) [+M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit to their own written draft, then juxtapose it with each AI suggestion, adjudicate accept/reject with a written justification of which is better and why, and revise their text accordingly — running the commit-compare-critique-revise cycle per suggestion
+
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive AI suggestions** (present feedback): [Provide Feedback](../elements/provide-feedback.md). Receive AI-generated writing feedback on their draft.
+2. **Per-suggestion decision** (force decision): [Decision-Making](../elements/decision-making.md). Make a separate accept/reject decision for each AI suggestion.
+3. **Written justification** (elicit justification): [Justification](../elements/justification.md). Write a brief justification articulating the reasoning behind each adoption decision.
+
 ## Related Designs
 - 
 

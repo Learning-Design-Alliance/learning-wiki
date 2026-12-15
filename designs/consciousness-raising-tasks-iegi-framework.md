@@ -44,6 +44,14 @@ IEGI favors "induction or the learners' discovery of the grammatical rules throu
 - [Iegi Outperforms Degi Oral Production](../claims/iegi-outperforms-degi-oral-production.md) [+M]
 - [Iegi Degi No Difference Predefined Context](../claims/iegi-degi-no-difference-predefined-context.md) [~M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Encounter structure data** (present): no wiki element named. Receive language data illustrating the target tense or aspect structure instead of a supplied rule.
+2. **Analyze and search for the rule** (discover): [Data Analysis](../elements/data-analysis.md). Analyze the data and construct the grammatical rule themselves through consciousness-raising tasks.
+3. **Pair/group discussion** (negotiate): [Class Discussion](../elements/class-discussion.md). Discuss findings with peers in the L2 while searching for the rule.
+4. **Teacher confirmation and rule summary** (confirm): [Provide Feedback](../elements/provide-feedback.md). Receive teacher feedback and confirmation after the rule search, followed by a rule summary.
+5. **Productive use** (apply): no wiki element named. Use the discovered tense and aspect forms accurately in oral and written discourse.
+
 ## Related Designs
 - 
 

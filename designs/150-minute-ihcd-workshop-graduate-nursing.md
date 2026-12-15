@@ -39,6 +39,17 @@ A 150-minute in-person experiential workshop developed and refined during a pilo
 ### Claims
 - [Hcd Workshop Gains Cse Pe Tdt Nursing](../claims/hcd-workshop-gains-cse-pe-tdt-nursing.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Engagement** (engage): no wiki element named. Opens the workshop as the first 5E phase, before any concepts are labeled.
+2. **Exploration** (explore): [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md). Has learners experientially brainstorm and generate preliminary design solutions before concepts are named.
+3. **Explanation** (label): [Conceptual Overviews](../elements/conceptual-overviews.md). Labels and defines the concepts after learners have explored them experientially.
+4. **Elaboration** (extend): no wiki element named. Elaborates on the labeled concepts as the fourth 5E phase of the workshop.
+5. **Evaluation** (reflect): no wiki element named. Closes with reflection and a posttest survey as the evaluation phase.
+
+## Principles Applied
+- [Experiential Learning](../principles/experiential-learning.md)
+
 ## Related Designs
 - 
 

@@ -39,6 +39,12 @@ The unplugged lessons in this study followed a recurring three-stage cycle drawn
 ### Claims
 - [Dogme Elt Three Pillars](dogme-elt-three-pillars.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Set it up** (Elicitation): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). The teacher asks students to talk about the vocabulary and expressions they already know about the topic.
+2. **Let it run** (Scaffolded interaction): [Peer Discussion](../elements/peer-discussion.md). Students work in pairs in dyadic interaction while the teacher scaffolds conversational patterns and emergent language on the board.
+3. **Round it off** (Consolidation practice): [Practice](../elements/practice.md). Individuals make sentences with new words and practice conversations with classmates while the social zone stays active.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,15 @@ The Conversational AI Tutor is a retrieval-grounded conversational module built 
 ### Claims
 - [Closed Loop Three Layer Interpretable Its Architecture](closed-loop-three-layer-interpretable-its-architecture.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Submit practice** (submit): [Submission](../elements/submission.md). Learner's self-directed presentation attempts become verifiable records the tutor keeps across submissions.
+2. **Ground in own records** (retrieve): no wiki element named. Tutor anchors each response in the learner's own transcripts, BARS scores, emotion descriptors, and feature summaries.
+3. **Summarize performance** (summarize): [Assess performance](../elements/assess-performance.md). Tutor opens its coaching by summarizing the learner's performance from the retrieved records.
+4. **Translate indicators** (interpret): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). Tutor turns analytic indicators into learner-facing concepts the learner can interpret.
+5. **GROW coaching dialogue** (guide): [Provide guidance](../elements/provide-guidance.md). Tutor coaches the learner through Goals, Reality, Options, and Will using expert coaching phrasing.
+6. **Plan improvements** (plan): no wiki element named. Learner commits to concrete delivery improvements to apply in the next submission.
+
 ## Related Designs
 
 - [CrewScaler 16-protocol AI-tutor coaching library](crewscaler-16-protocol-ai-tutor-library.md)

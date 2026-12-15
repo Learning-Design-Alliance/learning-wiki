@@ -42,6 +42,12 @@ The model operates across three interconnected phases. The pre-practicum phase '
 
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](../claims/structured-feedback-reflection-cycle-mentoring.md) [+W]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-practicum preparation** (prepare): [Provide Feedback](../elements/provide-feedback.md). Prepares pre-service teachers cognitively and emotionally before entering real classrooms, using platforms and AI-generated initial formative feedback.
+2. **During-practicum supported practice** (practice): [Practice](../elements/practice.md). Pre-service teachers teach mini-lessons in real classrooms with multimedia documentation while receiving real-time AI feedback.
+3. **Post-practicum reflection** (reflect): [Reflection](../elements/reflection.md). Pre-service teachers engage in structured reflection and evaluation with personalized recommendations for further growth.
+
 ## Related Designs
 
 - [Four-phase weekly cycle for AI-based noticing practice: video, chatbot interaction, reflection, mentor feedback](four-phase-weekly-ai-simulation-cycle.md)

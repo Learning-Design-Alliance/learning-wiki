@@ -40,6 +40,13 @@ The course is organized into weekly meetings, each pairing an assignment with a 
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Weekly lecture** (instruct): no wiki element named. Attend the weekly lecture whose instructed content the practical task then builds on.
+2. **Vendor talk** (expose): no wiki element named. Hear talks from IQM, AQT, and planqc on superconducting, trapped-ion, and neutral-atom hardware.
+3. **Hypothesis formulation** (predict): [Hypothesis Testing](../elements/hypothesis-testing.md). Develop hypotheses about expected results before conducting any experiments.
+4. **Experimentation** (experiment): [Experimentation](../elements/experimentation.md). Run experiments on real quantum systems to test their hypotheses and connect theory to practice.
+
 ## Related Designs
 - 
 

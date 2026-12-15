@@ -39,6 +39,12 @@ The article situates humor and song within two approaches that prioritize a rela
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Positive atmosphere** (calm): [Create a Low-Stress Environment](../elements/create-a-low-stress-environment.md). Secures a positive, anxiety-free atmosphere before learners begin an effort.
+2. **Relaxation session** (relax): [Create a Relaxed Learning Environment](../elements/create-a-relaxed-learning-environment.md). Runs a music-supported relaxation session so learners assimilate the lesson materials unconsciously.
+3. **Humorous-song listening** (practice listening): no wiki element named. Experiences the humorous-song treatment, building listening comprehension while stress stays low.
+
 ## Related Designs
 
 - [Shel Silverstein humorous songs as listening-treatment material](shel-silverstein-humorous-songs-material.md)

@@ -42,6 +42,12 @@ The article describes a curriculum built for residents from non-ultrasound speci
 - [Ultrasound Curriculum Improves Interpretation Scores](../claims/ultrasound-curriculum-improves-interpretation-scores.md) [+M]
 - [Ultrasound Curriculum Reduces Interpretation Time](../claims/ultrasound-curriculum-reduces-interpretation-time.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Theoretical classes** (Build knowledge): [Conceptual Overviews](../elements/conceptual-overviews.md). Attend four one-hour classes covering foundational knowledge and typical images of liver, cardiovascular, thyroid and breast diseases.
+2. **Scanning practice** (Apply skills): [Practice](../elements/practice.md). Complete two one-hour scanning sessions, the second with hands-on practice using an ultrasound phantom.
+3. **Assessment** (Measure mastery): [Assess performance](../elements/assess-performance.md). Take an image interpretation questionnaire and receive a two-radiologist scan score.
+
 ## Related Designs
 - Mastery Learning
 

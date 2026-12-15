@@ -43,6 +43,15 @@ Each learning unit of the two-semester EFL flipped course had three phases: "1) 
 ## Patterns Used
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running pre-class online TOEIC tasks whose performance the instructor reviews to shape in-class individualized problem-solving around the difficulties it reveals
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Pre-class online tasks** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Complete TOEIC course materials online before class so classroom time can support them through interaction.
+2. **In-class problem-solving** (remediate): [In-Class Activities](../elements/in-class-activities.md). Receive individualized problem-solving instruction as the teacher analyzes performance on the pre-class tasks.
+3. **Post-class self-assessment** (reflect): [Self-Assessment](../elements/self-assessment.md). Complete online self-assessment and reflection learning tasks after class.
+
+## Principles Applied
+- [Flipped Learning](../principles/flipped-learning.md)
+
 ## Related Designs
 - 
 

@@ -40,6 +40,13 @@ The intervention assigns recent graduates to near-age peer mentors recruited fro
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Mentor outreach** (connect): no wiki element named. Near-age peer mentors initiate contact with treated students through text, phone, email, and Facebook.
+2. **Course counseling** (advise): [Provide guidance](../elements/provide-guidance.md). Mentors offer advising on registration, majors, and placement exams.
+3. **Financial aid assistance** (assist): [Procedural Information](../elements/procedural-information.md). Mentors help students with outstanding obligations, aid forms, living arrangements, and work-study.
+4. **Follow-up meetings** (support): no wiki element named. Interested students meet individually with their mentor in person or by phone or Skype.
+
 ## Related Designs
 - 
 

@@ -44,6 +44,17 @@ The article frames its intervention with an integrated framework drawn from seco
 ## Patterns Used
 - [Spaced Learning](../patterns/spaced-learning.md): scheduling retrieval of AI-generated contextual sentence flashcards at specific spaced intervals so intermediate EFL learners build sentence-level fluency
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Receive input** (Provide input): no wiki element named. Receives adaptive, contextualized sentences matched to the learner's current proficiency level.
+2. **Notice the input** (Focus attention): no wiki element named. Notices the meaningful, proficiency-matched sentences so they can later be retrieved.
+3. **Retrieve from memory** (Practice retrieval): [Retrieval Practice](../elements/retrieval-practice.md). Actively retrieves the noticed sentence material from memory using AI-generated contextual flashcards.
+4. **Spaced review** (Schedule review): [Spaced Repetition](../elements/spaced-repetition.md). Retrieves the flashcards again at specific spaced intervals to build sentence-level fluency.
+
+## Principles Applied
+- [Retrieval Practice](../principles/retrieval-practice.md)
+- [Spaced Learning](../principles/spaced-learning.md)
+
 ## Related Designs
 - 
 

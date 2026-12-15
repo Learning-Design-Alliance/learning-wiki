@@ -40,6 +40,14 @@ YODA is a dual-agent framework in which a student agent answers questions and re
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Answer basic problem** (solve): no wiki element named. The student agent answers a basic seed question drawn from the initial unlabeled corpus.
+2. **Teacher evaluation** (evaluate): [Assess performance](../elements/assess-performance.md). The teacher agent evaluates the student's answer.
+3. **Refine from feedback** (refine): [Model Revision](../elements/model-revision.md). The student agent refines its response using the teacher's feedback.
+4. **Generalized consolidation** (consolidate): [Drill & Practice](../elements/drill-practice.md). The teacher poses conceptually similar generalized questions so the student consolidates the skill.
+5. **Harder problems** (complicate): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). The teacher escalates the loop to progressively more complex problems once the skill is consolidated.
+
 ## Related Designs
 - 
 

@@ -39,6 +39,14 @@ The article's experimental treatment converted the prescribed textbook story The
 
 ### Claims
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Dramatized scenes** (present): no wiki element named. Take in the textbook story recast as thirteen dialogue scenes.
+2. **Group role play** (enact): [Role-Playing](../elements/role-playing.md). Work in groups to role play the dramatized scenes.
+3. **Scene questions** (question): [Practice Testing](../elements/practice-testing.md). Answer questions about the dramatized scenes.
+4. **Thesis statement modeling** (model): [Modeling](../elements/modeling.md). See thesis statement modeling tied to the episode's writing focus.
+5. **Paragraph production** (write): [Practice](../elements/practice.md). Produce writing tied to each episode's focus.
+
 ## Related Designs
 - 
 

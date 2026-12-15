@@ -41,6 +41,12 @@ The article describes the implemented CBL format: each session ran approximately
 ### Claims
 - 
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Didactic lecture** (present): [Lectures](../elements/lectures.md). Cover the physiology content that the case session reinforces.
+2. **Small-group session** (facilitate): [Small-Group Instruction](../elements/small-group-instruction.md). Join a 15-student group run by a physiology faculty facilitator for the 90-minute session.
+3. **Paper-case analysis** (apply): [Case-Based Learning](../elements/case-based-learning.md). Analyze a paper-based clinical case to reinforce conceptual integration rather than clinical decision-making.
+
 ## Related Designs
 - 
 

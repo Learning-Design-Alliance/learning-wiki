@@ -39,6 +39,15 @@ The intervention consists of short video and poster instructions presented befor
 ### Claims
 - [Em Framing Cd Equivalence Trend Superiority](../claims/em-framing-cd-equivalence-trend-superiority.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Demonstration** (model): [Demonstration](../elements/demonstration.md). Watches the skill shown in the first step of the Peyton 4-step approach.
+2. **Deconstruction** (scaffold): [Provide guidance](../elements/provide-guidance.md). Has the skill deconstructed for them in the second Peyton step.
+3. **Comprehension** (consolidate): no wiki element named. Goes through the Comprehension step of the Peyton 4-step approach.
+4. **Error-framing instructions** (frame errors): no wiki element named. Receives standardized video and poster instructions framing errors before practicing independently.
+5. **Performance** (perform): [Practice](../elements/practice.md). Performs basic life support independently on ResusciAnne manikins.
+6. **Feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Receives tutor feedback and feedback-device information on chest compression depth and rate.
+
 ## Related Designs
 - 
 

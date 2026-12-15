@@ -39,6 +39,12 @@ A regional BLA workforce planning pilot that "brought together county, district,
 ### Claims
 - [Bla Educators Opt Out Of Bilingual Roles](../claims/bla-educators-opt-out-of-bilingual-roles.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Convene partners** (bring together): no wiki element named. Bring county, district, and educator preparation program partners together for a series of planning workshops.
+2. **Examine workforce data** (analyze): [Data Analysis](../elements/data-analysis.md). Examine recruitment and retention data during the planning workshops.
+3. **Identify strategies** (decide): no wiki element named. Jointly identify workforce strategies and coordinate supply and demand to address critical workforce needs.
+
 ## Related Designs
 - 
 

@@ -40,6 +40,14 @@ This design pattern holds total practice constant while varying which rules are 
 ### Claims
 - [L2 Morphosyntax Learning Highly Skill Specific](../claims/skill-specificity-l2-grammar-practice.md) [+M]
 
+## Sequence
+<!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
+1. **Rule teaching** (teach): no wiki element named. Teach every learner the same set of morphosyntactic rules before any practice starts.
+2. **Criterion check** (verify): [Assess performance](../elements/assess-performance.md). Confirm learners are at criterion on metalinguistic tests before practice begins.
+3. **Comprehension practice** (practice): [Practice](../elements/practice.md). Practice the rules assigned to the comprehension modality by choosing between pictures to match a sentence.
+4. **Production practice** (practice): [Practice](../elements/practice.md). Practice the remaining rules in the production modality by typing the correct sentence corresponding to a picture.
+5. **Skill-specificity assessment** (assess): no wiki element named. Assess at the end whether practice effects are specific to the modality in which each rule was practiced.
+
 ## Related Designs
 - 
 
