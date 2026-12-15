@@ -93,6 +93,17 @@ Ask for four facts when the brief omits them: **how long the course runs** (stab
 | The brief is a one-off workshop, not a course | Run a single readiness cycle (individual test, team test with feedback, clarification, one application problem) with ad hoc teams; drop peer evaluation and appeals | untested proposal |
 | The course runs live online | Run the individual test in the platform, the team test in breakout rooms with a shared answer form that gives immediate feedback, and simultaneous reporting by posting answers at once | untested proposal |
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Set the course frame** (setup): no wiki element named. Form teams and agree the grading scheme and peer evaluation.
+2. **Pre-class study** (preparation): [Assigned Readings](../elements/assigned-readings.md). Study the assigned material before class.
+3. **Individual readiness test** (retrieval): [Practice Testing](../elements/practice-testing.md). Take a closed-book, individual, usually multiple-choice test on the studied material.
+4. **Team readiness test** (feedback): no wiki element named. Retake the same items as a team until correct, with immediate feedback.
+5. **Appeals** (argument): no wiki element named. Argue in writing that an item was flawed or the team's answer defensible.
+6. **Targeted clarification** (correction): no wiki element named. Receive explanation only of what the individual and team responses showed was not understood.
+7. **Application exercises** (application): no wiki element named. Work a shared team problem and report simultaneously, with peer evaluation.
+8. **Reobserve** (reobservation): no wiki element named. Be probed individually, at a delay and with new items, on earlier units' content.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

@@ -103,6 +103,13 @@ Each question below links a general claim that gathers the studies behind it int
 
 - *Do organizers given before or alongside the material help, and for whom?* [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](../claims/advance-organizers-improve-learning.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit and present epitome** (orient): [Epitome (Elaboration Theory)](../elements/epitome-elaboration-theory.md). Elicit the learner's existing organisation, then present the epitome as a simplified but complete whole, shortened to a check or pre-taught elements first if needed.
+2. **Elaborate one level** (deepen): [Simple-to-complex sequencing](../elements/simple-to-complex-sequencing.md). Add detail, conditions or special cases to one part of the epitome in a session-sized level, with a visible map showing where it sits.
+3. **Synthesize the level** (consolidate): no wiki element named. Have the learner mark the new detail on the overview, arrange items into the structure, or explain how the level changes the whole.
+4. **Apply and reobserve** (apply): no wiki element named. Give a task that uses the structure built so far, check low-placed detail separately, and recheck at a stated delay.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

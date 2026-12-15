@@ -100,6 +100,15 @@ No claim in the wiki tests classroom debate itself, so most rows carry evidence 
 
 - *Does structured argument with peers improve learners' individual argument and content learning?* [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Choose and check the resolution** (frame): no wiki element named. Choose a resolution that supports competing, evidence-bearing claims and state the criteria for judging.
+2. **Collect starting positions** (baseline): no wiki element named. Collect each learner's starting position in writing, with one reason for and one against.
+3. **Assign and prepare** (prepare): [Assigned Positions](../elements/assigned-positions.md). Assign positions or let teams prepare opposing interpretations, giving preparation time with sources.
+4. **Run the debate** (argue): [Structured Debate](../elements/structured-debate.md). Run openings, rebuttals and closings under moderation that keeps turns responsive to the other case.
+5. **Debrief and revise** (debrief): [Debrief](../elements/debrief.md). Debrief the reasoning and evidence use and collect a revised individual position.
+6. **Reobserve alone** (reobserve): no wiki element named. Have each learner write an individual argument on a new question at the stated horizon.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

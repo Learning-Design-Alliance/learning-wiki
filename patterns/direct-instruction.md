@@ -104,6 +104,14 @@ Ask for four facts when the brief omits them: **the learners' unaided attempt at
 - *Must the lesson be scripted for explicit teaching to work?* [Flexible and scripted first-grade interventions both effective](../claims/flexible-and-scripted-first-grade-interventions-both-effective.md) [+M]; [Lower adherence to scaffolding than to scripted components](../claims/scaffolding-lower-adherence-than-scripted-components.md) [~W]
 - *Does training teachers in an explicit-lesson model raise achievement by itself?* [ITIP lacks empirical evidence of improved achievement](../claims/itip-lacks-empirical-evidence-achievement.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit briefly** (elicit): no wiki element named. Learners make a short unaided first attempt and give their reasoning on a representative item before any explanation.
+2. **State goal and model** (model): [Modeling](../elements/modeling.md). The target is explained and a correct performance shown with its reasoning visible, pitched from the starting response rather than a fixed script.
+3. **Guide practice and check** (guide practice): [Guided Practice](../elements/guided-practice.md). Learners attempt comparable items with prompts and feedback while the reason behind each step is asked for and the help given is recorded.
+4. **Choose next activity** (decide next): no wiki element named. The next activity is chosen provisionally from the observation table, repeating matched probes where feasible.
+5. **Hand over and reobserve** (hand over): [Fading](../elements/fading.md). Prompts are withdrawn as unaided responses warrant and a new representative item is checked under the agreed aids, criterion and horizon.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

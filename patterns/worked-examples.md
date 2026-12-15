@@ -79,6 +79,14 @@ Ask for three facts when the brief omits them: **what a learner does on a first 
 - *For whom: how does the benefit change with prior knowledge?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
 - *How should learners move from studying examples to solving problems alone?* [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit briefly** (diagnose): no wiki element named. Asks for a first decision and justification before any worked answer is shown.
+2. **Select a bounded candidate** (select support): [Worked Examples](../elements/worked-examples.md). Considers a correct example with visible decision rationale when task-specific reasoning is weak.
+3. **Observe the process** (probe reasoning): no wiki element named. Asks which relation licenses a step or how a changed condition would alter it.
+4. **Choose the next activity provisionally** (decide): no wiki element named. Uses the observation table to pick the next action while treating interpretations as confounded and provisional.
+5. **Reobserve** (verify): [Practice](../elements/practice.md). Checks on a new representative task under the agreed aids and revises the interpretation if the response disagrees.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-09-30 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

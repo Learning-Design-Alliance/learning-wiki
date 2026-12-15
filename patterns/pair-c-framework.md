@@ -130,6 +130,16 @@ Do not report PAIR-C as significantly improving deep understanding or reducing m
 - *Does adding guidance to inquiry and simulation work improve what learners learn?* [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](../claims/guidance-improves-inquiry-learning-outcomes.md) [+M]
 - *Does instruction that names and confronts a science misconception change learners' conceptions more than standard exposition?* [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit** (surface priors): [Misconception Probes](../elements/misconception-probes.md). Each learner writes an explanation of the target phenomenon before any teaching, and the teacher sorts the explanations by causal structure.
+2. **Introduce dimensions** (present framework): [Direct instruction](../elements/direct-instruction.md). The teacher introduces the five PAIR-C dimensions on an intuitive case such as ant pheromone trails.
+3. **Contrast structures** (compare): [Comparing Cases](../elements/comparing-cases.md). A two-column table sets emergent against sequential causal structure, one row per dimension, filled from the learners' own step 1 explanations where possible.
+4. **Run simulation** (explore): [Simulation](../elements/simulation.md). Learners manipulate an agent-based model of the target with dimension-framed prompts and an annotated diagram marking agent-level events.
+5. **Structured reflection** (re-explain): [Model Revision](../elements/model-revision.md). Each learner rewrites their step 1 explanation with one sentence per dimension, then compares it with the original.
+6. **Answer misconceptions** (correct): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Each stated misconception from the elicitation is answered by naming the dimension it violates.
+7. **Compare new phenomenon** (transfer): [Comparing Cases](../elements/comparing-cases.md). Learners work a second case, then compare a new emergent phenomenon explicitly with the first to reach far transfer.
+
 ## Further evidence, not yet read against this model
 
 Every claim the earlier page cited is used in the model above: [the PAIR-C study](../claims/pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) [~M] (the earlier page marked it [~W]) and [contingent scaffolding](../claims/contingent-scaffolding-improves-learning.md) [+M]. Claims found in the search and read, but not used as core evidence:

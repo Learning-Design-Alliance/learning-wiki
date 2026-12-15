@@ -101,6 +101,14 @@ Ask for three facts when the brief omits them: **the setting** (taught classroom
 - *Does monitoring help without a way to act on it?* [Monitoring with a regulation strategy raised exam scores; monitoring alone did not](../claims/mrs-strategy-increased-exam-scores.md) [+W]
 - *Does it survive delivery by ordinary classroom teachers?* Not tested directly in the wiki; [teachers provide little explicit SRL support](../claims/teachers-provide-little-explicit-srl-support.md) [+W], so fidelity has to be observed.
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit briefly** (elicit baseline): no wiki element named. Ask for a short plan and a performance prediction before support, then score the task and record the gap.
+2. **Model the regulation** (model): no wiki element named. Show a worked example of goal-setting, criterion-checking, rating and next-action choice within the subject being studied.
+3. **Prompt at natural pauses** (scaffold): no wiki element named. Insert short task-specific planning, monitoring and evaluation prompts at task boundaries, with a named menu of next actions.
+4. **Choose the next activity provisionally** (decide): no wiki element named. Read each observation against the table and pick a provisional next action, repeating matched observations where feasible.
+5. **Reobserve, then reduce support** (fade support): [Fading](../elements/fading.md). Score a fresh representative task with fewer prompts and cut prompts only once choices and calibration hold without them.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Re-read against the model on 2026-10-19 (wave 2): the nine claims listed here and the 41 the overnight linker had added under a `## Claims` heading were read from their Evidence entries (50 distinct claims; four were already in the model). Thirty-eight moved into the model (the prompt and programme configurations, step 2, the observation table, the computer-based, low-prior-knowledge, AI and single-session rows, four new rows on self-judgement, low-guidance materials, teacher delivery and group regulation, and the evidence by question). The eight below were left here because they do not change a step, a row or a condition.

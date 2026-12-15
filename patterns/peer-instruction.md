@@ -89,6 +89,14 @@ Ask for three facts when the brief omits them: **whether a bank of conceptual qu
 - *How much comes from answering the question at all, before any discussion?* [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+W]
 - *Which questions to discuss: recall-level or higher-order?* [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](../claims/hocs-clickers-improve-locs-exam-performance.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Pose and vote** (elicit): [ConcepTest](../elements/conceptest.md). Pose a conceptual question and collect each learner's individual committed answer before any discussion, withholding the correct answer.
+2. **Decide whether to discuss** (gate): no wiki element named. Read the answer distribution as one observation to judge whether reasoning is worth exchanging, explaining, or a harder question.
+3. **Peer discussion** (confront): [Peer Discussion](../elements/peer-discussion.md). Have learners convince a neighbour of their answer by giving a reason, while the instructor circulates and samples what groups say.
+4. **Revote and isomorphic check** (reobserve): [Reassessment](../elements/reassessment.md). Collect a second individual answer, then, where the aim is understanding, pose a new isomorphic question answered alone to separate revision from copying.
+5. **Explain and recheck** (consolidate): no wiki element named. Explain why the stronger reasoning is stronger, address the distractors chosen, and recheck at the stated horizon, revising the design if observations disagree.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

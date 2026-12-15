@@ -95,6 +95,14 @@ Do not rank concept attainment against definition-first teaching from these clai
 - *Should labelled examples of confusable categories be mixed or presented one category at a time, and for which material?* [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](../claims/interleaving-improves-inductive-learning.md) [+M]
 - *Should novices be left to discover the target content without support?* [Unassisted discovery produces less learning than explicit instruction, while discovery enhanced with guidance outperforms other instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit and show labelled data** (elicit, present): [Non-Examples](../elements/non-examples.md). Collects each learner's starting sort, then presents the first labelled items with a framing question and a few candidate attributes in play.
+2. **State and test hypotheses** (hypothesize, test): [Comparing Cases](../elements/comparing-cases.md). Has learners state and test candidate attributes against each new item, answered only yes or no, with competing hypotheses kept in view.
+3. **Contrast near misses** (contrast): [Non-Examples](../elements/non-examples.md). Contrasts near misses differing on one attribute once the core rule is stable, mixing labelled instances of confusable neighbours.
+4. **Name and define** (name, define): [Direct instruction](../elements/direct-instruction.md). Has learners state the rule in their own words before the teacher supplies the conventional term and canonical definition, correcting wrong convergence.
+5. **Classify and apply** (apply): [Practice](../elements/practice.md). Has learners classify new unlabelled instances, including borderline ones, with feedback, then use the concept in a case or problem.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before the 2026-10-02 rewrite. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

@@ -85,6 +85,15 @@ Ask for three facts when the brief omits them: **what kind of prompt it is** (on
 - *Does a longer pause after a question, before anyone answers, improve the responses that follow?* [Reviews of classroom studies, read from their abstracts, associate longer teacher wait time with longer, higher-cognitive-level student responses, with no effect size recorded](../claims/increasing-wait-time-improves-response-quality.md) [+W]
 - *What does discussion do that explanation does not, and does more talk by itself improve understanding?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [~W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Pose the prompt** (initiates): [Discussion Prompt](../elements/discussion-prompt.md). The instructor poses the open question and states how long the protected pause will last.
+2. **Think alone** (protects): no wiki element named. Each learner thinks individually before anyone speaks, recording a written note or committed answer as the only pre-peer observation.
+3. **Pair exchange** (exchanges): [Peer Discussion](../elements/peer-discussion.md). Partners each give a reason and say where the two disagree rather than agree on an answer.
+4. **Share outward** (reports): no wiki element named. Pairs report to the larger group by a mode decided in advance: random reporter, written submission, or volunteers.
+5. **Synthesize** (synthesizes): no wiki element named. The instructor connects what was shared to the objective and addresses the alternatives that came up.
+6. **Reobserve alone** (reobserves): no wiki element named. Learners answer a new question or short written explanation alone, at the stated horizon, to check understanding.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

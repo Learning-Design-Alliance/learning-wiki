@@ -114,6 +114,14 @@ Do not rank the workshop model against direct instruction or whole-class practic
 
 - *Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* The studies are gathered on [Process Writing Improves Writing Quality](../claims/process-writing-improves-writing-quality.md) [+M].
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Connect** (orient): no wiki element named. Links today's teaching point to yesterday's work and to the unit's product.
+2. **Mini-lesson** (teach): no wiki element named. Teaches one strategy explicitly with a think-aloud demonstration and a quick partner try.
+3. **Work session** (practice): [Practice](../elements/practice.md). Learners work on their own pieces while the teacher confers with individuals and pulls a small group.
+4. **Mid-workshop teaching point** (reteach): no wiki element named. Stops the class to teach a problem several conferences showed, using one learner's work or error as the example.
+5. **Share and reflect** (share): [Whole-Class Sharing](../elements/whole-class-sharing.md). Learners show what they tried, the teacher names the strategy, and each writes tomorrow's goal.
+
 ## Further evidence, not yet read against this model
 
 Claims this page cited before the 2026-10-15 rewrite that are not used as core evidence above.

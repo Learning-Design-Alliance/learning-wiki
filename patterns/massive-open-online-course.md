@@ -120,6 +120,17 @@ Do not rank a MOOC against a campus or paid online course from these claims: non
 
 - *How many people who enrol in an open online course finish it, and where do they stop?* [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](../claims/moocs-low-completion-embodied-music-learning.md) [-W] gathers the reports of MOOC completion and of where online learners drop out.
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Enrol and choose a route** (orients): [Decision-Making](../elements/decision-making.md). States their purpose and weekly hours, then picks an audit or completion route.
+2. **Plan** (commits): no wiki element named. Writes the best outcome of finishing, the likeliest obstacle, and an if-then plan.
+3. **Study released segments** (acquires): [Practice Testing](../elements/practice-testing.md). Works through short video or reading segments and checks themselves with low-stakes quizzes.
+4. **Monitor progress** (regulates): no wiki element named. Returns to recurring planning and monitoring prompts, showing the week-1 plan back at the midpoint.
+5. **Discuss in forums** (elaborates): [Open-Ended Discussion](../elements/open-ended-discussion.md). Takes part in discussion seeded and summarised by a small staff in place of a teacher.
+6. **Peer-review open work** (assesses): [Peer Review](../elements/peer-review.md). Submits open work and reviews peers' work under rubric guidance with calibration.
+7. **Complete scored items** (measures): [Assess performance](../elements/assess-performance.md). Answers closed items that the platform scores automatically.
+8. **Final task and evaluation** (consolidates): [Performance-Based Assessment](../elements/performance-based-assessment.md). Carries out an individual final task, judged by what each learner came for, not only by completion.
+
 ## Further evidence, not yet read against this model
 <!-- Claims this page cited before the 2026-10-15 rewrite, and neighbouring claims found while converting it, which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence. -->
 Claims the earlier page cited, and neighbouring claims, that are not core evidence above. Each says what it is and how far it bears on this page.

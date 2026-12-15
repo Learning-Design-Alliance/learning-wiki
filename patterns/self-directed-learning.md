@@ -113,6 +113,15 @@ Do not rank this pattern against a teacher-directed course from these claims: no
 - *Does handing learners control over pace, path or tasks improve learning, and when?* [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [~S]
 - *Can the skills of directing one's own learning (goals, plans, monitoring, self-evaluation) be taught, and does teaching them raise outcomes?* [Self-regulated learning improves achievement](../claims/self-regulated-learning-improves-achievement.md) [+S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Probe readiness** (diagnose): [Self-Assessment](../elements/self-assessment.md). Probe what the learner can already plan and judge, then show the learner the gap.
+2. **Agree a written plan** (contract): [Goal Setting](../elements/goal-setting.md). Agree a written learning contract naming goals, if-then plans for obstacles, evidence of progress and dated checkpoints.
+3. **Teach the self-direction moves** (model): [Modeling](../elements/modeling.md). Model the self-direction moves on this course's material and prompt planning, monitoring and evaluation at natural pauses, paired with feedback.
+4. **Release control in stages** (release): [Learner Choice](../elements/learner-choice.md). Release choice in earned steps — pace first, then tasks and resources from a menu, then goals and evidence — moving on or stepping back by checkpoint criteria.
+5. **Scheduled check-ins** (monitor): [Self-Monitoring](../elements/self-monitoring.md). Hold brief scheduled check-ins against the plan at dated checkpoints.
+6. **Evaluate and plan the next cycle** (evaluate): [Self-Assessment](../elements/self-assessment.md). The learner evaluates the result against stated criteria, an outside check is compared with it, and the next cycle is planned.
+
 ## Further evidence, not yet read against this model
 
 Claims read for this rewrite but not used as core evidence above, or used only in one row; each says how far it bears on the page.

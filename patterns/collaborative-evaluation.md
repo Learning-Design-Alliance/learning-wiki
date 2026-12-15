@@ -117,6 +117,15 @@ Do not rank collaborative evaluation against individual peer review, self-assess
 - *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
 - *When the objects are online sources, which criteria should learners be taught to judge them by?* [Civic Online Reasoning Instruction Improves Evaluation](../claims/civic-online-reasoning-instruction-improves-evaluation.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Present object and criteria** (orient): [Comparing Cases](../elements/comparing-cases.md). Show two or three objects that differ in quality against three or four criteria with described levels.
+2. **Model one judgment** (demonstrate): [Modeling](../elements/modeling.md). Think aloud through one exemplar, from criterion to evidence to level.
+3. **Judge alone in writing** (commit): no wiki element named. Rate each object on each criterion and write one reason pointing to the object, with no talk.
+4. **Reveal and compare in groups** (negotiate): no wiki element named. Show all ratings at once, discuss only criteria where ratings differ, and record a judgment or reasoned disagreement.
+5. **Compare with the reference** (calibrate): [Feedback](../elements/feedback.md). Hear the reference judgment and its reasons and discuss where groups departed from it and why.
+6. **Check each learner alone** (verify): no wiki element named. Judge one new object alone, or revise one's own draft against the same criteria.
+
 ## Further evidence, not yet read against this model
 
 Claims the earlier page cited. Each keeps its old direction, capped by the claim's recorded evidence. None has been re-read for the model above; treat them as candidates for it, not as part of it.

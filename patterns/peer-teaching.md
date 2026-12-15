@@ -106,6 +106,17 @@ Do not rank peer teaching above adult small-group or one-to-one teaching from th
 
 - *Does structured, reciprocal peer tutoring such as PALS raise reading and mathematics for elementary learners, including those who struggle, over usual instruction?* [Peer-assisted instruction and small-group instruction by adults have large, robust short-term effect sizes for K-6 struggling students](../claims/peer-assisted-and-small-group-instruction-most-effective.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Form pairs** (pair): [Assess performance](../elements/assess-performance.md). Pairs learners by a starting task so each pair has one learner a little further along.
+2. **Teach the roles** (model): [Modeling](../elements/modeling.md). Hands out role cards and models one exchange with a deliberate error and the correction move.
+3. **Prepare to teach** (prepare): no wiki element named. Each learner marks the main idea, one example, and the question they expect to teach.
+4. **Teach to a responding partner** (teach): [Peer Teaching](../elements/peer-teaching.md). The learner teaches without notes and corrects the responding partner with the scripted move.
+5. **Swap roles** (swap): no wiki element named. The taught learner takes the teaching role for the same or the next part.
+6. **Monitor and correct** (monitor): [Provide Feedback](../elements/provide-feedback.md). The teacher samples two or three pairs and ends the round with the correct model for the whole class.
+7. **Check alone** (assess): [Assess performance](../elements/assess-performance.md). Each learner alone does a new passage, two new items, or a one-sentence written explanation.
+8. **Thin the scripts** (fade): [Fading](../elements/fading.md). Role cards and partner prompts thin across weeks until learners take over the questioning.
+
 ## Further evidence, not yet read against this model
 
 - [A descriptive report defines peer assisted learning and asserts, without a tested result, that it promotes knowledge construction, collaboration ability and interpersonal interaction](../claims/peer-assisted-learning-improves-learning-outcomes.md) [+W]: a definition from a descriptive report; does not test this pattern.

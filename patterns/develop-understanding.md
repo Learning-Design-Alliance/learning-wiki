@@ -110,6 +110,14 @@ Do not rank this pattern against explain-then-practise or discovery lessons from
 - *Does prompting learners to explain what they study or solve improve their understanding, and on which outcomes?* [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 - *Does naming and refuting the misconception help?* [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit prior thinking** (surface wrong ideas): no wiki element named. Ask for a private written prediction or explanation of a familiar case so wrong ideas surface before discussion.
+2. **Explain and refute** (teach and confront): [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md). Give a clear explanation with one representation, and where a common wrong idea exists, name it and show why it fails.
+3. **Guide with self-explanation** (guided practice): [Guided Practice](../elements/guided-practice.md). Work through worked cases then learner cases, each with a prompt to explain why the step follows, with contingent help.
+4. **Check and repair** (assess understanding): [Formative Assessment](../elements/formative-assessment.md). Have every learner answer a changed item with a prediction and reason, then repair what the answers show.
+5. **Connect the idea** (contrast and link): [Comparing Cases](../elements/comparing-cases.md). Put contrasting or surface-different cases side by side for learners to compare, then link to earlier and later topics.
+
 ## Further evidence, not yet read against this model
 
 Claims this page cited before the 2026-10-05 rewrite and not used as core evidence above.

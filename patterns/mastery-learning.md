@@ -101,6 +101,17 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 - *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Mastery learning implementation did not reduce material covered or instructional pace, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **State the criterion** (sets criterion): no wiki element named. Names the capability, representative task, cut score, permitted aids and a parallel recheck form, and tells learners what the criterion is.
+2. **Teach and practise** (instructs): no wiki element named. Delivers the unit's instruction and practice, recording what each learner actually received.
+3. **Unit check** (assesses): no wiki element named. Elicits a unit-check response and scores it against the criterion, recording the reasoning or error.
+4. **Interpret shortfall** (diagnoses): [Formative Assessment](../elements/formative-assessment.md). Chooses a probe that separates competing explanations of the shortfall and records which remain.
+5. **Correct responsively** (corrects): no wiki element named. Changes the form of instruction to address what the response showed, rather than replaying the unit.
+6. **Parallel recheck** (rechecks): [Reassessment](../elements/reassessment.md). Rechecks the capability on a parallel task with changed surface features and at least one relevant condition.
+7. **Advancement decision** (gates): no wiki element named. Advances on criterion or by the agreed rule when the attempt or time limit is reached, recording any unresolved gap.
+8. **Reobserve later** (reobserves): no wiki element named. Checks the earlier capability at the start of the dependent unit or at the stated delayed horizon.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

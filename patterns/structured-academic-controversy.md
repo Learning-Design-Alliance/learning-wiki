@@ -102,6 +102,17 @@ Do not rank SAC against debate, Socratic seminar or discussion from these claims
 - *Does structured argument with peers improve learners' individual argument and content learning?* [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [~M]
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Choose and check the question** (sets the controversy): no wiki element named. Select a contested question that admits at least two defensible, evidence-bearing positions, or do not run the pattern.
+2. **Collect starting positions** (captures prior views): [Individual Response](../elements/individual-response.md). Have each learner write one position with one reason for and one against, to compare against later.
+3. **Form pairs and prepare** (assigns sides): [Assigned Positions](../elements/assigned-positions.md). Put learners in groups of four, assign each pair a position, and give a source pack covering both sides.
+4. **Present, listen and restate** (ensures fair hearing): [Peer Discussion](../elements/peer-discussion.md). Have each pair present while the listening pair restates the other's best argument until the presenters accept it.
+5. **Open discussion** (tests the evidence): [Rebuttals](../elements/rebuttals.md). Let the group challenge the evidence rather than the people, with the facilitator watching whether talk engages the other case.
+6. **Reverse positions** (argues the other side): [Role Reversal](../elements/role-reversal.md). Have each pair argue the side it has just heard, adding at least one point the other pair did not make.
+7. **Write a joint conclusion** (synthesizes together): no wiki element named. Drop advocacy and write a joint conclusion stating points of agreement, unresolved tension, and the best-supported judgment.
+8. **Check each learner individually** (verifies individual learning): [Reassessment](../elements/reassessment.md). Ask each learner alone for a revised position, the strongest point against it, and what changed.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

@@ -139,6 +139,15 @@ Do not rank structured peer review against teacher comments from these claims: t
 - *Do several peer reviews help the revision more than one expert's?* Only one small experiment in the wiki: [SWoRD](../claims/multiple-peer-reviews-beat-single-expert-reviewer-sword.md) [+W]
 - *Can peer scores be trusted, and what biases them?* [Peer accuracy in secondary writing](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]; [MOOC grader bias by attainment](../claims/grader-grade-relates-to-grading-reliability.md) [~W]; [own-country favouritism](../claims/in-group-favoritism-peer-grading-country.md) [~W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Collect a revisable draft** (schedules revision time): [Submission](../elements/submission.md). Collect a draft that can still change, with time to revise before the final deadline.
+2. **Calibrate on an anchor draft** (builds shared standards): [Expert Modeling](../elements/expert-modeling.md). Watch the teacher think aloud through an anchor draft, then write comments on a second anchor and compare with the teacher's.
+3. **Review peers' drafts** (gives criterion-referenced comments): [Peer Review](../elements/peer-review.md). Read two or three peers' drafts and write comments that name a criterion, point to a place and suggest a change.
+4. **Write a revision plan** (decides what to act on): no wiki element named. Read the comments, decide which to act on and write a revision plan.
+5. **Revise the work** (improves the draft): [Revision](../elements/revision.md). Revise the draft in line with the plan before the work is judged.
+6. **Reflect on next draft** (transfers to own work): no wiki element named. Both author and reviewer reflect on what they will do differently in their own next draft.
+
 ## Further evidence, not yet read against this model
 
 Claims the earlier page cited, and others that bear on it, not used as core evidence above. Each was re-read against this model on 2026-10-15 or 2026-10-19 and found not to bear on a step or a row; each label says what it is and how far it bears.

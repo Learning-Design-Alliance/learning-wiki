@@ -102,6 +102,13 @@ Ask for four facts when the brief omits them: **the simplest whole task a learne
 - *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
 - *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit on a simple whole task** (diagnose placement): [Whole-task performance](../elements/whole-task-performance.md). Before instruction, the learner attempts the simplest representative whole task, with reasoning and every help, which places them in a task class.
+2. **Task class with fading support** (supported practice): [Fading](../elements/fading.md). The learner works varied whole tasks of one class as support starts high (worked, then completion tasks) and is withdrawn, with supportive information alongside and procedural information just in time.
+3. **Selective part-task practice** (automate routines): [Part-task practice](../elements/part-task-practice.md). Only where whole-task practice leaves a routine too slow and plausibly blocking, the learner practises that routine in isolation until fluent.
+4. **Reobserve before moving on** (assess readiness): no wiki element named. The learner does an unsupported, varied task of the current class under the agreed rubric, which decides whether to move to a more complex class, stay, or adjust support provisionally.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Every claim this page cited before the rewrite has been read against the model and appears above, so none is listed here.

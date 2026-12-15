@@ -116,6 +116,14 @@ Ask for four facts when the brief omits them: **can learners generate partial so
 - *For which outcomes: basic knowledge, application and transfer, or professional skills?* [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]; a meta-synthesis adds [skill development and student and teacher satisfaction](../claims/pbl-superior-skill-development-satisfaction.md) [+W]
 - *Where is the research on PBL thin?* [A review found considerable research on flexible knowledge, problem solving and self-directed learning, little on collaboration and motivation, and minimal outside medical and gifted education](../claims/pbl-evidence-uneven-across-goals.md) [~W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit briefly** (elicit framing): no wiki element named. Present the problem and ask each learner, not only the group, for a first framing of what they know and need to learn, recorded as a learning exposure.
+2. **Choose guidance level** (calibrate guidance): no wiki element named. Set the guidance level provisionally, defaulting to explicit content before or alongside the problem for task-specific novices.
+3. **Run the problem phase** (facilitated inquiry): [Problem-Based Learning](../elements/problem-based-learning.md). Run the problem with contingent facilitation, increasing support when a learner or group is stuck and reducing it as they progress.
+4. **Consolidate** (consolidate): no wiki element named. Teach the canonical idea explicitly, building on and contrasting with the solutions learners produced.
+5. **Reobserve individually** (assess individually): no wiki element named. Reobserve each learner on a new problem or changed condition, scored separately for concept, transfer and procedure, revising if the response disagrees.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

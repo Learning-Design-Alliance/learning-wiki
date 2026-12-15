@@ -113,6 +113,14 @@ Do not claim the four-question routine improves learning over reading or discuss
 - *Do task-specific reflection prompts produce better learning or reflection than an open invitation to write?* [Reflective Practice Improves Outcomes When Structured](../claims/reflective-practice-improves-outcomes-when-structured.md) [+S]
 - *Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* [Writing To Learn Improves Understanding](../claims/writing-to-learn-improves-understanding.md) [+S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Bounded experience** (ground): no wiki element named. Choose a bounded experience or text and name the one or two content ideas the answers must reach.
+2. **What have you experienced, read or heard?** (account): no wiki element named. Each learner gives a short account of the experience and checks it against the source with a partner or the text.
+3. **What do you feel or think about it?** (connect): [Integration](../elements/integration.md). Learners give a personal response and connect the experience to their life, work or other subjects.
+4. **What have you learned?** (state idea): [Summarization and Synthesis](../elements/summarization-and-synthesis.md). The learner states the content idea in their own words with a content-specific prompt, checked against the criterion and corrected.
+5. **What more might be learned?** (carry forward): [Question Formulation](../elements/question-formulation.md). The learner forms a question of what more might be learned and needs to be known, carried into the next session.
+
 ## Further evidence, not yet read against this model
 
 The old page cited no claims. These were read for this rewrite and bear on parts of the routine, but are not used as core evidence above.

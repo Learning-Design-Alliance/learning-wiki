@@ -130,6 +130,15 @@ Do not rank this pattern against direct instruction, case-based learning or simu
 - *Does reflection after the task improve learning, and does the way it is prompted and structured matter?* [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](../claims/reflective-practice-evidence-mixed-in-professional-education.md) [~M]
 - *Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?* [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Probe and prepare** (prepare): [Formative Assessment](../elements/formative-assessment.md). Run a starting probe, state the noticing focus in one sentence, recall the previous loop's rule, and demonstrate or narrow if learners cannot name the first move.
+2. **Concrete experience** (experience): no wiki element named. Learners do the task with minimal intervention so real outcomes, including mistakes, can occur within a scope where a mistake is safe.
+3. **Debrief straight after** (reflect): [Debrief](../elements/debrief.md). Run specific written-then-discussion prompts — what did you expect, what happened, where did they differ, why — never deferred to a later week.
+4. **State the principle** (conceptualize): [Concept Map](../elements/concept-map.md). Each learner writes the rule the experience illustrates and links it to the formal term, or maps it, before the instructor confirms, corrects or completes it.
+5. **Changed attempt with feedback** (apply): [Practice](../elements/practice.md). Learners apply the stated rule to a new, structurally similar situation that differs in surface and get feedback on whether the rule held.
+6. **Re-enter and fade across loops** (fade): [Fading](../elements/fading.md). The changed attempt's result and stated rule open the next loop, with demonstration, free variables and debrief support reduced across four to six loops.
+
 ## Further evidence, not yet read against this model
 <!-- Claims this page cited before the 2026-10-05 rewrite which are not used as core evidence above, plus one found while converting. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap). None has been re-read for the sequence above, so treat them as candidates, not as part of it. -->
 Claims this page cited before the 2026-10-05 rewrite and not used as core evidence above. Each says what it is and how far it bears on the pattern.

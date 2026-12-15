@@ -114,6 +114,14 @@ Do not rank lecture against named alternatives from these claims by their effect
 - *Does replacing part of lecture with active learning raise exam scores and pass rates?* [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [-S]
 - *Does class time spent with learners talking, explaining and discussing, rather than listening, change what they think about and understand, and does more talk alone do it?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Assigned pre-class study** (prepare): [Assigned Readings](../elements/assigned-readings.md). Study 20–40 minutes of assigned reading or worked problems with three to five check questions before the lecture that uses them.
+2. **Segmented lecture with response tasks** (explain): [Lectures](../elements/lectures.md). Receive the content in three 10–15 minute segments, each followed by 2–5 minutes in which every learner answers, predicts, or explains a point to a neighbour.
+3. **Branch on the check answers** (decide): [Formative Assessment](../elements/formative-assessment.md). Answer each segment's check so the class moves on, re-hears the point with a different example, or discusses answers in pairs before being asked again.
+4. **Learner-written summary** (summarize): [Retrieval Practice](../elements/retrieval-practice.md). Write the session's main point and one question in the closing two to three minutes.
+5. **Follow-up outside the lecture** (follow up): [Discussion Sections](../elements/discussion-sections.md). Pursue the thought, attitude and skill objectives in discussion sections, problem sets or practice, plus a short weekly low-stakes quiz on the lectured content.
+
 ## Further evidence, not yet read against this model
 
 Claims this page cited before the 2026-10-14 rewrite that are not used as core evidence above. Each keeps its old direction, capped by its recorded evidence.

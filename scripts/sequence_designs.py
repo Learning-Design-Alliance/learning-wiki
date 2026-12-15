@@ -27,6 +27,7 @@ and a batch pays only for designs it has not judged.
 
     python3 scripts/sequence_designs.py --all [--limit N] [--dry-run] [--pack-catalog <spec>/knowledge/pack-catalog.json]
     python3 scripts/sequence_designs.py --new        # untracked designs (run_scrape_batch)
+    python3 scripts/sequence_designs.py --patterns   # patterns without `## Phases and elements`
     python3 scripts/sequence_designs.py designs/<slug>.md ...
 """
 import argparse
@@ -147,7 +148,53 @@ def write_sequence(path: Path, phases, principles, etitles, ptitles) -> bool:
     return True
 
 
-def run(paths, dry, workers, pack_catalog):
+# ---------------------------------------------------------------- patterns (2026-12-15)
+# The 76 mined patterns were written with `## Phases and elements`; the 54 written before them describe their
+# sequence in prose (`## Sequence and conditional policy`, or `## Observation and adaptation` and `## Design
+# Decisions` on the two oldest), and 10 of them named an element. --patterns gives each the same block, by the
+# same two-model, quote-checked route as a design, read from those sections only.
+PATTERN_SECTIONS = ("Description and scope", "Description", "Sequence and conditional policy",
+                    "Observation and adaptation", "Design Decisions", "Elements and limits", "Elements")
+PHASES_NOTE = ("<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs"
+               " and components that realise it. Written by sequence_designs.py --patterns where two models agreed"
+               " on the element; each phase is quoted from this page's sequence. -->")
+
+
+def pattern_text(path: Path, n=7000) -> str:
+    t = re.sub(r"<!--.*?-->", "", path.read_text(encoding="utf-8").split("\n---", 1)[-1], flags=re.S)
+    parts, seen = [], set()
+    for m in re.finditer(r"^## (.+?)\s*\n(.*?)(?=^## |\Z)", t, re.S | re.M):
+        head = m.group(1).strip()
+        if head in PATTERN_SECTIONS and head not in seen:
+            seen.add(head)
+            parts.append(f"## {head}\n{m.group(2).strip()}")
+    return "\n\n".join(parts)[:n]
+
+
+def write_pattern_phases(path: Path, phases, etitles) -> bool:
+    text = path.read_text(encoding="utf-8")
+    if re.search(r"^## Phases and elements\s*$", text, re.M):
+        return False
+    block = ["## Phases and elements", PHASES_NOTE]
+    for i, p in enumerate(phases, 1):
+        el = f"[{etitles[p['element']]}](../elements/{p['element']}.md)" if p.get("element") else "no wiki element named"
+        does = str(p.get("does") or "").strip().rstrip(".")
+        block.append(f"{i}. **{str(p.get('phase')).strip()}** ({str(p.get('role')).strip()}): {el}. "
+                     f"{does[:1].upper() + does[1:]}.")
+    block.append("")
+    lines = text.split("\n")
+    at = None
+    for head in ("## Further evidence, not yet read against this model", "## Related Patterns", "## Examples",
+                 "## Key Sources"):
+        if head in lines:
+            at = lines.index(head)
+            break
+    lines[at if at is not None else len(lines):at if at is not None else len(lines)] = block
+    path.write_text("\n".join(lines))
+    return True
+
+
+def run(paths, dry, workers, pack_catalog, patterns=False):
     elements, principles = canonical("elements"), canonical("principles")
     packed = set()
     if pack_catalog:
@@ -155,8 +202,12 @@ def run(paths, dry, workers, pack_catalog):
     eids, pids = sorted(elements), sorted(principles)
     ev = ldp.embed([f"{elements[e]['title']}. {elements[e]['desc']}" for e in eids])
     pv = ldp.embed([f"{principles[p]['title']}. {principles[p]['desc']}" for p in pids])
-    todo = [p for p in paths if not has_sequence(p.read_text(encoding="utf-8"))]
-    texts = {p.stem: ldp.page_text(p) for p in todo}
+    if patterns:
+        todo = [p for p in paths if not re.search(r"^## Phases and elements\s*$", p.read_text(encoding="utf-8"), re.M)]
+        texts = {p.stem: pattern_text(p) for p in todo}
+    else:
+        todo = [p for p in paths if not has_sequence(p.read_text(encoding="utf-8"))]
+        texts = {p.stem: ldp.page_text(p) for p in todo}
     print(f"{len(paths)} designs, {len(todo)} without a sequence; embedding", flush=True)
     dvec = dict(zip([p.stem for p in todo], ldp.embed([texts[p.stem][:2000] for p in todo]))) if todo else {}
     decided = {}
@@ -169,7 +220,7 @@ def run(paths, dry, workers, pack_catalog):
 
     def one(path):
         slug, design = path.stem, texts[path.stem]
-        key = f"{slug}|{hashlib.sha1(design.encode()).hexdigest()[:12]}"
+        key = f"{'pattern:' if patterns else ''}{slug}|{hashlib.sha1(design.encode()).hexdigest()[:12]}"
         if key in decided:
             return decided[key], False
         near_e = [eids[j] for j in ldp.nearest(dvec[slug], ev, K_ELEMENTS)]
@@ -178,7 +229,12 @@ def run(paths, dry, workers, pack_catalog):
         etxt = "\n".join(f"- {e}: {elements[e]['title']}. {elements[e]['desc']}"
                          + (" (a course component exists for it)" if e in packed else "") for e in cand_e)
         ptxt = "\n".join(f"- {p}: {principles[p]['title']}" for p in cand_p)
-        a, c1 = ldp.ask(DRAFT.format(design=design, elements=etxt, principles=ptxt), MODEL_A, 8000)
+        draft = DRAFT.format(design=design, elements=etxt, principles=ptxt)
+        if patterns:
+            draft = draft.replace("Below is a DESIGN page: one setting's course or lesson sequence.",
+                                  "Below is a PATTERN page: a reusable design, general across settings.").replace(
+                "Write the design's sequence", "Write the pattern's sequence").replace("DESIGN PAGE:", "PATTERN PAGE:")
+        a, c1 = ldp.ask(draft, MODEL_A, 16000 if patterns else 8000)
         hay = norm(design)
         phases, dropped = [], 0
         for ph in (a or {}).get("phases") or []:
@@ -197,7 +253,9 @@ def run(paths, dry, workers, pack_catalog):
         conf, c2 = (None, 0.0)
         with_el = [(i, ph) for i, ph in enumerate(phases, 1) if ph.get("element")]
         if with_el or props:
-            conf, c2 = ldp.ask(CHECK.format(
+            chk = CHECK if not patterns else CHECK.replace("DESIGN page's", "PATTERN page's").replace(
+                "THIS design", "THIS pattern").replace("DESIGN PAGE:", "PATTERN PAGE:")
+            conf, c2 = ldp.ask(chk.format(
                 design=design,
                 phases="\n".join(f"{i}. {ph['phase']} ({ph.get('role')}): element {ph['element']} "
                                  f"({elements[ph['element']]['title']}) | {ph.get('does')} | quote: \"{ph.get('quote')}\""
@@ -227,7 +285,12 @@ def run(paths, dry, workers, pack_catalog):
                 if rec["complete"]:
                     out.write(json.dumps(rec) + "\n")
                     out.flush()
-            if any(p.get("element") for p in rec["phases"]):
+            if any(p.get("element") for p in rec["phases"]) and patterns:
+                linked_el += 1
+                if not dry and write_pattern_phases(ROOT / "patterns" / f"{rec['design']}.md", rec["phases"],
+                                                    {e: elements[e]["title"] for e in elements}):
+                    written += 1
+            elif any(p.get("element") for p in rec["phases"]):
                 linked_el += 1
                 if not dry and write_sequence(ROOT / "designs" / f"{rec['design']}.md", rec["phases"],
                                               rec["principles"],
@@ -244,13 +307,16 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("designs", nargs="*")
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--patterns", action="store_true", help="patterns without `## Phases and elements` (not designs)")
     ap.add_argument("--new", action="store_true")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--workers", type=int, default=16)
     ap.add_argument("--pack-catalog", help="learning-design-spec's knowledge/pack-catalog.json (read only)")
     a = ap.parse_args()
-    if a.all:
+    if a.patterns:
+        paths = sorted(p for p in (ROOT / "patterns").glob("*.md") if p.stem != "index")
+    elif a.all:
         paths = sorted(p for p in (ROOT / "designs").glob("*.md") if p.stem != "index")
     elif a.new:
         out = subprocess.run(["git", "ls-files", "--others", "--exclude-standard", "designs"], cwd=ROOT,
@@ -263,7 +329,7 @@ def main():
         random.Random(20261215).shuffle(paths)
         paths = paths[:a.limit]
     if paths:
-        run(paths, a.dry_run, a.workers, a.pack_catalog)
+        run(paths, a.dry_run, a.workers, a.pack_catalog, a.patterns)
 
 
 if __name__ == "__main__":

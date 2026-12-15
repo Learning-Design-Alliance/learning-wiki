@@ -115,6 +115,13 @@ Ask for four facts when the brief omits them: **what is the mentor's caseload an
 - *Who uses on-demand help?* [Help seeking and MOOC certification](../claims/help-seeking-negative-predictor-mooc-goal-attainment.md) [~M]; [drop-in tutorial attendance](../claims/drop-in-tutorials-improve-p1y-marks.md) [~M]; [tutoring-centre visits by student group](../claims/minority-students-more-tutoring-visits-lower-gpas.md) [~M]; [help seekers and passing after a lecture](../claims/help-seekers-less-likely-pass-assessment-after-lecture.md) [~M]; [human help-seeking as LLMs arrived](../claims/help-seeking-decline-then-rise-dura-semester.md) [~M]; [help seeking and AI dependency](../claims/effort-regulation-buffers-help-seeking-predicts-ai-dependency.md) [~M]
 - *How should a mentor's queue be served?* [new students first raised the share helped](../claims/nsf-strategy-increases-helped-students-busy-normal-queues.md) [+W]; [no change in resolved requests or wait](../claims/scheduling-strategy-no-effect-resolved-requests-wait-time.md) [~W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Planning contact** (plan): no wiki element named. Before or in the first week, the learner writes an open-ended plan with expected obstacles and if–then responses, and a mentor replies personally within the week.
+2. **Scheduled check-ins** (monitor): [Coaching](../elements/coaching.md). A short scheduled contact at each of the first two milestones names what the learner has done and the next concrete step, while signal thresholds and an alert budget are set for outreach.
+3. **Triggered outreach** (intervene): [Learning Analytics-Driven Feedback](../elements/learning-analytics-feedback.md). When a signal fires, a message names what the data show, points to the specific activities or help to use, and offers a person, with a mentor taking any reply about planning, motivation or a failed task.
+4. **On-demand help** (support): [Provide Feedback](../elements/provide-feedback.md). Routine questions and practice hints go to automated or AI help available at any hour, while a mentor gives feedback on graded performance work and takes anything about pace, wellbeing or withdrawal.
+
 ## Further evidence, not yet read against this model
 
 Claims read against the model on 2026-10-19 that do not change it; each keeps the marker its recorded evidence allows. The other 31 claims once listed here are now used above. New links the linker adds below are still unread.

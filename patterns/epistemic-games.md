@@ -106,6 +106,15 @@ Do not rank epistemic games against case-based learning, direct instruction or w
 - *Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+M]
 - *Can what a learner has learned in an epistemic game be measured reliably from the record of play?* [Defining and quantifying reliability and measurement error is particularly challenging in epistemic games for three principal reasons](../claims/reliability-challenges-epistemic-games.md) [~W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **In-fiction brief** (orient): no wiki element named. A directive from inside the world frames the whole unit and names the product due and who will judge it.
+2. **Act in role** (decide): [Role-Playing](../elements/role-playing.md). Learners make the practice's decisions in role while mentor characters model one decision, answer in role, and prompt what a planner would check.
+3. **Consequence feedback** (respond): no wiki element named. Every decision draws an in-fiction consequence plus an explanation of why it followed.
+4. **Debrief** (connect): [Integration](../elements/integration.md). A debrief names the epistemic frame learners practised and ties it to the real practice.
+5. **Harder cases** (fade support): [Fading](../elements/fading.md). The cycle repeats on harder, less typical cases as mentor prompts and modelled decisions are withdrawn.
+6. **Final product** (perform): no wiki element named. Learners deliver a final product to a realistic audience inside the fiction.
+
 ## Further evidence, not yet read against this model
 
 The earlier page cited no claims. These claim pages concern how play in an epistemic game can be scored; they bear on assessment design, not on whether epistemic games produce learning, and none studied real learners.

@@ -109,6 +109,15 @@ Do not rank Fostering Communities of Learning against direct instruction, cooper
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 - *Does modelling strategies and handing the lead to learners improve reading comprehension, and on which measures?* [Reciprocal Teaching Improves Reading Comprehension](../claims/reciprocal-teaching-improves-reading-comprehension.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Launch theme and starting check** (Launch & diagnose): no wiki element named. Introduce the shared theme with a short teacher-led overview and a whole-class question, then give the individual starting check with individual targets.
+2. **Form research groups** (Assign expertise): [Expert Groups](../elements/expert-groups.md). Form research groups of 3-4 with one subtopic each, telling members from the start that they will teach it.
+3. **Research with reciprocal teaching** (Build comprehension): [Reciprocal Teaching](../elements/reciprocal-teaching.md). Read the group's sources through the four reciprocal-teaching moves, with the lead handed from teacher to learner across cycles.
+4. **Teach in jigsaw groups** (Teach peers): [Jigsaw](../elements/jigsaw.md). Re-form groups so each holds one expert per subtopic, and each expert teaches their part through the structured protocol.
+5. **Individual check with group recognition** (Check & reward): no wiki element named. Give a short individual quiz or explanation on all subtopics and base the team's recognition on members' improvement over the starting check.
+6. **Shared task and next cycle** (Apply & reflect): no wiki element named. Set a shared task that needs every part, then reflect and decide the next cycle.
+
 ## Further evidence, not yet read against this model
 
 Read against the model on 2026-10-19. Of the eleven claims listed here then, ten are now used above: contingent scaffolding and self-explanation (already in the sequence and the progression), self-monitoring and specific goals (steps 6 and 1), active participation and the critique of nonparticipation (the observation table's row on members who contribute nothing), and the four professional-learning-community claims (the adults-at-work row). What stays here does not change the model.

@@ -119,6 +119,15 @@ Do not rank SEL against academic instruction from these claims: none compares th
 - *Does explicit teaching of a social skill add to reinforcing it?* [Taking Part training](../claims/taking-part-training-increases-sharing-behaviors.md) [+W]
 - *Does the school's climate limit what SEL lessons can achieve?* [SEL requires educative, inclusive environments](../claims/sel-requires-educative-inclusive-environments.md) [~W]; [belonging interventions](../claims/belonging-interventions-improve-outcomes.md) [~M], carried from college entry
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Explicit instruction** (teaches skill): [Direct instruction](../elements/direct-instruction.md). Names and teaches one skill at a time in explicit steps.
+2. **Modelling** (demonstrates aloud): [Modeling](../elements/modeling.md). The adult narrates their own regulation so learners observe the skill performed.
+3. **Structured rehearsal** (practises safely): [Guided Practice](../elements/guided-practice.md). Learners rehearse the skill in low-stakes structured practice with feedback, first on supplied scenarios, then on their own class life while the adult coaches.
+4. **Coached real use** (applies skill): [Provide guidance](../elements/provide-guidance.md). Learners use the skill inside real academic and social work while the adult coaches in the moment.
+5. **Reflection** (consolidates): no wiki element named. Learners look back on what they did with the skill.
+6. **Cueing across settings** (transfers): [Fading](../elements/fading.md). The skill is cued across settings, prompts withdrawn one at a time, until it is used unprompted.
+
 ## Further evidence, not yet read against this model
 
 Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which are not core evidence above. Each marker is capped by the claim's recorded evidence.

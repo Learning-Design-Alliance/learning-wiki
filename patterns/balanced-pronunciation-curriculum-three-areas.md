@@ -111,6 +111,15 @@ Do not rank a balanced three-area curriculum against a segmental-only or prosody
 - *Does explicit pronunciation instruction improve pronunciation, and does the gain carry into spontaneous speech?* [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](../claims/explicit-communicative-pronunciation-instruction-works.md) [+S]
 - *Which areas of pronunciation does computer-assisted (ASR) practice improve, and how much practice does it take?* [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](../claims/capt-strong-segmentals-weak-prosody.md) [~S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Diagnose spontaneous speech** (diagnose): [Formative Assessment](../elements/formative-assessment.md). Record each learner's spontaneous sample, read-aloud and perception check to find which errors stop understanding.
+2. **Choose a short feature list** (select features): no wiki element named. Pick three to five features, at least one from each area, ranked by how much each error disrupts understanding.
+3. **Teach one feature at a time** (teach explicitly): [Direct instruction](../elements/direct-instruction.md). Run each feature through a hear-it, say-it-under-control, guided-exchange cycle in each lesson's 10–15 minutes.
+4. **Self-practice with ASR** (drill): [Drill & Practice](../elements/drill-practice.md). Read target sentences to the tool, compare the transcript with the text, and repeat the words it misrecognises.
+5. **Use in communicative tasks** (apply): no wiki element named. Use the targeted feature in meaning-focused, communicative tasks.
+6. **Re-observe and revise the list** (reassess): [Formative Assessment](../elements/formative-assessment.md). Re-observe spontaneous speech with the same prompt and revise the feature list.
+
 ## Further evidence, not yet read against this model
 
 Claims bearing on pronunciation teaching that were read for this rewrite but are not part of the model above.
