@@ -1,0 +1,60 @@
+{"id": "e001", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "self-directed-learning", "title": "Self-Directed Learning"}, "split": "test"}
+{"id": "e002", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "clear-structure", "title": "Clear Structure"}, "split": "test"}
+{"id": "e003", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "collaborative-problem-solving", "title": "Collaborative Problem-Solving"}, "split": "test"}
+{"id": "e004", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "transfer-of-learning", "title": "Transfer of Learning"}, "split": "test"}
+{"id": "e005", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "standardized-test-fairness-and-bias", "title": "Standardized Test Fairness and Bias"}, "split": "test"}
+{"id": "e006", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "flipped-classroom", "title": "Flipped Classroom"}, "split": "test"}
+{"id": "e007", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "guided-discovery", "title": "Guided Discovery"}, "split": "test"}
+{"id": "e008", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "authentic-assessment", "title": "Authentic Assessment"}, "split": "test"}
+{"id": "e009", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "jigsaw", "title": "Jigsaw"}, "split": "test"}
+{"id": "e010", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "guided-inquiry", "title": "Guided Inquiry"}, "split": "test"}
+{"id": "e011", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "digital-learning", "title": "Digital Learning"}, "split": "test"}
+{"id": "e012", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "peer-assessment", "title": "Peer Assessment"}, "split": "test"}
+{"id": "e013", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "frequent-cumulative-testing-cycle", "title": "Frequent Cumulative Testing Cycle"}, "split": "test"}
+{"id": "e014", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "progress-tracking", "title": "Progress Tracking"}, "split": "test"}
+{"id": "e015", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "ask-experts", "title": "Ask Experts"}, "split": "test"}
+{"id": "e016", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "explicit-instruction-vocabulary", "title": "Explicit Instruction: Vocabulary"}, "split": "test"}
+{"id": "e017", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "discussion-sections", "title": "Discussion Sections"}, "split": "test"}
+{"id": "e018", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "text-chats", "title": "Text Chats"}, "split": "test"}
+{"id": "e019", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "worked-examples", "title": "Worked Examples"}, "split": "test"}
+{"id": "e020", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "case-to-authentic-practice-progression", "title": "Case-to-Authentic-Practice Progression"}, "split": "test"}
+{"id": "e021", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "generate-compare-revise-cycles", "title": "Generate-Compare-Revise Cycles"}, "split": "test"}
+{"id": "e022", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "traditional-lecture-based-instruction", "title": "Traditional Lecture-Based Instruction"}, "split": "test"}
+{"id": "e023", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "group-work", "title": "Group Work"}, "split": "test"}
+{"id": "e024", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "sequencing", "title": "Sequencing"}, "split": "test"}
+{"id": "e025", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "conceptual-overviews", "title": "Conceptual Overviews"}, "split": "test"}
+{"id": "e026", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "dialogic-deliberation-of-authentic-controversial-issues", "title": "Dialogic Deliberation of Authentic Controversial Issues"}, "split": "test"}
+{"id": "e027", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "rubrics", "title": "Rubrics"}, "split": "test"}
+{"id": "e028", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "mnemosyne-flashcard-review-logs", "title": "Mnemosyne Flashcard Review Log Data"}, "split": "test"}
+{"id": "e029", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "quizzes", "title": "Quizzes"}, "split": "test"}
+{"id": "e030", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "drill-practice", "title": "Drill & Practice"}, "split": "test"}
+{"id": "e031", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "service-learning", "title": "Service-Learning"}, "split": "test"}
+{"id": "e032", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "authentic-audiences-purposes", "title": "Authentic Audiences & Purposes"}, "split": "test"}
+{"id": "e033", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "multimedia-learning", "title": "Multimedia Learning"}, "split": "test"}
+{"id": "e034", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "student-led-ieps", "title": "Student-Led IEPs"}, "split": "test"}
+{"id": "e035", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "pairing-non-examples-with-examples", "title": "Pairing Non-examples with Examples"}, "split": "test"}
+{"id": "e036", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "case-based-learning", "title": "Case-Based Learning"}, "split": "test"}
+{"id": "e037", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "assumption-surfacing-and-revision", "title": "Assumption Surfacing and Revision"}, "split": "test"}
+{"id": "e038", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "act", "title": "Act"}, "split": "test"}
+{"id": "e039", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "integrated-discipline-project-curriculum", "title": "Integrated-Discipline Project Curriculum"}, "split": "test"}
+{"id": "e040", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "learning-mechanic", "title": "Learning Mechanic"}, "split": "test"}
+{"id": "e041", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "jigsaw-learning", "title": "Jigsaw Learning"}, "split": "test"}
+{"id": "e042", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "flexible-grouping", "title": "Flexible Grouping"}, "split": "test"}
+{"id": "e043", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "predict-observe-explain-cycle", "title": "Predict\u2013Observe\u2013Explain (POE) Cycle"}, "split": "test"}
+{"id": "e044", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "segmenting", "title": "Segmenting Principle"}, "split": "test"}
+{"id": "e045", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "direct-instruction", "title": "Direct Instruction"}, "split": "test"}
+{"id": "e046", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "investigate", "title": "Investigate"}, "split": "test"}
+{"id": "e047", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "metaphors", "title": "Metaphors"}, "split": "test"}
+{"id": "e048", "family": "B", "phrasing": "described", "subject": {"kind": "elements", "slug": "literature-review", "title": "Literature Review"}, "split": "test"}
+{"id": "e049", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "instructional-materials-motivation-survey-imms", "title": "Instructional Materials Motivation Survey (IMMS)"}, "split": "test"}
+{"id": "e050", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "positive-self-talk", "title": "Positive Self-talk"}, "split": "test"}
+{"id": "e051", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "combine-intentional-and-incidental-vocabulary-learning", "title": "Combine intentional and incidental vocabulary learning rather than relying on incidental learning alone"}, "split": "test"}
+{"id": "e052", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "iterative-feedback-and-revision-cycles", "title": "Iterative Feedback and Revision Cycles"}, "split": "test"}
+{"id": "e053", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "real-time-data-capture", "title": "Real-Time Data Capture"}, "split": "test"}
+{"id": "e054", "family": "B", "phrasing": "described", "subject": {"kind": "principles", "slug": "pre-reading-questioning", "title": "Pre-reading Questioning"}, "split": "test"}
+{"id": "e055", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "phonics", "title": "Phonics"}, "split": "test"}
+{"id": "e056", "family": "B", "phrasing": "named", "subject": {"kind": "patterns", "slug": "blended-learning", "title": "Blended Learning"}, "split": "test"}
+{"id": "e057", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "progressive-disclosure", "title": "Progressive Disclosure"}, "split": "test"}
+{"id": "e058", "family": "B", "phrasing": "named", "subject": {"kind": "elements", "slug": "task-management", "title": "Task Management"}, "split": "test"}
+{"id": "e059", "family": "B", "phrasing": "described", "subject": {"kind": "patterns", "slug": "real-time-data-representation", "title": "Real-Time Data Representation"}, "split": "test"}
+{"id": "e060", "family": "B", "phrasing": "named", "subject": {"kind": "principles", "slug": "retrieval-practice", "title": "Retrieval Practice"}, "split": "test"}
