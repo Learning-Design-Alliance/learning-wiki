@@ -42,6 +42,9 @@ The review describes team-based learning as a structured pedagogical method that
 ### Claims
 - [Tbl Clinical Disciplines Mostly Modified Implementation](../claims/tbl-clinical-disciplines-mostly-modified-implementation.md) [+M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): structuring the sequence as individual pre-class preparation, an iRAT/tRAT readiness-assurance step with immediate feedback, and team application exercises in undergraduate clinical education
+
 ## Related Designs
 - 
 

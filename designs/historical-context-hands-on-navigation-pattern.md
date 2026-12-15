@@ -41,6 +41,9 @@ The unit pairs historical narrative (Minoans, Phoenicians, Pytheas) with simulat
 - Circumpolar Region Depends On Latitude [+M]
 - Pole Height Equals Observer Latitude [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): students first ground in the historical/theoretical introduction (videos, story-based setup), then practise deriving circumpolar ranges and using a stellar compass on simulated reconstructions of the ancient night sky, and finally take the techniques to the real sky in the supplemental field activity to check they hold in reality
+
 ## Related Designs
 - 
 

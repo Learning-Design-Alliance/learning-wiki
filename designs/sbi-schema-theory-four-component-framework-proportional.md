@@ -43,6 +43,9 @@ SBI's theoretical framework is "an elaboration of schema theory" guided by cogni
 - [Sbi Retention Proportional Problem Solving 9 Weeks](../claims/sbi-retention-proportional-problem-solving-9-weeks.md) [+S]
 - [Sbi No Effect Gmade Process Applications](../claims/sbi-no-effect-gmade-process-applications.md) [~M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): explicitly training seventh-graders in the named four-step DISC heuristic (Discover the problem type, Identify information, Solve, Check) — teacher models each stage aloud, students restate problem information, select among solution strategies per procedural flexibility, and check their work across repeated proportional word problems
+
 ## Related Designs
 - 
 

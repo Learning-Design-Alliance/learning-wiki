@@ -44,6 +44,9 @@ This pattern organizes a single-day learning event around multiple distinct clin
 - [Simulation Improves Prehealth Knowledge Immediate](../claims/simulation-improves-prehealth-knowledge-immediate.md) [+M]
 - [Simulation Checklist Completion Feasibility](../claims/simulation-checklist-completion-feasibility.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its simulation day as a preparatory lecture orienting teams to scenario objectives and roles, real-time role-based enactment of clinical cases, and a closing structured debriefing
+
 ## Related Designs
 
 - [Sequential simulation as a linked patient-journey design with team-based participation and interprofessional exposure](sequential-simulation-patient-journey-theory.md)

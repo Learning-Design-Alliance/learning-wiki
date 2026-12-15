@@ -40,6 +40,9 @@ The article adopts the inquiry-based learning strategy (Aprendizaje Basado en In
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): organizing the ILS as the five-phase ABI inquiry cycle (orientation, conceptualization, investigation, conclusion, discussion) in which distance-education engineering students form hypotheses and investigate differential-equation models of physical phenomena through teacher-guided inquiry
+
 ## Related Designs
 
 - Graasp Ode Pendulum Ils

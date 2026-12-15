@@ -44,6 +44,9 @@ A four-stage online PBL task conducted during COVID-19 in which "students to wor
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the four-stage online task in which interdisciplinary teams launch from the authentic remote height-assessment problem, sustain self-directed inquiry (LabVIEW, nutrition assessment), and produce video proposals, technical reports and presentations evaluated by both module leads
+
 ## Related Designs
 
 - [Nitobe School trans-graduate-school PBL program with team-based learning across 18 graduate schools](nitobe-school-tbl-pbl-program.md)

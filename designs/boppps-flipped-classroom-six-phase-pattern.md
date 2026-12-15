@@ -46,6 +46,9 @@ The article describes a teaching pattern that "divides the teaching process into
 - [Boppps Flipped Higher Sdlrs Self Directed Learning](../claims/boppps-flipped-higher-sdlrs-self-directed-learning.md) [+M]
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](../claims/boppps-higher-final-exam-process-assessment.md) [+W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): organizes the entire residency teaching sequence as the six BOPPPS phases—bridge-in with pre-class materials, objectives, pre-assessment, participatory learning via flipped-classroom presentations and skill practice, post-assessment simulating the clinical exam, and summary—adapted to obstetrics/gynecology standardized training
+
 ## Related Designs
 
 - [BOPPPS-PBL integrated teaching model: BOPPPS structure scaffolding PBL within the participatory learning phase](boppps-pbl-integrated-model.md)

@@ -40,6 +40,9 @@ An instructional unit developed by the teacher Krysta and the first author, part
 ### Claims
 - [Shared Tangible Phenomena Foster Ell Discourse Contributions](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the unit's core sequence runs the iterative design cycle—launching an authentic challenge (help a toy mouse cross a river), building boat/bridge prototypes, testing them in a water vat, identifying improvements, and retesting across sessions
+
 ## Related Designs
 - 
 

@@ -49,6 +49,9 @@ A course design model restructuring large introductory physics courses into thre
 - [Online Physics Retention 85 99 Percent](../claims/online-physics-retention-85-99-percent.md) [+M]
 - [Student Survey Preference Online Structure](../claims/student-survey-preference-online-structure.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigns each course component to the mode that serves it — asynchronous e-lectures and note tasks online for working students' flexibility, synchronous sessions for guided problem-solving, and hands-on laboratory work kept in person
+
 ## Related Designs
 - 
 

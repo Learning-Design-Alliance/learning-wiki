@@ -44,6 +44,9 @@ The guide enumerates tutor-led strategies that "enhance this particular process 
 
 - [Programmed Instruction](../patterns/programmed-instruction.md)
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): structures each tutor-led session as a repeating routine that re-activates previously learned material for early success, presents new language in small steps, and moves through practice with immediate feedback toward independent use, adapted from one-to-one high-dosage tutoring to group adult language classes
+
 ## Examples
 
 - [Frame course specifications in competencies and build in 'I can do...' benchmark tasks as informal assessment](../strategies/competency-course-specifications-benchmark-tasks.md)

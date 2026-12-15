@@ -40,6 +40,9 @@ The redesigned major requires '54 mandatory credits total, which includes a larg
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the major so students move from taught foundations in the required math/physics core, through research practice in the summer internship, to producing an authentic research artifact in the senior thesis
+
 ## Related Designs
 - 
 

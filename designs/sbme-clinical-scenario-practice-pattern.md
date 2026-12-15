@@ -47,6 +47,9 @@ This lesson-level pattern replaces demonstration-first practice with scenario-ba
 - [Sbme Improves Practical Operation Scores](../claims/sbme-improves-practical-operation-scores.md) [+M]
 - [Sbme Lost Points Humanistic Care Communication](../claims/sbme-lost-points-humanistic-care-communication.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each session as a prepare–practice–reflect arc: web-based preview and per-case preparation orient students, they enact clinical scenarios on molds/phantom while discussing and deciding next actions, and the teacher closes with guided debriefing and feedback
+
 ## Related Designs
 
 - [Four-area web-based simulation lesson structure: pre-learning, pre-briefing, simulation, debriefing](four-area-web-sim-pfa-lesson-structure.md)

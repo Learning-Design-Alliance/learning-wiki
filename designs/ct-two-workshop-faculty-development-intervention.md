@@ -40,6 +40,9 @@ A faculty development program of two workshops (total 40 hours of direct contact
 
 ### Claims
 
+## Patterns Used
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): participants study critical thinking itself and its pedagogy (Bloom's-taxonomy questioning, active strategies, facilitation) in the workshops, apply them by teaching their own BSN students between sessions, and structured reflections plus course-grid critique tie the learning to that real teaching practice
+
 ## Related Designs
 
 - [Teacher Training Program for Gifted Education (TTPGE)](ttpge-certificate-program.md)

@@ -43,6 +43,9 @@ The authors ground their FC-TBL instructional model in constructivist and cooper
 - [Fc Tbl Seminar Improves Research Competence Nursing Graduates](../claims/fc-tbl-seminar-improves-research-competence-nursing-graduates.md) [+M]
 - [Fc Tbl Seminar Improves Research Self Efficacy Nursing Graduates](../claims/fc-tbl-seminar-improves-research-self-efficacy-nursing-graduates.md) [+M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): the design's FC-TBL seminar sequence explicitly integrates team-based learning, running its readiness-assurance and team-application phases with immediate feedback during in-class activities for graduate nursing postgraduates
+
 ## Related Designs
 
 - [FC with TBL model grounded in Piaget's active learning theory and Bloom's taxonomy](fc-tbl-pedagogical-theory-basis.md)

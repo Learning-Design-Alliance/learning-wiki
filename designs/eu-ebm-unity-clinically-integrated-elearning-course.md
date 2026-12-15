@@ -40,6 +40,9 @@ A five-module e-learning curriculum for teaching basic evidence-based medicine t
 - [Elearning Ebm Knowledge Gain Not Significant Vs Lectures](../claims/elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) [+M]
 - [Both Formats Improve Ebm Knowledge Post Course](../claims/both-formats-improve-ebm-knowledge-post-course.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): its five modules run the ask–acquire–appraise–apply cycle on real clinical questions — formulating answerable questions, searching for evidence, appraising systematic reviews, and applying findings to practice — with facilitator-checked assignments, to build basic EBM skills
+
 ## Related Designs
 - 
 

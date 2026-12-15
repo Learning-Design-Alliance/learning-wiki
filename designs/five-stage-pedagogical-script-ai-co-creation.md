@@ -41,6 +41,9 @@ A structured session protocol tutors follow to move clients from an "Oracle" min
 ### Claims
 - [Oracle To Process Partner Shift](../claims/oracle-to-process-partner-shift.md) [+W]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): the Iterative Co-Prompting stage, in which clients craft structured prompts for the AI, evaluate its outputs against their task needs, and refine their prompts or products across repeated cycles
+
 ## Related Designs
 - 
 

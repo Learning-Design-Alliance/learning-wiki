@@ -43,6 +43,9 @@ A laboratory activity pattern in which a familiar physical system is treated as 
 - [Informal student observations suggest withholding standard formulas shifted attention to graphical structure, but the article reports no controlled learning-outcome evidence](../claims/rc-black-box-informal-student-observations.md) [+W]
 - [Graduate students with lock-in research experience commonly hold the misconception that the lock-in's output frequency equals the signal frequency, treating the instrument as a black box.](../claims/lockin-output-frequency-equals-signal-misconception.md) [+W]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running its guided black-box sequence as an iterative empirical-modeling cycle: students build an explicit representation from observation and data collapse, test it against new conditions (the engineered charging-data breakdown), and diagnose and revise the representation when it fails
+
 ## Related Designs
 
 - [Transparency-first design pattern: exploratory device-familiarization exercise with visualization before data collection](transparency-first-device-familiarization.md)

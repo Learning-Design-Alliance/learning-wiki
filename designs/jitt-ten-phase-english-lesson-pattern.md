@@ -46,6 +46,9 @@ The article operationalizes JiTT through web technologies as a ten-phase lesson 
 - [Vocational students taught with JiTT through web technologies showed significantly higher writing ability than conventionally taught students at the .01 level](../claims/jitt-web-writing-ability-significant.md) [+W]
 - [Students rated class discussions of Warm Up responses as very useful (87%, n = 485)](../claims/students-rate-warmup-discussions-useful.md) [+W]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running web-based warm-up assignments whose responses the teacher reviews and uses to steer in-class discussion, feedback, and paragraph-writing activities in the English lessons
+
 ## Related Designs
 
 - [Just-in-time teaching as a web-mediated feedback loop between out-of-class preparation and classroom instruction](jitt-web-feedback-loop-framework.md)

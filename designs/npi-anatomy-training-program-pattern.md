@@ -43,6 +43,9 @@ An eight-session elective training program, run at the end of the second semeste
 ### Claims
 - [Npi Training Prosection Skills Highest Rated](../claims/npi-training-prosection-skills-highest-rated.md) [+M]
 
+## Patterns Used
+- [Peer Teaching](../patterns/peer-teaching.md): structuring the training sessions as reciprocal peer teaching in which trainee near-peer instructors alternate roles as teacher and student, with peer evaluation, to build their teaching and feedback skills
+
 ## Related Designs
 - 
 

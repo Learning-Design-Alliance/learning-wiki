@@ -44,6 +44,9 @@ The article recommends Content and Language Integrated Learning for teaching Eng
 - [Clil Produced More Positive Attitudes Toward Language Learning](../claims/clil-produced-more-positive-attitudes-toward-language-learning.md) [+M]
 - [Clil Produced Higher Motivation To Learn English](../claims/clil-produced-higher-motivation-to-learn-english.md) [+M]
 
+## Patterns Used
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): running the aviation English course as integrated content-and-language instruction, with aviation subject matter taught through English under dual content and language objectives, scaffolded input, and language focus
+
 ## Related Designs
 
 - [CLIL-based emergency language course on 'Concise Chinese for epidemic prevention and control'](clil-emergency-language-course.md)

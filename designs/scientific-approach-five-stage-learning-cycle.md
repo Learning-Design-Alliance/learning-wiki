@@ -40,6 +40,9 @@ The scientific approach in Indonesian Curriculum 2013 organizes learning into se
 ### Claims
 - [Scientific Approach Book Improves Scientific Writing](../claims/scientific-approach-book-improves-scientific-writing.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running writing lessons as the observing–asking–reasoning–associating–communicating cycle, with students posing questions, processing ideas in groups, and communicating conclusions while the lecturer facilitates rather than lectures
+
 ## Related Designs
 - 
 

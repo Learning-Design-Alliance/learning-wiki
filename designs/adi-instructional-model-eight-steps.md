@@ -46,6 +46,9 @@ ADI is an inquiry-based instructional model that gives "a more central place to 
 - [ADI students' item-level gains concentrated on items about determining variables for a research question and on scientific inquiry questions](../claims/adi-item-level-gains-variables-inquiry-items.md) [+W]
 - [Interviewed ADI students reported engaging in scientific practices such as identifying variables, finding patterns in data, and developing methods, while no comparison-group students did](../claims/interviews-adi-scientific-thinking-practices.md) [+W]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its laboratory investigations as an inquiry cycle in which student groups plan and conduct their own methods, gather and analyze evidence, and communicate conclusions through argumentation sessions and written reports
+
 ## Related Designs
 - 
 

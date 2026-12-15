@@ -42,6 +42,9 @@ The article describes the instructional components of the blended-learning Maste
 
 - [Master graduates in a blended-learning CPD programme scored significantly higher than Curriculum graduates on the total patient-case score](../claims/master-graduates-higher-total-patient-case-score.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning the self-paced theoretical work (asynchronous video lectures, online discussions) to online modes and the interactive case-based seminars to in-person time, so each mode does what the other cannot in this part-time CPD programme for working dentists
+
 ## Related Designs
 
 - [Blended learning professional development model for teacher ICT training (12 face-to-face + 20 online sessions)](blended-pd-model-12f2f-20online.md)

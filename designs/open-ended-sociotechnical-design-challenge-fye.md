@@ -44,6 +44,9 @@ A semester-long, team-based, open-ended design challenge occupies a major portio
 - [Connections Create Value Exceed Curiosity Fye](../claims/connections-create-value-exceed-curiosity-fye.md) [~M]
 - [Teamwork Realworld Strongest Connections Items](../claims/teamwork-realworld-strongest-connections-items.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the semester-long team challenge as an iterative engineering design cycle — an open-ended socio-technical design challenge with explicit performance specifications and constraints that teams address by investigating, building a working prototype, and testing and revising it, scaffolded by proposals, progress reports, and a final presentation
+
 ## Related Designs
 - 
 

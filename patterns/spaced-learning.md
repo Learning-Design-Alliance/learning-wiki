@@ -183,6 +183,35 @@ The examples are local design instances, not additional observations from those 
 
 ## Examples
 - [Memdora collaborative deck layer](../designs/memdora-collaborative-deck-layer.md) — a teacher's shared deck updates for all followers while each learner's spacing stays individual
+- [Blended, spaced CME pattern alternating self-directed e-learning with face-to-face workshops and work-based learning](../designs/blended-spaced-cme-elearning-workshops.md)
+- [Brain teaser game curriculum delivered three days a week for one hour over ten weeks](../designs/brain-teaser-game-curriculum-schedule.md)
+- [Automated CRM-based timed email delivery system for pre-appointment patient education material](../designs/crm-timed-email-patient-education-system.md)
+- [Daily 5-minute classroom rhythm training program (rhythmic vitamins, synchronized movement, moving to the beat)](../designs/daily-classroom-rhythm-training-program.md)
+- [Deliberate practice structure for surgical simulation: acquisition session followed by improvement-and-maintenance session](../designs/deliberate-practice-two-session-structure.md)
+- [Structure graduate simulation learning as double simulation sessions separated by supervised skill reinforcement and spaced about 15 days apart](../designs/double-simulation-skill-reinforcement-spaced-principle.md)
+- [Expanding then maintenance repetition schedule for audio vocabulary lessons](../designs/expanding-then-monthly-repetition-schedule.md)
+- [Implicit serial reaction time task with 10-s alternating practice-rest structure for measuring micro-consolidation](../designs/implicit-srtt-10s-alternating-micro-consolidation.md)
+- [Integrated SLA–cognitive framework: input, noticing, retrieval practice, and spaced repetition explain fluency gains from AI-generated contextual flashcards](../designs/integrated-sla-cognitive-framework-ai-flashcards.md)
+- [IVR mLearning system combining interactive voice response, SMS prompts, and spaced education on simple mobile phones](../designs/ivr-sms-mlearning-system.md)
+- [Low Dose High Frequency (LDHF) capacity-building approach](../designs/ldhf-capacity-building-approach.md)
+- [Three-session feedback-based lexical decision training with pre-post reading-speed diagnostics](../designs/lexical-decision-feedback-training-pattern.md)
+- [Microlearning as short-burst, individually relevant, repeated content for workplace learning](../designs/microlearning-short-burst-definition.md)
+- [Non-linear fact-family exploration with partner matching, flip books, and products-grid activities](../designs/nonlinear-fact-family-exploration-pattern.md)
+- [Paper-based GAI-powered physics feedback system with spaced-repetition error recommendation](../designs/paper-based-gai-feedback-recommendation-system.md)
+- [Phase-in schedule pacing resident responsibility and Danielson Clusters across the residency year](../designs/phase-in-schedule-resident-responsibility.md)
+- [Highly prescriptive daily-assignment structure with 24-hour grading, electronic lab notebook, and separated analysis and reporting](../designs/prescriptive-daily-assignment-online-lab-structure.md)
+- [Progressively graded simulation practice with spaced repetition for surgical skill acquisition](../designs/progressive-spaced-simulation-practice-pattern.md)
+- [Short daily small-group number relationships activities using rekenrek, software, and ten-frame](../designs/rekenrek-software-tenframe-activity-pattern.md)
+- [SMS microlearning pattern: one concise daily message pairing a peer-performance statistic with teaching points and curated resource links](../designs/sms-daily-microlearning-message-pattern.md)
+- [Spaced education: content spaced out and repeated over time as questions with detailed explanations](../designs/spaced-education-qstream-approach.md)
+- [Spaced education model combining the spacing effect and the testing effect](../designs/spaced-education-spacing-testing-effect-model.md)
+- [Spaced education as a strategy combining the spacing effect and the testing effect](../designs/spaced-education-spacing-testing-effects.md)
+- [Spaced repetition of drugs and drug classes across multiple cases and courses over a 15-month pre-clerkship curriculum](../designs/spaced-repetition-drugs-across-cases.md)
+- [Remote didactic day structured around spaced repetition and flipped-classroom preparation](../designs/spaced-repetition-flipped-classroom-remote-day.md)
+- [Staggered deliberate-practice session structure: three 1-hour sessions over three days with readiness assessments before progression](../designs/staggered-deliberate-practice-session-structure.md)
+- [Ten-day sequenced micro-learning content framework for PIVC placement](../designs/ten-day-sequenced-pivc-microlearning-framework.md)
+- [Curriculum design combining learning progressions, CPA model, and spaced/interleaved practice](../designs/thinking-math-curriculum-design-pattern.md)
+- [Twelve-version training-film experiment on elementary electricity](../designs/twelve-version-electricity-training-film-experiment.md)
 
 ## Key Sources
 

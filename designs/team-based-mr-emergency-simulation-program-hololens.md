@@ -48,6 +48,9 @@ A team-based emergency nursing simulation program in which "responses in CPR sit
 - [Mr Team Cpr Simulation Learning Immersion Increase](../claims/mr-team-cpr-simulation-learning-immersion-increase.md) [+M]
 - [No significant difference in communication clarity between the MR simulation group and the written-material control group](../claims/mr-team-cpr-simulation-communication-clarity-null.md) [-W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each MR team CPR session as pre-briefing on roles and scenario, team enactment of the emergency case across four HoloLens devices, then individual and team debriefing
+
 ## Related Designs
 - 
 

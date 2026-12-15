@@ -41,6 +41,9 @@ The course design sequences digital self-directed learning before in-person appl
 ### Claims
 - [Blended Learning Communication Course Feasibility Pilot](../claims/blended-learning-communication-course-feasibility-pilot.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): The course assigns content delivery to self-directed online H5P modules and reserves face-to-face time for what that mode alone supports—discussion, consolidation, and practice-oriented application such as standardized patient consultations with feedback
+
 ## Related Designs
 
 - [Blended flipped-classroom course structure: pre-class podcasts, mandatory consolidative tutorials, then hands-on practicals](blended-fc-podcast-tutorial-practical-sequence.md)

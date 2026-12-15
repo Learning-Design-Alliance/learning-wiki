@@ -42,6 +42,9 @@ The NOVA activity is structured as a seven-stage cycle: teacher introduction, vi
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): The seven-stage activity runs the inquiry arc in its setting: the teacher introduction orients students to the Kepler/stellar-mass problem, groups formulate hypotheses and collect virtual data from the chatbot, work through analysis and problem-solving stages, then confirm conclusions against NOVA solutions and communicate them in a plenary discussion, with the worksheet scaffolding fading teacher control across stages
+
 ## Related Designs
 - Nova Chatgpt Virtual Observatory
 

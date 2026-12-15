@@ -45,6 +45,9 @@ An eight-week preceptor education program developed and applied with 30 precepto
 - [Omp Pep No Significant Cccp Gicc Change](../claims/omp-pep-no-significant-cccp-gicc-change.md) [+M]
 - [Six Categories Preceptor Par Experience](../claims/six-categories-preceptor-par-experience.md) [+M]
 
+## Patterns Used
+- [Participatory Action Research](../patterns/participatory-action-research.md): Preceptors co-develop their hospital's standardized nursing practice standards alongside researcher and education-specialist-nurse facilitators, then apply and reflect on them through weekly sessions, daily conferences, and reflection journals — a facilitated co-design-and-action cycle in their own practice setting
+
 ## Related Designs
 - 
 

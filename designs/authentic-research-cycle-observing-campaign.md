@@ -42,6 +42,9 @@ The course is organised as a full observational research cycle mirroring profess
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from guided research-shaped tasks (archive target selection, expert-guided telescope observing) toward student-led data reduction and analysis of each group's galaxy as an authentic research artifact mirroring professional practice
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A course-level design pattern in which online resources (courseware library, mic
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigns each course part to its mode — pre-class videos, courseware and case materials online, in-class time on instructor-led explanation and case discussion, post-class online exam-question practice — as a course-level online-offline integration policy
+
 ## Related Designs
 
 - [Four-stage 135-minute flipped ECG unit structure with pre-class micro-videos and group work](flipped-ecg-unit-four-stage-structure.md)

@@ -43,6 +43,9 @@ The article develops an analogy between a mass in a homogeneous gravitational fi
 - [No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage](../claims/parallel-mixed-circuits-no-improvement.md) [+M]
 - [Students have difficulty with the principle of superposition, failing to distinguish the field due to individual charges from the net electric field](../claims/superposition-principle-difficulty.md) [+W]
 
+## Patterns Used
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): introducing electric potential and voltage by mapping the familiar gravitational potential-energy-vs-height system onto charges in a homogeneous electric field, applying the mapping to dc-circuit questions (height-encoding of potential), and noting where the analogy breaks down (homogeneous straight conductors, no time-varying magnetic field)
+
 ## Related Designs
 - 
 

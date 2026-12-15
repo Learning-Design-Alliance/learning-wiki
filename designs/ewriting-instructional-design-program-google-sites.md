@@ -43,6 +43,9 @@ The e-Writing instructional design program is a technology-mediated essay-writin
 ### Claims
 - [Ewriting Program Improved Essay Writing Scores](../claims/ewriting-program-improved-essay-writing-scores.md) [+M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running essay writing as repeated cycles in which learners commit to a draft, juxtapose it with peers' shared texts and feedback, and revise before the next assignment
+
 ## Related Designs
 - 
 

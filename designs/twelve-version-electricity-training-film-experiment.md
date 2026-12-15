@@ -41,6 +41,9 @@ A factorial set of "Twelve different training-film presentations on elementary e
 - [No Significant Subtitling Differences](../claims/no-significant-subtitling-differences.md) [+M]
 - [Spaced Review Similar To No Review](../claims/spaced-review-similar-to-no-review.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): structuring its factorial comparison of massed, spaced, and no-review treatments after the same training film, holding review content and the pre/post assessment horizon constant across schedules
+
 ## Related Designs
 - 
 

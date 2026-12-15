@@ -42,6 +42,9 @@ The editorial organizes simulation and e-learning as complementary modalities wi
 ### Claims
 - [Blended Elearning Simulation Enhances Engagement Performance](../claims/blended-elearning-simulation-enhances-engagement-performance.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning each part of the medical curriculum to the modality that does what the other cannot—e-learning for modular, remote knowledge priming before and extension (debriefing, quizzes) after simulation, with simulation providing the controlled environment for repeated practice—under curricular planning that gives each mode distinct objectives
+
 ## Related Designs
 - 
 

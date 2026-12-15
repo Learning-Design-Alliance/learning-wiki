@@ -42,6 +42,9 @@ The experimental activities formed a multi-week sequence in which students inves
 - Place Based Teaching Higher Science Process Skills Posttest [+M]
 - [Student Opinions Place Based Retention Time Cost](../claims/student-opinions-place-based-retention-time-cost.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the multi-week place-based sequence as an authentic project: investigating a real local site, consulting stakeholders, and producing solution proposals and awareness products (brochures, posters, clean-up activities) presented to an audience with feedback
+
 ## Related Designs
 - 
 

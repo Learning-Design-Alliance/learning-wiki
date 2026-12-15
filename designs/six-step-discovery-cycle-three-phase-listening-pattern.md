@@ -40,6 +40,9 @@ A lesson-level pattern in which the discovery learning cycle of "stimulation, pr
 ### Claims
 - [Discovery Learning Three Phase Listening Listening Gains](../claims/discovery-learning-three-phase-listening-listening-gains.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the lesson as a discovery inquiry cycle — stimulation, problem statement, data collection, data processing, verification, generalization — adapted to pre/while/post listening phases
+
 ## Related Designs
 - 
 

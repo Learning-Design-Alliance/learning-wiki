@@ -47,6 +47,9 @@ The article develops a differentiation approach for teaching mathematics to gift
 - [Differentiation Approach Beats Purdue Model Gifted](../claims/differentiation-approach-beats-purdue-model-gifted.md) [+M]
 - [Differentiation Approach Benefits Non Gifted Students](../claims/differentiation-approach-benefits-non-gifted-students.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): students select project topics aligned with their intelligence domains and run full project cycles—problem definition, method, and presentation—as the design's project-based learning environment
+
 ## Related Designs
 
 - [Differentiated instruction as a pedagogical approach modifying content, process, products, and environment](differentiated-instruction-approach-tomlinson.md)

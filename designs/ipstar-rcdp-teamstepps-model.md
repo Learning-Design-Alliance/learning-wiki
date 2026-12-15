@@ -42,6 +42,9 @@ IP-STAR combines Rapid Cycle Deliberate Practice, in which learners "repetitious
 - [Ipstar Tpot Domain Gains](../claims/ipstar-tpot-domain-gains.md) [+M]
 - [Ipstar Team Osce Gain](../claims/ipstar-team-osce-gain.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running its interprofessional pediatric cardiac arrest simulation as progressively harder scenario rounds with hard-stop interruptions, succinct micro-debriefs, and repeat-until-criterion practice for mixed MBBS-nursing teams
+
 ## Related Designs
 - 
 

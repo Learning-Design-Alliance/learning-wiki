@@ -41,6 +41,9 @@ The article recommends that teachers replace regular textbook geometry lessons w
 - [Mace Improved Geometrical Aspects Visual Artwork](../claims/mace-improved-geometrical-aspects-visual-artwork.md) [+M]
 - [Mace No Gat Advantage](../claims/mace-no-gat-advantage.md) [+M]
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): teaching the geometry curriculum by running the lessons inside the partner discipline of visual arts—opening with real artwork discussion and practicing geometric concepts and words through open activities on geometrical aspects of artworks
+
 ## Related Designs
 - 
 

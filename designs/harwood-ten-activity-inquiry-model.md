@@ -40,6 +40,9 @@ The article adopts the Harwood model of inquiry, which it describes as represent
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring lab tasks so students move through the full inquiry cycle — posing questions and expectations, carrying out the study, examining and reflecting on results, and communicating findings via lab articles and peer review — to develop scientific inquiry skills
+
 ## Related Designs
 
 - [Course built on three overarching themes: light as astronomers' only data, iterative scientific investigation, and students' capacity for scientific thinking](three-theme-astronomy-course-design.md)

@@ -41,6 +41,9 @@ The article documents a model for implementing the IY-TCM in real-world Portugue
 ### Claims
 - [Iy Tcm Teacher Rated Social Emotional Gains](../claims/iy-tcm-teacher-rated-social-emotional-gains.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): scaling the IY-TCM program by first training and certifying group-leaders at level 1 academies, who then deliver the standardized teacher workshops to teachers with ongoing supervision and support to protect fidelity
+
 ## Related Designs
 - 
 

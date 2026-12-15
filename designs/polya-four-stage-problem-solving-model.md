@@ -38,6 +38,9 @@ The Polya Problem-Solving Model (1957) is described as "one of the earliest prob
 
 ### Claims
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): its four-week current electricity treatment runs the heuristic's stages — understand the problem, devise a plan, carry it out, look back — as the explicitly taught problem-solving sequence
+
 ## Related Designs
 - 
 

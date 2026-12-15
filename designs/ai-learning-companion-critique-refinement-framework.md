@@ -43,6 +43,9 @@ The paper's central framework reframes generative AI errors and hallucinations a
 - [Ai Integrated Course Large Prepost Db Gains](../claims/ai-integrated-course-large-prepost-db-gains.md) [+M]
 - [Perceived Ai Ability Misaligns Objective Competency](../claims/perceived-ai-ability-misaligns-objective-competency.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): structuring learner work with an LLM as a repeating cycle in which students prompt the AI, critique its imperfect outputs against explicit criteria, and refine their prompts or products, driving higher-order evaluation and metacognitive skills
+
 ## Related Designs
 
 - [Four pedagogical principles for AI companion design derived from the HELF](four-pedagogical-principles-ai-companion-design.md)

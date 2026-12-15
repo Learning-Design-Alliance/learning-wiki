@@ -40,6 +40,9 @@ The article defines a model of STEM activity, shared across the disciplines' epi
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): its iSTEM sequence runs the heuristic's stages — defining and understanding the problem, generating solution proposals, and evaluating the solution — as a reflective, iterative cycle
+
 ## Related Designs
 - 
 

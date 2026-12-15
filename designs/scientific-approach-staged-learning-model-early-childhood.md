@@ -42,6 +42,9 @@ The article describes a scientific approach learning model in which children are
 - [Scientific Approach Increases Problem Solving Early Childhood](../claims/scientific-approach-increases-problem-solving-early-childhood.md) [+M]
 - [Regression Positive Effect Scientific Approach Problem Solving](../claims/regression-positive-effect-scientific-approach-problem-solving.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its kindergarten science activities as a staged observe→question→experiment→associate→communicate inquiry cycle in which teachers scaffold observation and questioning rather than transfer knowledge
+
 ## Related Designs
 - 
 

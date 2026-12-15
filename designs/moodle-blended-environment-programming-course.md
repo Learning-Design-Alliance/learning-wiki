@@ -42,6 +42,9 @@ The article designed a blended environment for a Programming Languages course co
 - [Blended Learning Higher Srl Posttest Than Traditional](../claims/blended-learning-higher-srl-posttest-than-traditional.md) [+M]
 - [Blended Learning Higher Sdl Posttest Than Traditional](../claims/blended-learning-higher-sdl-posttest-than-traditional.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): splitting the Programming Languages course between face-to-face direct instruction with Q&A and a Moodle online component of materials, scored SCORM learning objects, a project and forums that students work through at their own pace to support self-regulated and self-directed learning
+
 ## Related Designs
 
 - [Moodle course pattern combining resources, interactive activities, communication tools and automated evaluation for skills teaching](moodle-resource-activity-evaluation-course-pattern.md)

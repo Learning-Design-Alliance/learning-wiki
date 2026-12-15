@@ -39,6 +39,9 @@ The programme's hybrid model combines online synchronous instruction with period
 ### Claims
 - [Hybrid Students Perform As Well Or Better](../claims/hybrid-students-perform-as-well-or-better.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning lectures and small-group teaching to synchronous online delivery while reserving twice-monthly campus days for anatomy, clinical skills and integration, so each mode carries what it does best for remote and mature learners
+
 ## Related Designs
 - 
 

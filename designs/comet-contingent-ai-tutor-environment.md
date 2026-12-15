@@ -41,6 +41,9 @@ CoMeT is "a browser-based environment in which a learner works through a short p
 - Preserved Metacognitive Demand Principle [+M]
 - [Contingent Scaffolding Surrenders Full Answer Least](../claims/contingent-scaffolding-surrenders-full-answer-least.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): it runs its chat tutor as a software tutoring policy that rations what the tutor gives away via an escalation ladder, keeps the learner doing the reasoning, and judges solutions on unaided performance through authored test cases rather than model judgement
+
 ## Related Designs
 - 
 

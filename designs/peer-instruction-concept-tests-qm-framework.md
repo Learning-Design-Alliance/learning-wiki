@@ -40,6 +40,9 @@ Peer instruction, popularized by Mazur, structures lecture time around multiple-
 ### Claims
 - [Qm Concept Tests Outperform Traditional Instruction](../claims/qm-concept-tests-outperform-traditional-instruction.md) [+M]
 
+## Patterns Used
+- [Peer Instruction](../patterns/peer-instruction.md): structuring QM lecture time around individual votes on research-based multiple-choice concept tests, peer discussion, revote, and instructor-led explanation guided by the answer distribution
+
 ## Related Designs
 - 
 

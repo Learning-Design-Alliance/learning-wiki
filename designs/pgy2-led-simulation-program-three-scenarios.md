@@ -44,6 +44,9 @@ A one-hour-per-case simulation program for PGY-I residents, taught by volunteer 
 - [Peer Led Simulation Knowledge Gains Equivalent To Lecture](../claims/peer-led-simulation-knowledge-gains-equivalent-to-lecture.md) [+M]
 - [Simulation Group Higher Self Evaluated Competence](../claims/simulation-group-higher-self-evaluated-competence.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each scenario session is structured as a fixed arc in which the case presentation and team discussion orient residents to the scenario and their roles, they enact the case in real time on the simulator with role rotation, and the session closes with a debriefing phase that is deliberately weighted longest (8 minutes) to consolidate learning
+
 ## Related Designs
 - 
 

@@ -45,6 +45,9 @@ A seven-phase learning progression the program uses to structure its culminating
 - [Inquiry Final Project Real World Inquiry Mindset](../claims/inquiry-final-project-real-world-inquiry-mindset.md) [+M]
 - [Inquiry Final Project Problem Solving Self Efficacy](../claims/inquiry-final-project-problem-solving-self-efficacy.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the culminating robotics project as an iterative design cycle in which student teams investigate a contextual need, define and justify a problem and planned solution, then build, program, and refine a robot artifact with teacher scaffolding fading while decisions stay student-led
+
 ## Related Designs
 - 
 

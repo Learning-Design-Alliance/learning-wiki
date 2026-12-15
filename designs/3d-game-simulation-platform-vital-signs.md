@@ -41,6 +41,9 @@ A game-based simulation application developed with 3D animation technology for t
 - [3D Game Simulation No Achievement Difference Vital Signs](../claims/3d-game-simulation-no-achievement-difference-vital-signs.md) [+W]
 - [Traditional Methods Higher Satisfaction Current Learning](../claims/traditional-methods-higher-satisfaction-current-learning.md) [-W]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): Delivering the vital-signs measurement content as 3D-animated videos that pause for embedded multiple-choice questions, give immediate feedback (applause for correct, text explanations for incorrect), and follow up with a game module that applies what was learned
+
 ## Related Designs
 - 
 

@@ -39,6 +39,9 @@ In the last six weeks of the course, students selected a physical system, develo
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): running the six-week final project as an open-ended computational modeling project where students choose their own physical system and are supported through proposal and status-report advising plus instructor meetings, adapted to culminate in a rubric-scored report rather than a public defense
+
 ## Related Designs
 
 - [A set of seven game-like p5.js programming activities for introductory mechanics, released on the PICUP site, with a p5.js-based learning management system](game-centered-p5js-mechanics-exercise-set.md)

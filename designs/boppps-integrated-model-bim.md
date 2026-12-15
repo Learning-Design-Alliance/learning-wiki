@@ -42,6 +42,9 @@ BIM is a student-centered instructional model that maps PBL, TBL, and CBL onto t
 - [Multiple Bim Sessions Improve Complex Competences](../claims/multiple-bim-sessions-improve-complex-competences.md) [+M]
 - [Bim Did Not Improve Critical Thinking](../claims/bim-did-not-improve-critical-thinking.md) [~M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures each session as the full six-phase BOPPPS loop (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary), with PBL, TBL, and CBL mapped onto those phases for undergraduate public health lessons
+
 ## Related Designs
 - 
 

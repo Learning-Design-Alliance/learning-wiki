@@ -42,6 +42,9 @@ The framework organizes mechanical assembly, electrical setup, simulation, polic
 ### Claims
 - 
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): it runs separate mechanical, electrical, and computational tracks as discipline foundations that converge on one shared robot artifact learners integratively build and deploy
+
 ## Related Designs
 
 - [Five design principles: one artifact, dependency sequencing, progressive sim-hardware integration, scaffolded bounded choice, and paired collaboration with individual evidence](five-principles-robotics-course-framework.md)

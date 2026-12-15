@@ -42,6 +42,9 @@ The proposed course comprises seven modules, each with learning outcomes, intera
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the seven modules move learners from taught foundations in systematic review methodology and meta-analysis through building-block manuscript work threaded across all modules, culminating in producing a manuscript as the final authentic research artifact in Module 7
+
 ## Related Designs
 
 - [Ten-module AI-guided asynchronous PD program on proportional reasoning with eight designed AI-mediated mechanisms](ai-guided-pd-proportional-reasoning-modules.md)

@@ -40,6 +40,9 @@ The transformed optics labs retain existing physics content and apparatus but re
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the optics labs so students construct an explicit Jones-matrix model of the optical system, use it to predict measurable outcomes, collect data, and compare predictions against observations to uncover and model systematic error effects
+
 ## Related Designs
 - 
 

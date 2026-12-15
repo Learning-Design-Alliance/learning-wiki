@@ -40,6 +40,9 @@ The OBLS in-person training incorporates "rapid-cycle deliberate practice utiliz
 ### Claims
 - [Obls Rct Improved Knowledge Competencies](../claims/obls-rct-improved-knowledge-competencies.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): structuring the OBLS in-person training as short simulator-based practice cycles with immediate instructor feedback, repetition, and debriefing so small interdisciplinary groups build proficiency in maternal emergency protocols
+
 ## Related Designs
 - 
 

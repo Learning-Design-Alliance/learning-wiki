@@ -43,6 +43,9 @@ The treatment consisted of daily listening activities using online audiovisual m
 - [Audiovisual Listening Instruction Immediate Posttest Advantage](../claims/audiovisual-listening-instruction-immediate-posttest-advantage.md) [+M]
 - [Audiovisual Listening Delayed Posttest Advantage](../claims/audiovisual-listening-delayed-posttest-advantage.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each daily listening lesson as pre-listening preparation, the audiovisual excerpt as shared aural input, and post-listening response tasks
+
 ## Related Designs
 - 
 

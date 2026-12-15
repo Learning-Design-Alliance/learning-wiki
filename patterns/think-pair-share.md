@@ -131,6 +131,11 @@ This pattern is scoped to a short routine embedded in a larger lesson. It is not
 - Quick checks in technical or professional training before the instructor debriefs the concept.
 - [Three-part class meeting: compact exposition, think-pair-share analysis, paired whole-problem solving](../designs/three-part-cp-class-meeting.md)
 - [Implement Think-Pair-Share with small pairs, sufficient time per stage, and communicative speaking prompts relevant to students' contexts](../strategies/tps-implementation-small-pairs-time-prompts.md)
+- [Semester-long cooperative learning sequence combining Think-Pair-Share, Jigsaw, peer and teacher feedback, revision, oral presentation and group-process reflection](../designs/cl-tps-jigsaw-feedback-semester-sequence.md)
+- [Modeling Discourse Management with Think-Pair-Share as a classroom model for guided derivation](../designs/modeling-discourse-management-think-pair-share.md)
+- [Office-hours-experience lecture model: collaborative quantitative problem solving followed by Think-Pair-Share sequences whose answer choices model incorrect mathematical expressions](../designs/office-hours-experience-tps-quantitative-problem-solving-model.md)
+- [PjBL-TPS five-stage course model for enhancing creative thinking](../designs/pjbl-tps-five-stage-course-model.md)
+- [Think-Pair-Share as a three-phase cooperative learning strategy grounded in Vygotsky's social constructivist theory](../designs/think-pair-share-cooperative-strategy-vygotsky.md)
 
 ## Key Sources
 - Lyman, F. (1981). The responsive classroom discussion: The inclusion of all students. In A. Anderson (Ed.), *Mainstreaming digest* (pp. 109-113). University of Maryland.

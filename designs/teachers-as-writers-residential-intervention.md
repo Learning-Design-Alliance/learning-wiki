@@ -40,6 +40,9 @@ The intervention was a week-long residential at one of Arvon’s writing centers
 ### Claims
 - [Writing Residential Motivation Gain No Quality Gain](../claims/writing-residential-motivation-gain-no-quality-gain.md) [+M]
 
+## Patterns Used
+- [Workshop Model](../patterns/workshop-model.md): structuring the residential's daily cycle as a writers' workshop — group workshops as strategy mini-lessons, protected individual writing time with one-to-one tutorials as conferring, and a shared anthology as the share — to build teacher-participants' identities and self-efficacy as writers
+
 ## Related Designs
 - 
 

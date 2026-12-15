@@ -42,6 +42,9 @@ PTEBL is a three-session teaching approach combining problem-based learning (1.5
 - Ptebbl Improves Teamwork Skills Stb [+M]
 - Ptebbl Noninferior Hemostasis Skills [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): Its 0.5-hour EBL session runs the pattern's cycle: students develop an answerable question, find the best available evidence, evaluate it, and apply it to a patient care decision for the hemostasis scenarios
+
 ## Related Designs
 - 
 

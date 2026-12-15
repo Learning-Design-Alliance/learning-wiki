@@ -42,6 +42,9 @@ The rat tail program structures practice as short, recurring sessions sequenced 
 ### Claims
 - Rat Tail Microsurgery Training Program [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing graded simulation practice as short twice-weekly sessions over a month, explicitly adopting spaced repetition to improve skill retention
+
 ## Related Designs
 - 
 

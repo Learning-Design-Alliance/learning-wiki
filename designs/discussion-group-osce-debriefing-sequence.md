@@ -41,6 +41,9 @@ A reusable training sequence in which a formative group discussion is followed b
 ### Claims
 - [Discussion Group Workshop Higher Osce Breaking Bad News](../claims/discussion-group-workshop-higher-osce-breaking-bad-news.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the sequence as a formative discussion group that orients students to the relational/communication objectives (prebrief), a standardized-patient OSCE station enacting a breaking-bad-news case (enact), and a four-step structured debriefing with the psychologist and teachers (debrief)
+
 ## Related Designs
 - 
 

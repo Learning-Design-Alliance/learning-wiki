@@ -39,6 +39,9 @@ To facilitate the tasks and performance of tutors and participants and make the 
 ### Claims
 - 
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): the course sequence the manuals support runs knowledge preparation (pre-course manuals and materials), case analysis in facilitated tutorial groups, practice in structured practical activities, and supervised application in clinical practice
+
 ## Related Designs
 - 
 

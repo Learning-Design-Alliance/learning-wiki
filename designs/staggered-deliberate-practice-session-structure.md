@@ -39,6 +39,9 @@ The deliberate practice condition divided three hours of training into "three se
 ### Claims
 - [Deliberate Practice Higher Osce Trauma Training](../claims/deliberate-practice-higher-osce-trauma-training.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the three hours of trauma-skills training as three 1-hour sessions over three consecutive days, with readiness assessments at each session's end gating progression
+
 ## Related Designs
 - 
 

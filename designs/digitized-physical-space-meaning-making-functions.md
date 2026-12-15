@@ -41,6 +41,9 @@ The article identifies "three functions of (inter)actions between digitized and 
 ### Claims
 - [Bodily Activation Deepened Physics Understanding Digital Performance](../claims/bodily-activation-deepened-physics-understanding-digital-performance.md) [+W]
 
+## Patterns Used
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): presenting the physics explanation through the digitized video, having pre-service teachers bodily enact its elements in the physical classroom space, and blending the two spaces to consolidate the scientific concepts
+
 ## Related Designs
 - 
 

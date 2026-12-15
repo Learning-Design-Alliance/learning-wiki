@@ -40,6 +40,9 @@ The Selective 01–03 modules form a compulsory, community-orientated research s
 - [Students Positive Learning Research Training Selective02](../claims/students-positive-learning-research-training-selective02.md) [+M]
 - [Posters Effective Fair Assessment Research Ability](../claims/posters-effective-fair-assessment-research-ability.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the Selective modules so students move from taught research foundations (topic selection and literature review) through guided research practice (protocol, ethics approval, data collection) to producing an authentic research artifact (poster presentation and an intervention study), with each year building on the previous
+
 ## Related Designs
 - 
 

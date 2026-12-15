@@ -42,6 +42,9 @@ The training pattern comprises three daily sessions of a lexical decision task â
 ### Claims
 - [Lc Training Reading Speed Gains Language Learners](../claims/lc-training-reading-speed-gains-language-learners.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the 1600-stimulus lexical decision practice across three daily sessions while preserving total practice, a â‰¥14-day gap between the two randomized training weeks, and the pre-post SLS assessment horizon in its control comparisons
+
 ## Related Designs
 - 
 

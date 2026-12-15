@@ -44,6 +44,7 @@ A 15-lesson science unit (four learning sets, 45-minute lessons, some extended d
 
 ## Patterns Used
 - [Cooperative Learning](../patterns/cooperative-learning.md): a jigsaw-like regrouping, from disciplinary groups (physics, chemistry, biology) into multidisciplinary groups of three that build one shared model
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): the unit teaches physics, chemistry, and biology perspectives in separate disciplinary phases (disciplinary groups build their own models of alcohol's effects), then has multidisciplinary groups combine them into one shared multidisciplinary model and report artifact
 
 ## Related Designs
 - [Scaffold the cognitive processes of interdisciplinary understanding during collaborative modeling](../strategies/scaffold-interdisciplinary-cognitive-processes.md) — the strategy drawn from this unit's findings

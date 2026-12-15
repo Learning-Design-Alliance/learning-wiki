@@ -41,6 +41,9 @@ A ten-module elective course delivered to the experimental group during the form
 ### Claims
 - [Elective Course Club Raises Final Test Scores](../claims/elective-course-club-raises-final-test-scores.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): The ten-module course moves from taught research foundations (methodology, qualitative/quantitative methods, writing, citation, SPSS/NVivo/Atlas.ti) through applying them in students' own mini-research tasks (e.g., designing a questionnaire and surveying educators) to producing and defending an authentic mini-research project in module 10
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ The article defines microlearning as "learning from content accessed in short bu
 ### Claims
 - 
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): structuring the microlearning content as short bursts repeated over time to ensure retention and build conceptual understanding, i.e. distributing the learning opportunities across time rather than delivering them in one sitting
+
 ## Related Designs
 - 
 

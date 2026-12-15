@@ -41,6 +41,9 @@ The simulation-based intervention studied: “Essential Paediatrics is a half-da
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each session runs the full three-phase arc: a pre-simulation briefing introducing staff and equipment, paired enactment of simulated paediatric emergencies (sepsis, arrhythmia, seizures), and a group debrief covering technical skills, non-technical skills and emotive aspects
+
 ## Related Designs
 - 
 

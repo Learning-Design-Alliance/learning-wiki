@@ -45,6 +45,9 @@ The IL course model links a learning-strategies and cultural-transition course t
 - [Il Course Higher Psychology Final Grades](../claims/il-course-higher-psychology-final-grades.md) [+M]
 - [Il Biology Outperformed Biology Only](../claims/il-biology-outperformed-biology-only.md) [+M]
 
+## Patterns Used
+- [Linked-Course Learning Community](../patterns/linked-course-learning-community.md): pairing a study-strategies course with a rigorous content course for the same TRIO cohort, building the strategies course on the content course's live materials with weekly instructor coordination
+
 ## Related Designs
 - Peer Instruction
 

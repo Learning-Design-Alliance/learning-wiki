@@ -39,6 +39,9 @@ The article defines disciplinarity as compartmentalized, autonomous disciplines;
 ### Claims
 - [Integration Degree Moderates Interest Effects](../claims/integration-degree-moderates-interest-effects.md) [+M]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): running its truly interdisciplinary upper-secondary sequences around a complex common problem that exceeds any one discipline, integrating the contributing disciplines' objectives, methods and concepts into a synthesis rather than leaving them as a multidisciplinary juxtaposition
+
 ## Related Designs
 - 
 

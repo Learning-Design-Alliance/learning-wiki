@@ -41,6 +41,9 @@ The iGEM-based ACBL program is organized as six sequential stages. Figure 1 "ill
 ### Claims
 - [Igem Acbl Research Ability Gains](../claims/igem-acbl-research-ability-gains.md) [+M]
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): running its iGEM teams as small groups carrying out open-ended research projects under faculty tutor guidance through project design, implementation, and a public presentation
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ Each guided investigation follows a recurring cycle in which students commit to 
 ### Claims
 - Gravitas Astrophysics Simulation Environment [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each guided simulation investigation as a recurring cycle in which students commit to an ungraded prediction before the simulation reveals the outcome, observe/test the actual result, and explain why it occurred, reconciling their original prediction with the measured evidence
+
 ## Related Designs
 - Evidence Notebook Export Assessment
 

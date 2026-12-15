@@ -50,6 +50,9 @@ SBI is an instructional approach rooted in schema theory that incorporates cogni
 - Sbi Proportional Gains Maintained Nine Weeks [+M]
 - [Sbi Subscale Effects Ratio Proportion Versus Percent](../claims/sbi-subscale-effects-ratio-proportion-versus-percent.md) [~M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): SBI's core delivery is explicit and systematic teaching — modeling problem structure and solution strategies, then guided practice with corrective feedback and cumulative review — which runs the elicit, explain-and-model, guided-practice-with-checks, and hand-over phases of the direct-instruction policy, adapted here to proportional problem solving for seventh graders with mathematical difficulties
+
 ## Related Designs
 - 
 

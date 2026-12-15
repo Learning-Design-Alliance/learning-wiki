@@ -40,6 +40,9 @@ The intervention organized facts practice as exploratory activities rather than 
 - [Facts Intervention Increased Possible Correct](../claims/facts-intervention-increased-possible-correct.md) [+M]
 - [Facts Intervention Increased Attempted Correct](../claims/facts-intervention-increased-attempted-correct.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing multiplication-facts practice as 30-minute sessions at one-week intervals across twelve weeks rather than massed drill
+
 ## Related Designs
 - 
 

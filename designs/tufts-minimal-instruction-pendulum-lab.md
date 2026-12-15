@@ -41,6 +41,9 @@ The Tufts pendulum lab runs over three sessions of up to 14 students, instructed
 ### Claims
 - 
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the Galileo challenge elicits students' expectation of confirming Galileo's claims, their precise measurements reveal an empirical discrepancy, and the whole-class meaning-making session reconciles the observed outcome with that expectation
+
 ## Related Designs
 - 
 

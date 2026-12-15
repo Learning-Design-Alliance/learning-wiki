@@ -48,6 +48,9 @@ A reusable course design in which mixed teams of midwives and junior and senior 
 - [Simulation Training Improves Self Perceived Obstetrical Competency](../claims/simulation-training-improves-self-perceived-obstetrical-competency.md) [+M]
 - [High Acceptance Of Obstetrical Simulation Training](../claims/high-acceptance-of-obstetrical-simulation-training.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): runs each of the six obstetrical emergency scenarios as a briefed simulation enactment (mixed teams with standardized patients and mannequins) followed by an immediate, video-supported reflective debrief
+
 ## Related Designs
 - 
 

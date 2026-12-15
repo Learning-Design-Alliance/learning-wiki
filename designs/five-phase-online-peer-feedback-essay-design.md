@@ -41,6 +41,9 @@ The article designed a five-phase learning tactic embedded in the campus Integra
 ### Claims
 - 
 
+## Patterns Used
+- [Structured Peer Review](../patterns/structured-peer-review.md): structuring the essay-writing sequence so students exchange peer feedback on their argumentative essay drafts and then revise them before the post-test
+
 ## Related Designs
 - 
 

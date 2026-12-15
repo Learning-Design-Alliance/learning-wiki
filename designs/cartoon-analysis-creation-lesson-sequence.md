@@ -38,6 +38,9 @@ A reusable lesson pattern in which each session opens with discussion of printed
 
 ### Claims
 
+## Patterns Used
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): interpreting exemplar cartoons with prompts that link story events to the target concepts, then progressively constructing their own narrative artifacts (completing partly-finished cartoons, skits applying a concept to a new situation, and a collaborative multi-panel strip)
+
 ## Related Designs
 - 
 

@@ -46,6 +46,9 @@ The model's instruction process is enacted as a seven-step sequence in which the
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the innovation work as a project launched by a teacher-specified problem, with teams planning and creating a tangible innovation, then testing, presenting, improving, and publicizing it
+
 ## Examples
 -
 

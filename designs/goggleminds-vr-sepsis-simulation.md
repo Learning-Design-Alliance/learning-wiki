@@ -41,6 +41,9 @@ The VR intervention was a sepsis management simulation developed by Goggleminds,
 ### Claims
 - [Vr Ip Sepsis Mqsat No Differences](../claims/vr-ip-sepsis-mqsat-no-differences.md) [+W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each two-hour VR sepsis session as a prebrief/orientation, individually enacted scenarios observed by peers via screencast, and a whole-group debrief after each scenario
+
 ## Related Designs
 
 - [45-minute immersive VR training based on TeamSTEPPS principles with pre- and postdebriefing](immersive-vr-teamstepps-surgical-training.md)

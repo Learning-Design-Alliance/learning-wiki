@@ -41,6 +41,9 @@ The article describes PBL as "a range of pedagogical approaches that encourage s
 - [Pbl No Gender Achievement Difference](../claims/pbl-no-gender-achievement-difference.md) [+M]
 - [Pbl No Gender Retention Difference](../claims/pbl-no-gender-retention-difference.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): Running algebra instruction as small facilitated groups exploring research problems, with students self-directing inquiry and the teacher fading facilitation over time
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ A six-session classroom intervention structured around the three phases of the S
 - [Srl Intervention Posttest Motivation Performance Gains](../claims/srl-intervention-posttest-motivation-performance-gains.md) [+M]
 - [Srl Intervention Six Month Followup Persistence](../claims/srl-intervention-six-month-followup-persistence.md) [+M]
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): structures the six sessions around the plan–monitor–evaluate cycle, using strategy checklists for goal setting, monitoring (error handling, help seeking, time) and self-evaluation applied to math exercises
+
 ## Related Designs
 - 
 

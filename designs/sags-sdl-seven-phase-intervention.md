@@ -42,6 +42,9 @@ The article designs and implements an educational intervention based on Mok and 
 - [Sags Sdl Improves Sixth Grade Writing Achievement](../claims/sags-sdl-improves-sixth-grade-writing-achievement.md) [+M]
 - Sags Experimental Gain Control Decline Posttest [+M]
 
+## Patterns Used
+- [Self-Directed Learning](../patterns/self-directed-learning.md): structuring the six-week writing unit as a staged hand-over of goal-setting, resource use and self-assessment to sixth-graders — readiness assessment, written objectives, resources and goal-setting worksheets, weekly SAGS monitoring, and feedback-driven repeats of the learn–monitor–outcome cycle
+
 ## Related Designs
 - 
 

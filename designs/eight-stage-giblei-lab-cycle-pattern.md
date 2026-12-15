@@ -39,6 +39,10 @@ The GIBLEI approach organizes each laboratory lesson as an eight-stage cycle: re
 ### Claims
 - [Giblei Higher Sps Posttest Than Traditional Labs](../claims/giblei-higher-sps-posttest-than-traditional-labs.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): the eight-stage lab cycle runs the inquiry arc in a Grade 10 biology unit — semi-structured problems orient learners a week ahead, they formulate hypotheses and variables, plan and peer-share experimental designs with teacher/technician support, conduct experiments and record data, then present conclusions linked to theory
+- [5E Instructional Model](../patterns/5e-instructional-model.md): each daily lesson plan is explicitly structured into the Engage–Explore–Explain–Elaborate–Evaluate phases, with most guided inquiry activities placed in the Explore phase
+
 ## Related Designs
 - 
 

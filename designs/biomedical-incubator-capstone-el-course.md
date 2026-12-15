@@ -42,6 +42,9 @@ CAP is a simulated biomedical incubator in which students work in interdisciplin
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students define their own open-ended translational research projects within the commercialization scope, iterate on experimental design, SOPs, budgets and market research over an 8-month block with advising, and culminate in public pitches to industry representatives plus a written R&D report
+
 ## Related Designs
 - 
 

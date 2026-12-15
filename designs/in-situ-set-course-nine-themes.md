@@ -43,6 +43,9 @@ The in situ SET course consists of nine courses, each covering one emergency the
 - [In Situ Set Improves Clinical Reasoning Junior Nurses](../claims/in-situ-set-improves-clinical-reasoning-junior-nurses.md) [+W]
 - [In Situ Set Improves First Aid Junior Nurses](../claims/in-situ-set-improves-first-aid-junior-nurses.md) [+W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each of the nine emergency-theme courses as a briefing–simulation–debriefing session, where junior nurses enact realistic ward emergency scenarios in situ and close with a 3-phase guided feedback debrief
+
 ## Related Designs
 - 
 

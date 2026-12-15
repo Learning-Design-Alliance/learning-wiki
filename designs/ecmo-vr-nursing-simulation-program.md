@@ -44,6 +44,9 @@ The article's ECMO VR Nursing simulation program is a four-stage virtual reality
 - Ecmo Vr Higher Learning Immersion [+M]
 - [Ecmo Vr Higher Learning Satisfaction](../claims/ecmo-vr-higher-learning-satisfaction.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each VR session as an orientation to the scenario before immersion, a real-time enactment of managing a virtual ARDS patient on veno-venous ECMO, and a scenario-based debriefing to consolidate learning
+
 ## Related Designs
 - 
 

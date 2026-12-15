@@ -39,6 +39,9 @@ sources:
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): moving basic-knowledge acquisition into a ~45-minute online module with videos and interactive exercises so the scarce in-person time is spent on actor-based role plays with feedback for medical students
+
 ## Related Designs
 - 
 

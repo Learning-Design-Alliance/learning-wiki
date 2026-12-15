@@ -149,6 +149,8 @@ This pattern is scoped to conceptual questions with a defensible answer. Open-en
 - Physics learners debating force or motion concept questions before repolling.
 - Medical learners comparing diagnostic reasoning on a conceptual clinical prompt.
 - Math or engineering classes using concept checks before moving into longer problem work.
+- [Lecture-based adaptation of Tutorials in Introductory Physics with whole-class checkouts and micro-lectures](../designs/lecture-based-tip-whole-class-checkouts.md)
+- [Peer instruction with concept tests as a formative assessment framework for quantum mechanics](../designs/peer-instruction-concept-tests-qm-framework.md)
 
 ## Key Sources
 - Mazur, E. (1997). *Peer instruction: A user's manual*. Prentice Hall.

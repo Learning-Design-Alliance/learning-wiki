@@ -42,6 +42,9 @@ The article structures simulation-based education in three sequential phases: a 
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the whole session as a briefing that orients learners to objectives, roles and a psychologically safe setup, a ~15-minute enacted postpartum hemorrhage scenario with a mannequin and standardized patient, and a 35–40-minute structured reflective debrief guided by Gibbs' cycle
+
 ## Related Designs
 - 
 

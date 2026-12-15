@@ -42,6 +42,9 @@ The FNT method, developed by Saroj Boasri, applies Buddhist principles for instr
 ### Claims
 - [Fnt Metacognitive Outperforms Traditional Global Warming](../claims/fnt-metacognitive-outperforms-traditional-global-warming.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): structures its global warming lessons as a named four-stage problem-solving heuristic — set the problem, formulate hypotheses, experiment/collect data, discuss/conclude — that grade 11 students run themselves on non-routine environmental problems
+
 ## Related Designs
 
 - [Cognitive acceleration stages (concrete preparation, cognitive conflict, metacognition, bridging) as the LC's structure for developing critical thinking](cognitive-acceleration-stages-lc-structure.md)

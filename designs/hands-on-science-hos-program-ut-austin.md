@@ -40,6 +40,9 @@ The HoS program at the University of Texas at Austin is a required four-semester
 ### Claims
 - [Hos Versus Lecture Opposite Attitude Change](../claims/hos-versus-lecture-opposite-attitude-change.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its guided-inquiry class sessions as an inquiry cycle in which students pose and investigate scientific questions, collect and analyze data, formulate and evaluate explanations, and share and justify conclusions with peers, within an instructor-structured progression
+
 ## Related Designs
 - 
 

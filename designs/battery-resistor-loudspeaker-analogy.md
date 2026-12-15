@@ -44,6 +44,9 @@ The article proposes a thought experiment in which measurement noise is modeled 
 - Sd Interpretation Depends On Noise Distribution [+W]
 - Uncertainty Of Mean Insensitive To Noise Distribution [+W]
 
+## Patterns Used
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): mapping the familiar electric-power circuit onto abstract uncertainty concepts (acoustic power↔variance, timbre↔distribution) so students derive variance, quadrature addition, and sqrt-n scaling, while the constraints state where the analogy breaks down
+
 ## Related Designs
 - 
 

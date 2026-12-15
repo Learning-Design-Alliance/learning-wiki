@@ -43,6 +43,10 @@ The study's conceptual framework integrates Cognitive Load Theory, the Cognitive
 - [Segmented Interactive Video Technical Component Significant](../claims/segmented-interactive-video-technical-component-significant.md) [+M]
 - [Segmented Interactive Video Communication Component Significant](../claims/segmented-interactive-video-communication-component-significant.md) [+M]
 
+## Patterns Used
+- [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md): sequencing the venipuncture video's instructional segments through Gagné's nine events, from gaining attention and stating objectives through presentation, elicited performance with feedback, and assessment
+- [Multimedia Learning](../patterns/multimedia-learning.md): designing the video as segmented, interactive multimedia that manages intrinsic and extraneous load across dual verbal and pictorial channels to optimize germane load for schema construction
+
 ## Related Designs
 - 
 

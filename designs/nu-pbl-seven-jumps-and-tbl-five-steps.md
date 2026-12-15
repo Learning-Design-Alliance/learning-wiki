@@ -41,6 +41,9 @@ The article documents two locally implemented structured protocols for the stude
 ### Claims
 - 
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): implementing PBL in the preclinical medical program through the seven jumps tutorial sequence, adapted to NU's setting
+
 ## Related Designs
 - 
 

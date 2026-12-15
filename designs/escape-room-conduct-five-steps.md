@@ -42,6 +42,9 @@ The article adopts a five-step conduct procedure for educational escape rooms: "
 ### Claims
 - 
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): conducting its digital and physical escape room sessions as a sequence that runs the pattern's phases—game briefing, the puzzle/lock ER activity, and a closing debrief with assessment—adapted by adding pre- and post-activity tests for scientific evaluation
+
 ## Related Designs
 - Escaped Framework Six Stages
 

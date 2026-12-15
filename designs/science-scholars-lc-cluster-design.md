@@ -41,6 +41,9 @@ A six-semester-hour learning community in which two newly created courses, neith
 
 ### Claims
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): organizing the two-course cluster around the theme of distinguishing scientific from pseudoscientific thinking, with team-taught instructors from different departments modeling their fields' perspectives on that theme and students synthesizing them in integrative writing and a culminating group research debate
+
 ## Related Designs
 - 
 

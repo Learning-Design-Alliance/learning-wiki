@@ -42,6 +42,9 @@ The REACT strategy teaches a topic related to daily-life contexts through five p
 
 ### Claims
 
+## Patterns Used
+- [Context-Based Learning](../patterns/context-based-learning.md): running the REACT phases—relating the impulse/momentum/collisions topic to a daily-life context (the Ice Rink), hands-on exploration, cooperative group work, application, and transfer—adapted for prospective science teachers, with teacher explanations added across the phases
+
 ## Related Designs
 
 - [GeoGebra-aided REACT geometry lesson pattern: relate to daily life, explore dynamically, apply, cooperate, transfer](geogebra-react-geometry-lesson-pattern.md)

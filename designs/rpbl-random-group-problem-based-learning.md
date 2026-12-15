@@ -39,6 +39,9 @@ RPBL is a course-level learning management system for Vector Dynamics that blend
 ### Claims
 - 
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): The course interleaves traditional lecturing (direct teaching of Vector Dynamics content) with small-group problem-solving on selected problems, so instruction precedes and supports application rather than replacing it
+
 ## Related Designs
 - 
 

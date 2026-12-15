@@ -45,6 +45,9 @@ A semester-long course pattern in which a driving problem — how to engage the 
 - [Outreach Projects Non Traditional Formats](../claims/outreach-projects-non-traditional-formats.md) [+M]
 - [Outreach Course High Student Appreciation](../claims/outreach-course-high-student-appreciation.md) [+M]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): dedicating the core nine-session block to a self-chosen, open-ended group project supported by teacher mentoring, culminating in a public show
+
 ## Related Designs
 - 
 

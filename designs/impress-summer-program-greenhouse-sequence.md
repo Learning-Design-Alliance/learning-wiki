@@ -39,6 +39,9 @@ IMPRESS (Integrating Metacognitive Practices and Research to Ensure Student Succ
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running its Days 2-5 greenhouse-effect sequence as iterative model construction, thermal-absorption and CO2 experiments with thermometer probes, and model revision toward a final model
+
 ## Related Designs
 - 
 

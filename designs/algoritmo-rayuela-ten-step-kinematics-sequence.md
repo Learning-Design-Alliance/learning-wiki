@@ -43,6 +43,9 @@ The Algoritmo-Rayuela is a ten-step algorithm presented as one of many possible 
 - [Algoritmos Rayuela Positively Valued Testimonies](../claims/algoritmos-rayuela-positively-valued-testimonies.md) [+S]
 - [Exam Resolutions Ordered Graphs Postponed Numerics](../claims/exam-resolutions-ordered-graphs-postponed-numerics.md) [+S]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): the course teaches exercise resolution through a named ten-step heuristic that is demonstrated on board-solved problems with each step named, referenced in every worked example, and applied repeatedly across kinematics, statics and dynamics
+
 ## Related Designs
 - 
 

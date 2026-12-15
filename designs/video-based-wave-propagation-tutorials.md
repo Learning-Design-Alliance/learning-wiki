@@ -40,6 +40,9 @@ Based on preliminary research into student difficulties with wave propagation, t
 ### Claims
 - [Hand Motion Wave Speed Persists After Instruction](../claims/hand-motion-wave-speed-persists-after-instruction.md) [~M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structures its tutorials around pre-recorded videos of propagating waves as shared input, first eliciting students' predictions and difficulties, then confronting them with the actual wave motion on video, and finally helping them resolve the revealed difficulties
+
 ## Related Designs
 - 
 

@@ -46,6 +46,9 @@ The article's process "begins with statement by the instructor of a problem or g
 
 - [Six-step engineering design process as the teaching and learning sequence](engineering-design-six-step-ict-sequence.md)
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running its ideation as repeatable cycles in which students first commit their own anonymous ideas, the displayed pool of alternatives is critiqued with positive and negative comments and adjudicated via a co-constructed metric, and new ideas are generated to refine the group solution before cycling again
+
 ## Examples
 -
 

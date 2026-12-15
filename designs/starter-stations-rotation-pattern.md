@@ -46,6 +46,9 @@ A lesson-level pattern in which students rotate in parallel through brief intera
 
 - [Rotating small-team science stations for cooperative inquiry](../products/project-wet-curriculum-and-activity-guide.md)
 
+## Patterns Used
+- [Station Rotation Cycle](../patterns/station-rotation-cycle.md): running the lesson as small groups rotating on a timed schedule through brief interactive starter stations, each introducing one concept, and closing with a whole-class mini-synthesis of what was learned
+
 ## Examples
 -
 

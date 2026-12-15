@@ -40,6 +40,9 @@ The article adopts Reif's prescriptive problem-solving method as the standard ag
 - [Tas Notice Few Research Recommended Solution Features](../claims/tas-notice-few-research-recommended-solution-features.md) [+M]
 - [Ta Expert Like Goal Context Dependent](../claims/ta-expert-like-goal-context-dependent.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running Reif's named multi-stage heuristic — problem analysis, plan-explicit solution construction, answer checking — with the instructor demonstrating the stages and students following them on problems in introductory physics
+
 ## Related Designs
 - 
 

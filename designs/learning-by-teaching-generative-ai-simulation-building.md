@@ -43,6 +43,9 @@ The article frames its AI-engagement lab as an instance of learning-by-teaching,
 ### Claims
 - [Ai And Prebuilt Sims Outperform Physical Lab On Conceptual Questions](../claims/ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): students craft prompts for generative AI to build a physics simulation, evaluate its technical and scientific accuracy against criteria, and iteratively refine their prompts until the model is accurate enough to explore electric potential
+
 ## Related Designs
 - 
 

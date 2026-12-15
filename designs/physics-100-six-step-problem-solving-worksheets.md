@@ -44,6 +44,9 @@ In UBC's Physics 100, a six-step strategy (Interpret the Problem; Identify Relev
 - [Prescribed problem-solving prompts are not, in general, effective at promoting sensemaking during group problem solving](../claims/prescribed-prompts-not-sufficient-for-sensemaking.md) [-W]
 - [A well-functioning group spent an estimated 38% of its time in Conceptual Discussion while working on a quantitative context-rich problem](../claims/conceptual-discussion-benchmark-38-percent.md) [+W]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): explicitly training students in a named six-stage problem-solving heuristic (interpret, identify, model, solve, check) through workshops, then running those stages as mandatory graded steps on context-rich problems
+
 ## Related Designs
 - 
 

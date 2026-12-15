@@ -44,6 +44,9 @@ The article operationalizes BOPPPS-CBL as a lesson-level sequence: bridge-in whe
 - [A trial reports residents' satisfaction and self-adjustment as higher under BOPPPS-CBL than lecture-based learning, but its own table, scored 1 = best, shows most items favouring lecture](../claims/boppps-cbl-higher-satisfaction-self-adjustment.md) [~W]
 - [BOPPPS-CBL raises DOPS procedural skill scores in five of seven dimensions but not informed consent or pre-procedure preparation](../claims/boppps-cbl-dops-five-dimensions-higher.md) [+W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): the design's entire lesson sequence is the BOPPPS closed loop—bridge-in linking residents' chest-pain content to pathophysiology, explicit objectives, 30-question pre-assessment, group participatory learning on simulated classic-case consultations, 30-question post-assessment, and a resident-plus-teacher summary—adapted to resident physicians in emergency chest-pain training
+
 ## Related Designs
 
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](boppps-cbl-clerkship-sequence-pattern.md)

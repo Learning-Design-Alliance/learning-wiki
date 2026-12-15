@@ -41,6 +41,9 @@ An informal online learning environment teaching volume through a six-task narra
 - [Rl Narrative Tutor No Overall Gain](../claims/rl-narrative-tutor-no-overall-gain.md) [+M]
 - [Rl Tutor Higher Engagement Low Pretest](../claims/rl-tutor-higher-engagement-low-pretest.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): running the six-task narrative volume sequence through a conversational side-panel AI guide whose RL policy selects hints, guided prompts, and reminders to keep learners doing the reasoning
+
 ## Related Designs
 - 
 

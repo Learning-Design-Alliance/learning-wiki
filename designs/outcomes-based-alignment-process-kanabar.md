@@ -40,6 +40,9 @@ The article describes an outcomes-based approach in which program goals, course 
 ### Claims
 - 
 
+## Patterns Used
+- [Constructive Alignment](../patterns/constructive-alignment.md): aligning program goals, course objectives, and assessment to degree-level outcomes across the IT curriculum
+
 ## Related Designs
 - 
 

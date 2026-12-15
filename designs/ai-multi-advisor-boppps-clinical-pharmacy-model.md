@@ -45,6 +45,9 @@ A hybrid teaching model for clinical pharmacy training at Xiangya Hospital combi
 ### Claims
 - [Positive Evaluations Ai Boppps Clinical Pharmacy](../claims/positive-evaluations-ai-boppps-clinical-pharmacy.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running its clinical pharmacy teaching sessions as BOPPPS loops (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary) within the staged rotations
+
 ## Related Designs
 - 
 

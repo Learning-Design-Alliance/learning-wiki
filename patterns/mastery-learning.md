@@ -157,6 +157,10 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Increase the use of feedback and correctives through mastery learning procedures](../strategies/formative-tests-with-corrective-feedback.md)
 - [Mastery Learning](../strategies/mastery-learning.md)
 - [Mastery-oriented online-judge problem sets with a breadth gate](../designs/mastery-online-judge-sets-breadth-gate.md)
+- [Six-module Bloom's taxonomy sequence with Mastery Learning formative-assessment retakes at an 80% threshold](../designs/bloom-mastery-pcp-module-design.md)
+- [The mastery method of learning as a cycle of formative assessment and additional learning opportunities](../designs/mastery-method-cycle-bloom.md)
+- [Nine operational criteria defining a classroom mastery learning sequence](../designs/nine-operational-criteria-mastery-learning-sequence.md)
+- [Simulation-based mastery learning: strict competency-based training to a minimum passing standard](../designs/simulation-based-mastery-learning-model.md)
 
 ## Key Sources
 - Bloom, B. S. (1971). Mastery learning. In J. H. Block (Ed.), *Mastery learning: Theory and practice*. Holt, Rinehart and Winston.

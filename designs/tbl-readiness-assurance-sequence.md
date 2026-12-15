@@ -42,6 +42,9 @@ The article describes TBL as an instructional activity sequence of three main st
 ### Claims
 - [Grat Scores Higher Than Irat Tbl Meta Analysis](../claims/grat-scores-higher-than-irat-tbl-meta-analysis.md) [+M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): running the readiness-assurance phases in its healthcare-professions setting: individual closed-answer IRAT, team GRAT consensus retest on the same questions, appeals, and instructor clarification after pre-class preparation
+
 ## Related Designs
 - 
 

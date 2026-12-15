@@ -41,6 +41,9 @@ The review adopts Garrison and Kanuka's definition of blended learning as "the e
 - [Four Facilitatory Features Tech Stroke Teaching](../claims/four-facilitatory-features-tech-stroke-teaching.md) [+M]
 - [Rural Gap One Study Tech Stroke Teaching](../claims/rural-gap-one-study-tech-stroke-teaching.md) [~M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): The design's whole sequence is organised as an intentional blend: online technology-based activities (videoconferencing, blogs, chat, web resources) are integrated with the face-to-face stroke clinical placement, with placement time carrying practice and interaction and the online part supplementing it
+
 ## Related Designs
 - 
 

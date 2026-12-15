@@ -42,6 +42,9 @@ The study's RTI protocols allowed movement across tiers every 8 weeks in tandem 
 - [Tier3 Immediate Higher Brief Reading](../claims/tier3-immediate-higher-brief-reading.md) [+M]
 - [Students initially eligible for Tier 2 in Dynamic RTI had significantly higher reading outcomes than Tier 2-eligible students in Typical RTI who had to wait](../claims/tier2-eligible-dynamic-outperform-waiting-tier2.md) [+W]
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): running first-grade reading intervention as a three-tier RTI system in which screening, core instruction, and 8-week progress-monitoring cycles feed decision rules that escalate non-responders (including fast-tracking to Tier 3) and exit responders after two consecutive successful periods
+
 ## Related Designs
 
 - [Dynamic RTI versus Typical RTI: two models for timing assignment to multi-tier reading intervention](dynamic-vs-typical-rti-assignment-models.md)

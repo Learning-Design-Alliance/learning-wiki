@@ -39,6 +39,9 @@ A course-level design pattern in which lab guides early in the semester contain 
 ### Claims
 - [Preliminary Internalization Later Weeks](../claims/preliminary-internalization-later-weeks.md) [+W]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running its guided labs through the modeling steps—constructing a model, predicting, collecting data, comparing, and refining—with explicit prompts for each phase that fade across the semester
+
 ## Related Designs
 - 
 

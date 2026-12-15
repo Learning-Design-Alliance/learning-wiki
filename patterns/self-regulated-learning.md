@@ -163,6 +163,14 @@ This pattern is scoped to regulation attached to subject-matter tasks over a uni
 ## Examples
 
 - [Embed explicit metacognitive scaffolds (Reflective Prompting, Explain-Back training, SRL portfolios) around AI-mediated learning](../strategies/reflective-prompting-explain-back-srl-portfolios.md)
+- [Learner-controlled homework with structured progress reports (planning, monitoring, adjusting) replacing collected problem solutions](../designs/learner-controlled-homework-progress-reports.md)
+- [Early-elementary implementation of the Self-Determined Learning Model of Instruction](../designs/sdlmi-early-elementary-implementation.md)
+- [Self-regulation-phase-based session structure for computer-tailored behavior-change education](../designs/self-regulation-phase-session-structure-ct.md)
+- [Integrated flipped classroom design framework combining FL cycles, SRL cycles, and metacognitive FC orientation](../designs/shen-2025-integrated-fc-design-framework.md)
+- [Six-week classroom SRL intervention for middle school math (planning, monitoring and evaluation checklists)](../designs/six-session-srl-math-intervention-element.md)
+- [SRL-LMS: a learning management system with a separate SRL training section (goal map tree, spider chart, strategy practices)](../designs/srl-lms-system-du-2025.md)
+- [Staged technology of self-regulation formation moving students from external regulation to autonomous self-regulation](../designs/staged-self-regulation-formation-technology.md)
+- [Three-session module structure with two-week intervals mapped to self-regulation phases](../designs/three-session-two-week-self-regulation-structure.md)
 
 ## Key Sources
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)

@@ -42,6 +42,9 @@ Each thematic session in both courses follows a repeating cycle that reinforces 
 ### Claims
 - 
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): running each thematic session's jigsaw cycle in which students individually read a piece of the shared theme, prepare it in expert groups, and teach it to their base groups, adapted to weekly sessions in undergraduate computing courses
+
 ## Related Designs
 - 
 

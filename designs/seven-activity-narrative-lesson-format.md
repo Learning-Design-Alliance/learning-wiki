@@ -43,6 +43,9 @@ Each lesson conformed to the same instructional format with seven activities: st
 ### Claims
 - [Dual Language Narrative Intervention Improved English Retells](../claims/dual-language-narrative-intervention-improved-english-retells.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): structuring each small-group lesson around one story: pre-teaching vocabulary in story context, reading the story aloud, having children retell it as a group and individually with story-grammar icons as support, and closing with vocabulary review
+
 ## Related Designs
 - 
 

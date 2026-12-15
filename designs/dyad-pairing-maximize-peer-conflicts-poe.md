@@ -50,6 +50,9 @@ In this design pattern, students are assigned to dyads to work on simulation-bas
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each simulation task as a joint cycle in which the dyad commits to a prediction, runs the program to observe the outcome, and reconciles any prediction–observation discrepancy on worksheets
+
 ## Examples
 -
 

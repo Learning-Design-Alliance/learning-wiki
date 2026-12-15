@@ -39,6 +39,9 @@ The study is grounded in an RTI approach in which schools provide "universal scr
 ### Claims
 - [Supplemental Reading Intervention Sight Word Fluency Gain](../claims/supplemental-reading-intervention-sight-word-fluency-gain.md) [+M]
 
+## Patterns Used
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): structures secondary reading remediation as universal screening, Tier 1 research-based core instruction, ongoing progress monitoring, and escalating tiers of increasingly intensive intervention for middle school non-responders
+
 ## Related Designs
 - 
 

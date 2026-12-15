@@ -40,6 +40,9 @@ The article adopts the educause conceptual framework of the flipped classroom as
 ### Claims
 - [Flipped Classroom Small Significant Advantage Health Professions](../claims/flipped-classroom-small-significant-advantage-health-professions.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning first exposure to content to pre-recorded online videos before class and reserving the face-to-face meeting for active-learning practice and interaction, with the online part left to learners' self-paced study
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 

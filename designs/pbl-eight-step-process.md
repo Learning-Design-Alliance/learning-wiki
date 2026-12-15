@@ -40,6 +40,9 @@ The article describes PBL as a constructivist, self-directed learning process co
 ### Claims
 - [Pbl Stepwise Process Systematicity Self Confidence](../claims/pbl-stepwise-process-systematicity-self-confidence.md) [+W]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running healthcare professional-education units as a problem-first, self-directed cycle: an unstructured problem arouses doubt, prior knowledge and questions are raised and scoped, then learners plan, conduct, and share research before concluding
+
 ## Related Designs
 - 
 

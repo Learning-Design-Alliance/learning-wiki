@@ -44,6 +44,9 @@ The article's integrated model concretizes the 'Project' in PBL into dictionary 
 ### Claims
 - [Mcd Pbl Higher Excellence Rate](../claims/mcd-pbl-higher-excellence-rate.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring team work as a sustained project whose tangible product is cloud-dictionary entries, built through preparation and collaboration and revised through teacher feedback cycles until they meet established criteria
+
 ## Related Designs
 - 
 

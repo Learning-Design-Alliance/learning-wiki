@@ -39,6 +39,9 @@ A seven-step problem-analysis sequence the experimental groups followed for each
 ### Claims
 - [Virtual Pbl Improves Cpr Performance Nursing Students](../claims/virtual-pbl-improves-cpr-performance-nursing-students.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): structuring each CPR scenario as a problem-centred unit where the virtual group clarifies ambiguous concepts, defines and analyzes the problem, divides responsibility, studies individually, and shares reasoned solutions
+
 ## Related Designs
 
 - [Seven-step Maastricht PBL tutorial cycle with progressive case disclosure and group presentation](maastricht-seven-step-pbl-tutorial-cycle.md)

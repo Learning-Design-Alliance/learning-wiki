@@ -44,6 +44,9 @@ The article's blended learning design organizes an 8-week public healthcare cour
 - [Fc Tbl Improved Problem Solving](../claims/fc-tbl-improved-problem-solving.md) [+M]
 - [Fc Tbl Improved Learning Satisfaction](../claims/fc-tbl-improved-learning-satisfaction.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the 8-week healthcare course so pre-class self-directed study and post-class online team review happen online while in-person sessions are reserved for readiness assurance tests and group application work
+
 ## Related Designs
 
 - [Four-phase flipped classroom cycle for a nursing course: online self-directed pre-class learning, face-to-face team-based learning, simulation, and post-class assignments](four-phase-flipped-classroom-nursing-course-pattern.md)

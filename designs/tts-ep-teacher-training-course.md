@@ -44,6 +44,9 @@ TTS-EP is a five-hour intensive university teacher training course implemented b
 - [Six University Teaching Needs Identified](../claims/six-university-teaching-needs-identified.md) [+M]
 - [Psychodramatic Images Most Valued Technique](../claims/psychodramatic-images-most-valued-technique.md) [+M]
 
+## Patterns Used
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): structuring the five-hour course as a three-part psychodramatic cycle — a needs-evaluation focus group as preparatory warm-up, a central phase enacting four psychodramatic techniques on teachers' own curricular content, and a closing effectiveness focus group for reflection and assessment
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ The programme deployed a repeating six-phase structure in each of its seven two-
 - [Expert Feedback Most Useful Training Phase](../claims/expert-feedback-most-useful-training-phase.md) [+M]
 - Students Enjoyed Feedback And Product Improvement [+M]
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): refining each PhD student's outreach product through after-session drafting, then iterative peer feedback followed by expert feedback over 2-3 weeks until the product is finalized and uploaded
+
 ## Related Designs
 - 
 

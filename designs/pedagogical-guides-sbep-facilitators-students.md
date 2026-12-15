@@ -41,6 +41,9 @@ Two pedagogical guides were developed to support scenario implementation: one fo
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): The paired guides structure the simulation session's three-phase arc for this setting: the student guide's objectives, case summary, checklist and pre-activity tasks prepare learners for the prebrief, the facilitator guide's scenario progression and 'lifesavers' support the enactment, and the post-activity tasks and structured reflection consolidate it in a debrief
+
 ## Related Designs
 
 - [A longitudinal, curriculum-integrated simulation-based education program framework for clinical reasoning](longitudinal-curriculum-integrated-sbep-framework.md)

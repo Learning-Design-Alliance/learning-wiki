@@ -41,6 +41,9 @@ Simulation-based mastery learning (SBML) is "a strict form of competency-based l
 - [Sbml Cricothyrotomy Checklist Improvement](../claims/sbml-cricothyrotomy-checklist-improvement.md) [+M]
 - [Sbml Cricothyrotomy Mastery Standard Attainment](../claims/sbml-cricothyrotomy-mastery-standard-attainment.md) [+M]
 
+## Patterns Used
+- [Mastery Learning](../patterns/mastery-learning.md): running its cricothyrotomy curriculum as a gate-correct-recheck cycle: a timed checklist posttest against the 93% Mastery Angoff minimum passing standard, faculty-feedback deliberate practice for those who fall short, and retesting until every learner meets the standard before completing training
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ The guide sketches a nine-lesson sequence (approximately 45 minutes each) driven
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the nine lessons as an inquiry cycle that orients students with the playground-heat phenomenon, has them narrow a testable question, design and conduct experiments, and share and argue over data to revise a class consensus model
+
 ## Related Designs
 
 - [Popcorn-with-a-hair-straightener context as an interdisciplinary, multi-sensory phenomenon for inclusive science lessons](popcorn-hair-straightener-context.md)

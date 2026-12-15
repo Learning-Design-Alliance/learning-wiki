@@ -234,6 +234,12 @@ The article's central design recommendation is that practice should be built int
 
 ## Examples
 - [Assessment Design Matrix (ADM) for ICT tertiary education](../designs/assessment-design-matrix-adm.md) — competencies inform strategy choice, strategies guide method choice
+- [Constructive alignment (Biggs & Tang) as a student-centered framework for aligning learning outcomes, teaching-and-learning activities, and assessment tasks](../designs/constructive-alignment-biggs-tang-framework.md)
+- [Extension of Biggs' constructive alignment for embedding GenAI in existing curricula](../designs/constructive-alignment-genai-embedding-extension.md)
+- [Constructive alignment as the design rationale linking learning objectives, case-based teaching, and collaborative assessment](../designs/constructive-alignment-whisper-exam-design.md)
+- [Four design principles — constructive alignment, experiential progression, research–teaching nexus, and CDIO — govern the curriculum architecture](../designs/four-principles-medical-ai-teaching-system.md)
+- [Outcomes-based curriculum alignment process: goals, course objectives, and assessment linked to degree-level outcomes](../designs/outcomes-based-alignment-process-kanabar.md)
+- [CA Mapping Model linking course learning outcomes, assessment tasks and teaching-learning activities](../designs/sppa-ca-mapping-model.md)
 
 ## Related Principles
 - 

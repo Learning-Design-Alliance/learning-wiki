@@ -41,6 +41,9 @@ The hackathon design interwove "technical tutorial-style talks to lay the founda
 ### Claims
 - [Hackathon Self Reported Gains And Adoption](../claims/hackathon-self-reported-gains-and-adoption.md) [+W]
 
+## Patterns Used
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): Runs the hackathon's full arc—shared challenge framing, pre-reading and tutorial skill leveling, small hacking groups of 3-4 building under faculty floaters, and report-out demos/reflections—within a bounded 2-day event
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ A serious game developed by a multidisciplinary team of software engineers and a
 - [Serious Game Burn Mini Cex Total Score](../claims/serious-game-burn-mini-cex-total-score.md) [+M]
 - [Serious Game Burn Student Satisfaction](../claims/serious-game-burn-student-satisfaction.md) [+M]
 
+## Patterns Used
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): gating progression through the game's burn-management stages on a 60% accuracy check, with incorrect answers requiring feedback review before the learner can advance
+
 ## Related Designs
 - 
 

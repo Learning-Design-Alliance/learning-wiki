@@ -42,6 +42,9 @@ This pattern structures an eight-week intervention in which each picture book is
 - [Embedded Read Aloud Improves Receptive Vocabulary](../claims/embedded-read-aloud-improves-receptive-vocabulary.md) [+M]
 - [Embedded Read Aloud Improves Oral Comprehension](../claims/embedded-read-aloud-improves-oral-comprehension.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): running each picture book's three read-aloud rounds as a story cycle — pre-teaching key vocabulary around the first reading, then checking comprehension with text-based questions and extending into inferential why/how inquiry in later rounds
+
 ## Related Designs
 - 
 

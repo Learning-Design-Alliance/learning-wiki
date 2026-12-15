@@ -42,6 +42,9 @@ The training sessions lasted between two and two-and-a-half hours, held during w
 ### Claims
 - [Catm Significant Knowledge Gains Cleaning Workers](../claims/catm-significant-knowledge-gains-cleaning-workers.md) [+M]
 
+## Patterns Used
+- [Concept Attainment](../patterns/concept-attainment.md): the session's core sequence runs the concept-attainment pattern twice — trainees infer the hazard concept from labelled picture examples via the reception strategy and via group-based selection strategy, then apply the concept to their actual work tasks in a closing discourse
+
 ## Related Designs
 - 
 

@@ -38,6 +38,9 @@ The article's software embodies a repeating lesson-unit design: each grammatical
 
 ### Claims
 
+## Patterns Used
+- [Programmed Instruction](../patterns/programmed-instruction.md): running the grammar content as small self-paced sections, each with an active exercise response that is immediately confirmed or corrected, behind a Test Yourself check and a closing exam
+
 ## Related Designs
 
 - [Didactic template structuring each e-learning lesson with objectives, explanation, practice, self-assessment and tests](elearning-lesson-didactic-template.md)

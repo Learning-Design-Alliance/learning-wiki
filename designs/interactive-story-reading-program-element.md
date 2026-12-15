@@ -40,6 +40,9 @@ An eight-week classroom program in which experiment group teachers, after three 
 
 ### Claims
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): running each session as pre-story preparation, interactive read-aloud of a researcher-authored science story, and post-story evaluative activities to build preschoolers' scientific and receptive/expressive vocabulary
+
 ## Related Designs
 - 
 

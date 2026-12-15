@@ -41,6 +41,9 @@ The article describes a reusable co-creation pattern with four construction phas
 - [Continued Interaction Improves Cgpt Instruction Adherence](../claims/continued-interaction-improves-cgpt-instruction-adherence.md) [+M]
 - [Cgpt Small Edits Unpredictable Response Effects](../claims/cgpt-small-edits-unpredictable-response-effects.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): co-creating a custom GPT: students craft system prompts, test and interrogate GPT responses, evaluate them against explicit design principles via SPAR reflections, and refine prompts iteratively until responses are accurate and instruction-adherent
+
 ## Related Designs
 - 
 

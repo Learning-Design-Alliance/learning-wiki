@@ -40,6 +40,9 @@ The article articulates a design model for early mathematics and science activit
 ### Claims
 - [Mtp Ms Plus Geometry Measurement Gains](../claims/mtp-ms-plus-geometry-measurement-gains.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): structuring early math and science activities as a modified 5E cycle that begins with authentic everyday problems, moves through hands-on investigation with teacher guidance, and ends with students analyzing, discussing, extending and applying what they learned
+
 ## Related Designs
 - 
 

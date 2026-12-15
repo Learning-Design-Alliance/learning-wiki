@@ -41,6 +41,9 @@ Each class session during the 16-week intervention followed a three-phase workfl
 ### Claims
 - [Iterative Feedback Low Stakes Practice Themes](../claims/iterative-feedback-low-stakes-practice-themes.md) [+M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): structuring each property-law session so students commit to an independent case analysis, compare it side-by-side with iFlytek Spark's output, adjudicate AI vs. student analysis in whole-class discussion, and revise their reasoning through AI feedback and a reflection journal
+
 ## Related Designs
 - 
 

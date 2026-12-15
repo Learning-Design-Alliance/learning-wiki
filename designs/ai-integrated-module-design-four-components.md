@@ -41,6 +41,9 @@ The course redesign organizes each module around "four core components that supp
 ### Claims
 - [Ai Learning Companion Critique Refinement Framework](ai-learning-companion-critique-refinement-framework.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): its weekly AI modules teach prompting strategies and run exercises where students inspect, diagnose, and revise AI-generated outputs (e.g., the Santa's Workshop case), cycling prompt–evaluate–refine
+
 ## Related Designs
 - 
 

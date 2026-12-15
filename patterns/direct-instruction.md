@@ -215,6 +215,19 @@ This pattern is scoped to structured targets with a definable correct performanc
 
 - [Detailed lesson scripts capturing expert teachers' instructional decision-making](../designs/genie2-lesson-scripts.md)
 - [Teach speech acts explicitly with attention to cross-cultural differences in EFL programs](../strategies/explicit-speech-act-teaching-efl-programs.md)
+- [Two idealized instructional approaches to fostering adaptive strategy use: explicit demonstration versus implicit generation](../designs/explicit-versus-implicit-strategy-instruction-approaches.md)
+- [Explicit skills instruction versus implicit extensive reading as competing approaches to adult literacy instruction](../designs/explicit-vs-implicit-adult-reading-instruction.md)
+- [Five-condition adult literacy intervention: Corrective Reading decoding/comprehension, guided repeated oral reading fluency, and extensive reading](../designs/five-condition-adult-reading-intervention-rct.md)
+- [Five-step effective-instruction intervention for teaching arithmetic combinations of multiplication and division](../designs/five-step-effective-instruction-ac-intervention.md)
+- [Four-stage model of cognitive skill acquisition through the worked-example approach](../designs/four-stage-worked-example-skill-acquisition-model.md)
+- [Jonassen's Instructional Design Model for Well-Structured Problems (seven-step sequence)](../designs/jonassen-well-structured-ps-model.md)
+- [Linear pedagogy: a teacher-centred PE approach based on Information Processing theory](../designs/linear-pedagogy-information-processing.md)
+- [Multicomponent small-group reading intervention combining decoding, repeated reading, targeted comprehension, and stretch text application](../designs/multicomponent-small-group-reading-intervention-design.md)
+- [Quiz-Demonstration-Practice-Revision (QDPR) learning model for pronunciation teaching](../designs/qdpr-learning-model.md)
+- [Quiet eye training: teaching skilled gaze strategies (target fixation and ball tracking) to children with DCD](../designs/quiet-eye-training-gaze-strategy-dcd.md)
+- [Schema-based instruction (SBI) for proportional problem solving](../designs/schema-based-instruction-proportional-problems.md)
+- [Synthetic phonics instruction extended to storybook reading: the trial's instructional model](../designs/synthetic-phonics-storybook-reading-trial-model.md)
+- [Virtual pipetting simulation with tutorial and test phases in four condition variants](../designs/virtual-pipetting-simulation-four-conditions.md)
 
 ## Related Patterns
 - [Mastery Learning](mastery-learning.md) — a related but distinct term Hunter explicitly distinguishes her model from

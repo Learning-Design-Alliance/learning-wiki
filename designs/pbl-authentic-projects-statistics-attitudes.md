@@ -40,6 +40,9 @@ The article recommends that statistics teaching replace textbook-based instructi
 
 ### Claims
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): Students define their own statistics projects by choosing variables and crafting research questions, work on them over an extended block in small groups, and present results to peers at the end of term
+
 ## Related Designs
 - 
 

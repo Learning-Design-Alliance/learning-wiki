@@ -41,6 +41,9 @@ SLC is a learning approach that "use science literature including reflection jou
 
 ### Claims
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its seven-stage investigation sequence—students formulate their own questions, make predictions, plan and conduct observations, and draw conclusions—as an inquiry cycle in grade-11 physics on direct current electricity
+
 ## Related Designs
 - 
 

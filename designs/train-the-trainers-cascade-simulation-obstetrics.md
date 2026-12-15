@@ -42,6 +42,9 @@ The training program uses a cascading model in which Dutch master trainers first
 ### Claims
 - 
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Scaling local obstetric emergency training by having Dutch master trainers equip selected gynaecologist facilitators, who then deliver the standardized course to senior house officers, with annual repetition courses to sustain fidelity
+
 ## Related Designs
 - 
 

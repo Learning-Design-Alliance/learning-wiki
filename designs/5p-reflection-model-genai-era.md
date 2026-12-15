@@ -45,6 +45,7 @@ The 5P Reflection Model is an iterative reflective model with five stages: Purpo
 ## Patterns Used
 - [Reflection](../principles/reflection.md): the five stages (Purpose, Process, Product, Pitfalls, Plan) structure learners' reflection on their own GenAI-assisted work
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): the model draws on experiential learning theory and runs as an iterative cycle, with the Plan stage feeding the next round
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): its Process and Product stages run learners through documented prompt–evaluate–refine cycles with GenAI, with outputs validated against reliable sources and iterations feeding the next round via the Plan stage
 
 ## Related Designs
 - 

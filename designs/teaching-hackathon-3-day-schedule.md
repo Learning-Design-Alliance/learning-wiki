@@ -45,6 +45,9 @@ A coarse-grained multi-day schedule for a teaching hackathon, based on the 2024 
 - [Nano Classes 20 Minute](../strategies/nano-classes-20-minute.md) [+M]
 - Minimal Guided Teaching 10 Percent [+M]
 
+## Patterns Used
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): structuring the whole three-day event as a hackathon: short nano-classes level up baseline skills, teams form and ideate on day 1, then days 2–3 run the intensive project build culminating in final team presentations
+
 ## Related Designs
 - 
 

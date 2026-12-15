@@ -44,6 +44,9 @@ This course-level pattern restructures a traditional lecture by replacing three 
 - [Interactive Elements Improve Content Understanding Atomistic Modeling](../claims/interactive-elements-improve-content-understanding-atomistic-modeling.md) [+M]
 - [Research Proposal Participation And Insights](../claims/research-proposal-participation-and-insights.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from lecture foundations through guided research-shaped group work on worksheets and computer exercises to a voluntary research-proposal sketch presented for bonus points
+
 ## Related Designs
 - [Element Interactive Research Oriented Package Atomistic Modeling](element-interactive-research-oriented-package-atomistic-modeling.md)
 

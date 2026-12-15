@@ -42,6 +42,9 @@ On the basis of the study's results, the article concludes that the iPod inquiry
 - [Ipod Inquiry Improves Air Concept Comprehension](../claims/ipod-inquiry-improves-air-concept-comprehension.md) [+M]
 - [Ipod Inquiry Improves Scientific Attitudes](../claims/ipod-inquiry-improves-scientific-attitudes.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running each primary science unit as an inquiry cycle that invites learners to a phenomenon, has them predict, carry out hands-on operations, and discuss results to construct scientific concepts
+
 ## Related Designs
 
 - [iPod inquiry teaching method](ipod-inquiry-teaching-method.md)

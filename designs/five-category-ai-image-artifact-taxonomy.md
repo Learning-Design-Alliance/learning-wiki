@@ -44,6 +44,9 @@ The article organizes visual inspection of AI-generated images around a taxonomy
 - [Training Shifts Analyst Detection Reasoning Toward Specific Artifact Vocabulary](../claims/training-shifts-analyst-detection-reasoning-toward-specific-artifact-vocabulary.md) [+M]
 - [Brief Generative Ai Literacy Training Raises Analyst Image Discrimination Accuracy](../claims/brief-generative-ai-literacy-training-raises-analyst-image-discrimination-accuracy.md) [+M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): teaching each artifact category through concise verbal explanations paired with multiple annotated visual examples, with callouts highlighting the regions of interest
+
 ## Related Designs
 - 
 

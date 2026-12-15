@@ -44,6 +44,9 @@ The program operationalizes Fishbein and Ajzen's theory of reasoned action — b
 - [Open parental communication styles positively correlate with social responsibility factors and reasoned-action descriptors](../claims/open-parental-style-correlates-responsibility.md) [+W]
 - [Among the extended TPB's additional measures, only past behaviour correlated significantly with intention; social pressure and modelling did not](../claims/social-pressure-modelling-no-intention-correlation.md) [~W]
 
+## Patterns Used
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): delivering responsibility education as a sustained school program that explicitly teaches responsibility through story-based units, has students rehearse it as mediator-instructors, and trains tutors and parents to model and cue it in daily routines
+
 ## Related Designs
 
 - [Personal and social responsibility program: story-based teaching units, student mediation, teacher and family training](personal-social-responsibility-program-element.md)

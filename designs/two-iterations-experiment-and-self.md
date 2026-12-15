@@ -41,6 +41,9 @@ The course framework centers on two complementary iteration cycles. The first is
 - [Taylor Feedback Struggle Reframe](../claims/taylor-feedback-struggle-reframe.md) [+M]
 - [Reflections Focus Organization Collaboration Persistence](../claims/reflections-focus-organization-collaboration-persistence.md) [+M]
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): running its two iteration cycles as repeated produce–feedback–revise loops in which students reflect on progress, solicit feedback, and revise their models, experiment procedures, and study habits
+
 ## Related Designs
 - 
 

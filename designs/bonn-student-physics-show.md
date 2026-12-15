@@ -42,6 +42,9 @@ A two-hour physics show at the University of Bonn, developed and performed entir
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): the volunteering undergraduates choose and develop their own physics-show project within the scope of the demonstration collection, iterate it through daily rehearsals with staff assistance, and culminate in public performances for a real audience
+
 ## Related Designs
 - 
 

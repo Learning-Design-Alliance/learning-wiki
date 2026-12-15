@@ -47,6 +47,9 @@ A course-level design pattern in which lecture questions, homework, hands-on ses
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): Rebuilding the whole course—lecture questions, homework, hands-on sessions, and free-response exams—around authentic life-science phenomena, selecting physics topics (thermodynamics, fluid dynamics) for their genuine use in life sciences and dropping others (kinematics, rotational motion) so students apply physics within the partner discipline's real problems
+
 ## Examples
 -
 

@@ -40,6 +40,9 @@ The module's five activities follow a repeated structure: "Each activity uses a 
 ### Claims
 - 
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each of the five simulator-based activities as a repeated cycle in which students commit to a written prediction, observe the simulator's measurement output, and write an explanation reconciling prediction with observation
+
 ## Related Designs
 
 - [Five-activity predict-observe-explain sequence from Hamiltonian structure to finite measurement statistics](hamiltonian-to-sampling-activity-sequence.md)

@@ -39,6 +39,9 @@ Each feedback request creates a session history containing stages shown, student
 ### Claims
 - [Erd Agent Target Incorporation Rate](../claims/erd-agent-target-incorporation-rate.md) [+M]
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): running repeated feedback-then-revise cycles on the student's ERD: each staged-feedback episode informs a revision, and the next request re-diagnoses the updated artifact as a fresh episode rather than reusing the prior diagnosis
+
 ## Related Designs
 - 
 

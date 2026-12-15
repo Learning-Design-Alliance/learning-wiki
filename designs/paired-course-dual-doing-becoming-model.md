@@ -43,6 +43,9 @@ A six-credit paired course design in which under-prepared first-year students ar
 - [Paired Course Significant Elli Gains Six Dimensions](../claims/paired-course-significant-elli-gains-six-dimensions.md) [+M]
 - [Paired Course Success And Retention Rates](../claims/paired-course-success-and-retention-rates.md) [+M]
 
+## Patterns Used
+- [Linked-Course Learning Community](../patterns/linked-course-learning-community.md): running a reading support course paired with a content course for the same under-prepared cohort, applying reading strategies to the content course's own material with faculty coordination
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A stand-alone weekly 2-hour lab course attached to an introductory electricity-a
 ### Claims
 - [Redesigned Modeling Lab No Exam Benefit](../claims/redesigned-modeling-lab-no-exam-benefit.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): the second-half lab activities, where students connect measurements with explicit models of the apparatus, use them to generate predictions, collect and analyze data, and evaluate and refine the models based on discrepancies (e.g., capacitor discharge, current-loop off-axis and fringing effects)
+
 ## Related Designs
 - 
 

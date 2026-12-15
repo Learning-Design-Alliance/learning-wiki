@@ -41,6 +41,9 @@ At Oakland International, all students learn English language skills alongside a
 ### Claims
 - 
 
+## Patterns Used
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): Every college-preparatory subject pairs a content objective with a language objective so newcomer English learners practice English while learning the academic content, with performance-based assessment of both
+
 ## Related Designs
 
 - Internationals Network Five Core Principles

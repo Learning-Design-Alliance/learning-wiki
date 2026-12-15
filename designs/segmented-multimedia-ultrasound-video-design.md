@@ -40,6 +40,9 @@ The article's video design pattern segments each tutorial into learning objectiv
 ### Claims
 - 
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): structuring the ultrasound tutorials as segmented videos that pair words with visuals per Mayer's principles—segmenting, signaling, contiguity, modality, dual coding, personalization, voice—refined through repeated student testing
+
 ## Related Designs
 - 
 

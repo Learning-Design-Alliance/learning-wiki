@@ -42,6 +42,9 @@ EDBL is a pedagogical approach grounded in problem-based learning and constructi
 - [Ai Platforms Diverge Early Versus Iterative Edbl Stages](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [+M]
 - [Ai Lesson Plans Weakest In Engineering Skills](../claims/ai-lesson-plans-weakest-in-engineering-skills.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The design's six EDBL stages (identify problem, research, propose solutions, select/develop, prototype and test, evaluate and redesign) run the iterative design cycle pattern's phases—launching an authentic design challenge, investigating, ideating, building, and testing/revising—for 6th-grade science students developing scientific understanding and STEM skills
+
 ## Related Designs
 
 - [CREATE: a six-strategy meta-creative pedagogy for fostering creative thinking](create-meta-creative-pedagogy.md)

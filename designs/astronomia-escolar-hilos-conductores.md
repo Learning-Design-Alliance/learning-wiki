@@ -39,6 +39,9 @@ El artículo propone un marco de análisis curricular según el cual el programa
 ### Claims
 - 
 
+## Patterns Used
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): framing the Uruguayan primary Astronomy program as braiding traditionally separate disciplinary traditions (descriptive-mathematical astronomy, its interface with physics and other sciences, procedural skills, history/NOS of science) into 'hilos conductores'—shared organizing threads that start in a given grade and are revisited spirally, expanding and deepening across all grades
+
 ## Related Designs
 - 
 

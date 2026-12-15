@@ -42,6 +42,9 @@ The nuclear medicine therapy escape room is the program's capstone event, descri
 ### Claims
 - [Therapy Escape Room Satisfaction Ratings](../claims/therapy-escape-room-satisfaction-ratings.md) [+M]
 
+## Patterns Used
+- [Educational Escape Room](../patterns/educational-escape-room.md): the capstone event itself runs the escape-room sequence: teams work under a time limit to solve a chain of case-based therapy puzzles (dose calculation, radiopharmaceutical selection, workflow, safety) in a team-based format
+
 ## Related Designs
 - 
 

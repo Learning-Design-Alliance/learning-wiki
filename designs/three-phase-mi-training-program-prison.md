@@ -42,6 +42,9 @@ A 25-hour training program delivered at Topas Prison in three consecutive phases
 - [Mi Training Reduces Incompatible Adherence Prison](../claims/mi-training-reduces-incompatible-adherence-prison.md) [+M]
 - [Mi Compatible Adherence Fluctuates](../claims/mi-compatible-adherence-fluctuates.md) [~M]
 
+## Patterns Used
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): structuring the 25-hour MI program as three consecutive phases that mirror the pattern's arc: Phase 1 builds a shared conceptual model (MI theory, intrinsic motivation, ambivalence), Phase 2 trains and rehearses specific MI techniques through simulation of complex cases, and Phase 3 has learners apply the skills in real prison work with constructive feedback and self-assessment, with an evaluation checkpoint after each phase
+
 ## Related Designs
 - 
 

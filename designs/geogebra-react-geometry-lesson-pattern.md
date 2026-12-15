@@ -44,6 +44,9 @@ The article's lesson pattern begins by relating the subject matter to students' 
 - [Preliminary study found textbook-only teaching and students whose geometry ability was limited to the visual skill](../claims/preliminary-visual-skill-only-finding.md) [+W]
 - [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](../claims/react-lower-mean-error-percentage-than-traditional.md) [+W]
 
+## Patterns Used
+- [Context-Based Learning](../patterns/context-based-learning.md): structuring the grade-8 geometry lesson as relating the topic to daily life, exploring it through GeoGebra manipulation, applying it in problem solving, cooperating, and transferring
+
 ## Related Designs
 
 - [Explanation assisted REACT strategy: the REACT strategy extended with an explanation principle for context-based learning](explanation-assisted-react-strategy.md)

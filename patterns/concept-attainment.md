@@ -133,6 +133,8 @@ This pattern is scoped to inducing one concept with identifiable attributes from
 - **Mathematics — functions vs. non-functions:** Students sort tables, graphs, and mapping diagrams marked yes/no, hypothesizing the vertical-line test themselves before it is named; near-miss non-examples (a parabola tipped sideways) force the one-output rule.
 - **Language arts — metaphor:** Students examine labeled sentences, isolating the attribute "comparison without 'like' or 'as'" against simile non-examples, then identify metaphors in an unannotated poem.
 - **[Khan Academy](https://www.khanacademy.org) math practice:** Example/non-example sorting tasks in early algebra units let learners induce what makes an expression "like terms" before formal rules are stated.
+- [Short, focused workplace training session combining reception and selection concept-attainment activities](../designs/catm-workplace-training-session-pattern.md)
+- [Concept attainment model as a learning model designed to help students learn concepts more easily](../designs/concept-attainment-model-definition.md)
 
 ## Key Sources
 - Bruner, J. S., Goodnow, J. J., & Austin, G. A. (1956). *A study of thinking*. Wiley.

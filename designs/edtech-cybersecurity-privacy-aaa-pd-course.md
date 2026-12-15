@@ -43,6 +43,9 @@ An online PD developed in Articulate Rise for K-12 administrators, technology fa
 - [Edtech Cybersecurity Pd Significant Knowledge Increase](../claims/edtech-cybersecurity-pd-significant-knowledge-increase.md) [+M]
 - [Cybersecurity Pd Positive Perceptions](../claims/cybersecurity-pd-positive-perceptions.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): its four content modules are explicitly mapped to the AAA (Ask–Acquire–Appraise–Apply) framework, running the cycle's phases from scenario triggers through question, search and appraisal to wrap-up assessments that apply cybersecurity guidance to real-world school cases
+
 ## Related Designs
 
 - [Seven-module progressive course structure with longitudinal manuscript preparation](seven-module-progressive-srma-course-structure.md)

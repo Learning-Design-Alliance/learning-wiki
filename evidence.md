@@ -13,7 +13,7 @@ The wiki holds **23,302 distinct studies** behind 102,251 claims. What they add 
 - **Strong work is not only trials.** 2,590 studies are rated `r3`, done well for their kind; 1,703 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 50% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
-- **Principles and patterns.** Of 229 pages written in the conditional format, 111 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 29% moderate and 68% weak, and 55% supporting, 40% conditional and 5% against.
+- **Principles and patterns.** Of 305 pages written in the conditional format, 187 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 35% moderate and 62% weak, and 55% supporting, 40% conditional and 5% against.
 
 These figures describe two things at once: what education research has produced, and what this wiki has collected so far. As inclusion is held to a higher standard the second will move; the first is why it has to.
 
@@ -97,9 +97,9 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Active Learning Improves Exam Performance](claims/active-learning-improves-exam-performance.md) | 219 pages | 4 | q2–q4 | 3 of 4 |
 | [Assessment for learning improves achievement](claims/assessment-for-learning-improves-achievement.md) | 212 pages | 3 | q2–q3 | 2 of 3 |
 | [Spaced Practice Improves Retention](claims/spaced-practice-improves-retention.md) | 192 pages | 6 | q3–q4 | 2 of 6 |
-| [Contingent scaffolding improves learning more than fixed or absent support.](claims/contingent-scaffolding-improves-learning.md) | 180 pages | 5 | q2–q4 | 0 of 5 |
+| [Contingent scaffolding improves learning more than fixed or absent support.](claims/contingent-scaffolding-improves-learning.md) | 181 pages | 5 | q2–q4 | 0 of 5 |
 | [Automatic word recognition frees resources for comprehension](claims/automatic-word-recognition-frees-resources-for-comprehension.md) | 171 pages | 2 | q1–q2 | 0 of 2 |
-| [Fading support promotes the transfer of responsibility from instructor to learner.](claims/fading-support-promotes-transfer-of-responsibility.md) | 170 pages | 2 | q3 | 0 of 2 |
+| [Fading support promotes the transfer of responsibility from instructor to learner.](claims/fading-support-promotes-transfer-of-responsibility.md) | 171 pages | 2 | q3 | 0 of 2 |
 | [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic …](claims/activation-improves-learning.md) | 151 pages | 3 | q3 | 1 of 3 |
 | [Learners invest more effort in tasks they perceive as interesting, personally important, …](claims/task-value-increases-motivation-and-engagement.md) | 132 pages | 2 | q2–q3 | 0 of 2 |
 | [Process goals lead to better skill acquisition for novices than outcome goals.](claims/process-goals-outperform-outcome-goals-for-novices.md) | 106 pages | 2 | q3 | 0 of 2 |
@@ -110,13 +110,13 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Adding relevant pictures or graphics to text improves learning from it, with a small …](claims/dual-coding-improves-learning.md) | 86 pages | 3 | q2–q4 | 1 of 3 |
 | [Building Empathy Improves Intergroup Attitudes](claims/building-empathy-improves-intergroup-attitudes.md) | 81 pages | 3 | q3–q4 | 0 of 3 |
 
-Of the 41 claims cited from 50 or more pages, **6 rest on one study or none**: [In one 37-student classroom experiment, learning scores differ across …](claims/media-combinations-affect-recall-and-retention.md), [Part-task practice reduces cognitive load for absolute novices during …](claims/part-task-practice-reduces-load-for-novices.md), [Relevancy of emphasized text directs attention and influences test …](claims/relevancy-of-emphasis-directs-attention.md), [A training-design argument, not tested by any study recorded here, …](claims/whole-task-performance-improves-transfer.md), [Example-first conditions outperformed problem-first conditions on an …](claims/worked-example-problem-sequences.md), [Worked examples reduce unnecessary search for novices.](claims/worked-examples-reduce-novice-search.md).
+Of the 42 claims cited from 50 or more pages, **6 rest on one study or none**: [In one 37-student classroom experiment, learning scores differ across …](claims/media-combinations-affect-recall-and-retention.md), [Part-task practice reduces cognitive load for absolute novices during …](claims/part-task-practice-reduces-load-for-novices.md), [Relevancy of emphasized text directs attention and influences test …](claims/relevancy-of-emphasis-directs-attention.md), [A training-design argument, not tested by any study recorded here, …](claims/whole-task-performance-improves-transfer.md), [Example-first conditions outperformed problem-first conditions on an …](claims/worked-example-problem-sequences.md), [Worked examples reduce unnecessary search for novices.](claims/worked-examples-reduce-novice-search.md).
 
 ## Contested claims
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-1064 claims are cited both ways.
+1111 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -138,8 +138,8 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 | [Prompting learners to self-explain improves understanding and problem solving on …](claims/self-explanation-improves-conceptual-understanding.md) | 446 | 25 | 5 | 4 |
 | [English academic self-concept did not significantly moderate the association of social …](claims/boredom-path-not-moderated-by-self-concept.md) | 1 | 0 | 4 | 1 |
 | [Executive functions do not directly predict syntactic complexity or story content once …](claims/ef-no-direct-effect-syntactic-complexity-story-content.md) | 2 | 0 | 4 | 1 |
+| [A train-the-trainer, mono-professional simulation-based obstetric training program did …](claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) | 3 | 0 | 4 | 1 |
 | [Taking initial multiple-choice tests without feedback can lead students to later produce …](claims/multiple-choice-lures-can-be-learned-as-false-knowledge.md) | 2 | 1 | 4 | 1 |
-| [Redundant on-screen text impairs learning when it competes with a visualization, though …](claims/redundancy-principle.md) | 6 | 8 | 4 | 1 |
 
 ## Evidence by kind of page
 
@@ -149,7 +149,7 @@ Each page that cites claims carries its own profile under its title. Summarised 
 |---|---|---|---|---|
 | [principles](principles/index.md) | 175 | 175 | 37 | 0 |
 | [elements](elements/index.md) | 1,057 | 798 | 2 | 0 |
-| [patterns](patterns/index.md) | 54 | 54 | 41.5 | 0 |
+| [patterns](patterns/index.md) | 130 | 130 | 24.5 | 0 |
 | [strategies](strategies/index.md) | 19,608 | 14,277 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |

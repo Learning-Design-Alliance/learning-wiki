@@ -44,6 +44,9 @@ The article describes PBL as a student-centered teaching approach introduced by 
 - [Pbl Higher Theoretical Scores Chinese Radiology](../claims/pbl-higher-theoretical-scores-chinese-radiology.md) [+M]
 - [Pbl Higher Skill Scores Chinese Radiology](../claims/pbl-higher-skill-scores-chinese-radiology.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running radiology teaching as tutor-guided small-group work on organ-system-based clinical scenarios, with students learning through practice on the problems rather than lectures
+
 ## Related Designs
 
 - Problem Based Learning

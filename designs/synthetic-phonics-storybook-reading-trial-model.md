@@ -49,6 +49,9 @@ The trial's instructional model teaches the alphabet code directly, systematical
 - [Most students in one uncontrolled pre-post study reported that the trial was helpful or very helpful for their reading skills](../claims/students-perceived-reading-skill-gains.md) [+W]
 - [The English classroom teacher doubted fitting the phonics instruction into the regular timetable without pre-arrangement and training](../claims/teacher-doubts-timetable-fit-training.md) [~W]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): delivering the five phonics steps explicitly through the P.P.P. model, with teachers modeling skills and supervising practice before learners read books on their own
+
 ## Related Designs
 - 
 

@@ -37,6 +37,9 @@ PBHNOS training taught the History and Nature of Science course syllabus through
 
 ### Claims
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): teaching the History and Nature of Science syllabus through 14 weeks of project activities that run PBL's practice steps, in place of lecture-based instruction
+
 ## Related Designs
 - 
 

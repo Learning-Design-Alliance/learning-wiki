@@ -44,6 +44,9 @@ The article's blended neurology course divides teaching into three stages. Befor
 - [Spoc Pbl Higher Neurology Unit Test Scores](../claims/spoc-pbl-higher-neurology-unit-test-scores.md) [+M]
 - [Spoc Pbl Higher Teaching Satisfaction](../claims/spoc-pbl-higher-teaching-satisfaction.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning each part of the neurology unit to the mode that serves it best — online preview materials and question-posting before class, in-person time reserved for detailed explanation and PBL case application rather than anatomy review, and online consolidation with homework and extended reading after class
+
 ## Related Designs
 
 - Problem Based Learning

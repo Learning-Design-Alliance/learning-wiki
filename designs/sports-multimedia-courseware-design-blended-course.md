@@ -41,6 +41,9 @@ A blended PET course for Chinese university PE students combining an online self
 ### Claims
 - [Positive Student Evaluation Blended Pet Course](../claims/positive-student-evaluation-blended-pet-course.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning the first half of the course to online self-learning on the Superstar platform and the second half to offline group-learning in a smart classroom, so each mode does what the other does not, adapted to a COVID-forced online-then-offline sequence
+
 ## Related Designs
 
 - [Collaborative Cyber Community (3C) model as a framework for designing the virtual part of blended PET curriculum](collaborative-cyber-community-3c-model.md)

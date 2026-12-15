@@ -40,6 +40,9 @@ This is the multimedia lesson on lightning formation that Moreno developed for h
 
 - [Contiguity principles: near placement and simultaneous presentation of corresponding words and pictures improve transfer](../claims/contiguity-principles-mayer-2008.md) [+M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): presenting the lightning-formation explanation as narration paired with a synchronized animation, applying contiguity in placement and timing for novice learners
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ The article presents the genre-based approach as derived from systemic functiona
 - [Genre Based Approach Reading Comprehension Thai Grade7](../claims/genre-based-approach-reading-comprehension-thai-grade7.md) [+M]
 - [Genre Based Approach Reading Motivation Thai Grade7](../claims/genre-based-approach-reading-motivation-thai-grade7.md) [+M]
 
+## Patterns Used
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): structuring grade-7 EFL reading instruction as the genre-based cycle of modeling genre/linguistic features, jointly negotiating a text with teacher guidance, and independent construction of learners' own texts
+
 ## Related Designs
 - 
 

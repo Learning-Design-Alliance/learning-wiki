@@ -40,6 +40,9 @@ A unit-level enactment sequence for the model. The article reports that its impl
 
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](../claims/spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) [~W]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): enacting the unit as a project: the lecturer launches groups with authentic real-life problems, teams sustain inquiry to investigate and solve them, and the work culminates in designed inquiry tools presented/communicated as results
+
 ## Related Designs
 
 - [Guided Inquiry Learning model: concept discovery through a sequence of scientific procedures with teacher facilitation](gil-guided-inquiry-scientific-procedures-model.md)

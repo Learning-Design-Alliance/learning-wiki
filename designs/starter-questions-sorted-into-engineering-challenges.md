@@ -41,6 +41,9 @@ In this inquiry pattern, learners first explore phenomena during Starters and wr
 ### Claims
 - [Circuit Design Inquiry Accomplished Learning Goals](../claims/circuit-design-inquiry-accomplished-learning-goals.md) [+W]
 
+## Patterns Used
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): the design elicits students' own questions during starters, has the facilitator curate/sort them into aligned engineering challenge categories, and has teams run investigations that resolve the chosen learner-posed question
+
 ## Related Designs
 
 - [CCD modeling activity sequence: airplane-model starter, blueprinting, model building, presentations, synthesis](ccd-modeling-activity-sequence.md)

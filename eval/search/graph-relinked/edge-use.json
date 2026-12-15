@@ -1,0 +1,19 @@
+{
+ "A": {
+  "test_queries": 20,
+  "top10_pages_reached_by_a_design_pattern_edge": 9,
+  "top10_designs": 23,
+  "top10_pages_not_in_S_top10": 44,
+  "relevant_designs_judged": 179,
+  "relevant_designs_linking_a_pattern": 78
+ },
+ "D": {
+  "test_queries": 20,
+  "top10_pages_reached_by_a_design_pattern_edge": 49,
+  "top10_designs": 165,
+  "top10_pages_not_in_S_top10": 43,
+  "relevant_designs_judged": 542,
+  "relevant_designs_linking_a_pattern": 178
+ },
+ "designs_linking_a_pattern": 888
+}

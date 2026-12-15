@@ -41,6 +41,9 @@ The intervention organizes its three tailored sessions around the phases of self
 - [Ct Nutrition No Longterm Fruit Snack Fat Effects](../claims/ct-nutrition-no-longterm-fruit-snack-fat-effects.md) [~M]
 - [Ct Nutrition Self Regulation Larger Control Increase](../claims/ct-nutrition-self-regulation-larger-control-increase.md) [~M]
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): organizing its three tailored sessions around the plan–monitor–act arc of self-regulated behavior change, with goal setting and implementation intentions up front, tailored progress feedback between sessions, and coping/maintenance planning in the later phases
+
 ## Related Designs
 - 
 

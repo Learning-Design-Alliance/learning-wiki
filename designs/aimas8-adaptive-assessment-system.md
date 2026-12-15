@@ -42,6 +42,9 @@ AIMAS-8 (AI-Based Adaptive Mathematical Assessment System for Grade 8) is a desi
 - [Aimas8 Adaptive No Measurement Advantage Simulation](../claims/aimas8-adaptive-no-measurement-advantage-simulation.md) [~M]
 - [Aimas8 Prerequisite Gating Reduced Coverage](../claims/aimas8-prerequisite-gating-reduced-coverage.md) [~M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): The design's feedback and adaptation engines implement a software tutoring policy: a three-level hint ladder controls how much the tutor gives away, misconception-tagged feedback keeps the learner doing the reasoning, mastery is judged on an independent unaided outcome assessment rather than assisted practice, and teacher dashboard overrides decide when a human takes over
+
 ## Related Designs
 - 
 

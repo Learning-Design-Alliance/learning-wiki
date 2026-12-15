@@ -41,6 +41,9 @@ ED is a learning package in which three physics sections of 85 students covered 
 ### Claims
 - [Ed Shifts Attitudes Logical Creative Thinking](../claims/ed-shifts-attitudes-logical-creative-thinking.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring its physics sessions as Predict-Observe-Explain (and Observe-Explain-Predict-Test) cycles, where students commit to predictions about misconception-prone phenomena, observe the simple experiment, and reconcile prediction with observation
+
 ## Related Designs
 
 - [Reading, Presenting, and Questioning (RPQ) learning package](rpq-learning-package.md)

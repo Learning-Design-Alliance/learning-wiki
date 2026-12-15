@@ -43,6 +43,9 @@ The camp's novel design pattern trains students through a complete engineering d
 ### Claims
 - [Ev3 Camp Collaboration Gains Mixed](../claims/ev3-camp-collaboration-gains-mixed.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its capstone as an iterative engineering design cycle in which novice teams imagine and plan a model architecture, build and program it, then test and refine it while the instructor facilitates rather than directs
+
 ## Related Designs
 
 - [Ev3 Summer Camp Curriculum Element](ev3-summer-camp-curriculum-element.md)

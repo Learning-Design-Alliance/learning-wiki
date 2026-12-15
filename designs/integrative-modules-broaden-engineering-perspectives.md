@@ -43,6 +43,9 @@ The article suggests that integrative learning modules, designed to connect curr
 - [Water Module Changes All Four Daet Themes](../claims/water-module-changes-all-four-daet-themes.md) [+M]
 - [Water Module Interview Perception Shifts](../claims/water-module-interview-perception-shifts.md) [+M]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): The Water Module anchors the semester in the rich theme of water, has students view it through engineering calculations and humanities-based sources (stakeholder interviews, government documents) as disciplinary lenses on controversial social issues, and synthesize these perspectives to evaluate how social issues shape the success of an engineered solution
+
 ## Related Designs
 - 
 

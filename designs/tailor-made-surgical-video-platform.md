@@ -44,6 +44,9 @@ An interactive online platform developed with the faculty's audiovisual media ce
 ### Claims
 - [Video Platform Preparation Higher Exam Scores Than Textbooks](../claims/video-platform-preparation-higher-exam-scores-than-textbooks.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring each topic session around the surgical case videos — students prepare by accessing the platform a week before the tutorial, the surgeons then provide shared guided viewing of the video, and the session consolidates through the exam-and-video discussion grounded in what the video showed
+
 ## Related Designs
 - 
 

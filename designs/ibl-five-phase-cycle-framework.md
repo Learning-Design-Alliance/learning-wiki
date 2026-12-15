@@ -39,6 +39,9 @@ The article adopts the inquiry-based learning cycle, citing Pedaste et al., as t
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): organizing the teacher–ChatGPT lesson-design interaction around the five inquiry-cycle phases (orientation, conceptualization, investigation, conclusion, discussion), each with its own prompt and evaluated options
+
 ## Related Designs
 
 - [Five-phase inquiry-based learning cycle (ABI) structuring the ILS](abi-five-phase-inquiry-cycle.md)

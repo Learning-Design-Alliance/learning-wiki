@@ -39,6 +39,9 @@ A two-hour, classroom-feasible workshop with a conceptual component on "how LLMs
 
 ### Claims
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): the core small-group activity, in which students first commit to their own predictions of whether prompts will elicit satisfactory responses, then query the LLM, evaluate its answers against those predictions, and revise prompts as needed
+
 ## Related Designs
 - 
 

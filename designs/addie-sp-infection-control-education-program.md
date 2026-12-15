@@ -43,6 +43,9 @@ The researchers developed an infection control education program using the "anal
 - [Sp Simulation Higher Infection Control Performance Than Prp](../claims/sp-simulation-higher-infection-control-performance-than-prp.md) [+M]
 - [Both Methods Increase Standard Precaution Knowledge](../claims/both-methods-increase-standard-precaution-knowledge.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): The SP group's session runs the pattern's three-phase arc: a simulation orientation prebriefs students on the scenario, teams enact a standardized-patient infection control case in real time, and a structured Description-Analysis-Application debriefing consolidates the experience
+
 ## Related Designs
 - 
 

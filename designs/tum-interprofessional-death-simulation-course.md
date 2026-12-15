@@ -46,6 +46,9 @@ An interprofessional, simulation-based course ("Training Interprofessional Teams
 - [Simulated Death Emotional Distress Active Renunciation](../claims/simulated-death-emotional-distress-active-renunciation.md) [+M]
 - [Advance Directive Relieves And Burdens](../claims/advance-directive-relieves-and-burdens.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring the death simulation session as a three-phase arc: a 15-minute prebriefing on objectives and ground rules, real-time enactment of the resuscitation scenario on a high-fidelity manikin, and a two-hour structured debrief following Lederman's model to consolidate learning about death and self-care
+
 ## Related Designs
 - 
 

@@ -44,6 +44,9 @@ MAGIC is a three-hour blended learning workshop combining four sequential compon
 - [Magic Increased Agitation Confidence](../claims/magic-increased-agitation-confidence.md) [+M]
 - [Magic Reduced Stigma Oms Hc](../claims/magic-reduced-stigma-oms-hc.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring the workshop's simulation arc: learners are prepared (didactic lecture and tutor-led role-play orienting them to agitation-management techniques), enact a realistic agitation case in the VRAM VR simulation, and close with a structured RC22 debrief turning the experience into principles
+
 ## Related Designs
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)
 

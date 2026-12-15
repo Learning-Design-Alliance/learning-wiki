@@ -41,6 +41,9 @@ The intervention pattern consisted of three activities introduced in teacher tra
 ### Claims
 - Number Relationships Instruction Preschool Posttest Advantage [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing brief number-relationship practice across the week—5-10 minute activities Monday through Thursday, with rekenrek twice weekly and software/ten-frame once weekly—rather than massed sessions
+
 ## Related Designs
 - 
 

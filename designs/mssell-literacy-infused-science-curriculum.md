@@ -38,6 +38,9 @@ Project MSSELL (DRL-0822343) provided treatment teachers ongoing bi-weekly, 90-m
 
 ### Claims
 
+## Patterns Used
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): delivering daily science instruction to sixth-grade ELLs through a curriculum that integrates science content with academic-English and literacy objectives — pre-taught vocabulary, expository text features, and decoding scaffolded into each lesson
+
 ## Related Designs
 - 
 

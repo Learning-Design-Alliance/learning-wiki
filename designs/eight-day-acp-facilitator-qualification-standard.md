@@ -42,6 +42,9 @@ The article is based on the joint standard of the professional societies ACP Ger
 - [Detailed role representation and joint rehearsal permitted a high degree of standardisation of SP roles, even over long periods](../claims/detailed-role-scripts-role-standardisation.md) [+W]
 - [Microteaching gives ACP facilitator trainees a feeling of self-efficacy through successful repetition, according to the authors' course experience](../claims/microteaching-self-efficacy-successful-repetition.md) [+W]
 
+## Patterns Used
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing the standardized ACP conversation — an interpersonal performance judged by a fixed skill assessment — through SP-supported encounters with scripted, standardized roles and repeated microteaching feedback across the three modules of the facilitator qualification
+
 ## Related Designs
 - 
 

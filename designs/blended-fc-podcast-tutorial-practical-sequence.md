@@ -44,6 +44,9 @@ The course was storyboarded by theme and restructured so online pre-class materi
 - [More Scef Comments And High Agreement After Fc](../claims/more-scef-comments-and-high-agreement-after-fc.md) [+M]
 - [Pre-prepared flipped course material enabled uninterrupted online delivery of the dental materials course during the COVID-19 pandemic](../claims/fc-material-enabled-covid-online-delivery.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning first-exposure knowledge delivery to online pre-class podcasts and slides while reserving timetabled face-to-face time for consolidative tutorials, student-led discussion and hands-on practicals
+
 ## Related Designs
 
 - [Blended Learning](../patterns/blended-learning.md)

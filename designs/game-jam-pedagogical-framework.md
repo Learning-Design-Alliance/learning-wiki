@@ -40,6 +40,9 @@ The article frames game jams as constructivist learning environments that emulat
 - [Game Jams Develop 4C Skills](../claims/game-jams-develop-4c-skills.md) [+M]
 - [Game Jam Five Phases 4C Links](../claims/game-jam-five-phases-4c-links.md) [+M]
 
+## Patterns Used
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): structuring the game jam as a short, time-bounded event in which adolescent teams form around a game-making challenge, receive brief skill-leveling support, intensively co-build a playable game under flat hierarchy, and demo it, so the sequence runs the sprint's phases to develop 4C skills
+
 ## Related Designs
 
 - [Game jam resource kit: non-digital and digital materials, software, venue and devices for 4C-focused jams](game-jam-resource-kit.md)

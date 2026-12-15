@@ -41,6 +41,9 @@ A one-class pilot learning environment in a Finnish lower secondary school combi
 - [Students found the inquiry-based mobile learning environment interest-generating, citing integration, ease of use, learning outside the classroom, and collaboration, with no sign of a novelty effect wearing off](../claims/students-found-mobile-environment-interest-generating.md) [+W]
 - [Students' critical remarks identified pedagogical shortcomings and technological challenges, and the authors suggest implementation problems may explain the limited quantitative differences](../claims/implementation-problems-explain-limited-interest-differences.md) [~W]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): organizing learning projects around one overarching theme (e.g., the water project) covered through different subjects' perspectives, with students synthesizing the disciplinary work into reports based on collected and analysed samples
+
 ## Related Designs
 
 - [MALL methodological framework combining mobile testing with enquiry-based learning and formative assessment](mall-pele-methodological-framework.md)

@@ -39,6 +39,9 @@ The article's null result and stated limitation motivate allocating extended tim
 ### Claims
 - [Robot Kinematic Activity No Tug K Effect](../claims/robot-kinematic-activity-no-tug-k-effect.md) [+M]
 
+## Patterns Used
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): running the kinematic graphing treatment—students sketch a predicted graph, watch the robot's motion render the live trace, and interpret the match—with extended or repeated sessions rather than one brief encounter
+
 ## Related Designs
 - 
 

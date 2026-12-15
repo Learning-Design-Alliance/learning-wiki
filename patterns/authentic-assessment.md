@@ -161,6 +161,9 @@ This pattern is scoped to judging a performance capability through an extended, 
 - [Blueprint-aligned OSCE station assessment for consent-taking skills](../elements/osce-blueprint-consent-domains-assessment.md)
 - [Scenario-based standardized assessments with simulated peer and teacher interaction](../elements/scenario-based-simulated-interaction-assessments.md)
 - [Scenario-based simulation training before completing a standardized self-assessment instrument](../strategies/scenario-based-simulation-before-self-assessment.md)
+- [Authentic assessment as a constructivist, real-world alternative assessment approach](../designs/authentic-assessment-constructivist-definition.md)
+- [Medical Expertise assessment framework combining case documentation, tutorial presentations and Mini-CEX](../designs/medical-expertise-assessment-framework.md)
+- [Process-oriented assessment model for the flipped Business English Translation classroom](../designs/process-oriented-assessment-model-flipped-translation.md)
 
 ## Key Sources
 - Wiggins, G. (1989). A true test: Toward more authentic and equitable assessment. *Phi Delta Kappan, 70*(9), 703–713. [doi:10.1177/003172171109200721](https://doi.org/10.1177/003172171109200721)

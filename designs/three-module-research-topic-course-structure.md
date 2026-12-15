@@ -40,6 +40,9 @@ The reformed course was organized as a progressive sequence of three interconnec
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequences the graduate immunology course from foundational theory through guided engagement with frontier research developments to practical integration via presentations and written assignments on students' own research questions
+
 ## Related Designs
 - 
 

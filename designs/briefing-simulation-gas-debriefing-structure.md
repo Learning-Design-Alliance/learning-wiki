@@ -39,6 +39,9 @@ The article's simulation sessions followed a fixed structure: "The simulation se
 ### Claims
 - [Simulation Training Increases Vap Prevention Skill Performance](../claims/simulation-training-increases-vap-prevention-skill-performance.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each simulation session as a fixed three-phase arc — a 5-minute briefing on the scenario, a 10-minute enacted VAP-prevention case, and an extended 30-minute video-based GAS debrief — for undergraduate nursing students
+
 ## Related Designs
 
 - [Standardized simulation session structure of pre-briefing, brief simulation, and structured debriefing using the 4Es technique](prebriefing-brief-simulation-debriefing-4es-structure.md)

@@ -43,6 +43,9 @@ The article describes PBL as "a student-centered learning strategy that uses a p
 - [Pbl Rct Higher Problem Solving Self Directed Learning](../claims/pbl-rct-higher-problem-solving-self-directed-learning.md) [+M]
 - Pbl Meta Analysis Cognitive Outcomes [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running its problem-first, small-group sequence in the Authentication of Chinese Medicines course — starting from a problem, activating prior knowledge, self-directed research, and reflection to build problem-solving and self-directed learning in third-year pharmacy students
+
 ## Related Designs
 - Problem Based Learning
 

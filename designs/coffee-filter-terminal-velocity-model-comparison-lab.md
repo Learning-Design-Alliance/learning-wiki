@@ -44,6 +44,9 @@ A mechanics lab activity in which "students drop stacks of coffee filters, use a
 
 - [In the classroom activity, students extended the parabolic motion model with a velocity-dependent drag force to accurately predict a kicked soccer ball's trajectory](../claims/soccer-ball-drag-computational-extension.md) [+W]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): testing competing linear and quadratic drag models against collected coffee-filter data—comparing fits via residuals and chi-squared and iteratively revising the apparatus/procedure until the models can be distinguished, with students also extending a motion model with drag to predict a soccer ball trajectory
+
 ## Related Designs
 
 - [Air-resistance tutorial problem with greater-than-terminal-velocity throw and explicit coordinate system](air-resistance-terminal-velocity-sign-problem.md)

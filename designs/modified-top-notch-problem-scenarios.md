@@ -40,6 +40,9 @@ The experimental treatment material was the Top Notch series by John Saslow and 
 ### Claims
 - Pbl Outperforms Objective Based Tasks Speaking [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): replacing the coursebook's conversations with problem-scenarios that learners cannot decode from their description and running a piloted tutorial process on them, so the speaking course runs as problem-centred units judged on individual speaking outcomes
+
 ## Related Designs
 
 - [Five-session PBL implementation with ill-structured acid-base problem scenarios](pbl-acid-base-five-session-implementation.md)

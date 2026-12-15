@@ -177,6 +177,10 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [Teach algebra word problems through the three-phase sequence of modeling, scaffolding, and collaboration](../strategies/three-phase-constructivist-algebra-word-problems.md)
 - [Use explicit metacognitive questioning and visible instructor struggle to shift novice problem-solving approaches](../strategies/schoenfeld-metacognitive-questioning-strategy.md)
 - [Balance structure and open-endedness by scaffolding agency with modeling, coaching, and fading support](../strategies/scaffold-agency-modeling-coaching-fading.md)
+- [Research-based adaptive interactive e-learning physics tutorials based on cognitive apprenticeship](../designs/adaptive-e-learning-physics-tutorials-cognitive-apprenticeship.md)
+- [Hybrid teaching setting pairing iVR phases with classroom modules across the six cognitive apprenticeship phases](../designs/hybrid-ivr-cognitive-apprenticeship-setting.md)
+- [Stratified cognitive apprenticeship model teaching module (SCTM)](../designs/sctm-stratified-cognitive-teaching-module.md)
+- [SRI program: sustained multiple-strategy instruction grounded in self-regulated learning and cognitive apprenticeship](../designs/sri-strategic-reading-instruction-program.md)
 
 ## Key Sources
 - Collins, A., Brown, J. S., & Newman, S. E. (1989). Cognitive apprenticeship: Teaching the crafts of reading, writing, and mathematics. In L. B. Resnick (Ed.), *Knowing, learning, and instruction: Essays in honor of Robert Glaser* (pp. 453–494). Lawrence Erlbaum. [doi:10.4324/9781315044408-14](https://doi.org/10.4324/9781315044408-14)

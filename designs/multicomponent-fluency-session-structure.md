@@ -44,6 +44,9 @@ A reusable lesson-level design in which every session follows the same sequence:
 - [Tier2 Intervention Improves Word Reading Accuracy Grade3](../claims/tier2-intervention-improves-word-reading-accuracy-grade3.md) [+M]
 - [Tier2 Intervention Small Reading Fluency Gain Grade3](../claims/tier2-intervention-small-reading-fluency-gain-grade3.md) [+M]
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): running each recurring small-group session as the same fixed routine — re-reading familiar text with progress analysis, modeled teaching of new text and challenging words, assisted reading with immediate corrective feedback, and independent recorded/home practice whose results set the next session's targets
+
 ## Related Designs
 - 
 

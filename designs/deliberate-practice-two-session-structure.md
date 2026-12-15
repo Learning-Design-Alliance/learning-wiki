@@ -40,6 +40,9 @@ The article frames the IAD_PLSC's spaced two-session design as an instantiation 
 ### Claims
 - [3Mm Osats Improved Between Sessions](../claims/3mm-osats-improved-between-sessions.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing laparoscopic suturing training as two practical sessions separated by a five-month no-simulator interval, so that skills acquired in the first session must be improved and maintained at the second
+
 ## Related Designs
 - 
 

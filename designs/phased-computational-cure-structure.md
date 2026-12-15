@@ -42,6 +42,9 @@ The article lays out five phases of a computational materials science CURE: "Lec
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequences the CURE from lecture-based foundations through scaffolded discussion-section exercises and homework practice with instructor feedback, culminating in students executing a small original computational study and producing an authentic research artifact (class-dataset analysis with final presentation/paper)
+
 ## Related Designs
 - Mit Atomic Scale Modeling Toolkit Nanohub
 

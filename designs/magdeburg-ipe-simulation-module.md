@@ -43,6 +43,9 @@ A newly developed IPE module at the University Medical Center Magdeburg spanning
 - [Ipe Module High Student Satisfaction](../claims/ipe-module-high-student-satisfaction.md) [+M]
 - [Greatest Variance Simulation Feedback Ratings](../claims/greatest-variance-simulation-feedback-ratings.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its seminar as prebriefing students on roles and feedback rules, enacting the SBAR handover and interprofessional ward-round scenarios, and closing with structured instructor-led debriefing
+
 ## Related Designs
 - 
 

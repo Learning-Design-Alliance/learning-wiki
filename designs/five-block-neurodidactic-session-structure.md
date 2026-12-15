@@ -39,6 +39,9 @@ The programme's 36 sessions shared a fixed internal architecture of five timed b
 ### Claims
 - [Neurodidactic Program Significant Math Gains](../claims/neurodidactic-program-significant-math-gains.md) [+M]
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): its 36 sessions run the same fixed recurring routine — cumulative recall warm-up on familiar material, explicit teaching of the day's content, guided practice with decreasing support, and independent application — three times weekly, adapting the cycle's phase sequence from one-to-one tutoring to whole-class 45-minute mathematics lessons
+
 ## Related Designs
 - 
 

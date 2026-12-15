@@ -42,6 +42,9 @@ DPC combines 3D printing technology with Problem-Based Learning and Case-Based L
 - [Dpc Postclass Quiz Outperformed Traditional](../claims/dpc-postclass-quiz-outperformed-traditional.md) [+M]
 - [Dpc Higher Self Evaluation Satisfaction](../claims/dpc-higher-self-evaluation-satisfaction.md) [+M]
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): pre-class lecture videos, guidelines and papers directly teach the content the case requires, then the real bronchial lung cancer case is presented, small groups analyze it under instructor guidance, and the sequence closes with student presentations and an instructor summary
+
 ## Related Designs
 - 
 

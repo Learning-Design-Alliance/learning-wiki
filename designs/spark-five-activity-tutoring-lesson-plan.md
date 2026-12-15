@@ -43,6 +43,9 @@ Each SPARK tutoring session follows a standardized lesson plan template of five 
 
 ### Claims
 
+## Patterns Used
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): running its recurring one-to-one 30-minute sessions as the same fixed routine — familiar warm-up, targeted Word Play instruction, tutor-supported reading practice, independent writing — with Running Records and PALS data setting each student's next targets
+
 ## Related Designs
 
 - [Fusion Reading Daily Lesson Format: five rotating activities within each class session](fusion-daily-lesson-format-pattern.md)

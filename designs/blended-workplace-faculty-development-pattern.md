@@ -42,6 +42,9 @@ The program pattern combines short online workshops with a month of workplace ap
 - [Faculty Development Increased Supervision Knowledge](../claims/faculty-development-increased-supervision-knowledge.md) [+M]
 - [Observed Proctor Performance 90 63 Percent](../claims/observed-proctor-performance-90-63-percent.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning the didactic instruction on observation, feedback and the Proctor model to three days of online sessions while reserving the month of skill application, checklist observation and feedback for the clinical workplace, each mode doing what the other cannot given faculty availability and geographic spread
+
 ## Related Designs
 - 
 

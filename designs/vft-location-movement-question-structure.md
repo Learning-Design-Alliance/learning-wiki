@@ -39,6 +39,9 @@ The demonstrated VFTs follow a reusable lesson-level pattern: pupils virtually t
 ### Claims
 - 
 
+## Patterns Used
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): structuring each VFT session so curriculum content segments alternate with whole-class movement bouts that embody the content (simulated travel and destination actions), keeping pupils physically active throughout rather than appending exercise as a break
+
 ## Related Designs
 
 - [Physically Active Vft Google Tour Builder](physically-active-vft-google-tour-builder.md)

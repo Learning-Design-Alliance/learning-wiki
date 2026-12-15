@@ -43,6 +43,10 @@ POESPBEE is a learning approach in which students develop a project to solve an 
 - [Poespbee Large Effect Environmental Attitudes](../claims/poespbee-large-effect-environmental-attitudes.md) [+M]
 - [Poespbee Large Effect Environmental Behavior](../claims/poespbee-large-effect-environmental-behavior.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): the overall project arc in which eighth-graders launch from an authentic environmental problem, sustain inquiry via the scientific research method, and develop and share a project that addresses it
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): the predict–observe–explain cycles run at the beginning, during and after the project process, letting students reconcile predictions with observations of environmental events to reach generalizations
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ An integrated STEM implementation delivered within the 6th-grade science program
 - [Integrated Stem Aat Posttest No Significant Difference](../claims/integrated-stem-aat-posttest-no-significant-difference.md) [+M]
 - [Integrated Stem Aat Permanence No Significant Difference](../claims/integrated-stem-aat-permanence-no-significant-difference.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring each science unit's activities as engineering design cycles in which 6th-graders respond to design challenges (e.g., 'I design a racing car'), propose and design solutions, transform designs into products, and have their engineering processes evaluated
+
 ## Related Designs
 
 - [Student-centered STEM learning sequence of four activities integrating science, mathematics, technology, and engineering around electrical circuits](student-centered-stem-learning-sequence-electrical-circuits.md)

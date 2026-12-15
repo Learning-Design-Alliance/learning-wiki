@@ -45,6 +45,9 @@ A blended paediatric teaching mode in which students first discuss lecturer-set 
 - [Cttm Ward Cbl Clinical Skills Superiority](../claims/cttm-ward-cbl-clinical-skills-superiority.md) [+M]
 - [Combined Mode Overall Score Superiority](../claims/combined-mode-overall-score-superiority.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the teaching mode as online pre-class PBL discussion in Ding Talk combined with in-person lectures and ward case-based learning, assigning each phase to the mode that suits it
+
 ## Related Designs
 - 
 

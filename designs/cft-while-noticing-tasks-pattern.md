@@ -43,6 +43,9 @@ At the while-noticing stage, students work in groups or pairs on two interrelate
 - [Cft Three Stage Noticing Framework](../theories/cft-three-stage-noticing-framework.md) [+M]
 - [Review reports that asking students to notice particular errors decreased errors in a subsequent draft without reducing overall writing quality (Chandler)](../claims/noticing-errors-decreases-errors-preserves-quality.md) [+W]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): the while-noticing stage runs the cycle on students' own drafts: pairs juxtapose their original writing with the noticed version, critically adjudicate the gaps (contrastive-critical framing), then transform the negotiated solutions into revised drafts and re-notice them, cycling again (transformed practice)
+
 ## Related Designs
 
 - [Progressive exchange model: three-stage telecollaborative task sequence](progressive-exchange-model-task-sequence.md)

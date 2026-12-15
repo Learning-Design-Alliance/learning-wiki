@@ -38,6 +38,9 @@ The article uses Polya's framework, in which problem-solving is "the process use
 
 ### Claims
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): organizing the lesson plans as a sequence of Polya's four heuristic stages — understand the problem, devise a plan, carry out the plan, look back — applied to problems to build secondary students' problem-solving skill
+
 ## Related Designs
 - 
 

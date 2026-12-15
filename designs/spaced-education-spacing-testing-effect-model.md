@@ -40,6 +40,9 @@ The article describes spaced education (SE) as "a novel, evidence-based form of 
 - [Spaced Education Benefit Interns Only](../claims/spaced-education-benefit-interns-only.md) [+M]
 - [Spaced Education No Overall Benefit Housestaff](../claims/spaced-education-no-overall-benefit-housestaff.md) [~M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing repeated scheduled exposure of didactic content over time via email reinforcement, so residents' retention benefits from spaced rather than massed review
+
 ## Related Designs
 - 
 

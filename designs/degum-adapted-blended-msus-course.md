@@ -42,6 +42,9 @@ A blended-learning musculoskeletal ultrasound curriculum for undergraduates, ada
 - [Msus Written Test Students Comparable Doctors](../claims/msus-written-test-students-comparable-doctors.md) [+M]
 - [Msus Dops Undergraduates Match Doctors](../claims/msus-dops-undergraduates-match-doctors.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning the 24-session course across modes: Moodle videos and lecture notes online in the pre-course phase, reserving face-to-face time for impulse lectures with live demos and small-group practical training, with a post-course phase closing the sequence
+
 ## Related Designs
 - 
 

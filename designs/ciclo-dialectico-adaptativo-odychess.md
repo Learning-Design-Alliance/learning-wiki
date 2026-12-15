@@ -42,6 +42,9 @@ The article's core process model: learning proceeds through an iterative "Ciclo 
 - [Odychess Greater Chess Knowledge Gains Than Traditional](../claims/odychess-greater-chess-knowledge-gains-than-traditional.md) [+M]
 - [Odychess Greater Metacognitive Skills Gains](../claims/odychess-greater-metacognitive-skills-gains.md) [+M]
 
+## Patterns Used
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): its thesis–antithesis–synthesis sequence runs the pattern's phases in its chess setting: the facilitator (teacher or IA tutor) poses a problem scenario withholding the solution, elicits and probes the learner's ideas with questions and counterexamples rather than corrections to generate cognitive conflict, has the learner build and justify the solution, and adapts/fades support by adjusting the next challenge's difficulty
+
 ## Related Designs
 - 
 

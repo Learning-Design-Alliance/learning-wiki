@@ -40,6 +40,9 @@ The paper develops a framework for modeling at the upper-division level, portray
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring upper-division lab investigations as an iterative cycle in which students construct a model of the physical process, derive predictions, collect and analyze measurement data, compare predictions against observations, and refine the model (extended here to also model the measurement tools themselves)
+
 ## Related Designs
 - 
 

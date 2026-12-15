@@ -40,6 +40,9 @@ The formative stage is a year-long modular blended course of "approximately 120 
 - [Cl Eg Prepost Gdc Gain](../claims/cl-eg-prepost-gdc-gain.md) [+M]
 - [Cl Instrumental Component Largest Gain](../claims/cl-instrumental-component-largest-gain.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring its year-long course as a blend — in-person seminars and hands-on trainings for practice and interaction, online workshops and self-directed project work online, with LMS-tracked tasks and asynchronous alternatives supporting persistence
+
 ## Related Designs
 - 
 

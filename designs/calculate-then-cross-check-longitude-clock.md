@@ -40,6 +40,9 @@ This lesson-level pattern pairs symbolic calculation with a concrete visual mode
 ### Claims
 - Longitude From Time 15 Degrees Per Hour [+M]
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): students translate between the symbolic longitude equations and the Longitude Clock's concrete model of Earth's rotation, cross-checking each representation against the other
+
 ## Related Designs
 - Longitude Clock Cardboard And Java App
 

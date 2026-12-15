@@ -45,6 +45,9 @@ A six-session project developed for the GEMS afterschool club by expanding a qui
 - [Interdisciplinary_Activities](../strategies/interdisciplinary_activities.md)
 - [Hands On Learning](../elements/hands-on-learning.md)
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): structuring the six GEMS sessions as rotating perspectives on the quilt theme—pattern geometry, cultural stories, Geogebra drawing, hands-on making—synthesized into the quilt artifact shown at the exhibition
+
 ## Examples
 -
 

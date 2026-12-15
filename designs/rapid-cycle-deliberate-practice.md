@@ -43,6 +43,9 @@ Rapid-cycle deliberate practice (RCDP) is a clinical simulation strategy charact
 ### Claims
 - [Testing a pediatric EVD simulation scenario with five nursing students needed no setup modifications, using three brief feedback pauses with repetition cycles of no more than five minutes](../claims/rcdp-scenario-testing-mastery-no-modifications.md) [+W]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running the pediatric EVD management simulation for nursing students as short repetitive task cycles with in-scenario coach interruptions, immediate directive feedback, and repetition until mastery
+
 ## Related Designs
 - 
 

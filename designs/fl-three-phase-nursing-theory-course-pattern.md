@@ -44,6 +44,9 @@ The article implemented flipped learning in a 10-topic theoretical nursing cours
 - [Fl Inclass Discussions Exam Retention Nursing](../claims/fl-inclass-discussions-exam-retention-nursing.md) [+M]
 - [Fl Implementation Challenges Technical Workload Deadlines](../claims/fl-implementation-challenges-technical-workload-deadlines.md) [~M]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running each topic as a pre-class assignment whose replies the instructor reviews before class to choose in-class case studies, group projects and discussions targeting the difficulties those replies reveal, with post-class assignments closing the loop
+
 ## Related Designs
 - 
 

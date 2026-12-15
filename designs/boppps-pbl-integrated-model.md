@@ -43,6 +43,10 @@ The model combines the six-stage BOPPPS sequence (Bridge-in, Objectives, Preasse
 - [Boppps Pbl Course Self Efficacy Increase](../claims/boppps-pbl-course-self-efficacy-increase.md) [+M]
 - [Boppps Pbl High Teaching Effectiveness Ratings](../claims/boppps-pbl-high-teaching-effectiveness-ratings.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running the whole course as the six-phase BOPPPS closed loop (bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary) to give novice nurses sequencing, objectives and assessment checkpoints
+- [Problem-Based Learning](../patterns/problem-based-learning.md): embedding a problem-first PBL cycle on real departmental problems within the participatory phase, where learners explore core questions, collaboratively design solutions and reflect, with explicit scaffolding for novices
+
 ## Related Designs
 
 - [BOPPPS-based pre-anesthesia care workshop with pre-class preparation, scenario-based participatory learning, and real-time feedback](boppps-pre-anesthesia-workshop-design.md)

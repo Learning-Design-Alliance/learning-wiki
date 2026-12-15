@@ -42,6 +42,9 @@ An online module called "Argumentative Essay Writing" (AEW) delivered in Brights
 
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](../claims/essay-quality-improves-from-initial-to-revised.md) [+W]
 
+## Patterns Used
+- [Structured Peer Review](../patterns/structured-peer-review.md): having students give written asynchronous feedback on peers' essay drafts against a structured prompt with evaluation criteria, then revise their own essays
+
 ## Related Designs
 
 - [Two-phase online module design combining individual reflective essays with small-group peer discussion](two-phase-online-module-essay-peer-discussion.md)

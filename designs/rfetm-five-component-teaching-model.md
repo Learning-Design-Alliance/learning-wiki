@@ -43,6 +43,9 @@ The research feedback experimental teaching model (RFETM) is a reform of basic m
 - [Rfetm Questionnaire Scores Significantly Higher](../claims/rfetm-questionnaire-scores-significantly-higher.md) [+M]
 - [Rfetm Open Ended Comments Mostly Positive](../claims/rfetm-open-ended-comments-mostly-positive.md) [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): students ground themselves in each experiment's theory and practice it on the virtual simulation platform during pre-class self-study, then run the real research-derived experiments in the teaching projects
+
 ## Related Designs
 - 
 

@@ -39,6 +39,9 @@ This instructional pattern sequences learning as worksheets, each describing a s
 ### Claims
 - [Post-test programming scores after Alice with 4C-ID, adjusted for ECDL logical reasoning, did not differ significantly between a very-low-SES school group with more grade retentions and an intermediate-SES school group (n = 14)](../claims/alice-4cid-programming-gains-no-ses-difference.md) [~W]
 
+## Patterns Used
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): organizing the Alice programming sequence as simple-to-complex whole-problem worksheets with just-in-time concept introduction and teacher support that fades to an unaided challenge task
+
 ## Related Designs
 - 
 

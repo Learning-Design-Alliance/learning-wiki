@@ -45,6 +45,9 @@ A lesson/programme-level design in which learners follow a progressive strength-
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](../claims/koku-high-usability-acceptability.md) [+W]
 - [KOKU improves lower-limb function, concerns about falling and health-related quality of life, but not mood, physical activity, fatigue or fall rate](../claims/koku-secondary-outcomes-mixed.md) [+M]
 
+## Patterns Used
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): sustaining learners in a self-paced home programme by running the support policy with an automated eCoach in place of human mentors: initial training to set up independent use, in-app progress tracking as the progress signal, on-demand guidance and safety information, and proactive automated reminders as the outreach that keeps learners engaged
+
 ## Related Designs
 
 - [Self-paced sequential mobile learning with mandatory theme progression](self-paced-sequential-vr-app-learning.md)

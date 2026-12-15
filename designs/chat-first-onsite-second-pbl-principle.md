@@ -42,6 +42,9 @@ The article recommends keeping the established PbL process intact and changing o
 - [Bpbl Chat First Session No Exam Difference](../claims/bpbl-chat-first-session-no-exam-difference.md) [+M]
 - [Bpbl Comparable Course Evaluation](../claims/bpbl-comparable-course-evaluation.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the established PbL small-group sequence on a metabolic-syndrome pharmacology case — problem analysis in the first meeting, self-directed study between meetings, synthesis in the second
+
 ## Related Designs
 - [Blended Learning](../patterns/blended-learning.md)
 - Problem Based Learning

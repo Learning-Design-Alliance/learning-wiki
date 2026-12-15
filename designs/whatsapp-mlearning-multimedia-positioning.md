@@ -39,6 +39,9 @@ The m-learning intervention delivered a 30-minute interactive multimedia learnin
 ### Claims
 - [Mlearning Better One Month Retention](../claims/mlearning-better-one-month-retention.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing follow-up retrieval questions every 3 days across the two-week support window to sustain retention beyond the single session
+
 ## Related Designs
 - 
 

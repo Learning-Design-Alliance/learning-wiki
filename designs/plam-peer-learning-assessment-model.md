@@ -43,6 +43,9 @@ PLAM combines peer learning and peer assessment into one reciprocal process: the
 - [Plam Effect Evaluation Above Scale Midpoint](../claims/plam-effect-evaluation-above-scale-midpoint.md) [+M]
 - [Attitude Participation Interpersonal Predict Plam Evaluation](../claims/attitude-participation-interpersonal-predict-plam-evaluation.md) [+M]
 
+## Patterns Used
+- [Collaborative Evaluation](../patterns/collaborative-evaluation.md): its evaluation phase has trained students judge peers' group work against criteria, compare judgments through intra- and inter-group mutual evaluation, and calibrate against the teacher's authoritative comments
+
 ## Related Designs
 - 
 

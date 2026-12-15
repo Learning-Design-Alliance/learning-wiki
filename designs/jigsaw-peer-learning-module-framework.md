@@ -44,6 +44,9 @@ The article frames the peer learning module (PLM) as a student-centric strategy 
 - [Plm Gain Exceeds Ct Gain](../claims/plm-gain-exceeds-ct-gain.md) [+M]
 - [Student Feedback Favors Jigsaw](../claims/student-feedback-favors-jigsaw.md) [+M]
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): runs the pattern's jigsaw expert-and-teach cycle in first-year physiology tutorials: each student masters an assigned subtopic piece and teaches it to peers in a small group, with a faculty member facilitating rather than lecturing
+
 ## Related Designs
 - Collaborative Learning
 - Cooperative Learning

@@ -41,6 +41,9 @@ Stress inoculation is a multistep, cognitive-behavioral technique the article de
 ### Claims
 - 
 
+## Patterns Used
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): The design's entire sequence runs the pattern's three phases in its setting: EM residents first learn a conceptual model of how acute stress affects performance, then acquire and rehearse mental skills and coping strategies, then apply them in real-world high-stress clinical environments
+
 ## Related Designs
 - 
 

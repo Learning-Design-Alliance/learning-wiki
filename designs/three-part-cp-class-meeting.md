@@ -41,6 +41,9 @@ Each weekly meeting follows a recurring functional sequence: a compact conceptua
 ### Claims
 - 
 
+## Patterns Used
+- [Think-Pair-Share](../patterns/think-pair-share.md): running the weekly meeting's interactive problem-analysis segment as think-pair-share, with protected individual think time and partner exchange before students defend structural analysis against peer and instructor questions
+
 ## Related Designs
 
 - [Lecture-Tutorial implementation pattern: targeted interactive lecture with TPS checks, followed by collaborative in-class worksheet work and a whole-class debrief](lecture-tutorial-implementation-sequence.md)

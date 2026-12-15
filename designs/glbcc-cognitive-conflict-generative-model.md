@@ -43,6 +43,9 @@ The GLBCC is a constructivist instructional model that integrates cognitive conf
 - [Glbcc Higher Science Literacy Than Expository](../claims/glbcc-higher-science-literacy-than-expository.md) [+M]
 - [Glbcc Four Implementation Factors](../claims/glbcc-four-implementation-factors.md) [+M]
 
+## Patterns Used
+- [Develop Understanding](../patterns/develop-understanding.md): running its conceptual-change lesson arc in Grade XI physics: eliciting students' existing conceptions, refuting them through deliberately introduced cognitive conflict, guiding construction and application of the restructured concept, and reflective evaluation of the changed understanding
+
 ## Related Designs
 - 
 

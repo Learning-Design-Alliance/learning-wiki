@@ -43,6 +43,9 @@ In this blended introductory mechanics course (N=355), traditional lectures were
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning course parts by mode: lectures largely moved to online videos while some in-person lecturing is retained, and labs moved out of the classroom to authentic at-home activities with online video reports and peer evaluation
+
 ## Related Designs
 - 
 

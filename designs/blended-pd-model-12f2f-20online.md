@@ -41,6 +41,9 @@ A flexible blended learning model in which an online platform delivers most of t
 ### Claims
 - [Blended Pd Higher Tpack Gains Than Traditional](../claims/blended-pd-higher-tpack-gains-than-traditional.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the 8-week ICT teacher-training programme as a deliberate blend, assigning 12 face-to-face computer-lab sessions to discussion, feedback and workshop practice and 20 online asynchronous/synchronous sessions to platform-mediated learning
+
 ## Related Designs
 
 - [Blended-learning CPD programme design combining asynchronous video lectures, case-based seminars and online discussions](blended-learning-cpd-component-mix-periodontology.md)

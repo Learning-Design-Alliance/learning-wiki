@@ -43,6 +43,9 @@ The article advances a four-step account of mathematical modeling linked to Poly
 - [Worked Examples Improve Grade7 Modeling Competency](../claims/worked-examples-improve-grade7-modeling-competency.md) [+M]
 - [Worked Examples Improve Grade5 Strategy Knowledge Posttest](../claims/worked-examples-improve-grade5-strategy-knowledge-posttest.md) [+M]
 
+## Patterns Used
+- [Worked Examples](../patterns/worked-examples.md): the core intervention has learners study heuristic worked examples — dialogues between fictitious students who work through the four modeling phases, including detours and errors — to build modeling competency and strategy knowledge
+
 ## Related Designs
 - 
 

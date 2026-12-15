@@ -1,0 +1,240 @@
+{"id": "g001", "router_family": "A", "tags": {"age": "child", "expertise": "novice", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "verbal-association"}}
+{"id": "g002", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "postsecondary", "setting": "online-instructor-led", "knowledge_type": "complex-skill"}}
+{"id": "g003", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "workplace-clinical", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g004", "router_family": "A", "tags": {"age": "adolescent", "expertise": "advanced", "population_band": "pre-k-12", "setting": "online-self-paced", "knowledge_type": "procedure"}}
+{"id": "g005", "router_family": "A", "tags": {"age": "child", "expertise": "advanced", "population_band": "pre-k-12", "setting": "online-self-paced", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g006", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "concept"}}
+{"id": "g007", "router_family": "A", "tags": {"age": "adolescent", "expertise": "intermediate", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "complex-skill"}}
+{"id": "g008", "router_family": "A", "tags": {"age": "adult", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "attitude-motivation"}}
+{"id": "g009", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "postsecondary", "setting": "online-instructor-led", "knowledge_type": "principle"}}
+{"id": "g010", "router_family": "A", "tags": {"age": "child", "expertise": "intermediate", "population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "principle"}}
+{"id": "g011", "router_family": "A", "tags": {"age": "adult", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g012", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "workplace-clinical", "knowledge_type": "principle"}}
+{"id": "g013", "router_family": "A", "tags": {"age": "adolescent", "expertise": "advanced", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "procedure"}}
+{"id": "g014", "router_family": "A", "tags": {"age": "adolescent", "expertise": "intermediate", "population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "procedure"}}
+{"id": "g015", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "concept"}}
+{"id": "g016", "router_family": "A", "tags": {"age": "child", "expertise": "advanced", "population_band": "pre-k-12", "setting": "online-self-paced", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g017", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "online-self-paced", "knowledge_type": "concept"}}
+{"id": "g018", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "procedure"}}
+{"id": "g019", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g020", "router_family": "A", "tags": {"age": "child", "expertise": "intermediate", "population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "complex-skill"}}
+{"id": "g021", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "attitude-motivation"}}
+{"id": "g022", "router_family": "A", "tags": {"age": "adult", "population_band": "postsecondary", "setting": "online-instructor-led", "knowledge_type": "attitude-motivation"}}
+{"id": "g023", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g024", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "postsecondary", "setting": "workplace-clinical", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g025", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "concept"}}
+{"id": "g026", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "postsecondary", "setting": "online-instructor-led", "knowledge_type": "complex-skill"}}
+{"id": "g027", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "verbal-association"}}
+{"id": "g028", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "postsecondary", "setting": "workplace-clinical", "knowledge_type": "procedure"}}
+{"id": "g029", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "concept"}}
+{"id": "g030", "router_family": "A", "tags": {"age": "adolescent", "expertise": "intermediate", "setting": "workplace-clinical", "knowledge_type": "attitude-motivation"}}
+{"id": "g031", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "postsecondary", "setting": "classroom", "knowledge_type": "verbal-association"}}
+{"id": "g032", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "attitude-motivation"}}
+{"id": "g033", "router_family": "D", "tags": {"age": "adult", "expertise": "advanced", "population_band": "postsecondary", "setting": "online-instructor-led", "knowledge_type": "verbal-association"}}
+{"id": "g034", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "procedure"}}
+{"id": "g035", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "concept"}}
+{"id": "g036", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "procedure"}}
+{"id": "g037", "router_family": "A", "tags": {"age": "adolescent", "expertise": "advanced", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "procedure"}}
+{"id": "g038", "router_family": "A", "tags": {"age": "adolescent", "expertise": "intermediate", "population_band": "pre-k-12", "setting": "online-self-paced", "knowledge_type": "verbal-association"}}
+{"id": "g039", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "verbal-association"}}
+{"id": "g040", "router_family": "A", "tags": {"age": "adolescent", "expertise": "advanced", "population_band": "pre-k-12", "setting": "workplace-clinical", "knowledge_type": "complex-skill"}}
+{"id": "g041", "router_family": "B", "tags": {}}
+{"id": "g042", "router_family": "B", "tags": {}}
+{"id": "g043", "router_family": "B", "tags": {}}
+{"id": "g044", "router_family": "B", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "g045", "router_family": "B", "tags": {}}
+{"id": "g046", "router_family": "B", "tags": {}}
+{"id": "g047", "router_family": "B", "tags": null}
+{"id": "g048", "router_family": "B", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "g049", "router_family": "B", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "g050", "router_family": "B", "tags": {"population_band": "pre-k-12", "knowledge_type": "attitude-motivation"}}
+{"id": "g051", "router_family": "B", "tags": {"knowledge_type": "metacognitive-strategy"}}
+{"id": "g052", "router_family": "B", "tags": {"knowledge_type": "concept"}}
+{"id": "g053", "router_family": "B", "tags": {}}
+{"id": "g054", "router_family": "B", "tags": {}}
+{"id": "g055", "router_family": "B", "tags": {}}
+{"id": "g056", "router_family": "B", "tags": {}}
+{"id": "g057", "router_family": "B", "tags": {"setting": "online-self-paced"}}
+{"id": "g058", "router_family": "B", "tags": {}}
+{"id": "g059", "router_family": "B", "tags": {}}
+{"id": "g060", "router_family": "B", "tags": {}}
+{"id": "g061", "router_family": "B", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "g062", "router_family": "B", "tags": {}}
+{"id": "g063", "router_family": "B", "tags": {}}
+{"id": "g064", "router_family": "B", "tags": {"knowledge_type": "principle"}}
+{"id": "g065", "router_family": "B", "tags": {"age": "child", "expertise": "novice", "population_band": "pre-k-12", "knowledge_type": "verbal-association"}}
+{"id": "g066", "router_family": "B", "tags": {}}
+{"id": "g067", "router_family": "B", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "g068", "router_family": "B", "tags": {}}
+{"id": "g069", "router_family": "B", "tags": {}}
+{"id": "g070", "router_family": "B", "tags": {"age": "adult", "population_band": "adult-workplace", "setting": "workplace-clinical"}}
+{"id": "g071", "router_family": "B", "tags": {"age": "adult", "population_band": "adult-workplace", "setting": "workplace-clinical"}}
+{"id": "g072", "router_family": "B", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "g073", "router_family": "B", "tags": {"setting": "online-self-paced", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g074", "router_family": "B", "tags": {}}
+{"id": "g075", "router_family": "B", "tags": {}}
+{"id": "g076", "router_family": "B", "tags": {}}
+{"id": "g077", "router_family": "B", "tags": {}}
+{"id": "g078", "router_family": "B", "tags": {"setting": "classroom"}}
+{"id": "g079", "router_family": "B", "tags": {"setting": "classroom"}}
+{"id": "g080", "router_family": "B", "tags": {"knowledge_type": "concept"}}
+{"id": "g081", "router_family": "C", "tags": {"age": "child", "population_band": "pre-k-12", "knowledge_type": "concept"}}
+{"id": "g082", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "g083", "router_family": "C", "tags": {"age": "child", "population_band": "pre-k-12", "knowledge_type": "verbal-association"}}
+{"id": "g084", "router_family": "C", "tags": {}}
+{"id": "g085", "router_family": "C", "tags": {}}
+{"id": "g086", "router_family": "C", "tags": {}}
+{"id": "g087", "router_family": "C", "tags": {"setting": "classroom"}}
+{"id": "g088", "router_family": "C", "tags": {}}
+{"id": "g089", "router_family": "C", "tags": {"setting": "classroom", "knowledge_type": "complex-skill"}}
+{"id": "g090", "router_family": "C", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "g091", "router_family": "C", "tags": {}}
+{"id": "g092", "router_family": "C", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "g093", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "g094", "router_family": "C", "tags": {"knowledge_type": "principle"}}
+{"id": "g095", "router_family": "C", "tags": {}}
+{"id": "g096", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "g097", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "g098", "router_family": "C", "tags": {"knowledge_type": "metacognitive-strategy"}}
+{"id": "g099", "router_family": "B", "tags": {}}
+{"id": "g100", "router_family": "C", "tags": {"setting": "classroom"}}
+{"id": "g101", "router_family": "C", "tags": {}}
+{"id": "g102", "router_family": "C", "tags": {}}
+{"id": "g103", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "g104", "router_family": "C", "tags": {}}
+{"id": "g105", "router_family": "C", "tags": {}}
+{"id": "g106", "router_family": "C", "tags": null}
+{"id": "g107", "router_family": "C", "tags": {}}
+{"id": "g108", "router_family": "C", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "g109", "router_family": "C", "tags": {}}
+{"id": "g110", "router_family": "C", "tags": {"age": "adolescent", "population_band": "pre-k-12", "knowledge_type": "complex-skill"}}
+{"id": "g111", "router_family": "C", "tags": {}}
+{"id": "g112", "router_family": "C", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "g113", "router_family": "C", "tags": {}}
+{"id": "g114", "router_family": "C", "tags": {}}
+{"id": "g115", "router_family": "C", "tags": {}}
+{"id": "g116", "router_family": "C", "tags": {}}
+{"id": "g117", "router_family": "C", "tags": null}
+{"id": "g118", "router_family": "C", "tags": {}}
+{"id": "g119", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "g120", "router_family": "C", "tags": {"expertise": "novice", "knowledge_type": "procedure"}}
+{"id": "g121", "router_family": "D", "tags": {}}
+{"id": "g122", "router_family": "D", "tags": {}}
+{"id": "g123", "router_family": "D", "tags": {}}
+{"id": "g124", "router_family": "D", "tags": {}}
+{"id": "g125", "router_family": "D", "tags": {"knowledge_type": "concept"}}
+{"id": "g126", "router_family": "D", "tags": {}}
+{"id": "g127", "router_family": "D", "tags": {}}
+{"id": "g128", "router_family": "D", "tags": {"setting": "online-self-paced"}}
+{"id": "g129", "router_family": "D", "tags": {}}
+{"id": "g130", "router_family": "D", "tags": {}}
+{"id": "g131", "router_family": "D", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "g132", "router_family": "D", "tags": {"knowledge_type": "concept"}}
+{"id": "g133", "router_family": "D", "tags": {"setting": "classroom"}}
+{"id": "g134", "router_family": "D", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "g135", "router_family": "D", "tags": {}}
+{"id": "g136", "router_family": "D", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "g137", "router_family": "D", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "g138", "router_family": "D", "tags": {"knowledge_type": "concept"}}
+{"id": "g139", "router_family": "D", "tags": {}}
+{"id": "g140", "router_family": "D", "tags": {}}
+{"id": "g141", "router_family": "D", "tags": {"population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "complex-skill"}}
+{"id": "g142", "router_family": "D", "tags": {"knowledge_type": "concept"}}
+{"id": "g143", "router_family": "D", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "g144", "router_family": "D", "tags": {}}
+{"id": "g145", "router_family": "D", "tags": {"knowledge_type": "procedure"}}
+{"id": "g146", "router_family": "D", "tags": {"population_band": "pre-k-12", "setting": "classroom"}}
+{"id": "g147", "router_family": "D", "tags": null}
+{"id": "g148", "router_family": "D", "tags": {}}
+{"id": "g149", "router_family": "D", "tags": {"setting": "online-self-paced", "knowledge_type": "metacognitive-strategy"}}
+{"id": "g150", "router_family": "D", "tags": {}}
+{"id": "g151", "router_family": "D", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "g152", "router_family": "D", "tags": {}}
+{"id": "g153", "router_family": "D", "tags": {}}
+{"id": "g154", "router_family": "D", "tags": {"age": "child", "population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "complex-skill"}}
+{"id": "g155", "router_family": "D", "tags": {}}
+{"id": "g156", "router_family": "D", "tags": {}}
+{"id": "g157", "router_family": "D", "tags": {"knowledge_type": "metacognitive-strategy"}}
+{"id": "g158", "router_family": "D", "tags": {}}
+{"id": "g159", "router_family": "D", "tags": {}}
+{"id": "g160", "router_family": "D", "tags": {}}
+{"id": "r001", "router_family": "A", "tags": {"age": "adolescent", "population_band": "pre-k-12", "setting": "online-self-paced", "knowledge_type": "principle"}}
+{"id": "r002", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "postsecondary", "setting": "classroom", "knowledge_type": "metacognitive-strategy"}}
+{"id": "r003", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "online-self-paced", "knowledge_type": "complex-skill"}}
+{"id": "r004", "router_family": "A", "tags": {"expertise": "intermediate", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "complex-skill"}}
+{"id": "r005", "router_family": "A", "tags": {"age": "child", "expertise": "novice", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "verbal-association"}}
+{"id": "r006", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "adult-workplace", "setting": "workplace-clinical", "knowledge_type": "metacognitive-strategy"}}
+{"id": "r007", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "procedure"}}
+{"id": "r008", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "postsecondary", "setting": "classroom", "knowledge_type": "attitude-motivation"}}
+{"id": "r009", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "procedure"}}
+{"id": "r010", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "procedure"}}
+{"id": "r011", "router_family": "A", "tags": {"age": "adolescent", "expertise": "novice", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "concept"}}
+{"id": "r012", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "postsecondary", "setting": "classroom", "knowledge_type": "concept"}}
+{"id": "r013", "router_family": "A", "tags": {"age": "child", "expertise": "intermediate", "population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "metacognitive-strategy"}}
+{"id": "r014", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "adult-workplace", "setting": "online-self-paced", "knowledge_type": "principle"}}
+{"id": "r015", "router_family": "A", "tags": {"age": "adolescent", "population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "verbal-association"}}
+{"id": "r016", "router_family": "A", "tags": {"age": "adult", "expertise": "novice", "population_band": "adult-workplace", "setting": "online-instructor-led", "knowledge_type": "procedure"}}
+{"id": "r017", "router_family": "A", "tags": {"age": "adolescent", "expertise": "advanced", "population_band": "adult-workplace", "setting": "workplace-clinical", "knowledge_type": "metacognitive-strategy"}}
+{"id": "r018", "router_family": "A", "tags": {"age": "adolescent", "expertise": "novice", "population_band": "pre-k-12", "setting": "online-instructor-led", "knowledge_type": "principle"}}
+{"id": "r019", "router_family": "A", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "classroom", "knowledge_type": "verbal-association"}}
+{"id": "r020", "router_family": "A", "tags": {"age": "adult", "expertise": "intermediate", "population_band": "postsecondary", "setting": "online-self-paced", "knowledge_type": "principle"}}
+{"id": "r021", "router_family": "B", "tags": {"knowledge_type": "concept"}}
+{"id": "r022", "router_family": "B", "tags": null}
+{"id": "r023", "router_family": "B", "tags": {}}
+{"id": "r024", "router_family": "B", "tags": {"setting": "online-self-paced", "knowledge_type": "verbal-association"}}
+{"id": "r025", "router_family": "B", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "r026", "router_family": "B", "tags": {}}
+{"id": "r027", "router_family": "B", "tags": {}}
+{"id": "r028", "router_family": "B", "tags": {}}
+{"id": "r029", "router_family": "B", "tags": {}}
+{"id": "r030", "router_family": "B", "tags": {}}
+{"id": "r031", "router_family": "B", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "r032", "router_family": "B", "tags": {}}
+{"id": "r033", "router_family": "B", "tags": {"age": "adult", "population_band": "adult-workplace", "setting": "workplace-clinical"}}
+{"id": "r034", "router_family": "B", "tags": {}}
+{"id": "r035", "router_family": "B", "tags": {"population_band": "pre-k-12", "knowledge_type": "complex-skill"}}
+{"id": "r036", "router_family": "B", "tags": {}}
+{"id": "r037", "router_family": "B", "tags": {}}
+{"id": "r038", "router_family": "B", "tags": {"knowledge_type": "metacognitive-strategy"}}
+{"id": "r039", "router_family": "B", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "r040", "router_family": "B", "tags": {"knowledge_type": "verbal-association"}}
+{"id": "r041", "router_family": "C", "tags": {}}
+{"id": "r042", "router_family": "C", "tags": {}}
+{"id": "r043", "router_family": "C", "tags": {"population_band": "pre-k-12", "setting": "classroom", "knowledge_type": "procedure"}}
+{"id": "r044", "router_family": "C", "tags": {"knowledge_type": "principle"}}
+{"id": "r045", "router_family": "C", "tags": {}}
+{"id": "r046", "router_family": "C", "tags": null}
+{"id": "r047", "router_family": "C", "tags": {"knowledge_type": "concept"}}
+{"id": "r048", "router_family": "C", "tags": {}}
+{"id": "r049", "router_family": "C", "tags": {}}
+{"id": "r050", "router_family": "C", "tags": {"age": "adult", "population_band": "adult-workplace", "setting": "workplace-clinical", "knowledge_type": "attitude-motivation"}}
+{"id": "r051", "router_family": "C", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "r052", "router_family": "C", "tags": {"knowledge_type": "principle"}}
+{"id": "r053", "router_family": "C", "tags": {}}
+{"id": "r054", "router_family": "C", "tags": {"knowledge_type": "metacognitive-strategy"}}
+{"id": "r055", "router_family": "C", "tags": {"age": "child", "expertise": "novice", "population_band": "pre-k-12"}}
+{"id": "r056", "router_family": "C", "tags": {"setting": "classroom", "knowledge_type": "concept"}}
+{"id": "r057", "router_family": "C", "tags": {"age": "adult", "expertise": "advanced", "population_band": "adult-workplace", "setting": "workplace-clinical", "knowledge_type": "complex-skill"}}
+{"id": "r058", "router_family": "B", "tags": {"knowledge_type": "principle"}}
+{"id": "r059", "router_family": "C", "tags": {}}
+{"id": "r060", "router_family": "C", "tags": {}}
+{"id": "r061", "router_family": "D", "tags": {"knowledge_type": "concept"}}
+{"id": "r062", "router_family": "D", "tags": {}}
+{"id": "r063", "router_family": "D", "tags": {}}
+{"id": "r064", "router_family": "D", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "r065", "router_family": "D", "tags": {"knowledge_type": "procedure"}}
+{"id": "r066", "router_family": "D", "tags": {}}
+{"id": "r067", "router_family": "D", "tags": {}}
+{"id": "r068", "router_family": "D", "tags": {}}
+{"id": "r069", "router_family": "D", "tags": {"knowledge_type": "attitude-motivation"}}
+{"id": "r070", "router_family": "D", "tags": {}}
+{"id": "r071", "router_family": "D", "tags": {}}
+{"id": "r072", "router_family": "D", "tags": {"knowledge_type": "procedure"}}
+{"id": "r073", "router_family": "D", "tags": {"expertise": "novice", "knowledge_type": "procedure"}}
+{"id": "r074", "router_family": "D", "tags": {}}
+{"id": "r075", "router_family": "D", "tags": {"knowledge_type": "metacognitive-strategy"}}
+{"id": "r076", "router_family": "D", "tags": {"knowledge_type": "complex-skill"}}
+{"id": "r077", "router_family": "D", "tags": {}}
+{"id": "r078", "router_family": "D", "tags": {"age": "child", "population_band": "pre-k-12", "setting": "classroom"}}
+{"id": "r079", "router_family": "D", "tags": {}}
+{"id": "r080", "router_family": "D", "tags": {"knowledge_type": "verbal-association"}}

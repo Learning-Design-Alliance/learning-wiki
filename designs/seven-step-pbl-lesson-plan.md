@@ -42,6 +42,9 @@ The article's PBL lesson plans follow a seven-step sequence covering the full pr
 ### Claims
 - 
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structures the lesson as a full project cycle in which student teams determine their topic, plan and carry out a project, and present the resulting product for evaluation, adapted to seventh-grade science
+
 ## Related Designs
 
 - Project Based Learning

@@ -38,6 +38,9 @@ The intervention pattern organized instruction into five cycles of four 120-minu
 
 ### Claims
 
+## Patterns Used
+- [WebQuest](../patterns/webquest.md): The design's five cycles run the WebQuest pattern's phases in its setting: an orientation session frames the WebQuest, candidates surf teacher-curated WebQuest lessons in the lab, work in sub-groups to gather and transform information, and prepare lesson plans as culminating artifacts peer-taught and assessed against the WebQuest's evaluation rubric
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ The SRI program aims "to create independent self-regulated readers who are capab
 - [Sri Positive Effect Strategy Knowledge Grade 3](../claims/sri-positive-effect-strategy-knowledge-grade-3.md) [+M]
 - [Sri Two Year Effects Strategy Knowledge Comprehension](../claims/sri-two-year-effects-strategy-knowledge-comprehension.md) [+M]
 
+## Patterns Used
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): running its sequence in this setting — teacher models strategies via think-alouds during read-alouds, students practice with a problem/solution checklist (articulation) as regulation fades from teacher to students over two years, ending in exploration through self-chosen books and content-area transfer lessons
+
 ## Related Designs
 - 
 

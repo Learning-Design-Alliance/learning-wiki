@@ -44,6 +44,9 @@ Each module in the set "lasts for 3 weeks (21 weeks total for the whole set)", w
 - [Distributing mathematics practice over three days instead of one helped seventh graders at one and six weeks, but third graders only at one week](../claims/distributed-math-practice-grade3-grade7-classroom.md) [+W]
 - [Distributing pre-class video links three days versus two weeks in advance produced no significant difference in viewing rates](../claims/link-timing-no-significant-viewing-difference.md) [~W]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): running its theory→model→real-experiment arc across the module's days: theory reading with starter code in the introduction, students coding models as simulation homework, then an experimental session checking the models against reality
+
 ## Related Designs
 - 
 

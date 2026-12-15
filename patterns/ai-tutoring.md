@@ -444,6 +444,17 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 
 ## Examples
 - [ChatGPT as a virtual laboratory assistant in a sociotechnical system](../designs/sts-theory-chatgpt-virtual-laboratory-assistant.md) — ChatGPT answers lab questions beside human TAs, not in their place
+- [AI Study Coach: a notebook-embedded scaffolded AI tutor with two modes and four session constraints](../designs/ai-study-coach-scaffolded-element.md)
+- [AIMAS-8: AI-based adaptive mathematical assessment system for Grade 8](../designs/aimas8-adaptive-assessment-system.md)
+- [AutoTutor for CSAL: trialogue-based intelligent tutoring system for adult reading comprehension](../designs/autotutor-csal-trialogue-adult-literacy.md)
+- [CoMeT: a browser-based contingent AI programming tutor with a support ladder over authored decision points](../designs/comet-contingent-ai-tutor-environment.md)
+- [CrewScaler 16-protocol AI-tutor coaching library](../designs/crewscaler-16-protocol-ai-tutor-library.md)
+- [Six-family guided LLM-use protocol operationalizing scaffolding, help-seeking, self-regulation, and AI-literacy principles](../designs/guided-llm-six-rule-family-protocol.md)
+- [Three-panel intelligent logic tutor with Buggy, Guided, WE, and PS problem types](../designs/logic-tutor-buggy-guided-problem-types.md)
+- [Narrative AI-guide math tutoring platform with teacher-facing hint authoring dashboard](../designs/narrative-ai-guide-math-platform.md)
+- [Interactive LLM tutoring prototype with scratch-off scaffolding reveal](../designs/scratch-off-llm-tutoring-prototype.md)
+- [Prompt-based teachable ChatGPT agent structured by a five-stage help-seeking model](../designs/teachable-chatgpt-agent-prompt-design.md)
+- [Teachy Mini: a knowledge-based generative social robot tutoring prototype on the Reachy Mini platform](../designs/teachy-mini-gsr-tutoring-prototype.md)
 
 ## Related Patterns
 

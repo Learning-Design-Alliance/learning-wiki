@@ -42,6 +42,9 @@ The curriculum consists of two case-based courses, Clinical Research 1 (design a
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Students move from taught foundations in clinical research methods through guided, research-shaped group work to producing the artifacts of a full study—protocol, registration, ethics approval, data analysis and report—simulated end-to-end on the remdesivir trial and hypertension cohort cases
+
 ## Related Designs
 - 
 

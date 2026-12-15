@@ -41,6 +41,9 @@ The intervention's educational content followed a day-by-day framework (Table 1)
 ### Claims
 - [Wechat Push Pivc Education Program](wechat-push-pivc-education-program.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the PIVC placement content as one or two short daily messages across a ten-day schedule, spacing the topics to fit nurses' workflow patterns
+
 ## Related Designs
 - 
 

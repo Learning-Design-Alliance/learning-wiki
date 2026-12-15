@@ -43,6 +43,9 @@ A health promotion intervention program in which childcare teachers of toddlers 
 ### Claims
 - [Low Maternal Education Children Greater Se Gains](../claims/low-maternal-education-children-greater-se-gains.md) [+M]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): training childcare teachers as the intermediate tier who then deliver the standardized health-promotion program to the end learners (toddlers in class and their families)
+
 ## Related Designs
 - 
 

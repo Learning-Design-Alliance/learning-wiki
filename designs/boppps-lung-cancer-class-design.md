@@ -41,6 +41,9 @@ The lung cancer lesson taught with BOPPPS to thoracic surgery interns (Fig. 1). 
 ### Claims
 - 
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): The lesson runs the full BOPPPS closed loop for thoracic surgery interns: a bridge-in connecting anatomy/pathophysiology/diagnostics, heuristic-question pre-assessment, group case discussion as participatory learning, a posttest on difficult theory, and a flow-chart summary
+
 ## Related Designs
 - 
 

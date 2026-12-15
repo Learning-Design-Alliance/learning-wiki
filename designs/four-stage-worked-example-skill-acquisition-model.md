@@ -40,6 +40,9 @@ The article describes the worked-example approach as a procedure that "usually i
 ### Claims
 - [Performance Based Cues Better Self Assessment Accuracy](../claims/performance-based-cues-better-self-assessment-accuracy.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): sequencing the acquisition of cognitive skills (e.g., urn-model problems) as an explicit-teaching progression: instructional explanations communicate principles, worked examples model solutions, initial problem-solving provides guided practice with self-assessment checks, and extensive practice hands over once learners demonstrate unaided accuracy
+
 ## Related Designs
 - 
 

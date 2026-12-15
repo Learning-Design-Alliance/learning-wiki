@@ -40,6 +40,9 @@ GAG is a critical-thinking card game for English Language classes. Groups of at 
 
 ### Claims
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): groups commit to a truth-value card for each drawn statement, defend it against peers' debunking in scored justification rounds, then revise over-generalised statements (e.g. 'Christians make good parents' → 'Some Christians make good parents') and generate their own about Nigerian ethnic groups
+
 ## Related Designs
 - 
 

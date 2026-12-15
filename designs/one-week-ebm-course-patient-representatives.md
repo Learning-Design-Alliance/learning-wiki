@@ -41,6 +41,9 @@ A five-day (or 2 × 3-day) generic EBM course for medical laypersons, adapted fr
 ### Claims
 - [Ebm Scores Comparable To Students](../claims/ebm-scores-comparable-to-students.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structuring the course around the four EBM steps: controversial medical topics serve as authentic triggers that layperson participants turn into answerable questions, then they search the literature, critically appraise studies, and apply findings by calculating risk measures and communicating results to patients
+
 ## Related Designs
 - 
 

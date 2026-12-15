@@ -42,6 +42,9 @@ The curriculum is "built around research-based learning progressions, a Concrete
 - [Interleaving Improves Discrimination](../claims/interleaving-improves-discrimination.md) [+S]
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](../claims/interleaving-improves-inductive-learning.md) [~M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): scheduling the PreK-8 math program's practice so that work on concepts is spaced and interleaved across the sequence to support long-term retention, per its interleaving claims
+
 ## Related Designs
 - 
 

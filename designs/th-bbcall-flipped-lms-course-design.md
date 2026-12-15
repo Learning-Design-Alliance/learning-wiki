@@ -47,6 +47,9 @@ The article's organizing framework consolidates Brain-Based Computer-Assisted La
 - [The authors report low-proficient learners benefited most from the self-paced BBCALL treatments](../claims/cl-low-proficient-learners-benefit-most-bbcall.md) [+W]
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](../claims/cl-rc-gender-course-interaction.md) [+W]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the self-paced BBCALL content as segmented, learner-paced LMS modules with embedded formative checks, immediate feedback on submitted answers, and follow-up in-class engagement, in place of in-class content attainment
+
 ## Related Designs
 
 - [Active Learning Framework: pre-workshop, active workshop and post-workshop consolidation replacing lecture-tutorial format](active-learning-framework-three-components.md)

@@ -45,6 +45,9 @@ An adapted version of the Thorlabs quantum cryptography analogy experiment in wh
 - [Chatgpt Feedback Improves Ar Quantum Crypto Lab Scores](../claims/chatgpt-feedback-improves-ar-quantum-crypto-lab-scores.md) [+M]
 - [An optics-based approach using classical light polarization provides a clear and accessible way to represent quantum states and gate operators and facilitates learning and transfer to other STEM skills in a high school quantum computing course](../claims/classical-optics-represents-quantum-states-high-school.md) [+W]
 
+## Patterns Used
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): streaming the lambda/2 plate states live from the microcontroller to the AR glasses so polarization vectors update with students' actions, linking the unfolding BB84 experiment to its canonical formal representation
+
 ## Related Designs
 
 - [Modified BB84 QKD setup using macroscopic laser \"qubits\" with an intentional security loophole](modified-bb84-macroscopic-qubits-setup.md)

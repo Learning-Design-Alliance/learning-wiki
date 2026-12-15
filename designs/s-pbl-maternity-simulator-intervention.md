@@ -44,6 +44,9 @@ Simulation problem-based learning in which small groups of three to four nursing
 - [S Pbl Improves Critical Thinking Nursing](../claims/s-pbl-improves-critical-thinking-nursing.md) [+M]
 - [S Pbl No Metacognition Effect Short Term](../claims/s-pbl-no-metacognition-effect-short-term.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each 15–20 minute simulator run as an arc where the instructor-presented case orients the group to the scenario and objectives, students enact the delivery phases on the Noelle simulator, and the session closes with instructor checklist evaluation and self-reflection debriefing
+
 ## Related Designs
 
 - [S-PBL program: three 3-hour simulation with problem-based learning sessions using high-risk obstetrics-gynecology scenarios](spbl-high-risk-obgyn-program.md)

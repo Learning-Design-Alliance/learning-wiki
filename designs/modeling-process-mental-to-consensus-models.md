@@ -40,6 +40,9 @@ The article organizes model-based science education around Gilbert's (2005) cate
 
 ### Claims
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): running the classroom process in which 7th-graders form and share models, choose a consensus model, assess it for predictive power and testability, and experimentally test it to accept, revise or reject it
+
 ## Related Designs
 
 - [Modeling Based Science Education Program (MBSEP), a 16-hour electricity unit for 7th grade](mbsep-16-hour-electricity-program.md)

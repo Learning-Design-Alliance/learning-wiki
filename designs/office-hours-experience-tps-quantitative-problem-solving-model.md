@@ -43,6 +43,9 @@ The reformed section recast lecture time as an "office hours experience" for the
 ### Claims
 - [Reformed Section Outperformed Traditional On Common Exam Items](../claims/reformed-section-outperformed-traditional-on-common-exam-items.md) [+M]
 
+## Patterns Used
+- [Think-Pair-Share](../patterns/think-pair-share.md): running the post-problem segment of the lecture as sequences of TPS questions whose answer choices model incorrect mathematical expressions, so that individual think time, paired discussion, and public sharing focus 200+ students on specific steps of the solution pathway
+
 ## Related Designs
 
 - Peer Instruction

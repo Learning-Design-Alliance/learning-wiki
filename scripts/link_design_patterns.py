@@ -1,0 +1,340 @@
+#!/usr/bin/env python3
+"""link_design_patterns.py: link each design to the patterns it uses, both ways.
+
+A design is a pattern applied to one setting (CLAUDE.md), and its `## Patterns Used` section says which
+patterns and for what. On 2026-12-14 only 18 of 6,889 designs linked a pattern, which left the graph with no
+route from a designer's question about a pattern to the courses that run it, or back (eval/search/graph-tasks/
+REPORT.md). This links them.
+
+For each design:
+  1. Candidates: the patterns nearest it by embedding (qwen3-embedding-8b on the design's title and first
+     2,000 characters against each pattern's title and description), plus any pattern whose mining run
+     listed this design as a member. Needs only requests and PyYAML; numpy is used when installed.
+  2. Model A reads the design page and names the candidates it USES (it runs that pattern's phases, adapted
+     to its setting, not merely shares a topic), each with what the design uses it for.
+  3. Model B, a different model, is shown each proposal and confirms or rejects it. Only a link both models
+     agree on is written.
+
+A confirmed link is written to the design's `## Patterns Used` (created if missing, before `## Sequence`,
+`## Related Designs`, `## Examples` or `## Key Sources`) as `- [Pattern](../patterns/<id>.md): <what for>`,
+and the design is listed under the pattern's `## Examples`, at most EXAMPLES_PER_PATTERN per pattern (the
+reverse index holds the rest). Hypothesis principles are not patterns and are never offered.
+
+Every decision is kept in eval/design-patterns/decisions.ndjson (committed) keyed by design and candidate
+set, so a batch pays only for designs it has not judged.
+
+    python3 scripts/link_design_patterns.py --all [--limit N] [--dry-run]
+    python3 scripts/link_design_patterns.py --new           # untracked designs (run_scrape_batch)
+    python3 scripts/link_design_patterns.py designs/<slug>.md ...
+"""
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+DECISIONS = ROOT / "eval" / "design-patterns" / "decisions.ndjson"
+MINED = ROOT / "eval" / "mine-patterns" / "joined.json"
+MODEL_A = "z-ai/glm-5.3-flash"
+MODEL_B = "openai/gpt-5.6-luna"
+EMBED_MODEL = "qwen/qwen3-embedding-8b"
+K = 6
+EXAMPLES_PER_PATTERN = 30
+
+PROPOSE = """A learning-design wiki keeps PATTERNS (reusable instructional designs, general across subjects) and
+DESIGNS (one setting's course or lesson sequence). A design USES a pattern when its sequence runs that pattern's
+phases, adapted to its setting. Sharing a topic, a goal or one ingredient is not using it.
+
+DESIGN:
+{design}
+
+CANDIDATE PATTERNS:
+{patterns}
+
+Which candidate patterns does this design use? Usually none or one; rarely more than two.
+Reply with JSON only: {{"uses": [{{"pattern": "<id>", "for": "<one clause: what the design uses it for, in its setting>"}}]}}"""
+
+CONFIRM = """A learning-design wiki links a DESIGN (one setting's course or lesson sequence) to the PATTERNS it uses. A
+design uses a pattern only when its sequence runs that pattern's phases, adapted to its setting; sharing a topic,
+goal or one ingredient is not enough. Another reviewer proposed the links below. Judge each independently.
+
+DESIGN:
+{design}
+
+PROPOSED:
+{proposed}
+
+Reply with JSON only: {{"verdicts": [{{"pattern": "<id>", "uses": true | false}}]}}"""
+
+
+def _post(path, payload, timeout):
+    import requests
+    import time
+    key = os.environ["OPENROUTER_API_KEY"]
+    for attempt in range(4):
+        try:
+            r = requests.post(f"https://openrouter.ai/api/v1/{path}", headers={"Authorization": f"Bearer {key}"},
+                              json=payload, timeout=timeout)
+            if r.status_code == 200:
+                return r.json()
+        except Exception:
+            pass
+        time.sleep(3 * (attempt + 1))
+    return None
+
+
+def ask(prompt, model, max_tokens=4000):
+    """One JSON reply at temperature 0; a reply that does not parse is asked once more, then None."""
+    cost = 0.0
+    for _ in range(2):
+        d = _post("chat/completions", {"model": model, "temperature": 0, "max_tokens": max_tokens,
+                                       "messages": [{"role": "user", "content": prompt}]}, 60 + max_tokens // 50)
+        if not d:
+            continue
+        cost += float((d.get("usage") or {}).get("cost") or 0)
+        m = re.search(r"\{.*\}", d["choices"][0]["message"].get("content") or "", re.S)
+        try:
+            return json.loads(m.group(0)), cost
+        except Exception:
+            continue
+    return None, cost
+
+
+def embed(texts, batch=32):
+    """Unit vectors (lists) from the embedding endpoint, in order, in parallel batches."""
+    chunks = [texts[i:i + batch] for i in range(0, len(texts), batch)]
+
+    def one(chunk):
+        d = _post("embeddings", {"model": EMBED_MODEL, "input": chunk}, 180)
+        if not d or len(d.get("data") or []) != len(chunk):
+            raise RuntimeError("embedding request failed")
+        out = []
+        for e in sorted(d["data"], key=lambda e: e["index"]):
+            v = e["embedding"]
+            n = sum(x * x for x in v) ** 0.5 or 1.0
+            out.append([x / n for x in v])
+        return out
+    with ThreadPoolExecutor(6) as pool:
+        return [v for part in pool.map(one, chunks) for v in part]
+
+
+def nearest(vec, mat, k):
+    """Indices of the k rows of mat nearest vec (numpy when it is installed, plain Python otherwise)."""
+    try:
+        import numpy as np
+        sims = np.asarray(mat, dtype=np.float32) @ np.asarray(vec, dtype=np.float32)
+        return [int(j) for j in np.argsort(-sims)[:k]]
+    except ImportError:
+        sims = [sum(a * b for a, b in zip(vec, row)) for row in mat]
+        return sorted(range(len(mat)), key=lambda j: -sims[j])[:k]
+
+
+def page_text(path: Path, n=3500) -> str:
+    t = path.read_text(encoding="utf-8", errors="replace")
+    t = t.split("\n---", 1)[-1]
+    t = re.sub(r"<!--.*?-->", "", t, flags=re.S)
+    t = t.split("## Key Sources")[0]
+    return t.strip()[:n]
+
+
+def pattern_records():
+    import yaml
+    out = []
+    for f in sorted((ROOT / "patterns").glob("*.md")):
+        if f.stem == "index":
+            continue
+        t = f.read_text(encoding="utf-8")
+        fm = yaml.safe_load(t.split("\n---", 1)[0][3:]) or {}
+        body = t.split("\n---", 1)[-1]
+        ph = re.search(r"## Phases and elements\n(.*?)(?=\n## )", body, re.S)
+        phases = re.sub(r"<!--.*?-->|\]\([^)]*\)|\[", "", ph.group(1), flags=re.S).strip() if ph else ""
+        out.append({"id": f.stem, "title": str(fm.get("title") or f.stem),
+                    "desc": str(fm.get("description") or "")[:400], "phases": phases[:500]})
+    return out
+
+
+def load_decisions() -> dict:
+    d = {}
+    if DECISIONS.exists():
+        for line in DECISIONS.open():
+            r = json.loads(line)
+            d[r["key"]] = r
+    return d
+
+
+def members_hint() -> dict:
+    import okf_lib
+    hint = defaultdict(set)
+    if MINED.exists():
+        data = json.loads(MINED.read_text())
+        for g in data["patterns"]:
+            pid = g["existing"]["pattern"] if g.get("existing") else \
+                okf_lib.slugify(re.sub(r"[–—]", "-", re.sub(r"\(.*?\)", "", g["title"])).split(":")[0])
+            for d in g["designs"]:
+                hint[d.split("/", 1)[1]].add(pid)
+    return hint
+
+
+def add_patterns_used(path: Path, bullets: list) -> bool:
+    text = path.read_text(encoding="utf-8")
+    have = set(re.findall(r"\]\(\.\./patterns/([^)#\s]+)\.md", text.split("## Patterns Used", 1)[1].split("\n## ")[0])) \
+        if "## Patterns Used" in text else set()
+    new = [(pid, b) for pid, b in bullets if pid not in have]
+    if not new:
+        return False
+    lines = text.split("\n")
+    if "## Patterns Used" in text:
+        i = lines.index("## Patterns Used") + 1
+        while i < len(lines) and lines[i].startswith("- "):
+            i += 1
+        lines[i:i] = [b for _, b in new]
+    else:
+        at = None
+        for head in ("## Sequence", "## Related Designs", "## Examples", "## Key Sources"):
+            if head in lines:
+                at = lines.index(head)
+                break
+        block = ["## Patterns Used"] + [b for _, b in new] + [""]
+        if at is None:
+            lines += [""] + block
+        else:
+            lines[at:at] = block
+    path.write_text("\n".join(lines))
+    return True
+
+
+def add_examples(pid: str, designs: list):
+    path = ROOT / "patterns" / f"{pid}.md"
+    text = path.read_text(encoding="utf-8")
+    lines = text.split("\n")
+    placeholder = "- Designs that use this pattern are listed here as they are linked."
+    if "## Examples" not in lines:
+        at = lines.index("## Key Sources") if "## Key Sources" in lines else len(lines)
+        lines[at:at] = ["## Examples", ""]
+    i = lines.index("## Examples") + 1
+    if placeholder in lines:
+        lines.remove(placeholder)
+    j = i
+    while j < len(lines) and not lines[j].startswith("## ") and not lines[j].startswith("<!--"):
+        j += 1
+    sec = "\n".join(lines[i:j])
+    have = set(re.findall(r"\]\(\.\./designs/([^)#\s]+)\.md", sec))
+    n_have = len(have)
+    add = []
+    for slug, title in designs:
+        if slug in have or n_have + len(add) >= EXAMPLES_PER_PATTERN:
+            continue
+        add.append(f"- [{title}](../designs/{slug}.md)")
+    if not add:
+        path.write_text("\n".join(lines))
+        return
+    k = j
+    while k > i and not lines[k - 1].strip():
+        k -= 1
+    lines[k:k] = add
+    path.write_text("\n".join(lines))
+
+
+def run(paths: list, dry: bool, workers: int):
+    pats = pattern_records()
+    pids = [p["id"] for p in pats]
+    pv = embed([f"{p['title']}. {p['desc']}" for p in pats])
+    titles = {}
+    for p in paths:
+        m = re.search(r'^title:\s*"?(.+?)"?\s*$', p.read_text(encoding="utf-8").split("\n---", 1)[0], re.M)
+        titles[p.stem] = m.group(1) if m else p.stem
+    print(f"embedding {len(paths)} designs", flush=True)
+    dvecs = dict(zip([p.stem for p in paths], embed([f"{titles[p.stem]}. {page_text(p, 2000)}" for p in paths])))
+    hint = members_hint()
+    pdesc = {p["id"]: p for p in pats}
+    decided = load_decisions()
+    DECISIONS.parent.mkdir(parents=True, exist_ok=True)
+    out = DECISIONS.open("a")
+
+    def one(path: Path):
+        slug = path.stem
+        cand = [pids[j] for j in nearest(dvecs[slug], pv, K)]
+        cand += [h for h in sorted(hint.get(slug, ())) if h in pdesc and h not in cand]
+        key = f"{slug}|{','.join(sorted(cand))}"
+        if key in decided:
+            return decided[key], False
+        design = page_text(path)
+        ptxt = "\n".join(f"- {c}: {pdesc[c]['title']}. {pdesc[c]['desc']}"
+                         + (f" Phases: {pdesc[c]['phases']}" if pdesc[c]["phases"] else "") for c in cand)
+        a, c1 = ask(PROPOSE.format(design=design, patterns=ptxt), model=MODEL_A)
+        prop = [u for u in ((a or {}).get("uses") or []) if isinstance(u, dict) and u.get("pattern") in cand]
+        conf, c2 = ({}, 0.0)
+        if prop:
+            conf, c2 = ask(CONFIRM.format(design=design, proposed="\n".join(
+                f"- {u['pattern']}: {pdesc[u['pattern']]['title']}. {pdesc[u['pattern']]['desc']} (proposed use: {u.get('for')})"
+                for u in prop)), model=MODEL_B)
+        yes = {v.get("pattern") for v in ((conf or {}).get("verdicts") or []) if isinstance(v, dict) and v.get("uses") is True}
+        rec = {"key": key, "design": slug, "candidates": cand, "proposed": prop,
+               "confirmed": [u for u in prop if u["pattern"] in yes], "cost": c1 + c2,
+               "complete": a is not None and (not prop or conf is not None)}
+        return rec, True
+
+    links = defaultdict(list)
+    n, cost = 0, 0.0
+    with ThreadPoolExecutor(workers) as pool:
+        for rec, fresh in pool.map(one, paths):
+            n += 1
+            if fresh and rec["complete"]:
+                out.write(json.dumps(rec) + "\n")
+                out.flush()
+            cost += rec["cost"] if fresh else 0
+            for u in rec["confirmed"]:
+                links[rec["design"]].append(u)
+            if n % 500 == 0:
+                print(f"  {n}/{len(paths)} designs, ${cost:.2f}", flush=True)
+    by_pattern = defaultdict(list)
+    changed = 0
+    for slug, uses in links.items():
+        path = ROOT / "designs" / f"{slug}.md"
+        bullets = [(u["pattern"], f"- [{pdesc[u['pattern']]['title']}](../patterns/{u['pattern']}.md): "
+                                  f"{str(u.get('for') or 'uses this pattern').strip().rstrip('.')}") for u in uses]
+        if not dry and add_patterns_used(path, bullets):
+            changed += 1
+        for u in uses:
+            by_pattern[u["pattern"]].append((slug, titles.get(slug, slug)))
+    if not dry:
+        for pid, ds in by_pattern.items():
+            add_examples(pid, sorted(ds))
+    print(json.dumps({"designs": len(paths), "linked_designs": len(links), "links": sum(map(len, links.values())),
+                      "patterns_linked": len(by_pattern), "designs_changed": changed, "cost_usd": round(cost, 3)}))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("designs", nargs="*")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--new", action="store_true", help="untracked design pages")
+    ap.add_argument("--limit", type=int)
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--workers", type=int, default=16)
+    a = ap.parse_args()
+    if a.all:
+        paths = sorted(p for p in (ROOT / "designs").glob("*.md") if p.stem != "index")
+    elif a.new:
+        out = subprocess.run(["git", "ls-files", "--others", "--exclude-standard", "designs"], cwd=ROOT,
+                             capture_output=True, text=True).stdout.split()
+        paths = [ROOT / p for p in out if p.endswith(".md") and not p.endswith("index.md")]
+    else:
+        paths = [ROOT / p if not Path(p).is_absolute() else Path(p) for p in a.designs]
+    if a.limit:
+        paths = paths[:a.limit]
+    if not paths:
+        print("no designs")
+        return
+    run(paths, a.dry_run, a.workers)
+
+
+if __name__ == "__main__":
+    main()

@@ -39,6 +39,9 @@ The article proposes replacing test-oriented summative assessment with a process
 ### Claims
 - [Summative Assessment Dissatisfaction Translation](../claims/summative-assessment-dissatisfaction-translation.md) [+M]
 
+## Patterns Used
+- [Authentic Assessment](../patterns/authentic-assessment.md): assessing translation competence through the extended, real-practice translation work of the flipped classroom—using process artifacts (logs, peer review forms, versioned translations, client feedback, teacher observation) with feedback and revision rather than a final product test
+
 ## Related Designs
 - 
 

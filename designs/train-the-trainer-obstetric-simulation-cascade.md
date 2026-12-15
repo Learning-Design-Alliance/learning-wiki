@@ -45,6 +45,9 @@ A cascaded training delivery model in which "training was cascaded down from mas
 - [The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered](../claims/ttt-local-knowledge-increases-training-quality.md) [+W]
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](../claims/quantity-monitoring-overlooks-cascade-quality.md) [-W]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): Structuring the whole delivery model: master trainers run a 4-day train-the-trainer program to certify local facilitators, who then deliver the standardized simulation-based obstetric training to SHO clusters with refresher sessions and annual facilitator re-training to sustain the cascade
+
 ## Related Designs
 
 - [Train-the-trainer (TtT) cascade model for delivering MECC training at scale](ttt-cascade-model-mecc-at-scale.md)

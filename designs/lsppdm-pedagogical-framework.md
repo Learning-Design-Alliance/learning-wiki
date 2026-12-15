@@ -41,6 +41,9 @@ The 'Learn, See, Practice, Prove, Do, Maintain' framework is an evidence-based p
 - [Lsppdm Improves Laparoscopic Training Outcomes](../claims/lsppdm-improves-laparoscopic-training-outcomes.md) [+M]
 - [Lsppdm Higher Theoretical Knowledge Scores](../claims/lsppdm-higher-theoretical-knowledge-scores.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the laparoscopic skills course as the full Learn–See–Practice–Prove–Do–Maintain sequence, from didactics and expert demonstration through simulator practice with feedback, standard-based assessment before live operating, supervised clinical performance, and career-long maintenance
+
 ## Related Designs
 - 
 

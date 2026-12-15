@@ -40,6 +40,9 @@ Each of the six sessions followed a common three-part structure: facilitators pr
 - Ai Era Institutional Change Framework [+M]
 - [End-of-series reflection found faculty most valued collective airing of the shared problem, with stance shifts and some adoption of oral assessments](../claims/faculty-reflection-series-outcomes.md) [+W]
 
+## Patterns Used
+- [Workshop Model](../patterns/workshop-model.md): running each faculty session as a short facilitator presentation of local data, a protected small-group block testing and reflecting on the materials, and a whole-group share/discussion
+
 ## Related Designs
 - 
 

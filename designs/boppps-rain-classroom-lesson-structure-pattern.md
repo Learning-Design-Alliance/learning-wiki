@@ -47,6 +47,9 @@ This pattern operationalizes the six BOPPPS stages on the Rain Classroom platfor
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](../claims/boppps-higher-final-exam-process-assessment.md) [+W]
 - [A BOPPPS-based structured perioperative observation model was associated with higher learning objective clarity and self-reported purposeful observation than a conventional clerkship in early anesthesiology exposure](../claims/structured-perioperative-observation-improves-objective-clarity.md) [+W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): The design's entire session structure runs the six BOPPPS phases—clinical vignette bridge-in, measurable objectives, pre-assessment quiz, participatory learning with real-time quizzes and case discussions, post-assessment, and misconception-addressing summary—adapted to Rain Classroom-supported nephrology clerkship sessions
+
 ## Related Designs
 
 - [BOPPPS-based pre-anesthesia care workshop with pre-class preparation, scenario-based participatory learning, and real-time feedback](boppps-pre-anesthesia-workshop-design.md)

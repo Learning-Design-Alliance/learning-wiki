@@ -39,6 +39,9 @@ A training sequence in which pre-service teachers used GAI for instructional des
 ### Claims
 - [Gai Creative Thinking Predicts Problem Solving](../claims/gai-creative-thinking-predicts-problem-solving.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): pre-service teachers craft prompts for GAI instructional-design tasks (optimizing plans, generating lesson plans, simulating dialogues), critically evaluate the AI outputs, adjust their prompts, and refine their designs based on AI feedback across the four-week sequence
+
 ## Related Designs
 - 
 

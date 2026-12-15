@@ -40,6 +40,9 @@ The article describes a 16-week portfolio procedure in which experimental-group 
 ### Claims
 - [Portfolio Assessment Higher Efl Writing Exam Scores](../claims/portfolio-assessment-higher-efl-writing-exam-scores.md) [+M]
 
+## Patterns Used
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): Running the whole 16-week writing course as a portfolio cycle: co-developed criteria, session-by-session drafting and feedback, credited revisions, then end-of-term curation of polished papers with drafts and a justificatory meta-analytical cover letter, with grading deferred to the final portfolio evaluation
+
 ## Related Designs
 - 
 

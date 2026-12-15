@@ -43,6 +43,9 @@ The intervention is a "structured 14-week guided self-help program" delivered in
 - [Cbt Mbsr Increased Mindfulness Tvet](../claims/cbt-mbsr-increased-mindfulness-tvet.md) [+M]
 - [Cbt Mbsr Improved Academic Achievement Meat](../claims/cbt-mbsr-improved-academic-achievement-meat.md) [+M]
 
+## Patterns Used
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): structuring the 14-week program as anxiety psychoeducation (sessions 1–3), then guided training of coping skills—cognitive restructuring plus mindfulness practices (sessions 4–7)—then deep application of those techniques in students' real anxiety-provoking situations (sessions 8–11) with homework follow-through
+
 ## Related Designs
 
 - [WhatsApp-delivered REE stress management program: 10 weekly 75-minute virtual sessions with homework and the ABCDE model](ree-whatsapp-program-element.md)

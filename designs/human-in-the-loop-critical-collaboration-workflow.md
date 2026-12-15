@@ -42,6 +42,9 @@ A six-step structured workflow introduced in Week 3 to scaffold critical humanâ€
 - [Scaffolded Strategy Talk Repurposed Critical Evaluation](../claims/scaffolded-strategy-talk-repurposed-critical-evaluation.md) [+M]
 - [Prompt Self Efficacy Significant Increase](../claims/prompt-self-efficacy-significant-increase.md) [+M]
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): the design's core sequence runs the cycle in its setting: students craft prompts for the TikTok script task, critically evaluate DeepSeek's output against fact-checking and bias criteria, refine via new prompts, and consolidate through group consensus on the final internalization
+
 ## Related Designs
 - 
 

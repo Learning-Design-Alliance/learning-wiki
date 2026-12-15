@@ -165,6 +165,7 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [ETV, programmed workbook and drive-in seminar inservice course](../designs/etv-workbook-seminar-inservice-course.md) — Georgia educators complete a workbook session for each statewide TV programme
 - [Team Assisted Individualised (TAI) instruction combining cooperative learning with individualised programmed instruction](../strategies/tai-cooperative-individualised-strategy.md)
 - [Use a five-question PI compliance checklist when designing course material](../strategies/pi-compliance-checklist-strategy.md)
+- [Self-paced CALL grammar program with audio-visual explanation, exercises, and immediate feedback per section](../designs/self-paced-call-grammar-feedback-pattern.md)
 
 ## Key Sources
 - Molenda, M. (2008). The programmed instruction era: When effectiveness mattered. *TechTrends, 52*(2), 52–58. Republished in R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/programmed_instruction](https://edtechbooks.org/lidtfoundations/programmed_instruction)

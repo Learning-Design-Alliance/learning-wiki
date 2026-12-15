@@ -39,6 +39,9 @@ The article's intervention pattern is a structured play-based curriculum: the ex
 
 ### Claims
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): delivers the brain-teaser game curriculum as distributed one-hour sessions three times a week over ten weeks, spreading the learning opportunities across the term rather than massing them
+
 ## Related Designs
 - 
 

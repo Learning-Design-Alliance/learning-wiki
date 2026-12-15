@@ -44,6 +44,9 @@ SDTM adapts the childhood "spot the difference" game — "a prototypical change 
 - [Sdtm Improved Long Term Cmle Practical Skills](../claims/sdtm-improved-long-term-cmle-practical-skills.md) [+M]
 - [Sdtm No Short Term Operating Skill Advantage](../claims/sdtm-no-short-term-operating-skill-advantage.md) [~M]
 
+## Patterns Used
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): Teachers predesign error-prone difference points planted in flawed videos matched to standard videos; trainees inspect the scenario, detect and document the deficiencies on scoring sheets, then debrief by verbally correcting and re-performing the skill correctly — the pattern's plant-errors/hunt-document/debrief-repractice sequence adapted from a physical room to clinical skills videos
+
 ## Related Designs
 - 
 

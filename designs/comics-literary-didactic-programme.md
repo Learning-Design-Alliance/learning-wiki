@@ -43,6 +43,9 @@ A structured programme embedding comics in Slovene language and art lessons for 
 - [Comics No Effect Reading Literacy](../claims/comics-no-effect-reading-literacy.md) [+M]
 - [Comics Subgroup Interest Gains](../claims/comics-subgroup-interest-gains.md) [+M]
 
+## Patterns Used
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): sequencing pupils from studying comics' characteristics as exemplars to creating their own comics and working back with literary texts
+
 ## Related Designs
 - 
 

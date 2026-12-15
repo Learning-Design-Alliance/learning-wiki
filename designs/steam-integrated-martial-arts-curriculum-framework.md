@@ -43,6 +43,9 @@ The framework fuses science, technology, art, and math modules into Shaolin Staf
 - [Steam Shaolin Attention Higher](../claims/steam-shaolin-attention-higher.md) [+M]
 - [Steam Shaolin Disturbing Emotions Decline](../claims/steam-shaolin-disturbing-emotions-decline.md) [+M]
 
+## Patterns Used
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): teaching science, technology, art, and math in separate focused modules (kinematics/mechanics, video analysis, culture/choreography, angles-speed-acceleration) that are then combined in the shared Shaolin Staff movement-analysis and performance work
+
 ## Related Designs
 - 
 

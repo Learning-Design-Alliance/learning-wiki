@@ -42,6 +42,9 @@ The course design pattern arranges a blended course in five parts matching the O
 ### Claims
 - Oamas Effective Teaching Model [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning pre-class and post-class study to online platforms (MOOC, Chaoxing) while reserving in-class sessions and clinical internship for face-to-face teaching and practice
+
 ## Related Designs
 - 
 

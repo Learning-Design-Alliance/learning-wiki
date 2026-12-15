@@ -46,6 +46,9 @@ A three-session workshop implementing all six BOPPPS stages for pre-anesthesia c
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](../claims/boppps-posttest-knowledge-skills-superiority.md) [+W]
 - [Traditionally taught control students showed no significant pre-to-post gains in patient preparation or drug preparation skills](../claims/control-group-limited-skill-gains.md) [-W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): the workshop explicitly runs all six BOPPPS phases—Telegram bridge-in video, stated objectives, diagnostic pre-quiz, scenario-based participatory learning (simulation, role-play, discussion, problem-solving), group case-scenario post-assessment, and instructor summary—adapted to pre-anesthesia care
+
 ## Related Designs
 
 - [BOPPPS-plus-scenario-simulation training program for junior circulating nurses](boppps-scenario-simulation-training-program-element.md)

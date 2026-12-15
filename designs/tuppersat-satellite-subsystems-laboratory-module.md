@@ -45,6 +45,9 @@ A 10-credit second-term module in UCD's 12-month MSc in Space Science & Technolo
 ### Claims
 - [Tuppersat Module Six Years 64 Students](../claims/tuppersat-module-six-years-64-students.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): teams are launched on an authentic satellite-development problem and carry it through sustained design work and milestone reviews (PDR, FRR, FAR) to a tangible product—a built, flown and recovered payload—evaluated by instructors acting as customer and launch authority
+
 ## Related Designs
 - 
 

@@ -39,6 +39,9 @@ LLMPirate teaches students how LLMs can be maliciously leveraged to obfuscate ci
 ### Claims
 - 
 
+## Patterns Used
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): students run an iterative prompting framework in which they craft structured prompts (with Boolean netlist representations and constraints) to an LLM, evaluate its rewritten Verilog against explicit criteria (formal-equivalence and piracy-detection tool outputs), and refine the prompt configuration before iterating, finally submitting the framework and an evaluation of which configuration worked best
+
 ## Related Designs
 - 
 

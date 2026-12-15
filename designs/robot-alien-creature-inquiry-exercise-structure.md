@@ -45,6 +45,9 @@ A lesson-level pattern that emulates an ethological research situation: the teac
 - Model Test Rework Cycle Emerged Naturally [+M]
 - [Robot Exercise Hypothesis Goal Met No Group Solved](../claims/robot-exercise-hypothesis-goal-met-no-group-solved.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): students construct a model of the robot's unknown controller, derive testable hypotheses from it, run group experiments that put predictions at risk, and iterate by discussing whether the model should be discarded or reworked
+
 ## Related Designs
 
 - [Open-inquiry light-decay laboratory pattern: model proposal, measurement with accessible devices, and validity-range discussion](open-inquiry-light-decay-lab-pattern.md)

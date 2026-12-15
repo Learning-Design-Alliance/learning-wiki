@@ -41,6 +41,9 @@ A smartphone E-book app built with SimMAGIC software on the 2014 pressure-ulcer 
 - [Ebook App Greater Pi Attitude Gains](../claims/ebook-app-greater-pi-attitude-gains.md) [+M]
 - [Ebook App Greater Pi Confidence Gains](../claims/ebook-app-greater-pi-confidence-gains.md) [+M]
 
+## Patterns Used
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering the pressure-injury guideline content as learner-paced multimedia e-book sections that pause for preset question prompts, give interactive feedback, and end in self-learning practice per session
+
 ## Related Designs
 - 
 

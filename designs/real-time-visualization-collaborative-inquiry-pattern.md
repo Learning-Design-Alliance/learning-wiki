@@ -41,6 +41,9 @@ The intervention's instructional pattern combines gamified hands-on activities, 
 - [Profiling Recommending Explanations Sixfold](../claims/profiling-recommending-explanations-sixfold.md) [+M]
 - [Intervention Improved Data Agency Likert](../claims/intervention-improved-data-agency-likert.md) [+M]
 
+## Patterns Used
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): capturing students' live in-app interactions as data traces and displaying them in real-time visualizations so learners link their micro-level actions to macro-level patterns and clusters
+
 ## Related Designs
 - 
 

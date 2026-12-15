@@ -42,6 +42,9 @@ The ViST course combines two specially produced videos (15 min AU, 18 min TTE) w
 - [Vist Osce Total Score Comparable To Faculty Course](../claims/vist-osce-total-score-comparable-to-faculty-course.md) [+M]
 - [Vist Video Acceptance Low Learning Success Positive](../claims/vist-video-acceptance-low-learning-success-positive.md) [~M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): producing the two ultrasound teaching videos to multimedia principles—pairing the ultrasound image with the examiner's hand-position picture and giving learners pacing control via rewinding and speed adjustment
+
 ## Related Designs
 - 
 

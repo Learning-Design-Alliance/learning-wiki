@@ -43,6 +43,9 @@ CPS is a problem-solving teaching method in which students work in cooperative g
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running the shared solution scheme's stages — focusing, description, planning, execution, evaluation — as the Polya-style heuristic students apply to each physics problem
+
 ## Related Designs
 - 
 

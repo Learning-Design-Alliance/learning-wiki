@@ -46,6 +46,9 @@ The intervention replaced 24 h (10.7%) of the 224-hour, seven-week nursing-home 
 - [Simulation Partial Replacement Knowledge Gains Nursing Homes](../claims/simulation-partial-replacement-knowledge-gains-nursing-homes.md) [+M]
 - [Simulation Environment Meets Learning Needs Better](../claims/simulation-environment-meets-learning-needs-better.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each simulation day runs the pattern's three-phase arc in its nursing-home setting: an initial briefing orients students to the scenario, they enact the case in real time on full-body mannequins, and a structured PEARLS debrief consolidates the experience
+
 ## Related Designs
 - 
 

@@ -50,6 +50,9 @@ Each one-week section follows a fixed structure: Tuesday reading and quiz-led le
 - [Embodied Physics Inquiry Through Dance Improvisation](embodied-physics-inquiry-through-dance.md)
 - [Six-part section structure for FEA-based experiential learning modules](fea-module-six-part-section-structure.md)
 
+## Patterns Used
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): running each weekly section as formal concept introduction (reading and lecture), then choreographed whole-body dance enactment, then journaling and data analysis that connect the movement experience back to the physics
+
 ## Examples
 -
 

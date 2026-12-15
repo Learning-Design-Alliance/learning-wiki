@@ -40,6 +40,9 @@ A four-phase problem-solving model the author "operationalized the four phases i
 ### Claims
 - [Transfer Math Model Improves Physics Problem Solving](../claims/transfer-math-model-improves-physics-problem-solving.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running its four-phase sequence — relating new to prior knowledge, deliberately selecting strategies, planning/monitoring, and evaluating/checking results — as an explicitly trained and teacher-modeled heuristic applied repeatedly to sound-wave physics problems
+
 ## Related Designs
 - 
 

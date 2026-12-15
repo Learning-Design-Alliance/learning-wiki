@@ -40,6 +40,9 @@ A learning management system built for the online component of a blended college
 - [Srl Lms Raises Self Reported Srl](../claims/srl-lms-raises-self-reported-srl.md) [+M]
 - [Srl Lms No Final Exam Difference](../claims/srl-lms-no-final-exam-difference.md) [~M]
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): its separate SRL section runs the plan–monitor–act cycle weekly: required SMART goal setting before each session, reflection, and a spider chart that reads the learner's strategy use and issues tailored next actions
+
 ## Related Designs
 - 
 

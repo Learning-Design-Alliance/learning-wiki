@@ -41,6 +41,9 @@ The curriculum is structured around the 'learn, see, practice, prove, do, mainta
 - [Comprehensive Multimodal Procedure Education Package](../strategies/comprehensive-multimodal-procedure-education-package.md) [+M]
 - Simulation Maintenance Against Procedural Skill Decay [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): the design's entire curriculum is sequenced through the pattern's six phases — online preprocedural modules (learn), expert procedure video (see), simulation practice with faculty guidance (practice), assessment to a competence standard (prove), supervised live procedures (do), and periodic simulation/case-review refreshers (maintain) — for training residents in an invasive bedside procedure
+
 ## Related Designs
 - 
 

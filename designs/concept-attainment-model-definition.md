@@ -43,6 +43,9 @@ The concept attainment model is described as "a model of achievement of learning
 
 ### Claims
 
+## Patterns Used
+- [Concept Attainment](../patterns/concept-attainment.md): The design's treatment sequence runs the concept-attainment phases in an 8th-grade physics setting: students are given specific examples with direct involvement, generate and test hypotheses about defining attributes under supportive teacher guidance and argumentation, thereby identifying and defining the concept by contrasting its essential attributes
+
 ## Related Designs
 - 
 

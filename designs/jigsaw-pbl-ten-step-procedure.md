@@ -40,6 +40,9 @@ The article specifies a ten-step lesson procedure that merges the two models: ho
 ### Claims
 - [Jigsaw Pbl Collaboration Critical Thinking Gain](../claims/jigsaw-pbl-collaboration-critical-thinking-gain.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): running the problem-centred core of each lesson — posing a problem, having students read materials and identify it, then collaboratively derive the right solution in groups with an individual quiz judging individual outcomes — adapted into the jigsaw home/expert-group structure
+
 ## Related Designs
 - 
 

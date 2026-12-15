@@ -42,6 +42,9 @@ A digital learning environment for fraction comparison tasks in which fifth grad
 ### Claims
 - 
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): its five structured fraction-comparison tasks, in which students first commit to a hypothesis in the hypothesis space, then confront it with empirical feedback from manipulating the dynamic fraction bars in the experimental space, and revise their verbal reasoning before moving to the next task
+
 ## Related Designs
 - 
 

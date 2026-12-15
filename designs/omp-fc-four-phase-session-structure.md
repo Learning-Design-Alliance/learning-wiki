@@ -41,6 +41,9 @@ A lesson-level pattern combining the One-Minute Preceptor and Flipped Classroom 
 ### Claims
 - [Omp Fc Exit Exam Higher Scores](../claims/omp-fc-exit-exam-higher-scores.md) [+M]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): structuring the session as a feedback loop in which pre-class targeted questions surface residents' knowledge gaps, the instructor tailors the in-class flipped case discussion to those gaps, and post-class individualized feedback closes the loop
+
 ## Related Designs
 - 
 

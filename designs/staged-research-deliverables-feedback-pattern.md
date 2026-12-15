@@ -41,6 +41,9 @@ The course project is structured as three staged deliverables: Part 1, a complet
 ### Claims
 - 
 
+## Patterns Used
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): structuring the semester project as staged deliverables (analysis, intermediate draft, final report) that receive faculty feedback at each stage and are revised toward the graded final
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A reusable lesson-level design for simulation-based resuscitation training: a 3-
 - [Simulation Improves Knowledge Confidence Shock Resuscitation](../claims/simulation-improves-knowledge-confidence-shock-resuscitation.md) [+M]
 - [High Satisfaction Both Roles Shock Simulation](../claims/high-satisfaction-both-roles-shock-simulation.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): The session runs the full three-phase arc: orientation to the manikins, roles and scenario objectives before immersion (prebrief), each group enacting a 10-minute shock resuscitation case in real time (enact), and a 20-minute structured debriefing after each scenario (debrief)
+
 ## Related Designs
 - 
 

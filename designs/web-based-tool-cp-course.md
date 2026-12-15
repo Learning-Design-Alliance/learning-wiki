@@ -41,6 +41,9 @@ A customized web-based tool offered two student interfaces, one per instructiona
 ### Claims
 - [Ps Instruction Higher Cp Achievement](../claims/ps-instruction-higher-cp-achievement.md) [+M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): applying Mayer's multimedia principles in the tool's page design for novice C programmers—integrating text with flowcharts and pseudocode under spatial contiguity, limiting text per page, and avoiding scrolling—when presenting course materials, conceptual models, worked examples and practice problems
+
 ## Related Designs
 - 
 

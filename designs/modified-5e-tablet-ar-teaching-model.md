@@ -41,6 +41,9 @@ The study's teaching method was "based on a slightly modified version (so as tab
 ### Claims
 - [Tablets Ar 5E Outperform Conventional Teaching Body Systems](../claims/tablets-ar-5e-outperform-conventional-teaching-body-systems.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): running the session sequence as the 5E cycle adapted to tablets — engagement/exploration after a short teacher introduction, app-based exploration and study of the material, application to everyday situations via worksheets (Elaborate), and evaluation through app exercises — with paired students and a facilitating teacher
+
 ## Related Designs
 - 
 

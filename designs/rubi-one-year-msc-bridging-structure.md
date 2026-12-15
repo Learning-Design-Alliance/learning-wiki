@@ -39,6 +39,9 @@ The RUBi MSc runs over 11 months with "10 to 13 coursework modules and a researc
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the MSc sequences students from taught foundations (intensive coursework modules) through guided research-shaped work (developing the project proposal alongside first-half coursework) into independent research production (the July-December project and thesis), with coursework and research each weighted 50%
+
 ## Related Designs
 - 
 

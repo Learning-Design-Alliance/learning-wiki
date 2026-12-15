@@ -43,6 +43,7 @@ A concrete classroom task in which a smartphone recorded vertical acceleration d
 ## Patterns Used
 - [AIRIS framework for cognitively activated AI augmentation](airis-framework-cognitively-activated-ai-augmentation.md): students predict, delegate visualisation and integration to AI, then interpret and reflect
 - [Cognitive Activation](../principles/cognitive-activation.md): the prediction and interpretation steps keep the reasoning with the students while AI does the routine computation
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): students first commit to their own predictions of the elevator motion, the AI is confined to a routine role (visualisation and numerical integration of the acceleration data, not interpretation), and students then critically interpret and reflect on the AI output against their predictions
 
 ## Related Designs
 - [Teacher as guardian of the AI task structure](../strategies/teacher-guardian-of-ai-task-structure.md)

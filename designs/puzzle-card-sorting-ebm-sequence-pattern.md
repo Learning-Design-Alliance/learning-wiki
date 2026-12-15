@@ -41,6 +41,9 @@ The intervention used puzzle materials designed as "card-sorting and sequencing 
 ### Claims
 - [Game Based Blended Learning Superior Ebm Competency](../claims/game-based-blended-learning-superior-ebm-competency.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): sequencing its card-sorting puzzles through the full EBM pathway — clinical scenario trigger, PICO question formulation, search strategies, critical appraisal, and evidence-informed decision — as the cycle's phases adapted to clerkship card-sort activities
+
 ## Related Designs
 - 
 

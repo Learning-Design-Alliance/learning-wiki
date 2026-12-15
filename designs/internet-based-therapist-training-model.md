@@ -39,6 +39,9 @@ The article proposes that clinically-rich training websites — carrying detaile
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): The website-based training sequence runs the pattern's phases in its setting: online didactic treatment information for Learn, a library of complete acted treatments with commentaries for See, formative knowledge tests and ongoing feedback for Practice/Prove, web-centred supervision referring repeatedly to the website for supervised real-world Do, and refresher courses for Maintain
+
 ## Related Designs
 - 
 

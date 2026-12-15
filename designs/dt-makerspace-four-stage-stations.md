@@ -40,6 +40,9 @@ The intervention organized the classroom makerspace into stations matching desig
 ### Claims
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the makerspace work as an iterative design cycle in which pre-service teachers move through empathize, define, ideate, and prototype stages to build a visual identity artifact, then test it with kindergarten teachers and revise it based on their feedback
+
 ## Related Designs
 - 
 

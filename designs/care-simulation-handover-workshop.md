@@ -40,6 +40,9 @@ A 4-h offline communication training delivered in hospital seminar rooms across 
 ### Claims
 - [Simulation Care Training Increases Perceived Handover Competency](../claims/simulation-care-training-increases-perceived-handover-competency.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the 4-hour workshop as a simulation arc: orienting nurses to the CARE handover scenario, enacting it through structured role-plays, and closing with guided reflective debrief
+
 ## Related Designs
 - 
 

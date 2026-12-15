@@ -42,6 +42,9 @@ PBLCCS is a combined learning model the authors compiled from the steps of Probl
 - [Pblccs Improves Mct More Than Edi](../claims/pblccs-improves-mct-more-than-edi.md) [+M]
 - [Pblccs No Mca Advantage Over Edi](../claims/pblccs-no-mca-advantage-over-edi.md) [-M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): its five-step sequence runs the PBL problem-centred phases—problem orientation, group organization, supervision, work development and presentation, and evaluation of problem solving—adapted to an undergraduate Number Theory course
+
 ## Related Designs
 - 
 

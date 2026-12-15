@@ -40,6 +40,9 @@ Team-based learning (TBL) is an alternative pedagogical approach sharing many si
 - [Staff Report Improved Engagement Teamworking Tbl](../claims/staff-report-improved-engagement-teamworking-tbl.md) [+M]
 - [Tbl Cohort Worse Semester Tests Than Pbl](../claims/tbl-cohort-worse-semester-tests-than-pbl.md) [-M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): structuring the undergraduate medical course around the readiness-assurance sequence—individual tests (IRAT), team retests (TRAT) with immediate feedback and discussion—in facilitated small teams
+
 ## Related Designs
 - 
 

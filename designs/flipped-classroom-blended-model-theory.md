@@ -40,6 +40,9 @@ The article defines the flipped classroom as a model in which "students study in
 - [Flipped Classroom Medium Overall Effect Higher Education](../claims/flipped-classroom-medium-overall-effect-higher-education.md) [+M]
 - [Flipped Classroom Affective Interpersonal Exceed Cognitive](../claims/flipped-classroom-affective-interpersonal-exceed-cognitive.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the course so that content delivery is assigned to pre-class online materials while in-person time is reserved for interactive, student-centered active learning, which the design explicitly frames itself through blended learning
+
 ## Related Designs
 
 - [Flipped classroom as an inversion of knowledge delivery explained via zone of proximal development and cognitive-process staging](fc-inversion-zpd-account.md)

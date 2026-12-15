@@ -40,6 +40,9 @@ The article adopts Rueß et al.'s systematization of research-related teaching (
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): The design sequences its course from receptive foundations in the lecture, through guided application and limited research activity in the interactive units, to students producing a research proposal sketch, matching the pattern's progression from taught foundations through guided research-like tasks to an authentic research artifact
+
 ## Related Designs
 - [Element Interactive Research Oriented Package Atomistic Modeling](element-interactive-research-oriented-package-atomistic-modeling.md)
 

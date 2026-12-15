@@ -40,6 +40,9 @@ The article proposes an active teaching-learning methodology for physics laborat
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students choose their own experiment theme and pitch an experimental design at a proposal seminar, then carry out the self-designed experiment and defend it at a final public seminar, with the teacher advising rather than scripting the work
+
 ## Related Designs
 - 
 

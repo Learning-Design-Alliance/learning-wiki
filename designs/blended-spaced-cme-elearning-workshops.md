@@ -42,6 +42,10 @@ The SRCC embodies a blended CME pattern in which independent online study of mod
 ### Claims
 - [Srcc Self Reported Application Transfer](../claims/srcc-self-reported-application-transfer.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning each module block to self-directed online study while reserving the face-to-face weekend workshops for interactive reinforcement, with the online part run self-driven with minimal supervision
+- [Spaced Learning](../patterns/spaced-learning.md): distributing the module blocks and workshops across the six-month programme with work-based learning activities filling the gaps between sessions
+
 ## Related Designs
 - Srcc Certificate Course Element
 

@@ -46,6 +46,9 @@ The course design launches the project early in the term and develops it through
 - [Quantum Pbl Survey Strong Skill Gains](../claims/quantum-pbl-survey-strong-skill-gains.md) [+M]
 - [Conference Paper Demanding But Valuable](../claims/conference-paper-demanding-but-valuable.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): the design launches students early with an application-centered open-ended problem, sustains inquiry through topic selection, literature review and implementation with milestone feedback, and culminates in a tangible product (conference-style paper) presented orally for evaluation
+
 ## Related Designs
 - 
 

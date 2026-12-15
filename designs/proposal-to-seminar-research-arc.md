@@ -43,6 +43,9 @@ The FP course models the structure of scientific research within one semester: g
 ### Claims
 - 
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): the semester is structured as small stable groups carrying out an open-ended research project under a dedicated mentor (weekly two-hour meetings plus between-meeting work), moving from adopting a research problem through guided investigation to a public departmental seminar delivery
+
 ## Related Designs
 - 
 

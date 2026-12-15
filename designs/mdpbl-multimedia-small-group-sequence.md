@@ -41,6 +41,9 @@ The mDPBL pattern organises a unit around multimedia-supported content plus smal
 ### Claims
 - [Dpbl Improves Knowledge Creative Thinking Teamwork](../claims/dpbl-improves-knowledge-creative-thinking-teamwork.md) [+M]
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): structuring the three-week sequence so explicit content explanation precedes and supports small-group problem work, followed by group presentation as evaluation
+
 ## Related Designs
 - 
 

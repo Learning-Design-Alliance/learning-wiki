@@ -42,6 +42,9 @@ The article presents JiTT as a teaching and learning strategy combining classroo
 ### Claims
 - 
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running the design's core web-mediated cycle in which vocational EFL students complete pre-class web assignments whose responses the teacher reviews to tailor the classroom reading and writing lessons
+
 ## Related Designs
 
 - [Ten-phase JiTT lesson sequence for English reading and writing with vocational students](jitt-ten-phase-english-lesson-pattern.md)

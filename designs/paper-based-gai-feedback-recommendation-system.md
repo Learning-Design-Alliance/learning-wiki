@@ -40,6 +40,9 @@ The article describes a researcher-developed system integrating error reporting,
 ### Claims
 - [Gai Hint Workflow Quality Validation](../claims/gai-hint-workflow-quality-validation.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing re-practice of each student's previously incorrect homework problems on a spaced schedule (re-recommendation on days 2 and 7 after submission) rather than massed review
+
 ## Related Designs
 - 
 

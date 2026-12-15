@@ -42,6 +42,9 @@ A 5-day train-the-trainer curriculum ("a 5-d training focused on creating cultur
 
 - [Leadership-level culture cycle training decreased school-wide endorsement of color blindness among teachers](../claims/elt-training-decreased-school-wide-colorblindness.md) [+W]
 
+## Patterns Used
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): The 5-day training (plus 2-day booster) equips school equity leadership teams as a first tier of trainers who then deliver the same culturally inclusive practices content to their school's teachers over the following year, with quarterly research-team check-ins supporting fidelity
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ A merged instructional model that fuses Pedaste et al.'s five-phase inquiry cycl
 - [Inquiry Advance Organizer Improves Problem Solving](../claims/inquiry-advance-organizer-improves-problem-solving.md) [+M]
 - [Stage Level N Gain Inquiry Ao](../claims/stage-level-n-gain-inquiry-ao.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running the inquiry half of its sequence — orientation, conceptualization, investigation, conclusion and discussion on work-and-energy material — with the advance-organizer phases framing it
+
 ## Related Designs
 - 
 

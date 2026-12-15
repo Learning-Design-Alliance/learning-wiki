@@ -47,6 +47,9 @@ A course-level instructional pattern in which a self-built virtual simulation ex
 - [Virtual Real Combination Higher Theoretical Test Scores](../claims/virtual-real-combination-higher-theoretical-test-scores.md) [+M]
 - [Virtual Real Combination Higher Learning Satisfaction](../claims/virtual-real-combination-higher-learning-satisfaction.md) [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing the semester so students first practice the clinical microbiology experiment in a self-built virtual simulation (weeks 4–6, with case discussion and experimental design in between), then run the real experiment on clinical specimens (week 13) to verify their simulated work under real biosafety constraints
+
 ## Related Designs
 - 
 

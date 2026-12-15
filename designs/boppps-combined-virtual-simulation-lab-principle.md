@@ -43,6 +43,9 @@ The article recommends structuring laboratory courses as a closed-loop BOPPPS un
 - [Boppps Virtual Simulation Higher Ses Method Emotion](../claims/boppps-virtual-simulation-higher-ses-method-emotion.md) [+M]
 - [Boppps Virtual Simulation Higher Deep Learning Motivation](../claims/boppps-virtual-simulation-higher-deep-learning-motivation.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring each preventive medicine laboratory lesson as a closed BOPPPS loop (bridge-in, objectives, pre-assessment, participatory learning on the virtual simulation platform, post-assessment, summary)
+
 ## Related Designs
 
 - [\"B + BOPPPS\": blended online-offline teaching organized around six objective-driven modules](b-boppps-blended-teaching-model.md)

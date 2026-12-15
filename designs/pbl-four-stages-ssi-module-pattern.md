@@ -42,6 +42,9 @@ The module organizes learning into the PBL stages of Chua, Tan, and Liu (2016) a
 ### Claims
 - [Pbl Biotech Module Higher Ssi Decision Scores](../claims/pbl-biotech-module-higher-ssi-decision-scores.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): The module runs the problem-first PBL cycle — meeting the problem, problem analysis and learning issues, self-directed discovery and reporting, then solution presentation and evaluation — in small facilitator-guided groups on ill-structured biotechnology socioscientific cases
+
 ## Related Designs
 - Problem Based Learning
 

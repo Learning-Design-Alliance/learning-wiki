@@ -42,6 +42,9 @@ Collaborative simulation-based learning is "a structured learning model for the 
 ### Claims
 - [Collaborative Sbl Clinical Competence Gains Equivalent](../claims/collaborative-sbl-clinical-competence-gains-equivalent.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each peer-designed clinical simulation as a preparation/design phase that sets objectives and roles, real-time team enactment of the scenario, and an instructor-led reflective debrief
+
 ## Related Designs
 - 
 

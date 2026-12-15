@@ -46,6 +46,9 @@ Immersive flipped learning is the article's organizing framework: students study
 - [Immersive Flipped Course High Engagement Survey](../claims/immersive-flipped-course-high-engagement-survey.md) [+M]
 - [Immersive Flipped Perceived Learning Outcomes](../claims/immersive-flipped-perceived-learning-outcomes.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning content delivery to self-paced pre-class online materials and reserving synchronous Metaverse sessions for hands-on collaborative practice and interaction, with the live-session role played virtually
+
 ## Related Designs
 - 
 

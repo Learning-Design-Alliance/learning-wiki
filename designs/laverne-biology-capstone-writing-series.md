@@ -43,6 +43,9 @@ A curricular intervention for all biology majors: a junior-year two-course serie
 - [Rubric Dimension Gains Inquiry Analysis](../claims/rubric-dimension-gains-inquiry-analysis.md) [+M]
 - [On Time Thesis Completion Increase](../claims/on-time-thesis-completion-increase.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): Sequencing the biology major so juniors build research-methods and biostatistics foundations, then practice research-shaped writing (literature review, grant proposal, thesis-introduction draft), culminating in an authentic research artifact — the senior thesis and oral presentation
+
 ## Related Designs
 - 
 

@@ -39,6 +39,9 @@ The article extends Biggs' theory of constructive alignment into the GenAI era, 
 ### Claims
 - [Genai Integration Depth Tradeoff Business Education](../claims/genai-integration-depth-tradeoff-business-education.md) [+M]
 
+## Patterns Used
+- [Constructive Alignment](../patterns/constructive-alignment.md): embedding GenAI tools into existing curricula by aligning them with intended learning outcomes and the existing teaching and assessment strategies, so adoption proceeds by integration into the aligned system rather than full redesign
+
 ## Related Designs
 
 - [Constructive alignment (Biggs & Tang) as a student-centered framework for aligning learning outcomes, teaching-and-learning activities, and assessment tasks](constructive-alignment-biggs-tang-framework.md)

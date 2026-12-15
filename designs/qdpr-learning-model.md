@@ -45,6 +45,9 @@ QDPR is a four-step pronunciation instruction model: Quiz (diagnosing difficulti
 - [Qdpr Improved Pronunciation Ability](../claims/qdpr-improved-pronunciation-ability.md) [+M]
 - [Qdpr Regression Contributions Knowledge Ability](../claims/qdpr-regression-contributions-knowledge-ability.md) [+M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): running its four steps as an explicit-teaching sequence for target phonemes — quiz to elicit difficulties, demonstration to explain and model production in the L1, small-group guided practice, and revision/remediation until learners succeed
+
 ## Related Designs
 - 
 

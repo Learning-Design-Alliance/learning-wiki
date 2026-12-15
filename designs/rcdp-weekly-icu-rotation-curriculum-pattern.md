@@ -43,6 +43,9 @@ A four-week repeating simulation curriculum: three 60-minute small-group RCDP tr
 - [Rcdp Icu 43 Percent Reach 80 Percent Target](../claims/rcdp-icu-43-percent-reach-80-percent-target.md) [+M]
 - [Rcdp Attendance 77 Percent Assessment Uptake](../claims/rcdp-attendance-77-percent-assessment-uptake.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): The three weekly 60-minute small-group sessions run RCDP's phases—briefing learners, then short scenario cycles with coach interruptions, immediate feedback, rewind-and-repeat, and a closing debrief—adapted to ICU crisis-resource training for residents and students on a portable low-fidelity manikin
+
 ## Related Designs
 
 - [Three-module simulation curriculum (HFS, SP, VR) in a respiratory medicine rotation](three-module-simulation-curriculum-respiratory-rotation-ajou.md)

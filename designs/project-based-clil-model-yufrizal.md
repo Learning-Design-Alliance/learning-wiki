@@ -43,6 +43,9 @@ The article applies content and language integrated learning combined with proje
 - [Project Based Clil Improves Written English Competence](../claims/project-based-clil-improves-written-english-competence.md) [+W]
 - [Clil Gains Vocabulary Pronunciation Only](../claims/clil-gains-vocabulary-pronunciation-only.md) [+M]
 
+## Patterns Used
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): running science subject-matter study through English with integrated language form practice and English oral presentations as the language objective
+
 ## Related Designs
 
 - [CLIL-based emergency language course on 'Concise Chinese for epidemic prevention and control'](clil-emergency-language-course.md)

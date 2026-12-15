@@ -40,6 +40,9 @@ FLEX is a blended learning study format at the Zurich University of Applied Scie
 
 ### Claims
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning roughly half the course to online self-study (Moodle, self-produced videos) and the retained in-person days to reflection and consolidation of that online content, so working students gain flexibility in time, place and pace
+
 ## Related Designs
 
 - [Blended learning as a student-centred combination of face-to-face and online instruction](blended-learning-conceptual-framework.md)

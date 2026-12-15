@@ -40,6 +40,9 @@ A multi-week lab pattern in which students repeatedly design, test, and refine a
 ### Claims
 - 
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the multi-week lab as repeated cycles in which students build an algebraic model of thermal expansion, use it to predict outcomes, run tests that expose systematic effects like elastic wire stretching, and revise the model, apparatus, and procedure based on the discrepancies
+
 ## Related Designs
 - 
 

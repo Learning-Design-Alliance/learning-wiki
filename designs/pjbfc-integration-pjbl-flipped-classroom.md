@@ -40,6 +40,9 @@ The article defines PjBFC as "an integration learning model between the Project 
 ### Claims
 - [Cl Pjbfc Higher Posttest Ct Than Pjbl](../claims/cl-pjbfc-higher-posttest-ct-than-pjbl.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running the research-methods course as individual projects that launch from a research problem, sustain inquiry, and produce a research proposal, with the project stages made visible in video and supported by Zoom and WhatsApp
+
 ## Related Designs
 - 
 

@@ -44,6 +44,9 @@ A two-week interdisciplinary mathematics unit (two hours a day, five days a week
 - [Agents Of Change Identity Thickened Through Data Mobilization](../claims/agents-of-change-identity-thickened-through-data-mobilization.md) [+M]
 - [Ell Label Positioned Students As Other](../claims/ell-label-positioned-students-as-other.md) [~M]
 
+## Patterns Used
+- [Participatory Action Research](../patterns/participatory-action-research.md): students run a full research cycle on their own playground issue—co-selecting the topic, designing and administering surveys, analyzing data with graphs and measures of centre, and presenting findings to the principal and school council so adults with power can act on them
+
 ## Related Designs
 - 
 

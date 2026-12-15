@@ -42,6 +42,9 @@ The developed product is a draft of civic education teaching material for fourth
 - [Pbl Civic Expert Validation 92 Percent](../claims/pbl-civic-expert-validation-92-percent.md) [+M]
 - [Pbl Civic Pretest Posttest Gain](../claims/pbl-civic-pretest-posttest-gain.md) [+M]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): the material's core sequence runs the PBL syntax (Let's Observe, Think, Read, Work, Discuss, Write) with the problem presented at the start of the discussion as the medium for delivering the civic content to fourth graders
+
 ## Related Designs
 - 
 

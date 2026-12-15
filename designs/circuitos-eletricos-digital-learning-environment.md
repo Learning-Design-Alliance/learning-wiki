@@ -43,6 +43,9 @@ Circuitos Elétricos is a digital learning environment built with Adobe Flash CS
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](../claims/4cid-transfer-advantage-exceeds-reproduction-advantage.md) [+M]
 - [During training sessions, experimental-group students were more focused and autonomous while control-group students were more dispersed and often did not complete transfer tasks](../claims/4cid-session-engagement-and-task-completion-observations.md) [+W]
 
+## Patterns Used
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): structuring the 9th-grade electrical circuits lessons as simple-to-complex task classes with fading support (modeling → completion → conventional problems), supportive information videos, part-task practice and corrective/cognitive feedback
+
 ## Related Designs
 - 
 

@@ -45,6 +45,9 @@ R-ISAM is a five-phase spiral curriculum model integrating gross anatomy, histol
 - [Clerkship Students Rate R Isam Highest](../claims/clerkship-students-rate-r-isam-highest.md) [+M]
 - [Early Surface Anatomy Exposure Confidence](../claims/early-surface-anatomy-exposure-confidence.md) [+M]
 
+## Patterns Used
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): R-ISAM runs the integrated spiral curriculum's phases by clustering anatomical sciences (gross anatomy, histology, embryology) with clinical disciplines around organ-system themes, re-sequencing them into five progressive phases that revisit and deepen integrated content spirally toward integrated clinical application
+
 ## Related Designs
 
 - [Structured workflow integrating donor-specific pathologies and XR technologies into a case-based learning framework for gross anatomy](donor-derived-xr-cbl-workflow-pattern.md)

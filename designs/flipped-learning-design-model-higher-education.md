@@ -42,6 +42,9 @@ The article develops a prescriptive instructional design model for flipped learn
 ### Claims
 - 
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigns first-exposure content to online video lectures and interactive practice to the face-to-face session, treating the two modes as complementary constituents of one flipped higher-education course
+
 ## Related Designs
 
 - [Integrated flipped classroom design framework combining FL cycles, SRL cycles, and metacognitive FC orientation](shen-2025-integrated-fc-design-framework.md)

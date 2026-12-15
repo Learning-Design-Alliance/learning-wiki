@@ -40,6 +40,9 @@ The AI Study Coach is an AI tool built into Jupyter-notebook laboratory sessions
 - [Scaffolded Coach No Assignment Performance Advantage](../claims/scaffolded-coach-no-assignment-performance-advantage.md) [~M]
 - [Coach Condition Higher Confidence Gains](../claims/coach-condition-higher-confidence-gains.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): Running the notebook-embedded AI coach as a software tutor whose giving is constrained (no code generation in Debugger mode, 25-hint budget, 15-minute limit) so the student keeps doing the reasoning, with unaided assignment performance and reflection used to judge the scaffold
+
 ## Related Designs
 - 
 

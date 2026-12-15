@@ -48,6 +48,9 @@ The article's blended training model combines three components: VR simulations o
 - [Post-training scores showed increased familiarity and confidence and decreased anxiety regarding treatment decision-making knowledge](../claims/post-training-familiarity-confidence-up-anxiety-down.md) [+W]
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](../claims/nurses-positive-responses-vr-materials-85-92-percent.md) [+W]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing nurses from studying treatment knowledge in the all-in-one VR materials, through practicing decisions in VR simulations and thinking-path map exercises, to performing real pre-treatment patient education in bedside assignments evaluated by preceptors
+
 ## Related Designs
 
 - [All-in-one VR educational materials covering oral cancer treatments (surgery, radiotherapy, chemotherapy, molecular-targeted therapy, immunotherapy, tracheostomy care)](all-in-one-vr-oral-cancer-treatment-materials.md)

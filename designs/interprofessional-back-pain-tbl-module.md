@@ -49,6 +49,9 @@ A 2.5-hour interprofessional TBL session on back pain piloted within the Musculo
 - [Ip Tbl Equivalent Prior Knowledge Irat](../claims/ip-tbl-equivalent-prior-knowledge-irat.md) [+M]
 - [Uneven Team Ratio Hindered Physio Contribution](../claims/uneven-team-ratio-hindered-physio-contribution.md) [-M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): structuring the 2.5-hour module as a TBL unit: prescribed out-of-class preparation, a pre-class individual IRAT, in-class team tests with immediate feedback, and team application through clinical problem-solving in mixed medical–physiotherapy teams with trained facilitators
+
 ## Related Designs
 - 
 

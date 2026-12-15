@@ -41,6 +41,9 @@ The intervention aligns with the OECD/PISA problem-solving model, which "identif
 - [Modified Intervention First Phase Significant Growth](../claims/modified-intervention-first-phase-significant-growth.md) [+M]
 - [Ability Group No Moderation](../claims/ability-group-no-moderation.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running math word-problem lessons through the heuristic's stages — teacher models the stages aloud, then students restate the problem (Read, Paraphrase, Visualize), plan (Hypothesize, Estimate), execute (Compute), and monitor/look back (Check) — with the seven cognitive strategies serving as the named steps
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ This element is the early-elementary implementation of the Self-Determined Learn
 ### Claims
 - [Young Children Set Goals Sdlmi Achieve](../claims/young-children-set-goals-sdlmi-achieve.md) [+M]
 
+## Patterns Used
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): the design's core sequence is the SDLMI's plan–monitor–act cycle, in which young learners set a learning goal, act on a plan toward it, self-monitor progress and adjust, matching the pattern's explicit plan–monitor–act regulation policy adapted to ages 5-6
+
 ## Related Designs
 - 
 

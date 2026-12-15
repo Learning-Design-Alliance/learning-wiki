@@ -41,6 +41,9 @@ The Hybrid Course is a blended training program converting the five-day, in-pers
 - [Hybrid Course Increased Basic Wheelchair Knowledge](../claims/hybrid-course-increased-basic-wheelchair-knowledge.md) [+M]
 - [Qm Rubric Quality Evaluation Hybrid Course](../claims/qm-rubric-quality-evaluation-hybrid-course.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): allocating the WHO WSTP-B content between low-bandwidth online modules (didactics, quizzes, forums) and in-person days reserved for hands-on practice and interaction in its wheelchair-provider training setting
+
 ## Related Designs
 - Theory Online Practice Inperson Allocation
 

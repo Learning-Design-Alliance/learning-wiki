@@ -44,6 +44,9 @@ The article argues that a conference-style paper functions as more than an added
 - [Conference Paper Demanding But Valuable](../claims/conference-paper-demanding-but-valuable.md) [+M]
 - [Quantum Pbl Survey Strong Skill Gains](../claims/quantum-pbl-survey-strong-skill-gains.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): the design's sequence runs the PBL arc—launching a quantum project, sustained inquiry, and producing a tangible artifact—with the conference-style paper as the culminating authentic communication that completes it
+
 ## Related Designs
 - 
 

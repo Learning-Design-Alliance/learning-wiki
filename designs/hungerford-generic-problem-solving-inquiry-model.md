@@ -40,6 +40,9 @@ The study adopted the "Generic Problem Solving Inquiry Model developed by Hunger
 - [Pf Pm Pc Hierarchical Achievement Order Chemistry](../claims/pf-pm-pc-hierarchical-achievement-order-chemistry.md) [+M]
 - [Pf Highest Retention Then Pm Then Pc](../claims/pf-highest-retention-then-pm-then-pc.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): structuring treatment-group chemistry lessons around a named, multi-stage problem-solving sequence (Hungerford's six-stage model with sequential student behaviours and corresponding teacher behaviours) in place of conventional set-procedure tasks
+
 ## Related Designs
 - 
 

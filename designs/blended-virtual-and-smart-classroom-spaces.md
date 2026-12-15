@@ -41,6 +41,9 @@ The blended course design integrated two kinds of learning spaces: a virtual lea
 ### Claims
 - [Sports Multimedia Courseware Design Blended Course](sports-multimedia-courseware-design-blended-course.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning theoretical knowledge to online self-learning in the virtual learning space and hands-on practice such as video shooting and software use to the offline smart classroom
+
 ## Related Designs
 - 
 

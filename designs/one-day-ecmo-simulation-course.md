@@ -44,6 +44,9 @@ A 1-day simulation course developed by the ECMO Faculty at King's College Hospit
 - [Ecmo Simulation Course Technical Skill Gains](../claims/ecmo-simulation-course-technical-skill-gains.md) [+M]
 - [Ecmo Simulation Nontechnical Skill Gains](../claims/ecmo-simulation-nontechnical-skill-gains.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures its scenario training as a prebrief (seminar on simulation principles and human factors plus manikin-and-circuit orientation), immersive ECMO crisis scenarios, and structured debriefing
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ A 10-week upper-division course composed of "a study of physics content, reading
 ### Claims
 - [Tlp Course Conceptual Gains Em](../claims/tlp-course-conceptual-gains-em.md) [+M]
 
+## Patterns Used
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): runs the course as three interleaved strands—studying physics content, reading research on how physics is learned and taught, and teaching real learners at school and community sites—with weekly field-notes tying the strands together through structured reflection
+
 ## Related Designs
 - 
 

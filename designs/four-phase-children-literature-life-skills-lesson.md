@@ -44,6 +44,9 @@ The article presents "a detailed teaching strategy for teaching life skills thro
 - [Childrens Literature Program Improves Personal Social Skills](../claims/childrens-literature-program-improves-personal-social-skills.md) [+M]
 - [Childrens Literature Program Improves Language Learning Strategies](../claims/childrens-literature-program-improves-language-learning-strategies.md) [+M]
 
+## Patterns Used
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): structuring each lesson around a short story, with pre-reading activities that introduce the targeted life skill, during-reading activities for skill acquisition, and post-reading activities that extend and generalize the skill
+
 ## Related Designs
 - 
 

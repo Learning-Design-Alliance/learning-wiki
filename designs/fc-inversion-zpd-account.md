@@ -43,6 +43,9 @@ The article describes the flipped classroom as "a blended learning model that in
 - [Fc Theoretical Exam Smd 099 Preventive Medicine](../claims/fc-theoretical-exam-smd-099-preventive-medicine.md) [+M]
 - [Fc Independent Learning Thinking Rr 151](../claims/fc-independent-learning-thinking-rr-151.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning knowledge delivery to before-class online work (videos, readings) while reserving in-person time for interaction, case discussion and problem-solving, which the design itself frames as a blended learning model
+
 ## Related Designs
 
 - [Blended Learning](../patterns/blended-learning.md)

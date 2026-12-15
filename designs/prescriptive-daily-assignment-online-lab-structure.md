@@ -42,6 +42,9 @@ The online course is administered asynchronously via Canvas with "daily assignme
 ### Claims
 - [Online Advanced Lab Performance Comparable Broader Distribution](../claims/online-advanced-lab-performance-comparable-broader-distribution.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): distributing practice across daily assignments that link content both forward and backward, so earlier material is revisited throughout the online lab course
+
 ## Related Designs
 - 
 

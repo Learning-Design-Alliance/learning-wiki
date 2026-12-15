@@ -40,6 +40,9 @@ Each learning unit of the two-semester EFL flipped course had three phases: "1) 
 ### Claims
 - [E Mentoring Self Evaluation Sustained Engagement](../claims/e-mentoring-self-evaluation-sustained-engagement.md) [+M]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running pre-class online TOEIC tasks whose performance the instructor reviews to shape in-class individualized problem-solving around the difficulties it reveals
+
 ## Related Designs
 - 
 

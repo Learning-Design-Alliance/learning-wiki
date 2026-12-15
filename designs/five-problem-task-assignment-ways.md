@@ -41,6 +41,9 @@ Within the P&E method each problem task can be assigned in five ways, summarised
 ### Claims
 - [Interactive Pe Method](interactive-pe-method.md) [+M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): one of the five assignment ways runs the pattern's sequence: students first work from theory, predict results via an unfinished experiment/simulation, and the real experiment is then carried out to verify the theory in the actual lesson setting
+
 ## Related Designs
 - 
 

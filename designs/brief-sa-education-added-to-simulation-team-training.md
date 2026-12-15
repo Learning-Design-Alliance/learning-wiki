@@ -42,6 +42,9 @@ The article recommends supplementing simulation-based team education with a smal
 - [Sa Education Improved Task Management Icu Teams](../claims/sa-education-improved-task-management-icu-teams.md) [+M]
 - [Sa Education Improved Team Total Icu Teams](../claims/sa-education-improved-team-total-icu-teams.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structures the training as a three-phase arc in which the web module plus facilitated group discussion prepare the ICU team before the in situ simulation, the team enacts the acute-care scenario, and an SA-focused debriefing consolidates the experience
+
 ## Related Designs
 
 - [Three-phase situation awareness educational programme (web module, reflective discussion, SA-focused debriefing) added to in situ simulation](three-phase-sa-education-programme-icu.md)

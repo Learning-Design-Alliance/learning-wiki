@@ -40,6 +40,9 @@ AutoTutor for CSAL is a web-based conversation-based ITS in which two computer a
 ### Claims
 - [Four Behavioral Clusters Adult Literacy Autotutor](../claims/four-behavioral-clusters-adult-literacy-autotutor.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): the entire lesson sequence is software-agent tutoring: conversational teacher and peer agents scaffold adult readers' comprehension strategies by questioning, giving feedback, and explaining answers
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ This lesson-level pattern embeds a scripted resident-fall scenario, enacted by a
 - [In Situ Fall Simulation Feasible Within Shift](../claims/in-situ-fall-simulation-feasible-within-shift.md) [+M]
 - [Nursing Home Staff Rate Fall Simulation Highly](../claims/nursing-home-staff-rate-fall-simulation-highly.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structures each on-unit fall simulation as a prebrief establishing psychological safety, a 7–10 minute enacted scenario with a standardized patient actor observed by a lead nurse, and a structured reaction–description–analysis debrief
+
 ## Related Designs
 - 
 

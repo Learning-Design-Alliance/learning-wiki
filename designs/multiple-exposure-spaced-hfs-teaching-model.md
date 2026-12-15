@@ -42,6 +42,10 @@ The article develops a modified version of a previously used teaching model in w
 - [Hfs Performance Gain And 15 Day Retention](../claims/hfs-performance-gain-and-15-day-retention.md) [+M]
 - [Repeated Hfs Self Confidence Self Efficacy Gains](../claims/repeated-hfs-self-confidence-self-efficacy-gains.md) [+M]
 
+## Patterns Used
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): The design explicitly structures its whole sequence on Kolb's experiential learning cycle: concrete simulation experience, debriefing to extract principles, and a changed second attempt (repeat simulation) with faculty support, repeated across sessions with a more complex scenario 15 days later
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Each 2 h guided activity runs the fixed three-phase arc: a briefing orients learners to the scenario, a 20 min high-fidelity simulation enacts a realistic critical care case, and a structured three-step debriefing consolidates the experience
+
 ## Related Designs
 - 
 

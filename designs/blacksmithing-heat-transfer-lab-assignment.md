@@ -43,6 +43,9 @@ A lab/programming assignment in which students estimate the energy needed to hea
 ### Claims
 - [Simulation Overprediction Radiation Scheme Improves Fit](../claims/simulation-overprediction-radiation-scheme-improves-fit.md) [+M]
 
+## Patterns Used
+- [Modeling Cycle](../patterns/modeling-cycle.md): students construct a finite-difference heat-flow model of the forged rod, use it to predict surface temperatures at 15/30/45 s, collect IR-thermometer data at the forge to test those predictions, and revise the model (adding a radiation term) until the simulation–data discrepancy is resolved
+
 ## Related Designs
 
 - [VPython computational modeling homework in introductory mechanics](vpython-computational-modeling-homework-mechanics.md)

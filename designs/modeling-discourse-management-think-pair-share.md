@@ -40,6 +40,9 @@ The article followed "a classroom model called Modeling Discourse Management (MD
 ### Claims
 - [Seeding Discussions Related Questions Strategy](../strategies/seeding-discussions-related-questions-strategy.md) [+M]
 
+## Patterns Used
+- [Think-Pair-Share](../patterns/think-pair-share.md): structuring the whole-class derivation of Stokes' Law so students first think individually, exchange reasoning in small groups with whiteboards, and share ideas with the class, with the teacher seeding missing ideas via simpler related questions
+
 ## Related Designs
 - 
 

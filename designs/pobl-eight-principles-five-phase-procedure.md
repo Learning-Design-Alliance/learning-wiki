@@ -42,6 +42,9 @@ The article describes PoBL as implemented through eight principles: "the organiz
 ### Claims
 - [Pobl Improves Self Directed Learning Versus Conventional Teaching](../claims/pobl-improves-self-directed-learning-versus-conventional-teaching.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): running its two six-week group projects, in which third-year educational technology students launch from a real-world educational problem, investigate and apply course concepts, and produce authentic artifacts that are presented and evaluated
+
 ## Related Designs
 
 - [The Collaborative Project-Based Teaching Model for culturally relevant physics learning through Gudeg](collaborative-project-based-teaching-gudeg-model.md)

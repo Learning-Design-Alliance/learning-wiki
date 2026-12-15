@@ -41,6 +41,9 @@ At Gimnasio Campestre in Bogotá, astronomy teaching is organized as a progressi
 ### Claims
 - 
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing grades 4-11 from foundational observation and content basics through the Jóvenes Investigadores unit into independent student research and astrophotography artifacts
+
 ## Related Designs
 - 
 

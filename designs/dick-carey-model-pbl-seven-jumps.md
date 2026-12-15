@@ -40,6 +40,9 @@ The project adopted the Dick and Carey model for instructional design, in which 
 ### Claims
 - 
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): its in-service courses run tutorial groups through the PBL cycle — clarifying terms, defining the problem, brainstorming what they know, setting learning objectives, self-study, and group reporting — facilitated by trained tutors
+
 ## Related Designs
 - 
 

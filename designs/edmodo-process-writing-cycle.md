@@ -41,6 +41,9 @@ A lesson-level instructional pattern in which face-to-face process writing instr
 ### Claims
 - [Edmodo Blended Improves Efl Paragraph Writing](../claims/edmodo-blended-improves-efl-paragraph-writing.md) [+M]
 
+## Patterns Used
+- [Structured Peer Review](../patterns/structured-peer-review.md): the peer-revise phase, where students critique classmates' first drafts against the Peer Editor's Worksheet's explicit criteria and each author must revise before final submission for grading
+
 ## Related Designs
 - Edmodo Social Learning Platform
 

@@ -41,6 +41,9 @@ The combined program pairs the PAX Good Behavior Game, a team-based group contin
 - [Feasibility Predicts More Mtp Coaching Cycles](../claims/feasibility-predicts-more-mtp-coaching-cycles.md) [+M]
 - [No Main Effects Occupational Health Implementation](../claims/no-main-effects-occupational-health-implementation.md) [~M]
 
+## Patterns Used
+- [Professional Development](../patterns/professional-development.md): training early-career teachers in the PAX GBG classroom management practice and running sustained biweekly video-based MTP coaching cycles in which they enact it with their own students and receive individualized feedback across the school year
+
 ## Related Designs
 - 
 

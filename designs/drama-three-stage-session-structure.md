@@ -40,6 +40,9 @@ The article describes drama activities as organized in a recurring three-stage s
 
 ### Claims
 
+## Patterns Used
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): The design runs each drama session through the pattern's three-part cycle — a physical/rhythm warm-up to ready students, a central impersonation phase enacting the selected activity, and a closing assessment stage where students reflect on their feelings — across its 8-week Turkish-language program
+
 ## Related Designs
 
 - [Creative drama unit plan structured as sequenced sessions with warm-up, improvisation, interim assessment and closing activities](creative-drama-session-sequence-pattern.md)

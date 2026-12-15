@@ -39,6 +39,9 @@ The Stimulating Higher-Order-Thinking Skills (Stim-HOTs) model is an innovative 
 ### Claims
 - [Stim Hots Ancova Effect Critical Thinking](../claims/stim-hots-ancova-effect-critical-thinking.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running its 12th-grade cell-metabolism lessons as an inquiry cycle that moves from an orienting phase through student questioning and guided exploration to discussion, explanation and reflection, with student-centred interaction as teacher control fades
+
 ## Related Designs
 - 
 

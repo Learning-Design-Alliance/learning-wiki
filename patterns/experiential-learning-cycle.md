@@ -192,6 +192,8 @@ This pattern is scoped to repeated loops of experience, prompted debrief, stated
 - [Structure experimental work so students discover physics rules, keeping them in a loop of higher-order thinking](../strategies/structured-experiments-higher-order-thinking-loop.md)
 - [Standardized experiential Bridge-in protocol: 45-minute ward visit plus thoracoscopy simulation within a fixed total teaching time](../strategies/modified-boppps-bridge-in-implementation-protocol.md)
 - [Use a two-step debriefing process: immediate written self-debrief followed by a large group debrief](../strategies/two-step-self-then-group-debrief-vgs.md)
+- [Modified teaching model of multiple spaced exposures to high-fidelity simulation built on Kolb's experiential learning cycle](../designs/multiple-exposure-spaced-hfs-teaching-model.md)
+- [Social Cognitive Theory and experiential learning theory jointly underpin the Healthy Living program design](../designs/sct-el-alignment-hl-program.md)
 
 ## Key Sources
 - Kolb, D. A. (1984). *Experiential learning: Experience as the source of learning and development*. Prentice-Hall.

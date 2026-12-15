@@ -43,6 +43,9 @@ The article's board game-based learning model, shown in Figure 2, "consists of f
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](../claims/board-gbl-high-engagement-positive-experiences.md) [+W]
 - [Metacognitive processes contributing to problem solving include identifying the problem, defining the problem space, representing it, planning, and evaluating performance](../claims/metacognitive-processes-problem-solving-components.md) [+M]
 
+## Patterns Used
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): The design's problem-solving concept component is a named multi-stage heuristic (from specifying needed information through monitoring and evaluating results) that structures how students solve the in-game problems, with the teacher introducing the stages before gameplay and reflection after
+
 ## Related Designs
 
 - [Three purpose-built board games for problem-solving competency: Control Wave, Yes/No Organ, and P.W. Mastery](three-board-games-problem-solving-stem.md)

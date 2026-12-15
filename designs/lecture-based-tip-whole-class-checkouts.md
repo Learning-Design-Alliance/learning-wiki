@@ -39,6 +39,10 @@ An adaptation of Tutorials in Introductory Physics for large-enrollment settings
 ### Claims
 - 
 
+## Patterns Used
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): running TIP guided-inquiry worksheets in small groups with whole-class checkouts replacing instructor-intensive group checkouts
+- [Peer Instruction](../patterns/peer-instruction.md): interspersing Peer Instruction conceptual-question votes and peer discussions between the tutorial activities
+
 ## Related Designs
 - 
 

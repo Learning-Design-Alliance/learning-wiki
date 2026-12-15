@@ -44,6 +44,9 @@ The article recommends the combined PBL-CBL mode — problem-centered, case-guid
 - [AI-assisted PBL-CBL combined teaching raises medical interns' clinical skill examination scores in post-herpetic neuralgia compared with lecture-based teaching](../claims/ai-pbl-cbl-improves-clinical-skill-examination-scores.md) [+W]
 - [Fourth-year medical students taught with combined CBL and clinical pathway scored significantly higher on post-internship theoretical and skill tests than students taught traditionally](../claims/cbl-clinical-pathway-higher-postinternship-scores-gynecology.md) [+W]
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): Running the problem-centred core of the ICD encoding course: students first meet authentic coding problems and work them in small groups, with the case material and teacher guidance supplying the explicit novice support the pattern calls for, so instruction follows their partial solutions rather than replacing problem-solving
+
 ## Related Designs
 
 - [Pbl Cbl Icd Encoding Classroom Process](../strategies/pbl-cbl-icd-encoding-classroom-process.md)

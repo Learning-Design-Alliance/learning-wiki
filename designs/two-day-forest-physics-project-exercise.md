@@ -45,6 +45,9 @@ A project-based undergraduate physics class held over two consecutive days in a 
 - [Perceived Learning Parity Forest Vs Classical Lab](../claims/perceived-learning-parity-forest-vs-classical-lab.md) [+W]
 - [Student Feedback Themes Forest Physics](../claims/student-feedback-themes-forest-physics.md) [+W]
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students define their own open-ended physics experiments within teacher-set feasibility constraints, iterate on them with advising over the two-day block, and culminate in a jointly built public exhibit
+
 ## Related Designs
 - 
 

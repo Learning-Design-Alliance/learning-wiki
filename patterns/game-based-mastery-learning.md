@@ -176,6 +176,7 @@ This pattern is scoped to cumulative skills that break into items scored on the 
 - Mastery-based digital math practice with adaptive item difficulty.
 - Technical skill trainers that unlock later levels only after demonstrated competence.
 - [My Math Academy adaptive game design](../designs/mma-adaptive-game-design-pattern.md) — early math games with in-game scaffolding and a personalised path between skills
+- [Serious educational game for burn management covering eight content domains with mastery-based progression and instructor feedback](../designs/burn-management-serious-game-platform.md)
 
 ## Key Sources
 - Gee, J. P. (2003). *What video games have to teach us about learning and literacy*. Palgrave Macmillan. [doi:10.1145/950566.950595](https://doi.org/10.1145/950566.950595)

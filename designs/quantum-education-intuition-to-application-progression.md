@@ -40,6 +40,9 @@ The review organizes instructional methodologies into a developmental progressio
 - [Quantum Analogies Aid Comprehension Risk Misconceptions](../claims/quantum-analogies-aid-comprehension-risk-misconceptions.md) [+M]
 - [No Code Quantum Tools Limited Without Formal Transition](../claims/no-code-quantum-tools-limited-without-formal-transition.md) [~M]
 
+## Patterns Used
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): Sequencing the quantum learning pathway so learners first ground in conceptual explanations, then explore simplified models/simulations interactively, and finally validate their understanding through hands-on programming and real interaction with quantum hardware
+
 ## Related Designs
 - 
 

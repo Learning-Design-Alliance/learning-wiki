@@ -42,6 +42,9 @@ The GD intervention consisted of six two-hour interactive workshop sessions with
 ### Claims
 - [Both Workshops Improved Osler Within Group](../claims/both-workshops-improved-osler-within-group.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): each workshop runs predesigned patient-education scenarios that participants enact in rotating roles, followed by a structured group discussion and instructor feedback against a checklist that consolidates the experience into principles
+
 ## Related Designs
 - Vfb Workshop Design Self Review
 

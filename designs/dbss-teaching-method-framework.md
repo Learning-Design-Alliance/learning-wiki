@@ -42,6 +42,9 @@ DBSS is an instructional method that uses simulation technology to create highly
 - [Dbss Improves Na Core Skill Scores](../claims/dbss-improves-na-core-skill-scores.md) [+M]
 - [Dbss Reduces Clinical Practice Error Rates](../claims/dbss-reduces-clinical-practice-error-rates.md) [+M]
 
+## Patterns Used
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): Runs its core sequence as a realistic high-fidelity clinical scenario with deliberately embedded procedural flaws or latent risks that nurse anesthetists must detect, analyze, and resolve, then consolidate through reflection, adapted to specialized anesthesia nursing training
+
 ## Related Designs
 - 
 

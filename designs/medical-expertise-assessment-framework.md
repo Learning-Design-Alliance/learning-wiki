@@ -42,6 +42,9 @@ A competency-oriented, workplace-based assessment framework in which students do
 ### Claims
 - 
 
+## Patterns Used
+- [Authentic Assessment](../patterns/authentic-assessment.md): judges clinical competence through workplace tasks on real patients (Mini-CEX, documented case presentations) with transparent rating criteria and individual feedback, accumulated in a portfolio before the final 'Medical Expertise' judgement
+
 ## Related Designs
 - Task Based Learning Clinical Practice Blocks
 

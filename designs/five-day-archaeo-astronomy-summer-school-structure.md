@@ -40,6 +40,9 @@ The summer school followed a five-day arc: two days at Meden School introducing 
 ### Claims
 - [Summer School Presentations Covered All Targeted Areas](../claims/summer-school-presentations-covered-all-targeted-areas.md) [+M]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): structuring the five-day summer school around the archaeo-astronomy theme—rotating through disciplinary perspectives via introductory skill days, monument fieldwork, and university data analysis before students synthesize all targeted areas in their culminating presentations to parents
+
 ## Related Designs
 
 - [Full-immersion day structure: morning background lectures, afternoon group laboratories, evening observation](full-immersion-lecture-lab-day-structure.md)

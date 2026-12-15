@@ -43,6 +43,9 @@ The three MSAP-funded magnet schools share a design built around a STEM theme wi
 - [Gehring Magnet Qed Math Reading Impacts](../claims/gehring-magnet-qed-math-reading-impacts.md) [+M]
 - Lied Magnet Qed Math Reading Impacts [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): delivering the magnet STEM coursework and pathways (e.g., PLTW Launch labs and inquiry-based pathway instruction) as projects that launch from authentic STEM problems, sustain inquiry, and produce tangible artifacts
+
 ## Related Designs
 - 
 

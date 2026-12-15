@@ -44,6 +44,9 @@ The 5E+AI model uses the 5E instructional model (Engage, Explore, Explain, Elabo
 - [5E Ai Model Improved Science Communication Project Scores](../claims/5e-ai-model-improved-science-communication-project-scores.md) [+M]
 - [5E Ai Model Improved Self Report Questionnaire Dimensions](../claims/5e-ai-model-improved-self-report-questionnaire-dimensions.md) [+M]
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): The design's entire course sequence is organized as the five-phase 5E cycle (Engage, Explore, Explain, Elaborate, Evaluate), with generative AI tools layered in to support each phase in a medical science communication course
+
 ## Related Designs
 
 - [The A-5E-STEM model: the 5E instructional cycle for integrated STEM supported by Toulmin's argumentation model](a5e-stem-model.md)

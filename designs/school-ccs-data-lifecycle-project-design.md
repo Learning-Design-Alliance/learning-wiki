@@ -41,6 +41,9 @@ The study's program design builds on the CCS education framework and aligns its 
 ### Claims
 - [Youth Varied Project Purposes Ccs](../claims/youth-varied-project-purposes-ccs.md) [+M]
 
+## Patterns Used
+- [Participatory Action Research](../patterns/participatory-action-research.md): running the project's full youth-led research cycle — building bird-identification expertise, defining research questions in the Ornithology Club, collecting and interpreting observation data, and taking action (Bird Sanctuary decisions, eBird submission, presentations) with adults supporting rather than directing
+
 ## Related Designs
 - [Data lifecycle framework for community and citizen science](data-lifecycle-framework-ccs.md) — the framework this project's phases follow
 

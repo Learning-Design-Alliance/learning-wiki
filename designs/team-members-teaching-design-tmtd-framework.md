@@ -40,6 +40,9 @@ TMTD is one of the team and cooperative teaching methods, resting on two hypothe
 ### Claims
 - [Tmtd Superior To Lecture For Ms Self Efficacy](../claims/tmtd-superior-to-lecture-for-ms-self-efficacy.md) [+M]
 
+## Patterns Used
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): delivering self-care education by running its expert-then-jigsaw-teach cycle: each patient becomes expert on one part of the self-care theme, refines it in a same-content expert group, then teaches it to peers in their original team
+
 ## Related Designs
 - 
 

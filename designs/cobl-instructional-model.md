@@ -44,6 +44,9 @@ The CoBl model combines traditional face-to-face learning with online instructio
 - [Cobl Beats Traditional Achievement](../claims/cobl-beats-traditional-achievement.md) [+M]
 - [Cobl Thinking Ability No Group Difference](../claims/cobl-thinking-ability-no-group-difference.md) [~M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): structuring the course as a roughly 50/50 split of face-to-face sessions and Moodle-based online work, with collaborative online activities (chat, web board, e-mail) carrying the online portion
+
 ## Related Designs
 - Collaborative Learning
 - [Blended Learning](../patterns/blended-learning.md)

@@ -42,6 +42,9 @@ A service learning program implemented in three PETE courses at the University o
 - Sl Improves Prosocial Behavior Pete [+M]
 - [Sl Improves Professional Learning Pete](../claims/sl-improves-professional-learning-pete.md) [+M]
 
+## Patterns Used
+- [Service-Learning](../patterns/service-learning.md): structuring the PETE courses as a service project serving Melilla's disadvantaged community, running the pattern's phases from initial contact with community problems through reflection and an action plan linked to academic content to executing the service tasks
+
 ## Related Designs
 - 
 

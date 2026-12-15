@@ -42,6 +42,9 @@ A lesson-level instructional pattern combining flipped learning with simulation-
 - [Simulation Instruction Greater Writing Progress](../claims/simulation-instruction-greater-writing-progress.md) [+M]
 - [Simulation Improves Organising Linking Ideas](../claims/simulation-improves-organising-linking-ideas.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its lesson as a briefing on the scenario, an immersive web-based simulation with roles and negotiation, and a structured three-phase debriefing (facts, emotions, generalisation) adapted to EFL communication practice
+
 ## Related Designs
 - Flipped Classroom Cycle
 

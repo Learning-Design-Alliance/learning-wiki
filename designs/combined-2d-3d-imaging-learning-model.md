@@ -43,6 +43,9 @@ The article contrasts a classical learning model, "2D → 3D → 2D", in which t
 - [3D Images Improve Pgy1 Imaging Reasoning](../claims/3d-images-improve-pgy1-imaging-reasoning.md) [+M]
 - [Pgy2 3D Score Advantage Senior None](../claims/pgy2-3d-score-advantage-senior-none.md) [~M]
 
+## Patterns Used
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): cycling junior residents between the 2D cross-sectional images they encounter clinically and external 3D reconstructions of the same CT cases, so the two frames can be mapped onto each other and their 3D anatomical structures corrected repeatedly before being applied back to 2D images in practice
+
 ## Related Designs
 - 
 

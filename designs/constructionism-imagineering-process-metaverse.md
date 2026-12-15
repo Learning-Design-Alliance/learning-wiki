@@ -44,6 +44,9 @@ The article synthesizes an eight-step learning process from imagineering and con
 ## Related Patterns
 - 
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the innovation work as an iterative design cycle: learners generate an idea from imagination, research/learn what they need, design and script it, build the innovation, then present it, evaluate feedback, and improve
+
 ## Examples
 -
 

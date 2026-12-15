@@ -41,6 +41,9 @@ The project-group strand replicated the camp's signature independent research wo
 ### Claims
 - 
 
+## Patterns Used
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): running the camp's research strand online as leader-posed topics drawn from the leaders' own research, small stable groups of two to four mentored by near-peer leaders over a few weeks of independent investigation, culminating in a public poster presentation
+
 ## Related Designs
 - 
 

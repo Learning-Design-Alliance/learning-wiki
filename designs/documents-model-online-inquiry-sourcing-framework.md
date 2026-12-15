@@ -41,6 +41,9 @@ The study is informed by two theoretical models. The Online Research and Compreh
 ### Claims
 - [Sourcing Intervention Improves Credibility Judgments Written Products](../claims/sourcing-intervention-improves-credibility-judgments-written-products.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structuring the online inquiry so sourcing instruction is attached to each phase — students specify their information need, locate candidate web sources, critically evaluate them for credibility, and synthesize and communicate findings in a written product
+
 ## Related Designs
 - 
 

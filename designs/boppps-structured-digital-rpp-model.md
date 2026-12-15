@@ -44,6 +44,9 @@ The article proposes integrating the BOPPPS teaching model (Bridge-in, Objective
 - [Rpp Digital Platform Critical Thinking Gains](../claims/rpp-digital-platform-critical-thinking-gains.md) [+M]
 - [Rpp Digital Platform Self Efficacy Gains](../claims/rpp-digital-platform-self-efficacy-gains.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring each peer-practice session as a closed loop of bridge-in, objectives, pre-assessment, participatory learning (operator/assessor role rotation), post-assessment, and summary, adapted to undergraduate nursing skills practice with a digital platform
+
 ## Related Designs
 - 
 

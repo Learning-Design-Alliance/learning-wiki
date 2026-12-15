@@ -41,6 +41,9 @@ Climate colLab is a computer-supported collaborative inquiry lesson series consi
 ### Claims
 - [Cscl Lesson Series Improves Climate Knowledge Inquiry Skills](../claims/cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) [+M]
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structuring the four lessons as repeated inquiry cycles moving student pairs from orientation through conceptualization, investigation, and conclusion, with teacher control fading as pairs take on more independent, self-chosen research in the final cycle
+
 ## Related Designs
 - 
 

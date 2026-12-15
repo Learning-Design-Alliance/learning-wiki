@@ -44,6 +44,9 @@ A five-week classroom writing program combining SRSD instruction of a written pl
 - [Srsd Transcription Alphabet Fluency Advantage](../claims/srsd-transcription-alphabet-fluency-advantage.md) [+M]
 - [Srsd Transcription Spelling Weakest Spellers](../claims/srsd-transcription-spelling-weakest-spellers.md) [+M]
 
+## Patterns Used
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): teaching third graders a written planning strategy via the SETA self-instruction mnemonic embedding the 2P2EAcaba! planning steps with graphic organizers, so they regulate planning in their own argumentative writing
+
 ## Related Designs
 - 
 

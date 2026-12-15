@@ -183,6 +183,9 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - A literacy lesson that connects prior experience to a new comprehension strategy and then practices it on a brief text.
 - [Use myth-refutation sky-browser activities (e.g. the 2012 doomsday claim) for learners not doing calculations](../strategies/myth-refutation-sky-browser-use-case.md)
 - [Open the lesson with a guided question-and-answer sequence connecting life, liquid water and stellar heat](../strategies/guided-qa-life-water-heat-discussion.md)
+- [Generative learning model with its staged syntax (orientation, cognitive conflict, disclosure, construct, application, reflection-evaluation)](../designs/generative-learning-model-syntax-stages.md)
+- [Cognitive Conflict-Based Generative Learning Model (GLBCC)](../designs/glbcc-cognitive-conflict-generative-model.md)
+- [Scientific inquiry learning model based on conceptual change as a four-phase instructional framework](../designs/scientific-inquiry-conceptual-change-model-framework.md)
 
 ## Key Sources
 - Rosenshine, B. (2012). Principles of instruction: Research-based strategies that all teachers should know. *American Educator, 36*(1), 12-19, 39.

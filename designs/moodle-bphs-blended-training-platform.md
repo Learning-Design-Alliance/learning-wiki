@@ -43,6 +43,9 @@ A Web-based training platform built on Moodle delivered three BPHS course module
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](../claims/blended-beats-elearning-knowledge-vaccination-module.md) [+W]
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](../claims/blended-beats-elearning-knowledge-records-module.md) [+W]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): assigning each module's theoretical component to the online Moodle platform (slides with questions, audio, video) and the case-study component to face-to-face delivery, so each mode carries the part it does best
+
 ## Related Designs
 
 - [CLINIC E-LEARNING: a Moodle-based learning management system for a 9-hour clinical research module](clinic-elearning-moodle-clinical-research-module.md)

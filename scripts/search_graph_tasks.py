@@ -32,11 +32,17 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STUDY = ROOT / "eval/search/graph-tasks"
-RUNS = ROOT / "eval/runs/search-graph-tasks"
-PROMPTS = STUDY / "prompts"
-SEED = 20261214
-PER_FAMILY = 40
+# GRAPH_STUDY names the study folder (default: graph-tasks, the 2026-12-14 study). The re-test after the
+# design-pattern links (eval/search/graph-relinked/) runs this same code with GRAPH_STUDY=graph-relinked,
+# its own seed and draw, and RELINKED=1, which filters every system's list to the kinds the routed family
+# asks for (its PREREGISTRATION.md). The prompts are the first study's, unchanged.
+STUDY_NAME = os.environ.get("GRAPH_STUDY", "graph-tasks")
+STUDY = ROOT / "eval/search" / STUDY_NAME
+RUNS = ROOT / "eval/runs" / f"search-{STUDY_NAME}"
+PROMPTS = ROOT / "eval/search/graph-tasks/prompts"
+SEED = int(os.environ.get("GRAPH_SEED", "20261214"))
+PER_FAMILY = int(os.environ.get("GRAPH_PER_FAMILY", "40"))
+RELINKED = os.environ.get("RELINKED") == "1"
 
 ROUTER_MODEL = "z-ai/glm-5.3-flash"
 PRIMARY_JUDGE = "openai/gpt-5.6-luna"
@@ -195,9 +201,9 @@ def cmd_draw(_):
             idx = list(range(len(cell)))
             rng.shuffle(idx)
             for k, j in enumerate(idx):
-                cell[j]["split"] = "tune" if k < len(cell) // 2 else "test"
+                cell[j]["split"] = "test" if RELINKED else ("tune" if k < len(cell) // 2 else "test")
     for n, r in enumerate(rows, 1):
-        r["id"] = f"g{n:03d}"
+        r["id"] = f"{'r' if RELINKED else 'g'}{n:03d}"
     out = STUDY / "subjects.ndjson"
     with out.open("w") as fh:
         for r in rows:
@@ -501,6 +507,8 @@ def systems_for_pool(rank, qs, tuned=None):
                 lists.append(g2.ranked(q["id"], fam_params["G2"]))
                 lists.append(r[f"G1-m{fam_params['G1']['m']}"])
         for lst in lists:
+            if RELINKED:  # every system is scored on its kind-filtered list, so judge that list's top 50
+                lst = [p for p in lst if answering(q["family"], p)]
             for pid in lst[:POOL_DEPTH]:
                 if answering(q["family"], pid):
                     out[q["id"]].add(pid)
@@ -540,7 +548,7 @@ def check_grade(txt):
     return {"grade": g, "direction": di}
 
 
-def judge_items(items, model, out_path, workers=8):
+def judge_items(items, model, out_path, workers=int(os.environ.get("JUDGE_WORKERS", "8"))):
     docs = {d["id"]: d for d in load_docs()}
     qmap = {q["id"]: q for q in queries()}
     tpl = (PROMPTS / "judge.txt").read_text()
@@ -651,16 +659,20 @@ def cmd_tune(_):
     grades = grades_by_query()
     g2 = G2()
     qs = queries()
+    routing = {r["id"]: r for r in read_ndjson(STUDY / "routing.ndjson")}
+
+    def flt(q, lst):
+        return routed_filter(q, lst, routing) if RELINKED else lst
     out = {}
     for fam in "ABCD":
         tune = [q for q in qs if q["family"] == fam and q["split"] == "tune"]
-        s_score = mean(metric(fam, rank[q["id"]]["S"], grades[q["id"]]) for q in tune)
-        g1 = {m_: mean(metric(fam, dedupe(rank[q["id"]][f"G1-m{m_}"] + rank[q["id"]]["S"]), grades[q["id"]])
+        s_score = mean(metric(fam, flt(q, rank[q["id"]]["S"]), grades[q["id"]]) for q in tune)
+        g1 = {m_: mean(metric(fam, flt(q, dedupe(rank[q["id"]][f"G1-m{m_}"] + rank[q["id"]]["S"])), grades[q["id"]])
                        for q in tune) for m_ in M_CHOICES}
         best_m = max(M_CHOICES, key=lambda m_: (g1[m_] or 0, -m_))
 
         def f(p):
-            return mean(metric(fam, g2.ranked(q["id"], p), grades[q["id"]]) for q in tune) or 0
+            return mean(metric(fam, flt(q, g2.ranked(q["id"], p)), grades[q["id"]]) for q in tune) or 0
 
         # two fixed starts; the better end point is kept
         cands = [coord_ascent(f, DEFAULT),
@@ -680,14 +692,25 @@ def bootstrap_means(diffs, n=10000, seed=SEED):
     return sorted(sum(diffs[rng.randrange(k)] for _ in range(k)) / k for _ in range(n))
 
 
+def routed_filter(q, lst, routing):
+    """RELINKED: keep only the kinds the query's ROUTED family asks for, as a deployed search would
+    (it does not know the true family)."""
+    rf = (routing.get(q["id"]) or {}).get("router_family") or "C"
+    return [p for p in lst if answering(rf, p)]
+
+
 def system_lists(q, rank, params, routing, g2):
     fam = q["family"]
     r = rank[q["id"]]
     rf = routing.get(q["id"], {}).get("router_family") or "C"
-    return {"K": r["K"], "S": r["S"],
-            "G1": dedupe(r[f"G1-m{params[fam]['G1']['m']}"] + r["S"]),
-            "G2": g2.ranked(q["id"], params[fam]["G2"]),
-            "G2-route": g2.ranked(q["id"], params[rf]["G2"])}
+    out = {"K": r["K"], "S": r["S"],
+           "G1": dedupe(r[f"G1-m{params[fam]['G1']['m']}"] + r["S"]),
+           "G2": g2.ranked(q["id"], params[fam]["G2"]),
+           "G2-route": g2.ranked(q["id"], params[rf]["G2"])}
+    if RELINKED:
+        out = {k: routed_filter(q, v, routing) for k, v in out.items()}
+        out["S-unfiltered"] = r["S"]
+    return out
 
 
 def cmd_score(_):
@@ -718,8 +741,11 @@ def cmd_score(_):
                 famres["_per"] = per
         per = famres.pop("_per")
         comps = {}
-        for a_, b_ in (("G2-route", "S"), ("G2", "S"), ("G2", "G1"), ("G1", "S"),
-                       ("S", "K"), ("G2-route", "K"), ("G2", "K")):
+        pairs_ = [("G2-route", "S"), ("G2", "S"), ("G2", "G1"), ("G1", "S"),
+                  ("S", "K"), ("G2-route", "K"), ("G2", "K")]
+        if RELINKED:
+            pairs_ += [("S", "S-unfiltered"), ("G2-route", "S-unfiltered")]
+        for a_, b_ in pairs_:
             common = sorted(set(per[a_]) & set(per[b_]))
             d = [per[a_][x] - per[b_][x] for x in common]
             bm = bootstrap_means(d) if d else []
@@ -728,7 +754,7 @@ def cmd_score(_):
                                      "p_one_sided": round(sum(x <= 0 for x in bm) / len(bm), 4) if d else None,
                                      "_boot": bm}
         famres["comparisons"] = comps
-        if fam in ("A", "D"):
+        if fam in ("A", "D") and not RELINKED:
             # EXPLORATORY, not pre-registered: each ranking keeps only the kinds the family asks
             # for, as a search that knows the user wants designs or patterns would. Never decides.
             fper = defaultdict(dict)
@@ -750,6 +776,38 @@ def cmd_score(_):
         res["families"][fam] = famres
         if famres["testable"]:
             tests.append(fam)
+    if RELINKED:
+        # the re-test's five confirmatory comparisons (its PREREGISTRATION.md), Holm across all five,
+        # one-sided at 0.025; C is reported and decides nothing
+        hyp = [(f_, "G2-route - S") for f_ in ("A", "B", "D")] + [(f_, "S - S-unfiltered") for f_ in ("A", "D")]
+        hyp = [h for h in hyp if h[0] in tests]
+        order = sorted(hyp, key=lambda h: res["families"][h[0]]["comparisons"][h[1]]["p_one_sided"])
+        still = True
+        res["confirmatory"] = []
+        for r_, (fam, comp) in enumerate(order):
+            c = res["families"][fam]["comparisons"][comp]
+            alpha = 0.025 / (len(order) - r_)
+            bm = c["_boot"]
+            lo = bm[max(0, int(alpha * len(bm)) - 1)]
+            ok = still and lo > 0
+            still = still and ok
+            res["confirmatory"].append({"family": fam, "comparison": comp, "mean_diff": c["mean_diff"],
+                                        "ci95": c["ci95"], "p_one_sided": c["p_one_sided"],
+                                        "holm_alpha_one_sided": round(alpha, 5), "holm_lower": round(lo, 4),
+                                        "decision": "supported" if ok else "not supported"})
+        for fam in "ABCD":
+            res["families"][fam]["decision"] = "see confirmatory" if res["families"][fam]["testable"] else "not testable"
+            for c in res["families"][fam]["comparisons"].values():
+                c.pop("_boot", None)
+        fam_of = {q["id"]: q["family"] for q in qs}
+        test_ids = [q["id"] for q in qs if q["split"] == "test"]
+        res["router_accuracy_test"] = round(sum(routing[i]["router_family"] == fam_of[i] for i in test_ids)
+                                            / len(test_ids), 4)
+        res["params"] = params
+        (STUDY / "results.json").write_text(json.dumps(res, indent=1) + "\n")
+        for h in res["confirmatory"]:
+            print(json.dumps(h))
+        return
     # Holm across the testable families, on the confirmatory comparison, one-sided at 0.025
     # (the lower end of a two-sided 95% interval).
     order = sorted(tests, key=lambda f_: res["families"][f_]["comparisons"]["G2-route - S"]["p_one_sided"])
@@ -801,6 +859,9 @@ def found_by(q, rank, params, routing, g2):
 
 def cmd_agree(_):
     prim = [r for r in read_ndjson(STUDY / "judgments.ndjson") if r["grade"] is not None]
+    if RELINKED:  # the re-test samples only the pairs it judged, not those carried over from the first study
+        old = {(r["query_id"], r["page"]) for r in read_ndjson(ROOT / "eval/search/graph-tasks/judgments.ndjson")}
+        prim = [r for r in prim if (r["query_id"], r["page"]) not in old]
     rng = random.Random(SEED)
     sample = [r for r in prim if rng.random() < 0.15]
     have = {(r["query_id"], r["page"]) for r in read_ndjson(STUDY / "judgments-second.ndjson")}
@@ -1004,13 +1065,45 @@ def cmd_answers(_):
     print(json.dumps(summary, indent=1))
 
 
+# ---------------------------------------------------------------- embed (the re-test builds its own)
+
+
+def cmd_embed(_):
+    """Page text exactly as study 1 builds it (search_signals.cmd_docs), every page and query embedded with
+    qwen3-embedding-8b through the API, and the wiki's link state recorded in wiki-state.json."""
+    import numpy as np
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import search_signals as ss
+    RUNS.mkdir(parents=True, exist_ok=True)
+    ss.RUNS = RUNS
+    ss.cmd_docs(None)
+    docs = load_docs()
+    t0 = time.time()
+    v = ss.embed_api([d["text"] for d in docs])
+    np.save(RUNS / "emb.npy", v.astype("float32"))
+    qv = ss.embed_api([q["query"] for q in queries()], query=True)
+    np.save(RUNS / "qemb.npy", np.asarray(qv, dtype="float32"))
+    meta = {"model": ss.API_MODEL, "pages": len(docs), "seconds": round(time.time() - t0),
+            "cost_usd": round(getattr(ss.embed_api, "cost", 0.0), 4)}
+    (RUNS / "emb.json").write_text(json.dumps(meta))
+    linked = 0
+    for f in (ROOT / "designs").glob("*.md"):
+        t = f.read_text(encoding="utf-8", errors="replace")
+        if "## Patterns Used" in t and "../patterns/" in t.split("## Patterns Used", 1)[1].split("\n## ")[0]:
+            linked += 1
+    state = {"pages": len(docs), "patterns": sum(1 for d in docs if d["type"] == "pattern"),
+             "designs": sum(1 for d in docs if d["type"] == "design"), "designs_linking_a_pattern": linked}
+    (STUDY / "wiki-state.json").write_text(json.dumps(state, indent=1) + "\n")
+    print(meta, state)
+
+
 # ---------------------------------------------------------------- main
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name, fn in (("draw", cmd_draw), ("route", cmd_route), ("graph", cmd_graph), ("rank", cmd_rank),
+    for name, fn in (("draw", cmd_draw), ("embed", cmd_embed), ("route", cmd_route), ("graph", cmd_graph), ("rank", cmd_rank),
                      ("judge", cmd_judge), ("tune", cmd_tune), ("score", cmd_score), ("agree", cmd_agree),
                      ("marker-check", cmd_marker_check), ("answers", cmd_answers)):
         sp_ = sub.add_parser(name)

@@ -44,6 +44,9 @@ Bespoke is a directed acyclic pipeline that takes a seed lecture transcript, a l
 ### Claims
 - [Bespoke 87 Percent Mooc Comparable Quality](../claims/bespoke-87-percent-mooc-comparable-quality.md) [+M]
 
+## Patterns Used
+- [Multimedia Learning](../patterns/multimedia-learning.md): its generation stages pair written narration with informative slides and charts and reveal visual elements as they are spoken, explicitly applying Mayer's multimedia principles to control placement, pacing, and segmentation of the produced lecture video
+
 ## Related Designs
 
 - [Human-supervised AI video production pipeline for personalized instructional videos](ai-personalized-video-production-pipeline.md)

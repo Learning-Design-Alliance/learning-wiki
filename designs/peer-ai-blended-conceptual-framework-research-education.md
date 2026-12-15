@@ -42,6 +42,9 @@ The study is guided by a framework grounded in adult learning theory and constru
 - [Blended Ai Curriculum Higher Satisfaction Postgraduate Dental](../claims/blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) [+M]
 - [Qualitative Themes Clarity Engagement Versus Workload Logistics](../claims/qualitative-themes-clarity-engagement-versus-workload-logistics.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): delivering the course as self-paced online videos paired with in-class tasks, so in-person time carries the interactive practice and peer critique while online delivery supports flexibility and autonomy
+
 ## Related Designs
 - 
 

@@ -41,6 +41,9 @@ Freshman Projects is a required one-credit semester course at Loyola University 
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): The course dedicates the semester to an open-ended project each student defines with a faculty advisor and carries through to an end-of-term presentation, matching the pattern's choose–advise–present arc
+
 ## Related Designs
 - [Undergraduate Particle Physics Education Recommendations](../strategies/undergraduate-particle-physics-education-recommendations.md)
 

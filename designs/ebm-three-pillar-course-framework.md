@@ -44,6 +44,9 @@ The article proposes a context-rich course framework in which probability and st
 - [Students' quantitative reasoning (QRQ) scores rose by 0.63 pretest SDs from before to after an evidence-based medicine course, in a single-group pre-post comparison](../claims/ebm-course-qrq-gain-0-63-sd.md) [+M]
 - [Ebm Course Ats Attitude Gain](../claims/ebm-course-ats-attitude-gain.md) [+M]
 
+## Patterns Used
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): Selects probability and statistics content for its authentic use in medicine and runs the whole course inside medical phenomena—RCTs, Bayes' theorem in biomedical applications, and science-and-society questions—rather than as a generic math sequence
+
 ## Related Designs
 - 
 

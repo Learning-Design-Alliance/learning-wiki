@@ -39,6 +39,9 @@ The module's classroom sequence follows the simulator's progression: Hamiltonian
 ### Claims
 - 
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): Each of the five activities runs the full Predict–Observe–Explain cycle in the quantum-simulator setting: students individually commit to a written prediction before seeing simulator output, observe the simulator's result, and write an explanation reconciling prediction and observation, with the cycle repeated across the sequence's tasks
+
 ## Related Designs
 
 - [Treat finite sampling as the final step of the physics sequence rather than a separate statistics topic](finite-sampling-as-final-sequence-step.md)

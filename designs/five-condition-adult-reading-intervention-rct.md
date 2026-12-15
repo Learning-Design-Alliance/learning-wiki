@@ -43,6 +43,9 @@ The study implemented five instructional approaches for adults reading at 3.0–
 - [Word Attack Cc Df Dcef Beat Extensive Reading](../claims/word-attack-cc-df-dcef-beat-extensive-reading.md) [+M]
 - [Dcef Combined Instruction Hypothesis Not Supported](../claims/dcef-combined-instruction-hypothesis-not-supported.md) [~M]
 
+## Patterns Used
+- [Direct Instruction](../patterns/direct-instruction.md): running the Corrective Reading decoding and comprehension strands as a graduated, mastery-gated explicit-teaching sequence for struggling adult readers
+
 ## Related Designs
 - 
 

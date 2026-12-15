@@ -43,6 +43,9 @@ A compulsory, intensive course for family medicine residents comprising "a four 
 ### Claims
 - [Ebp Short Course Improves Resident Knowledge Fresno](../claims/ebp-short-course-improves-resident-knowledge-fresno.md) [+M]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): sequencing the course's sessions through the EBP steps of formulating clinical questions, searching the literature, critically appraising evidence, and applying findings to residents' own patient care
+
 ## Related Designs
 - 
 

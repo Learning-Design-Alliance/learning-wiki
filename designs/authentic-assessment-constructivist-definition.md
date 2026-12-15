@@ -40,6 +40,9 @@ Authentic assessment, a term first expressed by Wiggins (1989), is an alternativ
 ### Claims
 - [Authentic Assessment Ancova Favors Experimental](../claims/authentic-assessment-ancova-favors-experimental.md) [+M]
 
+## Patterns Used
+- [Authentic Assessment](../patterns/authentic-assessment.md): assessing prospective teachers' scientific research skills through extended authentic group research tasks, with process-focused portfolios and journals and self-, peer- and teacher assessment providing criteria and feedback rather than secluded skill tests
+
 ## Related Designs
 - 
 

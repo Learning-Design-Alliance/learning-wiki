@@ -156,6 +156,8 @@ This pattern is scoped to a course or unit in which control is handed to learner
 ## Examples
 - An adult upskilling course where the employer fixes the competency and each learner plans route and pace in a written contract with weekly checkpoints (see the illustration above)
 - A secondary independent-study unit run as a choice board of tasks mapped to the unit's criteria, with a weekly five-minute conference
+- [Seven-phase SAGS-in-SDL educational intervention for primary language teaching](../designs/sags-sdl-seven-phase-intervention.md)
+- [Three learning technologies matched to a pupil's degree of subjectness: 'I want to learn', 'I can learn', 'I know how to learn'](../designs/three-learning-technologies-subjectness.md)
 
 ## Key Sources
 - Knowles, M. S. (1975). *Self-directed learning*. Follett.

@@ -43,6 +43,9 @@ A course-level instructional design for Immunochemistry in which problem-based l
 - [Pbl Combination Higher Excellent Pass Rates Immunochemistry](../claims/pbl-combination-higher-excellent-pass-rates-immunochemistry.md) [+M]
 - [Pbl Questionnaire Ability Improvements Immunochemistry](../claims/pbl-questionnaire-ability-improvements-immunochemistry.md) [+M]
 
+## Patterns Used
+- [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): interleaving expository lectures that retain the theoretical backbone with small-group analysis of teacher-designed Immunochemistry cases, so direct teaching precedes and supports application instead of being replaced by problem-solving
+
 ## Related Designs
 - Problem Based Learning
 

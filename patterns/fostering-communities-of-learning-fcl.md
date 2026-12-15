@@ -171,6 +171,12 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - History learners examining different primary sources and teaching their significance to peers.
 - Science groups becoming experts on different parts of a system before building a shared explanation.
 - Professional learning cohorts dividing complex policy or process documents for peer teaching.
+- [The ability-adjusted jigsaw method: combining heterogeneous design groups with ability-matched expert groups](../designs/ability-adjusted-jigsaw-method.md)
+- [Jigsaw laboratory cycle: heterogeneous home groups plus expert groups alternating around shared experiments](../designs/jigsaw-expert-group-laboratory-cycle.md)
+- [Jigsaw-structured interprofessional prescribing workshop with expert stations and home teams](../designs/jigsaw-ipl-prescribing-workshop-pattern.md)
+- [Jigsaw peer learning as a social-constructivist, student-centred alternative to teacher-led tutorials](../designs/jigsaw-peer-learning-module-framework.md)
+- [Jigsaw weekly session cycle: expert teaching, individual quiz, group mind map, reflective evaluation](../designs/jigsaw-weekly-session-cycle.md)
+- [Team Members Teaching Design: a team-teaching approach in which each member studies a different part of the subject and every learner also teaches](../designs/team-members-teaching-design-tmtd-framework.md)
 
 ## Key Sources
 - Brown, A. L., & Campione, J. C. (1996). Psychological theory and the design of innovative learning environments: On procedures, principles, and systems. In L. Schauble & R. Glaser (Eds.), *Innovations in learning* (pp. 289-325). Erlbaum.

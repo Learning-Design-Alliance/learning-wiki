@@ -42,6 +42,9 @@ This pattern embeds Stanford design thinking into a large-class flipped classroo
 - [Empathy Canvas Gains Pain Points Four Dimensions](../claims/empathy-canvas-gains-pain-points-four-dimensions.md) [+M]
 - [Dt Flipped Perceived Gains No Burden](../claims/dt-flipped-perceived-gains-no-burden.md) [+M]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): In the implementation phase students run an iterative design cycle—empathize, define, ideate, prototype, test—to build and refine an artifact (a presentation of a knowledge point), tested through in-class peer commentary and voting
+
 ## Related Designs
 - Flipped Classroom In Medical Education Context
 

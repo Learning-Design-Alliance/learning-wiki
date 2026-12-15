@@ -40,6 +40,9 @@ The AMSC instructors, trained through the PDP and using the Institute for Inquir
 ### Claims
 - 
 
+## Patterns Used
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): structures each inquiry activity as a staged cycle from puzzling phenomena that stimulate question raising (Starters), through learner-designed small-team investigations, to communicating findings and drawing conclusions with instructor synthesis (Meaning making)
+
 ## Related Designs
 
 - [Adaptive Optics Workbench activity: three engineering-challenge stations on a working AO system](ao-workbench-three-station-activity.md)

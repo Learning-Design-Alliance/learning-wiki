@@ -40,6 +40,9 @@ A compressed PBL variant in which "students work on one problem each day", each 
 ### Claims
 - 
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): the design's daily cycle runs the PBL policy's phases in its setting: each day opens with a problem presentation that activates prior knowledge and elicits learning goals, novices then self-study with explicit tutor scaffolding before applying what they learned in team presentations and discussion, with the problem-first sequence followed by instruction rather than preceded by it
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ The article describes the generative learning model as one that actively integra
 ### Claims
 - [Generative Model Mind Mapping Higher Physics Posttest](../claims/generative-model-mind-mapping-higher-physics-posttest.md) [+M]
 
+## Patterns Used
+- [Develop Understanding](../patterns/develop-understanding.md): running its grade-11 motion-dynamics lessons as a conceptual-change sequence: orientation elicits prior ideas, cognitive conflict exposes misconceptions, disclosure builds the scientific conception, and construct/application/reflection apply and check it with feedback
+
 ## Related Designs
 - 
 

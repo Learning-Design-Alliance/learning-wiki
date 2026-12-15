@@ -43,6 +43,9 @@ This pattern organizes a multi-day laboratory course around one physical device 
 ### Claims
 - Escaramujo Eight Courses Hundred Students [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the course from taught foundations in lectures through guided laboratory and computer-analysis sessions to students independently running and analyzing data from a real particle physics experiment
+
 ## Related Designs
 
 - [A single grating-feedback laser diode setup supporting multiple complementary high-resolution spectroscopy experiments for advanced undergraduates](single-diode-multi-spectroscopy-lab-sequence.md)

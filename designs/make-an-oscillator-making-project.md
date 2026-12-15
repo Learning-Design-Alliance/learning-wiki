@@ -41,6 +41,9 @@ The oscillator project is the course element the article analyzes, 'included in 
 ### Claims
 - [Students Engage Nonlinear Computational Modeling Practices](../claims/students-engage-nonlinear-computational-modeling-practices.md) [+W]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): students commit to their own computational model of an oscillator, then repeatedly juxtapose it with experimental measurements of the physical oscillator's motion and refine both model and experiment in light of the comparison
+
 ## Related Designs
 - Computational Making Oscillator Project Structure
 

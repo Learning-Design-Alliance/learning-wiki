@@ -41,6 +41,9 @@ Lee and Hannafin's design framework "intersects constructivist, constructionist,
 ### Claims
 - 
 
+## Patterns Used
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): The design's Own It–Learn It–Share It sequence runs this pattern's arc: students take ownership of personally meaningful goals, learn with scaffolding support, and produce artifacts for authentic audiences beyond classroom assessment
+
 ## Related Designs
 - 
 

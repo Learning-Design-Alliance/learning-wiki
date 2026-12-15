@@ -41,6 +41,9 @@ The article frames its intervention with an integrated framework drawn from seco
 ### Claims
 - [Ai Flashcards Between Group Posttest Advantage](../claims/ai-flashcards-between-group-posttest-advantage.md) [+M]
 
+## Patterns Used
+- [Spaced Learning](../patterns/spaced-learning.md): scheduling retrieval of AI-generated contextual sentence flashcards at specific spaced intervals so intermediate EFL learners build sentence-level fluency
+
 ## Related Designs
 - 
 

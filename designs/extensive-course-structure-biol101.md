@@ -44,6 +44,9 @@ The Extensive course structure is a flipped large-enrollment nonmajors biology d
 - [Extensive Section Higher Postassessment Regression](../claims/extensive-section-higher-postassessment-regression.md) [+M]
 - [Extensive Section Greater Expert Shift Vass](../claims/extensive-section-greater-expert-shift-vass.md) [+M]
 
+## Patterns Used
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): running web-based pre-class work (online lectures, guides, discussion-board confusion reports, summaries) whose revealed difficulties shape just-in-time lectures and group worksheets, with students revising their summaries afterward to close the loop
+
 ## Related Designs
 - 
 

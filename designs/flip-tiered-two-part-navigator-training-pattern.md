@@ -42,6 +42,9 @@ The FLiP curriculum uses a tiered experiential learning structure in which stude
 ### Claims
 - [Flip Navigator Program Reach 2021 2024](../claims/flip-navigator-program-reach-2021-2024.md) [+M]
 
+## Patterns Used
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): Sequencing navigator training so students first build core knowledge in a didactic webinar, then work through cases with facilitated role-play, and finally apply navigation skills in the authentic setting by contacting families directly as patient navigators
+
 ## Related Designs
 - 
 

@@ -43,6 +43,9 @@ Drawing on craft (sloyd) tradition, the authors characterize school-based collab
 
 - [Material choice shapes conceptual learning and who feels invited to learn](../claims/material-choice-shapes-conceptual-learning-and-participation.md) [+W]
 
+## Patterns Used
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): anchoring its collaborative making projects in a rich integrative theme developed by teacher teams from multiple subject domains, with students' co-invented multi-material artifacts serving as the synthesis of those disciplinary perspectives
+
 ## Related Designs
 
 - [Identity-Centered E-Textile Making](identity-centered-e-textile-making.md)

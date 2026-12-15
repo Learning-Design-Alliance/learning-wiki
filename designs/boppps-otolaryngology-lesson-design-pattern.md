@@ -40,6 +40,9 @@ A lesson-level design applying the six BOPPPS stages to an otolaryngology topic,
 ### Claims
 - [Boppps Higher Competency Self Ratings Otolaryngology](../claims/boppps-higher-competency-self-ratings-otolaryngology.md) [+M]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures the otolaryngology lesson as the full six-phase BOPPPS loop—bridge-in with a case and problems, stated objectives, quiz/poll pre-assessment, small-group clinical case discussion as participatory learning, post-assessment with reflection, and a closing summary with further resources
+
 ## Related Designs
 
 - [BOPPPS-Rain Classroom blended lesson structure for clinical rotations](boppps-rain-classroom-lesson-structure-pattern.md)

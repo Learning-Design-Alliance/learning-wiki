@@ -41,6 +41,9 @@ In Monmouth University's Entrepreneurship and Small Business Management courses,
 ### Claims
 - [Monmouth Mixed Prompt Results](../claims/monmouth-mixed-prompt-results.md) [+W]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring the semester as team-based launch of a real company — an authentic open-ended problem that teams work through across legal, finance, marketing, and management to produce a tangible venture, with guided milestone tasks and a formal end-of-semester presentation
+
 ## Related Designs
 - 
 

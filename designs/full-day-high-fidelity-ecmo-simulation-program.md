@@ -41,6 +41,9 @@ A full-day training session at a university simulation center featuring two imme
 ### Claims
 - [High Fidelity Vs Procedural Simulation Ecmo Cannulation Time](../claims/high-fidelity-vs-procedural-simulation-ecmo-cannulation-time.md) [~M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): Structuring each immersive VA-ECMO scenario as a briefing, real-time enactment of refractory cardiac arrest on a high-fidelity simulator, and structured debriefing, with procedural stations between scenarios
+
 ## Related Designs
 - 
 

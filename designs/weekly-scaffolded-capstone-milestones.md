@@ -41,6 +41,9 @@ The course decomposes the thesis into weekly tasks: literature is collected at f
 ### Claims
 - [Student Feedback Choice Learning Structure](../claims/student-feedback-choice-learning-structure.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the semester from lab-taught research skills (Endnote, literature searching) through weekly scaffolded research-shaped tasks to producing the authentic research artifact, the capstone thesis
+
 ## Related Designs
 - 
 

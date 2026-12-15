@@ -42,6 +42,9 @@ The 2-day mCLEIMS course organized 108 students into six teams of six per sessio
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each station as a 2-minute facilitator pre-brief on objectives, an 18-minute team enactment of the case, and a closing summary with reflection and feedback
+
 ## Related Designs
 
 - [Sequential simulation as a linked patient-journey design with team-based participation and interprofessional exposure](sequential-simulation-patient-journey-theory.md)

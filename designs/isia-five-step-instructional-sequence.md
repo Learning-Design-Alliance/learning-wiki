@@ -43,6 +43,9 @@ The ISIA is an inquiry-based instructional sequence that uses interactive simula
 - [Isia Greater Inquiry Process Skills](../claims/isia-greater-inquiry-process-skills.md) [+M]
 - [Isia Greater Confidence In Learning](../claims/isia-greater-confidence-in-learning.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): running its core steps 2–4 as a repeated cycle in which grade-10 physics students commit to predictions, test them against interactive simulations, and reconcile outcomes with their existing conceptions
+
 ## Related Designs
 - 
 

@@ -44,6 +44,9 @@ Discovery is "a term-long inquiry-focused learning model delivered by STEM gradu
 - [Discovery Grades Exceed Classroom Grades](../claims/discovery-grades-exceed-classroom-grades.md) [+M]
 - [Discovery Survey Attitudes Comfort Pursuit](../claims/discovery-survey-attitudes-comfort-pursuit.md) [+M]
 
+## Patterns Used
+- [Project-Based Learning](../patterns/project-based-learning.md): structuring its term-long Grade 11–12 capstone-style team projects, where an authentic client problem launches sustained inquiry that produces milestone deliverables (proposal, progress report) and a poster and final presentation evaluated at a public symposium
+
 ## Related Designs
 - 
 

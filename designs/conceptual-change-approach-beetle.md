@@ -41,6 +41,9 @@ The conceptual change method is a science-instruction framework the article adop
 ### Claims
 - [Beetle Ii Large Learning Gains Vs Control](../claims/beetle-ii-large-learning-gains-vs-control.md) [+M]
 
+## Patterns Used
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): the guided-reflection stage, where after simulation evidence contradicts their naïve conceptions, students are led through reflective dialogue that probes their errors with questions and counterexamples and fades support 'just enough' until they generate the accurate conception themselves
+
 ## Related Designs
 - 
 

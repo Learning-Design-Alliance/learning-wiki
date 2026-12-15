@@ -42,6 +42,9 @@ The revised module pairs remote and in-person components: students watch pre-rec
 - [Mcq Exam Scores Comparable Blended Online Flipped](../claims/mcq-exam-scores-comparable-blended-online-flipped.md) [+M]
 - [Good Teaching Satisfaction Higher Blended Ophthalmology](../claims/good-teaching-satisfaction-higher-blended-ophthalmology.md) [+M]
 
+## Patterns Used
+- [Blended Learning](../patterns/blended-learning.md): The module assigns each component to a mode by what it does best—pre-recorded lectures and synchronous online problem-solving online, and small-group teaching, clinical skills practice and patient-centred sessions in person—under a course-level blend policy adopted for the ophthalmology module
+
 ## Related Designs
 - 
 

@@ -45,6 +45,9 @@ A package of three interactive 90-minute lecture units plus about 10% of self-st
 - [Interactive Elements Raise Research Interest](../claims/interactive-elements-raise-research-interest.md) [+M]
 - [Interactive Elements Fail Method Limitations Objective](../claims/interactive-elements-fail-method-limitations-objective.md) [-M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): the package sequences taught foundations (interactive lecture units on modeling concepts), guided research-shaped practice (group worksheets and paired computer exercises applying a modeling method), and independent research production (a voluntary small-group research-proposal sketch on a self-chosen topic, presented for bonus points)
+
 ## Related Designs
 
 - [Knowledge model: a vector-space student profile for content-based bonus-exercise recommendation](vector-space-knowledge-model-bonus-recommendation.md)

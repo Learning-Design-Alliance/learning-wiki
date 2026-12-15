@@ -40,6 +40,9 @@ The article's session design divides 1 hour into 50 minutes of instructional tim
 ### Claims
 - [Rcdp Raises Adequate Pediatric Cpr Technique 26 To 91 Percent](../claims/rcdp-raises-adequate-pediatric-cpr-technique-26-to-91-percent.md) [+M]
 
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): structuring the session's 30-minute core as cycled scenario attempts that pause on incorrect actions for directive feedback, restart, and close with performance-graph feedback, after an objectives/algorithm prebrief and baseline run
+
 ## Related Designs
 - 
 

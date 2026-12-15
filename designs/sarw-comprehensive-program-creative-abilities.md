@@ -41,6 +41,9 @@ The article's student academic and research work (SA&RW) program is "a continuou
 ### Claims
 - [Specialized Courses Single Problem System](specialized-courses-single-problem-system.md) [+M]
 
+## Patterns Used
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the whole specialized-course period as a progression from foundations through guided research tasks to independent, growing-in-complexity research projects that build research competence
+
 ## Related Designs
 - 
 

@@ -40,6 +40,9 @@ Teachy Mini is a generative social robot tutoring prototype built on the open-so
 - [Kbd Robot Perceived More Responsible Tutoring Behavior](../claims/kbd-robot-perceived-more-responsible-tutoring-behavior.md) [+M]
 - [Kbd Manipulation Check Behavioral Differences Transcripts](../claims/kbd-manipulation-check-behavioral-differences-transcripts.md) [+M]
 
+## Patterns Used
+- [AI Tutoring](../patterns/ai-tutoring.md): The design is a conversational software tutor (embodied robot) that runs a tutoring session over lecture content, adapting how much it gives away through state detection and state-specific scaffolding instructions while keeping the learner reasoning
+
 ## Related Designs
 
 - [RALL-E robot-assisted language learning prototype](ralle-robot-language-learning-prototype.md)

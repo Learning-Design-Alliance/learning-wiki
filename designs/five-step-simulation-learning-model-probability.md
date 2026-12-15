@@ -41,6 +41,9 @@ The article builds its learning environment on Cobb's 3R logic (randomize-repeat
 - [Simulation Group Prepost Gain](../claims/simulation-group-prepost-gain.md) [+M]
 - [Ancova Final Test Simulation Advantage](../claims/ancova-final-test-simulation-advantage.md) [+M]
 
+## Patterns Used
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): structuring each simulation activity so learners first commit to a prediction about the real-life probability problem, then observe actual outcomes by running the model and producing data, and finally reconcile prediction with results in the evaluation phase
+
 ## Related Designs
 - 
 

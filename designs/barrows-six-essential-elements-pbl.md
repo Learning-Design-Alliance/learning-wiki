@@ -41,6 +41,9 @@ The article presents PBL as a learner-centered instructional approach anchored i
 ### Claims
 - 
 
+## Patterns Used
+- [Problem-Based Learning](../patterns/problem-based-learning.md): structuring the pharmacy rotations as problem-first, tutor-facilitated small-group units in which self-directed learning follows engagement with authentic clinical problems
+
 ## Related Designs
 
 - [Problem-based learning as a student-centered approach organized around four key principles](pbl-four-principles-framework.md)

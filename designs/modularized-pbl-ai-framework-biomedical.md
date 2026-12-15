@@ -46,6 +46,9 @@ A four-module instructional architecture that embeds generative AI inside proble
 - [Genai Pbl Higher A Rates Fewer Low Grades](../claims/genai-pbl-higher-a-rates-fewer-low-grades.md) [+W]
 - [Pbl Ai Sixteen Publications High Peer Evaluations](../claims/pbl-ai-sixteen-publications-high-peer-evaluations.md) [+W]
 
+## Patterns Used
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): The design's module sequence runs the ask–acquire–appraise–apply cycle in its setting: authentic biomedical briefs anchor the problem, Problem Formation turns the brief into an answerable problem/question, Knowledge Inquiry Supported by AI gathers candidate sources and baseline knowledge, literature critique and team-instrumented debugging appraise and test that material, and Problem-Solving applies the findings to a prototype presented with peer review
+
 ## Related Designs
 
 - [Five-week modular online course structure following the Architecture of Engagement framework](architecture-of-engagement-modular-mentor-course.md)

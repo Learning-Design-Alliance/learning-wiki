@@ -40,6 +40,9 @@ The LSPPDM model is "a framework for teaching clinical skills" that sequences si
 - [Pal Lsppdm Higher Clinical Skills Course Scores](../claims/pal-lsppdm-higher-clinical-skills-course-scores.md) [+M]
 - [Pal Lsppdm After Department Skills Case Report Gains](../claims/pal-lsppdm-after-department-skills-case-report-gains.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its basic clinical skills course for medical residents through the Learn–See–Practice–Prove–Do–Maintain phases: advance study of videos and rating tables, teacher demonstration, peer-feedback practice, video assessment, real-patient performance on rotation, and ongoing maintenance via constant practice and staged examinations
+
 ## Related Designs
 - 
 

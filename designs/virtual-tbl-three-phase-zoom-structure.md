@@ -43,6 +43,9 @@ The article describes a virtual TBL implementation designed to mirror face-to-fa
 - [P3 Virtual Tbl Higher All Assessments](../claims/p3-virtual-tbl-higher-all-assessments.md) [+M]
 - [P1 Virtual Tbl Higher Irat Trat Lower Tapp](../claims/p1-virtual-tbl-higher-irat-trat-lower-tapp.md) [~M]
 
+## Patterns Used
+- [Team Based Learning](../patterns/team-based-learning.md): running TBL's readiness-assurance and team-application phases (iRAT/tRAT with immediate feedback, then team application exercises in constant teams of 4–6) in a virtual setting via Zoom breakout rooms and remotely administered tests
+
 ## Related Designs
 
 - [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)

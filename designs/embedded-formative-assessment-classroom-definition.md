@@ -41,6 +41,9 @@ The article adopts Black and Wiliam's definition of formative assessment as "enc
 ### Claims
 - [Instructor Response Linchpin Formative Assessment](../claims/instructor-response-linchpin-formative-assessment.md) [+M]
 
+## Patterns Used
+- [Formative Assessment](../patterns/formative-assessment.md): running classroom-embedded elicit–interpret–act cycles in which in-class activities surface student thinking and the instructor uses that information to modify subsequent instruction
+
 ## Related Designs
 - 
 

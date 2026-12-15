@@ -42,6 +42,9 @@ The article defines design-based learning (DBL) as "a methodological approach in
 - [Design Group Higher Intrinsic Motivation Than Reconstruction Biology](../claims/design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) [+M]
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](../claims/students-valued-independence-and-real-world-relevance.md) [+W]
 
+## Patterns Used
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The design's sequence runs the iterative design cycle's phases—clarifying a real-world problem, defining required characteristics, generating ideas from other domains, combining partial solutions into a product, and testing and optimizing it—as lower secondary pupils design solutions to real-world STEM problems
+
 ## Related Designs
 - 
 

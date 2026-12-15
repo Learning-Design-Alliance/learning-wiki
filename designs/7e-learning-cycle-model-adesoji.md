@@ -41,6 +41,9 @@ The 7E learning cycle is a constructivist, inquiry-based instructional model wit
 
 ### Claims
 
+## Patterns Used
+- [5E Instructional Model](../patterns/5e-instructional-model.md): The design's sequence runs the 5E constructivist cycle — eliciting prior ideas, hands-on exploration before formal explanation, elaboration, and evaluation — as the core of its seven-phase chemistry instruction, with elicit and extend added around the five phases
+
 ## Related Designs
 - 
 

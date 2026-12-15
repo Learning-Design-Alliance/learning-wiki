@@ -41,6 +41,9 @@ The article proposes a teaching model combining "'online MOOC pre–study and vi
 - [Mooc Virtual Simulation Higher Clinical Skills Assessment Scores](../claims/mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) [+M]
 - [Doubled Practice Attempts Correlate With Skills Scores](../claims/doubled-practice-attempts-correlate-with-skills-scores.md) [+M]
 
+## Patterns Used
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing basic surgical skills training from MOOC cognitive pre-learning through expert demonstration, feedback-rich virtual-simulation practice, skills assessment, and in-class hands-on performance
+
 ## Related Designs
 - 
 

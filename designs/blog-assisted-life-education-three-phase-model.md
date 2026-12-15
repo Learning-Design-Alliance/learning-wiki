@@ -42,6 +42,9 @@ The article proposes an ideal instructional model, shown in Figure 5, organized 
 
 ### Claims
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): its implementation sequence has students commit to their own blog publication, juxtapose it with other groups' posts, critique via comments, and revise their own work
+
 ## Related Designs
 
 - [Uschool blog platform with e-portfolio scoring for blog-assisted life education](uschool-blog-platform-eportfolio-element.md)

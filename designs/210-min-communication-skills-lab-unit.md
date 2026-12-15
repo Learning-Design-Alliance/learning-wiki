@@ -41,6 +41,9 @@ A mandatory communication training unit within a surgical skills lab for third-y
 ### Claims
 - 
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the communication lab as a session arc where theoretical preparation orients students before they enact history-taking and informed-consent role-plays, closed by 360° feedback that consolidates the experience
+
 ## Related Designs
 - 
 

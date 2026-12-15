@@ -39,6 +39,9 @@ An instructional routine in which the instructor selects short YouTube videos of
 ### Claims
 - [Youtube Integration Higher Efl Posttest Scores](../claims/youtube-integration-higher-efl-posttest-scores.md) [+M]
 
+## Patterns Used
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structuring the lesson around the shared YouTube video: pre-viewing discussion and PowerPoint outline, whole-class guided viewing on the data show, and post-viewing discussion, pair/group tasks, and student-selected video presentations
+
 ## Related Designs
 - 
 

@@ -42,6 +42,9 @@ A lesson-level design pattern in which students analyze segmented regions of a r
 ### Claims
 - [Parabola Fit Frame Rate Error Gravitational Acceleration](../claims/parabola-fit-frame-rate-error-gravitational-acceleration.md) [+M]
 
+## Patterns Used
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): linking the real free-fall video as a concrete world view with parabola-fit graphs and an overlaid computational model view, as students translate fitted mathematical values into nested-if model lines and compare the model against the real data and the three scientific graphs
+
 ## Related Designs
 - 
 

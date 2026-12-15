@@ -41,6 +41,9 @@ The CSQ approach combines Contextual Teaching and Learning, which relates subjec
 - [Csq Model More Effective Than Conventional](../claims/csq-model-more-effective-than-conventional.md) [+M]
 - [Positive Student Perception Csq Literary Sociology](../claims/positive-student-perception-csq-literary-sociology.md) [+M]
 
+## Patterns Used
+- [Context-Based Learning](../patterns/context-based-learning.md): running literary sociology instruction as CTL's contextual cycle—relating theory to students' daily-life and cultural contexts, inquiry and learning-community work on contextual problems, with authentic assessment
+
 ## Related Designs
 - 
 

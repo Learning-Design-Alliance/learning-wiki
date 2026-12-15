@@ -42,6 +42,9 @@ FRAC is a four-step feedback literacy script that guides students' processing of
 - [Interventions Raise Effective Adoption Rate](../claims/interventions-raise-effective-adoption-rate.md) [+M]
 - [Frac Shifts Revision Toward Deep Levels](../claims/frac-shifts-revision-toward-deep-levels.md) [+M]
 
+## Patterns Used
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Students commit their own essay drafts, then juxtapose them with external AI feedback and adjudicate it (Filter identifies the problem type, Reason judges validity/relevance) before revising adopted items (Act) and checking the result, repeated across the T1 and T2 feedback rounds with decision sheets
+
 ## Related Designs
 - 
 

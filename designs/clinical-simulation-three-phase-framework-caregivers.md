@@ -40,6 +40,9 @@ The review describes clinical simulation in health as an educational strategy th
 ### Claims
 - [Simulation Contributed Caregiver Home Care Preparation Review](../claims/simulation-contributed-caregiver-home-care-preparation-review.md) [+W]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring its caregiver-training simulation as the same three-phase arc — briefing participants on scenario objectives and roles (preparation/pre-briefing), running the simulated case (participation), and closing with reflective discussion (debriefing)
+
 ## Related Designs
 
 - [Simulation setting design framework: construction, application and assessment stages with briefing, intrassimulation and debriefing](simulation-setting-design-stages-framework.md)

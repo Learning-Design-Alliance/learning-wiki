@@ -44,6 +44,10 @@ A structured in-service training program implemented September–October 2023 in
 - [Adverse events during circulating nursing work were lower after BOPPPS-integrated simulation training than before, in one uncontrolled pre-post study](../claims/adverse-events-decline-after-boppps-simulation.md) [+W]
 - [Mandated multi-role rotation and full attendance in the participatory simulation phase achieved complete learner engagement](../claims/multi-role-rotation-full-engagement.md) [+W]
 
+## Patterns Used
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structuring the whole in-service training session as a BOPPPS loop—bridge-in, explicit objectives learners internalize, pre-assessment via the five lowest-scoring ability items, scenario simulation as participatory learning, post-assessment with the ability form and execution checklist, and a closing summary
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each scenario case as a fixed arc in which nurses are oriented to objectives and surgical-team roles, enact the realistic circulating-nurse scenario in the real operating room while observers watch, and close with three-tiered guided debriefing plus self-assessment and peer review
+
 ## Related Designs
 
 - [BOPPPS-based pre-anesthesia care workshop with pre-class preparation, scenario-based participatory learning, and real-time feedback](boppps-pre-anesthesia-workshop-design.md)

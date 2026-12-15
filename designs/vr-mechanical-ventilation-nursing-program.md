@@ -43,6 +43,9 @@ A VR simulation program for mechanical ventilation nursing care, developed throu
 - [Vr Ventilation Self Efficacy Interaction Effect](../claims/vr-ventilation-self-efficacy-interaction-effect.md) [+M]
 - [Vr Ventilation Clinical Reasoning Interaction Effect](../claims/vr-ventilation-clinical-reasoning-interaction-effect.md) [+M]
 
+## Patterns Used
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring the VR session as an orientation to the scenario and equipment (prebrief), a 15-minute immersive VR simulation managing a ventilator alarm case (enact), and a 20-minute structured debriefing centered on the scenario algorithm (debrief)
+
 ## Related Designs
 - 
 
