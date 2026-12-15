@@ -1,0 +1,501 @@
+# Levin & Druyan (1993): sociocognitive transaction among peers on two speed problems,
+# one development-prone (autonomous motion) and one evoking the single-object/single-
+# motion misconception (common carrier).
+#
+# Recorded: Table 4 (p. 1580), the shares of the 120 transaction-group children who,
+# during the group discussion, kept their pretest response, gave a mixed response, or
+# gave a different one, by problem and by pretest response (linear or nonlinear). The
+# table prints a percentage and a count in each cell; both are kept. Nothing else from
+# the article is recorded yet (see not_yet_extracted).
+#
+# Groups were of four same-grade children; 14 of 30 groups never reached agreement on
+# the common carrier problem (5 of 30 on autonomous motion).
+#
+# Read from the publisher's full text (a scanned copy whose text layer is legible for
+# Table 4).
+
+schema_version: 2
+study:
+  key: levin-1993
+  citation: 'Levin, I., & Druyan, S. (1993). When sociocognitive transaction among peers fails: The case
+    of misconceptions in science. Child Development, 64(5), 1571–1591.'
+  doi: 10.2307/1131553
+  design:
+    family: quasi-experimental
+    design_detail: >-
+      Twelve same-grade children pretested individually each day were divided into three groups of four
+      matched on the variety of their pretest responses, and each group was assigned to one of three conditions:
+      videotaped group transaction (discussion to consensus), individual multiple-choice testing, or no
+      intervention. Individual immediate posttest with two transfer problems, and a delayed posttest 2
+      to 3 months later. The article does not say the assignment of groups to conditions was random, so
+      a randomized design is not inferred.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-15'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: confidence-adherence-response-type-by-problem
+  bearing: supports
+  anchor: levin-1993
+evidence_base:
+  unit: participants
+  size:
+    value: 360
+    unit: participants
+  additional_sizes:
+  - value: 30
+    unit: other
+    note: groups of four per condition (transaction groups discussing to consensus)
+  - value: 350
+    unit: participants
+    note: children present at the delayed posttest
+  population:
+    description: Sixth, eighth and tenth graders (120 per grade) from schools in middle-middle to upper-middle
+      SES neighbourhoods in Israel.
+    age_or_stage: grades 6, 8 and 10; mean ages 11-9, 13-9 and 15-10 (years-months)
+  context:
+    setting: Problems shown on a computer display; groups discussed seated facing the computer and each
+      other; transaction lasted M 5.1 min (autonomous motion) and 6.9 min (common carrier)
+  arms:
+  - id: transaction
+    description: Groups of four (two boys, two girls) declare judgments in turn, then discuss freely to
+      reach consensus; the experimenter proposed the opposite judgment when the group agreed at once
+    size:
+      value: 120
+      unit: participants
+  - id: multiple-choice-test
+    description: Individual multiple-choice test with four explanation-backed judgments per problem
+    size:
+      value: 120
+      unit: participants
+  - id: no-intervention
+    description: No intervention between pretest and posttest
+    size:
+      value: 120
+      unit: participants
+comparisons:
+- id: transaction-vs-others
+  kind: between-groups
+  index_arm: transaction
+  reference_arm:
+  - multiple-choice-test
+  - no-intervention
+  description: Pretest-to-posttest change after transaction against the other two conditions (Tables 2-3;
+    not yet recorded as observations).
+observations:
+- id: autonomous-linear-pretest-same-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 60
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction the same response as on the pretest
+    measure: Share of transaction-group children with a linear pretest response on the autonomous motion
+      (development-prone) problem who gave the same response as on the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 97
+    unit: percent of subjects
+    note: 58 of 60 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: autonomous motion- pretest response: Linear (n = 60) .................... 97
+    (58) 3 (2) 0 (0) Nonlinear (n = 60) .............. 7 (4) 40 (24) 53 (32)'
+  source_location: Table 4, p. 1580
+- id: autonomous-linear-pretest-mixed-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 60
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a mixed response
+    measure: Share of transaction-group children with a linear pretest response on the autonomous motion
+      (development-prone) problem who gave a mixed response during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 3
+    unit: percent of subjects
+    note: 2 of 60 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: autonomous motion- pretest response: Linear (n = 60) .................... 97
+    (58) 3 (2) 0 (0) Nonlinear (n = 60) .............. 7 (4) 40 (24) 53 (32)'
+  source_location: Table 4, p. 1580
+- id: autonomous-linear-pretest-different-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 60
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a different response from the pretest
+    measure: Share of transaction-group children with a linear pretest response on the autonomous motion
+      (development-prone) problem who gave a different response from the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 0
+    unit: percent of subjects
+    note: 0 of 60 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: autonomous motion- pretest response: Linear (n = 60) .................... 97
+    (58) 3 (2) 0 (0) Nonlinear (n = 60) .............. 7 (4) 40 (24) 53 (32)'
+  source_location: Table 4, p. 1580
+- id: autonomous-nonlinear-pretest-same-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 60
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction the same response as on the pretest
+    measure: Share of transaction-group children with a nonlinear pretest response on the autonomous motion
+      (development-prone) problem who gave the same response as on the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 7
+    unit: percent of subjects
+    note: 4 of 60 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: autonomous motion- pretest response: Linear (n = 60) .................... 97
+    (58) 3 (2) 0 (0) Nonlinear (n = 60) .............. 7 (4) 40 (24) 53 (32)'
+  source_location: Table 4, p. 1580
+- id: autonomous-nonlinear-pretest-mixed-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 60
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a mixed response
+    measure: Share of transaction-group children with a nonlinear pretest response on the autonomous motion
+      (development-prone) problem who gave a mixed response during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 40
+    unit: percent of subjects
+    note: 24 of 60 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: autonomous motion- pretest response: Linear (n = 60) .................... 97
+    (58) 3 (2) 0 (0) Nonlinear (n = 60) .............. 7 (4) 40 (24) 53 (32)'
+  source_location: Table 4, p. 1580
+- id: autonomous-nonlinear-pretest-different-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 60
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a different response from the pretest
+    measure: Share of transaction-group children with a nonlinear pretest response on the autonomous motion
+      (development-prone) problem who gave a different response from the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 53
+    unit: percent of subjects
+    note: 32 of 60 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: autonomous motion- pretest response: Linear (n = 60) .................... 97
+    (58) 3 (2) 0 (0) Nonlinear (n = 60) .............. 7 (4) 40 (24) 53 (32)'
+  source_location: Table 4, p. 1580
+- id: carrier-linear-pretest-same-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 26
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction the same response as on the pretest
+    measure: Share of transaction-group children with a linear pretest response on the common carrier
+      (misconception) problem who gave the same response as on the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 27
+    unit: percent of subjects
+    note: 7 of 26 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: common carrier- pretest response: Linear (n = 26) .................... 27 (7)
+    42 (11) 31 (8) Nonlinear (n = 94) .............. 68 (64) 26 (24) 6 (6)'
+  source_location: Table 4, p. 1580
+- id: carrier-linear-pretest-mixed-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 26
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a mixed response
+    measure: Share of transaction-group children with a linear pretest response on the common carrier
+      (misconception) problem who gave a mixed response during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 42
+    unit: percent of subjects
+    note: 11 of 26 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: common carrier- pretest response: Linear (n = 26) .................... 27 (7)
+    42 (11) 31 (8) Nonlinear (n = 94) .............. 68 (64) 26 (24) 6 (6)'
+  source_location: Table 4, p. 1580
+- id: carrier-linear-pretest-different-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 26
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a different response from the pretest
+    measure: Share of transaction-group children with a linear pretest response on the common carrier
+      (misconception) problem who gave a different response from the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 31
+    unit: percent of subjects
+    note: 8 of 26 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: common carrier- pretest response: Linear (n = 26) .................... 27 (7)
+    42 (11) 31 (8) Nonlinear (n = 94) .............. 68 (64) 26 (24) 6 (6)'
+  source_location: Table 4, p. 1580
+- id: carrier-nonlinear-pretest-same-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 94
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction the same response as on the pretest
+    measure: Share of transaction-group children with a nonlinear pretest response on the common carrier
+      (misconception) problem who gave the same response as on the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 68
+    unit: percent of subjects
+    note: 64 of 94 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: common carrier- pretest response: Linear (n = 26) .................... 27 (7)
+    42 (11) 31 (8) Nonlinear (n = 94) .............. 68 (64) 26 (24) 6 (6)'
+  source_location: Table 4, p. 1580
+- id: carrier-nonlinear-pretest-mixed-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 94
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a mixed response
+    measure: Share of transaction-group children with a nonlinear pretest response on the common carrier
+      (misconception) problem who gave a mixed response during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 26
+    unit: percent of subjects
+    note: 24 of 94 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: common carrier- pretest response: Linear (n = 26) .................... 27 (7)
+    42 (11) 31 (8) Nonlinear (n = 94) .............. 68 (64) 26 (24) 6 (6)'
+  source_location: Table 4, p. 1580
+- id: carrier-nonlinear-pretest-different-during-transaction
+  arm_ref: transaction
+  sample:
+    value: 94
+    unit: participants
+  outcome:
+    construct: Adherence to one's pretest response during peer discussion
+    source_language: providing during transaction a different response from the pretest
+    measure: Share of transaction-group children with a nonlinear pretest response on the common carrier
+      (misconception) problem who gave a different response from the pretest during the group discussion
+    scale: percent of subjects
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the group transaction, after the individual pretest
+  result:
+    measure_type: probability
+    estimate: 6
+    unit: percent of subjects
+    note: 6 of 94 children. 'Nonlinear' pools the non-passing-based and single-object 'same speed' responses;
+      'linear' is the 'outer faster' response.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'Problem: common carrier- pretest response: Linear (n = 26) .................... 27 (7)
+    42 (11) 31 (8) Nonlinear (n = 94) .............. 68 (64) 26 (24) 6 (6)'
+  source_location: Table 4, p. 1580
+not_yet_extracted:
+- Pretest response distributions by condition and grade (pp. 1576-1577).
+- 'Tables 2-3: percentages and numbers progressing and regressing from pretest to immediate and delayed
+  posttests, by condition and problem.'
+- Conflict analyses (interpersonal and intrapersonal conflict and change) and the structural model of
+  change.

@@ -1,0 +1,535 @@
+# Wu, Guo, Yang, Zhao & Guo (2021): the longitudinal relationship between academic
+# self-concept (ASC) and achievement, a meta-analysis of 68 studies.
+#
+# Recorded: the one-stage MASEM (OSMASEM) cross-lagged paths (Fig. 3, N = 55 studies);
+# the separate robust-variance (RVE) analyses of each controlled path (Table 2), with
+# their Q and I2; the age strata of each path with the CIs printed on p. 1768; and the
+# standardized-test stratum of each path (Tables 3-4). The other moderator cells are
+# kept as reported moderators or listed under not_yet_extracted.
+#
+# Effect sizes are the authors' own: standardized cross-lagged regression coefficients
+# computed per study from three correlations, Fisher-z transformed for pooling and
+# printed as beta. Nothing here is converted. The tables give N (studies) and k
+# (independent samples); stratum cells give only a t/F and its df, so their k is
+# recorded as unreported.
+#
+# Read from the publisher's full text (pp. 1749-1778).
+
+schema_version: 2
+study:
+  key: wu-2021
+  citation: Wu, H., Guo, Y., Yang, Y., Zhao, L., & Guo, C. (2021). A meta-analysis of the longitudinal
+    relationship between academic self-concept and academic achievement. Educational Psychology Review,
+    33(4), 1749–1778.
+  doi: 10.1007/s10648-021-09600-1
+  design:
+    family: meta-analysis
+    design_detail: >-
+      Meta-analysis of longitudinal studies measuring academic self-concept and achievement at two or
+      more waves. Per study, cross-lagged standardized regression coefficients were computed from the
+      concurrent, stability and cross-lagged correlations; pooled by one-stage meta-analytic SEM (studies
+      measuring both constructs twice) and, path by path, by random-effects robust variance estimation
+      with Fisher-z transformed coefficients. Moderators tested by t and F tests with small-sample corrections
+      (clubSandwich).
+  synthesis:
+    model: Random-effects robust variance estimation (robumeta, rho = .80); one-stage MASEM (metaSEM)
+    heterogeneity_statistic: Q and I2
+    search:
+      databases:
+      - PsycINFO
+      - PubMed
+      - Web of Science
+      - ERIC
+      - Google Scholar
+      - ProQuest Dissertations and Theses
+      date_range: No date restriction; final search November 2020
+      records_screened: 1725
+      records_included: 68
+    inclusion:
+    - ASC and achievement assessed with continuous, explicit measures
+    - Measure conforms to the definition of ASC (academic self-efficacy and self-esteem excluded)
+    - Longitudinal design; for OSMASEM both constructs at two time points
+    - Sufficient information to compute effect sizes; English only
+    data_handling:
+    - Of 18 studies with overlapping samples, nine retained
+    - Outliers by standardized residuals above 1.96, retained when Cook's distance showed no influence
+    - Authors of 19 studies contacted for missing data; no replies
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-15'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: achievement-predicts-later-asc-meta-analysis
+  bearing: supports
+  anchor: wu-et-al-2021
+- claim: asc-predicts-later-achievement-meta-analysis
+  bearing: supports
+  anchor: wu-et-al-2021
+- claim: age-moderates-achievement-to-asc
+  bearing: supports
+  anchor: wu-et-al-2021
+- claim: moderators-of-asc-to-achievement
+  bearing: supports
+  anchor: wu-et-al-2021
+evidence_base:
+  unit: studies
+  size:
+    value: 68
+    unit: studies
+  additional_sizes:
+  - value: 72
+    unit: other
+    note: independent samples
+  - value: 240
+    unit: effect-sizes
+    note: effect sizes aggregated
+  - value: 1725
+    unit: reports
+    note: abstracts scanned
+  population:
+    description: Students in longitudinal ASC studies published 1981-2020, mostly in the US (33.8%), Germany
+      (17.6%), China (10.3%), Canada and Australia (5.9% each); sample sizes 43 to 14,985 (M 1,538, Mdn
+      546); 47.17% female on average.
+    age_or_stage: Mean age at first assessment 6.60 to 20.50 across samples; coded childhood, adolescence
+      or adulthood
+    age:
+      unit: years
+      min: 6.6
+      max: 20.5
+      mean: 12.19
+      median: 12.2
+      sd: 2.92
+      note: Over the samples' mean ages at the first assessment, not over individuals.
+  context:
+    setting: School and university samples followed over time; no intervention
+  variation:
+  - dimension: Lag between waves
+    distribution: 3 to 66 months, M 20.62, SD 13.46, Mdn 18
+  - dimension: Domain
+    distribution: 58.8% of studies verbal or mathematical; the rest general ASC and achievement
+  - dimension: Publication year
+    distribution: 1981 to 2020, median 2011
+  arms: []
+comparisons:
+- id: osmasem-cross-lag
+  kind: none
+  description: Cross-lagged panel model fitted by one-stage MASEM to the 55 studies measuring both constructs
+    at two waves; no contrast between configurations.
+- id: achievement-to-asc
+  kind: none
+  description: Earlier achievement predicting later ASC, controlling earlier ASC, pooled across studies;
+    no contrast between configurations.
+- id: asc-to-achievement
+  kind: none
+  description: Earlier ASC predicting later achievement, controlling earlier achievement, pooled across
+    studies; no contrast between configurations.
+observations:
+- id: osmasem-achievement-to-asc
+  comparison_ref: osmasem-cross-lag
+  sample:
+    value: 55
+    unit: studies
+  outcome:
+    construct: Academic self-concept at the later wave
+    source_language: the effect of achievement on ASC
+    measure: Later-wave academic self-concept regressed on earlier achievement, controlling earlier ASC
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time: &id001
+    label: later wave; lags 3 to 66 months across studies (M 20.62, Mdn 18)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.16
+    p_value: < 0.01
+    k:
+      value: 55
+      unit: studies
+    model: One-stage meta-analytic SEM (metaSEM / OpenMx), cross-lagged panel model
+    note: 'Same model: ASC stability beta .45, achievement stability beta .64, concurrent correlations
+      .35 (T1) and .13 (T2). Fig. 3 prints the path as 0.16*** (0.01).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: achievement predicted ASC, β = 0.16, p < 0.01; and ASC predicted achievement, β = 0.08,
+    p < 0.01 (see Fig. 3), supporting the REM.
+  source_location: Results, Primary Analyses, p. 1763; Fig. 3
+- id: osmasem-asc-to-achievement
+  comparison_ref: osmasem-cross-lag
+  sample:
+    value: 55
+    unit: studies
+  outcome:
+    construct: Academic achievement at the later wave
+    source_language: the effect of ASC on achievement
+    measure: Later-wave achievement (standardized tests, grades or teacher ratings) regressed on earlier
+      ASC, controlling earlier achievement
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.08
+    p_value: < 0.01
+    k:
+      value: 55
+      unit: studies
+    model: One-stage meta-analytic SEM (metaSEM / OpenMx), cross-lagged panel model
+    note: Fig. 3 prints the path as 0.08*** (0.01).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: achievement predicted ASC, β = 0.16, p < 0.01; and ASC predicted achievement, β = 0.08,
+    p < 0.01 (see Fig. 3), supporting the REM.
+  source_location: Results, Primary Analyses, p. 1763; Fig. 3
+- id: rve-achievement-to-asc
+  comparison_ref: achievement-to-asc
+  sample:
+    value: 61
+    unit: studies
+  outcome:
+    construct: Academic self-concept at the later wave
+    source_language: the effect of achievement on ASC
+    measure: Later-wave academic self-concept regressed on earlier achievement, controlling earlier ASC
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.15
+    ci_lower: 0.12
+    ci_upper: 0.18
+    interval_type: confidence
+    p_value: < 0.01
+    k:
+      value: 61
+      unit: studies
+    heterogeneity:
+      statistic: I2
+      value: 92.21
+      unit: percent
+      interpretation: Q(60) = 874.78, p < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: 65 independent samples. Uncontrolled prospective correlation achievement -> ASC r = .35 [.31,
+      .40] (Table 2). Egger's test t(59) = -2.53, p = .02; trim-and-fill estimated no missing studies.
+  moderators:
+    reported:
+    - variable: Student age (childhood vs adolescence)
+      relationship: Stronger in childhood than adolescence
+      source_quote: student age significantly moderated the effect of achievement on ASC, t (54.5) = -
+        2.26, p = 0.03.
+    - variable: Type of achievement measure
+      relationship: Not a significant moderator of this path (tests .14, grades .16, teacher rating .18)
+      source_quote: Standard tests 0.14 26.43 < 0.01 Grades 0.16 31.84 < 0.01 Teacher-rating 0.18 3 0.04
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: the effect of achievement on ASC (β= 0.15, p < 0.01, 95% CI [0.12, 0.18]) was larger than
+    the effect of ASC on achievement (β= 0.09, p < 0.01, 95% CI [0.07, 0.11])
+  source_location: Results, Primary Analyses, p. 1763; Table 2, p. 1762; heterogeneity p. 1763
+- id: rve-asc-to-achievement
+  comparison_ref: asc-to-achievement
+  sample:
+    value: 62
+    unit: studies
+  outcome:
+    construct: Academic achievement at the later wave
+    source_language: the effect of ASC on achievement
+    measure: Later-wave achievement (standardized tests, grades or teacher ratings) regressed on earlier
+      ASC, controlling earlier achievement
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.09
+    ci_lower: 0.07
+    ci_upper: 0.11
+    interval_type: confidence
+    p_value: < 0.01
+    k:
+      value: 62
+      unit: studies
+    heterogeneity:
+      statistic: I2
+      value: 85.2
+      unit: percent
+      interpretation: Q(61) = 372.51, p < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: 66 independent samples. Uncontrolled prospective correlation ASC -> achievement r = .35 [.31,
+      .39] (Table 2). Egger's test t(60) = -0.78, p = .44; trim-and-fill estimated no missing studies.
+  moderators:
+    reported:
+    - variable: Student age (childhood vs adolescence)
+      relationship: Stronger in adolescence than childhood
+      source_quote: The first was student age, t (49) = 2.85, p = 0.006.
+    - variable: Student achievement level
+      relationship: Weaker for low-achieving (.01) than typical-achieving (.11) students
+      source_quote: The effect sizes for low-achieving students (β = 0.01, p < 0.01) were significantly
+        weaker than typical-achieving students (β = 0.11, p < 0.01).
+    - variable: Type of achievement measure
+      relationship: Smallest with standardized tests (.06), larger with grades (.13) and teacher ratings
+        (.10)
+      source_quote: when achievement measurement used standardized tests, the effect of ASC on achievement
+        was minimal (β = 0.06, p < 0.01), compared to grades (β = 0.13, p < 0.01) and teacher-rating (β
+        = 0.10, p < 0.01).
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: the effect of achievement on ASC (β= 0.15, p < 0.01, 95% CI [0.12, 0.18]) was larger than
+    the effect of ASC on achievement (β= 0.09, p < 0.01, 95% CI [0.07, 0.11])
+  source_location: Results, Primary Analyses, p. 1763; Table 2, p. 1762; moderators p. 1765
+- id: childhood-achievement-to-asc
+  comparison_ref: achievement-to-asc
+  outcome:
+    construct: Academic self-concept at the later wave
+    source_language: the effect of achievement on ASC
+    measure: Later-wave academic self-concept regressed on earlier achievement, controlling earlier ASC
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.18
+    ci_lower: 0.15
+    ci_upper: 0.22
+    interval_type: confidence
+    p_value: < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: Samples coded childhood (development phase, inferred from grade where age was not given). The
+      table prints the stratum's df as 27.7; the number of studies in the stratum is not printed. No adulthood
+      estimate (too few studies).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: in childhood, the effect of achievement on ASC (β= 0.18, p < 0.01, 95% CI [0.15, 0.22])
+    was stronger than the effect of ASC on achievement (β= 0.06, p < 0.01, 95% CI [0.04, 0.08]); when
+    students entered adolescence, the effect of achievement on ASC (β= 0.12, p < 0.01, 95% CI [0.09, 0.16])
+    was almost the same as it was vice-versa (β= 0.11, p < 0.01, 95% CI [0.08, 0.14])
+  source_location: Difference in the Relationship Between ASC and Achievement, p. 1768; Tables 3-4 (pp.
+    1766-1767)
+- id: adolescence-achievement-to-asc
+  comparison_ref: achievement-to-asc
+  outcome:
+    construct: Academic self-concept at the later wave
+    source_language: the effect of achievement on ASC
+    measure: Later-wave academic self-concept regressed on earlier achievement, controlling earlier ASC
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.12
+    ci_lower: 0.09
+    ci_upper: 0.16
+    interval_type: confidence
+    p_value: < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: Samples coded adolescence (development phase, inferred from grade where age was not given).
+      The table prints the stratum's df as 28.3; the number of studies in the stratum is not printed.
+      No adulthood estimate (too few studies).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: in childhood, the effect of achievement on ASC (β= 0.18, p < 0.01, 95% CI [0.15, 0.22])
+    was stronger than the effect of ASC on achievement (β= 0.06, p < 0.01, 95% CI [0.04, 0.08]); when
+    students entered adolescence, the effect of achievement on ASC (β= 0.12, p < 0.01, 95% CI [0.09, 0.16])
+    was almost the same as it was vice-versa (β= 0.11, p < 0.01, 95% CI [0.08, 0.14])
+  source_location: Difference in the Relationship Between ASC and Achievement, p. 1768; Tables 3-4 (pp.
+    1766-1767)
+- id: childhood-asc-to-achievement
+  comparison_ref: asc-to-achievement
+  outcome:
+    construct: Academic achievement at the later wave
+    source_language: the effect of ASC on achievement
+    measure: Later-wave achievement (standardized tests, grades or teacher ratings) regressed on earlier
+      ASC, controlling earlier achievement
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.06
+    ci_lower: 0.04
+    ci_upper: 0.08
+    interval_type: confidence
+    p_value: < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: Samples coded childhood (development phase, inferred from grade where age was not given). The
+      table prints the stratum's df as 23.9; the number of studies in the stratum is not printed. No adulthood
+      estimate (too few studies).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: in childhood, the effect of achievement on ASC (β= 0.18, p < 0.01, 95% CI [0.15, 0.22])
+    was stronger than the effect of ASC on achievement (β= 0.06, p < 0.01, 95% CI [0.04, 0.08]); when
+    students entered adolescence, the effect of achievement on ASC (β= 0.12, p < 0.01, 95% CI [0.09, 0.16])
+    was almost the same as it was vice-versa (β= 0.11, p < 0.01, 95% CI [0.08, 0.14])
+  source_location: Difference in the Relationship Between ASC and Achievement, p. 1768; Tables 3-4 (pp.
+    1766-1767)
+- id: adolescence-asc-to-achievement
+  comparison_ref: asc-to-achievement
+  outcome:
+    construct: Academic achievement at the later wave
+    source_language: the effect of ASC on achievement
+    measure: Later-wave achievement (standardized tests, grades or teacher ratings) regressed on earlier
+      ASC, controlling earlier achievement
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.11
+    ci_lower: 0.08
+    ci_upper: 0.14
+    interval_type: confidence
+    p_value: < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: Samples coded adolescence (development phase, inferred from grade where age was not given).
+      The table prints the stratum's df as 29.7; the number of studies in the stratum is not printed.
+      No adulthood estimate (too few studies).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: in childhood, the effect of achievement on ASC (β= 0.18, p < 0.01, 95% CI [0.15, 0.22])
+    was stronger than the effect of ASC on achievement (β= 0.06, p < 0.01, 95% CI [0.04, 0.08]); when
+    students entered adolescence, the effect of achievement on ASC (β= 0.12, p < 0.01, 95% CI [0.09, 0.16])
+    was almost the same as it was vice-versa (β= 0.11, p < 0.01, 95% CI [0.08, 0.14])
+  source_location: Difference in the Relationship Between ASC and Achievement, p. 1768; Tables 3-4 (pp.
+    1766-1767)
+- id: tests-achievement-to-asc
+  comparison_ref: achievement-to-asc
+  outcome:
+    construct: Academic self-concept at the later wave
+    source_language: the effect of achievement on ASC
+    measure: Later-wave academic self-concept regressed on earlier achievement, controlling earlier ASC;
+      samples whose achievement was a standardized test
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.14
+    p_value: < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: Stratum of the type-of-achievement-measure moderator; df 26.43; no CI and no stratum k printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Standard tests 0.14 26.43 < 0.01
+  source_location: Table 3, p. 1766
+- id: tests-asc-to-achievement
+  comparison_ref: asc-to-achievement
+  outcome:
+    construct: Academic achievement at the later wave
+    source_language: the effect of ASC on achievement
+    measure: Later-wave achievement (standardized tests, grades or teacher ratings) regressed on earlier
+      ASC, controlling earlier achievement; samples whose achievement was a standardized test
+    scale: standardized cross-lagged regression coefficient (beta)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.06
+    p_value: < 0.01
+    model: Random-effects, robust variance estimation (robumeta), rho = .80
+    note: Stratum of the type-of-achievement-measure moderator; df 30.12; no CI and no stratum k printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Standard tests 0.06 30.12 < 0.01
+  source_location: Table 4, p. 1767
+not_yet_extracted:
+- Table 2 concurrent and uncontrolled prospective correlations (T1 .40 [.35, .44], T2 .43 [.38, .49])
+  as observations of their own.
+- Table 3-4 strata for achievement level, domain, match of domain specificity, time lag, variable type,
+  sample type and publication year (only those quoted as moderators above are kept).
+- 'Coder agreement on 34 double-coded articles: ICC > .95 (continuous) and kappa > .97 (categorical),
+  printed only as bounds; Online Resources 1-2 not read.'

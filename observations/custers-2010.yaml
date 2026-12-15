@@ -1,0 +1,134 @@
+# Custers (2010): long-term retention of basic science knowledge, a narrative review of
+# retention studies in general education (Table 1) and in medical education (Table 2).
+#
+# Recorded: the review's summary of retention after about one year and two years, as
+# the author words it (a qualitative observation, since no figure is pooled), and the
+# author's judgement that 70% retention after a one-year interval is the modal value
+# across the educational studies. Neither is a pooled estimate; nothing is computed
+# here. The per-study rows of Tables 1-2 are not recorded (their text layer is printed
+# reversed in the copy read).
+#
+# evidence_base.size counts the eleven educational studies the review names for its
+# one-year range (p. 117); the review's tables hold more studies, not counted here.
+#
+# Read from the publisher's full text (pp. 109-128).
+
+schema_version: 2
+study:
+  key: custers-2010
+  citation: 'Custers, E. J. F. M. (2010). Long-term retention of basic science knowledge: A review study.
+    Advances in Health Sciences Education, 15(1), 109–128. Published online 15 February 2008.'
+  doi: 10.1007/s10459-008-9101-y
+  design:
+    family: other
+    design_detail: >-
+      Narrative review of long-term retention studies: experimental, educational (pre-test, course, retention
+      test after a retention interval) and naturalistic cross-sectional studies, with tables of educational
+      studies (Table 1) and of basic-science retention studies in medical education (Table 2). No search
+      protocol and no pooled estimate.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-15'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: two-thirds-retention-after-one-year
+  bearing: supports
+  anchor: custers-2010
+- claim: ebbinghaus-curve-meaningful-material
+  bearing: supports
+  anchor: custers-2010
+evidence_base:
+  unit: studies
+  size:
+    value: 11
+    unit: studies
+  additional_sizes: []
+  population:
+    description: Students in school, college and medical-school courses in the reviewed studies, from
+      the 1920s on
+    age: unreported
+  context:
+    setting: Course knowledge tested after retention intervals of months to years, mostly without control
+      for use during the interval
+  arms: []
+comparisons:
+- id: retention-over-interval
+  kind: none
+  description: Retention after a nonuse interval, summarized across reviewed studies; no contrast between
+    configurations.
+observations:
+- id: one-and-two-year-retention-summary
+  comparison_ref: retention-over-interval
+  outcome: &id001
+    construct: Retention of course knowledge over a nonuse interval
+    source_language: retention of knowledge gained in school or college courses
+    measure: Delayed test score relative to the score at the end of the course, as each reviewed study
+      measured it
+    scale: percent of knowledge retained
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: retention intervals of about one and two years
+  result:
+    measure_type: qualitative
+    finding: Across general-education and medical-education studies, about two-thirds to three-fourths
+      of knowledge is retained after one year, falling to slightly below fifty percent in the following
+      year.
+    collection_method: narrative review of published retention studies
+  moderators:
+    reported:
+    - variable: Basic science discipline
+      relationship: Retention differs between disciplines (pharmacology above 100% in three studies; biochemistry
+        more vulnerable)
+      source_quote: From Table 2, it can be read that different basic sciences yield different retention
+        results.
+    candidate:
+    - Rehearsal or use of the knowledge during the retention interval, which most reviewed studies did
+      not control
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: The results of the review, in the general educational domain as well as in medical education,
+    suggest that approximately two-third to three-fourth of knowledge will be retained after one year,
+    with a further decrease to slightly below fifty percent in the next year.
+  source_location: Abstract, p. 109; Discussion, p. 123
+- id: modal-one-year-retention-educational-studies
+  comparison_ref: retention-over-interval
+  outcome: *id001
+  sample:
+    value: 11
+    unit: studies
+  time:
+    label: retention interval of about one year
+    offset:
+      value: 1
+      unit: years
+      from: end of the course
+  result:
+    measure_type: probability
+    estimate: 70
+    unit: percent of knowledge retained
+    note: The author's judgement of the modal value across eleven cited educational studies whose results
+      lie between two-thirds and three-fourths; not a pooled or averaged estimate.
+    interpretation: Studies beyond one year report further decreases, down to 30% retention of high school
+      chemistry after four years.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: it is not unlikely that 70% retention after an RI of one year can be considered the modal
+    retention value.
+  source_location: Educational studies, p. 117
+not_yet_extracted:
+- Per-study rows of Table 1 (educational studies) and Table 2 (basic-science retention in medical education);
+  the copy's text layer prints them reversed.

@@ -1,0 +1,150 @@
+# Pyc & Rawson (2009), Experiment 2: the retrieval effort hypothesis. Swahili-English
+# word pairs practised to criterion (1 to 10 correct retrievals) with short or long
+# intervals (ISI) between practice trials; cued-recall final test after 25 minutes.
+#
+# Recorded: the final-test means for the long-ISI and short-ISI groups (pooled over the
+# contracting and fixed schedules and the seven criterion levels) with their SEs, and
+# the ANOVA main effect of ISI (Table 4). The means are two observations; no difference
+# or standardized effect is computed. Experiment 1 is listed under not_yet_extracted.
+#
+# Read from the published article as typeset (the authors' personal copy of the
+# Elsevier PDF, pp. 437-447).
+
+schema_version: 2
+study:
+  key: pyc-2009-exp2
+  citation: 'Pyc, M. A., & Rawson, K. A. (2009). Testing the retrieval effort hypothesis: Does greater
+    difficulty correctly recalling information lead to higher levels of memory? Journal of Memory and
+    Language, 60(4), 437–447.'
+  doi: 10.1016/j.jml.2009.01.004
+  design:
+    family: other
+    design_detail: >-
+      Experiment 2 of two. 2 (contracting vs fixed ISI schedule) x 2 (short vs long ISI) between-participants
+      x 7 (criterion level 1, 3, 5, 6, 7, 8 or 10 correct retrievals, counterbalanced lists) within-participants
+      design. The article names the between-participant manipulations but does not describe how participants
+      were assigned to groups; the record therefore names no randomized family.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-15'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: longer-isi-between-correct-retrievals-higher-final-recall
+  bearing: supports
+  anchor: mary-a-pyc-2009
+evidence_base:
+  unit: participants
+  size:
+    value: 98
+    unit: participants
+  additional_sizes:
+  - value: 1
+    unit: participants
+    note: excluded for learning fewer than half the items to criterion
+  - value: 70
+    unit: items
+    note: Swahili-English translation pairs, ten per criterion level
+  population:
+    description: Undergraduates at Kent State University, for course credit or pay
+    age_or_stage: undergraduates
+    age: unreported
+  context:
+    setting: Computer-paced laboratory session; test-restudy practice until each item reached its criterion;
+      up to 90 minutes of practice
+  arms:
+  - id: long-isi
+    description: Long ISI (34 items, about 6 minutes, at the outset of the contracting schedule; 29 items
+      held constant in the fixed schedule)
+  - id: short-isi
+    description: Short ISI (six items, about 1 minute, at the outset of the contracting schedule; four
+      items held constant in the fixed schedule)
+comparisons:
+- id: long-vs-short-isi
+  kind: between-groups
+  index_arm: long-isi
+  reference_arm: short-isi
+  description: Long against short ISI between correct retrievals, pooled over schedule and criterion level.
+observations:
+- id: long-isi-final-test-mean
+  arm_ref: long-isi
+  outcome: &id001
+    construct: Cued recall of practised word pairs
+    source_language: final test performance
+    measure: Self-paced cued-recall test of all 70 Swahili-English pairs
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: &id002
+    label: final test after a 25-minute filler task
+    offset:
+      value: 25
+      unit: minutes
+      from: end of practice
+  result:
+    measure_type: mean
+    estimate: 0.87
+    unit: proportion correct
+    standard_error: 0.03
+    note: Pooled over the contracting and fixed schedules and all seven criterion levels.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: A significant main effect of ISI indicated that final test performance was greater after
+    longer versus shorter ISIs between correct retrievals (long ISI M = .87, SE = .03; short ISI M = .62,
+    SE = .02).
+  source_location: Experiment 2, Results and discussion, p. 443
+- id: short-isi-final-test-mean
+  arm_ref: short-isi
+  outcome: *id001
+  time: *id002
+  result:
+    measure_type: mean
+    estimate: 0.62
+    unit: proportion correct
+    standard_error: 0.02
+    note: Pooled over the contracting and fixed schedules and all seven criterion levels.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: A significant main effect of ISI indicated that final test performance was greater after
+    longer versus shorter ISIs between correct retrievals (long ISI M = .87, SE = .03; short ISI M = .62,
+    SE = .02).
+  source_location: Experiment 2, Results and discussion, p. 443
+- id: isi-main-effect
+  comparison_ref: long-vs-short-isi
+  outcome: *id001
+  time: *id002
+  result:
+    measure_type: other
+    statistic: F(1, 94) = 51.32
+    p_value: < .001
+    model: 2 (contracting/fixed ISI) x 2 (short/long ISI) x 7 (criterion level) mixed ANOVA
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Short/long ISI 1, 94 51.32 <.001
+  source_location: Table 4, p. 443
+not_yet_extracted:
+- Experiment 1 (n = 129; short ISI M = .30, SE = .02; long ISI M = .54, SE = .03; retention intervals
+  25 min and one week).
+- Experiment 2 per-criterion-level means (Fig.), function fits (Table 2), latency ANOVA (Table 3) and
+  hierarchical regressions (Table 5).
