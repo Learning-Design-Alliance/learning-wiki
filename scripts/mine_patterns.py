@@ -42,6 +42,14 @@ every model reply is appended to a file in the output folder and is not asked ag
 
     python3 scripts/mine_patterns.py --dry-run [--designs 25] [--strategies 200]
     python3 scripts/mine_patterns.py --mine [--pack-catalog <learning-design-spec>/knowledge/pack-catalog.json]
+    python3 scripts/mine_patterns.py --join    # then: one page per joined group (joined.json)
+
+--join is the second pass. Embedding similarity joins only near-identical drafts, so two models judge every
+candidate pair whose drafts are close (`same` / `variant` / `different`; a group joins only when both models put
+every pair in it together) and every candidate against its three
+nearest existing patterns (`covered` / `variant` / `different`); a join or a fold into an existing pattern needs
+both. Each drafted `new:` element is offered its eight nearest canonical elements, and is mapped only when both
+models pick the same one.
 """
 import argparse
 import json
@@ -598,18 +606,226 @@ def mine(args):
     print(json.dumps(summary))
 
 
+PAIR_PROMPT = DEFINITION + """
+
+Two candidate NEW patterns were drafted independently from different groups of designs. Should the wiki
+have one page or two?
+
+A: {a}
+
+B: {b}
+
+"same": one page states both; the differences are wording, subject or setting.
+"variant": one is a narrower version of the other (an added step, one kind of task), so it belongs on the
+other's page as a variant, not on a page of its own.
+"different": two different designs that would each need their own page.
+Reply with JSON only: {{"relation": "same" | "variant" | "different", "broader": "A" | "B" | null, "why": "<one sentence>"}}"""
+
+EXISTING_PROMPT = DEFINITION + """
+
+A candidate NEW pattern:
+{a}
+
+The wiki already has this pattern page:
+{b}
+
+"covered": the existing page already states this design, under its name or another.
+"variant": the candidate is a narrower version of the existing pattern, so it belongs on that page as a
+variant, not on a page of its own.
+"different": the candidate is a different design and needs its own page.
+Reply with JSON only: {{"relation": "covered" | "variant" | "different", "why": "<one sentence>"}}"""
+
+GAP_PROMPT = """A learning-design wiki keeps ELEMENTS: the building blocks a lesson phase uses (a debrief, a worked
+example, a quiz). A drafted pattern has a phase whose element the drafter could not find:
+
+PHASE: {phase} ({role}): {does}
+ELEMENT NAME PROPOSED: {name}
+
+Existing elements nearest to it:
+{near}
+
+Is one of these existing elements what this phase uses (the same building block, perhaps under another name)?
+Pick one only if a designer would build the phase from it. Reply with JSON only:
+{{"match": "<element id from the list, or null>", "why": "<one clause>"}}"""
+
+
+def cand_text(c):
+    ph = "; ".join(f"{p.get('phase')} ({p.get('does', '')})" for p in c.get("phases") or [])
+    return f"{c['title']}. {c.get('description') or ''} Phases: {ph}"
+
+
+def join(args):
+    """Second pass over candidates.json: two models judge which candidates are one pattern, which an
+    existing pattern already states, and which drafted element gaps are existing elements."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import search_signals as ss
+    import yaml
+    data = json.loads((OUT / "candidates.json").read_text())
+    cands = data["candidates"]
+    pats = []
+    for f in sorted((ROOT / "patterns").glob("*.md")):
+        if f.stem == "index":
+            continue
+        t = f.read_text(encoding="utf-8")
+        fm = yaml.safe_load(t.split("\n---", 1)[0][3:]) or {}
+        pats.append({"id": f.stem, "text": f"{fm.get('title')}. {fm.get('description') or ''}"})
+    ctext = [cand_text(c) for c in cands]
+    v, _ = ss.hosted(ss.API_MODEL, ctext + [p["text"] for p in pats], batch=32)
+    v = v / np.linalg.norm(v, axis=1, keepdims=True)
+    cv, pv = v[:len(cands)], v[len(cands):]
+    csim, psim = cv @ cv.T, cv @ pv.T
+
+    pairs = set()
+    for i in range(len(cands)):
+        for j in np.argsort(-csim[i])[1:6]:
+            if csim[i, j] >= args.pair_at:
+                pairs.add((min(i, int(j)), max(i, int(j))))
+    ex = [(i, int(j)) for i in range(len(cands)) for j in np.argsort(-psim[i])[:3] if psim[i, j] >= args.existing_at]
+    print(f"candidate pairs to judge: {len(pairs)}; candidate-existing pairs: {len(ex)}")
+
+    store = Store(OUT / "join.ndjson")
+
+    def judge(job):
+        kind, i, j, model = job
+        key = f"{kind}|{i}|{j}|{model}"
+        if (got := store.get(key)) is not None and got.get("v") is not None:
+            return got
+        if kind == "pair":
+            pr = PAIR_PROMPT.format(a=ctext[i], b=ctext[j])
+        else:
+            pr = EXISTING_PROMPT.format(a=ctext[i], b=f"patterns/{pats[j]['id']}: {pats[j]['text']}")
+        vv, c = ask(pr, model=model, max_tokens=4000)
+        rec = {"key": key, "v": vv, "cost": c, "fail": None if vv else getattr(_why, "last", "?")}
+        store.put(rec)
+        return rec
+
+    jobs = [("pair", i, j, m) for i, j in sorted(pairs) for m in (MODEL, CHECK_MODEL)] + \
+           [("existing", i, j, m) for i, j in ex for m in (MODEL, CHECK_MODEL)]
+    pmap(judge, jobs, label="judge")
+
+    def rel(kind, i, j, m):
+        return ((store.get(f"{kind}|{i}|{j}|{m}") or {}).get("v") or {}).get("relation")
+
+    # candidates an existing pattern already states (or holds as a variant), on both models
+    to_existing = {}
+    for i, j in ex:
+        a, b = rel("existing", i, j, MODEL), rel("existing", i, j, CHECK_MODEL)
+        if a in ("covered", "variant") and b in ("covered", "variant"):
+            if i not in to_existing or psim[i, j] > psim[i, to_existing[i][0]]:
+                to_existing[i] = (j, "covered" if "covered" in (a, b) else "variant")
+
+    # complete linkage: two groups join only if both models put EVERY cross pair together, so a chain
+    # A~B, B~C never joins A and C on its own (the first run's single linkage put BOPPPS, story-based
+    # lessons and drama sessions in one group)
+    agree = set()
+    for i, j in sorted(pairs):
+        a, b = rel("pair", i, j, MODEL), rel("pair", i, j, CHECK_MODEL)
+        if a in ("same", "variant") and b in ("same", "variant"):
+            agree.add((i, j))
+    member = {i: [i] for i in range(len(cands))}
+    for i, j in sorted(agree, key=lambda e: -csim[e[0], e[1]]):
+        gi = next(k for k, v in member.items() if i in v)
+        gj = next(k for k, v in member.items() if j in v)
+        if gi == gj:
+            continue
+        if all((min(x, y), max(x, y)) in agree for x in member[gi] for y in member[gj]):
+            member[gi] += member.pop(gj)
+    groups = member
+
+    # element gaps: both models must name the same existing element
+    ids, types, titles, descs = load_index()
+    canon = {f.stem for f in (ROOT / "elements").glob("*.md")
+             if re.search(r"^canonical:\s*true\s*$", f.read_text(encoding="utf-8").split("\n---", 1)[0], re.M)}
+    emb_rows = [k for k, t in enumerate(types) if t == "element" and ids[k].split("/", 1)[1] in canon]
+    emb = np.load(RUNS / "emb.npy", mmap_mode="r")
+    ex_vec = normed(emb, emb_rows)
+    gaps = {}
+    for c in cands:
+        for p in c.get("phases") or []:
+            e = str(p.get("element") or "")
+            if e.startswith("new:") and e not in gaps:
+                gaps[e] = p
+    gnames = sorted(gaps)
+    if gnames:
+        gv, _ = ss.hosted(ss.API_MODEL, [f"{g[4:]}: {gaps[g].get('does', '')}" for g in gnames], batch=32)
+        gv = gv / np.linalg.norm(gv, axis=1, keepdims=True)
+    gstore = Store(OUT / "gaps.ndjson")
+
+    def gap_one(job):
+        g, model = job
+        key = f"canon|{g}|{model}"
+        if (got := gstore.get(key)) is not None and got.get("v") is not None:
+            return got
+        k = gnames.index(g)
+        near = [emb_rows[r] for r in np.argsort(-(ex_vec @ gv[k]))[:8]]
+        p = gaps[g]
+        vv, c = ask(GAP_PROMPT.format(phase=p.get("phase"), role=p.get("role"), does=p.get("does"), name=g[4:],
+                                      near="\n".join(f"- {ids[r].split('/', 1)[1]}: {titles[r]}. {descs[r][:160]}"
+                                                     for r in near)), model=model)
+        rec = {"key": key, "v": vv, "cost": c, "near": [ids[r].split("/", 1)[1] for r in near],
+               "fail": None if vv else getattr(_why, "last", "?")}
+        gstore.put(rec)
+        return rec
+
+    pmap(gap_one, [(g, m) for g in gnames for m in (MODEL, CHECK_MODEL)], label="gaps")
+    gap_map = {}
+    for g in gnames:
+        a = ((gstore.get(f"canon|{g}|{MODEL}") or {}).get("v") or {}).get("match")
+        b = ((gstore.get(f"canon|{g}|{CHECK_MODEL}") or {}).get("v") or {}).get("match")
+        near = (gstore.get(f"canon|{g}|{MODEL}") or {}).get("near") or []
+        gap_map[g] = a if a and a == b and a in near else None
+
+    out = []
+    for members in groups.values():
+        items = [cands[i] for i in members]
+        lead = max(items, key=lambda c: (c["evidence"]["promote"], len(c["designs"])))
+        li = max(members, key=lambda i: (cands[i]["evidence"]["promote"], len(cands[i]["designs"])))
+        exist = [to_existing[li]] if li in to_existing else []
+        designs = sorted({d for c in items for d in c["designs"]})
+        claims = set()
+        for did in designs:
+            pth = ROOT / "designs" / f"{did.split('/', 1)[1]}.md"
+            if pth.exists():
+                claims |= set(CLAIM_LINK.findall(pth.read_text(encoding="utf-8", errors="replace")))
+        phases = [dict(p, element=gap_map.get(str(p.get("element")), None) or p.get("element"))
+                  for p in lead.get("phases") or []]
+        rec = {"title": lead["title"], "description": lead["description"], "grain_size": lead.get("grain_size"),
+               "phases": phases,
+               "element_gaps": sorted({p["element"] for p in phases if str(p["element"]).startswith("new:")}),
+               "joined": [c["title"] for c in items], "designs": designs, "claims": sorted(claims),
+               "seeds": sorted({s for c in items for s in c.get("seeds", [])}),
+               "evidence": source_evidence(claims)}
+        if exist:
+            j, how = max(exist, key=lambda e: e[1] == "covered")
+            rec["existing"] = {"pattern": pats[j]["id"], "relation": how}
+        out.append(rec)
+    out.sort(key=lambda r: (-r["evidence"]["promote"], -len(r["designs"])))
+    cost = sum(r.get("cost", 0) for st in (store, gstore) for r in st.d.values())
+    summary = {"candidates_in": len(cands), "groups": len(out),
+               "to_existing": sum(1 for r in out if r.get("existing")),
+               "new_promotable": sum(1 for r in out if not r.get("existing") and r["evidence"]["promote"]),
+               "gaps": len(gnames), "gaps_mapped": sum(1 for g in gap_map.values() if g),
+               "pair_at": args.pair_at, "existing_at": args.existing_at, "cost_usd": round(cost, 3)}
+    (OUT / "joined.json").write_text(json.dumps({"summary": summary, "gap_map": gap_map, "patterns": out},
+                                                indent=1) + "\n")
+    print(json.dumps(summary))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     mode = ap.add_mutually_exclusive_group(required=True)
     mode.add_argument("--dry-run", action="store_true", help="one model on a sample: report, write no page")
     mode.add_argument("--mine", action="store_true", help="every cluster and strategy, two models: report, write no page")
+    mode.add_argument("--join", action="store_true", help="after --mine: two models join candidates, match existing patterns and element gaps")
     ap.add_argument("--pack-catalog", help="learning-design-spec's knowledge/pack-catalog.json: offer elements a pack realises first")
     ap.add_argument("--limit", type=int, help="smoke test: the first N strategies and N/10 clusters (replies are kept)")
     ap.add_argument("--join-at", type=float, default=0.85, help="draft similarity at which two drafts are one pattern")
+    ap.add_argument("--pair-at", type=float, default=0.6, help="--join: candidate similarity at which a pair is judged")
+    ap.add_argument("--existing-at", type=float, default=0.55, help="--join: similarity to an existing pattern at which it is judged")
     ap.add_argument("--designs", type=int, default=25, help="design clusters to judge")
     ap.add_argument("--strategies", type=int, default=200, help="strategies to screen")
     a = ap.parse_args()
-    mine(a) if a.mine else run(a)
+    join(a) if a.join else mine(a) if a.mine else run(a)
 
 
 if __name__ == "__main__":

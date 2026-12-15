@@ -521,6 +521,12 @@ def run(args) -> None:
         print(f"\n=== settling principle and pattern candidates ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/settle_candidates.py", "--apply"],
                           SCRAPE_CONSOLE_LOG_PATH)
+        # The design pages settling just wrote: each is linked to the patterns it uses, both ways,
+        # where two models agree (2026-12-15: 18 of 6,889 designs linked a pattern, which left
+        # the graph no route from a pattern to the courses that run it). About $0.001 a design.
+        print(f"\n=== linking new designs to the patterns they use ===", flush=True)
+        _run_chained_step([sys.executable, "-u", "scripts/link_design_patterns.py", "--new"],
+                          SCRAPE_CONSOLE_LOG_PATH)
         # After settling, which writes the design and product pages a batch adds: run before
         # it, the pairs those pages form were left for triage (j-screric-1 to -3).
         print(f"\n=== judging new near-duplicate pages ===", flush=True)
