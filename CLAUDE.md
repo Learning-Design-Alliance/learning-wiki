@@ -178,15 +178,24 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 
 **The site and the generated files** (2026-10-09):
 
-- **The docs site has two tiers.** mkdocs renders principles, patterns, designs, processes,
+- **The docs site has two tiers.** mkdocs renders principles, patterns, processes,
   methods, learner variables and the elements and theories marked `canonical: true`;
-  `scripts/build_longtail.py` renders claims, strategies, products, research methods and the
-  other elements and theories as light pages at the same URLs, with letter-paged listings.
+  `scripts/build_longtail.py` renders claims, strategies, products, research methods, designs (since
+  2026-12-16, when they were 215 MB of a 1,070 MB site) and the other elements and theories as light
+  pages at the same URLs, with letter-paged listings.
   **The repo is for agent retrieval and the site for human navigation** (maintainer, 2026-10-31):
   shrink the site by changing how pages render, never by taking a page or field out of the repo. Pagefind indexes both.
   `scripts/build_site.sh` is the one build, used by all three workflows; `docs_hooks/two_tier.py`
   says which page is in which tier. PR previews run only for PRs that change the site build
   (or carry the `preview` label).
+- **The search index is built in parts** (`scripts/build_search_index.py`, 2026-12-16). One Pagefind
+  run over the whole site passed 13.6 GB at 140,000 pages and was killed on GitHub's 16 GB runner, so
+  every deploy from 2026-12-02 to 2026-12-16 failed and the site stayed on its 2026-12-01 build. Pages
+  are split into parts of at most 20,000 (about 3.5 GB each, run one after another), the search page
+  merges them in the browser (`mergeIndex`, listed in `pagefind/parts.json`), and the build fails if
+  any page is in no part. **A failed deploy opens a "Deploy Docs is failing" issue**
+  (`.github/workflows/deploy-watch.yml`, on its own runner, since a killed runner reports nothing), and
+  the deploy stops with a reason at 1,000 MB.
 - **Pagefind is pinned at 1.5.2 with its binary** (`pagefind-bin-extended`): 1.3.0 silently
   dropped results for any word at an index-chunk boundary. The search page lists **Main pages**
   (canonical, then other curated pages, `tier` filter, re-ranked by title and alias coverage)

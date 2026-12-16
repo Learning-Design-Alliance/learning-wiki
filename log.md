@@ -10,6 +10,10 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ---
 
+## 2026-12-16
+
+* **Edit**: docs site — search index built in parts (scripts/build_search_index.py), designs rendered in the long tail, deploy-watch workflow; every deploy since 2026-12-02 had failed
+
 ## 2026-12-15
 
 * **Edit**: 4,848 designs, 1,197 with principles, 375 more with patterns — Element sequences (`## Sequence`, sequence_designs.py: phases quoted from the page, elements agreed by two models), `## Principles Applied` where the page says it applies one, and re-judged design-pattern links (link_design_patterns.py --rejudge)

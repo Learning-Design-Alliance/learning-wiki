@@ -5,6 +5,28 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-16 · Docs deploy fixed: search index built in parts, designs moved to the long tail
+
+The maintainer asked why the site showed 54 patterns when `main` had 130. Every Deploy Docs run from 2026-12-02
+to 2026-12-16 (about 60) had failed with "the hosted runner lost communication", so the site stayed on its
+2026-12-01 build; pull requests stayed green and nothing reported it. Reproduced on a 4-CPU, 15 GB machine like
+the runner: mkdocs and the long tail built, and Pagefind, indexing 140,681 pages in one run, passed 13.6 GB and
+was killed for memory. A run over 12,335 pages peaked at 2.0 GB.
+
+- **Search index in parts** (`scripts/build_search_index.py`): at most 20,000 pages a part, a folder larger than
+  that split by its slugs' first character, each part a separate Pagefind run, merged in the browser. 9 parts,
+  140,232 pages indexed, peak 3.7 GB for the index step and 4.3 GB for the whole build. Every page must fall in
+  exactly one part and Pagefind's file count must match each part's, or the build fails. Checked in a browser:
+  results come from every part, and the Main pages list still works.
+- **Designs moved to the long tail**: with the index fixed, the site measured 1,070 MB, over GitHub Pages' 1 GB
+  limit (it was already 911 MB on 2026-12-01). A design page through mkdocs was 31 KB, mostly theme and
+  navigation; as a compressed long-tail page the folder went from 215 MB to 23 MB. Site: **876 MB**. Same URLs.
+- **A failed deploy is now visible**: `deploy-watch.yml` opens or updates a "Deploy Docs is failing" issue
+  after a failed run and closes it after a successful one; the deploy stops with an error at 1,000 MB.
+
+876 MB is past the 850 MB warning. The next step when it grows is the one this file has named since October:
+the long tail moves off GitHub Pages.
+
 ## 2026-12-16 · Derived values in observation records: calculated, labelled, recomputed
 
 The maintainer asked for "the calculations we made to fill in missing data" to be added to the wiki, each saying it
