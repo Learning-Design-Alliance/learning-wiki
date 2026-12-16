@@ -1,0 +1,149 @@
+# Heathcote, Brown & Mewhort (2000): the form of the practice curve for response time,
+# fitted to individual learners' series rather than to averages.
+#
+# Recorded: the survey's three headline comparisons, as the authors state them (power
+# against exponential on unaveraged data, the effect of averaging, APEX against the
+# general power function), and the theoretical reading the paper draws from the
+# exponential form (a constant learning rate relative to what is left to learn). The
+# per-data-set R^2 values of Table 2 are not recorded one by one.
+#
+# Read from the publisher's full text (open at Springer), pp. 185-207.
+
+schema_version: 2
+study:
+  key: heathcote-2000
+  citation: 'Heathcote, A., Brown, S., & Mewhort, D. J. K. (2000). The power law repealed: The case for an
+    exponential law of practice. Psychonomic Bulletin & Review, 7(2), 185–207.'
+  doi: 10.3758/BF03212979
+  design:
+    family: other
+    design_detail: >-
+      Reanalysis survey: power, exponential, APEX and general power functions fitted to individual
+      learners' response-time practice series from 40 data sets in 24 published experiments (Table 1),
+      compared by fit (R^2) within each data set (Table 2).
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-16'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+evidence_base:
+  unit: other
+  size:
+    value: 40
+    unit: other
+  additional_sizes:
+  - value: 7910
+    unit: other
+    note: learning series (one learner in one condition), fitted individually
+  - value: 475
+    unit: participants
+    note: subjects across the data sets
+  - value: 24
+    unit: studies
+    note: experiments the data sets come from
+  population:
+    description: Adult participants in laboratory skill-acquisition experiments (memory search, counting,
+      arithmetic, alphabet arithmetic, visual search, key pressing, rule application, mental rotation)
+    age: unreported
+  context:
+    setting: Laboratory practice tasks with response time recorded on each trial
+  arms: []
+comparisons:
+- id: function-fit
+  kind: none
+  description: Fit of competing practice functions to the same series; no contrast between instructional
+    configurations.
+observations:
+- id: exponential-beats-power-unaveraged
+  comparison_ref: function-fit
+  outcome: &id001
+    construct: Form of the response-time practice curve
+    source_language: the form of the practice function for individual learners and learning conditions
+    measure: Fit (R^2) of each function to each unaveraged practice series, compared within data set
+    scale: R^2
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: over the practice series within each experiment
+  result:
+    measure_type: qualitative
+    finding: The exponential function fit better than the power function in all of the unaveraged data
+      sets.
+    collection_method: least-squares fits of each function to each learning series
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The exponential function fit better than the power function in all the unaveraged data
+    sets.
+  source_location: Abstract, p. 185; Table 2, p. 188
+- id: averaging-favours-power
+  comparison_ref: function-fit
+  outcome: *id001
+  time:
+    label: over the practice series within each experiment
+  result:
+    measure_type: qualitative
+    finding: Averaging series before fitting produced a bias in favour of the power function.
+    collection_method: fits to averaged and unaveraged series compared
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Averaging produced a bias in favor of the power function.
+  source_location: Abstract, p. 185
+- id: apex-beats-general-power
+  comparison_ref: function-fit
+  outcome: *id001
+  time:
+    label: over the practice series within each experiment
+  result:
+    measure_type: qualitative
+    finding: The APEX function (exponential with a power component) fit better than a power function with an
+      extra preexperimental-practice parameter.
+    collection_method: least-squares fits of each function to each learning series
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: A new practice function based on the exponential, the APEX function, fit better than a power
+    function with an extra, preexperimental practice parameter.
+  source_location: Abstract, p. 185
+- id: exponential-implies-constant-relative-rate
+  comparison_ref: function-fit
+  outcome: *id001
+  time:
+    label: over the practice series within each experiment
+  result:
+    measure_type: qualitative
+    finding: An exponential practice function implies a constant learning rate relative to the amount left
+      to be learned; a power function implies a learning rate that slows with practice.
+    collection_method: the authors' analysis of the functions' relative learning rates
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: an exponential function implies a constant learning rate relative to the amount left to be
+    learned.
+  source_location: Introduction, p. 186
+not_yet_extracted:
+- Per-data-set R^2 and the percentage of series better fit by each function (Table 2, p. 188; Table 3).

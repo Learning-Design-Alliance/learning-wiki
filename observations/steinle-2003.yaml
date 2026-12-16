@@ -1,0 +1,361 @@
+# Steinle & Stacey (2003): grade prevalence of decimal misconceptions (Decimal Comparison
+# Test), PME 27 proceedings. No DOI is registered (ERIC ED501133); doi: null.
+#
+# Recorded: Figure 3's grade prevalences for Grades 4-6 of the expert (A), longer-is-larger
+# (L) and shorter-is-larger (S) codes, READ OFF THE BAR HEIGHTS (the paper prints no
+# values; each note says so), and the two prevalence statements the text prints.
+#
+# Read from the ERIC full text (pp. 4-259 to 4-266), Figure 3 from the rendered page.
+
+schema_version: 2
+study:
+  key: steinle-2003
+  citation: Steinle, V., & Stacey, K. (2003). Grade-related trends in the prevalence and persistence of decimal
+    misconceptions. In N. A. Pateman, B. J. Dougherty, & J. Zilliox (Eds.), Proceedings of the 27th Conference of
+    the International Group for the Psychology of Mathematics Education (Vol. 4, pp. 259–266). ERIC ED501133.
+  doi: null
+  design:
+    family: longitudinal
+    design_detail: Cross-sectional and longitudinal testing with the Decimal Comparison Test in 13 volunteer schools,
+      1995-1999; grade prevalence computed from each student's first test only.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-16'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+evidence_base:
+  unit: participants
+  size:
+    value: 3204
+    unit: participants
+  additional_sizes:
+  - value: 9862
+    unit: other
+    note: tests completed
+  - value: 13
+    unit: schools
+    note: volunteer schools in 6 suburban regions of a large Australian city
+  population:
+    description: Students in Grades 4 to 10 in Australian primary and secondary schools; over 250 first tests at
+      each grade
+    age: unreported
+  context:
+    setting: Decimal Comparison Test (under 10 minutes) given by class teachers to intact classes, about every six
+      months
+  arms: []
+comparisons:
+- id: grade-prevalence
+  kind: none
+  description: Share of students at a grade showing a code; no contrast between configurations.
+observations:
+- id: grade4-prevalence-a
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the expert (A, apparent expert) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: &id001 []
+  time:
+    label: first test taken in Grade 4
+  result:
+    measure_type: probability
+    estimate: 6
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade4-prevalence-l
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the longer-is-larger (L) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 4
+  result:
+    measure_type: probability
+    estimate: 74
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade4-prevalence-s
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the shorter-is-larger (S) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 4
+  result:
+    measure_type: probability
+    estimate: 9
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade5-prevalence-a
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the expert (A, apparent expert) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 5
+  result:
+    measure_type: probability
+    estimate: 28
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade5-prevalence-l
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the longer-is-larger (L) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 5
+  result:
+    measure_type: probability
+    estimate: 46
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade5-prevalence-s
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the shorter-is-larger (S) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 5
+  result:
+    measure_type: probability
+    estimate: 14
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade6-prevalence-a
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the expert (A, apparent expert) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 6
+  result:
+    measure_type: probability
+    estimate: 41
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade6-prevalence-l
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the longer-is-larger (L) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 6
+  result:
+    measure_type: probability
+    estimate: 33
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade6-prevalence-s
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the shorter-is-larger (S) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first test taken in Grade 6
+  result:
+    measure_type: probability
+    estimate: 19
+    unit: percent of students (first tests)
+    note: Read off the bar heights of Figure 3 (no value is printed); read to about 2 percentage points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The grade prevalences for Grades 4 to 10 are shown in Figures 3 and 4
+  source_location: Figure 3, p. 4-263
+- id: grade10-prevalence-a
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the expert (A) code on the Decimal Comparison Test
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: *id001
+  time:
+    label: first test taken in Grade 10
+  result:
+    measure_type: probability
+    estimate: 70
+    unit: percent of students (first tests)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: it falls significantly short of 100%, rising only to 70% at Grade 10
+  source_location: p. 4-263
+- id: s-prevalence-middle-grades
+  comparison_ref: grade-prevalence
+  outcome:
+    construct: Grade prevalence of the shorter-is-larger (S) code
+    source_language: grade prevalence
+    measure: Percentage of first tests at the grade receiving the code
+    scale: percent of students
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: *id001
+  time:
+    label: middle grade levels
+  result:
+    measure_type: qualitative
+    finding: The grade prevalence of S stays reasonably constant, 10 to 20% of students in the middle grades; L
+      falls steadily, often nearly halving between successive grades.
+    collection_method: cross-sectional first tests
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the grade prevalence of S stays reasonably constant, with 10 to 20% of students in the middle grade
+    levels exhibiting this behaviour
+  source_location: p. 4-263
+not_yet_extracted:
+- Figure 4 (Grades 7-10) and the schooling prevalences (SP); Figure 5 retest-in-same-code probabilities.

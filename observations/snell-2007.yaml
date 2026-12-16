@@ -27,8 +27,13 @@
 # bedtimes, the wake-time band and the descriptive-analysis sample were taken
 # from the page images (PDF pp. 6 and 8, journal pp. 313 and 315), in the
 # article's own words. Table 1 quotes are the table rows as extracted.
-# The waketime figure (Fig. 2) values for other ages are read-offs from a
-# graph, not printed numbers, and are not recorded.
+# Figure 2's weekday bedtimes at ages 9, 10, 12 and 13 (ages the text gives no
+# value for) are recorded as READ-OFFS from the graph, added 2026-12-16: the
+# solid weekday-bedtime line was located in a 400 dpi render of the figure and
+# its height at each age converted on the axis ticks (12:30 to 6:30), then
+# rounded to the nearest 5 minutes; the same reading gives 9:33 at 11 and
+# 10:12 at 14 against the printed 9:30 and 10:10. Each note says it is a
+# read-off. Other ages and the waketime lines are not recorded.
 
 schema_version: 2
 
@@ -95,6 +100,14 @@ evidence_base:
       description: "11-year-olds in the pooled descriptive sample, weekday diaries."
     - id: weekday-age-14
       description: "14-year-olds in the pooled descriptive sample, weekday diaries."
+    - id: weekday-age-9
+      description: "9-year-olds in the pooled descriptive sample, weekday diaries (Figure 2)."
+    - id: weekday-age-10
+      description: "10-year-olds in the pooled descriptive sample, weekday diaries (Figure 2)."
+    - id: weekday-age-12
+      description: "12-year-olds in the pooled descriptive sample, weekday diaries (Figure 2)."
+    - id: weekday-age-13
+      description: "13-year-olds in the pooled descriptive sample, weekday diaries (Figure 2)."
     - id: weekday-ages-6-to-15
       description: "Children aged 6 to 15 in the pooled descriptive sample, weekday diaries."
     - id: time1-diary-sample
@@ -198,6 +211,130 @@ observations:
 
   # A band across ages, not a mean: the source prints no single value, so the
   # range is recorded as printed and no midpoint is computed.
+  - id: weekday-bedtime-age-9
+    arm_ref: weekday-age-9
+    outcome:
+      construct: "Bedtime"
+      source_language: "Weekday bedtime"
+      measure: "Time the child went to bed, from the weekday 24-hour time diary"
+      scale: "clock time"
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "weekday night; pooled 1997 and 2002-2003 diaries"
+    result:
+      measure_type: mean
+      estimate: 1280
+      unit: "minutes after midnight (clock time; read off Figure 2 as about 9:20 p.m.)"
+      interpretation: "About 9:20 p.m."
+      note: "Read off the weekday-bedtime line of Figure 2 (no value is printed): 9:22 p.m. on the axis ticks, rounded to the nearest 5 minutes; read to about 5 minutes."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "A graph read-off, not a printed number. No SD and no n per age are printed."
+    source_quote: "Figure 2. Children's weekday and weekend bedtimes and waketimes, by age."
+    source_location: "Figure 2, p. 315 (weekday bedtime line at age 9)"
+
+  - id: weekday-bedtime-age-10
+    arm_ref: weekday-age-10
+    outcome:
+      construct: "Bedtime"
+      source_language: "Weekday bedtime"
+      measure: "Time the child went to bed, from the weekday 24-hour time diary"
+      scale: "clock time"
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "weekday night; pooled 1997 and 2002-2003 diaries"
+    result:
+      measure_type: mean
+      estimate: 1285
+      unit: "minutes after midnight (clock time; read off Figure 2 as about 9:25 p.m.)"
+      interpretation: "About 9:25 p.m."
+      note: "Read off the weekday-bedtime line of Figure 2 (no value is printed): 9:23 p.m. on the axis ticks, rounded to the nearest 5 minutes; read to about 5 minutes."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "A graph read-off, not a printed number. No SD and no n per age are printed."
+    source_quote: "Figure 2. Children's weekday and weekend bedtimes and waketimes, by age."
+    source_location: "Figure 2, p. 315 (weekday bedtime line at age 10)"
+
+  - id: weekday-bedtime-age-12
+    arm_ref: weekday-age-12
+    outcome:
+      construct: "Bedtime"
+      source_language: "Weekday bedtime"
+      measure: "Time the child went to bed, from the weekday 24-hour time diary"
+      scale: "clock time"
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "weekday night; pooled 1997 and 2002-2003 diaries"
+    result:
+      measure_type: mean
+      estimate: 1295
+      unit: "minutes after midnight (clock time; read off Figure 2 as about 9:35 p.m.)"
+      interpretation: "About 9:35 p.m."
+      note: "Read off the weekday-bedtime line of Figure 2 (no value is printed): 9:37 p.m. on the axis ticks, rounded to the nearest 5 minutes; read to about 5 minutes."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "A graph read-off, not a printed number. No SD and no n per age are printed."
+    source_quote: "Figure 2. Children's weekday and weekend bedtimes and waketimes, by age."
+    source_location: "Figure 2, p. 315 (weekday bedtime line at age 12)"
+
+  - id: weekday-bedtime-age-13
+    arm_ref: weekday-age-13
+    outcome:
+      construct: "Bedtime"
+      source_language: "Weekday bedtime"
+      measure: "Time the child went to bed, from the weekday 24-hour time diary"
+      scale: "clock time"
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "weekday night; pooled 1997 and 2002-2003 diaries"
+    result:
+      measure_type: mean
+      estimate: 1310
+      unit: "minutes after midnight (clock time; read off Figure 2 as about 9:50 p.m.)"
+      interpretation: "About 9:50 p.m."
+      note: "Read off the weekday-bedtime line of Figure 2 (no value is printed): 9:50 p.m. on the axis ticks, rounded to the nearest 5 minutes; read to about 5 minutes."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "A graph read-off, not a printed number. No SD and no n per age are printed."
+    source_quote: "Figure 2. Children's weekday and weekend bedtimes and waketimes, by age."
+    source_location: "Figure 2, p. 315 (weekday bedtime line at age 13)"
+
   - id: weekday-waketime-ages-6-to-15
     arm_ref: weekday-ages-6-to-15
     outcome:
