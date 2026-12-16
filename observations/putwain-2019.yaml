@@ -271,10 +271,139 @@ observations:
     source_quote: "T5 achievement was directly predicted by T3 expectancy (β = .20, p = .018), but not T3 value (β = -.01, p = .983), or the interaction between T3 expectancy and T3 attainment value (β = .12, p = .063)."
     source_location: "Section 3.4.3; Tables 4 and 5"
 
+
+  - id: expectancy-t1-achievement-latent-r
+    comparison_ref: whole-sample
+    outcome:
+      construct: "Mathematics achievement"
+      source_language: "T1 Achievement"
+      measure: "Teacher-estimated mathematics grade in Year 5 (T1), on a 1-15 scale, as a single-indicator latent variable"
+      scale: "latent correlation with T3 expectancy of success (four SDQ II-adapted self-concept items)"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "achievement estimated by teachers in Year 5 (T1), expectancy in the spring term of Year 6 (T3)"
+    result:
+      measure_type: correlation
+      estimate: 0.35
+      p_value: "< .001"
+      model: "Latent bivariate correlation from the measurement model with gender added"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: >-
+      A latent correlation, not an observed one; no conversion is made. The
+      analysed n is not printed for this estimate (FIML over the 586). T1 precedes T3, so this is prior achievement with later expectancy.
+    source_quote: "3. T3 Expectancy — .58*** .35*** .37*** .02"
+    source_location: "Table 3, row 3, column 5 (T1 Achievement)"
+
+  - id: t1-achievement-t2-engagement-latent-r
+    comparison_ref: whole-sample
+    outcome:
+      construct: "Mathematics achievement"
+      source_language: "T1 Achievement"
+      measure: "Teacher-estimated mathematics grade in Year 5 (T1), on a 1-15 scale, as a single-indicator latent variable"
+      scale: "latent correlation with T2 behavioural engagement"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "achievement estimated by teachers in Year 5 (T1), engagement in the autumn term of Year 6 (T2)"
+    result:
+      measure_type: correlation
+      estimate: 0.16
+      p_value: "< .05"
+      model: "Latent bivariate correlation from the measurement model with gender added"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: >-
+      A latent correlation, not an observed one; no conversion is made. The
+      analysed n is not printed for this estimate (FIML over the 586).
+    source_quote: "1. T2 Engagement — .60*** .45*** .60*** .16* .13* -.14**"
+    source_location: "Table 3, row 1, column 5 (T1 Achievement)"
+
+  - id: t1-achievement-t4-engagement-latent-r
+    comparison_ref: whole-sample
+    outcome:
+      construct: "Mathematics achievement"
+      source_language: "T1 Achievement"
+      measure: "Teacher-estimated mathematics grade in Year 5 (T1), on a 1-15 scale, as a single-indicator latent variable"
+      scale: "latent correlation with T4 behavioural engagement"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "achievement estimated by teachers in Year 5 (T1), engagement in the summer term of Year 6 (T4)"
+    result:
+      measure_type: correlation
+      estimate: 0.07
+      p_value: "not significant (no asterisk)"
+      model: "Latent bivariate correlation from the measurement model with gender added"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: >-
+      A latent correlation, not an observed one; no conversion is made. The
+      analysed n is not printed for this estimate (FIML over the 586).
+    source_quote: "2. T4 Engagement — .45*** .50*** .07 .40*** -.08"
+    source_location: "Table 3, row 2, column 5 (T1 Achievement)"
+
+  - id: t1-t5-achievement-latent-r
+    comparison_ref: whole-sample
+    outcome:
+      construct: "Mathematics achievement"
+      source_language: "T1 Achievement"
+      measure: "Teacher-estimated mathematics grade in Year 5 (T1), on a 1-15 scale, as a single-indicator latent variable"
+      scale: "latent correlation with T5 achievement (KS2 National Curriculum Tests in mathematics)"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "teacher-estimated grade in Year 5 (T1) and tests near the end of Year 6 (T5)"
+    result:
+      measure_type: correlation
+      estimate: 0.35
+      p_value: "< .001"
+      model: "Latent bivariate correlation from the measurement model with gender added"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: >-
+      A latent correlation, not an observed one; no conversion is made. The
+      analysed n is not printed for this estimate (FIML over the 586).
+    source_quote: "5. T1 Achievement — .35*** -.04"
+    source_location: "Table 3, row 5, column 6 (T5 Achievement)"
+
 not_yet_extracted:
   - "Table 1 means and SDs (T2 engagement 4.58/0.53, T4 engagement 4.51/0.57, T3 expectancy 4.08/0.78, T3 attainment value 4.65/0.50, T1 achievement 6.92/2.36 on 1-15, T5 achievement 102.69/5.58 on 0-120), skewness, kurtosis and loadings"
   - "Engagement alphas (.76 at T2, .79 at T4) and the remaining ICCs (engagement .05 and .02, attainment value .03, T1 achievement .10)"
-  - "The rest of the Table 3 latent correlations, including T3 attainment value with T5 achievement (.24) and T4 engagement with T5 achievement (.40)"
+  - "The rest of the Table 3 latent correlations, including T3 attainment value with T5 achievement (.24) and T4 engagement with T5 achievement (.40); T1 achievement's correlations with expectancy, engagement and T5 are recorded"
   - "Paths to T4 engagement (expectancy .22, value .03, interaction -.28, T2 engagement .46, T1 achievement .21) and to T5 (T4 engagement .59, T1 achievement .43, T2 engagement .36), the simple slopes, and the Table 5 indirect and total effects at three levels of attainment value"
   - "Table 2 measurement invariance tests for engagement"
   - "KS2 test internal consistency (alpha .96-.97) and teacher-assessment correlations (rs .77-.92): cited from He, Hayes and Wiliam (2010) and Harlen (2004), not this sample's figures"

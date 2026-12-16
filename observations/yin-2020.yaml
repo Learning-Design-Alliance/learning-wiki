@@ -1,0 +1,126 @@
+# Yin & Fishbein (2020): TIMSS 2019 context questionnaire scales, Appendix 16A (Grade 4)
+# of the TIMSS 2019 Technical Report.
+#
+# Recorded: the Grade 4 correlation of two student scales with mathematics achievement,
+# each as the International Median the appendix prints and the United States row:
+# Students Like Learning Mathematics (r .21 median) and Students Confident in Mathematics
+# (r .42 median). The 58 country values per scale are not recorded one by one; the
+# printed median was checked against them (it is their median). Benchmarking participants
+# are not part of the median and are not recorded.
+#
+# No DOI is recorded: none was found on Crossref or DataCite for the report or the
+# chapter, so the field is left out (not established) rather than set to null.
+#
+# Read from the TIMSS & PIRLS International Study Center's PDF of Appendix 16A
+# (pp. 16.80-16.81 and 16.93-16.94) and the chapter's first page for its authors.
+
+schema_version: 2
+study:
+  key: yin-2020
+  citation: 'Yin, L., & Fishbein, B. (2020). Creating and interpreting the TIMSS 2019 context questionnaire scales.
+    In M. O. Martin, M. von Davier, & I. V. S. Mullis (Eds.), Methods and procedures: TIMSS 2019 technical report
+    (pp. 16.1–16.331). TIMSS & PIRLS International Study Center, Boston College.'
+  design:
+    family: observational
+    design_detail: >-
+      International cross-sectional assessment (TIMSS 2019, Grade 4). Context scales built with the Rasch partial
+      credit model from student questionnaire items; each scale's Pearson correlation with mathematics achievement
+      reported per country with its r squared and the eta squared between the scale's regions.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-16'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+evidence_base:
+  unit: other
+  size:
+    value: 58
+    unit: other
+    note: countries in each relationship table (benchmarking participants excluded)
+  population:
+    description: Fourth-grade students in the 58 countries taking part in TIMSS 2019 at Grade 4, national samples
+    age_or_stage: Grade 4
+  context:
+    setting: TIMSS 2019 mathematics assessment with the student context questionnaire
+  arms: []
+comparisons:
+- id: within-country
+  kind: none
+  description: Correlation of a context scale with achievement within each country; no contrast between
+    configurations.
+observations:
+- id: like-learning-maths-r-international-median
+  comparison_ref: within-country
+  outcome: &achievement
+    construct: Mathematics achievement
+    source_language: TIMSS 2019 Achievement – Grade 4
+    measure: TIMSS 2019 Grade 4 mathematics achievement scale
+    scale: Pearson correlation with a student context scale
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time: &time
+    label: same assessment (Grade 4, 2019)
+  result:
+    measure_type: correlation
+    estimate: 0.21
+    model: International Median of the country Pearson correlations between the Students Like Learning Mathematics
+      scale (nine items, e.g. "I enjoy learning mathematics") and mathematics achievement; r squared median .04
+    note: Country values range from .09 (Slovak Republic) to .41 (Philippines).
+  moderators: &mods
+    reported: []
+    candidate: []
+  observability: &obs
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: A median across countries of within-country correlations, not a pooled estimate; no
+    interval is printed.
+  source_quote: International Median 0.21 0.04 0.04
+  source_location: Appendix 16A, Relationship Between the TIMSS 2019 Students Like Learning Mathematics Scale and
+    TIMSS 2019 Achievement – Grade 4, pp. 16.93-16.94
+- id: like-learning-maths-r-united-states
+  comparison_ref: within-country
+  outcome: *achievement
+  time: *time
+  result:
+    measure_type: correlation
+    estimate: 0.19
+    model: Pearson correlation between the Students Like Learning Mathematics scale and mathematics achievement,
+      United States; r squared .04
+  moderators: *mods
+  observability: *obs
+  source_quote: United States 0.19 0.04 0.05
+  source_location: Appendix 16A, Students Like Learning Mathematics relationship table, p. 16.94
+- id: confident-maths-r-international-median
+  comparison_ref: within-country
+  outcome: *achievement
+  time: *time
+  result:
+    measure_type: correlation
+    estimate: 0.42
+    model: International Median of the country Pearson correlations between the Students Confident in Mathematics
+      scale (nine items, e.g. "I usually do well in mathematics") and mathematics achievement; r squared median .17
+  moderators: *mods
+  observability: *obs
+  observability_notes: A median across countries of within-country correlations, not a pooled estimate; no
+    interval is printed.
+  source_quote: International Median 0.42 0.17 0.17
+  source_location: Appendix 16A, Relationship Between the TIMSS 2019 Students Confident in Mathematics Scale and
+    TIMSS 2019 Achievement – Grade 4, pp. 16.80-16.81
+- id: confident-maths-r-united-states
+  comparison_ref: within-country
+  outcome: *achievement
+  time: *time
+  result:
+    measure_type: correlation
+    estimate: 0.46
+    model: Pearson correlation between the Students Confident in Mathematics scale and mathematics achievement,
+      United States; r squared .21
+  moderators: *mods
+  observability: *obs
+  source_quote: United States 0.46 0.21 0.23
+  source_location: Appendix 16A, Students Confident in Mathematics relationship table, p. 16.81
