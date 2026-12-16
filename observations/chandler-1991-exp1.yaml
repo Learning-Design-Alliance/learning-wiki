@@ -378,3 +378,20 @@ not_yet_extracted:
   - "Test-period main effect on the written test, F(1, 26) = 8.68, MSe = 97.79, and on the practical test, F(1, 18) = 1.42."
   - "No reliability or agreement coefficient is printed; the practical tests were scored by the experimenter and a senior instructor blind to group."
   - "No study time or other direct cognitive-load measure: the authors say none was possible in this setting."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: d-written-test-period1-mean-modified-vs-written-test-period1-mean-conventional
+    metric: standardized_mean_difference
+    value: 0.826889
+    source: computed
+    method: d_from_means_sd
+    inputs:
+      - {observation: written-test-period1-mean-modified, field: estimate}
+      - {observation: written-test-period1-mean-modified, field: sd}
+      - {observation: written-test-period1-mean-conventional, field: estimate}
+      - {observation: written-test-period1-mean-conventional, field: sd}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Chandler & Sweller (1991) (Table 2, p. 303); not reported by the source."

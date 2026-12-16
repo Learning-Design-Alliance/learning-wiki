@@ -324,6 +324,189 @@ BEARINGS = {"supports", "contradicts", "qualifies"}
 KEY_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
+# ------------------------------------------------------------- derived values
+#
+# A figure the source does not print, CALCULATED from figures it does print:
+# a d from two arm means and their SDs, the ratio of two arm means, the change
+# in an effect between two delays. Converting a metric during ingestion stays
+# forbidden (a partial eta squared is never rewritten as a d in `result`), but a
+# calculated value is allowed in the record's own `derived:` list, labelled as
+# calculated, with its method and its inputs (maintainer, 2026-12-16: "add the
+# calculations we made to fill in missing data to the wiki and explain that it
+# was calculated from the reports data").
+#
+# Why a list beside `observations:` and not a field on one observation: a
+# derived value usually combines several reported results (two arm means, a
+# mean and an ANOVA's MSE), so the lowest level at which it varies is the
+# record, not any one of the observations it reads. Each input names the
+# observation and the field it reads, and the validator RECOMPUTES the value
+# from them: a derived value that does not follow from the record fails, so it
+# can never drift from the figures it rests on.
+#
+# The method names are the learning-graph simulator's derivation kinds
+# (LearnerSim's tools/check_wiki_refs.py), so a value computed there and the
+# value recorded here are named the same way. Each method takes its inputs in a
+# fixed order:
+#   ratio, share       [x, y]                    x / y
+#   difference         [x, y]                    x - y
+#   d_from_means_sd    [m_a, sd_a, m_b, sd_b]    (m_a - m_b) / sqrt((sd_a^2 + sd_b^2) / 2)
+#   d_from_means_se    [m_a, se_a, m_b, se_b]    the same with sd = se * sqrt(n); parameters: {n}
+#   d_from_means_mse   [m_a, m_b, statistic]     (m_a - m_b) / sqrt(MSE), the MSE read from the
+#                                                printed statistic ("MSE = 0.025")
+#   se_from_ci         [ci_lower, ci_upper]      (hi - lo) / (2 * 1.96)
+#   half_width         [ci_lower, ci_upper]      (hi - lo) / 2
+#   negate             [x]                       -x
+#   scale              [x]                       k * x; parameters: {k}
+DERIVED_METHODS = {
+    "ratio": 2, "share": 2, "difference": 2,
+    "d_from_means_sd": 4, "d_from_means_se": 4, "d_from_means_mse": 3,
+    "se_from_ci": 2, "half_width": 2, "negate": 1, "scale": 1,
+}
+# The metric a derived value is: the result vocabulary where it fits, plus the
+# three shapes a calculation produces that no source result is.
+DERIVED_METRICS = (MEASURE_TYPES - {"qualitative", "mean", "reliability"}) | {
+    "ratio", "difference", "interval_half_width"}
+# Fields an input may read from a reported result. `statistic` is text, read
+# only by d_from_means_mse for its MSE.
+DERIVED_INPUT_FIELDS = {"estimate", "sd", "standard_error", "ci_lower", "ci_upper",
+                        "statistic", "estimate_range.lower", "estimate_range.upper",
+                        "descriptives.adjusted_mean_difference"}
+DERIVED_NOTE_RE = re.compile(r"^Calculated from the data reported in .+; not reported by the source\.$")
+# Keys that mark a value as calculated. None may appear inside an observation's
+# `result`, which holds only what the source printed.
+COMPUTED_MARKERS = {"derived", "computed_by", "computed", "method", "inputs", "source"}
+_MSE_RE = re.compile(r"\bMS[Ee]\s*=\s*([0-9][0-9,]*\.?[0-9]*)")
+
+
+def _input_value(res: dict, field: str):
+    if "." in field:
+        a, b = field.split(".", 1)
+        return (res.get(a) or {}).get(b) if isinstance(res.get(a), dict) else None
+    return res.get(field)
+
+
+def compute_derived(method: str, values: list, parameters: dict | None = None) -> float:
+    """The value `method` gives on `values` (in the order DERIVED_METHODS documents).
+    Raises ValueError when it cannot be computed."""
+    p = parameters or {}
+    v = values
+    if method in ("ratio", "share"):
+        if not v[1]:
+            raise ValueError("the denominator is zero")
+        return v[0] / v[1]
+    if method == "difference":
+        return v[0] - v[1]
+    if method == "d_from_means_sd":
+        return (v[0] - v[2]) / ((v[1] ** 2 + v[3] ** 2) / 2) ** 0.5
+    if method == "d_from_means_se":
+        n = p.get("n")
+        if not isinstance(n, int) or isinstance(n, bool) or n < 1:
+            raise ValueError("d_from_means_se needs parameters.n, the group size, as a positive integer")
+        return (v[0] - v[2]) / ((v[1] ** 2 * n + v[3] ** 2 * n) / 2) ** 0.5
+    if method == "d_from_means_mse":
+        found = _MSE_RE.findall(str(v[2] or ""))
+        if len(found) != 1:
+            raise ValueError("the third input's statistic does not print exactly one MSE")
+        return (v[0] - v[1]) / float(found[0].replace(",", "")) ** 0.5
+    if method == "se_from_ci":
+        return (v[1] - v[0]) / (2 * 1.96)
+    if method == "half_width":
+        return (v[1] - v[0]) / 2
+    if method == "negate":
+        return -v[0]
+    if method == "scale":
+        k = p.get("k")
+        if isinstance(k, bool) or not isinstance(k, (int, float)):
+            raise ValueError("scale needs parameters.k, a number")
+        return k * v[0]
+    raise ValueError(f"unknown method {method!r}")
+
+
+def _validate_derived(rec, key, issues, results_by_id) -> None:
+    """The record's `derived:` list: calculated values, never read as reported."""
+    der = rec.get("derived")
+    if der is None:
+        return
+    if not isinstance(der, list) or not der:
+        _err(issues, key, "derived: must be a non-empty list when present")
+        return
+    seen: set = set()
+    for j, d in enumerate(der):
+        where = f"{key}.derived[{j}]"
+        if not isinstance(d, dict):
+            _err(issues, where, "must be a mapping")
+            continue
+        did = d.get("id")
+        _str(issues, where, did, "id", required=True)
+        if did:
+            where = f"{key}.derived/{did}"
+            if did in seen or did in results_by_id:
+                _err(issues, where, "id is not unique among this record's observations and derived values")
+            seen.add(did)
+        # `computed` is the only value, and it is required: a derived value can
+        # never be marked reported, and a missing marker is not allowed to mean one.
+        if d.get("source") != "computed":
+            _err(issues, where, f"source must be `computed` (got {d.get('source')!r}); a value the "
+                                "source prints belongs in an observation's result")
+        _enum(issues, where, d.get("metric"), DERIVED_METRICS, "metric", required=True)
+        method = d.get("method")
+        _enum(issues, where, method, set(DERIVED_METHODS), "method", required=True)
+        _str(issues, where, d.get("computed_by"), "computed_by", required=True)
+        note = d.get("note")
+        _str(issues, where, note, "note", required=True)
+        if isinstance(note, str) and not DERIVED_NOTE_RE.match(note.strip()):
+            _err(issues, where, "note must read 'Calculated from the data reported in <source>; not "
+                                "reported by the source.'")
+        val = d.get("value")
+        if isinstance(val, bool) or not isinstance(val, (int, float)):
+            _err(issues, where, f"value must be a number (got {val!r})")
+            val = None
+        params = d.get("parameters")
+        if params is not None and not isinstance(params, dict):
+            _err(issues, where, "parameters must be a mapping")
+            params = None
+        inputs = d.get("inputs")
+        if not isinstance(inputs, list) or not inputs:
+            _err(issues, where, "inputs: a list of {observation, field} is required")
+            continue
+        values, ok = [], True
+        for i, inp in enumerate(inputs):
+            w = f"{where}.inputs[{i}]"
+            if not isinstance(inp, dict):
+                _err(issues, w, "must be a mapping {observation, field}")
+                ok = False
+                continue
+            oid, fld = inp.get("observation"), inp.get("field")
+            if oid not in results_by_id:
+                _err(issues, w, f"observation {oid!r} is not an observation in this record")
+                ok = False
+                continue
+            if fld not in DERIVED_INPUT_FIELDS:
+                _err(issues, w, f"field {fld!r} is not one of {sorted(DERIVED_INPUT_FIELDS)}")
+                ok = False
+                continue
+            x = _input_value(results_by_id[oid], fld)
+            if x is None or (fld != "statistic" and (isinstance(x, bool) or not isinstance(x, (int, float)))):
+                _err(issues, w, f"{oid}.result.{fld} is not a reported number")
+                ok = False
+                continue
+            values.append(x)
+        if not ok or method not in DERIVED_METHODS:
+            continue
+        if len(values) != DERIVED_METHODS[method]:
+            _err(issues, where, f"{method} takes {DERIVED_METHODS[method]} inputs, not {len(values)}")
+            continue
+        try:
+            want = compute_derived(method, values, params)
+        except (ValueError, TypeError, ZeroDivisionError) as e:
+            _err(issues, where, f"cannot be recomputed from its inputs: {e}")
+            continue
+        # The stored value is the unrounded result to six decimals; it must be
+        # what the inputs give, so the record cannot drift from its own figures.
+        if val is not None and abs(val - want) > 5e-7 * max(1.0, abs(want)):
+            _err(issues, where, f"value {val} does not follow from its inputs ({method} gives {want:.6f})")
+
+
 # ------------------------------------------------------------------- helpers
 
 def _err(issues: list, where: str, msg: str) -> None:
@@ -504,6 +687,8 @@ def validate_record(rec: dict, key: str, claim_index: dict | None = None) -> lis
     for i, o in enumerate(obs):
         issues.extend(_validate_observation(o, key, i, comp_ids, arm_ids,
                                             subject_ids, seen, family))
+    _validate_derived(rec, key, issues, {o.get("id"): (o.get("result") or {}) for o in obs
+                                         if isinstance(o, dict) and isinstance(o.get("result"), dict)})
     return issues
 
 
@@ -1087,6 +1272,15 @@ def _validate_result(o, where, family) -> list:
         return issues
     mt = r.get("measure_type")
     _enum(issues, where, mt, MEASURE_TYPES, "result.measure_type", required=True)
+    # A result holds what the source printed. A calculated value goes in the
+    # record's `derived:` list, labelled; it is never written into a result.
+    marked = sorted(COMPUTED_MARKERS & set(r))
+    if marked:
+        _err(issues, where, f"result carries {marked}: a calculated value belongs in the record's "
+                            "`derived:` list (source: computed), never in a reported result")
+    if "derived" in o:
+        _err(issues, where, "derived values sit in the record's `derived:` list, beside "
+                            "`observations:`, not on one observation")
 
     if mt == "qualitative":
         _str(issues, where, r.get("finding"), "result.finding", required=True)

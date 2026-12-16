@@ -681,6 +681,18 @@ interval** and must never be derived from one: the CI is about the mean effect, 
 about the next study, so `result.prediction_interval.source` is required and a computed
 one can never be read as a reported one.
 
+**A calculated value is allowed, labelled, in the record's `derived:` list** (maintainer,
+2026-12-16: "add the calculations we made to fill in missing data to the wiki and explain that
+it was calculated from the reports data"). Converting at ingestion stays forbidden: nothing
+calculated is ever written into a `result`. A figure the source does not print but its printed
+figures give (a *d* from arm means and SDs, a ratio of two means) goes in `derived:` beside
+`observations:`, with `source: computed` (the only value), the method (named as the
+simulator's derivation kinds), its inputs as references to reported fields in the same record,
+`computed_by`, and the note "Calculated from the data reported in <source>; not reported by the
+source." `check_observations.py` recomputes every one from its inputs and refuses a mismatch,
+and the compiler emits them as their own `derived_value` lines (`observations/SCHEMA.md`,
+"Derived values").
+
 ```bash
 python3 scripts/check_observations.py                 # validate; exit 1 on any problem
 python3 scripts/check_observations.py --summary       # what is in the store, by shape

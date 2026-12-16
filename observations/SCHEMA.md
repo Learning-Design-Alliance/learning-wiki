@@ -379,6 +379,74 @@ field in which to write that it does. Every compiled record carries
 
 ---
 
+## Derived values: calculated, labelled, never reported
+
+A record may carry figures the source does **not** print, calculated from figures it does
+print, in a list of its own beside `observations:` (maintainer, 2026-12-16: "add the
+calculations we made to fill in missing data to the wiki and explain that it was
+calculated from the reports data"). The learning-graph simulator reads many of its
+settings this way: a *d* from two arm means and their SDs, the ratio of two arm means,
+the change in an effect between two delays. Recording them here lets anyone check the
+arithmetic against the record, and labelling them keeps the protection the rule against
+converting at ingestion exists for: a calculated number can never be read as a reported one.
+
+```yaml
+derived:                     # optional; beside `observations:`, never inside one
+  - id:                      # required; unique among this record's observations and derived values
+    metric:                  # required: standardized_mean_difference | ratio | difference |
+                             # interval_half_width | any result measure_type but qualitative,
+                             # mean and reliability
+    value:                   # required, unrounded to six decimals
+    source: computed         # required, and `computed` is the only value
+    method:                  # required: ratio | share | difference | d_from_means_sd |
+                             # d_from_means_se | d_from_means_mse | se_from_ci |
+                             # half_width | negate | scale
+    parameters: {n: 20}      # d_from_means_se's group size n; scale's factor k
+    inputs:                  # required, in the method's order (below)
+      - {observation: <id in this record>, field: estimate | sd | standard_error |
+         ci_lower | ci_upper | statistic | estimate_range.lower | estimate_range.upper |
+         descriptives.adjusted_mean_difference}
+    computed_by:             # required: an actor, e.g. claude/unspecified
+    note: "Calculated from the data reported in <source>; not reported by the source."
+```
+
+| method | inputs, in order | value |
+|---|---|---|
+| `ratio`, `share` | x, y | x / y |
+| `difference` | x, y | x − y |
+| `d_from_means_sd` | m_a, sd_a, m_b, sd_b | (m_a − m_b) / √((sd_a² + sd_b²) / 2) |
+| `d_from_means_se` | m_a, se_a, m_b, se_b; `parameters.n` | the same, with sd = se·√n |
+| `d_from_means_mse` | m_a, m_b, a `statistic` printing one MSE | (m_a − m_b) / √MSE |
+| `se_from_ci` | ci_lower, ci_upper | (hi − lo) / (2 × 1.96) |
+| `half_width` | ci_lower, ci_upper | (hi − lo) / 2 |
+| `negate` | x | −x |
+| `scale` | x; `parameters.k` | k·x |
+
+The method names are the simulator's derivation kinds, so a value computed there and the
+one recorded here are named alike.
+
+**Why beside the observations and not on one.** A derived value usually reads several
+reported results (two arm means, or two means and an ANOVA's MSE), so the lowest level at
+which it varies is the record, not any one of the observations it combines.
+
+**What the validator enforces.** `source` must be `computed`; every input must name an
+observation in the same record and a field that holds a reported number; and the value is
+**recomputed from its inputs** and must equal them, so a derived value cannot drift from
+the figures it rests on. No `result` may carry `source`, `computed`, `computed_by`,
+`method`, `inputs` or `derived`, and an observation may not carry `derived:`: a result
+holds only what the source printed.
+
+**What the compiler does with them.** Each is emitted as its own line of kind
+`derived_value`, with `source: computed`, never as a `research_observation`.
+`compile_observations.py --explain <key>/<derived-id>` prints one, and `--explain` on an
+observation lists every value calculated from it under the heading *CALCULATED FROM THIS
+RESULT (not reported by the source)*.
+
+Converting at ingestion stays forbidden: a partial η² in a `result` is never rewritten as a
+*d*, and a prediction interval is never computed from a CI into `result.prediction_interval`.
+
+---
+
 ## Where the records live
 
 `observations/<study-key>.yaml`, one file per study, keyed by the author-year key
@@ -585,6 +653,9 @@ observations:                # required, non-empty
     source_quote:            # required
     source_location:
 
+derived: [...]               # values CALCULATED from the results above, labelled
+                             # source: computed (see "Derived values")
+
 not_yet_extracted: [...]     # findings seen and not encoded. An observation with
                              # no result is not a null, it is an unwritten record
 ```
@@ -636,6 +707,7 @@ python3 scripts/check_observations.py --stub <claim-slug>
 python3 scripts/lint.py --type observations      # the same checks, in CI
 python3 scripts/compile_observations.py          # research_observation NDJSON
 python3 scripts/compile_observations.py --explain <study-key>/<observation-id>
+python3 scripts/compile_observations.py --explain <study-key>/<derived-id>   # a calculated value
 ```
 
 `--explain` is the acceptance test run as a command: *what exactly was done, to whom,
@@ -646,7 +718,9 @@ reading no narrative prose.
 ## What the compiler will not do
 
 - **No metric conversion.** A partial η² stays a partial η²; an SMD stays an SMD.
-  Turning β = 17.17 words into a *d* needs a pooled SD nobody printed.
+  Turning β = 17.17 words into a *d* needs a pooled SD nobody printed. A value the record
+  carries in `derived:` is emitted as a separate `derived_value` line marked
+  `source: computed`; the compiler itself calculates nothing.
 - **No pooling, no averaging, no universal weights.** Two observations of one
   intervention are two rows and stay two rows.
 - **No derived prediction intervals.** A CI is about the mean effect and a PI about

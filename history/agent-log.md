@@ -5,6 +5,31 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-16 · Derived values in observation records: calculated, labelled, recomputed
+
+The maintainer asked for "the calculations we made to fill in missing data" to be added to the wiki, each saying it
+was calculated from the report's data. The learning-graph simulator (LearnerSim) reads 29 of its figures off
+observation records by a calculation the source does not print (a d from two arm means and their SDs or SEs or an
+ANOVA's MSE, the ratio of two arm means, the change in a d between two delays), and until now the record held only
+the inputs.
+
+- **Schema** (`observation_lib.py`, `observations/SCHEMA.md` "Derived values"): an optional `derived:` list beside
+  `observations:`, at the record level because a calculation reads several observations. Each entry has `metric`,
+  `value`, `source: computed` (the only value), `method` (the simulator's derivation kinds: ratio, share,
+  difference, d_from_means_sd / _se / _mse, se_from_ci, half_width, negate, scale), `inputs` (observation and
+  field in the same record), `computed_by` and a fixed-form note ("Calculated from the data reported in <source>;
+  not reported by the source."). The validator recomputes every value from its inputs and refuses a mismatch, an
+  input that does not resolve or is not a reported number, `source` other than `computed`, and any computed marker
+  inside a `result`. Verified by mutation: a changed value, `source: reported`, a field with no number, an unknown
+  observation, a wrong note, `computed_by` in a result and `derived:` on an observation each fail.
+- **Compiler** (`compile_observations.py`, version 6): each derived value is its own `derived_value` line, never a
+  `research_observation`; `--explain` prints it under "CALCULATED FROM THIS RESULT (not reported by the source)".
+- **CLAUDE.md**: the rule "Never convert a metric during ingestion" stands; a labelled computed value in `derived:`
+  is now allowed beside it.
+- **Data**: 26 derived values in 22 records (29 simulator references; three repeat a value), each recomputed here
+  from the record and compared with the simulator's figure after its own remaining steps (scale, bound) at the
+  figure's printed precision: 29 of 29 agree.
+
 ## 2026-12-15 · Designs written as element sequences; rejected pattern links re-judged
 
 Before the search change, the maintainer asked whether designs could link better to elements, patterns and principles.

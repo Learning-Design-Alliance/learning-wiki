@@ -32,6 +32,13 @@ it. There is no field here that turns one into the other, and `kind` plus
 `provenance.source_type` are emitted on every row so a consumer cannot lose
 track of which it is holding.
 
+**A calculated value is never emitted as a reported one.** A record may carry
+a `derived:` list (a d from two arm means and SDs, a ratio of two means): each
+is emitted as its own line of kind `derived_value`, with `source: computed`,
+its method and its inputs resolved to observation ids, never as a
+`research_observation` and never inside one's `result`. `--explain` prints them
+under their own heading, saying they were calculated (maintainer, 2026-12-16).
+
 **Absence is preserved, not filled.** `observability` rides on every record.
 A consumer that treats an absent effect size as zero will be wrong; one that
 reads `effect_size: unreported` can decline to pool the row instead.
@@ -47,7 +54,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 import observation_lib as ol
 
 RECORD_KIND = "research_observation"
-COMPILER_VERSION = 5  # 5: about_arms for observations that rest on no contrast
+DERIVED_KIND = "derived_value"
+COMPILER_VERSION = 6  # 6: derived values, as their own lines marked computed
 
 
 def compile_all(directory: Path | None = None) -> tuple[list, list]:
@@ -186,7 +194,39 @@ def compile_all(directory: Path | None = None) -> tuple[list, list]:
                     for a in (el.get("anchors") or [])
                 } | set((o.get("outcome") or {}).get("anchors") or [])),
             })
+        # Calculated values, each its own line and its own kind, so nothing that
+        # reads research observations can take one for a reported result.
+        for d in rec.get("derived") or []:
+            out.append({
+                "kind": DERIVED_KIND,
+                "compiler_version": COMPILER_VERSION,
+                "schema_version": rec.get("schema_version"),
+                "derived_id": f"{key}/{d['id']}",
+                "source": "computed",
+                "metric": d.get("metric"),
+                "value": d.get("value"),
+                "method": d.get("method"),
+                "parameters": d.get("parameters") or {},
+                "inputs": [{"observation_id": f"{key}/{i['observation']}", "field": i["field"]}
+                           for i in d.get("inputs") or []],
+                "computed_by": d.get("computed_by"),
+                "note": d.get("note"),
+                "provenance": {"study_key": key, "citation": study.get("citation"),
+                               "doi": study.get("doi"),
+                               "source_type": (rec.get("provenance") or {}).get("source_type")},
+            })
     return out, []
+
+
+def explain_derived(d: dict, heading: bool = True) -> None:
+    if heading:
+        print(f"=== {d['derived_id']} ===")
+    print(f"  ** CALCULATED, NOT REPORTED: {d['note']} **")
+    print(f"    {d['metric']} = {d['value']}  (method {d['method']}"
+          + (f", {', '.join(f'{k} {v}' for k, v in d['parameters'].items())}" if d.get("parameters") else "")
+          + f"; computed by {d['computed_by']})")
+    for i in d["inputs"]:
+        print(f"    input: {i['observation_id']} result.{i['field']}")
 
 
 def explain(records: list, observation_id: str) -> int:
@@ -196,6 +236,12 @@ def explain(records: list, observation_id: str) -> int:
     measured how, at what time, with what result and uncertainty, and what
     important information was not reported?' — answered from the record alone,
     with no narrative prose read."""
+    der = [r for r in records if r["kind"] == DERIVED_KIND]
+    hit = next((d for d in der if d["derived_id"] == observation_id), None)
+    if hit is not None:
+        explain_derived(hit)
+        return 0
+    records = [r for r in records if r["kind"] == RECORD_KIND]
     rec = next((r for r in records if r["observation_id"] == observation_id), None)
     if rec is None:
         print(f"no observation {observation_id!r}. Available:", file=sys.stderr)
@@ -360,6 +406,12 @@ def explain(records: list, observation_id: str) -> int:
     if rec.get("observability_notes"):
         print(f"    {rec['observability_notes'].strip()}")
     print(f"\nSOURCE\n  \"{rec['source_quote']}\"\n  — {rec['source_location']}")
+    uses = [d for d in der if any(i["observation_id"] == observation_id for i in d["inputs"])]
+    if uses:
+        print("\nCALCULATED FROM THIS RESULT (not reported by the source)")
+        for d in uses:
+            print(f"  {d['derived_id']}")
+            explain_derived(d, heading=False)
     print(f"\nPROVENANCE\n  source_type={rec['provenance'].get('source_type')} "
           f"method={rec['provenance'].get('extraction_method')} "
           f"verification={rec['provenance'].get('verification')}")
@@ -397,7 +449,9 @@ def main() -> None:
                     for r in records)
     if args.out:
         args.out.write_text(lines, encoding="utf-8")
-        print(f"Wrote {args.out}: {len(records)} {RECORD_KIND} record(s).")
+        n_der = sum(1 for r in records if r["kind"] == DERIVED_KIND)
+        print(f"Wrote {args.out}: {len(records) - n_der} {RECORD_KIND} record(s), "
+              f"{n_der} {DERIVED_KIND} record(s).")
     else:
         sys.stdout.write(lines)
 

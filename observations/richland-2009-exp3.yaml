@@ -246,3 +246,18 @@ observations:
 not_yet_extracted:
 - Within the test and study condition, tested and bolded items (M = 82%, SE = 3.8) against bolded but
   untested items (M = 77%, SE = 3.0), t(30) = 1.4, p = .17, not significant.
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-mean-test-and-study-tested-items-vs-mean-extended-study
+    metric: ratio
+    value: 1.28125
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: mean-test-and-study-tested-items, field: estimate}
+      - {observation: mean-extended-study, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Richland et al. (2009) (Experiment 3, Results (p. 248)); not reported by the source."
