@@ -402,3 +402,19 @@ not_yet_extracted:
   - "Total test time contrast, F(1, 27) = 6.43, MSe = 20754.32, and the count of unsolved test problems (6, 16, 26)"
   - "Strategy counts from the verbal protocols (subjects working backward, Table 4; chi-square tests) and the correlations r(28) = .24 and .57"
   - "Experiments 1-3 and 5 (different samples)"
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: d-test-problem1-time-mean-conventional-worked-example-vs-test-problem1-time-mean-modified
+    metric: standardized_mean_difference
+    value: 0.995335
+    source: computed
+    method: d_from_means_mse
+    inputs:
+      - {observation: test-problem1-time-mean-conventional-worked-example, field: estimate}
+      - {observation: test-problem1-time-mean-modified, field: estimate}
+      - {observation: test-problem1-time-worked-example-contrast, field: statistic}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Tarmizi & Sweller (1988) (Table 4, test phase, p. 433; Experiment 4, Results and Discussion, p. 433); not reported by the source."

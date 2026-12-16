@@ -386,3 +386,34 @@ observations:
 not_yet_extracted:
   - "First-set practice accuracy across all groups, 95% (SE = 2%), with no reliable group differences (p > 0.05): one figure for the whole sample before the groups diverged."
   - "Three Massers who did not attend the third session scored lower on average than the Massers who did; no figure printed."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: d-test-mean-spacers-vs-test-mean-massers
+    metric: standardized_mean_difference
+    value: 0.617331
+    source: computed
+    method: d_from_means_se
+    parameters: {n: 20}
+    inputs:
+      - {observation: test-mean-spacers, field: estimate}
+      - {observation: test-mean-spacers, field: standard_error}
+      - {observation: test-mean-massers, field: estimate}
+      - {observation: test-mean-massers, field: standard_error}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Rohrer & Taylor (2007) (Results and discussion, Test performance, p. 489; Fig. 2b); not reported by the source."
+  - id: d-test-mean-massers-vs-test-mean-light-massers
+    metric: standardized_mean_difference
+    value: 0.077719
+    source: computed
+    method: d_from_means_se
+    parameters: {n: 20}
+    inputs:
+      - {observation: test-mean-massers, field: estimate}
+      - {observation: test-mean-massers, field: standard_error}
+      - {observation: test-mean-light-massers, field: estimate}
+      - {observation: test-mean-light-massers, field: standard_error}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Rohrer & Taylor (2007) (Results and discussion, Test performance, p. 489; Fig. 2b); not reported by the source."

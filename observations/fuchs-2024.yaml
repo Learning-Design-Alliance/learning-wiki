@@ -551,3 +551,28 @@ not_yet_extracted:
   - "Table 1 posttest means and SDs by condition; the text layer of the table is garbled and was not read from the image."
   - "Sample-based alphas for screening, covariate and mediator measures (.78 to .86); the Gates alternate-form reliability .74-.92 is the test publisher's, not this sample's."
   - "Test-session double-scoring agreement 'exceeded 99%' and fidelity-coding agreement 'exceeded 95%' (bounds)."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-rc-int-wp-solutions-transfer-vs-wp-int-wp-solutions-acquisition-adjusted-mean-difference
+    metric: ratio
+    value: 0.246522
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: rc-int-wp-solutions-transfer, field: descriptives.adjusted_mean_difference}
+      - {observation: wp-int-wp-solutions-acquisition, field: descriptives.adjusted_mean_difference}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Fuchs et al. (2024) (Abstract; Figure 3; Table 2; Discussion, Text-Structure Intervention’s Acquisition Effects; Figure 3; Table 2); not reported by the source."
+  - id: ratio-wp-int-rc-notes-transfer-vs-rc-int-rc-notes-acquisition
+    metric: ratio
+    value: 0.784483
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: wp-int-rc-notes-transfer, field: estimate}
+      - {observation: rc-int-rc-notes-acquisition, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Fuchs et al. (2024) (Abstract; Figure 3; Table 2; Discussion, Text-Structure Intervention’s Acquisition Effects; Figure 3; Table 2); not reported by the source."

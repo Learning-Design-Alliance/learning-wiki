@@ -305,3 +305,32 @@ not_yet_extracted:
   - "The 2 x 3 group-by-stage interaction for test scores, garbled in the OCR text ('F(2, 4.21, MSE 2.87, p < .05')"
   - "Test time, test attempts, mental-load ratings and instructional efficiency (Table 1 and simple effects); the instruction-time and efficiency rows of Table 1 are scrambled in the OCR"
   - "Correlations of subjective load ratings with objective measures, cited from other studies (Moray, 1982; O'Donnell & Eggemeier, 1986), not this study's figure"
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: d-test-score-stage1-worked-examples-vs-test-score-stage1-problem-solving
+    metric: standardized_mean_difference
+    value: 0.608632
+    source: computed
+    method: d_from_means_sd
+    inputs:
+      - {observation: test-score-stage1-worked-examples, field: estimate}
+      - {observation: test-score-stage1-worked-examples, field: sd}
+      - {observation: test-score-stage1-problem-solving, field: estimate}
+      - {observation: test-score-stage1-problem-solving, field: sd}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Kalyuga et al. (2001) (Table 1, Questions scores row, worked examples Stage 1 column; Table 1, Questions scores row, problem solving Stage 1 column); not reported by the source."
+  - id: d-test-score-stage2-worked-examples-vs-test-score-stage2-problem-solving
+    metric: standardized_mean_difference
+    value: 0.96979
+    source: computed
+    method: d_from_means_sd
+    inputs:
+      - {observation: test-score-stage2-worked-examples, field: estimate}
+      - {observation: test-score-stage2-worked-examples, field: sd}
+      - {observation: test-score-stage2-problem-solving, field: estimate}
+      - {observation: test-score-stage2-problem-solving, field: sd}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Kalyuga et al. (2001) (Table 1, Questions scores row, worked examples Stage 2 column; Table 1, Questions scores row, problem solving Stage 2 column); not reported by the source."
