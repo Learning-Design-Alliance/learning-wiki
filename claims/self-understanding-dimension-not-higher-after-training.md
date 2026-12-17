@@ -45,4 +45,4 @@ Between-group comparison in the same nonrandomized trial (n = 92). The results s
 
 
 ## Related Claims
-- [A 12-month spiritual care training protocol produces higher spiritual health and spiritual care competency scores in oncology nurses than routine nursing education alone](spiritual-care-training-raises-nurse-spiritual-health-competency.md) — reports the opposite
+- [In a nonrandomized trial, oncology nurses given a 12-month spiritual care training protocol scored higher on spiritual health and spiritual care competency than nurses given routine nursing education alone](spiritual-care-training-raises-nurse-spiritual-health-competency.md) — reports the opposite

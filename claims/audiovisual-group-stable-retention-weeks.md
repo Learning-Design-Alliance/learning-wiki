@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: bozavlı-2017
     resource: "https://doi.org/10.5539/ies.v10n5p129"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` No significant change in vocabulary knowledge was detected between the first and second week in the experimental group. [→ Bozavlı 2017](#bozavl-2017)
@@ -37,9 +38,9 @@ Bozavlı, E. (2017). Vocabulary Teaching in Foreign Language via Audiovisual Met
 
 `q2 · i?` · `causal · r1`
 
-Descriptive comparison of the experimental group's week-one and week-two test results. The article reports "No significant change was detected in th e level of vocabulary knowledg e of participants between the first and second week"; 6 participants gave fewer correct answers, 4 rose and 4 stayed unchanged, with changes limited to one or two words. "Significant" is the article's word; no statistical test was run.
+Descriptive comparison of the experimental group's week-one and week-two test results. The article reports "No significant change was detected in the level of vocabulary knowledge of participants between the first and second week"; 6 participants gave fewer correct answers, 4 rose and 4 stayed unchanged, with changes limited to one or two words. "Significant" is the article's word; no statistical test was run.
 
-> "No significant change was detected in th e level of vocabulary knowledg e of participants between the first and second week."
+> "No significant change was detected in the level of vocabulary knowledge of participants between the first and second week."
 
 ## Discussion
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: jacobson-d-2012
     resource: "https://doi.org/10.1371/journal.pone.0045775"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students in decision-focused history classes showed significantly greater improvement on the Decision-Making Competence (DMC) test than students in standard history classes (p = 0.015). [→ Jacobson D 2012](#jacobson-d-2012)
@@ -37,7 +38,7 @@ Jacobson D, Parker A, Spetzler C, Bruine de Bruin W, Hollenbeck K, Heckerman D, 
 
 `q3 · i?` · `causal · r2`
 
-Analogous likelihood ratio analyses of DMC scores in the same randomized study (100 experimental, 178 control students) showed the group variable significantly associated with DMC improvement, with posttest means of 0.14 (SD 0.42) experimental versus 20.01 (SD 0.49) control as printed. The article reports the association was significant "whether the covariate improvement in NAEP score was excluded (p = 0.015) or included (p = 0.019)".
+Analogous likelihood ratio analyses of DMC scores in the same randomized study (100 experimental, 178 control students) showed the group variable significantly associated with DMC improvement, with posttest means of 0.14 (SD 0.42) experimental versus −0.01 (SD 0.49) control. The article reports the association was significant "whether the covariate improvement in NAEP score was excluded (p = 0.015) or included (p = 0.019)".
 
 > "The group variable was significantly associated with increase in DMC score whether the covariate improvement in NAEP score was excluded (p = 0.015) or included (p = 0.019)."
 

@@ -10,6 +10,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: harr-2014
     resource: "https://doi.org/10.3389/fpsyg.2014.00924"
@@ -33,13 +34,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
 `q3 i2` The integrated group significantly outperformed the separated group in applying both knowledge types simultaneously to classroom scenarios (d = 0.74). [→ Harr 2014](#harr-2014)
 
-`q3 i2` Provided and prompted integration conditions each showed greater simultaneous application of both knowledge types than the separated condition. [→ Harr N 2015](#harr-n-2015)
+`q3 i2` The two integrated conditions (provided and prompted integration), taken together in a planned contrast, showed greater simultaneous application of both knowledge types than the separated condition (η² = 0.07); each was not tested separately against the separated condition. [→ Harr N 2015](#harr-n-2015)
 
 ## Evidence
 

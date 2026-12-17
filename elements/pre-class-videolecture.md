@@ -79,7 +79,7 @@ Pre-class video works only when paired with accountability and application: stud
 - [Students performed comparably on exam questions from live lectures and pre-recorded lectures overall, including on memory questions](../claims/prl-vs-live-lecture-no-overall-difference.md) [+W]
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](../claims/flipped-learning-affordances-constraints-perceptions.md) [+W]
 - [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](../claims/student-perceptions-of-video-summaries-positive.md) [~W]
-- [Adding a guest lecturer to deliver video summaries negates the recall benefit of those summaries](../claims/guest-lecturer-summaries-negate-recall-benefit.md) [~W]
+- [Video summaries delivered by a guest lecturer, with a change of setting, did not show the recall benefit that summaries from the usual lecturer did](../claims/guest-lecturer-summaries-negate-recall-benefit.md) [~W]
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](../claims/flipped-classroom-two-components.md) [+W]
 - [Focusing resources on high-implementing teachers increased video assignments and student completion rates](../claims/rmep-high-implementer-focus-increased-video-activity.md) [~W]
 - [Middle school students completed a larger percentage of assigned videos than high school students](../claims/rmep-middle-school-higher-video-completion.md) [~W]

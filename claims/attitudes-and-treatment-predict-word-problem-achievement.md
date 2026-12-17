@@ -37,7 +37,7 @@ Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes to
 
 `q2 · i?` · `causal · r2`
 
-Enter-method multiple regression on the total sample (n=350) with achievement as dependent variable; the model was significant, F(8, 341)=2121.89, p<.001, R2=.98. The author cautions the high value "might be due to autocorrelation among the dimensions" and that the result "should be taken with caution".
+Enter-method multiple regression on the total sample (n=350) with achievement as dependent variable; the model was significant, F(8, 341)=2121.89, p<.001, R2=.98. The author cautions the high value "might be due to autocorrelation among the dimensions" and that the result "should be taken with caution". In the stepwise regression, anxiety and male domain "had no relative contribution", and the abstract reports only that result.
 
 > "All eight variables ( self-confidence, liking, usefulness, motivation, context, anxiety, male domain, and treatment) had statistically significant predictive e ffect on achievement in mathematics word problem, and all together, independent variables explained 98% of the achievement in mathematics word problem."
 

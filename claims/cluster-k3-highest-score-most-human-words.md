@@ -45,7 +45,7 @@ Expectation-Maximization cluster analysis of the 59 submissions using Principal 
 
 
 ## Related Claims
-- [A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students](online-education-not-better-for-low-baseline-cluster.md) — related
+- [A subgroup of second-year medical students with mostly online or combined education and low baseline skills showed relatively poor final-exam performance, which the authors read as online education possibly not producing better outcomes for such students](online-education-not-better-for-low-baseline-cluster.md) — related
 - [The cluster dominated by in-person education and male students had the lowest final exam scores despite relatively high baseline knowledge and skills](in-person-cluster-lowest-performance-despite-good-baseline.md) — related
 - [Cluster analysis identified four medical student subgroups with significantly different final exam scores, ranging from 75.1 to 85.8](four-academic-performance-profiles-medical-students.md) — related
 - [A typical human-AI composition in this sample averaged 443.44 words with AI contributing 281.10 words (63.39%), and most compositions were at least 70% AI words](composition-descriptives-63-percent-ai-words.md) — related

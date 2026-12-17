@@ -40,7 +40,7 @@ Vigyan Vidushi is a summer school for female students pursuing master's degrees 
 
 - [Participant feedback indicated the online Vigyan Vidushi summer school was highly successful, with career-discussion interactions especially appreciated](../claims/vigyan-vidushi-participant-feedback-career-mentoring.md) [+W]
 - [Introducing peer mentors during career transition periods increases belonging, self-efficacy, and long-term retention](../claims/peer-mentors-transition-retention.md) [+M]
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](../claims/female-mentorship-supports-persistence-women-physics.md) [+W]
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](../claims/female-mentorship-supports-persistence-women-physics.md) [+W]
 
 ## Related Strategies
 

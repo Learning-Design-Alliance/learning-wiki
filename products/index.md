@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6814 entries** · 0 stable · 6814 in review · 0 drafts
+**6813 entries** · 0 stable · 6813 in review · 0 drafts
 
 ---
 
@@ -633,7 +633,6 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Biology Performance Test (BIOPET)](biology-performance-test-biopet.md) - A 30-item, five-option multiple-choice biology achievement test developed by the study authors for SSS I students, aligned to a table of specifications spanning six cognitive-domain levels and used as pre- and post-test.
 * [Biology Students' Achievement Test (BSAT)](biology-students-achievement-test-bsat.md) - A 60-item four-option multiple-choice biology achievement test developed by Sakiyo et al.
 * [Biomass prototype assessment](biomass-prototype-assessment.md) - A computer-based Bayesian-network assessment prototype developed by Educational Testing Service for evaluating secondary-school biology students’ inquiry skills and model-based reasoning.
-* [BIOME near-peer mentorship course](biome-near-peer-mentorship-course.md) - A course-based near-peer mentorship programme in which trained undergraduate mentors provide psychosocial, instrumental, and academic support to first-year biology majors.
 * [BioMedical Admissions Test (BMAT)](biomedical-admissions-test-bmat.md) - The BioMedical Admissions Test is a standardized three-section admissions assessment developed by the University of Cambridge for evaluating applicants' thinking skills, scientific knowledge, and written communication for medical-school selection.
 * [Biomedical science end-of-course survey comment dataset (2,500 evaluation comments; 2,000-comment development set)](biomedical-science-end-of-course-survey-comment-dataset-2500-evaluation-comments-2000-comm.md) - A dataset created by Michael J.
 * [Biosafety incident response competence scale](biosafety-incident-response-competence-scale.md) - A 29-item, four-dimension, five-point Likert self-report scale developed by Wu Chao et al.

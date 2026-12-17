@@ -51,7 +51,7 @@ Descriptive statistics (means and SDs) on the perception subscale, assessed only
 - [Student perceptions of the autograder were mixed, with the LaTeX workflow rated more positively than the grader itself](mixed-student-perception-lata.md) — related
 - [Students rate LLM-generated response-level feedback favourably, with clarity and perceived accuracy highest and actionability and usefulness lowest](llm-response-feedback-clarity-accuracy-highest-actionability-usefulness-lowest.md) — related
 - [Under blind conditions, students rated GenAI feedback more positively than tutor-generated feedback, with a statistically significant difference only on Genuineness favouring GenAI](genai-feedback-rated-higher-genuineness-blind.md) — related
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, especially immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
+- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.](learners-perceive-strategy-instruction-as-useful.md) — related
 - [Students in the VR group reported more positive learning experiences than controls across all 11 feedback items](vr-acupuncture-positive-learning-experience.md) — related
 - [Students using personalized automatic quiz generation corrected previous mistakes more frequently than students with traditional computer-aided question generation](personalized-quiz-generation-improves-mistake-correction.md) — related

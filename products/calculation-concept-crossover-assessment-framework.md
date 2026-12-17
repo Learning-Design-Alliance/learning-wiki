@@ -28,5 +28,5 @@ An assessment framework proposed by Kuo et al. for identifying introductory phys
 -
 
 ## Key Sources
-- Kuo, E., Hull, M. M., Elby, A., & Gupta, A. (2019). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics. https://doi.org/10.1103/PhysRevPhysEducRes.15.020111
+- Kuo, E., Hull, M. M., Elby, A., & Gupta, A. (2019). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics. [doi:10.48550/arXiv.1903.05596](https://doi.org/10.48550/arXiv.1903.05596)
 - Eric Kuo, Michael M. Hull, Andrew Elby, and Ayush Gupta. (2021). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics. https://www.physics.umd.edu/perg/

@@ -40,7 +40,7 @@ A one-credit-hour e-learning course run for six months during the third-year cur
 ### Claims
 
 - [E Learning Course Improved Osce Scores All Domains](../claims/e-learning-course-improved-osce-scores-all-domains.md) [+M]
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](../claims/video-remediation-improves-osce-scores-self-efficacy.md) [+W]
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](../claims/video-remediation-improves-osce-scores-self-efficacy.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

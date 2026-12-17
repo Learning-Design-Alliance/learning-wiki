@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition"
-description: "Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition"
+title: "In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention"
+description: "In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention"
 id: cooperative-learning-increases-emotional-control-empathy
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: sergio-rivera-pérez-2021
     resource: "https://doi.org/10.3390/ijerph18010061"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition
+# In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Emotional empathy increased significantly after the intervention (d = 0.60), and emotional control and regulation increased significantly (d = 0.38). [→ Sergio Rivera-Pérez 2021](#sergio-rivera-perez-2021)
@@ -56,7 +57,7 @@ Sergio Rivera-Pérez, Javier Fernandez-Rio and Damián Iglesias Gallego. (2021).
 
 `q2 · i?` · `causal · r1`
 
-Table 2 of the same Wilcoxon analysis prints emotional recognition at 4.12 ± 0.62 pre-test and 4.20 ± 0.64 post-test, Z = −1.071, p = 0.284, effect size 0.17 — a non-significant change; equivalence was not tested.
+Table 2 of the same Wilcoxon analysis prints emotional recognition at 4.12 ± 0.62 pre-test and 4.20 ± 0.64 post-test, Z = −1.071, p = 0.284, effect size 0.17 — a non-significant change; equivalence was not tested. The study is a one-group pre-test/post-test design with no control group, so neither this null nor the gains on the other measures can be attributed to cooperative learning itself.
 
 > "Emotional recognition 4.12 ± 0.62 4.20 ± 0.64 −1.071 0.284 0.17"
 

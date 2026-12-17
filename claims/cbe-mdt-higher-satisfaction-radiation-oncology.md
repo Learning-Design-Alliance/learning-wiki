@@ -46,7 +46,7 @@ Satisfaction survey of the same 128-trainee cohort comparison using a 25-item Li
 
 
 ## Related Claims
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related
 - [A simulated oncology MDT case-based learning session significantly improved trainee confidence, with a mean increase of 2 points on a 10-point scale (p < 0.01)](simulated-mdt-cbl-improves-trainee-confidence.md) — related
 - [MDT-CDIO integrated teaching yields higher student satisfaction across all five evaluated dimensions than traditional teaching](mdt-cdio-higher-satisfaction-all-dimensions.md) — related

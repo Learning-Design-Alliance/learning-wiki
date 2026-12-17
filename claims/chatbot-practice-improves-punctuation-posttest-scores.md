@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: vázquez-cano-2021
     resource: "https://doi.org/10.1186/s41239-021-00269-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After the intervention, the experimental group significantly outperformed the control group on the punctuation posttest (sig. 0.00 < 0.05), with no significant pretest difference between groups. [→ Vázquez-Cano 2021](#vazquez-cano-2021)
@@ -37,7 +38,7 @@ Vázquez-Cano, E., Mengual-Andrés, S., & López-Meneses, E. (2021). Chatbot to 
 
 `q3 · i?` · `causal · r1`
 
-Quasi-experimental pretest-posttest study of 103 UNED access-course students assigned to control (n=51) and experimental (n=52) groups. The chatbot group scored 32.1346 versus 28.4706 in the control, a "significant difference of more than four points"; pretest means showed "no significant differences" between groups.
+Quasi-experimental pretest-posttest study of 103 UNED access-course students assigned to control (n=51) and experimental (n=52) groups. The chatbot group scored 32.1346 versus 28.4706 in the control, a significant difference of 3.66 points (the article's text calls it "more than four points", which its own means do not bear out); pretest means showed "no significant differences" between groups.
 
 > "the experimental group in the posttest results shows that there are significant differences compared to the control group (sig. 0.00 < 0.05 with a mean of the experimental group of 32.1346 and a mean of the control group of 28.4706)"
 

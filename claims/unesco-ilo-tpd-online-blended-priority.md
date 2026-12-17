@@ -47,6 +47,6 @@ Attributional statement in the response citing UNESCO and ILO guidance documents
 
 ## Related Claims
 - [The Philipsen et al. TPD review findings apply to guiding teacher professional development for education recovery and resilient education systems, per this response](framework-guidance-recovery-resilient-education.md) — related
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
 - [Seven responses to Philipsen et al.'s study offer valuable ideas and guidelines for developing TPD for OBL in times of crisis](seven-responses-apply-tpd-obl-framework-in-crisis.md) — related
 - [The COVID-19 mandated shift to digital teaching created learning and performance contexts so different that the Philipsen et al. TPD-for-OBL framework's applicability may be limited](covid-context-limits-tpd-ob-framework.md) — related

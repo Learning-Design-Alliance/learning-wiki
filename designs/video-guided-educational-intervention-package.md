@@ -17,7 +17,7 @@ sources:
 # Video-guided educational intervention package of 13-minute captioned video clips with school engagement themes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A group-based educational technology intervention in which hearing-impaired participants view "13-minutes captioned video clips with themes centred on school engagement", featuring hearing-impaired characters using signed communication in English. After each viewing, participants get thirty minutes to reflect, discuss, ask questions, and receive feedback in sign language with a specialist moderator. The package covers themes from understanding school engagement to strategies for maintaining it and engagement after graduation.

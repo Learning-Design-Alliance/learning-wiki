@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it
-description: The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it
+title: Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it
+description: Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it
 id: pandemic-tpd-relevance-shift
 status: review
 generated:
@@ -9,11 +9,12 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 recheck_by: 2026
 sources:
   - id: abaci-2021
     resource: "https://doi.org/10.1007/s11423-020-09839-5"
-    title: "Abaci, S., Robertson, J., Linklater, H., & McNeill, F. (2021). Supporting school teachers' rapid engagement with online education. Education Tech Research Dev, 69, 29-34. https://doi.org/10.1007/s11423-020-09839-5"
+    title: "Abaci, S., Robertson, J., Linklater, H., & McNeill, F. (2021). Supporting school teachers' rapid engagement with online education. *Educational Technology Research and Development, 69*, 29–34. https://doi.org/10.1007/s11423-020-09839-5"
     author: "Abaci, S., Robertson, J., Linklater, H., & McNeill, F."
     q: 2
     i: "?"
@@ -21,11 +22,11 @@ sources:
     rigour: 1
 ---
 
-# The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it
+# Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Teacher attitudes to professional learning about OBL changed during the pandemic: previously difficult to prioritise, it became immediately relevant and highly sought after. [→ Abaci 2021](#abaci-2021)
@@ -34,7 +35,7 @@ sources:
 
 ### Abaci 2021
 
-Abaci, S., Robertson, J., Linklater, H., & McNeill, F. (2021). Supporting school teachers' rapid engagement with online education. Education Tech Research Dev, 69, 29-34. https://doi.org/10.1007/s11423-020-09839-5
+Abaci, S., Robertson, J., Linklater, H., & McNeill, F. (2021). Supporting school teachers' rapid engagement with online education. *Educational Technology Research and Development, 69*, 29–34. https://doi.org/10.1007/s11423-020-09839-5
 
 `q2 · i?` · `design · r1`
 

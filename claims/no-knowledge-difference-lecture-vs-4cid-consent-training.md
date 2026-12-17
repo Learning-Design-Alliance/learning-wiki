@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals
-description: Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals
+title: Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals
+description: Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals
 id: no-knowledge-difference-lecture-vs-4cid-consent-training
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals
+# Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

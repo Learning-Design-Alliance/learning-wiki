@@ -67,8 +67,8 @@ REML meta-analysis without moderators on 30 short-term/WM observations (mainly f
 ## Related Claims
 - [People with MLD show medium pooled deficits in working memory (g = 0.68) and rapid automatized naming (g = 0.70)](mld-working-memory-ran-deficits.md) — related
 - [Action video game training improves rapid automatic naming speed in dyslexic children relative to a treatment-as-usual comparison group](avg-training-improves-rapid-naming-dyslexia.md) — related
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
-- [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-word-decoding-dyslexia.md) — related
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
+- [Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero](semantics-indirect-word-decoding-dyslexia.md) — related
 - [Rapid automatized naming is the only component skill weakly related to reading comprehension in struggling adult readers (r = .15)](ran-weakly-related-adult-comprehension.md) — related
 - [Preschoolers who synchronize well to a beat outscore poor synchronizers on phonological awareness, auditory short-term memory, and rapid automatized naming](synchronizers-outperform-nonsynchronizers-preliteracy.md) — related
 - [Phonological awareness and rapid naming differentiate inadequate responders with word reading deficits from those without](phonological-processing-separates-inadequate-responder-subgroups.md) — related

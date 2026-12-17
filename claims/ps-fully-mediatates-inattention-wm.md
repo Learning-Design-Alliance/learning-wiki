@@ -48,6 +48,6 @@ SEM analysis of 504 children with ADHD testing the inattention → PS → WM pat
 - [Hyperactivity/impulsivity symptom severity directly and positively predicts mathematics performance in children with ADHD, with no significant mediation through PS or WM](hi-symptoms-direct-math-prediction.md) — related
 - [In children with ADHD, the relation between inattention symptom severity and achievement in reading, mathematics and spelling is statistically mediated serially through processing speed and working memory](inattention-achievement-serial-mediation-ps-wm.md) — related
 - [Processing speed affects math achievement directly and both reading and math indirectly through working memory](ps-direct-math-indirect-wm-academic-effects.md) — related
-- [Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
+- [In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
 - [In a cross-sectional model, attention problems relate to both non-verbal and verbal math performance only indirectly, through working memory (and, for MR, reading)](attention-problems-mediated-by-working-memory-math.md) — related
 - [Avoidant coping fully mediates the relationship between resilience resources and somatic health symptoms](avoidant-coping-fully-mediates-somatic-symptoms.md) — related

@@ -17,7 +17,7 @@ sources:
 # Create a dedicated core QISE course, designed for non-physicists and grounded in linear algebra, to give students from diverse backgrounds a common language
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 unmarked) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's central curricular principle is that "Creating one core course, or a short series of courses, dedicated to QISE principles and applications is crucial when providing students with diverse educational backgrounds a common language." The symposium participants agreed it should not be a traditional physics quantum mechanics course: "It will likely be heavily based on a linear algebra approach to quantum mechanics," with prerequisites open to any technical undergraduate major. It also serves as a foundation for advanced QISE study.
@@ -41,8 +41,7 @@ The article's central curricular principle is that "Creating one core course, or
 - [Eighteen Qise Programs Snapshot](../claims/eighteen-qise-programs-snapshot.md) [+M]
 
 ## Related Designs
-- [Industrial Skill Needs For Qise Workforce](../claims/industrial-skill-needs-for-qise-workforce.md)
-
+- [Industry leaders identified foundational skills — linear algebra, programming and software engineering, lab skills, statistics, and introductory quantum information — plus teamwork and communication as workforce essentials](../claims/industrial-skill-needs-for-qise-workforce.md) [+W]
 ## Examples
 -
 

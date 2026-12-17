@@ -12,7 +12,7 @@ newest_evidence: 2023
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Silva 2023
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i?` · `causal · r1`
 

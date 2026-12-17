@@ -52,6 +52,6 @@ Mediation analysis (SEM with lavaan, Bollen-Stine bootstrapping) in a randomized
 - [Phonological skills were not significantly correlated with fraction skills, and verbal reasoning was not significantly correlated with arithmetic skills](null-correlations-phonological-fractions-verbal-reasoning-arithmetic.md) — related
 - [Verbal reasoning is directly related to fifth-grade fraction skills over and above arithmetic skills](verbal-reasoning-directly-related-fraction-skills.md) — related
 - [Academic vocabulary, verbal reasoning, nonverbal reasoning, and working memory directly predict sixth-grade geometric and fraction skills](advanced-linguistic-direct-effects-geometry-fractions.md) — related
-- [Providing empirical feedback in the digital fraction environment shows no effect on strategies or fraction understanding](no-empirical-feedback-effect-fraction-inquiry.md) — related
+- [Providing empirical feedback in the digital fraction environment showed no significant effect on strategies or fraction understanding](no-empirical-feedback-effect-fraction-inquiry.md) — related
 - [Prior knowledge has a significant indirect effect on fraction outcomes via verbal reasoning, smaller than the context effect](prior-knowledge-indirect-effect-fraction-posttest.md) — related
 - [Verbal reasoning quality predicts fraction conceptual knowledge, whereas visual representation quality alone does not](verbal-reasoning-predicts-fraction-knowledge.md) — related

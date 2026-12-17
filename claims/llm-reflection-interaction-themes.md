@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: harsh-kumar-2024
     resource: "https://doi.org/10.1145/3657604.3662042"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Qualitative thematic analysis of chat logs and student responses found the LLM gave positive feedback and affirmations, expanded on students' answers, offered guidance, and encouraged reflection, though its reflective prompting was inconsistent. [→ Harsh Kumar 2024](#harsh-kumar-2024)
@@ -37,7 +38,7 @@ Harsh Kumar, Ruiwei Xiao, Benjamin Lawson, Ilya Musabirov, Jiakai Shi, Xinyuan W
 
 `q1 · i?` · `causal · r2`
 
-Thematic analysis of Study 1 chat logs and post-interaction student responses by two researchers. Students reported enjoying affirmations and expansions, feeling shielded from judgement, and noted the LLM sometimes ceased reflective prompting or answered off-topic questions instead.
+Thematic analysis of Study 1 chat logs and post-interaction student responses by two researchers. Students reported enjoying affirmations and expansions, feeling shielded from judgement, and noted that when students did not comply with a reflection prompt and began asking their own questions, the LLM answered those questions and did not prompt them to reflect again.
 
 > "An accompanying qualitative analysis of the conversation logs revealed that the LLM provided positive feedback and affirmations, expanded on the students’ answers, offered guidance, and encouraged reflection."
 

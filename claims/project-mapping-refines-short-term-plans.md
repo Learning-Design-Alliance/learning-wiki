@@ -46,6 +46,6 @@ Thematic analysis of pre and post interviews within the intentionality component
 
 
 ## Related Claims
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](get-started-information-roadmap-dber.md) — a broader claim this one bears on
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](get-started-information-roadmap-dber.md) — a broader claim this one bears on
 - [All three case study participants gained agency in discipline-based education research during the PEER professional development program](peer-participants-gain-dber-agency.md) — related
 - [Before PEER, all three participants shared a common need for research project design support, especially research question refinement](pre-peer-common-need-research-design-support.md) — related

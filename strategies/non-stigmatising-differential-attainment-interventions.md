@@ -17,7 +17,7 @@ sources:
 # Non-stigmatising interventions should focus on trainee–trainer relationships at work and organisational changes improving trainees' ability to seek social support outside work
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 unmarked) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's concluding recommendation for reducing differential attainment is two-pronged: interventions on workplace trainee–trainer relationships and organisational changes to work–life balance and autonomy. The authors stress interventions "should focus on trainee–trainer relationships at work and organisational changes to improve trainees' ability to seek social support outside work", and that these need to be developed, trialled and rigorously evaluated.
@@ -44,7 +44,7 @@ The article's concluding recommendation for reducing differential attainment is 
 
 ## Related Strategies
 
-- [Img Cultural Differences Lack Trust Peer Support](../claims/img-cultural-differences-lack-trust-peer-support.md)
+- [IMG trainees face cultural differences, colloquial-language barriers and lack of trust from seniors, and often look to IMG peers for support instead](../claims/img-cultural-differences-lack-trust-peer-support.md) [~M]
 - [Accommodate women's familial obligations in STEM workplaces and target future research at within-STEM gaps, racial minority women, and rigorous intervention evaluation](workplace-family-accommodations-and-future-stem-gap-research.md)
 
 ## Examples

@@ -46,7 +46,7 @@ The article recommends integrating social networking site applications with inst
 - [An FBML-designed e-learning model significantly improved students' cognitive attainment compared to a control group](../claims/fbml-elearning-improves-cognitive-attainment.md) [+W]
 - [An FBML-designed e-learning model significantly improved students' skill performance compared to a control group](../claims/fbml-elearning-improves-skill-performance.md) [+W]
 - [Students held positive attitudes toward using a Facebook page as a learning method](../claims/positive-student-attitudes-facebook-learning.md) [+W]
-- [Four types of designerly talk manifest in student-managed social network spaces: tool selection, professional identity, skill-sharing coordination, and ethical design discussion](../claims/four-types-designerly-talk-sns.md) [+W]
+- [Four exemplar threads show designerly talk in student-managed social network spaces: tool selection, advice on a professional portfolio domain name, skill-sharing coordination, and ethical design discussion](../claims/four-types-designerly-talk-sns.md) [+W]
 - [Social network site participation enables design learning that breaks the confines of space and time, including pre-enrollment learning and asynchronous ethical discussion](../claims/sns-learning-unbounded-space-time.md) [+W]
 
 ## Related Strategies

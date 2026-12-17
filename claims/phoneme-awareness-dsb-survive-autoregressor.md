@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: wilson-a-2021
     resource: "https://doi.org/10.3389/feduc.2021.639294"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Phoneme awareness (standardised Ɓ = 0.166, p = 0.012) and DSB remained significant predictors of progression after the Phonics Check autoregressor was entered, isolating their specific effects on response to the intervention. [→ Wilson A 2021](#wilson-a-2021)
+`q3 i?` Phoneme awareness (standardised β = 0.256, p < 0.001, Table 4B) and DSB (standardised β = 0.166, p = 0.012) remained significant predictors of progression after the Phonics Check autoregressor was entered, isolating their specific effects on response to the intervention. [→ Wilson A 2021](#wilson-a-2021)
 
 ## Evidence
 

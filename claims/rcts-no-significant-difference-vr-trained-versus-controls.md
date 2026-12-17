@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: schmidt-mw-2021
     resource: "https://doi.org/10.1093/bjsopen/zraa066"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the Vargas RCT (38 medical students) and the Whitehurst RCT (20 trainees), no significant differences were found between the VR-trained intervention and control groups on GEARS operative performance or operating time. [→ Schmidt MW 2021](#schmidt-mw-2021)
@@ -37,7 +38,7 @@ Schmidt MW, Köppinger KF, Fan C, Kowalewski K-F, Schmidt LP, Vey J, Proctor T, 
 
 `q2 · i?` · `quant-synthesis · r1`
 
-Whitehurst RCT (Table 3) comparing 20 gynaecology and urology trainees trained to proficiency on the dV-Trainer against a control group trained on the real robotic system, assessed on robotic cystostomy closure in live animal models. The article reports "No significant differences between IG and CG on operative performance"; equivalence was not tested.
+Whitehurst RCT (Table 3) of 20 gynaecology and urology surgeons naive to robot-assisted surgery (intervention group: 4 residents, 3 fellows, 3 attending surgeons; control group: 2 residents, 6 fellows, 2 attending surgeons), comparing those trained to proficiency on the dV-Trainer with a control group trained on FLS tasks on the real robotic system, assessed on robotic cystostomy closure in live animal models. The article reports "No significant differences between IG and CG on operative performance"; equivalence was not tested.
 
 > "No significant differences between IG and CG on operative performance, which indicates skill transfer in this design"
 

@@ -47,7 +47,7 @@ Conclusion-section reflection from applying the framework to school-teacher supp
 
 
 ## Related Claims
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
 - [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [A course-in-a-box TPD initiative trained 673 faculty and produced 169 new online courses since 2019](cib-673-faculty-169-courses.md) — related
 - The meta-aggregative review lacks an explicitly critical framework and under-addresses equity — related

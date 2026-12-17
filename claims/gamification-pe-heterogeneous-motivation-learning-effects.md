@@ -69,7 +69,7 @@ The review reports, citing Sotos-Martínez et al. (2023), a primary-education pi
 ## Related Claims
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [Commitment to and behaviour towards learning is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-commitment-behaviour-learning.md) — related
-- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation](no-motivation-change-hybrid-tpsr-gamification.md) — related
+- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction](no-motivation-change-hybrid-tpsr-gamification.md) — related
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — related
 - [Extrinsic motivation changed in both groups, with identified and introjected regulation rising in the gamified group and introjected and external regulation rising in the control group](extrinsic-regulation-changes-both-groups.md) — related
 - [Gamification increased external regulation in university PE students only in the gamified group, with no change in other regulations](gamification-increased-external-regulation-university-pe.md) — related

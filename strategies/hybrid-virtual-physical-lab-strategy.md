@@ -44,7 +44,7 @@ Students repeatedly expressed a desire for more virtual and/or physical laborato
 - [Students' answers to a survey question on a virtual quantum-information laboratory departed significantly from an even spread across its five options (χ²=50.71 in 2022–2023, χ²=43.43 in 2023–2024)](../claims/qlab-significant-impact-chi-square.md) [+M]
 - [Majorities of surveyed students reported the virtual laboratory deepened their understanding of the lectures, with satisfaction rates of 50%, 85.71%, and 81.25% across three semesters](../claims/qlab-understanding-satisfaction-rates.md) [+W]
 - [Simulations can supplement experiential learning where hands-on activities are absent](../claims/simulations-supplement-hands-on-physics.md) [+W]
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+W]
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+W]
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 - [In a large-scale college introductory physics course, simulated equipment (PhET) improved students' mastery of physics concepts better than assembling real circuits](../claims/phet-simulation-better-than-real-circuits.md) [+W]
 

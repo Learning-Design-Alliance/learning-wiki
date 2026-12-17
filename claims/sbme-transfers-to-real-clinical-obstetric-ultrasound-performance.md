@@ -47,7 +47,7 @@ Pre/post comparison in the RCT's primary outcome (Table 2): simulator group's sc
 ## Related Claims
 - [Both simulator-based and traditional training significantly improved residents' routine mid-trimester fetal ultrasound performance in a randomized controlled trial](sbme-and-traditional-training-both-improve-obstetric-ultrasound-scores.md) — a broader claim this one bears on
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](simulator-scores-higher-than-real-patient-scores.md) — related
-- [Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
+- [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
 - [Simulator-based training was more effective than traditional training at improving obstetric ultrasound performance, with large ANCOVA effect sizes](simulator-training-outperforms-traditional-training-obstetric-ultrasound.md) — related
 - [Transfer of VR training gains to real clinical practice remains unconfirmed](vr-training-transfer-unconfirmed.md) — related
 - [Training on a simple low-fidelity 'choose-the-hole' bench model transferred to real clinical fibreoptic intubation performance in an RCT](choose-the-hole-bench-model-predictive-validity-rct.md) — related

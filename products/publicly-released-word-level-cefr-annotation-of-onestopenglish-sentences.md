@@ -22,7 +22,7 @@ A gold-standard dataset of word-level CEFR annotations for content words in 293 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction of L2 learner writing, with the largest gains on ambiguous words](../claims/llms-beat-pos-baseline-word-level-cefr.md) [+M]
+- [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction in OneStopEnglish sentences graded for L2 learners, with the largest gains on ambiguous words](../claims/llms-beat-pos-baseline-word-level-cefr.md) [+M]
 
 ## Related Products and Programmes
 -

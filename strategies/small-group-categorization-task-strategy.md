@@ -55,4 +55,4 @@ The article recommends placing introductory physics students of different expert
 -
 
 ## Key Sources
-- Andrew Mason and Chandralekha Singh. (2013). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. https://doi.org/10.1103/PhysRevSTPER.7.020110
+- Andrew Mason and Chandralekha Singh. (2016). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. *Physics Education, 51*(2), 025009. https://doi.org/10.1088/0031-9120/51/2/025009

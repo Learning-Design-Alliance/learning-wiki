@@ -24,7 +24,7 @@ A 15-item self-report scale measuring moral, benevolent, and authoritarian pater
 
 ### Claims
 
-- [Benevolent and moral leadership negatively predict learning burnout, whereas authoritarian leadership positively predicts it, among medical students on the SRT](../claims/paternalistic-leadership-burnout-prediction-srt.md) [~W]
+- [Among medical students on the SRT, perceived benevolent and moral leadership are associated with less learning burnout and authoritarian leadership with more, in a cross-sectional survey that cannot show cause](../claims/paternalistic-leadership-burnout-prediction-srt.md) [~W]
 - [Pearson correlations show all three leadership dimensions are significantly associated with both learning burnout and learning motivation](../claims/pearson-correlations-leadership-burnout-motivation.md) [~W]
 
 ## Related Products and Programmes

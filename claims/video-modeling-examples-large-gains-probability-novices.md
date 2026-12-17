@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: vincent-hoogerheide-2016
     resource: "https://doi.org/10.1007/s11251-015-9360-y"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Learning scores improved massively from pretest to posttest after studying one video modeling example (no no-video control) (gp 2 = .807). [→ Vincent Hoogerheide 2016](#vincent-hoogerheide-2016)
@@ -46,7 +47,7 @@ Vincent Hoogerheide, Sofie M. M. Loyens, Tamara van Gog. (2016). Learning from v
 
 `q3 · i3` · `causal · r2`
 
-Mixed ANOVA (Test Moment within; Gender Model and Gender Observer between) on learning items in a 2x2 experiment with 163 secondary students remaining after exclusions, 162 of them in the test-performance analyses (one left during the posttest). Posttest learning (M = 5.56) far exceeded pretest (M = 0.30), with a large printed effect size "gp 2 = .807". The experiment manipulated model and observer gender; every condition studied a video, and there was no no-video or alternative-instruction control, so the gain shows improvement after the study phase rather than an effect of the video itself.
+Mixed ANOVA (Test Moment within; Gender Model and Gender Observer between) on learning items in a 2x2 experiment with 163 secondary students remaining after exclusions, 162 of them in the test-performance analyses (one left during the posttest). Posttest learning (M = 5.56) far exceeded pretest (M = 0.30), with a large printed effect size "gp 2 = .807". The experiment manipulated model gender (students were randomly allocated to a female or male model); observer gender was a measured participant characteristic, not manipulated; every condition studied a video, and there was no no-video or alternative-instruction control, so the gain shows improvement after the study phase rather than an effect of the video itself.
 
 > "The scores obtained on the test items that measured learning showed a signiﬁcant main effect of Test Moment, F(1, 158) = 658.79, p \ .001, gp 2 = .807. Participants performed signiﬁcantly better on the Posttest (M = 5.56, SD = 2.55) than on the Pretest (M = 0.30, SD = 0.64)."
 

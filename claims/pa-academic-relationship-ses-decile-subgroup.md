@@ -46,7 +46,7 @@ Multigroup SEM analysis of Model 1 by school socioeconomic decile grouping (low 
 
 ## Related Claims
 - [PA and RAN deficit profiles are over-represented in low-SES schools, while the double-deficit profile distribution is proportional to school SES group size](pa-ran-deficits-overrepresented-low-ses.md) — related
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
 - [The relationship between socioeconomic resources and children's cognitive development strengthens from infancy to a peak around age 4–4½, then weakens slightly by kindergarten entry.](ses-cognitive-relationship-peaks-prekindergarten.md) — related
 - [Physical activity is directly and positively associated with academic performance in primary school children (standardised coefficient = 0.225)](pa-directly-associated-academic-performance-children.md) — related
 - [Constructivist teaching provides optimal educational benefits primarily in primary education, with benefits varying by age, prior knowledge and socioeconomic background](constructivist-benefits-primary-education-ses.md) — related

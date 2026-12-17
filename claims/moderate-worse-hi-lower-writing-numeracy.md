@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: su-jiunn-yih-2020
     resource: "https://doi.org/10.1186/s12889-020-09620-6"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children with moderate or worse HI scored lower in Writing and Numeracy than children with normal hearing after adjustment. [→ Su Jiunn-Yih 2020](#su-jiunn-yih-2020)
@@ -37,7 +38,7 @@ Su Jiunn-Yih, Guthridge Steven, He Vincent Yaofeng, Howard Damien, Leach Amanda 
 
 `q3 · i?` · `associational · r3`
 
-Multivariate fixed effects regression in the same 2208-child linked cohort. The Numeracy difference of "тИТтАЙ15.0 points" was equivalent to 6.3% of the study cohort's mean score, as was the Writing difference for this category.
+Multivariate fixed effects regression in the linked cohort (2045 children in the adjusted Writing model, 1953 in the Numeracy model). The Numeracy difference of "тИТтАЙ15.0 points" was equivalent to 6.3% of the study cohort's mean score, as was the Writing difference for this category.
 
 > "those with moderate or worse HI scored lower in Writing and Numeracy by тИТтАЙ12.8 points (95% CI: тИТтАЙ24.2 to тИТтАЙ1.4, pтАЙ=тАЙ0.028) andтАЙтИТтАЙ15.0 points (95% CI: тИТтАЙ27.4 to тИТтАЙ2.6, pтАЙ=тАЙ0.018), respectively"
 

@@ -53,6 +53,6 @@ Learning-impact questionnaire of the mDPBL group (n=136, Table 5). All DPBL item
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [Lecturers rated DPBL activities as appropriate and effective for improving creative thinking and teamwork skills](lecturers-rated-dpbl-appropriate-and-effective.md) — related
 - [Students reported lower difficulty in the DPBL approach than in the direct instruction approach](dpbl-lower-student-difficulty-than-direct-instruction.md) — related
-- [Students showed a more positive response toward the DPBL teaching approach than toward direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
+- [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
 - [Students gave positive feedback on the contents and navigation of the mDPBL multimedia learning](positive-contents-navigation-feedback-mdpbl.md) — related
 - [Students gave positive feedback on the usefulness of the mDPBL multimedia learning for Computer Networks](positive-usefulness-feedback-mdpbl-multimedia.md) — related

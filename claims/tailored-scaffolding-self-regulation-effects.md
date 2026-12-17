@@ -76,4 +76,4 @@ Post hoc multilevel model with self-monitoring as criterion: the presence of the
 - [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](extended-checklist-presence-increased-self-monitoring.md) — related
 - [Tailored scaffolding lowered cognitive load in the nonadaptive group (exploratory)](tailored-scaffolding-lowered-cognitive-load-abcdesim.md) — related
-- [Tailored supportive and procedural information reduced self-monitoring and help-seeking rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — possibly the same claim (merge candidate)
+- [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — possibly the same claim (merge candidate)

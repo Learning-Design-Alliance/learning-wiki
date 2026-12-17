@@ -53,6 +53,6 @@ One-group quasi-experimental pretest-posttest study in which 40 college particip
 - [Higher pre-training apparel spatial visualization skill predicted larger fit correction skill gains from the PBL-VR training](asvt-pretest-predicts-fcst-gain.md) — related
 - [Gender and the gender × pre-test interaction significantly predicted ASVT post-test scores, with women improving more at low spatial skill levels](gender-interaction-asvt-women-greater-low-spatial-gains.md) — related
 - [Gender and its interaction with prior fit correction skill did not significantly predict FCST post-test scores](gender-not-significant-fcst-improvement.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Prior meta-analytic evidence indicates 3D visualization technology yields superior anatomical knowledge and satisfaction compared to 2D materials](3dvt-meta-analysis-superior-knowledge-satisfaction.md) — a broader claim this one bears on
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — related

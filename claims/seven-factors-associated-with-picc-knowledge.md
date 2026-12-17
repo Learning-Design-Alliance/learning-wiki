@@ -49,7 +49,7 @@ Multiple linear regression on the full sample of 3528 nurses with variables sele
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals](hospital-level-stratified-picc-knowledge-factors.md) — a narrower finding that bears on this claim
+- [In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested](hospital-level-stratified-picc-knowledge-factors.md) — a narrower finding that bears on this claim
 - [Nurses in Guizhou have suboptimal PICC care knowledge, with a mean score of 48.67 ± 12.94 and only 17.2% achieving a passing score (≥60)](nurses-guizhou-suboptimal-picc-knowledge.md) — related
 - [Nurses in tertiary hospitals scored higher on PICC care knowledge than nurses in secondary/primary hospitals](tertiary-hospital-nurses-higher-picc-knowledge.md) — possibly the same claim (merge candidate)
 - [Nurses who reported a need for further PICC care training scored higher on knowledge, possibly reflecting reverse causation consistent with the Dunning–Kruger effect](training-need-positive-association-dunning-kruger.md) — possibly the same claim (merge candidate)

@@ -8,19 +8,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2013
+newest_evidence: 2016
 sources:
   - id: andrew-mason-and-chandralekha-singh-2013
-    resource: "https://doi.org/10.1103/PhysRevSTPER.7.020110"
-    title: "Andrew Mason and Chandralekha Singh. (2013). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. https://doi.org/10.1103/PhysRevSTPER.7.020110"
+    resource: "https://doi.org/10.1088/0031-9120/51/2/025009"
+    title: "Andrew Mason and Chandralekha Singh. (2016). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. *Physics Education, 51*(2), 025009. https://doi.org/10.1088/0031-9120/51/2/025009"
     author: Andrew Mason and Chandralekha Singh
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: andrew-mason-and-chandralekha-singh-2013-2
-    resource: "https://doi.org/10.1103/PhysRevSTPER.7.020110"
-    title: "Andrew Mason and Chandralekha Singh. (2013). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. https://doi.org/10.1103/PhysRevSTPER.7.020110"
+    resource: "https://doi.org/10.1088/0031-9120/51/2/025009"
+    title: "Andrew Mason and Chandralekha Singh. (2016). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. *Physics Education, 51*(2), 025009. https://doi.org/10.1088/0031-9120/51/2/025009"
     author: Andrew Mason and Chandralekha Singh
     q: 2
     i: "?"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Some poor categories based on surface features were made by introductory physics students but not by physics faculty or Ph.D. students. [→ Andrew Mason and Chandralekha Singh 2013](#andrew-mason-and-chandralekha-singh-2013)
@@ -42,7 +42,7 @@ sources:
 
 ### Andrew Mason and Chandralekha Singh 2013
 
-Andrew Mason and Chandralekha Singh. (2013). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. https://doi.org/10.1103/PhysRevSTPER.7.020110
+Andrew Mason and Chandralekha Singh. (2016). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. *Physics Education, 51*(2), 025009. https://doi.org/10.1088/0031-9120/51/2/025009
 
 `q2 · i?` · `associational · r2`
 
@@ -52,7 +52,7 @@ Results-section finding from the categorization study: surface-feature categorie
 
 ### Andrew Mason and Chandralekha Singh 2013 (2)
 
-Andrew Mason and Chandralekha Singh. (2013). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. https://doi.org/10.1103/PhysRevSTPER.7.020110
+Andrew Mason and Chandralekha Singh. (2016). Using Categorization of Problems as an Instructional Tool to Help Introductory Students Learn Physics. *Physics Education, 51*(2), 025009. https://doi.org/10.1088/0031-9120/51/2/025009
 
 `q2 · i?` · `associational · r1`
 

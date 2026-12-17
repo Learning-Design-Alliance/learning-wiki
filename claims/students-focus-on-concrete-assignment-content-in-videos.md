@@ -12,7 +12,7 @@ newest_evidence: 2016
 sources:
   - id: shih-yin-lin-2016
     resource: "https://doi.org/10.48550/arXiv.1603.03348"
-    title: "Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. Originally published 2013. [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)"
+    title: "Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. arXiv preprint (published in revised form as Lin et al., 2017, Physical Review Physics Education Research). [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)"
     author: Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: shih-yin-lin-2016-2
     resource: "https://doi.org/10.48550/arXiv.1603.03348"
-    title: "Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. Originally published 2013. [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)"
+    title: "Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. arXiv preprint (published in revised form as Lin et al., 2017, Physical Review Physics Education Research). [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)"
     author: Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Shih-Yin Lin 2016
 
-Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. Originally published 2013. [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)
+Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. arXiv preprint (published in revised form as Lin et al., 2017, Physical Review Physics Education Research). [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)
 
 `q2 · i?` · `associational · r2`
 
@@ -52,7 +52,7 @@ Clickstream analysis of video 15 ("Creating a Computer Model of Constant Velocit
 
 ### Shih-Yin Lin 2016 (2)
 
-Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. Originally published 2013. [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)
+Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco, Brian D. Thoms, Michael F. Schatz. (2016). Exploring University Students’ Engagement with Online Video Lectures in a Blended Introductory Mechanics Course. arXiv preprint (published in revised form as Lin et al., 2017, Physical Review Physics Education Research). [doi:10.48550/arXiv.1603.03348](https://doi.org/10.48550/arXiv.1603.03348)
 
 `q2 · i?` · `associational · r2`
 

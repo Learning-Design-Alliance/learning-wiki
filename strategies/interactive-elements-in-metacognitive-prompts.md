@@ -40,7 +40,7 @@ The article recommends designing metacognitive prompts with obligatory interacti
 
 - [Prompt compliance varied widely across the four metacognitive prompts, with interactive prompts responded to more appropriately](../claims/prompt-compliance-varies-interactivity.md) [+W]
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](../claims/prompting-increases-domain-general-metacognitive-srl.md) [+W]
-- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories](../claims/prompting-no-overall-srl-frequency-difference.md) [~W]
+- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](../claims/prompting-no-overall-srl-frequency-difference.md) [~W]
 - [Metacognitive prompting did not significantly support young learners’ recall learning performance](../claims/prompting-no-recall-performance-effect.md) [~W]
 - [Prompted learners’ sequential SRL structure resembled traditional SRL models, using reflection more as an ending activity than unprompted learners](../claims/prompting-reflection-ending-activity-structure.md) [~W]
 

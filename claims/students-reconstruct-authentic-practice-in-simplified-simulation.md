@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students reconstruct authentic work practices in the simulator even when the simulation has removed the relevant environmental elements.
-description: Students reconstruct authentic work practices in the simulator even when the simulation has removed the relevant environmental elements.
+title: In one analysed interaction, a vocational student reconstructed an authentic work practice in the simulator even though the simulation had removed the relevant environmental elements.
+description: In one analysed interaction, a vocational student reconstructed an authentic work practice in the simulator even though the simulation had removed the relevant environmental elements.
 id: students-reconstruct-authentic-practice-in-simplified-simulation
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: giulia-messina-dahlberg-susanne-gustavsson-2025
     resource: "https://doi.org/10.1007/s11251-025-09714-x"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Students reconstruct authentic work practices in the simulator even when the simulation has removed the relevant environmental elements.
+# In one analysed interaction, a vocational student reconstructed an authentic work practice in the simulator even though the simulation had removed the relevant environmental elements.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A student oriented towards a teacher's instruction about grappling logs on uneven ground (avoiding moss and soil) even though the current simulation used boxes on a flat platform where this was unnecessary. [→ Giulia Messina Dahlberg · Susanne Gustavsson 2025](#giulia-messina-dahlberg-susanne-gustavsson-2025)
@@ -48,5 +49,5 @@ From the analysis of Excerpt 1: the student applies a lifting technique (lifting
 - [Students in simulator training encounter a progression from simplified low-fidelity tasks to more complex higher-fidelity tasks as a deliberate instructional logic.](simulator-task-progression-low-to-high-fidelity.md) — related
 - [VET teachers use the real machine as the benchmark of legitimacy for simulator instruction and shift between teacher and future-colleague positions.](real-machine-benchmark-and-colleague-positioning.md) — related
 - [Simulator-based VET instruction in this study centres on volume training of routine tasks rather than rehearsing specific high-stakes, risky situations.](vet-simulator-instruction-volume-training-not-high-stakes.md) — related
-- [Simulator feedback responds authentically to student error, e.g. logs fall from the cargo when the grapple is opened incorrectly.](simulator-authentic-error-feedback-log-drops.md) — related
+- [Simulator feedback responds authentically to students' handling, e.g. a log falls from the cargo when a student opens the grapple while positioning another log](simulator-authentic-error-feedback-log-drops.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on

@@ -46,7 +46,7 @@ The article describes a three-part instructional design that optimises cognitive
 - [One-time pass rates for hands-on CPR, intubation, and defibrillation do not change significantly after integrated simulation with TBL](../claims/one-time-pass-rates-unchanged.md) [~W]
 - [Hands-on CPR, endotracheal intubation, and defibrillation operational scores rose significantly from pre-test to post-test in paediatric postgraduates after integrated simulation with TBL, in a single-group pre-post study](../claims/simulation-tbl-improves-paediatric-cpr-skill-scores.md) [+W]
 - [Team collaboration scores rose from pre-test to post-test after integrated simulation with TBL in paediatric postgraduates, in one single-group pre-post study using the French TEAM system](../claims/simulation-tbl-improves-teamwork-team-scores.md) [+W]
-- [All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training](../claims/role-rotation-teamwork-central-benefit-simulation-cbl.md) [+W]
+- [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](../claims/role-rotation-teamwork-central-benefit-simulation-cbl.md) [+W]
 
 ## Related Strategies
 

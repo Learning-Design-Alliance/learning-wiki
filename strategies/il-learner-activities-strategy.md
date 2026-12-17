@@ -44,7 +44,7 @@ The IL course pursues explicit objectives through concrete activities: students 
 - [IL course attendance and grades correlated strongly with biology course attendance and final grades (r = 0.588 to 0.848), and were stronger predictors than preentry AAR scores](../claims/il-attendance-grade-correlations-biology.md) [+W]
 - [IL-enrolled biology students showed higher academic engagement than biology-only students in attendance, extra-credit submission, and exam-prep attendance](../claims/il-biology-engagement-higher.md) [+W]
 - [Students concurrently enrolled in the IL and introductory biology courses outperformed biology-only students, with a mean final grade of 83% versus 70%](../claims/il-biology-outperformed-biology-only.md) [+W]
-- [TRIO students enrolled in the IL course linked to introductory psychology earned statistically significantly higher final course grades than matched and TRIO control students](../claims/il-course-higher-psychology-final-grades.md) [+W]
+- [TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls](../claims/il-course-higher-psychology-final-grades.md) [+W]
 
 ## Related Strategies
 - 

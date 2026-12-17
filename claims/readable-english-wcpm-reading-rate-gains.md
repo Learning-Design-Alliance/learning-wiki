@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: coggins-jv-2023
     title: Coggins JV 2023
@@ -19,7 +20,7 @@ sources:
   - id: coggins-jv-2023-2
     title: Coggins JV 2023 (2)
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -27,12 +28,12 @@ sources:
 # Readable English students gained more WCPM reading rate than typical-practice peers on EasyCBM Passage Reading Fluency
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1`–`i2`
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across combined grades 3-5, Readable English students showed significantly greater WCPM reading-rate growth than typical practice (Amplify CKLA) students, with a moderate effect size and the biggest disparity in fourth grade. [→ Coggins JV 2023](#coggins-jv-2023)
-`q3 i?` The intervention significantly outperformed typical practice on WCPM growth at each individual grade level. [→ Coggins JV 2023 (2)](#coggins-jv-2023-2)
+`q3 i1` The intervention significantly outperformed typical practice on WCPM growth at each individual grade level (Hedges' g = 0.30 in grade 3, 1.00 in grade 4, 0.50 in grade 5). [→ Coggins JV 2023 (2)](#coggins-jv-2023-2)
 
 ## Evidence
 
@@ -50,9 +51,9 @@ EasyCBM Passage Reading Fluency WCPM pre/post changes in the grade-blocked multi
 
 Coggins JV (2023) Using Readable English leads to reading gains for rural elementary students: An experimental study. PLoS ONE 18(7): e0288292. https://doi.org/10.1371/journal.pone.0288292
 
-`q3 · i?` · `causal · r2`
+`q3 · i1 · g = 0.30 to 1.00 by grade, smallest in grade 3` · `causal · r2`
 
-Welch's t-tests of grade-level EasyCBM WCPM changes (Table 3) showed the intervention "significantly outperformed students in the typical practice condition at each individual grade level" on reading-rate growth; no effect size is printed in this sentence, so impact is coded i? (no magnitude reported; not a null effect).
+Welch's t-tests of grade-level EasyCBM WCPM changes (Table 3) showed the intervention "significantly outperformed students in the typical practice condition at each individual grade level" on reading-rate growth; Table 3 prints Hedges' g for WCPM growth of 0.30 (grade 3), 1.00 (grade 4) and 0.50 (grade 5), so impact is coded from the smallest, i1.
 
 > "Students in the intervention practice significantly outperformed students in the typical practice condition at each individual grade level."
 

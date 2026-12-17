@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests"
-description: "Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests"
+title: Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers
+description: Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers
 id: dm-instruction-improves-cohesive-writing
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: nader-assadi-aidinlou-hakimeh-shahrokhi-mehr-2012
     resource: "http://dx.doi.org/10.5430/wje.v2n2p10"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests
+# Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental-group learners who received DM instruction outperformed control-group learners on the post-test discourse cloze, significant at the .001 level. [→ Nader Assadi Aidinlou & Hakimeh Shahrokhi mehr 2012](#nader-assadi-aidinlou-hakimeh-shahrokhi-mehr-2012)
@@ -37,7 +38,7 @@ Nader Assadi Aidinlou & Hakimeh Shahrokhi mehr. (2012). The Effect of Discourse 
 
 `q2 · i?` · `causal · r1`
 
-Classroom-based quasi-experiment with 20 Iranian intermediate EFL learners (10 per group) at Shoukoh Iran English Institute; experimental group received DM treatment sessions, control did not. The article reports "a value of -6.8 with 5 d.f. is significant at the .001 level" on the post-test cloze.
+Classroom-based quasi-experiment with 20 Iranian intermediate EFL learners (10 per group) at Shoukoh Iran English Institute; experimental group received DM treatment sessions, control did not. The outcome was a 13-item discourse cloze test in which learners selected discourse markers for supplied texts, not learners' own writing. The article reports "a value of -6.8 with 5 d.f. is significant at the .001 level" on the post-test cloze.
 
 > "Through SPSS software, it be concluded a value of -6.8 with 5 d.f. is significant at the .001 level."
 

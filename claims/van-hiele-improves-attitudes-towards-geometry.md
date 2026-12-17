@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/ies.v9n4p87"
     title: "Al-ebous, T. (2016). Effect of the Van Hiele Model in Geometric Concepts Acquisition: The Attitudes towards Geometry and Learning Transfer Effect of the First Three Grades Students in Jordan. International Education Studies, 9(4). https://doi.org/10.5539/ies.v9n4p87"
     author: Al-ebous, T.
-    q: 2
+    q: 3
     i: 3
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Third-graders taught with the van Hiele model scored significantly higher on a scale of attitudes towards geometry than conventionally taught peers (adjusted means 80.48 vs 59.29, η² = 0.664). [→ Al-ebous 2016](#al-ebous-2016)
+`q3 i3` Third-graders taught with the van Hiele model scored significantly higher on a scale of attitudes towards geometry than conventionally taught peers (adjusted means 80.48 vs 59.29, η² = 0.664). [→ Al-ebous 2016](#al-ebous-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Al-ebous, T. (2016). Effect of the Van Hiele Model in Geometric Concepts Acquisition: The Attitudes towards Geometry and Learning Transfer Effect of the First Three Grades Students in Jordan. International Education Studies, 9(4). https://doi.org/10.5539/ies.v9n4p87
 
-`q2 · i3` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-The same quasi-experiment measured attitudes with a 20-item scale (Cronbach's alpha reported as 82%). ANCOVA gave F = 110.836, Sig. 0.000, η² = 0.664; adjusted means were 80.48 (van Hiele) versus 59.29 (control), so "the difference was in favor of the experimental group".
+The same study, whose 60 students the article says were divided randomly into an experimental (32) and a control (28) group, measured attitudes with a 20-item scale (Cronbach's alpha reported as 82%). ANCOVA gave F = 110.836, Sig. 0.000, η² = 0.664; adjusted means were 80.48 (van Hiele) versus 59.29 (control), so "the difference was in favor of the experimental group".
 
 > "the F value is 110.836, indicating statistically significant differences at the level of significance (0.000) between means of the two groups' performance in the scale of students' attitudes towards geometry attributable to the teaching method"
 

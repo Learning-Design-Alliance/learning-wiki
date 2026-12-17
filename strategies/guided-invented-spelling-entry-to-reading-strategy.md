@@ -17,7 +17,7 @@ sources:
 # Use guided invented spelling with developmentally appropriate feedback to support entry into reading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends invented spelling as a classroom-supported activity: "With guidance and developmentally appropriate feedback, invented spelling provides a milieu for children to explore the relation between oral language and written symbols that can facilitate their entry in reading." The strategy involves having children attempt to spell words themselves while an adult guides the exploration, rather than only drilling phoneme segmentation or reading stories. It was implemented in small groups with letter-knowledge training and a graded word set.

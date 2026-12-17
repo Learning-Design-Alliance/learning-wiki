@@ -226,7 +226,7 @@ Engagement, immediate achievement on an aligned test, time saved, delayed retent
 - [A Bayesian problem-selection strategy produced problems better tailored to students' knowledge than the default strategy](../claims/bayesian-problem-selection-better-tailored.md) [+W]
 - [The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks](../claims/rapid-adaptation-to-learner-knowledge-level.md) [+W]
 - [Solving context-personalized AI-generated tasks raises interest more than solving standard tasks](../claims/gai-personalized-tasks-interest.md) [+W]
-- [LLM-generated student plans in a game-based learning environment are valid, with T5 plans closely matching student-created plans and GPT-3.5 producing more diverse plans, supporting real-time adaptive scaffolding](../claims/llm-plan-generation-adaptive-scaffolding-gbl.md) [+W]
+- [In one game-based learning study, T5-generated student plans closely matched student-created plans and GPT-3.5 produced valid but more diverse plans, which the authors read as potential for real-time adaptive scaffolding](../claims/llm-plan-generation-adaptive-scaffolding-gbl.md) [+W]
 - [DHH students' communication preferences partly predict which multimedia tutorial features they attend to](../claims/dhh-communication-preference-predicts-feature-attention.md) [~W]
 - [Number of completed adaptive assignments is positively associated with student performance](../claims/adaptive-assignment-completion-performance.md) [+W]
 - [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish experimental studies](../claims/learning-styles-instruction-large-pooled-achievement-effect.md) [~W]

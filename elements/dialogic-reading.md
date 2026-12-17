@@ -13,7 +13,7 @@ generated:
 # Dialogic Reading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 14 studies (6 quant-synthesis, 3 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 4 of 14 report an effect size · 3 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 14 studies (6 quant-synthesis, 3 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 5 of 14 report an effect size · 3 claims rest on one study
 
 ## Description
 Dialogic reading is a shared-reading technique in which the adult shifts from reading *to* the child to reading *with* the child, using structured prompts (completion, recall, open-ended, wh-, and distancing questions), expansions of the child's utterances, and corrective feedback. The child progressively takes on more of the storytelling role, making the reading session a scaffolded conversation about the text rather than a passive read-aloud.

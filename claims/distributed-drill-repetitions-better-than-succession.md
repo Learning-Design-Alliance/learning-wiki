@@ -49,7 +49,7 @@ The article cites investigations on learning as the basis for this teaching prin
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - Drill classes gained 24.2 percent in total points in the second study, with per-operation gains of 18.5 to 34.2 percent — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a broader claim this one bears on
-- [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — a broader claim this one bears on
+- [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — a broader claim this one bears on
 - [In Experiment 1, the type-of-recall by varied-constant by distribution interaction was significant, with a massed-distributed effect only in constant cued recall and a distribution effect in both free-recall conditions](cued-free-recall-interaction-varied-constant-distribution.md) — related
 - Second-study results corroborate the first study despite a shorter drill period of 20 versus 30 recitations — related
 - Drill classes improved from two to three times as much as non-drill classes in arithmetic fundamentals — related

@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: fuchs-2015
     resource: "https://doi.org/10.1037/edu0000073"
-    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
+    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
     author: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P."
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Currency** · newest study 2016 · checked against its sources 2026-11-02 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Fuchs 2016: the intervention came bundled with another change (a common multi-component fraction intervention shared with the word-problem condition) (read from the study by two models, 2026-11-04)
 
@@ -57,7 +57,7 @@ ANOVA on explanation quality posttest (max 27, alpha .92) in the RCT; explanatio
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
+Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 
 `q3 · i2` · `causal · r3`
 

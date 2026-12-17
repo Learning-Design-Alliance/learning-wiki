@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category
-description: The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category
+title: The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies
+description: The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies
 id: sel-intervention-no-positive-identity-gain
 status: review
 generated:
@@ -9,25 +9,26 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: aghatabay-2023
     resource: "https://doi.org/10.1038/s41598-023-42040-1"
     title: "Aghatabay, R., Mazloomy Mahmoodabad, S. S., Vaezi, A., Rahimi, M., Fallahzadeh, H., & Alizadeh, S. (2023). Effectiveness of a social-emotional learning program on developmental assets and subjective well-being. Scientific Reports. https://doi.org/10.1038/s41598-023-42040-1"
     author: "Aghatabay, R., Mazloomy Mahmoodabad, S. S., Vaezi, A., Rahimi, M., Fallahzadeh, H., & Alizadeh, S."
     q: 2
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category
+# The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Changes in positive identity and in all other measured asset and well-being variables were not statistically significant, and no effect size was reported for these findings. [→ Aghatabay 2023](#aghatabay-2023)
+`q2 i0` Changes in positive identity and in the other measured asset and well-being variables were not statistically significant (Table 6 prints η² = 0 for positive identity and 0 to .01 for the other non-significant outcomes); the one exception was social competencies, with a significant intervention effect (p = .02, η² = .03). [→ Aghatabay 2023](#aghatabay-2023)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Aghatabay, R., Mazloomy Mahmoodabad, S. S., Vaezi, A., Rahimi, M., Fallahzadeh, H., & Alizadeh, S. (2023). Effectiveness of a social-emotional learning program on developmental assets and subjective well-being. Scientific Reports. https://doi.org/10.1038/s41598-023-42040-1
 
-`q2 · i?` · `causal · r2`
+`q2 · i0 · η² = 0 for positive identity, 0–.01 for the other null outcomes` · `causal · r2`
 
-The same repeated-measures ANOVA with 190 female students in Yazd, Iran, tested the remaining DAP asset categories and EPOCH well-being constructs. "The main effect of the intervention on other variables was not significant (p > 0.05)", including positive identity; equivalence was not tested.
+The same repeated-measures ANOVA with 190 female students in Yazd, Iran, tested the remaining DAP asset categories and EPOCH well-being constructs. "The main effect of the intervention on other variables was not significant (p > 0.05)", including positive identity (η² = 0 in Table 6); the "other variables" exclude social competencies, which showed a significant intervention effect (p = 0.02, η² = .03). Equivalence was not tested.
 
 > "The main effect of the intervention on other variables was not significant (p > 0.05). Results of pairwise comparisons for changes in social competencies are presented in Table 7."
 

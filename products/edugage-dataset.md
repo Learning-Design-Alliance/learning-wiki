@@ -24,7 +24,7 @@ A multimodal learning-engagement dataset released by Zikang Leng and colleagues,
 ### Claims
 
 - [Videos experienced as higher attention difficulty were associated with lower normalized quiz learning gains, providing convergent evidence that the probe captures an educationally meaningful aspect of momentary engagement](../claims/attention-difficulty-inversely-related-quiz-gains.md) [+W]
-- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable sensing](../claims/edugage-modality-aware-model-outperforms-baselines.md) [+M]
+- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable and camera-based sensing](../claims/edugage-modality-aware-model-outperforms-baselines.md) [+M]
 - [Chest-worn ECG provides the strongest cardiac-sensing performance for attention-difficulty prediction, and fusing all cardiac streams does not improve upon chest ECG alone](../claims/chest-ecg-strongest-cardiac-engagement-signal.md) [+M]
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](../claims/sensor-stream-performance-non-monotonic.md) [+M]
 - [A head-confined multimodal configuration (EEG, eye tracking, forehead EDA) predicts held-out learners' five-level engagement ratings at 75.0% balanced 1-off accuracy, 12.0 points above the mode baseline](../claims/e3sense-head-confined-engagement-prediction.md) [+M]

@@ -45,7 +45,7 @@ Descriptive subgroup analysis of treatment-only outcomes (Table 4) by mistake pr
 
 
 ## Related Claims
-- [AI-assisted feedback does not reduce student-perceived usefulness of rated feedback](ai-assisted-feedback-preserves-student-usefulness.md) — related
+- [AI-assisted feedback did not detectably reduce student-perceived usefulness of rated feedback](ai-assisted-feedback-preserves-student-usefulness.md) — related
 - [AI-assisted feedback drafts increase discretionary feedback provision by TAs by 10.81 percentage points](ai-drafts-increase-discretionary-feedback-provision.md) — related
 - [AI-assisted feedback drafts increase total feedback length by 39.79 characters per submission](ai-drafts-increase-feedback-length.md) — related
 - [AI-assisted feedback drafts do not reduce TAs' time spent per character of feedback](ai-drafts-no-reduction-time-per-character.md) — related

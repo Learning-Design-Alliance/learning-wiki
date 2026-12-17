@@ -48,7 +48,7 @@ Authors' observation from the current correlational dataset, reported in the Dis
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — reports the opposite
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — reports the opposite
 - [Little consistent evidence links overweight or obesity to reading, science or average attainment across subjects](little-evidence-obesity-reading-science-attainment.md) — a broader claim this one bears on
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [Adolescents and parents perceive obesity affects achievement indirectly through attitude to school rather than directly](obesity-achievement-indirect-attitude-perception.md) — related

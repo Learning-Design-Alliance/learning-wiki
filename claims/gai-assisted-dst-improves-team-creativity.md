@@ -46,7 +46,7 @@ One-way ANOVA on expert-rated TCP scores (three experts, ICC = 0.89) comparing s
 
 
 ## Related Claims
-- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](gai-assisted-dst-improves-cps-skills.md) — related
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — related
 - [Students in a GAI-assisted DST class reported higher scores than a traditional-methods class on all five self-reported CPS sub-dimensions](gai-assisted-dst-improves-cps-subdimensions.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related

@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2020
 sources:
   - id: vereș-2020
-    resource: "https://doi.org/10.23741/RRGE120183"
-    title: "Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183"
+    resource: "https://doi.org/10.23741/rrge120203"
+    title: "Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203"
     author: "Vereș, S. & Magdaș, I."
     q: 1
     i: "?"
     kind: qualitative
     rigour: 2
   - id: vereș-2020-2
-    resource: "https://doi.org/10.23741/RRGE120183"
-    title: "Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183"
+    resource: "https://doi.org/10.23741/rrge120203"
+    title: "Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203"
     author: "Vereș, S. & Magdaș, I."
     q: 1
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Vereș 2020
 
-Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183
+Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203
 
 `q1 · i?` · `qualitative · r2`
 
@@ -52,7 +52,7 @@ Content analysis of the film's soundtrack by visual and thematic methods, report
 
 ### Vereș 2020 (2)
 
-Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183
+Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203
 
 `q1 · i?` · `causal · r1`
 

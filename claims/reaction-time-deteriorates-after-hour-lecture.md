@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-10
 evidence_strength: weak
-newest_evidence: 2007
+newest_evidence: 2008
 sources:
   - id: charu-saxena-2007
     resource: "https://doi.org/10.1088/0031-9120/43/3/010"
-    title: "Charu Saxena, Rini Kaur & P.Arun. (2007). Reaction Time of a Group of Physics Students. [doi:10.1088/0031-9120/43/3/010](https://doi.org/10.1088/0031-9120/43/3/010)"
+    title: "Charu Saxena, Rini Kaur & P.Arun. (2008). Reaction Time of a Group of Physics Students. [doi:10.1088/0031-9120/43/3/010](https://doi.org/10.1088/0031-9120/43/3/010)"
     author: "Charu Saxena, Rini Kaur & P.Arun"
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Barring four students, all first-year students showed deterioration in reaction time after an hour of Mathematical Physics class. [→ Charu Saxena 2007](#charu-saxena-2007)
@@ -33,11 +33,11 @@ sources:
 
 ### Charu Saxena 2007
 
-Charu Saxena, Rini Kaur & P.Arun. (2007). Reaction Time of a Group of Physics Students. [doi:10.1088/0031-9120/43/3/010](https://doi.org/10.1088/0031-9120/43/3/010)
+Charu Saxena, Rini Kaur & P.Arun. (2008). Reaction Time of a Group of Physics Students. [doi:10.1088/0031-9120/43/3/010](https://doi.org/10.1088/0031-9120/43/3/010)
 
 `q2 · i?` · `causal · r1`
 
-In this within-students comparison, first-year students' reaction times were recorded before they entered the lecture hall and again an hour later as they emerged from their Mathematical Physics class, chosen by questionnaire as the most difficult, unpopular subject with consistently poor class-test performance. "Barring four students, all the students showe d deterioration in reaction."
+In this within-students comparison, first-year students' reaction times were recorded before they entered the lecture hall and again an hour later as they emerged from their Mathematical Physics class, chosen by questionnaire as the most difficult, unpopular subject with consistently poor class-test performance. "Barring four students, all the students showe d deterioration in reaction." The authors attribute this to "stress", but the study compared the same students before and after one class with no comparison class, so it cannot show that stress (rather than fatigue or time of day) caused the slower reaction times; the published abstract reports only a correlation between fatigue, reaction time and performance.
 
 > "Barring four students, all the students showe d deterioration in reaction. “Stress”, hence, makes the reaction time poor."
 

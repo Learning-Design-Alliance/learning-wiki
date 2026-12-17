@@ -1,7 +1,7 @@
 ---
 type: claim
-title: University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students
-description: University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students
+title: University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools
+description: University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools
 id: gai-assisted-dst-improves-cps-skills
 aliases: [both-groups-improved-cps-gai-larger-gains]
 status: review
@@ -10,6 +10,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: wei-2025
     resource: "https://doi.org/10.1186/s41239-025-00526-0"
@@ -21,16 +22,16 @@ sources:
     rigour: 2
 ---
 
-# University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students
+# University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Wei 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 
-`q3 i3` Students who employed GAI tools for DST creation achieved higher overall CPS scores than those using traditional methods, with a large effect size (η² = 0.16). [→ Wei 2025](#wei-2025)
+`q3 i3` Students who employed GAI tools for DST creation achieved higher overall CPS scores than those using traditional digital tools (Photoshop, After Effects, Premiere Pro) in the same programme and teacher, with a large effect size (η² = 0.16). [→ Wei 2025](#wei-2025)
 
 `q3 i2` The experimental group showed a strong within-group CPS improvement (Cohen's d = 1.18) while the control group showed a moderate improvement (Cohen's d = 0.64). [→ Wei 2025](#wei-2025)
 

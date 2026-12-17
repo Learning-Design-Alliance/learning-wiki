@@ -47,6 +47,6 @@ Quantitative analysis in §3.4.2 of the review's own synthesis: independent samp
 ## Related Claims
 - [Medical students report greater satisfaction with face-to-face than online anatomy teaching](face-to-face-anatomy-greater-satisfaction.md) — related
 - [Qualitative evidence on academic performance is split, with equal proportions of medical schools showing higher performance online and face-to-face](qualitative-performance-split-online-f2f.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Online and face-to-face neurosurgery teaching produce no statistically significant difference in theory test scores](online-f2f-neurosurgery-theory-scores-no-difference.md) — related
 - [Online non-lecture physiology teaching during COVID-19 yielded summative scores 4.80±0.92% lower than on-site teaching (Cohen's d = 0.42)](online-non-lecture-physiology-lower-summative-scores.md) — reports the opposite

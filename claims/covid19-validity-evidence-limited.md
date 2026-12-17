@@ -91,7 +91,7 @@ Extrapolation-inference analysis across included studies: 'No studies examined r
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [The assessment showed high inter-station reliability and acceptable inter-rater reliability, but 14 stations would be required for absolute (Phi ≥ 0.8) reliability](sim-assessment-reliability-alpha-icc-generalizability.md) — related
 - [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](portrayal-instrument-good-inter-rater-reliability.md) — related
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](portrayal-instrument-good-inter-rater-reliability.md) — related
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [Angoff and Modified Angoff standard-setting show good inter-rater reliability in dental education, with reported coefficients ranging from 0.65 to 0.94](angoff-good-inter-rater-reliability-dental.md) — related
 - [Virtual OSCEs were the predominant modality for assessing clinical competence in final-year medical students during COVID-19, delivered mostly via web conferencing](covid19-virtual-osce-predominant-modality.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 2006
 sources:
   - id: rohrer-2006
     resource: "https://doi.org/10.1002/acp.1266"
-    title: "Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practice on the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209-1224. https://doi.org/10.1002/acp.1266"
+    title: "Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practise on the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209-1224. https://doi.org/10.1002/acp.1266"
     author: "Rohrer, D., & Taylor, K."
     q: 3
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Rohrer 2006
 
-Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practice on the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209-1224. https://doi.org/10.1002/acp.1266
+Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practise on the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209-1224. https://doi.org/10.1002/acp.1266
 
 `q3 · i3` · `causal · r2`
 

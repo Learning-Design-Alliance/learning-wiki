@@ -47,5 +47,5 @@ Bivariate correlation analyses in the START-Play group (14 therapists of the 49 
 ## Related Claims
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Most variables of the START-Play fidelity measure show good to excellent interrater reliability, with ICCs ranging from 0.77 to 0.95](start-play-fidelity-icc-077-095.md) — related
-- [START-Play and usual early intervention differed significantly on all fidelity variables, differentiating the interventions](start-play-differentiated-from-uei.md) — related
+- [START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions](start-play-differentiated-from-uei.md) — related
 - [Quality of the therapeutic relationship and counseling effectiveness are not correlated with each other, though both correlate with therapist experience](therapeutic-relationship-quality-uncorrelated-with-effectiveness.md) — related

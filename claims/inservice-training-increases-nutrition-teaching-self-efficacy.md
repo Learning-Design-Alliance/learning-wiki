@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: fahlman-m-2011
-    resource: "https://doi.org/10.1080/19325037.2011.10599191"
-    title: "Fahlman M, McCaughtry N, Martin J, Shen B. (2011). School health educators' self-efficacy, intentions to teach, and implementation of nutrition education increases after in-service training. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599191"
+    resource: "https://doi.org/10.1080/19325037.2011.10599185"
+    title: "Fahlman M, McCaughtry N, Martin J, Shen B. (2011). Efficacy, intent to teach, and implementation of nutrition education increases after training for health educators. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599185"
     author: Fahlman M, McCaughtry N, Martin J, Shen B.
     q: 3
     i: "?"
     kind: causal
     rigour: 2
   - id: fahlman-m-2011-2
-    resource: "https://doi.org/10.1080/19325037.2011.10599191"
-    title: "Fahlman M, McCaughtry N, Martin J, Shen B. (2011). School health educators' self-efficacy, intentions to teach, and implementation of nutrition education increases after in-service training. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599191"
+    resource: "https://doi.org/10.1080/19325037.2011.10599185"
+    title: "Fahlman M, McCaughtry N, Martin J, Shen B. (2011). Efficacy, intent to teach, and implementation of nutrition education increases after training for health educators. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599185"
     author: Fahlman M, McCaughtry N, Martin J, Shen B.
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Fahlman M 2011
 
-Fahlman M, McCaughtry N, Martin J, Shen B. (2011). School health educators' self-efficacy, intentions to teach, and implementation of nutrition education increases after in-service training. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599191
+Fahlman M, McCaughtry N, Martin J, Shen B. (2011). Efficacy, intent to teach, and implementation of nutrition education increases after training for health educators. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599185
 
 `q3 · i?` · `causal · r2`
 
@@ -52,7 +52,7 @@ Quasi-experimental 2-group (intervention N = 30, control N = 29) by 2-time repea
 
 ### Fahlman M 2011 (2)
 
-Fahlman M, McCaughtry N, Martin J, Shen B. (2011). School health educators' self-efficacy, intentions to teach, and implementation of nutrition education increases after in-service training. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599191
+Fahlman M, McCaughtry N, Martin J, Shen B. (2011). Efficacy, intent to teach, and implementation of nutrition education increases after training for health educators. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599185
 
 `q3 · i?` · `causal · r2`
 

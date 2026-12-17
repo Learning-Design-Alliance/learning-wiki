@@ -46,7 +46,7 @@ Perception finding from the study cohort reported in the discussion: "both exper
 
 ## Related Claims
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](simulator-scores-higher-than-real-patient-scores.md) — related
-- [Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives](simulator-assessment-scores-correlate-with-real-patient-performance.md) — a broader claim this one bears on
+- [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — a broader claim this one bears on
 - [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — a narrower finding that bears on this claim
 - [Baseline knowledge did not differ between early and mid academic year residents, suggesting routine exposure is inadequate](no-baseline-difference-academic-year.md) — related
 - [High-reliability professions rely on objective, repeated competency assessment, whereas neurosurgical competency maintenance is typically inferred from volume and credentials](objective-assessment-lesson-high-reliability-professions.md) — related

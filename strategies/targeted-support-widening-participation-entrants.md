@@ -41,7 +41,7 @@ The article recommends that because non-professional background independently pr
 ## Claims
 
 - [Non-professional socioeconomic background is a strong independent predictor of declaring depression during undergraduate medical education](../claims/non-professional-background-independent-predictor-depression.md) [+W]
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](../claims/socioeconomic-age-background-attainment-gaps.md) [+M]
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](../claims/socioeconomic-age-background-attainment-gaps.md) [+M]
 
 ## Related Strategies
 

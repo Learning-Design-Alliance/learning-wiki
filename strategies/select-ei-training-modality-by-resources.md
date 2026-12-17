@@ -17,7 +17,7 @@ sources:
 # Select the EITP delivery modality according to the resources and possibilities available in each situation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Because all three EITP modalities (classroom, online, coaching) proved effective, implementers can choose among them based on institutional resources rather than effectiveness alone. The article states: "All of the modalities are eﬀective, allowing the most appropriate method to be determined according to the resources and possibilities that are available at the time." This offers a range of possibilities to future users, though the coaching modality showed the greatest impact where individualized tutorial resources exist.

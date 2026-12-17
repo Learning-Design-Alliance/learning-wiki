@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2008
+source_checked: 2026-12-17
 sources:
   - id: robert-gm-hausmann-2008
     resource: "https://doi.org/10.48550/arXiv.0806.0599"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` In a between-condition experiment, dyads in the joint-explanation condition showed a lower rate of bottom-out hint requests (M = .05, SD = .07) than individuals in the self-explanation condition (M = .16, SD = .17), d = .93. [→ Robert G.M. Hausmann 2008](#robert-gm-hausmann-2008)
+`q2 i3` In a between-condition experiment, dyads in the joint-explanation condition showed a lower rate of bottom-out hint requests (M = .05, SD = .07) than individuals in the self-explanation condition (M = .16, SD = .17); the ANOVA on the total number of bottom-out hint requests gave d = .93. [→ Robert G.M. Hausmann 2008](#robert-gm-hausmann-2008)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Robert G.M. Hausmann, Brett van de Sande, Carla van de Sande, and Kurt VanLehn. 
 
 `q2 · i3` · `causal · r1`
 
-Controlled lab experiment with 39 undergraduates in second-semester physics randomly assigned to self-explanation (n = 11) or joint-explanation (n = 14) conditions; a one-way ANOVA on bottom-out hint rate found "F(1, 23) = 4.896, p < .037, d = .93".
+Controlled lab experiment with 39 undergraduates in second-semester physics randomly assigned to self-explanation (n = 11) or joint-explanation (n = 14) conditions; the rates are reported descriptively, and a one-way ANOVA on the total mean number of requested bottom-out hints (collapsing across problems) found "F(1, 23) = 4.896, p < .037, d = .93".
 
 > "The self-explanation condition (M = .16, SD = .17) demonstrate a higher rate of bottom-out hint requests than the students in the joint-explanation condition (M = .05, SD = .07)"
 

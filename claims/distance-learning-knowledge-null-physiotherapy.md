@@ -46,7 +46,7 @@ Single RCT of a distance learning design using an interactive course website (CA
 
 ## Related Claims
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
-- [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group](digital-cbl-significant-pre-post-theoretical-gain.md) — related
+- [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course](digital-cbl-significant-pre-post-theoretical-gain.md) — related
 - [Single-group studies uniformly reported improvement after distance simulation training in self-assessment, knowledge, or skills](single-group-prepost-all-improved.md) — related
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — reports the opposite
 - [Remote teaching achieves competency outcomes equivalent to traditional learning for basic surgical skills in most studies](rt-equivalent-to-tl-basic-surgical-skills.md) — a broader claim this one bears on

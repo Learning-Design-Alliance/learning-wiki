@@ -49,6 +49,6 @@ Repeated-measures ANOVA between-subjects effects table (Table 3) for the three-g
 
 ## Related Claims
 - [Control group children's expressive language disorders are significantly more intense than the experimental group's when time is taken into account](cbpt-control-more-intense-than-experimental.md) — related
-- [CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups](cbpt-improves-expressive-language-bilingual-children.md) — a broader claim this one bears on
+- [CBPT reduces expressive language disorder severity in bilingual preschool children relative to a control group (a significant time × group interaction)](cbpt-improves-expressive-language-bilingual-children.md) — a broader claim this one bears on
 - [Intervention type accounts for only a small proportion of the variance in read-aloud outcomes](read-alouds-intervention-type-small-variance.md) — related
 - [Both intervention groups improved over time on all outcomes, with the IS group showing significant growth on every outcome and the Non-IS group only on expressive language](greater-growth-during-intervention-period-is-group.md) — related

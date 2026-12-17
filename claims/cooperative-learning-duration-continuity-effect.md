@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use
-description: Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use
+title: Students who worked with cooperative methodology for a full academic year showed greater social-skill gains than students who used it for one semester, in a comparison confounded with degree programme
+description: Students who worked with cooperative methodology for a full academic year showed greater social-skill gains than students who used it for one semester, in a comparison confounded with degree programme
 id: cooperative-learning-duration-continuity-effect
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: mendo-lázaro-s-2018
     resource: "https://doi.org/10.3389/fpsyg.2018.01536"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use
+# Students who worked with cooperative methodology for a full academic year showed greater social-skill gains than students who used it for one semester, in a comparison confounded with degree programme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` MANCOVA revealed a significant multivariate effect of the time students worked cooperatively on post-test CHSEA scores. [→ Mendo-Lázaro S 2018](#mendo-lazaro-s-2018)
@@ -46,7 +47,7 @@ Mendo-Lázaro S, León-del-Barco B, Felipe-Castaño E, Polo-del-Río M-I and Igl
 
 `q3 · i2` · `causal · r2`
 
-MANCOVA on post-test CHSEA scores with pre-test scores as covariates, in the quasi-experimental study of 220 experimental students, showed "significant multivariate effects of the time students worked cooperatively" with Wilks λ = 0.952, F(4,212) = 2.657, p = 0.034, η = 0.048.
+MANCOVA on post-test CHSEA scores with pre-test scores as covariates, in the quasi-experimental study of 220 experimental students, showed "significant multivariate effects of the time students worked cooperatively" with Wilks λ = 0.952, F(4,212) = 2.657, p = 0.034, η = 0.048. Duration was not assigned: the two-semester group was the Infant Education degree and the one-semester group the Primary Education degree, so the difference cannot be attributed to duration alone, and the larger gains were in the total score, self-assertion and imparting information rather than every social skill.
 
 > "Multivariate analysis of covariance revealed signiﬁcant multivariate eﬀects of the time students worked cooperatively in the experimental group [Wilks λ = 0.952, F(4,212) = 2.657, p = 0.034, η = 0.048]."
 

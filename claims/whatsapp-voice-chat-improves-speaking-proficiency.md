@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners
-description: Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners
+title: B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally
+description: B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally
 id: whatsapp-voice-chat-improves-speaking-proficiency
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners
+# B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,7 +37,7 @@ Andújar-vaca, A., & Cruz-Martínez, M-S. (2017). Mobile Instant Messaging: What
 
 `q2 · i?` · `causal · r2`
 
-Repeated-measures ANOVA comparing 40 experimental and 40 control Spanish B1 students over six months; all five speaking scale components favoured the experimental group, e.g. fluency "F(1,78)=221.4; p=.00". No effect sizes printed.
+Repeated-measures ANOVA comparing 40 experimental and 40 control Spanish B1 students over six months; all five speaking scale components favoured the experimental group, e.g. fluency "F(1,78)=221.4; p=.00". No effect sizes printed. The two groups were pre-existing, not randomly assigned (the authors describe ex post facto criterion groups), so the difference cannot be attributed to the chat use alone.
 
 > "The ratios within the subjects for pronunciation (F(1,78)=16.70; p=.00), grammar (F(1,78)=4.21; p=.04), vocabulary (F(1,78)=24.35; p=.00), fluency (F(1,78)=221.4; p=.00) and comprehension (F (1,78) = 37.46; p=.00) showed a greater improvement in the experimental group students"
 

@@ -45,7 +45,7 @@ The authors recommend applying reasoning and case study methods along with inqui
 - [Average final exam scores increased after CST replaced script-oriented teaching in 2016-2018](../claims/cst-exam-scores-increase.md) [+W]
 - [Nearly 96% of surveyed pharmaceutical analysis students reported that the chemical structure teaching method aroused their interest](../claims/cst-survey-burden-interest.md) [+W]
 - [Students credited CST with improving information synthesis, logical thinking and independent problem-solving](../claims/cst-thinking-abilities-survey.md) [+W]
-- [The review concludes the inductive method has proved effective for grammar teaching in most reviewed university- and school-level cases, whereas the deductive method has not](../claims/review-inductive-effective-most-cases.md) [+W]
+- [The literature review of a comparative grammar-teaching study concludes the inductive method has proved effective in most reviewed university- and school-level cases, whereas the deductive method has not](../claims/review-inductive-effective-most-cases.md) [+W]
 
 ## Related Strategies
 

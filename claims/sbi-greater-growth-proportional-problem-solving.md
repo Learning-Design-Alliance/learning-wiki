@@ -21,8 +21,8 @@ sources:
     rigour: 3
   - id: jitendra-2017
     resource: "https://doi.org/10.1177/0014402917691017"
-    title: "Jitendra, A. K., Harwell, M. R., Karl, S. R., Im, S-H., & Slater, S. C. (2017). Investigating a Tier 1 intervention focused on proportional reasoning: A follow-up study. Journal of Learning Disabilities, 83(4), 340-358. https://doi.org/10.1177/0014402917691017"
-    author: "Jitendra, A. K., Harwell, M. R., Karl, S. R., Im, S-H., & Slater, S. C."
+    title: "Jitendra, A. K., Harwell, M. R., Karl, S. R., Simonson, G. R., & Slater, S. C. (2017). Investigating a Tier 1 intervention focused on proportional reasoning: A follow-up study. Exceptional Children, 83(4), 340-358. https://doi.org/10.1177/0014402917691017"
+    author: "Jitendra, A. K., Harwell, M. R., Karl, S. R., Simonson, G. R., & Slater, S. C."
     q: 3
     i: "?"
     kind: causal
@@ -55,7 +55,7 @@ An ancillary analysis of PPS longitudinal data explored "student change over tim
 
 ### Jitendra 2017
 
-Jitendra, A. K., Harwell, M. R., Karl, S. R., Im, S-H., & Slater, S. C. (2017). Investigating a Tier 1 intervention focused on proportional reasoning: A follow-up study. Journal of Learning Disabilities, 83(4), 340-358. https://doi.org/10.1177/0014402917691017
+Jitendra, A. K., Harwell, M. R., Karl, S. R., Simonson, G. R., & Slater, S. C. (2017). Investigating a Tier 1 intervention focused on proportional reasoning: A follow-up study. Exceptional Children, 83(4), 340-358. https://doi.org/10.1177/0014402917691017
 
 `q3 · i?` · `causal · r2`
 

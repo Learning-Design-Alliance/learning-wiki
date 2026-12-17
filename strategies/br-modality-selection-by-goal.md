@@ -17,7 +17,7 @@ sources:
 # Select bellringer modality by examination goals: 2D images to reduce cost, VR for remote testing, physical specimens for fine structures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 unmarked) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's future-directions section recommends that educators choose examination modalities based on their goals, since neither modality nor preference affected performance. It states that "testing using 2D images may help reduce expenses compared to VR and physical modalities, while having no adverse impact on testing performance," and that VR "may also be a viable alternative testing option for remote education." It further proposes that physical specimens may better represent fine structures whose details are diminished by VR rendering or 2D imaging.
@@ -45,8 +45,7 @@ The article's future-directions section recommends that educators choose examina
 - [After removing poorly performing questions, physical specimens showed higher point biserial discriminatory capacity than VR, though both exceeded the accepted threshold](../claims/point-biserial-physical-higher-than-vr.md) [~W]
 
 ## Related Strategies
-- [Students Open To Vr Despite Preference](../claims/students-open-to-vr-despite-preference.md)
-
+- [Most students remained open to VR use in anatomy examinations despite preferring physical specimens](../claims/students-open-to-vr-despite-preference.md) [~M]
 ## Examples
 -
 

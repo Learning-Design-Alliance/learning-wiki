@@ -43,7 +43,7 @@ The article concludes that PE teachers should take up Sport Education as a pedag
 ## Claims
 
 - [A Sport Education season does not significantly reduce negative approach in high school students](../claims/se-no-significant-reduction-negative-approach.md) [-W]
-- [A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students](../claims/se-season-higher-posttest-sportsmanship-than-tt.md) [+W]
+- [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](../claims/se-season-higher-posttest-sportsmanship-than-tt.md) [+W]
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](../claims/se-sportsmanship-no-gender-afterschool-effects.md) [~W]
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](../claims/se-within-group-gains-four-orientations-tt-null.md) [+W]
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: strong
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: haleem-abdul-2016
     resource: "https://doi.org/10.1186/s12889-015-2676-3"
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` OHB-Composite sustainability of RR-OHE over six months was about 100% higher than one-time OHE (OR: 2.22, CI: 2.08–2.37 vs OR: 1.18, CI: 1.11–1.25). [→ Haleem Abdul 2016](#haleem-abdul-2016)
-`q3 i?` OHS-Composite score after RR-OHE remained 37% and 49% higher than baseline at six-month and one-year evaluations respectively. [→ Haleem Abdul 2016 (2)](#haleem-abdul-2016-2)
+`q3 i?` After RR-OHE the cumulative adjusted OHS-Composite score rose from 3.64 at baseline to 4.44 at six months and 4.85 at one year (about 22% and 33% higher); the 37% and 49% the article's prose gives are its adjusted odds ratios (1.37 and 1.49), not the score. [→ Haleem Abdul 2016 (2)](#haleem-abdul-2016-2)
 
 ## Evidence
 
@@ -56,9 +57,9 @@ Haleem Abdul, Khan Muhammad Khalil, Sufia Shamta, Chaudhry Saima, Siddiqui Muham
 
 `q3 · i?` · `causal · r2`
 
-Oral hygiene status measured by OHS-Composite index showed sustained improvement after RR-OHE, remaining 37% above baseline at six months and 49% above baseline at one year.
+Oral hygiene status measured by OHS-Composite index showed sustained improvement after RR-OHE: the cumulative adjusted mean rose from 3.64 at baseline to 4.44 six months and 4.85 twelve months after RR-OHE (about 22% and 33% higher). The article's prose states 37% and 49%, which are the adjusted odds ratios in its effect-size table (1.37 and 1.49), not percentage changes in the score.
 
-> "the adolescents' OHS-Composite index score, as a result of RR-OHE, remained 37 % and 49 % higher than the respective score at baseline over the period of six-month and 1 year respectively"
+> "the adolescents’ OHS-Composite index score, as a result of RR-OHE, remained 37 % and 49 % higher than the respective score at baseline over the period of six-month and 1 year respectively"
 
 ## Discussion
 

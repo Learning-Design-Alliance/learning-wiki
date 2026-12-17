@@ -44,7 +44,7 @@ The intervention operationalised cooperative learning through six concrete struc
 ## Claims
 
 - [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test, with large effect sizes, in one uncontrolled pre-post study](../claims/cooperative-learning-elements-increased-fidelity.md) [+M]
-- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](../claims/cooperative-learning-increases-emotional-control-empathy.md) [+M]
+- [In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention](../claims/cooperative-learning-increases-emotional-control-empathy.md) [+M]
 - [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](../claims/cooperative-learning-increases-self-approach-goals.md) [+W]
 - [Task-approach goals showed only a marginally significant positive tendency (p = 0.060) after the cooperative learning intervention](../claims/task-approach-goals-marginal-tendency.md) [+W]
 

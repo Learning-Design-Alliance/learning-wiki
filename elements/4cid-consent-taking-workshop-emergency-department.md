@@ -42,7 +42,7 @@ A four-hour interactive workshop grounded in the 4C/ID model for teaching inform
 
 ## Claims
 
-- [Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals](../claims/no-knowledge-difference-lecture-vs-4cid-consent-training.md) [+W]
+- [Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals](../claims/no-knowledge-difference-lecture-vs-4cid-consent-training.md) [+W]
 - [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the difference was not statistically significant](../claims/osce-advantage-4cid-not-significant.md) [+W]
 - [Focus group participants described role-play as transformative for conceptual clarity and confidence in consent-taking](../claims/role-play-transformative-consent-clarity-confidence.md) [+W]
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](../claims/interprofessional-mixed-groups-mutual-respect-consent-training.md) [+W]

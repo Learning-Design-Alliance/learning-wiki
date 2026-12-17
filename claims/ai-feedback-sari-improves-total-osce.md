@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: alexander-borg-2026
     resource: "https://doi.org/10.2196/90368"
@@ -24,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Alexander Borg 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q3 i2` Students receiving AI-generated feedback after each VP encounter achieved significantly higher total OSCE scores than controls (mean difference 0.70 points; d=0.74). [→ Alexander Borg 2026](#alexander-borg-2026)
+`q3 i2` Students receiving AI-generated feedback after each encounter with the social robotic interface (5 VP scenarios; none for the computer-based cases) achieved significantly higher total OSCE scores than controls (mean difference 0.70 points; d=0.74). [→ Alexander Borg 2026](#alexander-borg-2026)
 
 ## Evidence
 

@@ -41,7 +41,7 @@ Because different innovation cases developed different competencies within the s
 - [Across all three innovation cases, learners developed competencies in OT expertise, excellence in practice, and communication and collaboration, but which specific competencies developed depended on the case context](../claims/competency-domains-common-across-innovation-cases.md) [+W]
 - [The culture, equity, and justice competency domain was addressed only in the virtual care case and was not explicitly identified in administration or intrapreneurship cases](../claims/culture-equity-justice-domain-silent-across-cases.md) [+W]
 - [Innovative fieldwork placements during the COVID-19 pandemic (administration, intrapreneurship, and virtual care cases) supported competency development in occupational therapy learners, though development was complex and contextually based](../claims/innovative-fieldwork-supported-competency-development-pandemic.md) [+W]
-- [Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication](../claims/virtual-care-niche-communication-competencies.md) [+W]
+- [Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication](../claims/virtual-care-niche-communication-competencies.md) [+W]
 
 ## Related Strategies
 

@@ -37,7 +37,7 @@ Abbasi, Z., Azizifar, A., Gowhary, H., & Heidari, M. (2015). The Effect of Suppl
 
 `q1 · i?` · `causal · r1`
 
-The authors' observational report on participants in the supplementary textbook classes; learners initially had some doubt about handling short stories but their attitudes were generally positive. No standardized affective measure or statistic is reported.
+The study is a three-group experiment (one control and two experimental groups of 30) on reading comprehension; the affective finding here is not from that test but from the authors' observational remarks in the discussion: learners initially had some doubt about handling short stories but their attitudes were generally positive. No standardized affective measure or statistic is reported.
 
 > "After a semester supplementary text book-using process, they demonstrated improvement not only in attitudes, confidence, and interest, but also in their perceived reading ability."
 

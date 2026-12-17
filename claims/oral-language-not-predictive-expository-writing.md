@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: kim-young-suk-2015
     resource: "https://doi.org/10.1016/j.lindif.2014.11.009"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For expository writing quality, among the kindergarten skill predictors only lexical literacy was uniquely related; oral language, attention and letter writing automaticity were not (ps ≥ .18). The kindergarten treatment-status control was negatively related (β = −.23, p = .009). [→ Kim Young-Suk 2015](#kim-young-suk-2015)
@@ -37,7 +38,7 @@ Kim Young-Suk, Al Otaiba Stephanie, Wanzek Jeanne. (2015). Kindergarten Predicto
 
 `q3 · i?` · `associational · r2`
 
-Structural equation model for expository writing quality in the same longitudinal sample (N = 157), with good fit (CFI = .95; RMSEA = .055). The quote shows oral language was not uniquely predictive; no effect size was printed for the null paths. The article adds one exception among the controls: kindergarten treatment status was negatively related to expository writing quality (β = −.23, p = .009).
+Structural equation model for expository writing quality in the same longitudinal sample (N = 157), with good fit (CFI = .95; RMSEA = .055). The quote shows oral language was not uniquely predictive; the standardized coefficients for the null paths appear only in the path diagram (Figure 2), not in the text. The article adds one exception among the controls: kindergarten treatment status was negatively related to expository writing quality (β = −.23, p = .009).
 
 > "As shown in Figure 2, only kindergarten literacy skill was related (β = .43, p < .001) whereas the other predictors were not (ps ≥ .18)."
 

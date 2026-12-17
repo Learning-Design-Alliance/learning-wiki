@@ -17,7 +17,7 @@ sources:
 # Use model-extrapolated learner traits as an early-warning system for undesirable homework behavior and learners at risk
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article proposes that the copying and guessing traits estimated by the 2P3TL model can identify students at risk, extending the educational data-mining goal of an early warning system. It states that "The learner traits extrapolated from this model can be used as an early-warning system for undesirable student behavior and learners-at-risk." The model can also extract behaviors from raw homework data that would otherwise require observation or self-reporting, methods that may influence results.

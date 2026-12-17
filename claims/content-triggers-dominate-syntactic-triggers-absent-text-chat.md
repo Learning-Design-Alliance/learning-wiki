@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: sarré-2011
-    resource: "https://dx.doi.org/10.14705/rpnet.2011.9781908416001"
-    title: "Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001"
+    resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
+    title: "Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012"
     author: Sarré, C.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sarré 2011
 
-Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001
+Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012
 
 `q2 · i?` · `causal · r1`
 

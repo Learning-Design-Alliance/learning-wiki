@@ -48,7 +48,7 @@ Deficiency list from the evaluator discussion in the Results section; it also st
 ## Related Claims
 - [ChatGPT-4 successfully generated every specified illness-script component (pathophysiology, epidemiology, time course, signs and symptoms, diagnosis, treatment) for all 184 diseases without omission](chatgpt4-generated-all-illness-script-components-without-omission.md) — related
 - [Cardiovascular and psychiatric illness scripts received the highest proportion of C (deficient) ratings among the 16 curriculum areas](cardiovascular-psychiatric-scripts-highest-c-ratings.md) — related
-- [Poorly grounded GenAI self-study risks fabricated content and inferior learning relative to curated resources](genai-self-study-fabrication-curated-resources.md) — related
+- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — a broader claim this one bears on
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [ChatGPT-4-generated illness scripts for 184 curriculum diseases were rated sufficient (A) for medical students in 56.0% of cases, with 28.3% rated B and 15.8% rated C](chatgpt4-illness-scripts-184-diseases-56-percent-a-rated.md) — related

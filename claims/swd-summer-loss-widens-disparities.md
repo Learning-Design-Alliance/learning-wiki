@@ -9,10 +9,11 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: angela-johnson-2021
     resource: "https://doi.org/10.3102/1879659"
-    title: "Angela Johnson, Elizabeth Barker. (2021). Understanding differential growth during school years and summers for students in special education. NWEA Research brief. https://www.nwea.org/research/publication/understanding-differential-growth-during-school-years-and-summers-for-students-in-special-education/ [doi:10.3102/1879659](https://doi.org/10.3102/1879659)"
+    title: "Angela Johnson, Elizabeth Barker. (2021). Understanding differential growth during school years and summers for students in special education. NWEA Research brief. https://www.nwea.org/research/publication/understanding-differential-growth-during-school-years-and-summers-for-students-in-special-education/ (May 2021). A related paper by Johnson alone, presented at the 2022 AERA Annual Meeting, carries [doi:10.3102/1879659](https://doi.org/10.3102/1879659); the brief itself has no DOI."
     author: Angela Johnson, Elizabeth Barker
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students with disabilities experience steeper summer learning loss than students without disabilities, which contributes to widening achievement disparities. [→ Angela Johnson 2021](#angela-johnson-2021)
@@ -33,7 +34,7 @@ sources:
 
 ### Angela Johnson 2021
 
-Angela Johnson, Elizabeth Barker. (2021). Understanding differential growth during school years and summers for students in special education. NWEA Research brief. https://www.nwea.org/research/publication/understanding-differential-growth-during-school-years-and-summers-for-students-in-special-education/ [doi:10.3102/1879659](https://doi.org/10.3102/1879659)
+Angela Johnson, Elizabeth Barker. (2021). Understanding differential growth during school years and summers for students in special education. NWEA Research brief. https://www.nwea.org/research/publication/understanding-differential-growth-during-school-years-and-summers-for-students-in-special-education/ (May 2021). A related paper by Johnson alone, presented at the 2022 AERA Annual Meeting, carries [doi:10.3102/1879659](https://doi.org/10.3102/1879659); the brief itself has no DOI.
 
 `q2 · i?` · `associational · r?`
 

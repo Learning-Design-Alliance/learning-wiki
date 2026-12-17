@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-05
 sources:
   - id: edwin-barnes-2024
     resource: "https://doi.org/10.48550/arXiv.2410.23460"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Workshop participants recommended six integrated center activities, approached in a scholarly manner with evaluation and research contributing new knowledge. [→ Edwin Barnes 2024](#edwin-barnes-2024)

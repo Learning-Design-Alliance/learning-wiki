@@ -21,10 +21,10 @@ sources:
     rigour: 2
   - id: fuchs-2015
     resource: "https://doi.org/10.1037/edu0000073"
-    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
+    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
     author: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P."
     q: 3
-    i: 1
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -32,7 +32,7 @@ sources:
 # Supported self-explaining improves accuracy of fraction magnitude comparisons more than a word-problem intervention component in at-risk fourth graders
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -40,7 +40,7 @@ sources:
 `q3 i2` At-risk fourth graders taught supported self-explaining outscored the word-problem condition on fraction magnitude comparison accuracy (ES = 0.43). [→ Fuchs 2016](#fuchs-2016)
 `q3 i3` Both intervention conditions outperformed control on comparison accuracy (ES = 1.37 for EXP vs. control; 0.89 for WP vs. control). [→ Fuchs 2016](#fuchs-2016)
 
-`q3 i1` Children in the explaining intervention condition scored higher on magnitude comparison accuracy than children in the word-problem condition, with a small-to-moderate effect size of 0.43. [→ Fuchs 2015](#fuchs-2015)
+`q3 i2` Children in the explaining intervention condition scored higher on magnitude comparison accuracy than children in the word-problem condition, with a small-to-moderate effect size of 0.43. [→ Fuchs 2015](#fuchs-2015)
 
 ## Evidence
 
@@ -50,15 +50,15 @@ Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan
 
 `q3 · i2` · `causal · r2`
 
-Randomized controlled trial: 236 at-risk fourth graders from 52 classrooms in 14 schools were randomly assigned at the individual level to EXP (n = 79), WP (n = 79) or CON (n = 78); 18 who moved before the end of the study were omitted, leaving 218 analysed (73 EXP, 74 WP, 71 CON); 1-way ANOVA on posttest comparison accuracy with Fisher LSD follow-ups. The article reports "EXP outscored WP (ES = 0.43)" and both conditions beat control.
+Randomized controlled trial (the abstract says 212 were randomly assigned; the participants section reports 236): 236 at-risk fourth graders from 52 classrooms in 14 schools were randomly assigned at the individual level to EXP (n = 79), WP (n = 79) or CON (n = 78); 18 who moved before the end of the study were omitted, leaving 218 analysed (73 EXP, 74 WP, 71 CON); 1-way ANOVA on posttest comparison accuracy with Fisher LSD follow-ups. The article reports "EXP outscored WP (ES = 0.43)" and both conditions beat control.
 
 > "On comparison accuracy, EXP outscored WP (ES = 0.43), and both intervention conditions outperformed CON (ES = 1.37 for EXP vs. control; 0.89 for WP vs. control)."
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
+Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 
-`q3 · i1` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 One-way ANOVA on posttest comparison accuracy in the RCT, with Fisher LSD follow-ups. The abstract says 212 children were randomly assigned; the participants section reports 236 randomly assigned at the individual level (79 EXP, 79 WP, 78 CON) and 218 in the final sample (73, 74, 71). The article reports "EXP outscored WP (ES = 0.43)" and both intervention conditions beat control (ES = 1.37 and 0.89).
 

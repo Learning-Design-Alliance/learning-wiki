@@ -45,6 +45,6 @@ Coding of flowcharts for multiple structures (unconnected lists or separate flow
 
 
 ## Related Claims
-- [The summer program's curriculum and authentic research experience produced large increases in the percent of flowcharts with key input, output, and society connections](spfa-connection-increases-pre-post.md) — related
+- [After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison](spfa-connection-increases-pre-post.md) — related
 - [Pre- to post-instruction flowchart item counts and rubric ratings rose significantly in one group with no comparison group in a summer STEM research program](spfa-pre-post-significant-improvement.md) — related
 - [The largest pre-to-post gains in the summer program occurred in the nature-of-science and interconnectivity dimensions](spfa-nos-interconnectivity-gains.md) — related

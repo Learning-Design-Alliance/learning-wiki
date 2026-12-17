@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: nasiri-s-2025
     resource: "https://doi.org/10.1186/s12909-025-07525-9"
@@ -32,10 +33,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Baseline-adjusted between-group ANCOVA revealed statistically significant differences in defibrillator knowledge, total BLS and ALS knowledge of CPR, and its subscales (p < 0.001). [→ Nasiri S 2025](#nasiri-s-2025)
+`q2 i?` Baseline-adjusted between-group ANCOVA revealed statistically significant differences in defibrillator knowledge, total BLS and ALS knowledge of CPR, and three of its four subscales (main rules of starting and ending CPR, chest compressions, advanced resuscitation principles); the text gives p < 0.001, while Table 5 prints p = 0.001 for all but chest compressions (p = 0.009). [→ Nasiri S 2025](#nasiri-s-2025)
 `q2 i?` No significant difference was observed in the airway management and artificial ventilation subscale (p = 0.26). [→ Nasiri S 2025 (2)](#nasiri-s-2025-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Nasiri S, Hosseinabadi R, Mokhayeri Y, Beiranvand S. (2025). Impact of flipped c
 
 `q2 · i?` · `causal · r2`
 
-ANCOVA adjusting for baseline scores in the quasi-experimental study: the analysis "revealed a statistically significant difference" in defibrillator knowledge, total BLS/ALS knowledge and its subscales; Table 5 prints p < 0.001 for these contrasts.
+ANCOVA adjusting for baseline scores in the quasi-experimental study: the analysis "revealed a statistically significant difference" in defibrillator knowledge, total BLS/ALS knowledge and three of its subscales (main rules of starting and ending CPR, chest compressions, advanced resuscitation principles), reported in the text as p < 0.001; Table 5 prints p = 0.001 for these contrasts except chest compressions (p = 0.009), and no significant difference for airway management and artificial ventilation (p = 0.26).
 
 > "between-group ANCOVA analysis revealed a statistically significant difference between the changes in the mean score defibrillator knowledge and total score of BLS and ALS knowledge of CPR and its subscales"
 

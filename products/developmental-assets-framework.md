@@ -13,7 +13,7 @@ generated:
 # Developmental Assets Framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A Search Institute framework organizing 40 external and internal developmental assets used to assess and support positive youth development across family, school, peer, and community contexts.
@@ -23,7 +23,7 @@ A Search Institute framework organizing 40 external and internal developmental a
 - **The Developmental Assets Framework as the organizing taxonomy for Positive Youth Development**: The Developmental Assets Framework, introduced by the Search Institute, is the study's organizing taxonomy for Positive Youth Development: it seeks to "encompass all the necessary resources for PYD" across individual, family, social, school, and community domains, comprising "40 developmental assets" divided into external and internal categories. The study used it as its outcome taxonomy, measuring eight asset categories with the DAP. (Aghatabay et al. (2023))
 
 ### Claims
-- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category](../claims/sel-intervention-no-positive-identity-gain.md) [~M]
+- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](../claims/sel-intervention-no-positive-identity-gain.md) [~M]
 
 ## Related Products and Programmes
 -

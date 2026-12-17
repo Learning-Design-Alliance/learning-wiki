@@ -46,7 +46,7 @@ Linda H. Mason, Anne Mong Cramer, Justin D. Garwood, Cheryl Varghese, Jill Hamm,
 
 `q3 · i3` · `causal · r2`
 
-Multilevel model analysis (N = 592) of a matched-pair randomized controlled trial of 16 rural schools, controlling for pretest, gender, grade, and ability, showed intervention students "scored significantly higher at posttest on total elements written (b = 2.17, p < .001, d = 0.90)."
+Multilevel model analysis (the abstract reports 564 Grade 5–6 students and 19 teachers) of a matched-pair randomized controlled trial of 16 rural schools, controlling for pretest, gender, grade, and ability, showed intervention students "scored significantly higher at posttest on total elements written (b = 2.17, p < .001, d = 0.90)."
 
 > "In the presence of all covariates, our results demonstrated that students in the intervention group scored significantly higher at posttest on total elements written (b = 2.17, p < .001, d = 0.90)."
 

@@ -9,13 +9,14 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: krispenz-a-and-dickhäuser-o-2018
     resource: "https://doi.org/10.3389/fpsyg.2018.00201"
     title: "Krispenz A and Dickhäuser O (2018). Effects of an Inquiry-Based Short Intervention on State Test Anxiety in Comparison to Alternative Coping Strategies. Front. Psychol. 9:201. https://doi.org/10.3389/fpsyg.2018.00201"
     author: Krispenz A and Dickhäuser O
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +24,11 @@ sources:
 # Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Levels of thought-related test anxiety had decreased for all three experimental conditions 2 days after the intervention, which the authors attribute to the assessment setting or elapsed time. [→ Krispenz A and Dickhäuser O 2018](#krispenz-a-and-dickhauser-o-2018)
+`q3 i2` Levels of thought-related test anxiety had decreased for all three experimental conditions 2 days after the intervention, which the authors attribute to the assessment setting or elapsed time. [→ Krispenz A and Dickhäuser O 2018](#krispenz-a-and-dickhauser-o-2018)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Krispenz A and Dickhäuser O (2018). Effects of an Inquiry-Based Short Intervention on State Test Anxiety in Comparison to Alternative Coping Strategies. Front. Psychol. 9:201. https://doi.org/10.3389/fpsyg.2018.00201
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Follow-up observation in the randomized trial (N = 134 answering follow-up; 17.28% attrition, judged MCAR). The authors assume "the drop of thought related test anxiety for all groups might be a consequence of the setting of assessment" or that time discharged state anxiety; no effect size is printed for this drop.
+Follow-up observation in the randomized trial (N = 134 answering follow-up; 17.28% attrition, judged MCAR). The authors assume "the drop of thought related test anxiety for all groups might be a consequence of the setting of assessment" or that time discharged state anxiety. The article prints Cohen's d for the pre-intervention to follow-up drop in each group: d = 0.96 (IBSR), 0.69 (distraction) and 0.40 (reflection), coded here at the smallest; the authors caution that these are hard to interpret given different pre-intervention levels and group sizes.
 
 > "Also, results revealed that 2 days after the experimental intervention levels of thought related test anxiety had decreased for all three groups indicating a systematic eﬀect of time regardless of experimental condition."
 

@@ -43,7 +43,7 @@ The authors recommend not using the gamified e-learning module as the only train
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](../claims/blended-peyton-higher-correct-doffing-paramedics.md) [+W]
 - [Most prehospital personnel could not accurately reconstruct PPE donning or doffing sequences despite improved PPE choice](../claims/donning-doffing-sequence-reconstruction-failure.md) [+W]
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](../claims/blended-peyton-better-doffing-skill-retention.md) [+W]
-- [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~W]
+- [No statistically significant between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~W]
 
 ## Related Strategies
 

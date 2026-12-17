@@ -78,7 +78,7 @@ Authors' interpretation (type e) offered in the results and discussion, contrast
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
 - [Participants found the leaderboard competitive, enjoyed gaining positions, and wanted it in other platforms' user interfaces](participants-found-leaderboard-competitive-enjoyable.md) — related
 - [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related
-- [Most medical students rejected competition in the gamified e-learning programme](students-rejected-competition-mc-duell.md) — related
+- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](students-rejected-competition-mc-duell.md) — related
 - [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — related
 - [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](team-competitive-collaborative-beats-pure-competition.md) — related
 - [Empirical research on gamified learning is fragmented, with no identifiable pattern linking game element configurations, activities and outcomes](fragmented-gamification-research-no-pattern.md) — related

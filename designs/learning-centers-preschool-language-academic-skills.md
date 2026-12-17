@@ -17,7 +17,7 @@ sources:
 # Learning centers as a preschool classroom arrangement for language and academic skills
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Learning centers are classroom arrangements that the study established and organized so children could use them for an extended period each day. The article investigated "the impact of use of learning centers to support language and academic skills of children aged 61–72 months", treating the centers as the environmental arrangement whose organization was varied. The experimental group used the centers for about 75–90 minutes daily for eight weeks while outcomes were measured with standardized scales and teacher interviews.

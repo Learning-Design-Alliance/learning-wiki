@@ -65,7 +65,7 @@ Next-session horizon of the same randomized panel models. The second assigned op
 
 ## Related Claims
 - [The second-use participation benefit holds under every conversation-duration threshold from four to ten minutes](caisey-benefit-robust-to-duration-threshold.md) — related
-- [After a second assigned use of a voice-based AI discussion partner, students make about 31% more voluntary contributions in later class sessions](caisey-second-use-raises-voluntary-participation.md) — reports the opposite
+- [A second assigned opportunity to use a voice-based AI discussion partner increases voluntary contributions in later class sessions, by roughly 31% of the mean for students whose qualifying use followed assignment](caisey-second-use-raises-voluntary-participation.md) — reports the opposite
 - [Students took up the assigned voice-based AI preparation readily, with 92.2% to 98.9% submitting at least one conversation per assigned session](caisey-high-uptake-assigned-sessions.md) — related
 - [Later CAiSEY use raises students' self-reported comfort speaking up and perceived learning, but not focus or motivation](caisey-raises-comfort-and-perceived-learning.md) — related
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — related

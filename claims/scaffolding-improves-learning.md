@@ -9,6 +9,7 @@ id: scaffolding-improves-learning
 aliases: [scaffolding-improves-learning-outcomes]
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: belland-et-al-2017
     resource: "https://doi.org/10.3102/0034654316670999"
@@ -34,14 +35,14 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 Learners who receive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those given no support or less contingent support. Whether the support is faded did not change the effect in the one meta-analysis recorded here (Belland et al. 2017), so fading is a design recommendation from scaffolding theory, not a condition these entries show the benefit depends on.
 <!-- deprecated (2026-10-05, the Belland entry found no difference by fading): Learners who receive temporary, adaptive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those left to unsupported discovery, provided the support is faded as competence develops. -->
 
 ## Subclaims
 
-`q4 i2` Computer-based scaffolding in STEM problem-centered curricula produces a medium-sized positive effect on cognitive learning outcomes across a wide range of contexts, learner ages and scaffold designs; the effect was significantly above zero in every context of use except design-based learning (3 outcomes, p = .14). [→ Belland et al. 2017](#belland-et-al-2017)
+`q4 i2` Computer-based scaffolding in STEM problem-centered curricula produces a medium-sized positive effect on cognitive learning outcomes across a wide range of contexts, learner ages and scaffold designs; the effect was significantly above zero in every context of use except design-based learning (3 outcomes, p = .14), and for every scaffold type except motivation scaffolds (3 outcomes). [→ Belland et al. 2017](#belland-et-al-2017)
 
 `q3 i?` Across the eight effectiveness studies published between 1998–2009 on scaffolding in teacher–student interaction (experimental, quasi-experimental and one correlational; mainly one-to-one tutoring on simple well-structured tasks), the review concludes that the results on students' metacognitive and cognitive activities indicate scaffolding is effective, though individual findings were mixed: one small exploratory comparison found no performance differences, and one within-subjects study found students learned equally well under interactive and non-interactive tutoring. The evidence base for classroom (rather than one-to-one) contexts remains thin. [→ van de Pol et al. 2010](#van-de-pol-et-al-2010)
 
@@ -53,7 +54,7 @@ Belland, B. R., Walker, A. E., Kim, N. J., & Lefler, M. (2017). Synthesizing Res
 
 `q4 · random-effects meta-analysis` · `i2 · medium effect, g = 0.46` · `n=144 studies (333 outcomes)` · `quant-synthesis · r?`
 
-A random-effects meta-analysis of 144 experimental studies (333 outcomes) on computer-based scaffolding designed to assist STEM learners — from primary school through adult education — as they worked through ill-structured, problem-centered curricula. Computer-based scaffolding showed a consistently positive effect on cognitive outcomes (ĝ = 0.46) across contexts of use, scaffold characteristics and levels of assessment, significantly greater than zero in every context of use except design-based learning (3 outcomes, p = .14); the effect did not differ by context-specificity or by whether/how scaffolding was faded, and was greatest when measured at the level of principles and among adult learners. The authors conclude scaffolding "can largely be designed in many different ways while still being highly effective."
+A random-effects meta-analysis of 144 experimental studies (333 outcomes) on computer-based scaffolding designed to assist STEM learners — from primary school through adult education — as they worked through ill-structured, problem-centered curricula. The authors describe the effect on cognitive outcomes (ĝ = 0.46) as "consistently positive" across contexts of use, scaffold characteristics and levels of assessment; it was significantly greater than zero in every context of use except design-based learning (3 outcomes, p = .14), and for conceptual, strategic and metacognitive scaffolds but not motivation scaffolds (3 outcomes); the effect did not differ by context-specificity or by whether/how scaffolding was faded, and was greatest when measured at the level of principles and among adult learners. The authors conclude scaffolding "can largely be designed in many different ways while still being highly effective."
 
 ### van de Pol et al. 2010
 

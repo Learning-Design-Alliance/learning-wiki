@@ -45,6 +45,6 @@ End-of-semester questionnaire (F2, N = 7) in the Classroom Action Research study
 
 
 ## Related Claims
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with the worksheet-supported exam question answered about two-thirds correctly versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](research-proposal-participation-and-insights.md) — related
 - [The interactive elements, especially the computer exercises and the research proposal, raised students' interest in lecture-related research questions and showed how lecture content is applied in research](interactive-elements-raise-research-interest.md) — related

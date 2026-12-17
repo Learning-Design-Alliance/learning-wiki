@@ -17,7 +17,7 @@ sources:
 # Four-component evidence-based selection framework for surgical trainee recruitment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 unmarked) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article proposes a minimum standard for selection to surgical training that can operate in centralized and decentralized systems and under either employment or educational logic. It specifies four components: "1) ensuring multiple candidates to select from per position through wide advertisement and recruitment efforts; 2) conducting multiple mini interviews (MMI) or structured interviews by at least two assessors; 3) applying situational judgment testing (SJT); 4) conduct structured validated assessments during job trial periods." The framework is offered as an improvement toward evidence-based selection across the EU.
@@ -48,7 +48,7 @@ The article proposes a minimum standard for selection to surgical training that 
 
 ## Related Strategies
 
-- [Sweden Decentralized Unstructured Selection](../claims/sweden-decentralized-unstructured-selection.md)
+- [Swedish decentralized selection lacks standardized guidelines and operates through unannounced locum positions](../claims/sweden-decentralized-unstructured-selection.md) [~W]
 - [Recruitment strategy: match candidate profiles to available training programs through thorough interviews before selection](candidate-program-matching-recruitment.md)
 - [Recruit through announced grants, qualification thresholds, and thorough interviews that check stated skills](grant-announcement-interview-recruitment-strategy.md)
 

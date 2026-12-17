@@ -46,5 +46,5 @@ Multivariate repeated-measures MANOVA (intra-subject factor Time, inter-subject 
 
 ## Related Claims
 - [Gender was a significant between-subjects factor for several physical activity and fitness outcomes in the hybrid program trial](gender-differences-pe-health-outcomes.md) — related
-- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation](no-motivation-change-hybrid-tpsr-gamification.md) — reports the opposite
+- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction](no-motivation-change-hybrid-tpsr-gamification.md) — reports the opposite
 - [Gamification effects in PE vary by design: significant cognitive and motor learning gains without motivation change in judo, and intrinsic motivation gains with unchanged extrinsic motivation with ClassDojo](gamification-pe-heterogeneous-motivation-learning-effects.md) — related

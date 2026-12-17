@@ -38,7 +38,7 @@ Drawing on the trial's attendance findings, the authors recommend that intervent
 
 ## Claims
 
-- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [+M]
+- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [+M]
 - [In the LEIP trial, pupils who attended group sessions with low engagement were more likely to be excluded than controls by both young person and teacher reports, while high-engagement attenders did not differ](../claims/leip-low-group-engagement-higher-exclusion.md) [+M]
 - [In the LEIP trial, low engagement in one-to-one sessions was associated with higher self-reported exclusion versus controls, but not with teacher-reported or official-record exclusion](../claims/leip-low-one-to-one-engagement-self-reported-exclusion.md) [+M]
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors across genders and age groups, in cross-sectional data
-description: Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors across genders and age groups, in cross-sectional data
+title: Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors, emotional e-regulation the stronger across genders and among older students and e-self-control among younger students, in cross-sectional data
+description: Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors, emotional e-regulation the stronger across genders and among older students and e-self-control among younger students, in cross-sectional data
 id: e-regulation-e-self-control-strongest-predictors
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors across genders and age groups, in cross-sectional data
+# Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors, emotional e-regulation the stronger across genders and among older students and e-self-control among younger students, in cross-sectional data
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
@@ -37,7 +37,7 @@ Cebollero-Salinas, A., Cano-Escoriaza, J., & Orejudo, S. (2022). Are emotional e
 
 `q2 · i3` · `associational · r2`
 
-Multi-group structural equation model (ADF estimation) on n = 776 students, with the three behaviors as one endogenous factor. The standardised path weights for both competencies are negative (higher competency, fewer habitual digital behaviors); the article describes both as having "a negative influence on habitual digital behaviors" and as protective, their correlations in Table 3 are negative, and the minus signs before each β are lost in the extracted text. E-self-control's predictive weight is smaller in older students, consistent with the authors' interpretation that impulse regulation becomes less discriminating as cognitive regulation matures. The design is cross-sectional, and the authors state it does not allow causal relations to be established.
+Multi-group structural equation model (ADF estimation) on n = 776 students, with the three behaviors as one endogenous factor. The standardised path weights for both competencies are negative (higher competency, fewer habitual digital behaviors); the article describes both as having "a negative influence on habitual digital behaviors" and as protective, their correlations in Table 3 are negative, and the minus signs before each β are lost in the extracted text. E-self-control's predictive weight is smaller in older students, where emotional e-independence, which the article calls the third predictor, has the larger weight (β = −0.29 against −0.24), consistent with the authors' interpretation that impulse regulation becomes less discriminating as cognitive regulation matures. The design is cross-sectional, and the authors state it does not allow causal relations to be established.
 
 > "The most important ones are emotional e-regulation, both for boys and for girls (β = −0.39), as well as for the two academic year age groups (β = −0.34), as well as e-regulation of impulsiveness, with the same factorial weight according to gender (β = −0.35), but with a greater relevance for 1st/2 nd year students (β = −0.45) than for 3rd/4th year students (β = −0.24)." [minus signs restored; they are lost in the extracted text]
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: ma-yanli-2026
     resource: "https://doi.org/10.1186/s12909-026-09098-7"
@@ -40,11 +41,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Ma Yanli 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q2 i?` For equal case volumes per phase, error rates fell after DBSS, e.g. failure to perform the Allen test in arterial catheterization fell from 259 of 291 cases (89%) to 76 of 291 (26%), χ² < 0.001. [→ Ma Yanli 2026](#ma-yanli-2026)
+`q2 i?` For equal case volumes per phase, error rates fell after DBSS, e.g. failure to perform the Allen test in arterial catheterization fell from 259 of 291 cases (89%) to 76 of 291 (26%), χ² test p < 0.001. [→ Ma Yanli 2026](#ma-yanli-2026)
 `q2 i?` Audits covered 291 arterial catheterization, 229 intubation assistance and 96 spinal anesthesia assistance cases per instructional model, analyzed at case level with χ² tests. [→ Ma Yanli 2026 (2)](#ma-yanli-2026-2)
 
 ## Evidence
@@ -55,7 +56,7 @@ Ma Yanli, Li Han, Zhang Huan, Gao Fengli, Ma Xiaobei. (2026). Defect-based scena
 
 `q2 · i?` · `causal · r1`
 
-Case-level clinical audit (Table 3) comparing error occurrence across phases for the same procedure category; the article reports "Allen test not performed" occurred in 259 (89%) of TT-phase cases vs. 76 (26%) of DBSS-phase cases, χ² < 0.001.
+Case-level clinical audit (Table 3) comparing error occurrence across phases for the same procedure category; the article reports "Allen test not performed" occurred in 259 (89%) of TT-phase cases vs. 76 (26%) of DBSS-phase cases, χ² test p < 0.001 (the chi-square statistic itself is not printed).
 
 > "Arterial catheterization	1. Allen test not performed	259 (89)	76 (26)	< 0.001"
 

@@ -45,6 +45,6 @@ Process evaluation conducted among intervention-group students early in the prog
 
 
 ## Related Claims
-- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category](sel-intervention-no-positive-identity-gain.md) — related
+- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](sel-intervention-no-positive-identity-gain.md) — related
 - [Most nurses expressed satisfaction with the AMS course content and its relevance to everyday practice](nursing-ams-course-satisfaction-relevance.md) — related
 - [Physiotherapists were highly satisfied and fully engaged with the E-SOLAS e-learning training program](e-solas-high-satisfaction-engagement.md) — related

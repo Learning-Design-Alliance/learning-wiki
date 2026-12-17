@@ -40,7 +40,7 @@ The authors recommend that "Future studies should prioritize using objective out
 
 - [Early clinical exposure is associated with higher empathy scores regardless of gender and academic year](../claims/ece-higher-empathy-scores.md) [~W]
 - [Early clinical exposure improves the clinical skills of medical students compared with traditional teaching](../claims/ece-improves-clinical-skills.md) [~W]
-- [Most medical students report that early clinical exposure improves their communication skills](../claims/ece-improves-communication-skills-perceptions.md) [~W]
+- [In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills](../claims/ece-improves-communication-skills-perceptions.md) [~W]
 - [Early clinical exposure increases medical knowledge test scores and motivates learning](../claims/ece-improves-knowledge-motivation.md) [~W]
 - [Students perceive that early clinical exposure improves problem-solving and confidence, and many redefine their understanding of professionalism](../claims/ece-perceived-problem-solving-professionalism-confidence.md) [~W]
 

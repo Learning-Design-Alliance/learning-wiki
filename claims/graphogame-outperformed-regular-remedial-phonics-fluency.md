@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: serniclaes-w-2015
     title: Serniclaes W 2015
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After 28 weeks of intervention, the GraphoGame (CARRI) group outperformed the regular remedial intervention (RRI) group on word reading fluency at the end of first grade, and the difference persisted one year later. [→ Serniclaes W 2015](#serniclaes-w-2015)
@@ -35,7 +36,7 @@ Serniclaes W, Collet G and Sprenger-Charolles L (2015) Review of neural rehabili
 
 `q3 · i?` · `review · r2`
 
-Randomized remedial study in Finland: after screening 166 first graders, the lowest-achieving 30% were randomly assigned to RRI or CARRI (25 children each), four weekly 45-min sessions for 28 weeks. The review reports "the CARRI group outperformed the RRI group" on word reading fluency, with the difference still significant one year later.
+This review article summarises a randomized remedial study in Finland (it did not run the study itself): after screening 166 first graders, the lowest-achieving 30% were randomly assigned to RRI or CARRI (25 children each), four weekly 45-min sessions for 28 weeks. The review reports "the CARRI group outperformed the RRI group" on word reading fluency, with the difference still significant one year later.
 
 > "For word reading fluency, at the end of the ﬁrst grade, the CARRI group outperformed the RRI group, while both differed from the mainstreamers. One year later the difference between the CARRI group and the RRI group was still signiﬁcant"
 

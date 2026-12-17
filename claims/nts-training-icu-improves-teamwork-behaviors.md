@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: fernandes-pimenta-isac-davidson-santiago-et-al-2025
     resource: "https://doi.org/10.1186/s12909-025-07037-6"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` NTS training adoption correlates with improved teamwork, situational awareness, leadership and communication behaviors among ICU professionals. [→ Fernandes Pimenta Isac Davidson Santiago et al 2025](#fernandes-pimenta-isac-davidson-santiago-et-al-2025)
+`q2 i?` A narrative synthesis, mostly of uncontrolled before-and-after studies, reports a relationship between adopting NTS training and improved teamwork, situational awareness, leadership and communication behaviors among ICU professionals; the authors call for more robust experimental studies to establish causality. [→ Fernandes Pimenta Isac Davidson Santiago et al 2025](#fernandes-pimenta-isac-davidson-santiago-et-al-2025)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Fernandes Pimenta Isac Davidson Santiago et al. (2025). Effectiveness of non-tec
 
 `q2 · i?` · `review · r3`
 
-Systematic review of 14 studies (11 before-and-after, one RCT, one quasi-experimental) synthesizing behavior outcomes narratively. The review reports "a relationship between the adoption of NTS training programs among ICUs professionals and the improvement of behaviors including teamwork, situational awareness, leadership and communication."
+Systematic review of 14 studies (12 before-and-after without a control group, one RCT, one controlled quasi-experimental, per the study-characteristics section; the abstract says 11 before-and-after) synthesizing behavior outcomes narratively. The review reports "a relationship between the adoption of NTS training programs among ICUs professionals and the improvement of behaviors including teamwork, situational awareness, leadership and communication."
 
 > "The findings of this systematic review indicate a relationship between the adoption of NTS training programs among ICUs professionals and the improvement of behaviors including teamwork, situational awareness, leadership and communication, but with varying levels of evidence certainty."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: vaughn-2012
     resource: "https://doi.org/10.1177/0022219411402692"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` ANCOVA showed a statistically significant treatment advantage on WJ-III Letter-Word Identification (g = 0.49), a moderate effect. [→ Vaughn 2012](#vaughn-2012)
@@ -37,7 +38,7 @@ Vaughn, S., Wexler, J., Leroux, A., Roberts, G., Denton, C., Barth, A., & Fletch
 
 `q3 · i2` · `causal · r2`
 
-Same randomized Year 3 trial and ANCOVA analysis with pretest covariate. The word-identification subtest showed a significant treatment advantage; Table 4 reports Hedge's g = 0.49 with adjusted posttest means of 88.76 and 83.24. The same sentence reports the TOWRE Phonemic Decoding result as also significant.
+Year 3 of a longitudinal trial in which students were randomized in Grade 6; the Grade 8 treatment and comparison groups were the original groups' students who still failed the state reading test, not newly randomized. ANCOVA with pretest covariate. The word-identification subtest showed a significant treatment advantage; Table 4 reports Hedge's g = 0.49 with adjusted posttest means of 88.76 and 83.24. The same sentence reports the TOWRE Phonemic Decoding result as also significant, but the article adds that it was not significant after the Benjamini-Hochberg correction.
 
 > "Differences on the WJ-III Letter-Word Identification subtest, F(1, 36) = 6.564, p = .015, and on the TOWRE Phonemic Decoding subtest, F(1, 36) = 5.114, p = .030, were also statistically significant."
 

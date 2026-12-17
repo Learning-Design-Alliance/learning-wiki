@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-assisted feedback does not reduce student-perceived usefulness of rated feedback
-description: AI-assisted feedback does not reduce student-perceived usefulness of rated feedback
+title: AI-assisted feedback did not detectably reduce student-perceived usefulness of rated feedback
+description: AI-assisted feedback did not detectably reduce student-perceived usefulness of rated feedback
 id: ai-assisted-feedback-preserves-student-usefulness
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: mahinpei-2026
     resource: "https://doi.org/10.48550/arxiv.2606.03095"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# AI-assisted feedback does not reduce student-perceived usefulness of rated feedback
+# AI-assisted feedback did not detectably reduce student-perceived usefulness of rated feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Perceived usefulness was nearly identical across conditions (coeff. = -0.01, SE = 0.06, p = 0.88) among submissions with observed student ratings. [→ Mahinpei 2026](#mahinpei-2026)

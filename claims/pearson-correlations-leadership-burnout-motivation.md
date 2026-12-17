@@ -52,4 +52,4 @@ Pearson correlation analysis using SPSS 28.0 on the 403-respondent dataset, prov
 - [Benevolent and moral leadership positively predict learning motivation, whereas authoritarian leadership negatively predicts it](leadership-dimensions-learning-motivation-srt.md) — related
 - [Learning motivation mediates the relationship between all three paternalistic leadership dimensions and learning burnout](learning-motivation-mediation-leadership-burnout.md) — related
 - [Learning motivation has a significant negative effect on learning burnout among medical students on the SRT](learning-motivation-negative-burnout-srt.md) — related
-- [Benevolent and moral leadership negatively predict learning burnout, whereas authoritarian leadership positively predicts it, among medical students on the SRT](paternalistic-leadership-burnout-prediction-srt.md) — related
+- [Among medical students on the SRT, perceived benevolent and moral leadership are associated with less learning burnout and authoritarian leadership with more, in a cross-sectional survey that cannot show cause](paternalistic-leadership-burnout-prediction-srt.md) — related

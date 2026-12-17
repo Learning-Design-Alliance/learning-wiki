@@ -40,7 +40,7 @@ Relational trust is the construct the article uses to organize trust relationshi
 
 ### Claims
 
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
 
 ## Related Theories
 

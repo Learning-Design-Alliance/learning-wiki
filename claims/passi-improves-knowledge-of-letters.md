@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "PASSI produced large significant gains in kindergarteners' knowledge of letters"
-description: "PASSI produced large significant gains in kindergarteners' knowledge of letters"
+title: PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate
+description: PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate
 id: passi-improves-knowledge-of-letters
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: pinto-g-2018
     title: Pinto G 2018
@@ -18,11 +19,11 @@ sources:
     rigour: 2
 ---
 
-# PASSI produced large significant gains in kindergarteners' knowledge of letters
+# PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group grew significantly more than the control group in knowledge of letters (Wald F = 165.95, p < 0.01). [→ Pinto G 2018](#pinto-g-2018)

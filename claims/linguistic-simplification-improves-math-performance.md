@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: anchor-lang
     title: anchor-lang
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Simplifying the language of math word problems improved performance, especially for English language learners and low-SES students, as reported by the article citing Abedi and Lord (2001). [→ anchor-lang](#anchor-lang)
@@ -31,11 +32,11 @@ sources:
 
 ### anchor-lang
 
-Wei, X., Wortman, A., Cheng, L., Heffernan, N., Heffernan, C., Murphy, A., Zepeda, C., Motz, B., Jankowski, H., & Roschelle, J. (2024, March). Language and mathematics learning: A comparative study of digital learning platforms. Digital Promise. https://doi.org/10.51388/20.500.12265/206
+Wei, X., Wortman, A., Heffernan, C., Cheng, L., Heffernan, N., Murphy, A., Zepeda, C., Motz, B., Jankowski, H., & Roschelle, J. (2024, March). Language and mathematics learning: A comparative study of digital learning platforms. Digital Promise. https://doi.org/10.51388/20.500.12265/206
 
 `q2 · i?` · `theoretical · r2`
 
-The article reports, citing Abedi and Lord (2001), that "linguistic simplification of math word problems resulted in improved performance" among English learners and low-SES students. The article narrates this second-hand study without detail; no effect size is printed.
+This is a conceptual paper that proposes hypothetical studies on three digital learning platforms and reports no data of its own. In its background it reports, citing Abedi and Lord (2001), that "linguistic simplification of math word problems resulted in improved performance" among English learners and low-SES students. The article narrates this second-hand study without detail; no effect size is printed.
 
 > "Abedi and Lord (2001) found that linguistic simplification of math word problems resulted in improved performance, particularly among English language learners and students from low-socioeconomic back-grounds."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: ruslin-muhammad-2026
     resource: "https://doi.org/10.1186/s12909-026-09739-x"
@@ -32,10 +33,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Dental students receiving IR training for pulpotomy achieved higher scores than a control group receiving conventional training. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
+`q2 i?` Dental students who watched a pulpotomy video and practised it on a virtual simulation platform achieved higher scores than a control group who watched the video without the simulation. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
 `q2 i?` In periodontal scaling training, the virtual simulator group scored higher (87.89 ± 6.81) than the quail egg (83.53 ± 8.14) and typodont (85.05 ± 6.81) groups. [→ Ruslin Muhammad 2026 (2)](#ruslin-muhammad-2026-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina,
 
 `q2 · i?` · `review · r2`
 
-In the review's knowledge and skill improvement synthesis, the Lu et al. RCT is reported as showing a "higher score achieved by dental students who had IR training for pulpotomy" versus the conventional-training control group. No effect size is printed.
+In the review's knowledge and skill improvement synthesis, the Lu et al. RCT is reported as showing a "higher score achieved by dental students who had IR training for pulpotomy" versus a control group the review's prose calls conventional training; its study table describes that control group (n = 98) as watching the pulpotomy video without performing the virtual simulation, against 101 who watched the video and practised on the virtual platform. No effect size is printed.
 
 > "Lu et al. that discovered higher score achieved by dental students who had IR training for pulpotomy in pediatric dentistry compared with control group who had conventional training [36]."
 

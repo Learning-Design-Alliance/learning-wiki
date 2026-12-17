@@ -26,7 +26,7 @@ A 38-item multimodal online assessment instrument developed by Ashutosh Kumar Pa
 
 - [The NMQ shows high internal consistency and acceptable item difficulty and discrimination in Classical Test Theory analysis](../claims/nmq-ctt-reliability-difficulty-discrimination.md) [+M]
 - [Total NMQ score correlates strongly with the embedded half-length FCI anchor score (r = 0.954)](../claims/nmq-half-fci-correlation-0954.md) [+M]
-- [MCQ and FTR formats of the same item show similar IRT discrimination but different difficulty, and CTT and IRT disagree on which format is easier](../claims/irt-mcq-ftr-format-comparison-nmq25.md) [+W]
+- [For NMQ 25, the MCQ and free-text formats were similar in IRT difficulty, the free-text version slightly more difficult, and CTT and IRT analyses reached similar conclusions](../claims/irt-mcq-ftr-format-comparison-nmq25.md) [+W]
 - [Students correct on both car-truck questions with N3 alone in Q15LS often failed to select N3 alone in Q16LS, and Q16LS responses correlate with Q15 correctness](../claims/q16ls-q15ls-mismatch-longitudinal.md) [+W]
 
 ## Related Products and Programmes

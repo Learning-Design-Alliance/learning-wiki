@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: moore-2018
     resource: "https://doi.org/10.3390/educsci8010023"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The MLM group had a significantly higher average normalized gain on the CSEM (35 ± 3%) than the non-MLM group (18 ± 2%), valid at the p < 1% level. [→ Moore 2018](#moore-2018)
+`q2 i?` The MLM group had a significantly higher average normalized gain on the CSEM (35 ± 3%) than the non-MLM group (22 ± 2%), valid at the p < 1% level. [→ Moore 2018](#moore-2018)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ James Christopher Moore. (2018). Efficacy of Multimedia Learning Modules as Prep
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experiment with non-equivalent groups (non-MLM n = 44, MLM n = 33) in a calculus-based physics course for natural science majors. The MLM group's average normalized gain was (35 ± 3)% versus (18 ± 2)% for the non-MLM group, a "significantly greater CSEM average learning gain" at p < 1%.
+Quasi-experiment with non-equivalent groups (non-MLM n = 44, MLM n = 33) in a calculus-based physics course for natural science majors. The MLM group's average normalized gain was (35 ± 3)% versus (22 ± 2)% for the non-MLM group, a "significantly greater CSEM average learning gain" at p < 1%.
 
 > "The MLM group had a significantly greater CSEM average learning gain compared to the non-MLM group valid at the p <1% level."
 

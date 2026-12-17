@@ -40,7 +40,7 @@ The article recommends that EFL teachers vary their teaching techniques accordin
 
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian elementary-stage EFL students](../claims/inductive-beats-deductive-grammar-elementary-jordan.md) [+W]
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian university EFL students](../claims/inductive-beats-deductive-grammar-university-jordan.md) [+W]
-- [The review concludes the inductive method has proved effective for grammar teaching in most reviewed university- and school-level cases, whereas the deductive method has not](../claims/review-inductive-effective-most-cases.md) [+W]
+- [The literature review of a comparative grammar-teaching study concludes the inductive method has proved effective in most reviewed university- and school-level cases, whereas the deductive method has not](../claims/review-inductive-effective-most-cases.md) [+W]
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](../claims/student-beliefs-inductive-effectiveness-structure-complexity.md) [~W]
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](../claims/explicit-instruction-context-dependent-synthesis.md) [~W]
 - [All student groups preferred explicit over implicit grammar instruction](../claims/efl-students-prefer-explicit-over-implicit-grammar-instruction.md) [-W]

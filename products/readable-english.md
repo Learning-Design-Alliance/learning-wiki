@@ -19,7 +19,7 @@ sources:
 # Readable English
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size
 
 ## Description
 Readable English is a branded reading intervention programme developed and delivered by Readable English, combining an adaptive conversion tool with sequenced scripted phonics-to-comprehension lessons for struggling readers.

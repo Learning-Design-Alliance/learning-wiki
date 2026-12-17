@@ -42,7 +42,7 @@ The authors' practice recommendation following the pilot: professionals and prog
 - [The ageism item 'Many old people just live in the past' showed a statistically significant decrease across three time points in the combined sample and in the control group](../claims/live-in-past-item-significant-decrease.md) [+W]
 - [The social-contact item 'I personally would not want to spend much time with an old person' improved only marginally, with the decrease occurring between mid- and post-test](../claims/prefer-not-spend-time-item-marginal.md) [~W]
 - [The stinginess item 'Many old people are stingy and hoard their money and possessions' decreased significantly in the combined sample, marginally in the intervention group, and not significantly in the control group](../claims/stingy-hoard-item-mixed-decrease.md) [+W]
-- [Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items](../claims/weekly-intergenerational-calls-improve-attitudes-aging.md) [+W]
+- [College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control](../claims/weekly-intergenerational-calls-improve-attitudes-aging.md) [+W]
 
 ## Related Strategies
 - 

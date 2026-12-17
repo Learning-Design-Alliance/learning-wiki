@@ -37,9 +37,9 @@ Zosia Krusberg, Andrew Feldman, and Elam Coalson. (2023). Contemplating electrom
 
 `q2 · i?` · `qualitative · r2`
 
-Qualitative coding of reflections found "35 out of 66 students described experienc ing an emergent curiosity about their observations," with questions about electric shocks, personal technologies, physiology, and elementary particle physics.
+Qualitative coding of reflections found "35 out of 66 students described experiencing an emergent curiosity about their observations," with questions about electric shocks, personal technologies, physiology, and elementary particle physics.
 
-> "35 out of 66 students described experienc ing an emergent curiosity about their observations, often following up des criptions of phe- nomena with thoughtful questions."
+> "35 out of 66 students described experiencing an emergent curiosity about their observations, often following up descriptions of phenomena with thoughtful questions."
 
 ## Discussion
 

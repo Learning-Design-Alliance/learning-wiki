@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: peney-2024
     resource: "https://doi.org/10.1007/s11423-024-10402-9"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The article reports that Parong and Mayer (2021) found immersion improved affective processing but benefits were not reflected in cognitive processing or performance outcomes. [→ Peney 2024](#peney-2024)
@@ -46,7 +47,7 @@ Peney, T., & Skarratt, P. A. (2024). Increasing the immersivity of 360° videos 
 
 `q2 · i?` · `causal · r1`
 
-Narrative review of prior work: the article attributes to Parong and Mayer (2021) the finding that HMD immersion improved enjoyment and reduced boredom without improving cognitive outcomes.
+In the background section of this between-subjects experiment (40 undergraduates, immersive HMD versus non-immersive viewing), the article attributes to Parong and Mayer (2021) the finding that HMD immersion improved enjoyment and reduced boredom without improving cognitive outcomes.
 
 > "Results showed that although virtual immersion improved affective processing, with higher levels of enjoyment and lower levels of boredom, the benefits were not reflected in measures of cognitive processing or performance outcomes."
 

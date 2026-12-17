@@ -10,6 +10,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: weidlich-2022
     resource: "https://doi.org/10.18608/jla.2022.7577"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 theoretical `r2`–`r3` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -49,7 +50,7 @@ Weidlich, J., Gašević, D., Drachsler, H. (2022). Causal Inference and Bias in 
 
 `q2 · i?` · `theoretical · r3`
 
-The article's re-analysis of the observational Course Signals evaluation by Arnold & Pistilli (2012) reports the printed retention comparison of 93.24% versus 69.4%. It argues the effect is "unidentified due to the open back-door path" through number of classes taken, which affects both treatment encounter and retention.
+The article's DAG-based conceptual analysis of the published observational Course Signals evaluation by Arnold & Pistilli (2012), offered as an illustration rather than a re-analysis of the data, reports the printed retention comparison of 93.24% versus 69.4%. It argues the effect is "unidentified due to the open back-door path" through number of classes taken, which affects both treatment encounter and retention.
 
 > "the retention rate was more than 20% higher for 4th-year students who had encountered Course Signals in two or more of their classes (93.24%) than those who had not encountered the system at all (69.4%)"
 

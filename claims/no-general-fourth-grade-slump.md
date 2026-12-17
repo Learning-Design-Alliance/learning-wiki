@@ -8,13 +8,13 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-21
 evidence_strength: moderate
-newest_evidence: 2019
+newest_evidence: 2021
 source_checked: 2026-10-22
-recheck_by: 2024
+recheck_by: 2026
 sources:
   - id: said-metwaly-2019
     resource: "https://doi.org/10.1007/s10648-020-09547-9"
-    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
+    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
     author: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B."
     q: 3
     i: "?"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-10-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-10-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q3 i?` There is no significant difference in overall DT between Grade 3 and Grade 4; the outlier-adjusted SMD of 0.07 was non-significant, and equivalence was not formally tested. [→ Said-Metwaly 2019](#said-metwaly-2019)
@@ -35,7 +35,7 @@ sources:
 
 ### Said-Metwaly 2019
 
-Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
+Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
 
 `q3 · i?` · `quant-synthesis · r3`
 

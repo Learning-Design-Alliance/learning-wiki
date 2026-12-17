@@ -66,6 +66,6 @@ Time by Information interaction in the same repeated-measures ANOVA of exposure 
 ## Related Claims
 - [Training focus interacted with initial reading level: failures training benefited high-initial-level poor readers most, successes training benefited low-initial-level poor readers most](ati-initial-reading-level-training-focus.md) — related
 - [During training, accuracy was higher for HI than LI children and rose across sessions, with no effects of focus or information](training-accuracy-hi-li-trajectories.md) — related
-- [Immersive presentation keeps comprehension performance stable across a training session while auditory-only performance decreases toward the end](immersive-training-comprehension-stability.md) — related
+- [Comprehension during training was better with immersive than auditory-only presentation, and by the last block auditory-only performance was significantly lower than immersive, though neither session showed a significant decline from first to last block](immersive-training-comprehension-stability.md) — related
 - [No consistent learning effect of repeated TrackFX gameplay was found across children, though 37% showed positive performance slopes and improvement reached an asymptote after six sessions](no-consistent-trackfx-practice-effect.md) — related
 - [Flashcard training focus did not differentially affect reading accuracy, and no speed-accuracy trade-off occurred](no-speed-accuracy-tradeoff-flashcard-focus.md) — related

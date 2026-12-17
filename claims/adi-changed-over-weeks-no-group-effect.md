@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learners' attention distribution index in VR lectures changed over weeks, with a significant increase from week 2 to week 3, but did not differ between attentive and non-attentive support groups"
-description: "Learners' attention distribution index in VR lectures changed over weeks, with a significant increase from week 2 to week 3, but did not differ between attentive and non-attentive support groups"
+title: "Learners' attention distribution index in VR lectures changed over weeks, with a significant difference between week 2 and week 3 (the authors describe it as a decrease in week 3), and no significant difference between attentive and non-attentive support groups"
+description: "Learners' attention distribution index in VR lectures changed over weeks, with a significant difference between week 2 and week 3 (the authors describe it as a decrease in week 3), and no significant difference between attentive and non-attentive support groups"
 id: adi-changed-over-weeks-no-group-effect
 status: review
 generated:
@@ -17,14 +17,14 @@ sources:
     rigour: 2
 ---
 
-# Learners' attention distribution index in VR lectures changed over weeks, with a significant increase from week 2 to week 3, but did not differ between attentive and non-attentive support groups
+# Learners' attention distribution index in VR lectures changed over weeks, with a significant difference between week 2 and week 3 (the authors describe it as a decrease in week 3), and no significant difference between attentive and non-attentive support groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` ADI changed significantly over the three weeks, localized to a week 2 vs week 3 difference (d = 0.728), with no significant main effect of Group or Week × Group interaction. [→ Shi Liu 2026](#shi-liu-2026)
+`q2 i2` ADI changed significantly over the three weeks, localized to a week 2 vs week 3 difference (d = 0.728; the authors describe an ADI decrease in week 3), with no significant main effect of Group or Week × Group interaction. [→ Shi Liu 2026](#shi-liu-2026)
 
 ## Evidence
 
@@ -34,7 +34,7 @@ Shi Liu, Martin Feick, Linus Bierhoff, and Alexander Maedche. 2026. AttentiveLea
 
 `q2 · i2` · `causal · r2`
 
-Mixed ANOVA on section-level ADI from eye-tracking in three weekly VR lectures (36 participants initially, 28 completing). The week effect was significant (F(2,52)=5.015, p=.010) with a printed effect size of d = 0.728 for the week 2 vs week 3 post-hoc difference; no Group effect or interaction.
+Mixed ANOVA on section-level ADI from eye-tracking in three weekly VR lectures (36 participants initially, 28 completing). The week effect was significant (F(2,52)=5.015, p=.010) with a printed effect size of d = 0.728 for the week 2 vs week 3 post-hoc difference; no statistically significant Group main effect or Week × Group interaction (a non-significant result, not evidence of no difference).
 
 > "Post-hoc pairwise comparisons (Holm-adjusted) localized the effect to a difference between week 2 and week 3 (𝑀𝐷= 0.074,𝑆𝐸= 0.023;𝑡( 26)= 3.189,𝑝 holm =. 011;𝑑= 0.728)"
 

@@ -50,4 +50,4 @@ In the same nonequivalent control group pretest–posttest study (36 participant
 - [Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related
 - [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
-- [Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals](no-knowledge-difference-lecture-vs-4cid-consent-training.md) — related
+- [Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals](no-knowledge-difference-lecture-vs-4cid-consent-training.md) — related

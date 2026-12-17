@@ -9,11 +9,12 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
-  - id: constantinos-c-manoli-2015
+  - id: pedaste-et-al-2015
     resource: "https://doi.org/10.1016/j.edurev.2015.02.003"
-    title: "Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki. (2015). Phases of inquiry-based learning: definitions and the inquiry cycle. Educational Research Review. https://telearn.hal.science/hal-01206700 [doi:10.1016/j.edurev.2015.02.003](https://doi.org/10.1016/j.edurev.2015.02.003)"
-    author: Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki
+    title: "Pedaste, M., Mäeots, M., Siiman, L. A., de Jong, T., van Riesen, S. A. N., Kamp, E. T., Manoli, C. C., Zacharia, Z. C., & Tsourlidaki, E. (2015). Phases of inquiry-based learning: Definitions and the inquiry cycle. Educational Research Review, 14, 47-61. https://telearn.hal.science/hal-01206700 [doi:10.1016/j.edurev.2015.02.003](https://doi.org/10.1016/j.edurev.2015.02.003)"
+    author: "Pedaste, M., Mäeots, M., Siiman, L. A., de Jong, T., van Riesen, S. A. N., Kamp, E. T., Manoli, C. C., Zacharia, Z. C., & Tsourlidaki, E."
     q: 2
     i: "?"
     kind: review
@@ -24,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The Investigation phase comprises three sub-phases, with Exploration or Experimentation leading to Data Interpretation. [→ Constantinos C. Manoli 2015](#constantinos-c-manoli-2015)
+`q2 i?` The Investigation phase comprises three sub-phases, with Exploration or Experimentation leading to Data Interpretation. [→ Pedaste et al. 2015](#pedaste-et-al-2015)
 
 ## Evidence
 
-### Constantinos C. Manoli 2015
+### Pedaste et al. 2015
 
-Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki. (2015). Phases of inquiry-based learning: definitions and the inquiry cycle. Educational Research Review. https://telearn.hal.science/hal-01206700 [doi:10.1016/j.edurev.2015.02.003](https://doi.org/10.1016/j.edurev.2015.02.003)
+Pedaste, M., Mäeots, M., Siiman, L. A., de Jong, T., van Riesen, S. A. N., Kamp, E. T., Manoli, C. C., Zacharia, Z. C., & Tsourlidaki, E. (2015). Phases of inquiry-based learning: Definitions and the inquiry cycle. Educational Research Review, 14, 47-61. https://telearn.hal.science/hal-01206700 [doi:10.1016/j.edurev.2015.02.003](https://doi.org/10.1016/j.edurev.2015.02.003)
 
 `q2 · i?` · `review · r2`
 

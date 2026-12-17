@@ -47,4 +47,4 @@ Narrative synthesis of 9 simulation studies within the 20-study review; directio
 ## Related Claims
 - [Educational programmes are consistently associated with statistically significant improvements in nurses' knowledge of diabetic foot care across nine quasi-experimental studies, with very low certainty of evidence](educational-programmes-improve-nurse-diabetic-foot-knowledge.md) — related
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](competency-based-multiactor-ept-improved-performance.md) — a narrower finding that bears on this claim
-- [Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment](iterative-refinement-ten-academic-cycles.md) — related
+- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related

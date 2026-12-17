@@ -17,7 +17,7 @@ sources:
 # Lecture-Tutorial pattern: sequenced Socratic questions with multiple representations completed collaboratively after lecture
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 unmarked) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A Lecture-Tutorial is a two- to six-page worksheet of "carefully sequenced and conceptually-scaffolded Socratic-style questions, utilizing multiple representations of scientific information" completed by collaborative student groups after a lecture on the same content. This new tutorial extends the format to molecular rotations, vibrations, and synchrotron radiation in three sections that build from basic energy-state reasoning to application with real telescopes.
@@ -48,8 +48,7 @@ A Lecture-Tutorial is a two- to six-page worksheet of "carefully sequenced and c
 3. **Build to telescopes** (apply): no wiki element named. Learners move through three sections from basic energy-state reasoning to application with real telescopes.
 
 ## Related Designs
-- [Lecture Tutorial Additional Gain Molecular Excit](../claims/lecture-tutorial-additional-gain-molecular-excit.md)
-
+- [Completing a fifteen-minute Lecture-Tutorial after lecture yields an additional 8% gain over lecture alone on a twelve-question assessment](../claims/lecture-tutorial-additional-gain-molecular-excit.md) [+M]
 ## Examples
 -
 

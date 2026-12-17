@@ -49,5 +49,5 @@ The review reports the Margolis et al. study as the only one examining reliabili
 - [Studies of educational effects of single-encounter assessment instruments measure only user attitudes and satisfaction, not improvement of clinical skills or patient care](educational-effect-evidence-limited-to-user-satisfaction.md) — related
 - [Feasibility of single-encounter work-based assessment instruments is generally judged good, but with no preset criteria and widely varying results](work-based-assessment-feasibility-good-but-variable.md) — related
 - [No specific number of respondents needed for reliable narrative MSF could be defined; feedback detail matters more than assessor count](narrative-msf-respondents-needed-undefined.md) — related
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](portrayal-instrument-good-inter-rater-reliability.md) — related
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](portrayal-instrument-good-inter-rater-reliability.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related

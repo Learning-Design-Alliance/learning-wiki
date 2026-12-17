@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls
-description: In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls
+title: In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls
+description: In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls
 id: leip-low-attendance-higher-self-reported-exclusion
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: obsuth-i-2016
     title: Obsuth I 2016
@@ -24,11 +25,11 @@ sources:
     rigour: 2
 ---
 
-# In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls
+# In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Pupils in treatment schools who attended less than 10 of both group and one-to-one sessions were significantly more likely to self-report exclusion than controls (OR = 1.81, p = 0.01). [→ Obsuth I 2016](#obsuth-i-2016)

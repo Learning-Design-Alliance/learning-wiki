@@ -46,6 +46,6 @@ Reported from the DFOT discussions and survey: "Conducting physics laboratory co
 
 ## Related Claims
 - [LA-CoNGA physics operated remote physics laboratories accessible over low-bandwidth home connections as a proof of concept during the pandemic](la-conga-remote-labs-low-bandwidth-proof-of-concept.md) — a narrower finding that bears on this claim
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](lab2go-home-covid-low-cost-experiments.md) — a narrower finding that bears on this claim
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](lab2go-home-covid-low-cost-experiments.md) — a narrower finding that bears on this claim
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — related
 - [Home-based Arduino experiments with video-call support were found easier for supporting open inquiry than structured inquiry would have been, though some support types were less efficient remotely](video-call-support-open-inquiry-easier-than-cookbook.md) — related

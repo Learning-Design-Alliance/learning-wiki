@@ -69,6 +69,6 @@ Post-intervention survey and test data from the same N=22 study: confidence rose
 
 ## Related Claims
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
-- [A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
+- [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Participants' prompting was often limited, with poorly formulated prompts leading to vague or unhelpful outputs](poorly-formulated-prompts-vague-outputs.md) — related

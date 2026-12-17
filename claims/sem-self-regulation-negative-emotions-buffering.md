@@ -46,4 +46,4 @@ Structural Equation Model analysis conducted for hypothesis 4 in AMOS, with acce
 
 ## Related Claims
 - [Emotion-focused coping strategies positively predict negative achievement emotions, while problem-focused coping strategies predict no type of emotion](emotion-focused-coping-predicts-negative-emotions.md) — related
-- [Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors across genders and age groups, in cross-sectional data](e-regulation-e-self-control-strongest-predictors.md) — related
+- [Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors, emotional e-regulation the stronger across genders and among older students and e-self-control among younger students, in cross-sectional data](e-regulation-e-self-control-strongest-predictors.md) — related

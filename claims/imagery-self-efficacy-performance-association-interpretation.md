@@ -45,7 +45,7 @@ Authors' interpretation stated in the Discussion rather than a tested correlatio
 
 
 ## Related Claims
-- [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
+- [In seven alpine skiers with no control group, imagery abilities and physical self-efficacy rose significantly from before to after a 12-session imagery and self-efficacy intervention (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
 - [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related
 - [The authors conclude that mental rehearsal combined with a balanced diet significantly improves learning and performance of athletes](mental-rehearsal-balanced-diet-improves-learning-performance.md) — related
 - [Novice surgeons who performed a mental imagery rehearsal before physical practice achieved a significantly higher overall hand-sewn intestinal anastomosis score than controls](mental-imagery-rehearsal-higher-anastomosis-overall-score.md) — related

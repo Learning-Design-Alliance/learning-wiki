@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: menzies-2016
-    resource: "https://doi.org/10.1177/1365480216659733"
-    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf [doi:10.1177/1365480216659733](https://doi.org/10.1177/1365480216659733)"
+    resource: "https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
     author: Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A.
     q: 3
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Menzies 2016
 
-Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf [doi:10.1177/1365480216659733](https://doi.org/10.1177/1365480216659733)
+Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf
 
 `q3 · i1` · `causal · r2`
 

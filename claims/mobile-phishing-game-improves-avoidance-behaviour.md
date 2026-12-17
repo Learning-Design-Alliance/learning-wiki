@@ -46,7 +46,7 @@ Think-aloud study with a pre- and post-test, 20 participants each taking part fo
 
 ## Related Claims
 - [Participants who read the APWG public education website showed no statistically significant pre-test to post-test improvement in identifying phishing websites](apwg-website-no-significant-improvement.md) — related
-- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study](mobile-game-significant-pre-post-phishing-improvement.md) — possibly the same claim (merge candidate)
+- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](mobile-game-significant-pre-post-phishing-improvement.md) — possibly the same claim (merge candidate)
 - [The mobile game prototype received a high subjective usability rating on the System Usability Scale](mobile-game-high-sus-usability-score.md) — related
 - [In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training](gamified-modules-beat-mimecast-phishing.md) — related
 - [The mobile game is somewhat effective in enhancing the user's phishing awareness](mobile-game-somewhat-effective-phishing-awareness.md) — a broader claim this one bears on

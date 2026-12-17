@@ -45,7 +45,7 @@ Secondary gender analysis of the quasi-experimental study (188 pupils) using ANC
 
 
 ## Related Claims
-- [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with low effect sizes for cardiorespiratory fitness and low-limb power and medium-to-large effect sizes for the other components](tgfu-ancova-fitness-superiority.md) — related
+- [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed](tgfu-ancova-fitness-superiority.md) — related
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — related
 - [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — related
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related

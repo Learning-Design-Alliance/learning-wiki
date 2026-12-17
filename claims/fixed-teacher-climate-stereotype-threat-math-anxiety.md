@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: stohlmann-2024
     resource: "https://doi.org/10.33902/JPR.202424437"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students who perceived their math teachers as creating fixed mindset climates experienced greater stereotype threat and mathematics anxiety. [→ Stohlmann 2024](#stohlmann-2024)
@@ -37,7 +38,7 @@ Stohlmann, M. & Yang, Y. (2024). Growth mindset in high school mathematics: A re
 
 `q2 · i?` · `associational · r?`
 
-The review reports Seo and Lee's study using National Study of Learning Mindsets data on stereotype threat and perceived classroom mindset culture; both associations were significant but no effect size is printed.
+The review reports Seo and Lee's study using National Study of Learning Mindsets data on stereotype threat and perceived classroom mindset culture; the review calls the mathematics-anxiety association statistically significant and says only that students in perceived fixed climates experienced greater stereotype threat, without stating its significance; no effect size is printed. The data are correlational and cannot show that the climate caused either.
 
 > "when students perceive their math teachers have created fixed mathematical mindset climates, they experience greater stereotype threat. Additionally, a perceived fixed teacher mathematical mindset climate had a statistically significant direct association with mathematics anxiety."
 

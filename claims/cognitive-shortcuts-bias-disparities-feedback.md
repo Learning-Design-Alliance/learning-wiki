@@ -46,5 +46,5 @@ Theoretical/interpretive section citing the disparities literature, not a study 
 
 ## Related Claims
 - [Emotion regulation may reduce inappropriate prescriptions, while empathy shows no significant correlation with prescription volume or quality](emotion-regulation-prescribing-quality.md) — related
-- [Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.](peer-assessment-implicit-bias-status-perceptions.md) — related
+- [Peer assessment is vulnerable to implicit bias influenced by status perceptions: women in mixed-gender groups received lower evaluations despite substantive contributions, and peers rated white students higher than students of other racial identities.](peer-assessment-implicit-bias-status-perceptions.md) — related
 - [Faculty often avoid teaching and giving feedback about health care disparities because the topic is emotionally charged and time is scarce](faculty-avoid-disparities-feedback-barriers.md) — related

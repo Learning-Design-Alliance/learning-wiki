@@ -45,7 +45,7 @@ Synthesis of two studies by the same authors using the same ratio methodology: t
 
 
 ## Related Claims
-- [Taking a stand-alone introductory mechanics lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 1](physics1-lab-no-exam-effect.md) — a narrower finding that bears on this claim
+- [Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1](physics1-lab-no-exam-effect.md) — a narrower finding that bears on this claim
 - [A redesigned lab course emphasizing modeling and data analysis showed no added benefit on lecture-course exam performance: ratio scores did not differ significantly between lab and non-lab students](redesigned-modeling-lab-no-exam-benefit.md) — a narrower finding that bears on this claim
 - [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — a narrower finding that bears on this claim
 - [The authors of one physics-course study attribute its technology-supported gains to the student-centred, active-engagement pedagogy the technology was used within](lab-technology-gains-depend-on-active-engagement-pedagogy.md) — related

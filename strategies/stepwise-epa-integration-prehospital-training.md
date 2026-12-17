@@ -40,7 +40,7 @@ To address barriers including limited training resources, time constraints, and 
 
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](../claims/heterogeneous-self-perceived-competence-pediatric-scenarios.md) [+W]
 - [Knowledge for handling pediatric emergencies is primarily acquired during initial qualification training and clinical exposure, with limited engagement in ongoing pediatric-specific training](../claims/knowledge-acquired-during-initial-training-and-clinical-exposure.md) [+W]
-- [More than 70% of participants advocated for structured, mandatory, and simulation-based pediatric training](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
+- [More than 70% of surveyed prehospital emergency physicians advocated mandatory, regular practical training in pediatric emergency medicine](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
 - [Technology platforms, such as e-portfolios with integrated EPAs, appeared to support EPA incorporation.](../claims/technology-platforms-support-epa-incorporation.md) [+W]
 - [Training is an important part of EPA integration.](../claims/training-important-for-epa-integration.md) [+W]
 

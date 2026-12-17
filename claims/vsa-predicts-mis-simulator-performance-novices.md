@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: vajsbaher-tina-2018
     resource: "https://doi.org/10.1186/s12893-018-0416-1"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All reviewed studies investigating the relationship between visuo-spatial ability and MIS performance found VSA to have an impact on operative simulator performance. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
+`q2 i?` The review states that all studies it included on visuo-spatial ability and MIS performance found VSA to have an impact on operative simulator performance, although its own table of included studies records one (Groenier et al., 2015) that found no relationship between visuo-spatial ability and performance. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
 `q2 i?` Novices with stronger visuo-spatial or mental rotation ability acquire MIS technical skills at a faster rate, but the advantage diminishes with simulator practice. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
 
 ## Evidence
@@ -38,7 +39,7 @@ Vajsbaher Tina, Schultheis Holger, Francis Nader K. (2018). Spatial cognition in
 
 `q2 · i?` · `review · r3`
 
-Systematic review synthesis of 22 correlational and 4 comparative studies (26 included, 1214 participants) on spatial cognition in MIS. The review reports that all VSA studies found an impact on simulator performance, though "they were inconsistent in regards to which element was found to be most prominent".
+Systematic review synthesis of 22 correlational and 4 comparative studies (26 included, 1214 participants) on spatial cognition in MIS. The review states that all VSA studies found an impact on simulator performance, though its table of included studies records Groenier et al. (2015) as finding "No relationship between VS abilities and performance". The review adds that "they were inconsistent in regards to which element was found to be most prominent".
 
 > "All studies in this review investigating the relationship between VSA and MIS performance and learning, found VSA to have an impact on operative simulator performance."
 

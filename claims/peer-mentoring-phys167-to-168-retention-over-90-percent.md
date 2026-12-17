@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2015
+newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: k-mccavit-and-n-e-b-zellner-2015
     resource: "https://doi.org/10.1088/0143-0807/37/6/065702"
-    title: "K. McCavit and N. E. B. Zellner. (2015). Persistence of Physics and Engineering Students via Peer Mentoring, Active Learning, and Intentional Advising. European Journal of Physics (accepted for publication). [doi:10.1088/0143-0807/37/6/065702](https://doi.org/10.1088/0143-0807/37/6/065702)"
+    title: "K. McCavit and N. E. B. Zellner. (2016). Persistence of Physics and Engineering Students via Peer Mentoring, Active Learning, and Intentional Advising. *European Journal of Physics, 37*(6), 065702. [doi:10.1088/0143-0807/37/6/065702](https://doi.org/10.1088/0143-0807/37/6/065702)"
     author: K. McCavit and N. E. B. Zellner
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The percentage of self-identified physics/DDPE students moving from Analytical Physics I to Analytical Physics II exceeded 90% in 2013-14 and 2014-15, compared with an aggregate rate of about 65% from 2008-09 through 2012-13. [→ K. McCavit and N. E. B. Zellner 2015](#k-mccavit-and-n-e-b-zellner-2015)
@@ -33,7 +34,7 @@ sources:
 
 ### K. McCavit and N. E. B. Zellner 2015
 
-K. McCavit and N. E. B. Zellner. (2015). Persistence of Physics and Engineering Students via Peer Mentoring, Active Learning, and Intentional Advising. European Journal of Physics (accepted for publication). [doi:10.1088/0143-0807/37/6/065702](https://doi.org/10.1088/0143-0807/37/6/065702)
+K. McCavit and N. E. B. Zellner. (2016). Persistence of Physics and Engineering Students via Peer Mentoring, Active Learning, and Intentional Advising. *European Journal of Physics, 37*(6), 065702. [doi:10.1088/0143-0807/37/6/065702](https://doi.org/10.1088/0143-0807/37/6/065702)
 
 `q2 · i?` · `design · r2`
 

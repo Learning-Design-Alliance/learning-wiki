@@ -64,7 +64,7 @@ Negative-case analysis across included studies. Volunteers were "less likely to 
 
 
 ## Related Claims
-- [Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
+- [Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
 - [Incentives adapted to local context trigger a sense of being fairly treated and perceived organisational support in community health volunteers](chv-incentives-fair-treatment-retention.md) — a narrower finding that bears on this claim
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Skill-based and ongoing training with supportive supervision and locally adapted resources triggers community health volunteers' feeling of ability to perform the task](chv-training-supervision-self-efficacy.md) — a narrower finding that bears on this claim

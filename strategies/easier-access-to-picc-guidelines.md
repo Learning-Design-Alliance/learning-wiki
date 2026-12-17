@@ -38,7 +38,7 @@ The article found that the presence of institutional PICC guidelines was associa
 
 ## Claims
 
-- [Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals](../claims/hospital-level-stratified-picc-knowledge-factors.md) [~W]
+- [In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested](../claims/hospital-level-stratified-picc-knowledge-factors.md) [~W]
 - [Higher professional title, higher education, PICC care experience, workplace guidelines, prior training, self-reported training needs, and tertiary hospital employment are each significantly associated with higher PICC care knowledge scores](../claims/seven-factors-associated-with-picc-knowledge.md) [+W]
 
 ## Related Strategies

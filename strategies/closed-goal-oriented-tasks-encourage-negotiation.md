@@ -44,4 +44,4 @@ Following Pica, Kanagy and Falodun (1993), the chapter endorses Pellettieri's (2
 -
 
 ## Key Sources
-- Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001
+- Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012

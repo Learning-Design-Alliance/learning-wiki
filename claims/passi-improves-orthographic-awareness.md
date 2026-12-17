@@ -65,6 +65,6 @@ In the same GLM results, orthographic awareness growth was additionally explaine
 - [Visual Processing](../learner-variables/visual-processing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [PASSI produced large significant gains in kindergarteners' knowledge of letters](passi-improves-knowledge-of-letters.md) — related
+- [PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate](passi-improves-knowledge-of-letters.md) — related
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](passi-null-effects-numbers-drawing-vmi.md) — related
 - [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](passi-improves-invented-spelling-words.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11
-description: A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11
+title: Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant
+description: Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant
 id: hemsball-training-improves-fine-motor-hearing-impaired
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: işık-2021
     resource: "https://doi.org/10.5539/ies.v14n4p11"
@@ -28,15 +29,15 @@ sources:
     rigour: 1
 ---
 
-# A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11
+# Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental-group scores rose on all three Bot-2 sub-tests over the 10-week program, with printed gains of 29.4% (fine motor precision), 19.8% (fine motor integration) and 29.5% (manual dexterity). [→ Işık 2021](#isk-2021)
-`q2 i?` Differences between the experimental and control group and between pre-test and post-test mean scores were significant (p<0.01) on the Bot-2 sub-tests. [→ Işık 2021 (2)](#isk-2021-2)
+`q2 i?` Differences between the experimental and control group and between pre-test and post-test mean scores were significant (p<0.01) on the Bot-2 sub-tests, but the group × time interaction in a repeated-measures ANOVA was not significant (p>0.05). [→ Işık 2021 (2)](#isk-2021-2)
 
 ## Evidence
 
@@ -56,7 +57,7 @@ Işık, M. & Kılıç, İ. (2021). Effect of Hemsball Shooting on Fine Motor Pro
 
 `q2 · i?` · `causal · r1`
 
-Independent-samples and paired t-tests on the three Bot-2 sub-tests found "a significant difference was found between the experimental and control group" and between pre-test and post-test mean scores (p<0.01).
+Independent-samples and paired t-tests on the three Bot-2 sub-tests found "a significant difference was found between the experimental and control group" and between pre-test and post-test mean scores (p<0.01). The same paragraph reports that "the interaction between groups and time was not significant (p>0.05)", and the groups differed at pre-test on fine motor integration (28.00 against 19.46), so the study does not establish that the program improved scores more than the control condition did.
 
 > "According to the findings presented in Table 1, a significant difference was found between the experimental and control group, and between the pre-test and post-test mean scores (p<0.01)."
 

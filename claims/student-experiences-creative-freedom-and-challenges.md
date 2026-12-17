@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: tor-ole-b-odden-and-john-burk-2020
     resource: "https://doi.org/10.1119/1.5145471"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In follow-up interviews, students expressed appreciation for the creative freedom and non-linear nature of the project. [→ Tor Ole B. Odden and John Burk 2020 (2)](#tor-ole-b-odden-and-john-burk-2020-2)
@@ -46,7 +47,7 @@ Tor Ole B. Odden and John Burk. (2020). Computational Essays in the Physics Clas
 
 `q2 · i?` · `qualitative · r1`
 
-Follow-up interviews with the 17 pilot students. One student favorably compared computational essays to standard computational assignments, saying the open format pushed them harder because there was no fixed endpoint. The article reports students "expressed appreciation for the creative freedom and non-linear nature of the project."
+Follow-up interviews with students from the pilot (17 students took part in the pilot; the article does not say how many were interviewed). One student favorably compared computational essays to standard computational assignments, saying the open format pushed them harder because there was no fixed endpoint. The article reports students "expressed appreciation for the creative freedom and non-linear nature of the project."
 
 > "In follow-up interviews, students expressed appreciation for the creative freedom and non-linear nature of the project."
 
@@ -67,7 +68,7 @@ The same follow-up interviews surfaced challenges: "it could be difficult to cho
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](students-valued-independence-and-real-world-relevance.md) — a broader claim this one bears on
 - Interviewed students reported that rubric use, though initially stressful, helped them appreciate the qualities of good writing — related
 - [Students reported that the creative freedom of the computational-essay project was motivating, and about half spent substantially more time on it than the assignment it replaced](computational-essay-creative-freedom-motivating.md) — related
-- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — possibly the same claim (merge candidate)
+- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — possibly the same claim (merge candidate)
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](computational-essays-creative-freedom-micro-macro.md) — related
 - [Students described the computational essay as more creative and authentic to physics practice than standard assignments, valuing open-ended problems with multiple solution paths](essays-felt-creative-and-authentic.md) — related
 - [Six of 25 pilot-section students pursued independent projects with the WinterLab board outside the course](winterlab-six-of-25-independent-projects.md) — related

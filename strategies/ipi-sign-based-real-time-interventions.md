@@ -17,7 +17,7 @@ sources:
 # Use the sign of students' Information Processing Index to trigger real-time instructor interventions on MOOC video segments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The report proposes that the quantitative IPI can support "meaningful intervention ... in real time to students, as they steadily build up their video watching profile while interacting with MOOC video lectures". When IPI > 0, indicating high information processing, instructors should check coherence between instruction pace and student understanding and consider redesigning difficult video segments to be easier to follow. When IPI < 0, indicating low information processing, instructors should help students engage better by providing additional interesting reading or assignment material or fixing video content to capture attention. Interventions are to be targeted at the specific video segments where IPI was above or below zero.

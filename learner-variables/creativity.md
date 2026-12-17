@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 239 claims (181 show a difference, 42 mixed, 16 no difference) · 133 studies (65 causal, 26 associational, 18 review, 10 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 34 of 133 report an effect size · 235 claims rest on one study
+> **Evidence** · 239 claims (181 show a difference, 42 mixed, 16 no difference) · 134 studies (65 causal, 26 associational, 18 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 34 of 134 report an effect size · 233 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -81,7 +81,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [In children, shifting is a more powerful predictor of creativity than fluid and crystallized intelligence](../claims/shifting-stronger-creativity-predictor-than-intelligence.md) [+M] — instruction changes it
 - [Men scored higher than women on rated divergent thinking creativity in this sample, with no sex differences in fluid intelligence or the executive functions.](../claims/sex-difference-creative-potential-sample.md) [+M] — instruction changes it
 - [Openness to experience predicts creativity but not fluid intelligence, and further reduces the residual intelligence–creativity correlation to a trend.](../claims/openness-predicts-creativity-not-gf.md) [+M] — instruction changes it
-- [The effect of crystallized intelligence on children's creativity is mediated by shifting](../claims/shifting-mediates-gc-creativity-children.md) [+M] — instruction changes it
+- [In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting](../claims/shifting-mediates-gc-creativity-children.md) [+M] — instruction changes it
 - [Updating ability, together with openness, explains a substantial part of the shared variance between fluid intelligence and creativity.](../claims/updating-explains-intelligence-creativity-shared-variance.md) [+M] — instruction changes it
 - [A 50-minute metacognitive strategy instruction produced positive effects on secondary students' fluency, flexibility and originality of ideas in both cohorts](../claims/strategy-instruction-improves-divergent-thinking.md) [+M] — instruction changes it
 - [Regression analysis showed creativity score was not dependent on active play](../claims/regression-null-active-play-creativity.md) [-M] — instruction changes it
@@ -265,7 +265,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Creative thinking showed the greatest improvement of the three skills, with students reaching the maximum score rising from 39.5% to 70.3%](../claims/creative-thinking-greatest-sel-gain.md) [+M] — measured as an outcome of the instruction studied
 - [No significant difference between the experimental and control groups in creativity originality after the intervention](../claims/cps-ball-originality-no-significant-difference.md) [-M] — measured as an outcome of the instruction studied
 - [Sketches scored significantly higher on originality and usefulness after AI use, though the authors judge the improvement minimal](../claims/ai-improves-sketch-originality-usefulness-minimally.md) [+M] — measured as an outcome of the instruction studied
-- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](../claims/gai-creative-thinking-predicts-problem-solving.md) [+W] — learners who differ on it differ in outcomes
+- [Among pre-service teachers in a study of generative-AI-assisted teaching, creative thinking is significantly positively associated with problem-solving ability](../claims/gai-creative-thinking-predicts-problem-solving.md) [+W] — learners who differ on it differ in outcomes
 - [Critical thinking partially mediates the relationship between creative thinking and problem-solving ability in GAI-supported teacher training](../claims/gai-critical-thinking-partial-mediation.md) [+W] — learners who differ on it differ in outcomes
 - [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](../claims/domain-genericity-divergent-thinking-scaffolding.md) [~M] — measured as an outcome of the instruction studied
 - [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](../claims/gai-metacognitive-moderation-creative-critical.md) [+W] — learners who differ on it differ in outcomes

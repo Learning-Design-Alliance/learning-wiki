@@ -9,11 +9,12 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-17
 recheck_by: 2020
 sources:
   - id: linda-rosenberg-2015
     resource: "https://doi.org/10.1080/0161956x.2015.1022109"
-    title: "Linda Rosenberg, Megan Davis Christianson, Megan Hague Angus. (2015). Improvement Efforts in Rural Schools: Experience of Nine Schools Receiving School Improvement Grants. Peabody Journal of Education, vol. 90, issue 2. https://www.tandfonline.com/toc/hpje20/90/2 [doi:10.1080/0161956x.2015.1022109](https://doi.org/10.1080/0161956x.2015.1022109)"
+    title: "Linda Rosenberg, Megan Davis Christianson, Megan Hague Angus. (2015). Improvement Efforts in Rural Schools: Experiences of Nine Schools Receiving School Improvement Grants. Peabody Journal of Education, vol. 90, issue 2. https://www.tandfonline.com/toc/hpje20/90/2 [doi:10.1080/0161956x.2015.1022109](https://doi.org/10.1080/0161956x.2015.1022109)"
     author: Linda Rosenberg, Megan Davis Christianson, Megan Hague Angus
     q: 2
     i: "?"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Aspects of rural schools' settings, such as distance from urban areas and commutes between schools and homes, can exacerbate the challenges rural schools face. [→ Linda Rosenberg 2015](#linda-rosenberg-2015)
@@ -34,11 +35,11 @@ sources:
 
 ### Linda Rosenberg 2015
 
-Linda Rosenberg, Megan Davis Christianson, Megan Hague Angus. (2015). Improvement Efforts in Rural Schools: Experience of Nine Schools Receiving School Improvement Grants. Peabody Journal of Education, vol. 90, issue 2. https://www.tandfonline.com/toc/hpje20/90/2 [doi:10.1080/0161956x.2015.1022109](https://doi.org/10.1080/0161956x.2015.1022109)
+Linda Rosenberg, Megan Davis Christianson, Megan Hague Angus. (2015). Improvement Efforts in Rural Schools: Experiences of Nine Schools Receiving School Improvement Grants. Peabody Journal of Education, vol. 90, issue 2. https://www.tandfonline.com/toc/hpje20/90/2 [doi:10.1080/0161956x.2015.1022109](https://doi.org/10.1080/0161956x.2015.1022109)
 
 `q2 · i?` · `qualitative · r?`
 
-The article's framing of a purposive-sample study of rural SIG schools states that "the distance from urban areas and the commute between the schools and the students' and teachers' homes, can exacerbate the challenges that rural schools face." No effect size is printed.
+The article's framing of a purposive-sample study of rural SIG schools states that "the distance from urban areas and the commute between the schools and the students' and teachers' homes, can exacerbate the challenges that rural schools face."
 
 > "However, aspects of rural schools' settings, such as the distance from urban areas and the commute between the schools and the students' and teachers' homes, can exacerbate the challenges that rural schools face."
 

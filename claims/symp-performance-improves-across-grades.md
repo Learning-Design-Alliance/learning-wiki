@@ -49,6 +49,6 @@ One-way ANOVA on the full sample (n = 1,588) comparing grades on the one-digit s
 - [Number Sense](../learner-variables/number-sense.md) — outcome: instruction changes it
 
 ## Related Claims
-- [SYMP Test performance correlates moderately and significantly with mathematics achievement in every grade of primary school, for both one-digit and two-digit comparison](symp-correlates-math-achievement-all-grades.md) — related
+- [SYMP Test performance correlates moderately and significantly with mathematics achievement across primary school, for one-digit comparison in Grades 1–6 and two-digit comparison in Grades 2–6](symp-correlates-math-achievement-all-grades.md) — related
 - [Typically achieving children outperform children with mathematical learning difficulties on the SYMP one-digit subtest in Grades 1–5 and the two-digit subtest in Grades 2–5, but not in Grade 6](symp-mld-lower-except-grade-6.md) — related
 - [The association between one-digit comparison and mathematics achievement decreases across grades, while the two-digit association remains stable](one-digit-math-association-decreases-with-grade.md) — related

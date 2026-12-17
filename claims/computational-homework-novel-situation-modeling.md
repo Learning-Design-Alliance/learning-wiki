@@ -9,6 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-05
 sources:
   - id: marcos-daniel-caballero-2011
     resource: "https://doi.org/10.48550/arXiv.1112.5593"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Marcos Daniel Caballero 2011 (2): no comparison group (read from the study by two models, 2026-11-16)
 
 ## Subclaims
@@ -72,7 +73,7 @@ A final proctored lab assignment (Table 6) used a "partially constructed program
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](computational-evaluation-majority-success-intro-mechanics.md) — a narrower finding that bears on this claim
 - [Students solved analytic and computational homework problems with similar success rates (84.6% vs 85.8%)](analytic-vs-computational-homework-equal-success.md) — related
 - [Prior programming experience did not predict success on the proctored computational evaluation.](prior-programming-experience-no-advantage.md) — related
-- [Roughly a third of 9th-grade Modeling Instruction students successfully complete an unaided VPython computational model of a baseball in motion](third-of-ninth-graders-succeed-vpython-proctored-model.md) — related
+- [Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion](third-of-ninth-graders-succeed-vpython-proctored-model.md) — related
 - [Ninth-grade students entered the computational physics pilot largely comfortable with computers but with little or no programming experience](ninth-graders-comfortable-computers-little-programming-experience.md) — related
 - [Involving introductory-course students in research activities with small assistantships and conference travel recruited new physics majors at a stated 10-20 percent success rate over eight years](research-involvement-recruits-physics-majors.md) — related
 - [In a 2018 pilot, all 17 participating introductory electricity and magnetism students successfully completed computational essays as an alternative to a presentation-based project](pilot-17-students-completed-computational-essays.md) — related

@@ -17,7 +17,7 @@ sources:
 # Integrate simulation courses and structured sub-step assistance, including an Education Team-Time-Out, into emergency surgical training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 unmarked) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors propose improving emergency surgical training by combining in-clinic sub-step assistance with simulation-based courses, and suggest mandatory integration of (simulation) courses into the training regulations analogous to US surgical curricula. They write that "Even in an emergency, it may be possible to assist with sub-steps in order to achieve better training" and that a short Education Team-Time-Out can define the assistant's skills before elective and emergency operations. Course formats like the ACT! course are seen as one building block in longitudinal competence acquisition.
@@ -48,7 +48,7 @@ The authors propose improving emergency surgical training by combining in-clinic
 
 ## Related Strategies
 
-- [Emergency Surgery Core Competence But Few Learning Opportunities](../claims/emergency-surgery-core-competence-but-few-learning-opportunities.md)
+- [About 90% of surveyed surgeons consider emergency surgery an indispensable basic skill, yet fewer than 30% report sufficient learning opportunities in everyday clinical practice](../claims/emergency-surgery-core-competence-but-few-learning-opportunities.md) [+M]
 - [Run emergency training as a regular, recurrent, mandatory course with more scenarios and virtual patients kept available as refreshers](recurrent-mandatory-emergency-training-strategy.md)
 - [Stepwise progression pathway integrating theoretical instruction, simulation, and supervised clinical practice](stepwise-progression-theory-simulation-supervised-practice.md)
 - [Embed simulation-based training in integrated packages and consider on-site delivery in low-resource settings](integrated-package-onsite-training-low-resource-settings.md)

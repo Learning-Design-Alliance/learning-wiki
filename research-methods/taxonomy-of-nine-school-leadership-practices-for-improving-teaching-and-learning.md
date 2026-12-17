@@ -28,4 +28,4 @@ The article defines leadership practices as "what school leaders do to improve t
 -
 
 ## Key Sources
-- Tan, C. Y., Dimmock, C., & Walker, A. (2022). How School Leadership Practices Relate to Student Outcomes: Insights from a Three-level Meta-analysis. Educational Management Administration and Leadership. https://doi.org/10.1177/17411432211061445
+- Tan, C. Y., Dimmock, C., & Walker, A. (2024). How School Leadership Practices Relate to Student Outcomes: Insights from a Three-level Meta-analysis. Educational Management Administration and Leadership. https://doi.org/10.1177/17411432211061445

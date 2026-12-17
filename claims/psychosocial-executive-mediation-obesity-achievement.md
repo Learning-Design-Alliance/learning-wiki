@@ -54,7 +54,7 @@ Review of six studies performing mediation analysis. "Psychosocial distress in t
 ## Related Claims
 
 - [Little consistent evidence links overweight or obesity to reading, science or average attainment across subjects](little-evidence-obesity-reading-science-attainment.md)
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md)
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md)
 - [Adolescent girls with obesity report weight-related teasing and exclusion particularly in Physical Education](weight-teasing-pe-adolescent-girls-obesity.md)
 - [Adolescents and parents perceive obesity affects achievement indirectly through attitude to school rather than directly](obesity-achievement-indirect-attitude-perception.md) — related
 - [Social functioning fully mediates the relation between early effortful control and later academic achievement](social-functioning-fully-mediate-ec-achievement.md) — related

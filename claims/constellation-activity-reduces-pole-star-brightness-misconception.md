@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-16
 evidence_strength: moderate
-newest_evidence: 2009
+newest_evidence: 2010
 sources:
   - id: brown-2009
     resource: "https://doi.org/10.48550/arXiv.1009.5289"
-    title: "Brown, D. and Neale, N. (2009). A Global Citizen of the Skies. [doi:10.48550/arXiv.1009.5289](https://doi.org/10.48550/arXiv.1009.5289)"
+    title: "Brown, D. and Neale, N. (2010). A Global Citizen of the Skies. [doi:10.48550/arXiv.1009.5289](https://doi.org/10.48550/arXiv.1009.5289)"
     author: Brown, D. and Neale, N.
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the stellar constellation activity, the fraction of participants who thought the Pole Star was the brightest star decreased dramatically to less than 3%, and nearly all understood its use for finding north. [→ Brown 2009](#brown-2009)
@@ -33,7 +33,7 @@ sources:
 
 ### Brown 2009
 
-Brown, D. and Neale, N. (2009). A Global Citizen of the Skies. [doi:10.48550/arXiv.1009.5289](https://doi.org/10.48550/arXiv.1009.5289)
+Brown, D. and Neale, N. (2010). A Global Citizen of the Skies. [doi:10.48550/arXiv.1009.5289](https://doi.org/10.48550/arXiv.1009.5289)
 
 `q2 · i?` · `design · r2`
 

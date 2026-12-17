@@ -40,7 +40,7 @@ Based on the finding that TAs default to talking at students with little interve
 
 - [In Physics 50 labs, TAs' attention was elsewhere for 55.2% of observed time, and during small-group time they talked at students (7.9 min on average) far more than with them (4.8 min) or observed (1.5 min)](../claims/physics50-lab-talking-at-dominates.md) [+W]
 - [Across four TA-taught courses, TAs spent about a third of observed time talking at students, under a fifth talking with or observing them, and nearly 45% not interacting](../claims/ta-default-interaction-breakdown-riot.md) [+W]
-- [Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students never shared ideas or presented, leading the author to conclude neither course could fairly be classified as interactive](../claims/sjsu-less-interactive-than-clasp.md) [+W]
+- [Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students were never given the opportunity to share ideas, never presented lab findings and rarely presented to each other, leading the author to conclude neither course could fairly be classified as interactive](../claims/sjsu-less-interactive-than-clasp.md) [+W]
 
 ## Related Strategies
 

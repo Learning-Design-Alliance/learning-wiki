@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction
-description: Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction
+title: Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction
+description: Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction
 id: blind-student-first-full-measurement-participation
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: o-negrete-2020
     resource: "https://doi.org/10.1088/1361-6404/ab7c6b"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction
+# Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The blind student was able to take measurements with ease and felt much satisfaction at being actively integrated in the measurement process. [→ O. Negrete 2020](#o-negrete-2020)

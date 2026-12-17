@@ -40,7 +40,7 @@ The article recommends that medical schools treat near-peer teaching as "a delib
 ## Claims
 
 - [Near-peers' high social congruence has ambiguous effects: it enables a safe climate but makes leading discussions and sustaining productive tension harder](../claims/ambiguous-effects-of-social-congruence-in-npt.md) [~W]
-- [Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps](../claims/faculty-stimulate-thinking-on-competence-gaps.md) [+W]
+- [In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps](../claims/faculty-stimulate-thinking-on-competence-gaps.md) [+W]
 - [Near-peer teaching is oriented toward the formal curriculum and students' learning needs, producing examination-focused, tailored explanations, while faculty orient teaching toward clinical practice](../claims/near-peer-curriculum-versus-faculty-clinical-orientation.md) [+W]
 - [Near-peers are perceived to establish a safer, more informal learning climate than faculty, lowering the threshold for students to ask questions](../claims/near-peer-relatability-comfort-asking-questions.md) [+W]
 - [Participants attributed the teaching differences to near-peers' social proximity and recent learning experience versus faculty's clinical experience and standing](../claims/social-proximity-attribution-of-teaching-differences.md) [+W]

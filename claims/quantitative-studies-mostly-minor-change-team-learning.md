@@ -9,6 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 recheck_by: 2030
 sources:
   - id: andreas-widmann-2025
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Most quantitative studies indicate minor change in sharing, team reflection, team activity, co-construction and constructive conflict, with mean differences between .01 and .15. [→ Andreas Widmann 2025](#andreas-widmann-2025)
@@ -57,7 +58,7 @@ Andreas Widmann, Regina H. Mulder. (2025). Change in team learning behaviours in
 
 `q2 · i?` · `review · r2`
 
-Quantitative study (Widmann et al., 2019) of boundary crossing over three measurement points at three-month intervals, analysed with cross-lagged panel models. The review reports the frequency "marginally decreased" then increased; a second study found dynamics in team activity with an effect of time (B = .37, p < 0.05).
+A systematic review; this entry gives its account of one included quantitative study (Widmann et al., 2019) of boundary crossing over three measurement points at three-month intervals, analysed with cross-lagged panel models. The review reports the frequency "marginally decreased" then increased; a second study found dynamics in team activity with an effect of time (B = .37, p < 0.05).
 
 > "Between the first and second measurement point the frequency of engagement in boundary crossing marginally decreased (Mean1 = 3.81, SD = .75; Mean2 = 3.71, SD = .87) and increased between the second and third measurement point (Mean3 = 4.60, SD = .90)."
 

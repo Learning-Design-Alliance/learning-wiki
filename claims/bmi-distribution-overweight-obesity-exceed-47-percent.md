@@ -49,7 +49,7 @@ Descriptive statistics from the cross-sectional sample of 325 students using sel
 - [Visual reaction time differed across BMI groups, with normal-weight students faster than underweight students, while auditory reaction time showed no effect](bmi-effect-on-vrt-not-art.md) — related
 - [Overweight and obesity are associated with lower odds of high achievement, but not significantly once socio-cognitive factors are added](overweight-obesity-achievement-mixed.md) — related
 - [Among students overweight or obese at baseline who received both Get Fit and Prevention, BMI z-scores and overweight/obesity prevalence were reduced](healthy-harlem-bmi-reduction-baseline-overweight-get-fit-prevention.md) — related
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — related
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [Psychosocial factors (bullying, interpersonal skills) and executive cognitive functions may mediate the obesity–achievement association](psychosocial-executive-mediation-obesity-achievement.md) — related

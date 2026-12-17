@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-26
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2013
 sources:
   - id: burnette-2012
     resource: "https://doi.org/10.1037/a0029531"
-    title: "Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2012). Mindsets Matter: A Meta-Analytic Review of Implicit Theories and Self-Regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531"
+    title: "Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2013). Mind-sets matter: A meta-analytic review of implicit theories and self-regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531"
     author: "Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J."
     q: 4
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q4 i?` The implicit-theory associations with goal setting and goal operating were stronger when ego threat (e.g., failure feedback) was present than absent. [→ Burnette 2012](#burnette-2012)
@@ -33,7 +33,7 @@ sources:
 
 ### Burnette 2012
 
-Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2012). Mindsets Matter: A Meta-Analytic Review of Implicit Theories and Self-Regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531
+Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2013). Mind-sets matter: A meta-analytic review of implicit theories and self-regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531
 
 `q4 · i?` · `quant-synthesis · r?`
 

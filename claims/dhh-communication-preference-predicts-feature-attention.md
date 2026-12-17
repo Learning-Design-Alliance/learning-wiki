@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: gehret-2025
     resource: "https://doi.org/10.1007/s11423-025-10476-z"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Communication preference partly predicts feature attention: ASL users valued sign/captions/voice over playback control, while spoken English users largely ignored sign language interpreting. [→ Gehret 2025](#gehret-2025)
+`q2 i?` Communication preference partly predicts feature attention: ASL users valued the combination of sign, captions and voice over playback control (though they reported not using the voice feature), while spoken English users largely ignored sign language interpreting. [→ Gehret 2025](#gehret-2025)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Gehret, A. U., & Elliot, L. B. (2025). Perceptions of e-learning by deaf and har
 
 `q2 · i?` · `associational · r1`
 
-Survey of 32 DHH postsecondary students using asynchronous chemistry tutorials. The authors report that communication preference partly predicted feature attention, with ASL users valuing sign, captions, and voice over playback control, while spoken English users largely ignored the sign language interpreting.
+Survey of 32 DHH postsecondary students using asynchronous chemistry tutorials. The authors report that communication preference partly predicted feature attention, with ASL users valuing the combination of sign, captions, and voice over playback control (they also said they did not use the voice feature, so they were reporting largely on sign language interpreting and captions), while spoken English users largely ignored the sign language interpreting.
 
 > "The communication preferences of students who are DHH partly predicted the features that they attend to while watching the tutorial. Most notably, users of ASL placed higher value on receiving information through the combination of sign language, captions, and voice than they did for having the ability to moderate playback."
 

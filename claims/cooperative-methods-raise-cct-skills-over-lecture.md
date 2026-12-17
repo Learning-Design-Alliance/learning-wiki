@@ -9,10 +9,11 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the Cooperative Learning Jigsaw and Group Investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: "?"
@@ -20,7 +21,7 @@ sources:
     rigour: 1
   - id: silva-2023-2
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the Cooperative Learning Jigsaw and Group Investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: 3
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Both intervention groups had significantly higher CCT posttest scores than pretest scores, whereas the lecture control group did not change significantly. [→ Silva 2023](#silva-2023)
@@ -42,7 +43,7 @@ sources:
 
 ### Silva 2023
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the Cooperative Learning Jigsaw and Group Investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +53,7 @@ Pretest-posttest quasi-experiment across three intact third-year classes at a un
 
 ### Silva 2023 (2)
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the Cooperative Learning Jigsaw and Group Investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i3` · `causal · r1`
 

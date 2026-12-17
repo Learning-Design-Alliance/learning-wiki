@@ -39,7 +39,7 @@ In the studied implementation, open-ended computational essay projects were scaf
 
 ## Claims
 
-- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [+W]
+- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [+W]
 - [In a 2018 pilot, all 17 participating introductory electricity and magnetism students successfully completed computational essays as an alternative to a presentation-based project](../claims/pilot-17-students-completed-computational-essays.md) [+W]
 - [Students reported that the creative freedom of the computational-essay project was motivating, and about half spent substantially more time on it than the assignment it replaced](../claims/computational-essay-creative-freedom-motivating.md) [+W]
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](../claims/computational-essays-creative-freedom-micro-macro.md) [+W]

@@ -53,7 +53,7 @@ Model 1 of the crossed-random effects analysis tested five child predictors; Tab
 - [At-risk first graders required an average of 5.65 exposures to master a high-frequency sight word in a daily timed reading activity](five-point-six-five-exposures-average-sight-word-mastery.md) — related
 - [Initial word reading skill was the only significant child-level predictor of exposures required for mastery](initial-word-reading-skill-only-child-predictor.md) — possibly the same claim (merge candidate)
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
-- [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-word-decoding-dyslexia.md) — related
+- [Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero](semantics-indirect-word-decoding-dyslexia.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Semantic ability correlates with phonological awareness, rapid naming, and both decoding measures in children with dyslexia](semantics-correlates-pa-ran-decoding.md) — related
 - [The bidirectional letter-knowledge–phonological-awareness relation extends to supra-phonemic tasks, indicating an earlier developmental origin than previously reported](bidirectional-relation-extends-to-supra-phonemic-tasks.md) — related
@@ -63,7 +63,7 @@ Model 1 of the crossed-random effects analysis tested five child predictors; Tab
 - [Age predicts decoding efficiency in children with dyslexia while working memory and perceptual organization covariate effects are non-significant](age-covariate-effects-decoding-dyslexia.md) — related
 - [Initial word reading skill interacted with imageability: the poorest readers needed nearly 4 more exposures for low-imageability words than stronger readers](swe-imageability-interaction-exposures.md) — related
 - [Word reading task measures of O-P and imageability reliance predict intervention gains beyond vocabulary, phonological awareness, rapid naming, and auditory attention](op-imageability-unique-predictors-of-gains.md) — related
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
 - [Condition and initial ability are the strongest predictors of gain scores; trained children with lower initial ability, and trained higher-ability children with lower auditory working memory, improved most](predictors-of-dynamic-testing-gains.md) — related
 - [Baseline word recognition skill is a far stronger predictor of intervention response than IQ, with a unique eta2 of .33](baseline-word-recognition-stronger-response-predictor.md) — related
 - [Baseline phonological processing and rapid naming predict remedial outcomes, and initial naming speed interacts with intervention condition for word identification](baseline-phonological-naming-speed-predict-remediation.md) — related

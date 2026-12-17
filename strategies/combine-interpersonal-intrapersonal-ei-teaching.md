@@ -17,7 +17,7 @@ sources:
 # Combine personal intelligences in EI teaching: cooperative group work plus individualized tutor relations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Reflecting on the coaching modality's superior results, the authors recommend that EI teaching enhance interpersonal intelligence through cooperative and group work and leadership capacity, while maintaining a personal, unique relation with each participant to develop intrapersonal intelligence. They state it is "necessary t o enhance the capabilities of interpersonal intelligence that enable cooperative and group work as well as leadership capacity." The coaching modality operationalizes this via individualized weekly tutorials of about 20 minutes per student.

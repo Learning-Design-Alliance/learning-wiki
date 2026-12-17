@@ -201,6 +201,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   (canonical, then other curated pages, `tier` filter, re-ranked by title and alias coverage)
   above the full results, turns off Pagefind's long-page penalty, and every page has a header
   search box.
+- **Long-tail claims are indexed lean** (2026-12-17, `build_longtail.lean_index`): Pagefind indexes a claim's
+  title, header lines and subclaims, not its evidence entries, discussion or related claims, which stay on the
+  page. It cut the index from 347 MB to 193 MB. Size budget and the pruning order: `scripts/sweep/README.md`.
 - **The long tail is published compressed** (maintainer, 2026-11-03). With `COMPRESS_LONGTAIL=1` (set in
   docs.yml and pr-preview.yml) each long-tail page is a ~1.9 KB stub (title, description, a GitHub link) and its
   article is stored in gzipped JSON shards the browser renders (`build_longtail.py --compress`,
@@ -372,7 +375,8 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   runbook in `scripts/sweep/README.md`). A universe stays frozen; `screen_sources.py --refresh` writes a dated
   addition (`eval/screening/<universe>--<date>.ndjson`) holding only sources no earlier file of it has, with the
   query it ran in its header. PubMed Central by date added to PubMed, ERIC by re-running to this year, OpenAlex
-  this year and last with no citation minimum. Never widen a frozen universe's query in place.
+  this year and last with no citation minimum, arXiv from DataCite (export.arxiv.org's robots.txt refuses
+  automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place.
 - **Topic search** (`--pmc`, `--eric`, `--topics-file`) adds volume, not decisions; prefer
   named syntheses and the curated lists.
 

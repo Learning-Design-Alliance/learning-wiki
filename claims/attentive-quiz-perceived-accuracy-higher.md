@@ -63,8 +63,8 @@ Repeated measures correlation between per-section ADI and subjective quiz accura
 - [Attention](../learner-variables/attention.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Learners' attention distribution index in VR lectures changed over weeks, with a significant increase from week 2 to week 3, but did not differ between attentive and non-attentive support groups](adi-changed-over-weeks-no-group-effect.md) — related
+- [Learners' attention distribution index in VR lectures changed over weeks, with a significant difference between week 2 and week 3 (the authors describe it as a decrease in week 3), and no significant difference between attentive and non-attentive support groups](adi-changed-over-weeks-no-group-effect.md) — related
 - [LectureQuiz scores did not differ significantly between the attentive and non-attentive groups across the three weeks](lecturequiz-scores-no-group-difference.md) — related
-- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable sensing](edugage-modality-aware-model-outperforms-baselines.md) — related
+- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable and camera-based sensing](edugage-modality-aware-model-outperforms-baselines.md) — related
 - [Exploratory evidence suggests low-attention learners in the attentive group showed a greater ADI increase from week 1 to week 3 than non-attentive counterparts, but the difference was not statistically significant](low-attention-adi-increase-not-significant.md) — related
 - [Proactive flow-aware highlighting helps fiction writers recognize latent knowledge gaps they would not search for on their own](proactive-highlighting-reveals-latent-knowledge-gaps.md) — related

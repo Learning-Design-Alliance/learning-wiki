@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study
-description: Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study
+title: Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)
+description: Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)
 id: compound-meaning-training-gains-both-grades
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study
+# Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both experimental groups enhanced significantly their meaning performance of compounds as an effect of the intervention, with Grade 1 gaining 27.70 and Grade 2 gaining 21.51 percentage points. [→ Tsesmeli SN 2017](#tsesmeli-sn-2017)
+`q3 i?` Both experimental groups improved significantly on the meaning of compounds from pre- to post-test (the author attributes this to the intervention, but no control group's meaning post-test is reported, so the gain cannot be attributed to it), with Grade 1 gaining 27.70 and Grade 2 gaining 21.51 percentage points. [→ Tsesmeli SN 2017](#tsesmeli-sn-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Tsesmeli SN (2017) Spelling and Meaning of Compounds in the Early School Years t
 
 `q3 · i?` · `causal · r1`
 
-A 2×2 ANOVA (Grade between, Time within) on the 16-item meaning task showed a significant Time effect [F(1,27)=46.209, p<0.001, η2p=0.631]; both experimental groups 'enhanced signiﬁcantly their meaning performance, as an eﬀect of the intervention'.
+A 2×2 ANOVA (Grade between, Time within) on the 16-item meaning task showed a significant Time effect [F(1,27)=46.209, p<0.001, η2p=0.631]; both experimental groups 'enhanced signiﬁcantly their meaning performance, as an eﬀect of the intervention'. Meaning results are reported for the experimental groups only (Table 5), so with no control comparison the pre-post gain cannot by itself be attributed to the training; nor were these the study's largest gains (Etymology+ responses rose 47.48 and 44.01 points, Table 6).
 
 > "the experimental group of Grade 1 [t(13)=− 3.998, p< 0.01], as well as the experimental group of Grade 2 [t(14)=− 8.008, p< 0.001] enhanced signiﬁcantly their meaning performance, as an eﬀect of the intervention"
 

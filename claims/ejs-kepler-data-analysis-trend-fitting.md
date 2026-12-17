@@ -46,4 +46,4 @@ Numerical best-fit results from the Kepler's System Model's built-in data analys
 
 ## Related Claims
 - [Students using VLT data and Kepler's third law reproduce the Galactic black hole mass close to 4 million solar masses](kepler-laws-galactic-black-hole-exercise.md) — related
-- [Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.](gw150914-chirp-mass-student-extraction.md) — related
+- [A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.](gw150914-chirp-mass-student-extraction.md) — related

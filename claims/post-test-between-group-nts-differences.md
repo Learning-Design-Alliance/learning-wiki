@@ -46,7 +46,7 @@ Between-group post-test comparison in the randomised controlled trial (intervent
 
 ## Related Claims
 - [The lecture-based control group showed no significant change in non-technical skill performance over time, while the flipped learning group improved significantly](control-group-no-nts-change.md) — related
-- [Flipped learning integrated into simulation-based training significantly enhances medical students' non-technical skill performance on all three AS-NTS dimensions](flipped-learning-enhances-nts-performance-sbme.md) — reports the opposite
+- [Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them](flipped-learning-enhances-nts-performance-sbme.md) — reports the opposite
 - [The Time-by-Group interaction on AS-NTS performance is significant for teamwork/leadership and team orientation but not for planning/problem-solving](time-group-interaction-nts-dimensions.md) — possibly the same claim (merge candidate)
 - [Flipped classroom preparation before anesthesia crisis management simulation yields higher overall ANTS non-technical skills scores than conventional lecture](fc-higher-overall-ants-scores-anesthesia-simulation.md) — related
 - [Flipped classroom raises ANTS decision making, team-working and leadership, and task management scores, but not situation awareness](fc-ants-subscores-situation-awareness-null.md) — related

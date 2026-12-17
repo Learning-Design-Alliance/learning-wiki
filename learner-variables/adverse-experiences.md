@@ -117,7 +117,7 @@ Adverse experiences are events that can be traumatic: physical, sexual or emotio
 - [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](../claims/experiential-learning-adversity-quotient-interaction.md) [~W] — an instructional effect differs with it
 - [Students with high adversity quotient show better problem-solving ability than students with low adversity quotient](../claims/high-adversity-quotient-better-problem-solving.md) [+W] — learners who differ on it differ in outcomes
 - [The treatment eliminated the negative daily association between adversity and feelings of social and academic fit among disadvantaged students in the days after intervention.](../claims/belonging-treatment-decouples-daily-adversity-fit.md) [~M] — an instructional effect differs with it
-- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](../claims/sl-improves-adversity-quotient-co2re.md) [+M] — measured as an outcome of the instruction studied
+- [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](../claims/sl-improves-adversity-quotient-co2re.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Brief Trauma Questionnaire** (Schnurr et al., 2002): self-report of lifetime exposure to traumatic events such as accidents, combat, illness, abuse and disasters.

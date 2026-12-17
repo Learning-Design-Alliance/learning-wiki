@@ -54,6 +54,6 @@ Qualitative coding of open-ended survey responses; the paper states the importan
 - [NITARP teams function most efficiently with approximately five people: a mentor astronomer, a mentor teacher, and three new educators](nitarp-team-size-five-people.md) — related
 - [Thematic analysis of open-ended responses identifies communication, leadership and teamwork as the most valued learning outcomes, especially in IP courses](simulation-debrief-themes-communication-leadership-teamwork.md) — related
 - [Game-structured forced collaboration prevented free riding and made continuous information sharing the most important learning outcome](forced-collaboration-prevents-free-riding.md) — related
-- [All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
+- [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
 - [Student-focused language is the most common encoded motivation theme in NITARP surveys, with team second](students-most-common-encoded-motivation-word.md) — related
 - [At least 60% of NITARP educators express a desire to include richer, more authentic science activities in their classrooms](nitarp-desire-authentic-classroom-science.md) — related

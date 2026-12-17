@@ -47,6 +47,6 @@ Evaluation of the two outreach activities: teachers ran anonymous polls among 4�
 ## Related Claims
 - [Teenagers learn key network-science material quickly, requiring impromptu extension activities in outreach sessions](students-learn-network-material-quickly.md) — related
 - [Outreach participants reported increased interest in networks and mathematics, per surveys and discussions](outreach-increased-student-interest.md) — related
-- [Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers](interactivity-predicts-outreach-module-success.md) — related
+- [In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones](interactivity-predicts-outreach-module-success.md) — related
 - [The first part of the outreach talk was too long for the youngest students, and a shortened version worked better](shortened-lecture-worked-better-youngest.md) — related
 - [Participation in the NetSci High outreach program had a significant impact on students' understanding of networks and on their data-science, academic, and professional skills, per the program's summative assessments](netsci-high-summative-impact-skills.md) — related

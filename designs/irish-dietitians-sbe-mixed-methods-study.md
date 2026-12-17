@@ -39,7 +39,7 @@ A convergent mixed-methods study combining an anonymous online SurveyMonkey ques
 ### Claims
 
 - [Only 14% of surveyed Irish dietitians report using simulation-based education despite 78% exposure and 85% interest in further training](../claims/irish-dietitians-low-sbe-use-high-interest.md) [+W]
-- [Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact](../claims/sbe-supportive-not-replacement-view.md) [+W]
+- [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](../claims/sbe-supportive-not-replacement-view.md) [+W]
 - [Years of professional experience was the only significant predictor of current SBE use among Irish dietitians](../claims/experience-only-predictor-sbe-use.md) [+W]
 - [Greater familiarity with SBE is associated with more positive attitudes, stronger motivation, and fewer perceived resource and cost barriers](../claims/sbe-familiarity-attitudes-motivation-association.md) [+W]
 - [Many of 15 interviewed Irish dietitians had used role-play and scenario-based activities without recognising them as simulation, associating SBE with high-fidelity approaches](../claims/dietitians-unrecognised-simulation-activities.md) [+W]

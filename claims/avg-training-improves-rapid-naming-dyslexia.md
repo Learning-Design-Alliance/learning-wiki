@@ -51,6 +51,6 @@ Rapid automatic naming (number RAN from the CTOPP-2) in the RCT: "only the AVG g
 - [Five hours of action video game training improves reading rate and reading comprehension in dyslexic children relative to a treatment-as-usual comparison group](avg-training-improves-reading-rate-comprehension-dyslexia.md) — related
 - [Action video game training does not significantly change eye-movement behaviour during rapid naming in dyslexic children beyond a general time effect](avg-training-no-eye-movement-improvement-rapid-naming.md) — related
 - [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](action-video-game-training-improved-reading-dyslexia.md) — related
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
 - [Five hours of action video game training improves text reading accuracy in children with dyslexia compared with a treatment-as-usual comparison group](avg-training-improves-reading-accuracy-dyslexia.md) — related
 - [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: mixed
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: adolphus-2013
     resource: "https://doi.org/10.3389/fnhum.2013.00425"
@@ -32,10 +33,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`–`q3`
-> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Three recent RCTs found no significant effect of a 1-year SBP on SDQ-measured school behavior compared with control. [→ Adolphus 2013](#adolphus-2013)
+`q3 i?` Two recent RCTs (Ni Mhurchu et al. 2013; Murphy et al. 2011) found no significant effect of a 1-year SBP on SDQ-measured school behavior compared with control; a third (Shemilt et al. 2004), analysed observationally after contamination between arms, found more borderline or abnormal conduct and total-difficulties scores among breakfast-club attendees. [→ Adolphus 2013](#adolphus-2013)
 `q2 i?` In both trials SBP attendance was low and variable, and the proportion of children eating breakfast daily remained unchanged while at-home breakfast decreased, suggesting substitution rather than increased consumption. [→ Adolphus 2013 (2)](#adolphus-2013-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Adolphus, K., Lawton, C. L., and Dye, L. (2013). The effects of breakfast on beh
 
 `q3 · i?` · `review · r3`
 
-The review's synthesis of three randomized control trials using the Strength and Difficulties Questionnaire after 1-year SBP interventions: "Both Ni Mhurchu et al. (2013) and Murphy et al. (2011) reported no signiﬁcant effects of a 1 year SBP" on the five SDQ behavioral dimensions; equivalence was not tested.
+The review's synthesis of trials using the Strength and Difficulties Questionnaire after 1-year SBP interventions (two analysed as randomized; Shemilt et al. 2004 fell back on an observational analysis and reported worse behavior among attendees): "Both Ni Mhurchu et al. (2013) and Murphy et al. (2011) reported no signiﬁcant effects of a 1 year SBP" on the five SDQ behavioral dimensions; equivalence was not tested.
 
 > "Both Ni Mhurchu et al. (2013) and Murphy et al. (2011) reported no signiﬁcant effects of a 1 year SBP on hyperactivity, inattention, emotional symptoms, conduct and peer relationship problems, and pro-social behavior in children."
 

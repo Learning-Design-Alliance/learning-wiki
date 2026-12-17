@@ -43,7 +43,7 @@ The review recommends that the surgical community address gaps in differential a
 
 ## Claims
 
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](../claims/socioeconomic-age-background-attainment-gaps.md) [+W]
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](../claims/socioeconomic-age-background-attainment-gaps.md) [+W]
 
 ## Related Strategies
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers
-description: Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers
+title: In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones
+description: In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones
 id: interactivity-predicts-outreach-module-success
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: harrington-2013
     resource: "https://doi.org/10.48550/arXiv.1302.6567"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers
+# In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across repeated outreach events, the modules that worked best were the most interactive ones, and the authors increased interactivity as they refined the modules. [→ Harrington 2013](#harrington-2013)

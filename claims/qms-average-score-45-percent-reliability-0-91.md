@@ -8,19 +8,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2012
 sources:
   - id: guangtian-zhu-and-chandralekha-singh-2011
-    resource: "https://doi.org/10.1063/1.3515229"
-    title: "Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)"
+    resource: "https://doi.org/10.1119/1.3677653"
+    title: "Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: guangtian-zhu-and-chandralekha-singh-2011-2
-    resource: "https://doi.org/10.1063/1.3515229"
-    title: "Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)"
+    resource: "https://doi.org/10.1119/1.3677653"
+    title: "Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The average QMS score across 226 students regardless of instruction was 45%, with item difficulty ranging between 0.2 and 0.8. [→ Guangtian Zhu and Chandralekha Singh 2011](#guangtian-zhu-and-chandralekha-singh-2011)
@@ -42,7 +42,7 @@ sources:
 
 ### Guangtian Zhu and Chandralekha Singh 2011
 
-Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)
+Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)
 
 `q2 · i?` · `associational · r2`
 
@@ -52,7 +52,7 @@ Survey administration to 226 students in 14 classes at ten universities, countin
 
 ### Guangtian Zhu and Chandralekha Singh 2011 (2)
 
-Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)
+Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)
 
 `q2 · i?` · `associational · r2`
 

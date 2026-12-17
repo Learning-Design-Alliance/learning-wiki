@@ -39,7 +39,7 @@ The article recommends that families and schools create conditions that enhance 
 
 ## Claims
 
-- [Basic psychological needs directly predict successful academic identity](../claims/bpn-direct-effect-academic-identity.md) [+W]
+- [Basic psychological needs have a significant direct association with successful academic identity in a cross-sectional survey](../claims/bpn-direct-effect-academic-identity.md) [+W]
 - [Basic psychological needs positively predict college students' academic self-efficacy](../claims/bpn-predict-academic-self-efficacy.md) [+W]
 - [Basic psychological needs positively predict college students' mindfulness](../claims/bpn-predict-mindfulness-chinese-college.md) [+W]
 - [Mindfulness mediates the effect of basic psychological needs on successful academic identity](../claims/mindfulness-mediation-bpn-identity.md) [+W]

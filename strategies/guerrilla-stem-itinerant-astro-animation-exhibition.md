@@ -40,7 +40,7 @@ A proposed future direction extending astro-animation beyond the classroom into 
 
 ## Claims
 
-- [The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.](../claims/interactive-gw-detector-model-increased-visitor-interest.md) [+W]
+- [Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves](../claims/interactive-gw-detector-model-increased-visitor-interest.md) [+W]
 - [The rubber-sheet exhibit attracted sustained engagement and questions about complex gravity topics at a public outreach event](../claims/rsa-outreach-event-engagement.md) [+W]
 
 ## Related Strategies

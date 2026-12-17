@@ -9,12 +9,13 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: huang-h-2024
     resource: "https://doi.org/10.1186/s12909-024-05862-9"
     title: "Huang H, Yin J, Lv F, Lin Y, Zou J. (2024). A study on the impact of open source metaverse immersive teaching method on emergency skills training for medical undergraduate students. BMC Medical Education. https://doi.org/10.1186/s12909-024-05862-9"
     author: Huang H, Yin J, Lv F, Lin Y, Zou J.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +24,11 @@ sources:
 # Metaverse immersive teaching produced higher scores than traditional simulation-based teaching at all four OSCE stations, with statistically significant differences
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught through the metaverse immersive method scored significantly higher than students taught by traditional simulation-based teaching at all four OSCE stations. [→ Huang H 2024](#huang-h-2024)
+`q3 i?` Students taught through the metaverse immersive method scored significantly higher than students taught by traditional simulation-based teaching at all four OSCE stations. [→ Huang H 2024](#huang-h-2024)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Huang H, Yin J, Lv F, Lin Y, Zou J. (2024). A study on the impact of open source metaverse immersive teaching method on emergency skills training for medical undergraduate students. BMC Medical Education. https://doi.org/10.1186/s12909-024-05862-9
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Quasi-experimental comparison in which 26 students taught via the metaverse method and 30 taught by traditional simulation-based teaching completed a four-station OSCE after 8 hours of training each; per the results, "the experimental group students at all four stations surpassed those of the control group students".
+Randomised comparison (students allocated by sorting their student numbers with a computer algorithm) in which 26 students taught via the metaverse method and 30 taught by traditional simulation-based teaching completed a four-station OSCE after 8 hours of training each; per the results, "the experimental group students at all four stations surpassed those of the control group students".
 
 > "The scores of the experimental group students at all four stations surpassed those of the control group students, with a statistically significant difference, as illustrated in Table 1."
 

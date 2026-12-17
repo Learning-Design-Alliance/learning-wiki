@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The control group's writing achievement mean fell from 51.22 to 47.12, a statistically significant decrease. [→ Altunkaya and Topuzkanamis 2018](#altunkaya-and-topuzkanamis-2018)

@@ -50,4 +50,4 @@ Correlational analysis combining all IL and introductory biology sections across
 
 ## Related Claims
 - [Students concurrently enrolled in the IL and introductory biology courses outperformed biology-only students, with a mean final grade of 83% versus 70%](il-biology-outperformed-biology-only.md) — related
-- [TRIO students enrolled in the IL course linked to introductory psychology earned statistically significantly higher final course grades than matched and TRIO control students](il-course-higher-psychology-final-grades.md) — related
+- [TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls](il-course-higher-psychology-final-grades.md) — related

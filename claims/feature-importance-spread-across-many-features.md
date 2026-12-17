@@ -38,7 +38,7 @@ Razavi, P., & Powers, S. (2026). Estimating item difficulty using large language
 
 `q2 · i?` · `design · r2`
 
-Post-hoc feature importance analysis (Table 8, top 20 features per subject) using permutation-based importance for random forests and SHAP for gradient boosting machines. The authors caution that "feature importance is model-specific".
+Post-hoc feature importance analysis (Table 8, top 20 features per subject) using permutation-based importance for random forests and SHAP for gradient boosting machines. The quoted conclusion is stated for the random-forest models' permutation importance (Table 8); SHAP results for the gradient boosting machines are reported separately. The authors caution that "feature importance is model-specific".
 
 > "the models' predictive power is not derived from a few dominant variables, but rather from a large and varied set of features that includes both objective item metadata (e.g., Grade Level, Word Count) and the more granular LLM-rated features (e.g., Use of Visuals, Vocabulary Complexity)."
 

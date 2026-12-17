@@ -42,7 +42,7 @@ Based on the triangulated findings, the authors state that "[t]hese results have
 - [Mentors report individual, logistical, and cultural barriers persisting across key neonatal resuscitation skills after simulation training](../claims/mentor-identified-barriers-nr-skills-bihar.md) [~W]
 - [Stimulation, suction, proper PPV rate, and time to completion of key neonatal resuscitation tasks did not show a statistically significant change from weeks 4 to 8 in one uncontrolled pre-post study during simulation training](../claims/no-change-stimulation-suction-ppv-rate-timing-simulation.md) [-W]
 - [In live deliveries requiring resuscitation, nurses' identification of non-vigorous neonates, use of suction, and use of PPV improved significantly over the training period](../claims/pronto-training-improves-live-delivery-resuscitation-skills.md) [+W]
-- [In one uncontrolled pre-post study, during eight months of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly from week 4 to week 8](../claims/pronto-training-improves-simulated-nr-skills.md) [+W]
+- [In one uncontrolled study comparing week 4 with week 8 of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly](../claims/pronto-training-improves-simulated-nr-skills.md) [+W]
 - [Initial-steps knowledge showed no significant pre-to-post change while other resuscitation skills improved](../claims/initial-steps-no-significant-gain.md) [~W]
 
 ## Related Strategies

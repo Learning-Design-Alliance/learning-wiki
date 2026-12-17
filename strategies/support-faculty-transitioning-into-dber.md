@@ -38,7 +38,7 @@ The authors recommend that professional development for faculty entering discipl
 
 ## Claims
 
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](../claims/get-started-information-roadmap-dber.md) [+W]
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](../claims/get-started-information-roadmap-dber.md) [+W]
 - [All three case study participants gained agency in discipline-based education research during the PEER professional development program](../claims/peer-participants-gain-dber-agency.md) [+W]
 - [Before PEER, all three participants shared a common need for research project design support, especially research question refinement](../claims/pre-peer-common-need-research-design-support.md) [+W]
 - [Project mapping at PEER refined participants' short-term plans for their first DBER projects](../claims/project-mapping-refines-short-term-plans.md) [+W]

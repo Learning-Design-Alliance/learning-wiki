@@ -37,7 +37,7 @@ Mahanal, S., Zubaidah, S., Sumiati, I. D., Sari, T. M., & Ismirawati, N. (2019).
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experimental pretest-posttest nonequivalent control group study of 136 eleventh graders in two Malang high schools; ANCOVA on essay-test critical thinking scores. The article reports the learning-model main effect as "F(x1,x2) = 23.448" with significance 0.00 < 0.05; no effect size is printed.
+Quasi-experimental pretest-posttest nonequivalent control group study of 136 eleventh graders in two Malang high schools (the methods' count; the abstract says 134); ANCOVA on essay-test critical thinking scores. The article reports the learning-model main effect as "F(x1,x2) = 23.448" with significance 0.00 < 0.05; no effect size is printed.
 
 > "there was a difference in students’ critical thinking skills after they were exposed to two different learning models was accepted with F(x1,x2) = 23.448 and a significance level of 0.00 < 0.05"
 

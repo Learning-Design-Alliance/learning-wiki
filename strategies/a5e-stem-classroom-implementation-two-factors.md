@@ -45,7 +45,7 @@ The article recommends teachers use A-5E-STEM rather than 5E-STEM, attending to 
 - [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](../claims/a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) [+W]
 - [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](../claims/a5e-stem-greater-higher-order-thinking-skills.md) [+W]
 - [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](../claims/a5e-stem-greater-learning-attention.md) [+W]
-- [A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](../claims/a5e-stem-greater-learning-interest.md) [+W]
+- [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](../claims/a5e-stem-greater-learning-interest.md) [+W]
 - [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](../claims/a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) [+W]
 
 ## Related Strategies

@@ -46,4 +46,4 @@ Item S3 of the post-gameplay Likert-scale questionnaire completed by the experim
 
 ## Related Claims
 - [Tutees showed high acceptance of the course in post-session questionnaires, with strongly positive ratings for atmosphere, support and integration, and relatively weaker but still positive ratings on exam preparedness and anxiety](peer-exam-prep-high-questionnaire-acceptance.md) — related
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, especially immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
+- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related

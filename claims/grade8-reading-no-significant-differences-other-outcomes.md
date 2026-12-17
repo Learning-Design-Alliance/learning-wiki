@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: vaughn-2012
     resource: "https://doi.org/10.1177/0022219411402692"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Differences were not statistically significant on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, and the TOWRE Phonemic Decoding result was not significant after Benjamini-Hochberg correction, though effect sizes except AIMSweb Mazes favored treatment and were described as practically significant. [→ Vaughn 2012](#vaughn-2012)
@@ -37,7 +38,7 @@ Vaughn, S., Wexler, J., Leroux, A., Roberts, G., Denton, C., Barth, A., & Fletch
 
 `q3 · i?` · `causal · r2`
 
-ANCOVA results in the randomized Year 3 trial across five additional standardized outcomes. The article reports no statistically significant differences on these measures and a non-significant corrected TOWRE Phonemic Decoding result, describing the effect sizes as "in favor of the treatment condition and were practically significant." Table 4 prints Hedge's g values of 0.24, 0.43, 0.37, 0.32, and −0.22 respectively.
+ANCOVA results in Year 3 (Grade 8) of a multigated longitudinal randomized trial, across five additional standardized outcomes. Students were randomized to treatment or comparison in Grade 6; the Grade 8 groups carry that assignment forward, and treatment students had already received two prior years of intervention. The article reports no statistically significant differences on these measures and a non-significant corrected TOWRE Phonemic Decoding result, describing the effect sizes as "in favor of the treatment condition and were practically significant." Table 4 prints Hedge's g values of 0.24, 0.43, 0.37, 0.32, and −0.22 respectively.
 
 > "However, differences on TOWRE Phonemic Decoding did not differ significantly when Type I error rate was controlled using the Benjamini-Hochberg correction. There were no statistically significant differences on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, although in all cases except for AIMSweb Mazes the effect sizes were in favor of the treatment condition and were practically significant."
 

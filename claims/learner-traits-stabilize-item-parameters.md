@@ -12,16 +12,16 @@ newest_evidence: 2015
 recheck_by: 2018
 sources:
   - id: emre-gönülateş-and-gerd-kortemeyer-2015
-    resource: "https://doi.org/10.1103/physrevstper.10.010118"
-    title: "Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.1103/physrevstper.10.010118](https://doi.org/10.1103/physrevstper.10.010118)"
+    resource: "https://doi.org/10.48550/arXiv.1503.06287"
+    title: "Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.48550/arXiv.1503.06287](https://doi.org/10.48550/arXiv.1503.06287)"
     author: Emre Gönülateş and Gerd Kortemeyer
     q: 2
     i: "?"
     kind: design
     rigour: 2
   - id: emre-gönülateş-and-gerd-kortemeyer-2015-2
-    resource: "https://doi.org/10.1103/physrevstper.10.010118"
-    title: "Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.1103/physrevstper.10.010118](https://doi.org/10.1103/physrevstper.10.010118)"
+    resource: "https://doi.org/10.48550/arXiv.1503.06287"
+    title: "Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.48550/arXiv.1503.06287](https://doi.org/10.48550/arXiv.1503.06287)"
     author: Emre Gönülateş and Gerd Kortemeyer
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Emre Gönülateş and Gerd Kortemeyer 2015
 
-Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.1103/physrevstper.10.010118](https://doi.org/10.1103/physrevstper.10.010118)
+Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.48550/arXiv.1503.06287](https://doi.org/10.48550/arXiv.1503.06287)
 
 `q2 · i?` · `design · r2`
 
@@ -53,7 +53,7 @@ Distribution of estimated difficulty parameters for the 401 homework items (Fig.
 
 ### Emre Gönülateş and Gerd Kortemeyer 2015 (2)
 
-Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.1103/physrevstper.10.010118](https://doi.org/10.1103/physrevstper.10.010118)
+Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.48550/arXiv.1503.06287](https://doi.org/10.48550/arXiv.1503.06287)
 
 `q2 · i?` · `associational · r1`
 

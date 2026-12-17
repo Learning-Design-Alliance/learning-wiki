@@ -45,6 +45,6 @@ Secondary demographic analyses of the pre-test and post-test data: t-tests found
 
 
 ## Related Claims
-- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](sl-improves-adversity-quotient-co2re.md) — related
+- [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](sl-improves-adversity-quotient-co2re.md) — related
 - [A six-month service learning programme improved Chinese undergraduates' trait emotional intelligence on all four WLEIS dimensions relative to a comparison group of non-participants](sl-improves-trait-ei-wleis-dimensions.md) — related
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

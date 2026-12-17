@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2010
+source_checked: 2026-12-17
 sources:
   - id: bill-vanpatten-2010
     resource: "https://doi.org/10.6018/ijes/2010/1/113951"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In on-line processing research comparing native and mid-level non-native Spanish speakers, learners showed sensitivity to untaught syntactic violations but not to subject-verb agreement violations they had explicitly learned and practiced. [→ Bill VanPatten 2010](#bill-vanpatten-2010)
@@ -37,7 +38,7 @@ Bill VanPatten. (2010). The Two Faces of SLA: Mental Representation and Skill. I
 
 `q2 · i?` · `theoretical · r2`
 
-The article reports its authors' own on-line processing study (VanPatten, Keating, & Leeser, forthcoming): natives showed sensitivity to violations in all domains including subject-verb agreement; non-natives matched natives on syntactic violations but not agreement. No effect sizes are printed in the essay.
+The single-author argumentative essay briefly reports results from separate forthcoming research (VanPatten, Keating, & Leeser, forthcoming), not presented as a study in this article: natives showed sensitivity to violations in all domains including subject-verb agreement; non-natives matched natives on syntactic violations but not agreement. No effect sizes are printed in the essay.
 
 > "the learners never practice or explicitly learned the syntactic aspects we tested yet they had explicitly learned and had practiced (including feedback) on subject-verb agreement since the beginning of their language studies"
 

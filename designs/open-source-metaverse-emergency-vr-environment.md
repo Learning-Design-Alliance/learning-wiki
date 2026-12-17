@@ -17,7 +17,7 @@ sources:
 # Open-source metaverse emergency-skills VR teaching environment (Insta360 panoramic videos, Unity bronchoscopy APK, PICO4 all-in-one headsets)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A metaverse teaching environment for emergency medicine built from consumer and open-source tools: panoramic videos of emergency procedures recorded with an Insta360 × 3 camera, plus "a virtual bronchoscopy operation APK using Unity 2021.03.9, which was then transferred to the PICO4 VR all-in-one machine". Students wear the headset and adjust position, perspective and distance with a controller while instructors guide them via screen mirroring.

@@ -47,7 +47,7 @@ Pre-post comparison within the standardized residency trainee group (n = 30) in 
 ## Related Claims
 - [Interns show no significant change in knowledge or teaching-evaluation scores during the same integrated hematology rotation package](interns-no-significant-change-hematology-package.md) — related
 - [Standardized residency trainees' total SEEQ teaching-evaluation scores and scores in seven SEEQ domains rose from pre-test to post-test in a single-group pre-post study](srt-seeq-domain-gains-hematology-rotation.md) — related
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
 - [During a 1-month anesthesiology airway rotation for nonanesthesiology trainees, first-pass success rose from 85% to 94% and grade 1 laryngoscopic view from 61% to 74% between weeks 1 and 4](airway-rotation-first-pass-success-improvement.md) — related
 - [Exploratory regression models show low explanatory power, with sex, age, education years and undergraduate type not predicting knowledge or SEEQ change overall](regression-low-r2-no-predictors-hematology-rotation.md) — related

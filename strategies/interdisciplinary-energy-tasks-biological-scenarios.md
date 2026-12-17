@@ -42,7 +42,7 @@ The thread's tasks place physical energy reasoning in biological contexts: a pro
 
 ## Claims
 
-- [Interdisciplinary course reform benefits when problems are selected for biological authenticity, meaning solving the physics problem yields deeper understanding of why a biological system behaves as it does.](../claims/biological-authenticity-criterion-interdisciplinary-problems.md) [+M]
+- [In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits).](../claims/biological-authenticity-criterion-interdisciplinary-problems.md) [+M]
 - [Students in the thread produce interdisciplinary reconciliation of ATP hydrolysis energy, leveraging physics concepts to explain a biochemical scenario.](../claims/atp-essay-interdisciplinary-reconciliation-outcomes.md) [+M]
 - [In the first year of the course, around half of the analyzed students met or exceeded expectations on the ATP reconciliation essay question.](../claims/half-students-met-expectations-atp-essay-rubric.md) [+M]
 - [Interviewed students spontaneously sought interdisciplinary coherence beyond course prompts, using physics to reconcile contradictions between chemistry and biology.](../claims/interview-students-spontaneous-interdisciplinary-coherence.md) [+M]

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: rewadee-chantoem-saowalak-rattanavich-2016
     resource: "http://dx.doi.org/10.5539/elt.v9n1p65"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group's writing ability was significantly higher than the control group's after ten weeks of JiTT through web technologies (t2 = 2.836, p = .007). [→ Rewadee Chantoem & Saowalak Rattanavich 2016](#rewadee-chantoem-saowalak-rattanavich-2016)

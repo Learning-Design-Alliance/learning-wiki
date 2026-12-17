@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r?` · `q4` · `i2` medium
-> **Currency** · newest study 2021 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-15: Desirable Difficulties Enhance Learning -->
 
 Introducing certain effortful conditions during learning — such as retrieval practice, spacing, and interleaving — can slow visible performance during instruction while improving long-term retention and transfer. The claim is about *desirable* difficulties specifically: conditions that are effortful but surmountable, not obstacles that exceed the learner's capacity.
@@ -80,7 +80,7 @@ Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of inter
 
 `q4 · multilevel meta-analysis` · `i2 · medium effect, g=0.42` · `n=59 studies (158 samples, 238 effect sizes)` · `quant-synthesis · r?`
 
-A multilevel meta-analysis comparing interleaved with blocked presentation of items for inductive (category) learning, across 59 studies. Interleaving helped by a moderate amount overall, most for paintings and other visual materials (g = 0.67) and less for mathematical tasks (g = 0.34). It **qualifies** the claim: for word materials blocking beat interleaving (g = -0.39), and effects for expository texts and tastes were not significant. Interleaving helped more when categories were similar to each other and items within a category were less similar, so the difficulty is desirable only for some materials.
+A multilevel meta-analysis comparing interleaved with blocked presentation of items for inductive (category) learning, across 59 studies. Interleaving helped by a moderate amount overall, most for paintings (g = 0.67) and other visual materials and less for mathematical tasks (g = 0.34). It **qualifies** the claim: for word materials blocking beat interleaving (g = -0.39), and effects for expository texts and tastes were not significant. Interleaving helped more when categories were similar to each other and items within a category were less similar, so the difficulty is desirable only for some materials.
 
 ## Studies bearing on this claim
 

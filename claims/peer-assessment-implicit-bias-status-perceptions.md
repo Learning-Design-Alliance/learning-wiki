@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.
-description: Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.
+title: "Peer assessment is vulnerable to implicit bias influenced by status perceptions: women in mixed-gender groups received lower evaluations despite substantive contributions, and peers rated white students higher than students of other racial identities."
+description: "Peer assessment is vulnerable to implicit bias influenced by status perceptions: women in mixed-gender groups received lower evaluations despite substantive contributions, and peers rated white students higher than students of other racial identities."
 id: peer-assessment-implicit-bias-status-perceptions
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: de-jesus-m-m-2026
     resource: "https://doi.org/10.1187/cbe.25-07-0154"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.
+# Peer assessment is vulnerable to implicit bias influenced by status perceptions: women in mixed-gender groups received lower evaluations despite substantive contributions, and peers rated white students higher than students of other racial identities.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Peer assessment is vulnerable to implicit bias influenced by status perceptions and concerns about the distribution of effort. [→ De Jesus M. M. 2026](#de-jesus-m-m-2026)

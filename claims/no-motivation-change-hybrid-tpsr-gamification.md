@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation
-description: The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation
+title: The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction
+description: The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction
 id: no-motivation-change-hybrid-tpsr-gamification
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: mixed
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: melero-canas-2021
     resource: "https://doi.org/10.3390/ijerph18073476"
@@ -20,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation
+# The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The hybrid program did not contribute significantly to the enhancement of intrinsic or extrinsic motivation or to the reduction of amotivation, as measured by the EME questionnaire. [→ Melero-Canas 2021](#melero-canas-2021)
+`q2 i?` The hybrid program did not contribute significantly to the enhancement of intrinsic or extrinsic motivation or to the reduction of amotivation, as measured by the EME questionnaire, in the authors' summary; the results nonetheless report a significant time × group interaction for identified regulation, an extrinsic-motivation subscale (p = 0.033). [→ Melero-Canas 2021](#melero-canas-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Melero-Canas, D.; Manzano-Sánchez, D.; Navarro-Ardoy, D.; Morales-Baños, V.; V
 
 `q2 · i?` · `causal · r1`
 
-The article's summary of the motivation results from the EME scale (seven subscales covering intrinsic motivation, extrinsic motivation and amotivation, α = 0.801 and 0.823 at pre- and post-test): the hybrid program "did not contribute significantly to either the enhancement of variables such as intrinsic motivation or extrinsic motivation or to the reduction of the state of amotivation".
+The article's summary of the motivation results from the EME scale (seven subscales covering intrinsic motivation, extrinsic motivation and amotivation, α = 0.801 and 0.823 at pre- and post-test): the hybrid program "did not contribute significantly to either the enhancement of variables such as intrinsic motivation or extrinsic motivation or to the reduction of the state of amotivation". The univariate results do show a significant time × group interaction for extrinsic motivation with identified regulation (p = 0.033), so the null holds for intrinsic motivation and amotivation but not for every extrinsic-motivation subscale.
 
 > "the results found in the current study indicated that the use of a hybrid program did not contribute significantly to either the enhancement of variables such as intrinsic motivation or extrinsic motivation or to the reduction of the state of amotivation"
 

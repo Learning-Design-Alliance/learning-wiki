@@ -47,5 +47,5 @@ CTT analysis of 429 pre-instruction NMQ attempts, computing difficulty, discrimi
 
 
 ## Related Claims
-- [MCQ and FTR formats of the same item show similar IRT discrimination but different difficulty, and CTT and IRT disagree on which format is easier](irt-mcq-ftr-format-comparison-nmq25.md) — related
+- [For NMQ 25, the MCQ and free-text formats were similar in IRT difficulty, the free-text version slightly more difficult, and CTT and IRT analyses reached similar conclusions](irt-mcq-ftr-format-comparison-nmq25.md) — related
 - [Total NMQ score correlates strongly with the embedded half-length FCI anchor score (r = 0.954)](nmq-half-fci-correlation-0954.md) — related

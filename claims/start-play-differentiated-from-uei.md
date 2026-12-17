@@ -1,7 +1,7 @@
 ---
 type: claim
-title: START-Play and usual early intervention differed significantly on all fidelity variables, differentiating the interventions
-description: START-Play and usual early intervention differed significantly on all fidelity variables, differentiating the interventions
+title: START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions
+description: START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions
 id: start-play-differentiated-from-uei
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# START-Play and usual early intervention differed significantly on all fidelity variables, differentiating the interventions
+# START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Rates of START-Play behaviors were higher in the START-Play group and rates of non-START-Play behaviors higher in the uEI group, with significant differences on all fidelity variables. [→ Mihee An 2020](#mihee-an-2020)
+`q2 i?` Rates of START-Play behaviors were higher in the START-Play group and rates of non-START-Play behaviors higher in the uEI group; the abstract reports that the groups differed significantly in rates of START-Play key component use and quality ratings. [→ Mihee An 2020](#mihee-an-2020)
 
 ## Evidence
 

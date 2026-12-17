@@ -9,11 +9,12 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 recheck_by: 2026
 sources:
   - id: james-soland-2021
     resource: "https://doi.org/10.1111/bjep.12463"
-    title: "James Soland, Megan Kuhfeld. (2021). Identifying students who are off-track academically in 9th grade: The role of social-emotional learning trajectories. British Journal of Educational Psychology. https://doi.org/10.1111/bjep.12463"
+    title: "James Soland, Megan Kuhfeld. (2021). Identifying students who are off-track academically at the start of secondary school: The role of social-emotional learning trajectories. British Journal of Educational Psychology, 92(2), 535–556. https://doi.org/10.1111/bjep.12463"
     author: James Soland, Megan Kuhfeld
     q: 2
     i: "?"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Remaining on track to graduate through the intermediate-to-secondary transition is a function of academic preparation and of SEL skills for a more independent secondary environment. [→ James Soland 2021](#james-soland-2021)
@@ -34,7 +35,7 @@ sources:
 
 ### James Soland 2021
 
-James Soland, Megan Kuhfeld. (2021). Identifying students who are off-track academically in 9th grade: The role of social-emotional learning trajectories. British Journal of Educational Psychology. https://doi.org/10.1111/bjep.12463
+James Soland, Megan Kuhfeld. (2021). Identifying students who are off-track academically at the start of secondary school: The role of social-emotional learning trajectories. British Journal of Educational Psychology, 92(2), 535–556. https://doi.org/10.1111/bjep.12463
 
 `q2 · i?` · `associational · r?`
 

@@ -47,4 +47,4 @@ Qualitative document analysis of the complete cohort of summative assignments, w
 ## Related Claims
 - [Inquiry-based exploration simulations were significantly more likely in exact and life sciences than humanities and social sciences](inquiry-simulations-more-likely-in-sciences.md) — related
 - [Most prospective teachers produced dynamic simulations rather than tutoring scripts, with 46% adding inquiry-oriented exploration](most-prospective-teachers-produce-dynamic-simulations.md) — related
-- [Exploration simulations increased with teaching age level and were concentrated in secondary science subjects](exploration-simulations-rise-with-age-and-science.md) — related
+- [Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects](exploration-simulations-rise-with-age-and-science.md) — related

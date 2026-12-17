@@ -45,5 +45,5 @@ Authors' discussion-section interpretation of why the treatment worked, listing 
 
 
 ## Related Claims
-- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
 - [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](podcasting-no-achievement-difference-greek-secondary-esl.md) — related

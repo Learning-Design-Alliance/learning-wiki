@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment promotes a more constructive and effective way to direct children's learning"
-description: "A teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment promotes a more constructive and effective way to direct children's learning"
+title: "In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively"
+description: "In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively"
 id: variation-embodiment-awareness-promotes-constructive-teaching-montessori
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: ahlquist-2020
     resource: "https://doi.org/10.17161/jomr.v6i1.12051"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# A teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment promotes a more constructive and effective way to direct children's learning
+# In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a qualitative single-case formative intervention, discussing critical content aspects with the teacher increased her awareness and appeared to improve how she directed children's learning. [→ Ahlquist 2020](#ahlquist-2020)

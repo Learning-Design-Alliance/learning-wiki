@@ -12,7 +12,7 @@ newest_evidence: 2024
 sources:
   - id: mcmahon-2024
     resource: "https://doi.org/10.51388/20.500.12265/211"
-    title: "McMahon, L. H., Pautz Stephenson, S., & Corrigan, S. (2024). The future of math inclusion: The promise of digital math tools for universally accessible mathematics instruction [Project Report]. Digital Promise. https://doi.org/10.51388/20.500.12265/211"
+    title: "McMahon, L. H., Pautz Stephenson, S., & Corrigan, S. (2024). The promise of digital math tools for universally accessible mathematics instruction [Project Report]. Digital Promise. https://doi.org/10.51388/20.500.12265/211"
     author: "McMahon, L. H., Pautz Stephenson, S., & Corrigan, S."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### McMahon 2024
 
-McMahon, L. H., Pautz Stephenson, S., & Corrigan, S. (2024). The future of math inclusion: The promise of digital math tools for universally accessible mathematics instruction [Project Report]. Digital Promise. https://doi.org/10.51388/20.500.12265/211
+McMahon, L. H., Pautz Stephenson, S., & Corrigan, S. (2024). The promise of digital math tools for universally accessible mathematics instruction [Project Report]. Digital Promise. https://doi.org/10.51388/20.500.12265/211
 
 `q2 · i?` · `qualitative · r2`
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: kim-2015
     resource: "https://doi.org/10.1007/s40593-015-0055-y"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Experiment 2, agents with emotional, motivational personas increased learner self-efficacy relative to the non-affective Expert role. [→ Kim 2015](#kim-2015)
+`q3 i?` In Experiment 2, the agents with emotional, motivational personas (Motivator and Mentor) led to improved learner self-efficacy; the review does not state the comparison against the Expert role. [→ Kim 2015](#kim-2015)
 
 ## Evidence
 

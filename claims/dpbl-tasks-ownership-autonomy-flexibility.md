@@ -48,6 +48,6 @@ Thematic synthesis of 195 student quotes categorized under epistemic design foun
 - [Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing](interest-autonomy-purpose-boost-motivation.md) — a broader claim this one bears on
 - [Primary school students aged 9–12 perceive a sense of agency—choice over content, personalization, self-directed performance, and task completion—as a core element of fun in learning](agency-student-perceived-fun-element-primary.md) — related
 - [Adult learners expect AI to enhance autonomy through choices, flexible learning spaces, metacognitive awareness, and structured self-assessment](ai-enhances-adult-learner-autonomy.md) — related
-- [Students showed a more positive response toward the DPBL teaching approach than toward direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
+- [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
 - [Medical students experienced a digital Prezi presentation as supporting ownership of their learning through flexibility and increased engagement](prezi-presentation-student-ownership-of-learning.md) — related
 - [Findings on satisfaction and attitude outcomes of DPBL are mixed, and no studies reported cost or adverse effects](dpbl-satisfaction-attitudes-mixed.md) — related

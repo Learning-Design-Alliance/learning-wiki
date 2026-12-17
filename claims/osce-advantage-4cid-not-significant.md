@@ -12,8 +12,8 @@ newest_evidence: 2025
 sources:
   - id: khan-abdus-salam-2025
     resource: "https://doi.org/10.7759/cureus.94133"
-    title: "Khan Abdus Salam, Khan Muhammad Nasir Ayub, Khan Muhammad I. (2025). Comparing the Lecture-Based Learning With the Four-Component Instructional Design (4C/ID) Model of Learning in Enhancing the Skills of Consent-Taking in the Emergency Department: A Quasi-experimental Study. Cureus. https://doi.org/10.7759/cureus.94133"
-    author: Khan Abdus Salam, Khan Muhammad Nasir Ayub, Khan Muhammad I.
+    title: "Khan, A. S., Khan, M. N. A., & Khan, M. I. (2025). Comparing the Lecture-Based Learning With the Four-Component Instructional Design (4C/ID) Model of Learning in Enhancing the Skills of Consent-Taking in the Emergency Department: A Quasi-experimental Study. Cureus. https://doi.org/10.7759/cureus.94133"
+    author: "Khan, A. S., Khan, M. N. A., & Khan, M. I."
     q: 2
     i: 2
     kind: causal
@@ -33,7 +33,7 @@ sources:
 
 ### Khan Abdus Salam 2025
 
-Khan Abdus Salam, Khan Muhammad Nasir Ayub, Khan Muhammad I. (2025). Comparing the Lecture-Based Learning With the Four-Component Instructional Design (4C/ID) Model of Learning in Enhancing the Skills of Consent-Taking in the Emergency Department: A Quasi-experimental Study. Cureus. https://doi.org/10.7759/cureus.94133
+Khan, A. S., Khan, M. N. A., & Khan, M. I. (2025). Comparing the Lecture-Based Learning With the Four-Component Instructional Design (4C/ID) Model of Learning in Enhancing the Skills of Consent-Taking in the Emergency Department: A Quasi-experimental Study. Cureus. https://doi.org/10.7759/cureus.94133
 
 `q2 · i2` · `causal · r1`
 
@@ -49,7 +49,7 @@ In the same quasi-experiment, blinded trained raters scored blueprint-aligned OS
 
 - [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](whole-task-performance-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Plotting experience against OSCE results showed no effect of years of emergency department experience on consent-taking skill scores](ed-experience-no-effect-osce-consent.md) — related
-- [Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals](no-knowledge-difference-lecture-vs-4cid-consent-training.md) — related
+- [Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals](no-knowledge-difference-lecture-vs-4cid-consent-training.md) — related
 - [Heritage learners scored only slightly higher than non-heritage learners on listening tasks, with no statistically significant group difference](hll-nhll-listening-scores-not-significant.md) — related
 - [Four interrelated components are essential in blueprints for complex learning](four-components-essential-complex-learning-blueprints.md) — related
 - [MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later](mpathic-vr-osce-composite-transfer.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student grades and course satisfaction were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course
-description: Student grades and course satisfaction were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course
+title: Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly
+description: Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly
 id: demonstration-rich-course-grade-improvement-2013
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: muhammad-sabieh-anwar-2013
     resource: "https://doi.org/10.48550/arXiv.1308.4359"
@@ -28,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Student grades and course satisfaction were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course
+# Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The modal grade rose from C to B+ between the 2011 conventional course and the 2013 course with in-class demonstrations, at identical grade thresholds. [→ Muhammad Sabieh Anwar 2013](#muhammad-sabieh-anwar-2013)
+`q2 i?` The modal grade rose from C to B+ between the 2011 conventional course and the 2013 course with in-class demonstrations, at grade thresholds identical to within ±2% of the percentage marks. [→ Muhammad Sabieh Anwar 2013](#muhammad-sabieh-anwar-2013)
 `q2 i?` Of 110 survey respondents, 95 rated the statement about learning a lot of new things as Excellent. [→ Muhammad Sabieh Anwar 2013 (2)](#muhammad-sabieh-anwar-2013-2)
 
 ## Evidence

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' average scores on quantum measurement questions rise from 26% after traditional instruction to 68% after concept tests and 91% after the measurement QuILT"
-description: "Students' average scores on quantum measurement questions rise from 26% after traditional instruction to 68% after concept tests and 91% after the measurement QuILT"
+title: "On quantum measurement questions, a traditionally taught comparison group averaged 26%, while students given concept tests averaged 68% and then 91% after the measurement QuILT"
+description: "On quantum measurement questions, a traditionally taught comparison group averaged 26%, while students given concept tests averaged 68% and then 91% after the measurement QuILT"
 id: quilt-concept-tests-improve-quantum-measurement-scores
 aliases: [lecture-mcq-quilt-quantum-measurement-quiz-scores]
 status: review
@@ -12,24 +12,24 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: guangtian-zhu-and-chandralekha-singh-2016
-    resource: "https://doi.org/10.48550/arXiv.1602.06926"
-    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)"
+    resource: "https://doi.org/10.48550/arXiv.1602.05720"
+    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. [doi:10.48550/arXiv.1602.05720](https://doi.org/10.48550/arXiv.1602.05720)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: guangtian-zhu-and-chandralekha-singh-2016-2
-    resource: "https://doi.org/10.48550/arXiv.1602.06926"
-    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)"
+    resource: "https://doi.org/10.48550/arXiv.1602.05720"
+    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. [doi:10.48550/arXiv.1602.05720](https://doi.org/10.48550/arXiv.1602.05720)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: guangtian-zhu-and-chandralekha-singh-2016-3
-    resource: "https://doi.org/10.48550/arXiv.1602.06926"
-    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)"
+    resource: "https://doi.org/10.48550/arXiv.1602.05720"
+    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. [doi:10.48550/arXiv.1602.05720](https://doi.org/10.48550/arXiv.1602.05720)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
@@ -45,11 +45,11 @@ sources:
     rigour: 2
 ---
 
-# Students' average scores on quantum measurement questions rise from 26% after traditional instruction to 68% after concept tests and 91% after the measurement QuILT
+# On quantum measurement questions, a traditionally taught comparison group averaged 26%, while students given concept tests averaged 68% and then 91% after the measurement QuILT
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (4 entries) · 1 causal `r1`, 1 design `r2` · `q2`
-> **Currency** · newest study 2019 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Guangtian Zhu and Chandralekha Singh 2008: groups were assigned but students were analysed as independent · Guangtian Zhu and Chandralekha Singh 2008 (2): groups were assigned but students were analysed as independent · Guangtian Zhu and Chandralekha Singh 2008 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims
@@ -63,7 +63,7 @@ sources:
 
 ### Guangtian Zhu and Chandralekha Singh 2016
 
-Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)
+Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. [doi:10.48550/arXiv.1602.05720](https://doi.org/10.48550/arXiv.1602.05720)
 
 `q2 · i?` · `causal · r1`
 
@@ -73,17 +73,17 @@ Preliminary evaluation with two equivalent test versions in different but equiva
 
 ### Guangtian Zhu and Chandralekha Singh 2016 (2)
 
-Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)
+Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. [doi:10.48550/arXiv.1602.05720](https://doi.org/10.48550/arXiv.1602.05720)
 
 `q2 · i?` · `causal · r1`
 
-Preliminary evaluation of the experimental group after instruction with both concept tests and the measurement QuILT; the article reports their "average score including both versions after the QuILT was 91%", up from 68% after concept tests alone.
+Preliminary evaluation of the experimental group after instruction with both concept tests and the measurement QuILT; the article reports their "average score including both versions after the QuILT was 91%", up from 68% after concept tests alone. The 26% is a separate comparison group taught with traditional lectures, not this group before concept tests.
 
 > "Then, the experimental group students worked on the QuILT in class and their average score including both versions after the QuILT was 91%."
 
 ### Guangtian Zhu and Chandralekha Singh 2016 (3)
 
-Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)
+Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. [doi:10.48550/arXiv.1602.05720](https://doi.org/10.48550/arXiv.1602.05720)
 
 `q2 · i?` · `causal · r1`
 

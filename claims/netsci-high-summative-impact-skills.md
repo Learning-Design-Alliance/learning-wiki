@@ -47,7 +47,7 @@ Summative evaluation of the NetSci High outreach program (Faux 2015) reported "a
 ## Related Claims
 - [Authentic research experiences through the Global Telescope Network increased high school interns' interest in science and science careers](gtn-interns-interest-grew.md) — related
 - [Outreach participants reported increased interest in networks and mathematics, per surveys and discussions](outreach-increased-student-interest.md) — related
-- [Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers](interactivity-predicts-outreach-module-success.md) — related
+- [In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones](interactivity-predicts-outreach-module-success.md) — related
 - [Adapted network-science outreach activities for Spanish teenagers succeeded in transmitting basic network-science concepts, with student poll responses all A or B](outreach-network-science-transmitted-concepts.md) — related
 - [Teenagers learn key network-science material quickly, requiring impromptu extension activities in outreach sessions](students-learn-network-material-quickly.md) — related
 - [About half of the students had not previously considered outreach skills to be generally applicable to their careers](outreach-skills-transferability-unexpected-learning.md) — related

@@ -46,6 +46,6 @@ Answer to case-study research question 5 on the computer's role in model constru
 
 ## Related Claims
 - [Very few students noticed the wave-packet amplitude change between incident and superposition states, suggesting this visual cue is too small](amplitude-cue-rarely-noticed.md) — related
-- [Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort](gw-explorer-visualization-driven-learning.md) — related
+- [Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration](gw-explorer-visualization-driven-learning.md) — related
 - [Glowscript's dynamic plotting gives students immediate visual feedback while a simulation runs](glowscript-dynamic-plotting-immediate-feedback.md) — related
 - [Among four revised photon depictions, Visualization III most often suggested productive ideas about superposition and was chosen least often for incorrect statements](visualization-iii-most-productive-superposition-interviews.md) — related

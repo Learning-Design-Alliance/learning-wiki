@@ -9,10 +9,11 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: ruxandra-bondarescu-2018
     resource: "https://doi.org/10.31235/osf.io/uz2h6"
-    title: "Ruxandra Bondarescu, Jayashree Balakrishna, Christine Corbett Moran, and Anuja DeSilva. (2018). Women in Science: Surpassing Subtle and Overt Biases through Intervention Programs. MNRAS. [doi:10.31235/osf.io/uz2h6](https://doi.org/10.31235/osf.io/uz2h6)"
+    title: "Ruxandra Bondarescu, Jayashree Balakrishna, Christine Corbett Moran, and Anuja DeSilva. (2018). Women in Science: Surpassing Subtle and Overt Biases through Intervention Programs. SocArXiv preprint. [doi:10.31235/osf.io/uz2h6](https://doi.org/10.31235/osf.io/uz2h6)"
     author: Ruxandra Bondarescu, Jayashree Balakrishna, Christine Corbett Moran, and Anuja DeSilva
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The Fisk-Vanderbilt program offers a master's degree as a bridge to the PhD, employs a 30-minute interview instead of a GRE cutoff, and has a high retention rate of women and minorities of over 80% toward the PhD. [→ Ruxandra Bondarescu 2018](#ruxandra-bondarescu-2018)
@@ -33,7 +34,7 @@ sources:
 
 ### Ruxandra Bondarescu 2018
 
-Ruxandra Bondarescu, Jayashree Balakrishna, Christine Corbett Moran, and Anuja DeSilva. (2018). Women in Science: Surpassing Subtle and Overt Biases through Intervention Programs. MNRAS. [doi:10.31235/osf.io/uz2h6](https://doi.org/10.31235/osf.io/uz2h6)
+Ruxandra Bondarescu, Jayashree Balakrishna, Christine Corbett Moran, and Anuja DeSilva. (2018). Women in Science: Surpassing Subtle and Overt Biases through Intervention Programs. SocArXiv preprint. [doi:10.31235/osf.io/uz2h6](https://doi.org/10.31235/osf.io/uz2h6)
 
 `q2 · i?` · `review · r1`
 

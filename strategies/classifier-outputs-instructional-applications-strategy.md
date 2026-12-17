@@ -45,7 +45,7 @@ The article describes three classroom analyses and applications of a constructed
 - [Combining institutional and in-class data gave the highest DFW classification performance in Sample 2, improving over institutional-only models by 3% in week 1 to 18% in week 8](../claims/institutional-plus-inclass-data-highest-dfw-performance.md) [+W]
 - [A random forest restricted to the variable set available for Sample 3 performed more weakly, with DFW accuracy reduced by 7%, indicating richer institutional data improves classification](../claims/restricted-variable-set-reduces-dfw-accuracy-7-percent.md) [+W]
 - [Biology and Introduction to Health Sciences midterm scores are the strongest predictors of at-risk classification, with SHAP analyses showing the largest case-level impact](../claims/biology-intro-midterms-strongest-predictors.md) [+W]
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](../claims/dt-competitive-with-black-box-classifiers.md) [+W]
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](../claims/dt-competitive-with-black-box-classifiers.md) [+W]
 
 ## Related Strategies
 

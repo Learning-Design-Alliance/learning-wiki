@@ -109,7 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Across TARDIS's three project stages, practitioners' roles progressed from willing informants to advisors and co-designers, and ultimately to independent lead-practitioners](../claims/tardis-practitioner-role-progression.md) [~W]
 - [A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach](../claims/second-cohort-peer-teaching-better-understanding.md) [+W]
 - [Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality](../claims/td-rejected-tutorat-cours-td-approved.md) [~M]
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](../claims/get-started-information-roadmap-dber.md) [~M]
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](../claims/get-started-information-roadmap-dber.md) [~M]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): this pattern's problems are open research topics, often drawn from mentors' own work, pursued by stable groups with a near-peer mentor whose direction fades, and it ends in a public report.

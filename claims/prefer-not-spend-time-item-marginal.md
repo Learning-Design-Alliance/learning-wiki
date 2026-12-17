@@ -47,4 +47,4 @@ Combined-sample Friedman test for the social-contact item showed "a marginally s
 ## Related Claims
 - [The ageism item 'Many old people just live in the past' showed a statistically significant decrease across three time points in the combined sample and in the control group](live-in-past-item-significant-decrease.md) — related
 - [The stinginess item 'Many old people are stingy and hoard their money and possessions' decreased significantly in the combined sample, marginally in the intervention group, and not significantly in the control group](stingy-hoard-item-mixed-decrease.md) — related
-- [Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items](weekly-intergenerational-calls-improve-attitudes-aging.md) — related
+- [College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control](weekly-intergenerational-calls-improve-attitudes-aging.md) — related

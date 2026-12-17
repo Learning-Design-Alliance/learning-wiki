@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-22
 evidence_strength: moderate
-newest_evidence: 2019
+newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: jacob-2019
     resource: "https://doi.org/10.1016/j.learninstruc.2020.101344"
-    title: "Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)"
+    title: "Jacob, L., Lachner, A., & Scheiter, K. (2020). Learning by explaining orally or in written form? Text complexity matters. *Learning and Instruction, 68*, 101344. Preregistration: https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)"
     author: "Jacob, L., Lachner, A., & Scheiter, K."
     q: 3
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A main effect of learning activity on meta-comprehension accuracy emerged, F(2, 111) = 9.05, p < .001, η²p = .032; oral explainers judged their comprehension more accurately than written explainers (p < .001) and retrievers (p = .026). [→ Jacob 2019](#jacob-2019)
@@ -33,11 +34,11 @@ sources:
 
 ### Jacob 2019
 
-Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)
+Jacob, L., Lachner, A., & Scheiter, K. (2020). Learning by explaining orally or in written form? Text complexity matters. *Learning and Instruction, 68*, 101344. Preregistration: https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)
 
 `q3 · i?` · `causal · r3`
 
-ANCOVA on meta-comprehension accuracy (bias) after the learning activity, controlling for study-phase judgments. Post-hoc tests showed "a significant difference between students who explained orally and students who wrote an explanation (p < .001)" and oral versus retrieval (p = .026); written versus retrieval showed no effect (p = .446).
+ANCOVA on meta-comprehension accuracy (bias) after the learning activity, controlling for study-phase judgments. Post-hoc tests showed "a significant difference between students who explained orally and students who wrote an explanation (p < .001)" and oral versus retrieval (p = .026); written explaining and retrieval did not differ significantly (p = .446).
 
 > "Results demonstrated a main effect of learning activity, F(2, 111) = 9.05, p < .001, η²p  = .032, and a main effect of text difficulty, F(1, 111) = 41.11, p < .001, η²p  = .039, indicating that students rated their comprehension more precisely in the low-difficult text condition than in the high-difficult text condition (see Table 1)."
 

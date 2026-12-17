@@ -39,7 +39,7 @@ The article's strategy is student-generated podcast production integrated with t
 ## Claims
 
 - [Students held moderately to strongly positive attitudes toward podcast-based learning, favoring short episodes of 2-5 minutes](../claims/podcast-attitudes-short-episodes-favored.md) [+W]
-- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W]
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W]
 - [Student-produced mobile podcasts showed good uptake among Saudi EFL learners, with most listening to most episodes](../claims/podcast-uptake-student-produced-channel.md) [+W]
 
 ## Related Strategies

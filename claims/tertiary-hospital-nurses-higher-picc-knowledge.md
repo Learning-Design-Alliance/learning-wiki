@@ -45,7 +45,7 @@ Cross-sectional comparison across hospital levels within the survey of 3528 nurs
 
 
 ## Related Claims
-- [Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals](hospital-level-stratified-picc-knowledge-factors.md) — related
+- [In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested](hospital-level-stratified-picc-knowledge-factors.md) — related
 - [Nurses in Guizhou have suboptimal PICC care knowledge, with a mean score of 48.67 ± 12.94 and only 17.2% achieving a passing score (≥60)](nurses-guizhou-suboptimal-picc-knowledge.md) — related
 - [Higher professional title, higher education, PICC care experience, workplace guidelines, prior training, self-reported training needs, and tertiary hospital employment are each significantly associated with higher PICC care knowledge scores](seven-factors-associated-with-picc-knowledge.md) — possibly the same claim (merge candidate)
 - [Healthcare professionals in tertiary hospitals had significantly higher odds of high knowledge-based BLS competency than those in primary hospitals.](tertiary-hospital-higher-bls-competency-than-primary.md) — related

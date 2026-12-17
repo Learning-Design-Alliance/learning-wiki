@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: silva-2026
     resource: "https://doi.org/10.68283/ejep.v1.i2.a08"
-    title: "Silva, C. M. S. L. (2026). Cognitive overload or motivational anchor? Evaluating AI-integrated 5E science instruction in Grade 7 and 8 classrooms via a quasi-experimental crossover design. Eurasian Journal of Education and Psychology, 2(1), 74-100. https://doi.org/10.68283/ejep.v1.i2.a08"
+    title: "Silva, C. M. S. L. (2026). Cognitive overload or motivational anchor? Evaluating AI-integrated 5E science instruction in Grade 7 and 8 classrooms via a quasi-experimental crossover design. Eurasian Journal of Education and Psychology, 1(2), 74-100. https://doi.org/10.68283/ejep.v1.i2.a08"
     author: Silva, C. M. S. L.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Silva 2026
 
-Silva, C. M. S. L. (2026). Cognitive overload or motivational anchor? Evaluating AI-integrated 5E science instruction in Grade 7 and 8 classrooms via a quasi-experimental crossover design. Eurasian Journal of Education and Psychology, 2(1), 74-100. https://doi.org/10.68283/ejep.v1.i2.a08
+Silva, C. M. S. L. (2026). Cognitive overload or motivational anchor? Evaluating AI-integrated 5E science instruction in Grade 7 and 8 classrooms via a quasi-experimental crossover design. Eurasian Journal of Education and Psychology, 1(2), 74-100. https://doi.org/10.68283/ejep.v1.i2.a08
 
 `q2 · i?` · `causal · r?`
 

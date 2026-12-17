@@ -21,8 +21,8 @@ sources:
     rigour: 2
   - id: dennis-l-sun-2014
     resource: "https://doi.org/10.1371/journal.pone.0143177"
-    title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
-    author: Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi
+    title: "Sun, D. L., Harris, N., Walther, G., & Baiocchi, M. (2015). Peer assessment enhances student learning: The results of a matched randomized crossover experiment in a college statistics class. *PLOS ONE, 10*(12), e0143177. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
+    author: "Sun, D. L., Harris, N., Walther, G., & Baiocchi, M."
     q: 3
     i: "?"
     kind: causal
@@ -39,7 +39,7 @@ sources:
 
 `q3 i0` The peer assessment effect size .122 represents about 40% of the gender achievement gap and about 20% of the racial achievement gap measured in this population. [→ Sun Dennis L. 2015](#sun-dennis-l-2015)
 
-`q3 i?` Compared to known correlates of achievement, the peer assessment effect represents about 40% of the gender gap and about 20% of the racial gap in college science classes. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
+`q3 i?` Compared to known correlates of achievement, the peer assessment effect represents about 40% of the gender gap and about 20% of the racial gap in college science classes. [→ Dennis L. Sun 2015](#dennis-l-sun-2014)
 
 ## Evidence
 
@@ -55,13 +55,13 @@ Benchmarking analysis of the crossover experiment's effect size against achievem
 
 ### Dennis L. Sun 2014
 
-Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
+Sun, D. L., Harris, N., Walther, G., & Baiocchi, M. (2015). Peer assessment enhances student learning: The results of a matched randomized crossover experiment in a college statistics class. *PLOS ONE, 10*(12), e0143177. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
 
 `q3 · i?` · `causal · r2`
 
-Benchmarking analysis in the Results section of the crossover RCT comparing the peer assessment effect size with Table 1 correlates: gender gap .32, racial gap −.60, statistics background .54, math background .68, class year .25.
+Benchmarking analysis in the Results section of the crossover RCT comparing the peer assessment effect size (.122) with the achievement gaps in Table 2, measured before the course: gender gap .32, racial gap −.61, statistics background .54, math background .68, class year .22 (after the course: .13, −.42, .59, .54, .07).
 
-> "We see that the effect of peer assessment represents about 40% of the gender achievement gap and about 20% of the racial achievement gap, which are persistent challenges in college science classes.19,20   Furthermore, the effect of peer assessment is about 25% of the effect of having previously taken a statistics class."
+> "We see that the effect size of peer assessment, which is .122, represents about 40% of the gender achievement gap and about 20% of the racial achievement gap, which are persistent challenges in college science classes [19, 20]."
 
 ## Discussion
 

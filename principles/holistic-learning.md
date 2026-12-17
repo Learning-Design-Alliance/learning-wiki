@@ -114,7 +114,7 @@ Learners, comparisons and outcomes differ across these claims (college and high-
 
 ## Further evidence, not yet read against this model
 
-- [Skill develops through engaging in the target activity itself, not through mechanistic drill of isolated components](../claims/skill-develops-through-engagement-not-drill.md) [+W]: a theoretical argument from second-language acquisition (VanPatten, 2010), coded `q1`; it agrees with the whole-task side and its claim page lists the part-task claim as reporting the opposite. Not part of the model, since it is one argument in one domain.
+- [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](../claims/skill-develops-through-engagement-not-drill.md) [+W]: a theoretical argument from second-language acquisition (VanPatten, 2010), coded `q1`; it agrees with the whole-task side and its claim page lists the part-task claim as reporting the opposite. Not part of the model, since it is one argument in one domain.
 
 ## Objective and learner-valued goal
 

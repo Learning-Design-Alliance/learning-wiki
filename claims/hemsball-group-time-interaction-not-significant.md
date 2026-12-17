@@ -50,5 +50,5 @@ Repeated-measures two-way ANOVA on the pre-test–post-test experimental-control
 ## Related Claims
 - [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](hemsball-motor-gains-no-gender-difference.md) — related
 - [Both study groups demonstrated significantly improved proficiency over time on two-way ANOVA, with no significant time-by-group interaction](proficiency-improved-over-time-no-interaction.md) — possibly the same claim (merge candidate)
-- [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](hemsball-training-improves-fine-motor-hearing-impaired.md) — related
+- [Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant](hemsball-training-improves-fine-motor-hearing-impaired.md) — related
 - [No significant interaction between learning method and student involvement on python programming learning outcomes](no-method-involvement-interaction-outcomes.md) — a narrower finding that bears on this claim

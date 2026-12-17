@@ -47,7 +47,7 @@ Interview observation across students on Question 8. Student F discussed only ho
 ## Related Claims
 - [Arrangement significantly shifts written explanations between components and bisector methods, but only on questions without a grid](arrangement-shifts-written-components-bisector.md) — related
 - [Algebra-based students' vector addition method use did not significantly change from pre-test to post-test after a coordinate grid was added, in one uncontrolled pre-post study](grid-presence-null-effect-vector-methods.md) — related
-- [Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions](interview-students-distributed-across-four-vector-methods.md) — related
+- [Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions](interview-students-distributed-across-four-vector-methods.md) — related
 - [Students using the components method persisted with it even when the question did not provide a grid](components-method-persists-without-grid.md) — related
 - [Students tend to choose one vector addition solution method and apply it across different representations of the question](students-stick-to-one-vector-addition-method-across-representations.md) — a broader claim this one bears on
 - [The only student who changed methods switched from bisector to head-to-tail and attributed the switch to recall of the classroom-taught method](student-h-switched-methods-citing-classroom-method.md) — reports the opposite

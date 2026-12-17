@@ -65,7 +65,7 @@ Chi-square comparison of clinical-training participation by EBM training status 
 
 ## Related Claims
 - [Prior EBM training is associated with higher self-rated EBM skills across all skill domains among Palestinian medical students](ebm-training-higher-self-rated-skills-palestinian-students.md) — related
-- [Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals](hospital-level-stratified-picc-knowledge-factors.md) — related
+- [In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested](hospital-level-stratified-picc-knowledge-factors.md) — related
 - [Palestinian medical students understand basic EBM terms better than advanced appraisal-related terms, and prior EBM training is associated with higher knowledge of most terms](ebm-terminology-gradient-basic-advanced-palestinian-students.md) — related
 - [Palestinian medical students hold positive attitudes towards EBM, with an attitude-competency gap and only one attitude item differing significantly by training status](positive-ebm-attitudes-attitude-competency-gap.md) — related
 - [Palestinian medical students report limited access to paid databases, funding, and mentorship as barriers to EBM engagement](structural-barriers-ebm-palestinian-students.md) — related

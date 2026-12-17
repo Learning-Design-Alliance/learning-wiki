@@ -66,5 +66,5 @@ Same end-of-semester questionnaire (F2, N = 7): students stated that the interac
 
 ## Related Claims
 - [None of the interactive elements helped a majority of students assess the limitations of the applied methods — the only queried learning objective not supported](interactive-elements-fail-method-limitations-objective.md) — related
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with the worksheet-supported exam question answered about two-thirds correctly versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](research-proposal-participation-and-insights.md) — related

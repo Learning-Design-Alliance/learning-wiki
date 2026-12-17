@@ -44,7 +44,7 @@ The article recommends structuring instructional lab experiments as economical, 
 
 - [The article reports, citing Corter and colleagues, that remote hands-on lab experiments are at least as effective as traditional brick-and-mortar labs for student learning](../claims/remote-hands-on-labs-at-least-as-effective-corter.md) [+W]
 - [A low-cost hybrid Modern Optics lab at the University of Georgia used under-$5 kits and student smartphones to run five remote core labs, with results consistently reliable especially for polarization and diffraction](../claims/uga-hybrid-optics-lab-five-dollar-kits.md) [+M]
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](../claims/lab2go-home-covid-low-cost-experiments.md) [+W]
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](../claims/lab2go-home-covid-low-cost-experiments.md) [+W]
 
 ## Related Strategies
 

@@ -42,7 +42,7 @@ The article recommends adopting RCDP in nursing education because it provides im
 - confidence in critical care situations
 
 ### Affordances
-- [Rapid Cycle Deliberate Practice](../designs/rapid-cycle-deliberate-practice.md)
+- [Rapid Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md)
 
 ## Claims
 

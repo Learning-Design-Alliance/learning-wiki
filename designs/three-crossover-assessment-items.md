@@ -53,4 +53,4 @@ Three assessment items operationalize the crossover framework: a qualitative jud
 -
 
 ## Key Sources
-- Kuo, E., Hull, M. M., Elby, A., & Gupta, A. (2019). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics. https://doi.org/10.1103/PhysRevPhysEducRes.15.020111
+- Kuo, E., Hull, M. M., Elby, A., & Gupta, A. (2019). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics. [doi:10.48550/arXiv.1903.05596](https://doi.org/10.48550/arXiv.1903.05596)

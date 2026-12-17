@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: duff-fiona-j-2014
     resource: "https://doi.org/10.1111/jcpp.12257"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At t2, controlling for baseline, the Experimental group showed statistically significant but small effects on letter knowledge and early word reading, and small-to-moderate effects on phoneme awareness and taught vocabulary. [→ Duff Fiona J 2014](#duff-fiona-j-2014)
@@ -38,7 +39,7 @@ Duff Fiona J, Hulme Charles, Grainger Katy, Hardwick Samantha J, Miles Jeremy NV
 
 `q3 · i?` · `causal · r2`
 
-Randomised controlled trial comparing Experimental (18 weeks intervention) vs Waiting Control groups at t2 with ANCOVA regression models, bootstrapped with 1,000 replications, in a full sample of 77 Experimental and 68 Control children with complete data. The article reports "statistically significant but small effects3 on letter knowledge" and small-to-moderate effects on phoneme awareness and taught vocabulary; no effect sizes beyond those plotted in Figure 2 are printed in text.
+Randomised controlled trial (Experimental group: 18 weeks of intervention; Waiting Control: 9 weeks of classroom teaching, then 9 weeks of intervention) compared at t2, when the Experimental group had received 9 weeks of intervention and the Control group none, with ANCOVA regression models, bootstrapped with 1,000 replications, in a full sample of 77 Experimental and 68 Control children with complete data. The article reports "statistically significant but small effects3 on letter knowledge" and small-to-moderate effects on phoneme awareness and taught vocabulary; the per-measure effect sizes are plotted in Figure 2, and a path model on latent word-level reading gave d = 0.10 at t2 (and d = 0.04 at t3), described as no reliable effect.
 
 > "There are statistically significant but small effects3 on letter knowledge and early word reading, and small-to-moderate effects on phoneme awareness and taught vocabulary."
 

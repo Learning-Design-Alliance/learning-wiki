@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students
-description: Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students
+title: Omani students taught with the 3D-lab improved in achievement from pretest to posttest, as did control-group students; no between-group achievement test is reported
+description: Omani students taught with the 3D-lab improved in achievement from pretest to posttest, as did control-group students; no between-group achievement test is reported
 id: 3dl-achievement-favors-experimental-group-oman
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: ali-al-musawi-2017
     resource: "https://doi.org/10.11114/jets.v5i11.2743"
@@ -20,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students
+# Omani students taught with the 3D-lab improved in achievement from pretest to posttest, as did control-group students; no between-group achievement test is reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a pre-post test control group design, student achievement differed statistically significantly in favor of the experimental (3D-lab) group. [→ Ali Al Musawi 2017](#ali-al-musawi-2017)
+`q2 i?` In a pre-post test control group design, both the 3D-lab group (12.54 to 16.02) and the control group (11.02 to 15.85) improved significantly on the achievement test in paired t-tests; the abstract states differences favoured the experimental group, but no between-group achievement test is reported. [→ Ali Al Musawi 2017](#ali-al-musawi-2017)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Ali Al Musawi, Abdullah Ambusaidi, Sulaiman Al-Balushi, Mohamed Al-Sinani, Kholo
 
 `q2 · i?` · `causal · r?`
 
-The study used a pre-post test control group design with four research tools to compare Omani basic education students taught with the 3D-lab against controls; findings show "statistically significant differences in student achievement in favor of the experimental group." No effect size is printed.
+The study used a pre-post test control group design with four research tools to compare Omani basic education students taught with the 3D-lab against controls; the abstract states "statistically significant differences in student achievement in favor of the experimental group." The results section reports only within-group paired t-tests: both the experimental group (overall 12.54 to 16.02) and the control group (11.02 to 15.85) improved significantly, and no between-group test of achievement is reported. The printed effect size, η² = 0.486 ("large"), is for the experimental group's own pre-to-post improvement, not a comparison with the control group, so no effect of the 3D-lab over control is established.
 
 > "Four research tools in a Pre-Post Test Control Group Design, findings show statistically significant differences in student achievement in favor of the experimental group."
 

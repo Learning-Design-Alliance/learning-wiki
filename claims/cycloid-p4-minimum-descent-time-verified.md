@@ -1,18 +1,18 @@
 ---
 type: claim
-title: Students experimentally identify the cycloid path (P4) as the minimum-time descent, with times decreasing from P1 to P4 and increasing again from P5 to P8
-description: Students experimentally identify the cycloid path (P4) as the minimum-time descent, with times decreasing from P1 to P4 and increasing again from P5 to P8
+title: In the authors' proposed freshman-lab cycloid experiment, the cycloid path (P4) gives the minimum descent time, with times decreasing from P1 to P4 and increasing again from P5 to P8
+description: In the authors' proposed freshman-lab cycloid experiment, the cycloid path (P4) gives the minimum descent time, with times decreasing from P1 to P4 and increasing again from P5 to P8
 id: cycloid-p4-minimum-descent-time-verified
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2017
+newest_evidence: 2018
 sources:
   - id: r-akoglu-2017
     resource: "https://doi.org/10.3906/fiz-1711-5"
-    title: "R. Akoglu, S. Habib Mazharimousavi, and M. Halilsoy. (2017). Cycloid Experiment for freshmen physics labs. [doi:10.3906/fiz-1711-5](https://doi.org/10.3906/fiz-1711-5)"
+    title: "R. Akoglu, S. Habib Mazharimousavi, and M. Halilsoy. (2018). Cycloid Experiment for freshmen physics labs. *Turkish Journal of Physics, 42*, 84–88. [doi:10.3906/fiz-1711-5](https://doi.org/10.3906/fiz-1711-5)"
     author: R. Akoglu, S. Habib Mazharimousavi, and M. Halilsoy
     q: 2
     i: "?"
@@ -20,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Students experimentally identify the cycloid path (P4) as the minimum-time descent, with times decreasing from P1 to P4 and increasing again from P5 to P8
+# In the authors' proposed freshman-lab cycloid experiment, the cycloid path (P4) gives the minimum descent time, with times decreasing from P1 to P4 and increasing again from P5 to P8
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Descent times across eight paths reach a minimum at the cycloid-shaped path P4 (0.652 s), rising on either side. [→ R. Akoglu 2017](#r-akoglu-2017)
@@ -33,7 +33,7 @@ sources:
 
 ### R. Akoglu 2017
 
-R. Akoglu, S. Habib Mazharimousavi, and M. Halilsoy. (2017). Cycloid Experiment for freshmen physics labs. [doi:10.3906/fiz-1711-5](https://doi.org/10.3906/fiz-1711-5)
+R. Akoglu, S. Habib Mazharimousavi, and M. Halilsoy. (2018). Cycloid Experiment for freshmen physics labs. *Turkish Journal of Physics, 42*, 84–88. [doi:10.3906/fiz-1711-5](https://doi.org/10.3906/fiz-1711-5)
 
 `q2 · i?` · `design · r2`
 

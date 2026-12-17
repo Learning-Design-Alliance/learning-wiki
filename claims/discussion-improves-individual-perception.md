@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: frith-chris-d-2012
     resource: "https://doi.org/10.1098/rstb.2012.0123"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants who interacted with a partner showed rapid individual improvement and performed significantly better than non-interacting participants on the same task. [→ Frith Chris D 2012](#frith-chris-d-2012)
@@ -37,7 +38,7 @@ Frith Chris D. (2012). The role of metacognition in human social interactions. P
 
 `q2 · i?` · `review · r2`
 
-An experiment (as reviewed here, citing work 56) comparing individuals who interacted and discussed confidence with those performing the same odd-ball task alone. The review reports significantly better individual performance among interacting participants.
+A review article, not the primary report: it summarizes an experiment by others (its reference 56) comparing individuals who interacted and discussed confidence with those performing the same odd-ball task alone. The review reports significantly better individual performance among interacting participants.
 
 > "Participants engaged in an interaction showed a rapid improvement in individual performance and performed significantly better than participants who performed the same task but did not interact with one another"
 

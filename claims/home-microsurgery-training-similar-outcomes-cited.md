@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: golash-vidushi-2021
     resource: "https://doi.org/10.4103/ijo.IJO_242_21"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The article reports, citing a randomized controlled trial, that home microsurgical training using an iPad or jeweller's microscope produced similar outcomes in time for suture placement, anastomosis formation, and anastomosis leak rate compared with a laboratory microscope. [→ Golash Vidushi 2021](#golash-vidushi-2021)
@@ -56,7 +57,7 @@ Golash Vidushi, Kaur Simerdip, Naveed Hasan, Nanavaty Mayank A. (2021). Low-tech
 
 `q2 · i?` · `design · r1`
 
-The article reports, citing a study in minimal-access surgical simulation comparing unstructured (unsupervised, home-environment) and structured learning among surgical residents, that "there was no significant difference between the two groups in skill acquisition and technical proficiency". No effect size is printed; equivalence was not tested.
+The article reports, citing a study in minimal-access surgical simulation comparing unstructured (unsupervised, home-environment) and structured learning among surgical residents, that "there was no significant difference between the two groups in skill acquisition and technical proficiency". No effect size is printed, and a non-significant difference does not by itself show that the two forms of training are equivalent.
 
 > "The data revealed that there was no significant difference between the two groups in skill acquisition and technical proficiency."
 

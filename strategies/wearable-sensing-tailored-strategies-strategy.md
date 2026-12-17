@@ -47,7 +47,7 @@ The article proposes using unobtrusive physiological sensing (EDA and HR via wri
 - [Chest-worn ECG provides the strongest cardiac-sensing performance for attention-difficulty prediction, and fusing all cardiac streams does not improve upon chest ECG alone](../claims/chest-ecg-strongest-cardiac-engagement-signal.md) [+W]
 - [Static HRV devices were associated with high-correlation studies, while wristband and chest belt wearables showed no significant difference in correlation levels](../claims/hrv-device-accuracy-static-vs-wearable.md) [+W]
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](../claims/sensor-stream-performance-non-monotonic.md) [+W]
-- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable sensing](../claims/edugage-modality-aware-model-outperforms-baselines.md) [+W]
+- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable and camera-based sensing](../claims/edugage-modality-aware-model-outperforms-baselines.md) [+W]
 
 ## Related Strategies
 

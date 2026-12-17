@@ -22,7 +22,7 @@ A measurement strategy in which learners are first trained for about 30 minutes 
 - **Informed rating procedure: CLT training followed by direct load-type ratings**: A measurement strategy in which learners are first trained for about 30 minutes in CLT concepts via lecture, examples, and a written summary booklet they may consult, then rate learning scenarios with three direct items ("During this task, ICL was…", ECL, GCL) plus a Paas mental-effort item on 7-point scales. Study 1 showed it validly differentiates load types, but the article concludes it "seems not economic and feasible for larger studies and a standardized training would be necessary." (Klepsch M et al. (2017))
 
 ### Claims
-- [Informed rating after CLT training validly differentiates intrinsic, extraneous, and germane cognitive load across learning scenarios](../claims/informed-rating-valid-differentiated-load.md) [+M]
+- [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](../claims/informed-rating-valid-differentiated-load.md) [+M]
 
 ## Related Research Methods
 -

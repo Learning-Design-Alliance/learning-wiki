@@ -9,6 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: man-su-2025
     resource: "https://doi.org/10.1038/s41539-025-00366-7"
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Two-way ANOVA found no significant main effects of condition or prior knowledge, nor an interaction, on students' frequency of engaging with optional tasks (overall M = 55% of opportunities). [→ Man Su 2025](#man-su-2025)
-`q2 i?` Descriptively, choice frequency was higher for LPK students in the Non-Agent condition but higher for HPK students in the Agent condition. [→ Man Su 2025 (2)](#man-su-2025-2)
+`q2 i?` Descriptively, choice frequency was higher for LPK students in the Non-Agent condition but higher for HPK students in the Agent condition; neither the interaction nor any post-hoc pairwise comparison was significant. [→ Man Su 2025 (2)](#man-su-2025-2)
 
 ## Evidence
 
@@ -56,7 +57,7 @@ Man Su, Belle Dang, Andy Nguyen & Tomohiro Nagashima. (2025). Choice-making in a
 
 `q2 · i?` · `causal · r2`
 
-A descriptive pattern visualized in Fig. 1d and reported from Table 2: the LPK-over-HPK ordering in the Non-Agent condition reversed in the Agent condition; these contrasts were not statistically tested.
+A descriptive pattern visualized in Fig. 1d and reported from Table 2: the LPK-over-HPK ordering in the Non-Agent condition reversed in the Agent condition. The interaction was tested and not significant (F(1, 45) = 0.93, p = 0.341), and Tukey-adjusted post-hoc pairwise comparisons "showed no statistically significant differences between groups", so the reversal is descriptive only.
 
 > "choice frequency was higher for LPK students in the Non-Agent condition, but this pattern reversed in the Agent condition, where HPK students showed higher choice frequency."
 

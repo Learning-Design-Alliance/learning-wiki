@@ -48,4 +48,4 @@ Correctness functioned as a preliminary filter in the instructor survey of 257 M
 ## Related Claims
 - [Most LLM-generated MCQs from video transcripts met established quality criteria, with 84.05% rated clear, 86.38% containing plausible distractors, and 93.39% directly answerable](llm-mcq-video-quality-ratings-majority-clear.md) — related
 - [The most frequent formal flaw was an unfocused stem (IWF 13, 31.13% of items), usually from indefinite-article wording, though instructors judged such items still usable](iwf13-unfocused-stem-indefinite-article.md) — related
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related

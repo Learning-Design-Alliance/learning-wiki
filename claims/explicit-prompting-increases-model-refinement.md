@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit prompting increases the tendency of students to refine their measurement models to reconcile with measurement
-description: Explicit prompting increases the tendency of students to refine their measurement models to reconcile with measurement
+title: Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course
+description: Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course
 id: explicit-prompting-increases-model-refinement
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: h-j-lewandowski-and-noah-finkelstein-2015
     resource: "https://doi.org/10.1119/perc.2015.pr.043"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Explicit prompting increases the tendency of students to refine their measurement models to reconcile with measurement
+# Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · H. J. Lewandowski and Noah Finkelstein 2015: the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims
@@ -46,7 +47,7 @@ Same quasi-experimental comparison of coded write-ups (traditional N = 47, trans
 
 
 ## Related Claims
-- [Explicit prompting in lab guides increases the likelihood that students identify discrepancies between measurement and model in a voltage-divider experiment](explicit-prompting-increases-discrepancy-identification.md) — related
+- [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
 - [With explicit prompting, students universally engage in the expert-like practice of refining measurement models](universal-engagement-with-prompting.md) — possibly the same claim (merge candidate)
 - [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](students-do-not-resolve-discrepancies-unprompted.md) — related
-- [Students in the transformed course show preliminary evidence of internalizing modeling practices in later weeks without explicit prompts](preliminary-internalization-later-weeks.md) — related
+- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](preliminary-internalization-later-weeks.md) — related

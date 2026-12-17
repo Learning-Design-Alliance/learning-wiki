@@ -35,5 +35,5 @@ The Help Tutor is a modular plug-in agent developed by Aleven et al. that monito
 
 ## Key Sources
 - Aleven, V., McLaren, B., Roll, I., & Koedinger, K. (2006). Toward Meta-cognitive Tutoring: A Model of Help-Seeking with a Cognitive Tutor. International Journal of Artificial Intelligence in Education 16, 101-130. https://content.iospress.com/journals/international-journal-of-artificial-intelligence-in-education
-- Roll, I., Aleven, V., McLaren, B. M., & Koedinger, K. R. (2011). Improving students' help-seeking skills using metacognitive feedback in an intelligent tutoring system. Learning and Instruction, 21(2), 267-280. https://doi.org/10.1016/j.learninstruc.2010.09.003
+- Roll, I., Aleven, V., McLaren, B. M., & Koedinger, K. R. (2011). Improving students' help-seeking skills using metacognitive feedback in an intelligent tutoring system. Learning and Instruction, 21(2), 267-280. https://doi.org/10.1016/j.learninstruc.2010.07.004
 - Vincent Aleven, Bruce McLaren, Ido Roll, Kenneth Koedinger. (2006). Toward Meta-cognitive Tutoring: A Model of Help-Seeking with a Cognitive Tutor. International Journal of Artificial Intelligence in Education 16, 101-130. https://www.iospress.com

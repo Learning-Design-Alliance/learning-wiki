@@ -46,5 +46,5 @@ A five-item questionnaire administered in Arabic to the 15 experimental-group pa
 
 ## Related Claims
 - [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](whatsapp-voice-messages-outperform-text-verbal-interaction.md) — related
-- [Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners](whatsapp-voice-chat-improves-speaking-proficiency.md) — related
+- [B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally](whatsapp-voice-chat-improves-speaking-proficiency.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related

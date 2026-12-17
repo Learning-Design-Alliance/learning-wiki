@@ -31,7 +31,7 @@ An open learning-analytics software platform developed by the article's authors 
 ### Claims
 - [High-fidelity prototype evaluation found the form-like structure frustrating; a guided progressive-disclosure design replaced it](../claims/form-like-structure-frustration-guided-progression.md) [+W]
 - [Low-fidelity prototype evaluation found initial UI options overwhelming and checkbox selections unintuitive](../claims/paper-prototype-overwhelming-options-feedback.md) [+W]
-- [Supporting user interaction and control in the indicator implementation process positively affects transparency, trust, satisfaction, and acceptance in LA](../claims/ssla-user-control-improves-transparency-trust-acceptance.md) [+W]
+- [In a qualitative user study, participants' accounts suggest that user interaction and control in the indicator implementation process can support transparency, trust, satisfaction, and acceptance in LA](../claims/ssla-user-control-improves-transparency-trust-acceptance.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -70,7 +70,7 @@ The Indicator Editor is a no-code, low-cost, interactive LA tool implemented in 
 
 - [High-fidelity prototype evaluation found the form-like structure frustrating; a guided progressive-disclosure design replaced it](../claims/form-like-structure-frustration-guided-progression.md) [+W]
 - [Low-fidelity prototype evaluation found initial UI options overwhelming and checkbox selections unintuitive](../claims/paper-prototype-overwhelming-options-feedback.md) [+W]
-- [Supporting user interaction and control in the indicator implementation process positively affects transparency, trust, satisfaction, and acceptance in LA](../claims/ssla-user-control-improves-transparency-trust-acceptance.md) [+W]
+- [In a qualitative user study, participants' accounts suggest that user interaction and control in the indicator implementation process can support transparency, trust, satisfaction, and acceptance in LA](../claims/ssla-user-control-improves-transparency-trust-acceptance.md) [+W]
 
 ## Related Elements
 - 

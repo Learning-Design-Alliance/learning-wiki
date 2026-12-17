@@ -48,7 +48,7 @@ Results I subsection on self-directed learning and peer interaction, from the in
 - [Digital Literacy](../learner-variables/digital-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence](project-based-courses-drive-first-pcl-transition.md) — related
+- [Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements](project-based-courses-drive-first-pcl-transition.md) — related
 - [Computational physics master's students undergo two distinct competence transitions: one triggered by project-based computational courses and a second, smaller one during professional collaborative research in thesis work](two-transitions-novice-to-journeyman-computational-physics.md) — related
 - [Most quantum companies provide no formal training structure, relying on on-the-job learning through independent study, mentoring, and online resources](informal-on-the-job-training-quantum-industry.md) — related
 - [Teamwork, collaborative work, interactivity, and networking are the most frequently reported physician facilitators of SDL, while medicine's on-the-job learning culture is the most cited social-influences barrier](social-influences-teamwork-facilitates-sdl.md) — related

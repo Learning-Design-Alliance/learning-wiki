@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a nationally representative study of 14,639 10th-graders, more positive perceived teacher–student relationships were associated with significantly higher math self-efficacy and intrinsic motivation, which correlated positively with math achievement. [→ Fitz 2025](#fitz-2025)
-`q2 i?` In a study of nearly 20,000 9th-graders, students reported greater mathematics identity when teachers valued student ideas, treated students fairly, and communicated that mistakes are OK; mathematics identity mediated the relationship–achievement association. [→ Fitz 2025 (2)](#fitz-2025-2)
+`q2 i?` A research overview reports that in a nationally representative study of 14,639 10th-graders, more positive perceived teacher–student relationships were associated with significantly higher math self-efficacy and intrinsic motivation, which correlated positively with math achievement. [→ Fitz 2025](#fitz-2025)
+`q2 i?` A research overview reports that in a study of nearly 20,000 9th-graders, students reported greater mathematics identity when teachers valued student ideas, treated students fairly, and communicated that mistakes are OK; mathematics identity mediated the relationship–achievement association. [→ Fitz 2025 (2)](#fitz-2025-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Fitz, J. (with Price, H.). (2025). Positive conditions for mathematics learning:
 
 `q2 · i?` · `associational · r?`
 
-Large-scale nationally representative correlational study of 10th-graders; students with more positive relationship perceptions reported "significantly higher levels of self-efficacy and intrinsic motivation in math" than peers with less positive perceptions; no effect size printed.
+This Learning Policy Institute research overview summarises (its note 31) a large-scale nationally representative correlational study of 10th-graders that it does not itself conduct; in that study, students with more positive relationship perceptions reported "significantly higher levels of self-efficacy and intrinsic motivation in math" than peers with less positive perceptions; no effect size printed.
 
 > "In a large-scale nationally representative study of 14,639 10th-graders, students with more positive perceptions of their teacher–student relationships reported significantly higher levels of self-efficacy and intrinsic motivation in math than their peers who reported less positive teacher–student relationships."
 
@@ -56,7 +56,7 @@ Fitz, J. (with Price, H.). (2025). Positive conditions for mathematics learning:
 
 `q2 · i?` · `associational · r2`
 
-Nationally representative study of nearly 20,000 9th-graders by Luis Miguel Fernández and colleagues; mathematics identity, shaped by teacher practices such as communicating that "mistakes are OK so long as all students learn," mediated the association between teacher relationships and math achievement.
+This Learning Policy Institute research overview summarises (its notes 36–37) a nationally representative study of nearly 20,000 9th-graders by Luis Miguel Fernández and colleagues, which it did not itself conduct; in that study, mathematics identity, shaped by teacher practices such as communicating that "mistakes are OK so long as all students learn," mediated the association between teacher relationships and math achievement.
 
 > "In this study, students’ mathematics identity mediated the association between students’ positive teacher relationships and their math achievement."
 

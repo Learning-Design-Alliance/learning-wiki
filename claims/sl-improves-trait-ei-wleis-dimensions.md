@@ -50,5 +50,5 @@ Mixed between-within ANOVA analysis contrasting students who completed the six-m
 
 ## Related Claims
 - [WLEIS and ARP scores did not differ significantly by gender, years of study or age in either group](no-demographic-differences-ei-aq-scores.md) — related
-- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](sl-improves-adversity-quotient-co2re.md) — related
+- [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](sl-improves-adversity-quotient-co2re.md) — related
 - [Self-emotional appraisal is the emotional intelligence dimension most strongly correlated with humanistic care competence (r = 0.402)](self-emotional-appraisal-strongest-correlation.md) — related

@@ -54,7 +54,7 @@ Checklist-item analysis in the ten-caregiver pilot, where a successful attempt i
 - [Participants who first trained with visible RFM feedback maintained high ventilation performance after feedback removal, suggesting a carry-over learning effect](rfm-carryover-learning-effect-after-feedback-removal.md) — related
 - [Some PBLS steps, including calling for help and checking for clear signs of life, did not reach statistical significance after training](some-pbls-steps-not-statistically-significant.md) — related
 - [The one-step checklist item for checking chest expansion showed no statistically significant change from pre-test to post-test in one group after training, with no comparison group](chest-expansion-check-not-significant.md) — related
-- [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](simulation-pbls-increases-caregiver-confidence.md) — related
+- [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](simulation-pbls-increases-caregiver-confidence.md) — related
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](simulation-pbls-improves-specific-pbls-steps.md) — related
 - [Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles](real-time-feedback-improves-compression-30-2-cycles.md) — a narrower finding that bears on this claim
 - [Step-level OSCE checklist performance is similar between video and simulation groups after Bonferroni correction](bls-osce-step-level-no-group-differences.md) — related

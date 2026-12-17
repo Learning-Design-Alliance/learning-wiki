@@ -26,7 +26,7 @@ Digalo is a graphical computer-supported collaborative-learning and argumentatio
 
 - [Using graphical tools within a phased activity can enhance learners' dialogical skills, as illustrated with Digalo](../claims/graphical-tools-phased-activity-enhance-dialogical-skills.md) [+M]
 - [The two phases of the argumentative task required different organizing principles, and groups changed or failed to change accordingly](../claims/two-phases-require-different-principles.md) [~W]
-- [Weak initial organization enables experimentation with alternative graphical organizing principles](../claims/weak-organization-enables-principle-experimentation.md) [+W]
+- [In one group of an exploratory case study, weak initial organization of a shared workspace let a student experiment with alternative graphical organizing principles](../claims/weak-organization-enables-principle-experimentation.md) [+W]
 
 ## Related Products and Programmes
 -

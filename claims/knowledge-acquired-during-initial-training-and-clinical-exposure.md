@@ -47,7 +47,7 @@ Survey query regarding provenance of knowledge necessary for handling the design
 
 ## Related Claims
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](heterogeneous-self-perceived-competence-pediatric-scenarios.md) — related
-- [More than 70% of participants advocated for structured, mandatory, and simulation-based pediatric training](majority-advocate-mandatory-simulation-based-pediatric-training.md) — related
+- [More than 70% of surveyed prehospital emergency physicians advocated mandatory, regular practical training in pediatric emergency medicine](majority-advocate-mandatory-simulation-based-pediatric-training.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](pbl-adoption-barriers-chinese-pediatric-education.md) — related
 - [Low-cost simulation studies in nursing most frequently target specific clinical competencies (79.5%), with obstetric and neonatal emergency management the single largest group](scoping-review-low-cost-simulation-competency-coverage.md) — related

@@ -13,7 +13,7 @@ recheck_by: 2028
 sources:
   - id: hassam-tahir-2025
     resource: "https://doi.org/10.1109/abc64332.2025.11118419"
-    title: "Hassam Tahir, Faizan Faisal, Fady Alnajjar, Muhammad Imran Taj, Lucia Gordon, Aila Khan, Michael Lwin, Omar Mubin. (2025). Dynamic Framework for Collaborative Learning: Leveraging Advanced LLM with Adaptive Feedback Mechanisms. arXiv. [doi:10.1109/abc64332.2025.11118419](https://doi.org/10.1109/abc64332.2025.11118419)"
+    title: "Hassam Tahir, Faizan Faisal, Fady Alnajjar, Muhammad Imran Taj, Lucia Gordon, Aila Khan, Michael Lwin, Omar Mubin. (2025). Dynamic Framework for Collaborative Learning: Leveraging Advanced LLM with Adaptive Feedback Mechanisms. In *2025 International Conference on Activity and Behavior Computing (ABC)*; preprint arXiv:2601.21344. [doi:10.1109/abc64332.2025.11118419](https://doi.org/10.1109/abc64332.2025.11118419)"
     author: Hassam Tahir, Faizan Faisal, Fady Alnajjar, Muhammad Imran Taj, Lucia Gordon, Aila Khan, Michael Lwin, Omar Mubin
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Hassam Tahir 2025
 
-Hassam Tahir, Faizan Faisal, Fady Alnajjar, Muhammad Imran Taj, Lucia Gordon, Aila Khan, Michael Lwin, Omar Mubin. (2025). Dynamic Framework for Collaborative Learning: Leveraging Advanced LLM with Adaptive Feedback Mechanisms. arXiv. [doi:10.1109/abc64332.2025.11118419](https://doi.org/10.1109/abc64332.2025.11118419)
+Hassam Tahir, Faizan Faisal, Fady Alnajjar, Muhammad Imran Taj, Lucia Gordon, Aila Khan, Michael Lwin, Omar Mubin. (2025). Dynamic Framework for Collaborative Learning: Leveraging Advanced LLM with Adaptive Feedback Mechanisms. In *2025 International Conference on Activity and Behavior Computing (ABC)*; preprint arXiv:2601.21344. [doi:10.1109/abc64332.2025.11118419](https://doi.org/10.1109/abc64332.2025.11118419)
 
 `q1 · i?` · `design · r2`
 

@@ -40,7 +40,7 @@ The article's forward-looking research recommendation follows from its single-gr
 
 - [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](../claims/general-characteristics-no-confounding-effects.md) [+W]
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](../claims/spbl-high-learning-satisfaction.md) [+W]
-- [Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study](../claims/spbl-increased-clinical-reasoning-scores.md) [+W]
+- [Third-year nursing students' clinical reasoning ability scores rose significantly over three S-PBL sessions, with no significant difference between the second and third, in one uncontrolled pre-post study](../claims/spbl-increased-clinical-reasoning-scores.md) [+W]
 - [After S-PBL, all post-test clinical reasoning scores were in the higher range of the achieving level (25 to < 35 points)](../claims/spbl-posttests-achieving-level.md) [+W]
 
 ## Related Strategies

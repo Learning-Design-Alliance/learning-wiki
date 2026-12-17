@@ -65,6 +65,6 @@ Motivating premise stated in the abstract: laboratory practice "is often neglect
 
 ## Related Claims
 - [Lab2Go expanded from a physics-only project in Lazio to further scientific disciplines and to additional INFN sections with schools across Italy](lab2go-expansion-disciplines-regions.md) — related
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](lab2go-home-covid-low-cost-experiments.md) — related
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](lab2go-home-covid-low-cost-experiments.md) — related
 - [Through Lab2Go, students learned to run an experiment, collect and analyse data, estimate experimental errors and compile a laboratory report](lab2go-students-experimental-skills.md) — a narrower finding that bears on this claim
 - [Testimonials collected from teachers and students indicate Lab2Go supported teachers in deepening curriculum topics and introducing others not planned by the school programme](lab2go-testimonials-teacher-support.md) — a narrower finding that bears on this claim

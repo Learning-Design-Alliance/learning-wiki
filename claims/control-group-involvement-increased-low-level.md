@@ -12,7 +12,7 @@ newest_evidence: 2018
 sources:
   - id: akyol-2018
     resource: "https://doi.org/10.12973/ijem.4.4.303"
-    title: "Akyol, T., & Erkan, S. (2018). The effects of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303"
+    title: "Akyol, T., & Erkan, S. (2018). The effect of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303"
     author: "Akyol, T., & Erkan, S."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Akyol 2018
 
-Akyol, T., & Erkan, S. (2018). The effects of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303
+Akyol, T., & Erkan, S. (2018). The effect of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303
 
 `q3 · i?` · `causal · r1`
 

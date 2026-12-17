@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-13
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2018
 sources:
   - id: wood-2017
     resource: "https://doi.org/10.1177/0022219416688170"
-    title: "Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K. (2017). Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students with Reading Disabilities? A Meta-Analysis. Journal of Learning Disabilities. https://doi.org/10.1177/0022219416688170"
+    title: "Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K. (2018). Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students with Reading Disabilities? A Meta-Analysis. Journal of Learning Disabilities. https://doi.org/10.1177/0022219416688170"
     author: "Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K."
     q: 3
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` What was read aloud, oral modality type, reading material difficulty, intervention vs. compensation, ability to repeat, decoding needed, and grade level did not significantly moderate effects. [→ Wood 2017](#wood-2017)
@@ -33,7 +33,7 @@ sources:
 
 ### Wood 2017
 
-Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K. (2017). Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students with Reading Disabilities? A Meta-Analysis. Journal of Learning Disabilities. https://doi.org/10.1177/0022219416688170
+Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K. (2018). Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students with Reading Disabilities? A Meta-Analysis. Journal of Learning Disabilities. https://doi.org/10.1177/0022219416688170
 
 `q3 · i?` · `quant-synthesis · r3`
 

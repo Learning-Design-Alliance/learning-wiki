@@ -37,7 +37,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Across six additional subjects, teaching outcomes rank Mathematics, History, and Politics strongest, Geography and Biology intermediate, and Physics and Chemistry weakest. [→ Zheng Li 2026](#zheng-li-2026)
+`q2 i?` Across mathematics (evaluated separately) and six additional subjects, the authors rank teaching outcomes for Mathematics, History, and Politics strongest, Geography and Biology intermediate, and Physics and Chemistry weakest. [→ Zheng Li 2026](#zheng-li-2026)
 `q2 i?` In physics and chemistry, teaching often fails to help or even hurts: e.g., Qwen3-235B shows -6.30 accuracy change in Chemistry and -5.65 in Physics versus gains in Politics and History. [→ Zheng Li 2026 (2)](#zheng-li-2026-2)
 
 ## Evidence
@@ -48,7 +48,7 @@ Zheng Li, Siyao Song, Jingyuan Ma, Rui Li, Ying Zeng, Minghao Li, Zhifang Sui. (
 
 `q2 · i?` · `causal · r2`
 
-Cross-domain experiment (Table 4) evaluating teacher agents on Biology, Chemistry, Physics, Politics, History, and Geography subsets, showing "substantial variation in teaching outcomes across domains" and domain dependence of LLM teaching capability.
+Cross-domain experiment (Table 4) evaluating teacher agents on Biology, Chemistry, Physics, Politics, History, and Geography subsets, read beside the separate mathematics experiment (Table 2), showing "substantial variation in teaching outcomes across domains" and domain dependence of LLM teaching capability.
 
 > "Across domains, we observe a clear performance ranking. Mathematics, History, and Politics exhibit the strongest teaching outcomes, followed by Geography and Biology, while Physics and Chemistry show the weakest performance."
 

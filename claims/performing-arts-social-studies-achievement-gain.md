@@ -56,5 +56,5 @@ Quasi-experimental pretest-posttest control group study with 5 experimental (n =
 - [Students judged mathematics unsuitable for performing-arts teaching (f = 13) while endorsing social studies, theology, science, Turkish, and English](student-views-subject-suitability-performing-arts.md) — related
 - [Fourth graders taught science and social studies through the project method achieved higher final-test knowledge than peers taught in the usual way](project-method-higher-final-knowledge-young-learners.md) — related
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
-- [Entrepreneurship Learning Model based on Construction Building Project produces significantly better vocational achievement than lecture method](construction-project-model-achievement-beats-lecture.md) — related
+- [In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture](construction-project-model-achievement-beats-lecture.md) — related
 - [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related

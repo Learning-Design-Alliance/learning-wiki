@@ -47,5 +47,5 @@ Paired t-test comparison of e-test scores across the three tests of a randomised
 ## Related Claims
 - [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — related
 - [Expectations that MC-Duell would activate students to study EbM more frequently and enjoyment declined after training](mc-duell-motivation-expectations-declined.md) — related
-- [Most medical students rejected competition in the gamified e-learning programme](students-rejected-competition-mc-duell.md) — related
+- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](students-rejected-competition-mc-duell.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related

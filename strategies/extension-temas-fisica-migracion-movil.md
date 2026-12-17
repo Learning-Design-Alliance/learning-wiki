@@ -42,7 +42,7 @@ Recomendación de trabajo a futuro del artículo: "También es posible incorpora
 
 ## Claims
 
-- [Todos los 10 estudiantes del curso de Física, sin experiencia previa de programación, terminaron su videojuego completo y sin errores tras 9 semanas de capacitación](../claims/diez-estudiantes-terminan-juego-serio-fisica.md) [+W]
+- [Estudiantes de Física sin experiencia previa de programación, capacitados en unas 9 semanas, crearon un juego serio en unas 20 semanas, con 100% de eficiencia terminal del proyecto](../claims/diez-estudiantes-terminan-juego-serio-fisica.md) [+W]
 
 ## Related Strategies
 - 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants"
-description: "A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants"
+title: Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)
+description: Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)
 id: sl-improves-adversity-quotient-co2re
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants
+# Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Chinese undergraduate students who completed the service learning programme had higher post-test scores than non-participants on control, origin and ownership, reach and endurance of adversity quotient, with no group difference at pre-test. [→ Hok-Ko Pong and Paul Lam 2023](#hok-ko-pong-and-paul-lam-2023)
+`q2 i?` Undergraduate business students at one Hong Kong university who chose to take part in the service learning programme (not randomly assigned) improved more from pre-test to post-test than non-participants on control, origin and ownership, reach and endurance of adversity quotient; the article says the groups did not differ at pre-test, though its Table 2 prints a significant pre-test difference on control (t = −2.016). [→ Hok-Ko Pong and Paul Lam 2023](#hok-ko-pong-and-paul-lam-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hok-Ko Pong and Paul Lam. (2023). The Effect of Service Learning on the Developm
 
 `q2 · i?` · `causal · r1`
 
-The mixed between-within ANOVA Time × Group interactions for the four ARP adversity quotient domains "kept significant when age and gender were controlled in the analyses"; post-hoc comparisons placed the experimental group higher at post-test but not at pre-test.
+The mixed between-within ANOVA Time × Group interactions for the four ARP adversity quotient domains "kept significant when age and gender were controlled in the analyses"; post-hoc comparisons placed the experimental group higher at post-test. The article says the groups did not differ at pre-test, but its Table 2 prints a significant pre-test difference on control (t = −2.016), with the experimental group lower (3.12 against 3.24).
 
 > "control, F (1270) = 31.549, p < 0.001; origin and ownership, F (1270) = 26.537, p < 0.001; reach, F (1270) = 31.452, p < 0.001 and endurance, F (1270) = 28.724, p < 0.001 of AQ kept significant when age and gender were controlled in the analyses."
 

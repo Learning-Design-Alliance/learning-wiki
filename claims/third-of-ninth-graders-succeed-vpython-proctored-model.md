@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Roughly a third of 9th-grade Modeling Instruction students successfully complete an unaided VPython computational model of a baseball in motion
-description: Roughly a third of 9th-grade Modeling Instruction students successfully complete an unaided VPython computational model of a baseball in motion
+title: Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion
+description: Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion
 id: third-of-ninth-graders-succeed-vpython-proctored-model
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: john-m-aiken-2012
     resource: "https://doi.org/10.1063/1.4789648"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Roughly a third of 9th-grade Modeling Instruction students successfully complete an unaided VPython computational model of a baseball in motion
+# Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After computational instruction, roughly a third of students in two 9th-grade physics classrooms successfully constructed a new computational model individually without aid. [→ John M. Aiken 2012](#john-m-aiken-2012)
+`q2 i?` After computational instruction, roughly a third of students in two 9th-grade physics classrooms successfully constructed a new computational model individually without instructor aid, working from a provided program scaffold and a Code Checking Case giving the correct final position and velocity. [→ John M. Aiken 2012](#john-m-aiken-2012)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ John M. Aiken, Marcos D. Caballero, Scott S. Douglas, John B. Burk, Erin M. Scan
 
 `q2 · i?` · `design · r2`
 
-Proctored VPython assignment in two 9th-grade classrooms (total 32 students), completed individually without instructor aid on an online homework system; the article reports "r oughly a third of students were able to successfully complete" the new-system model.
+Proctored VPython assignment in two 9th-grade classrooms (total 32 students), completed individually without instructor aid on an online homework system, starting from a provided program scaffold (modules, objects and loop structure) and with a "Code Checking Case" giving the correct final position and velocity; the article reports "r oughly a third of students were able to successfully complete" the new-system model.
 
 > "After instruction, r oughly a third of students were able to successfully complete an individual assessment in which they constructed a model of a new physical system ."
 

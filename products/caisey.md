@@ -22,7 +22,7 @@ CAiSEY is a purpose-built voice-based AI discussion-partner platform developed a
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [After a second assigned use of a voice-based AI discussion partner, students make about 31% more voluntary contributions in later class sessions](../claims/caisey-second-use-raises-voluntary-participation.md) [+M]
+- [A second assigned opportunity to use a voice-based AI discussion partner increases voluntary contributions in later class sessions, by roughly 31% of the mean for students whose qualifying use followed assignment](../claims/caisey-second-use-raises-voluntary-participation.md) [+M]
 - [Later CAiSEY use raises students' self-reported comfort speaking up and perceived learning, but not focus or motivation](../claims/caisey-raises-comfort-and-perceived-learning.md) [+M]
 
 ## Related Products and Programmes

@@ -46,7 +46,7 @@ Self-administered 7-point Likert questionnaire before and after TBL in the same 
 
 ## Related Claims
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
-- [TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
+- [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
 - [TBL is associated with improved teamwork measures, including higher team emotional intelligence after clerkship and improved perceived value of team work](tbl-clinical-teamwork-emotional-intelligence-gains.md) — related
 - [In situ simulated emergency training added to routine training raises self-rated clinical reasoning in junior nurses](in-situ-set-improves-clinical-reasoning-junior-nurses.md) — related
 - [Students' perceived advantages of TBL for learning clinical reasoning span all six levels of Fink's taxonomy, with discussion from diverse perspectives most frequent](tbl-advantages-fink-taxonomy-content-analysis.md) — related

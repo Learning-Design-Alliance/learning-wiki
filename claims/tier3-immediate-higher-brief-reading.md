@@ -12,7 +12,7 @@ newest_evidence: 2015
 sources:
   - id: al-otaiba-2015
     resource: "https://doi.org/10.1177/0014402914532234"
-    title: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)"
+    title: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485. The study is published as Al Otaiba et al. (2014), *Exceptional Children, 81*(1), 11–27, [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)."
     author: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K."
     q: 3
     i: "?"
@@ -33,11 +33,11 @@ sources:
 
 ### Al Otaiba 2015
 
-Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)
+Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485. The study is published as Al Otaiba et al. (2014), *Exceptional Children, 81*(1), 11–27, [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234).
 
 `q3 · i?` · `causal · r2`
 
-Subgroup contrast reported in the Findings section and illustrated in Figure 1 (growth curve analysis). The article reports the direction of the difference but prints no effect size or test statistic for it.
+Subgroup contrast reported in the Findings section of the conference abstract (the journal article shows the growth-curve analysis in its Figure 2). The article reports the direction of the difference but prints no effect size or test statistic for it.
 
 > "students initially eligible for Tier 3 had the weakest scores over the school year, but students initially eligible for Tier 3 who received the Tier 3 intervention immediately because they were in Dynamic RTI achieved higher Brief Reading scores compared to Tier 3 students in Typical RTI who had to wait until the beginning of Session 3 (see Figure 1)."
 

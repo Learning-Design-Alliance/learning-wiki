@@ -12,8 +12,12 @@ newest_evidence: 2018
 sources:
   - id: zelyurt-and-ince-2018
     resource: "https://doi.org/10.13189/ujer.2018.060712"
-    title: "Hikmet Zelyurt, )erda *|ktrk ønce. (2018). The Impact of Peaceful Life Skills Oriented Education Program on Social Adaptation and Skills of Preschool Children. Universal Journal of Educational Research 6(7): 1519-1525. https://doi.org/10.13189/ujer.2018.060712"
-    author: "Hikmet Zelyurt, )erda *|ktrk ønce"
+    title: "Hikmet Zelyurt, Ferda Göktürk İnce. (2018). The Impact of Peaceful Life Skills Oriented Education Program on Social Adaptation and Skills of Preschool Children. Universal Journal of Educational Research 6(7): 1519-1525. https://doi.org/10.13189/ujer.2018.060712"
+    author: Hikmet Zelyurt, Ferda Göktürk İnce
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
 ---
 
 # The Peaceful Life Skills Education Program produced higher posttest social adaptation and skills scores than the conventional curriculum in 5-year-old kindergartners
@@ -29,7 +33,7 @@ sources:
 
 ### Zelyurt and Ince 2018
 
-Hikmet Zelyurt, )erda *|ktrk ønce. (2018). The Impact of Peaceful Life Skills Oriented Education Program on Social Adaptation and Skills of Preschool Children. Universal Journal of Educational Research 6(7): 1519-1525. https://doi.org/10.13189/ujer.2018.060712
+Hikmet Zelyurt, Ferda Göktürk İnce. (2018). The Impact of Peaceful Life Skills Oriented Education Program on Social Adaptation and Skills of Preschool Children. Universal Journal of Educational Research 6(7): 1519-1525. https://doi.org/10.13189/ujer.2018.060712
 
 `q2 · i?` · `causal · r1`
 

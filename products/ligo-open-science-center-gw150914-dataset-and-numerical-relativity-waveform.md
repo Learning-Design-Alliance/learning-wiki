@@ -13,7 +13,7 @@ generated:
 # LIGO Open Science Center GW150914 dataset and numerical relativity waveform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A publicly available LIGO Open Science Center dataset containing the detected GW150914 signal, a matching numerical-relativity waveform, and residuals for scientific analysis and teaching.
@@ -23,7 +23,7 @@ A publicly available LIGO Open Science Center dataset containing the detected GW
 
 ### Claims
 
-- [Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
+- [A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
 - [Students can determine the final black hole mass of about 67 solar masses and spin parameter 0.67 from the ring-down using published quasi-normal-mode fit equations.](../claims/gw150914-final-black-hole-mass-spin-extraction.md) [+W]
 
 ## Related Products and Programmes

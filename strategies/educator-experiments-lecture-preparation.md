@@ -39,7 +39,7 @@ The article proposes formal or informal experiments by which instructors can tes
 ## Claims
 
 - [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](../claims/spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) [+W]
-- [The retention benefit of spaced recall quizzes holds regardless of instructor teaching experience](../claims/spaced-recall-effective-regardless-instructor-experience.md) [+W]
+- [Retention after spaced recall quizzes showed no detectable instructor effect across six instructors of differing experience](../claims/spaced-recall-effective-regardless-instructor-experience.md) [+W]
 - [Spaced recall quizzing significantly improves overall post-test performance on fundamental mathematics, with no significant difference on the exam covering current material](../claims/spaced-recall-improves-posttest-without-harming-new-learning.md) [+W]
 
 ## Related Strategies

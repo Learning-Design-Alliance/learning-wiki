@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: tou-s-2025
     resource: "https://doi.org/10.1111/codi.70037"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a modified Delphi process, the agreed performance metrics for circular stapling anastomosis in minimally invasive left‐sided colorectal resection consisted of three procedural phases, 36 steps, 42 errors and 39 critical errors. [→ Tou S 2025](#tou-s-2025)
@@ -56,7 +57,7 @@ Tou S, Gallagher AG, Bislenghi G, Farinha R, Wolthuis A. (2025). European expert
 
 `q2 · i?` · `design · r2`
 
-Results section of the modified Delphi stress test with 16 expert colorectal surgeons from nine countries. After discussion and metric changes, the metrics "received 100% consensus from the Delphi panel"; the panel's combined supervised resection volume exceeded 1500 per annum.
+Results section of the modified Delphi stress test with 16 expert colorectal surgeons from nine countries. After discussion and metric changes, the metrics "received 100% consensus from the Delphi panel"; the panel's combined number of colorectal resections "performed or supervised" exceeded 1500 per annum.
 
 > "After discussion and changes to the metrics incorporated during the meeting, the metrics for circular stapling anastomosis in minimally invasive left‐sided colorectal resection received 100% consensus from the Delphi panel."
 

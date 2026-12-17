@@ -59,4 +59,4 @@ Age distribution reported in the Results section and Figure 1; participants' age
 
 
 ## Related Claims
-- [Bachelor of Nursing students who completed an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)](hiv-aids-programme-perceived-knowledge-gains.md) — related
+- [Bachelor of Nursing students receiving an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)](hiv-aids-programme-perceived-knowledge-gains.md) — related

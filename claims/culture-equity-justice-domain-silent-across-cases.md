@@ -46,4 +46,4 @@ Within- and cross-case analysis of interview data coded against the Competencies
 
 ## Related Claims
 - [Innovative fieldwork placements during the COVID-19 pandemic (administration, intrapreneurship, and virtual care cases) supported competency development in occupational therapy learners, though development was complex and contextually based](innovative-fieldwork-supported-competency-development-pandemic.md) — a broader claim this one bears on
-- [Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication](virtual-care-niche-communication-competencies.md) — related
+- [Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication](virtual-care-niche-communication-competencies.md) — related

@@ -40,7 +40,7 @@ The article recommends adopting email-based corrective feedback as an alternativ
 
 - [Students were more motivated to correct errors when feedback was delivered electronically, a factor the authors attribute to the appeal of electronic devices](../claims/electronic-devices-motivate-error-correction.md) [+W]
 - [The control and experimental groups showed no significant difference in writing performance on the first draft](../claims/ocf-ccf-no-draft1-difference.md) [+M]
-- [Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement](../claims/ocf-larger-error-reductions.md) [+M]
+- [In two intact writing classes, the class given online corrective feedback showed larger drops in sentence structure, grammar and vocabulary errors than the class given conventional corrective feedback, which showed no grammar change](../claims/ocf-larger-error-reductions.md) [+M]
 - [Tertiary L1 Malay learners given online corrective feedback via email outperformed the conventional corrective feedback control group on the final draft](../claims/ocf-outperforms-ccf-final-draft.md) [+M]
 - [Most students preferred receiving corrective feedback online via email, with ease of submission and time saving the leading reasons](../claims/students-prefer-online-corrective-feedback.md) [+M]
 

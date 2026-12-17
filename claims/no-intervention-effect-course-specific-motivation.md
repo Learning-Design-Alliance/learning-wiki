@@ -47,4 +47,4 @@ Latent change SEM in the randomized field experiment testing four motivation fac
 ## Related Claims
 - [Encouragement messages produce a small increase in students’ exam motivation (Cohen’s d = 0.066)](encouragement-small-motivation-increase.md) — related
 - [PARLO had no statistically significant main effects on ninth graders' intrinsic value, utility value, expectancies for success, or long-term motivation in mathematics.](parlo-no-main-effects-motivation-subcales.md) — related
-- [Grade 10 students showed significant pre-to-post gains in nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study](intervention-improves-attributions-self-regulation-motivation.md) — related
+- [Grade 10 students showed significant pre-to-post changes in the intended direction on nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study](intervention-improves-attributions-self-regulation-motivation.md) — related

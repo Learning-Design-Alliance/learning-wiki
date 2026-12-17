@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis
-description: The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis
+title: At post-test the program group outscored the control group on planning but not on verbal fluency, although fluency also rose within the program group
+description: At post-test the program group outscored the control group on planning but not on verbal fluency, although fluency also rose within the program group
 id: active-values-improved-planning-not-fluency
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: josé-francisco-jiménez-parra-2023
     resource: "https://doi.org/10.3390/ijerph20010595"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis
+# At post-test the program group outscored the control group on planning but not on verbal fluency, although fluency also rose within the program group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-test intergroup differences favoured the EG on planning (p = 0.013) but not verbal fluency (p = 0.110). [→ José Francisco Jiménez-Parra 2023](#jose-francisco-jimenez-parra-2023)
+`q2 i?` Post-test intergroup differences favoured the EG on planning (p = 0.013) but not verbal fluency (p = 0.110), although verbal fluency did improve within the EG from pre- to post-test (p = 0.003). [→ José Francisco Jiménez-Parra 2023](#jose-francisco-jimenez-parra-2023)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ José Francisco Jiménez-Parra, Noelia Belando-Pedreño and Alfonso Valero-Valen
 
 `q2 · i?` · `causal · r2`
 
-Executive functions were assessed with two NIH Examiner tests (verbal fluency by categories and an unstructured planning task) pre and post in both groups. The discussion states the hypothesis on executive functions was partially confirmed: planning improved significantly while fluency did not; no effect sizes were printed.
+Executive functions were assessed with two NIH Examiner tests (verbal fluency by categories and an unstructured planning task) pre and post in both groups. The discussion states the hypothesis on executive functions was partially confirmed: planning improved significantly while fluency did not; no effect sizes were printed. Table 1 qualifies the fluency result: verbal fluency did rise within the experimental group from pre- to post-test (Wilcoxon p = 0.003), but the post-test difference between groups was not significant (Mann–Whitney p = 0.110), whereas planning was significant both within the experimental group (p < 0.001) and between groups at post-test (p = 0.013).
 
 > "the experimental group presented statistically significant improvements in the executive development of planning but not of fluency"
 

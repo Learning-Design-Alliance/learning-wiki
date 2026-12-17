@@ -60,4 +60,4 @@ A lesson-level instructional pattern in which an animated film is first viewed, 
 -
 
 ## Key Sources
-- Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183
+- Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203

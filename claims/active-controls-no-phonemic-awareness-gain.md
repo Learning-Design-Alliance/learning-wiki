@@ -51,6 +51,6 @@ Paired bootstrap t-tests from pre- to post-training within each control group of
 - [Action video game training produces significantly larger phonemic awareness gains than waiting list, non-action serious games, and speech therapy in pre-readers at risk for dyslexia](avg-training-phonemic-awareness-gains-at-risk-prereaders.md) — related
 - [Phonemic awareness gains after AVG training occur in more than 80% of at-risk pre-readers](avg-phonemic-awareness-gain-majority-responder.md) — related
 - [Phonemic awareness improvements from AVG training are maintained at a 6-month follow-up](avg-phonemic-awareness-gain-6month-maintenance.md) — related
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
 - [Phoneme discrimination training did not produce consistent improvements in speech perception in noise](phoneme-training-no-speech-in-noise-improvement.md) — related
 - [Active-control studies show significantly larger AVG training effects than passive-control studies (d = 0.81 vs 0.33), an effect confounded with age](active-vs-passive-control-avg-effects.md) — related

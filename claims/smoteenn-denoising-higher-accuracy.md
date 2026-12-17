@@ -67,4 +67,4 @@ Numerical machine-learning results for scenario 3, trained on LIWC features only
 ## Related Claims
 - [A multilayer perceptron classifier using German LIWC features classifies cognitive presence phases with accuracy of 0.82 and Cohen's κ of 0.76](german-liwc-mlp-cognitive-presence-classifier-kappa-076.md) — related
 - [Adding non-textual learning traces (attachments, glossary links, tags, formatting) did not improve cognitive presence classification accuracy](learning-traces-no-classifier-improvement.md) — related
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related

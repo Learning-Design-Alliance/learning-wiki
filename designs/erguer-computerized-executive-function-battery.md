@@ -17,7 +17,7 @@ sources:
 # Computerized executive-function battery on Psytoolkit via JATOS as the primary outcome measure
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The trial's primary cognitive outcome is operationalized as executive functions measured with computerized tests adapted by a psychologist on the coordinating team, "operated using the platform Psytoolkit" and delivered through JATOS, which manages and stores information and enables offline testing with locally saved data. The battery covers inhibitory control (Go/No-Go), selective attention (Visual Search), spatial orientation (Posner Cueing), spatial reasoning (Mental Rotation), and short-term memory (DigitSpan), scored as the number of correct answers and reaction time in milliseconds.

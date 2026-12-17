@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: fahl-jan-torge-2023
     resource: "https://doi.org/10.1186/s12909-023-04046-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In five of seven included studies, spaced VR simulator training groups showed significantly larger performance increases, steeper learning curves, or faster/more efficient completion than massed training groups. [→ Fahl Jan Torge 2023](#fahl-jan-torge-2023)
@@ -37,7 +38,7 @@ Fahl Jan Torge, Duvivier Robbert, Reinke Laurens, Pierie Jean-Pierre E. N., Sch�
 
 `q2 · i?` · `review · r3`
 
-Systematic review synthesis of seven included studies (published 2002–2017, participants 20–41 each, medical students or novice residents). The review reports that "spaced training schedules showed significantly larger performance increase" and steeper learning curves versus massed groups across different skills and metrics.
+Systematic review synthesis of seven included studies (published 2002–2017, participants 20–43 each, medical students or novice residents). The review reports that "spaced training schedules showed significantly larger performance increase" and steeper learning curves versus massed groups across different skills and metrics.
 
 > "Groups with spaced training schedules showed significantly larger performance increase [34], a steeper learning curve [38], were more efficient or completed their training faster or with higher composite scores than massed training groups [19, 35, 37, 39]."
 

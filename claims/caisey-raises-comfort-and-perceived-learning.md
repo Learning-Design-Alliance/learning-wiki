@@ -67,5 +67,5 @@ Same two-wave survey panel; four-item outcomes rated on a seven-point agreement 
 ## Related Claims
 - [Students took up the assigned voice-based AI preparation readily, with 92.2% to 98.9% submitting at least one conversation per assigned session](caisey-high-uptake-assigned-sessions.md) — related
 - [CAiSEY's participation benefit is lagged and accrues with a second use: no same-session effect and lower participation after a first use](caisey-effect-lagged-second-use-only.md) — related
-- [After a second assigned use of a voice-based AI discussion partner, students make about 31% more voluntary contributions in later class sessions](caisey-second-use-raises-voluntary-participation.md) — related
+- [A second assigned opportunity to use a voice-based AI discussion partner increases voluntary contributions in later class sessions, by roughly 31% of the mean for students whose qualifying use followed assignment](caisey-second-use-raises-voluntary-participation.md) — related
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — related

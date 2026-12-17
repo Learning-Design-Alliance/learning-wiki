@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-01
 evidence_strength: moderate
-newest_evidence: 2015
+newest_evidence: 2014
 sources:
-  - id: al-otaiba-2015
+  - id: al-otaiba-2014
     resource: "https://doi.org/10.1177/0014402914532234"
-    title: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)"
+    title: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2014). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. Exceptional Children, 81(1), 11-27. Also presented at SREE Spring 2015: https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)"
     author: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K."
     q: 3
     i: "?"
@@ -24,20 +24,20 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Among students initially eligible for Tier 2, those fast-tracked immediately in Dynamic RTI scored significantly higher than those in Typical RTI who received Tier 2 only after not responding to Tier 1. [→ Al Otaiba 2015](#al-otaiba-2015)
+`q3 i?` Among students initially eligible for Tier 2, those fast-tracked immediately in Dynamic RTI scored significantly higher than those in Typical RTI who received Tier 2 only after not responding to Tier 1. [→ Al Otaiba 2014](#al-otaiba-2014)
 
 ## Evidence
 
-### Al Otaiba 2015
+### Al Otaiba 2014
 
-Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)
+Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2014). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. Exceptional Children, 81(1), 11-27. Also presented at SREE Spring 2015: https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)
 
 `q3 · i?` · `causal · r2`
 
-Subgroup contrast from the same randomized intent-to-treat HLM analysis (Table 1). The article reports the Tier 2 comparison as statistically significant but prints no effect size for it.
+Subgroup contrast from a separate latent growth curve HLM in which tier (1, 2 or 3) entered as a time-varying covariate, because students moved between tiers across the three sessions, and condition entered at the student level (Table 4); the overall intent-to-treat result is in Table 3. Students were randomized to condition, but tier eligibility was not assigned, so this is a subgroup comparison. The article reports the Tier 2 comparison as statistically significant but prints no effect size for it.
 
 > "Tier 2 students in the Dynamic RTI condition had significantly higher reading outcomes scores compared to students initially eligible for Tier 2 in Typical RTI, who by design only received Tier 2 if they did not respond to Tier 1 over the first or second session."
 

@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-03
 evidence_strength: moderate
-newest_evidence: 2017
+newest_evidence: 2018
 sources:
   - id: langberg-2017
     resource: "http://dx.doi.org/10.1037/ccp0000265"
-    title: "Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2017). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology. Advance online publication. http://dx.doi.org/10.1037/ccp0000265"
+    title: "Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2018). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology, 86(1), 39–55. (Advance online publication 2017.) http://dx.doi.org/10.1037/ccp0000265"
     author: "Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M."
     q: 3
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` HOPS outperformed CHIEF specifically on organized actions ratings, with no intervention differences on homework problem measures. [→ Langberg 2017](#langberg-2017)
@@ -33,7 +33,7 @@ sources:
 
 ### Langberg 2017
 
-Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2017). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology. Advance online publication. http://dx.doi.org/10.1037/ccp0000265
+Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2018). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology, 86(1), 39–55. (Advance online publication 2017.) http://dx.doi.org/10.1037/ccp0000265
 
 `q3 · i?` · `causal · r2`
 

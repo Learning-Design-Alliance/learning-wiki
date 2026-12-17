@@ -44,7 +44,7 @@ The article recommends that instructors explicitly teach the meanings and functi
 
 ## Claims
 
-- [Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests](../claims/dm-instruction-improves-cohesive-writing.md) [+M]
+- [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](../claims/dm-instruction-improves-cohesive-writing.md) [+M]
 - [Learners' overuse and misuse of discourse markers is attributed to first-language translation, and uninstructed learners may overuse DMs believing this makes text more cohesive](../claims/dm-misuse-from-l1-translation-and-overuse.md) [+W]
 - [Thai students overuse the causal connective because, a pattern the article attributes to L1 influence](../claims/thai-overuse-because-l1-influence.md) [+W]
 - [L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal](../claims/l2-overuse-tendency-limited-dc-range.md) [+W]

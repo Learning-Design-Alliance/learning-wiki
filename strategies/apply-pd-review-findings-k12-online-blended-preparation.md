@@ -40,7 +40,7 @@ The response article's stated application focus is translating the findings of t
 
 - [The Philipsen et al. TPD review findings apply to guiding teacher professional development for education recovery and resilient education systems, per this response](../claims/framework-guidance-recovery-resilient-education.md) [+W]
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](../claims/philipsen-framework-higher-education-bias.md) [~W]
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](../claims/pandemic-tpd-relevance-shift.md) [+W]
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](../claims/pandemic-tpd-relevance-shift.md) [+W]
 
 ## Related Strategies
 

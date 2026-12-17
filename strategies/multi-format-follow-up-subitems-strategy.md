@@ -41,7 +41,7 @@ The article recommends combining follow-up questions in different formats with F
 - [Free-text responses to an FCI item reveal incorrect ideas not captured by the item's MCQ distractor options](../claims/ftr-responses-reveal-ideas-missing-from-mcq-distractors.md) [+W]
 - [Students who answer an FCI action-reaction item correctly often report using Newton's first law, and reported first-law use falls after instruction](../claims/correct-answers-with-non-newtonian-law-selection-nmq36-37.md) [+W]
 - [Post-instruction, students who improved on a free-text FCI item gave shorter, more concise answers, while students with persistent difficulties gave longer answers](../claims/ftr-word-count-tracks-understanding-nmq34.md) [+W]
-- [MCQ and FTR formats of the same item show similar IRT discrimination but different difficulty, and CTT and IRT disagree on which format is easier](../claims/irt-mcq-ftr-format-comparison-nmq25.md) [+W]
+- [For NMQ 25, the MCQ and free-text formats were similar in IRT difficulty, the free-text version slightly more difficult, and CTT and IRT analyses reached similar conclusions](../claims/irt-mcq-ftr-format-comparison-nmq25.md) [+W]
 - [Correct answers to FCI Q15 are usually attributed to Newton's Third Law while incorrect answers are attributed to Newton's Second Law](../claims/q15-correct-attributed-n3-incorrect-n2.md) [+W]
 - [Multiple-choice and free-text versions of FCI car-truck questions Q15 and Q16 produce similar patterns of student responses](../claims/fci-mc-free-text-similar-response-patterns-q15-q16.md) [+W]
 

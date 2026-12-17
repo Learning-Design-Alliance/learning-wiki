@@ -9,6 +9,7 @@ generated:
   at: 2026-10-24
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: kim-young-suk-grace-2017
     resource: "https://doi.org/10.1037/edu0000129"
@@ -32,10 +33,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among four DIEW model variations, the complete mediation model best described the data: discourse-level oral language and transcription skills directly related to writing, while other language and cognitive skills related to writing only indirectly. [→ Kim Young-Suk Grace 2017](#kim-young-suk-grace-2017)
+`q2 i?` Four DIEW model variations did not differ significantly in fit (chi-square difference tests), and the complete mediation model was chosen on parsimony because the extra direct paths were nonsignificant: in it, discourse-level oral language and transcription skills directly related to writing, while other language and cognitive skills related to writing only indirectly. [→ Kim Young-Suk Grace 2017](#kim-young-suk-grace-2017)
 `q2 i?` The complete mediation model explained approximately 67% of variance in writing quality and 62% of variance in discourse-level oral language. [→ Kim Young-Suk Grace 2017 (2)](#kim-young-suk-grace-2017-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Kim Young-Suk Grace, Schatschneider Christopher. (2017). Expanding the developme
 
 `q2 · i?` · `associational · r2`
 
-Structural equation modeling with 193 Grade 1 children compared four DIEW variations; chi-square difference tests showed no differences between models (0.12 ≤ Δχ2 ≤ 1.96), and direct paths in partial mediation models were nonsignificant (ps ≥ .19), so 'the complete mediation model (Figure 3a) was chosen as the final model.'
+Structural equation modeling with 193 Grade 1 children compared four DIEW variations; chi-square difference tests showed no differences between models (0.12 ≤ Δχ2 ≤ 1.96), and direct paths in partial mediation models were nonsignificant (ps ≥ .19), so 'the complete mediation model (Figure 3a) was chosen as the final model.' The data are cross-sectional and observational, so the direct and indirect paths are statistical relations and cannot show that one skill causes another.
 
 > "Therefore, based on parsimony and the chi-square test results, the complete mediation model (Figure 3a) was chosen as the final model."
 

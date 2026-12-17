@@ -43,7 +43,7 @@ The article's implementable recipe: first give teacher candidates a seminar on t
 ## Claims
 
 - [Science teacher candidates' self-rated science teaching self-efficacy did not differ significantly from pre-test to post-test in one group with no comparison group after a Quantum Learning Model seminar and model-aligned laboratory course](../claims/quantum-learning-no-self-efficacy-gain.md) [-W]
-- [The study reports a significant pre-post difference in favor of post-test for the teacher candidates' measured outcome scores](../claims/quantum-learning-significant-posttest-difference.md) [+W]
+- [Science teacher candidates taught with the quantum learning model improved significantly from pre-test to post-test on a self-awareness (communication skills) inventory, but not on science teaching self-efficacy](../claims/quantum-learning-significant-posttest-difference.md) [+W]
 
 ## Related Strategies
 

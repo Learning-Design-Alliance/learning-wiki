@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-17
 sources:
   - id: drexel-carole-2011
     resource: "https://doi.org/10.2147/COPD.S18257"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` CME participants showed a 50% nonoverlapping difference in evidence-based clinical choices compared with demographically matched nonparticipants. [→ Drexel Carole 2011](#drexel-carole-2011)
@@ -37,7 +38,7 @@ Drexel Carole, Jacobson Anne, Hanania Nicola A, Whitfield Ben, Katz Jay, Sulliva
 
 `q2 · i?` · `causal · r1`
 
-Matched-group comparison of 50 randomly selected CME participants with 50 demographically matched nonparticipants surveyed via case vignettes immediately after the programs. The article prints the effect size as a "50% nonoverlapping difference in the evidence-based clinical choices" (Cohen's d expressed as percent nonoverlap); no standardized d value is printed.
+Matched-group comparison of 50 randomly selected CME participants, surveyed via case vignettes immediately after the programs, with 50 demographically matched nonparticipants from the American Medical Association database, surveyed by email. The article prints the effect size as a "50% nonoverlapping difference in the evidence-based clinical choices" (Cohen's d expressed as percent nonoverlap); no standardized d value is printed.
 
 > "Effect size analysis showed a 50% nonoverlapping difference in the evidence-based clinical choices made by participants and nonparticipants."
 

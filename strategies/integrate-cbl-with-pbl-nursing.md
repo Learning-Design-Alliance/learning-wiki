@@ -17,7 +17,7 @@ sources:
 # Integrate case-based learning with problem-based learning in clinical nursing teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 causal), `q3` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 causal), `q3` · 1 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends combining CBL's scenario-based case analysis with PBL's proactive problem-solving, reporting that this integration "helps comprehensively enhance students' clinical reasoning, decision-making abilities, and practical skills, especially in promoting critical thinking." The meta-analysis supports this: the CBL + PBL subgroup showed a significantly higher pooled effect than CBL alone. The combination leverages CBL's specific, well-defined cases and PBL's open-ended, collaborative exploration.

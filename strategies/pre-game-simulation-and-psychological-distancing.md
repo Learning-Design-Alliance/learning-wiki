@@ -17,7 +17,7 @@ sources:
 # Use a pre-game simulation and psychological distancing to support children's delay choices
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Study 2 added two techniques drawn from prior research. First, "a brief demonstration before the first game play session" let children witness how players with sidekicks accumulate more gems at the final gate, paralleling an approach by Imuta et al. in which illustrating the immediate-versus-delayed trade-off in a 'cool' context bolstered delay. Second, children were coached to think of themselves as the superhero game piece they selected, since "envisioning oneself as a character or hero can aid children in delaying gratification".

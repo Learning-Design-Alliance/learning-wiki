@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-16
 evidence_strength: weak
-newest_evidence: 2010
+newest_evidence: 2011
 sources:
   - id: martinuk-2010
     resource: "https://doi.org/10.48550/arXiv.1111.5400"
-    title: "Martinuk, M. and Ives, J. (2010). Do Prescribed Prompts Prime Sensemaking During Group Problem Solving? Physics Education Research conference proceedings style manuscript, University of British Columbia. [doi:10.48550/arXiv.1111.5400](https://doi.org/10.48550/arXiv.1111.5400)"
+    title: "Martinuk, M. and Ives, J. (2011). Do Prescribed Prompts Prime Sensemaking During Group Problem Solving? Physics Education Research conference proceedings style manuscript, University of British Columbia. [doi:10.48550/arXiv.1111.5400](https://doi.org/10.48550/arXiv.1111.5400)"
     author: Martinuk, M. and Ives, J.
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The Error-Checking and Sensemaking segment averaged only 5% Conceptual Discussion time, and some groups engaged in conceptual sensemaking immediately after their calculation instead of when prompted. [→ Martinuk 2010](#martinuk-2010)
@@ -33,7 +33,7 @@ sources:
 
 ### Martinuk 2010
 
-Martinuk, M. and Ives, J. (2010). Do Prescribed Prompts Prime Sensemaking During Group Problem Solving? Physics Education Research conference proceedings style manuscript, University of British Columbia. [doi:10.48550/arXiv.1111.5400](https://doi.org/10.48550/arXiv.1111.5400)
+Martinuk, M. and Ives, J. (2011). Do Prescribed Prompts Prime Sensemaking During Group Problem Solving? Physics Education Research conference proceedings style manuscript, University of British Columbia. [doi:10.48550/arXiv.1111.5400](https://doi.org/10.48550/arXiv.1111.5400)
 
 `q2 · i?` · `qualitative · r2`
 

@@ -55,4 +55,4 @@ Page design B is the article's more informative and explainable diagnostic inter
 -
 
 ## Key Sources
-- Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2018). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. In Woodstock '18: ACM Symposium on Neural Gaze Detection, June 03–05, 2018, Woodstock, NY. https://doi.org/10.1145/1122445.1122456
+- Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2020). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. arXiv:2009.08976. [doi:10.48550/arXiv.2009.08976](https://doi.org/10.48550/arXiv.2009.08976)

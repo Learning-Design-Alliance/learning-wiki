@@ -41,7 +41,7 @@ The article's future-work recommendations for gesture-aided e-learning platforms
 - [The e-GAL system test met its three design goals, demonstrating that e-learning platforms can facilitate gesture-aided learning remotely](../claims/e-gal-design-goals-fulfilled.md) [+W]
 - [Many Wrong-rated executions stemmed from participants not knowing when to imitate, the most frequent free-text complaint](../claims/timing-confusion-wrong-executions.md) [+W]
 - [AI in psychomotor ITS is used predominantly for feedback construction rather than for task recommendation or adaptation](../claims/its-ai-feedback-over-recommendation.md) [+W]
-- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable sensing](../claims/edugage-modality-aware-model-outperforms-baselines.md) [+W]
+- [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable and camera-based sensing](../claims/edugage-modality-aware-model-outperforms-baselines.md) [+W]
 
 ## Related Strategies
 

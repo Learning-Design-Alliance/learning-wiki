@@ -46,6 +46,6 @@ Gender-stratified fully adjusted difference-in-difference models (Table 2) on th
 
 ## Related Claims
 - [Effects of strengthened PE attenuate or reverse by three semesters: Chinese gains persist mitigated, English turns negative, math stays negative](strengthened-pe-effects-attenuate-three-semesters.md) — related
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — related
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — related
 - [High leisure time physical activity and active commuting to school are each associated with increased odds of high academic achievement in both girls and boys](physical-activity-active-commuting-associated-achievement-adolescents.md) — reports the opposite
 - [Two semesters of strengthened PE raise standardized Chinese and English language scores in high school students](strengthened-pe-raises-language-scores-two-semesters.md) — related

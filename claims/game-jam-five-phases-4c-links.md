@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: contreras-espinosa-2022
     resource: "https://doi.org/10.3390/su14042246"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Researchers identified five distinctive participant phases, and Table 2 maps each phase's activities to the 4C skills it enhances. [→ Contreras-Espinosa 2022](#contreras-espinosa-2022)
@@ -37,7 +38,7 @@ Contreras-Espinosa, R.S.; Eguia-Gomez, J.L. (2022). Game Jams as Valuable Tools 
 
 `q2 · i?` · `qualitative · r2`
 
-Direct observation of the three game jams identified the five phases, described as common to all game jams and industrial game development. Table 2 links brainstorming and pitch to creativity and communication, and prototyping and testing to collaboration and critical thinking.
+Direct observation of the three game jams identified the five phases, described as common to all game jams and industrial game development. Table 2 links brainstorming to creativity and communication, conceptualization and description and prototype creation to collaboration and critical thinking, testing to communication and critical thinking, and pitch to communication and creativity.
 
 > "The researchers identiﬁed ﬁve distinctive phases of activities performed by the partici- pants: (1) brainstorming, (2) video-game conceptualization and description, (3) prototype creation, (4) testing, and (5) pitch."
 

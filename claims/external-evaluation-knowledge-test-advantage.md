@@ -87,7 +87,7 @@ Grade-by-grade analysis of the external knowledge test means (Figure 5) shows "a
 ## Related Claims
 - [Special physics class pupils concentrate at the top PISA science proficiency levels far more than grammar school peers, and almost all first-grade gifted pupils reach the highest levels](pisa-top-levels-special-physics-class.md) — related
 - [After four years in the specialized physics curriculum, 'physicists' pupils substantially outperform 'mathematicians' and standard-class pupils on physics tests of increasing complexity](physicists-class-outperforms-on-physics-tests.md) — reports the opposite
-- [After four years in the special physics curriculum, pupils' physics skills significantly exceed those of selected mathematicians, with scores roughly doubled relative to first grade](four-years-special-curriculum-doubled-physics-score.md) — reports the opposite
+- [After four years in a selected special physics class, pupils scored higher on physics tests than selected mathematicians, about double the mathematicians' score on one test](four-years-special-curriculum-doubled-physics-score.md) — reports the opposite
 - [Pupils from standard classes are unable to solve physics problems, with problem-solving records tending to zero across three generations](standard-class-problem-solving-near-zero.md) — related
 - [4th-grade gifted 'physicists' perform on average at grammar-school level on PISA science but with roughly three times the concentration of top performances](physicists-top-performance-concentration-pisa.md) — related
 - [Special physics class pupils show significantly better physics problem-solving abilities than standard and special math classes in the same city](special-physics-class-better-problem-solving-nis.md) — related

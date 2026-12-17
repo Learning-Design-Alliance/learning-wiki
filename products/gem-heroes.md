@@ -13,7 +13,7 @@ generated:
 # Gem Heroes
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A low-cost, adult-facilitated board-game intervention created by Anzman-Frasca and colleagues in which preschoolers choose delayed rewards to practice delay of gratification and self-regulation.

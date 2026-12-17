@@ -25,7 +25,7 @@ NetSci High is a high-school network-science outreach programme developed by the
 
 - [Participation in the NetSci High outreach program had a significant impact on students' understanding of networks and on their data-science, academic, and professional skills, per the program's summative assessments](../claims/netsci-high-summative-impact-skills.md) [+M]
 - [Teenagers learn key network-science material quickly, requiring impromptu extension activities in outreach sessions](../claims/students-learn-network-material-quickly.md) [~W]
-- [Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers](../claims/interactivity-predicts-outreach-module-success.md) [~W]
+- [In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones](../claims/interactivity-predicts-outreach-module-success.md) [~W]
 - [Adapted network-science outreach activities for Spanish teenagers succeeded in transmitting basic network-science concepts, with student poll responses all A or B](../claims/outreach-network-science-transmitted-concepts.md) [~W]
 
 ## Related Products and Programmes

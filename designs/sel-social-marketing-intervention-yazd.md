@@ -17,7 +17,7 @@ sources:
 # A social-marketing-designed SEL program of student sessions plus a parent booklet targeting social competencies and positive identity
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A social-marketing-designed SEL program of "eight training sessions for students and an educational booklet for parents", targeting the developmental-asset categories of positive identity and social competencies. Student sessions lasted 35-50 minutes and used group discussion, role play, lectures, questions and answers, exercise booklets and pamphlets; content covered decision-making, resisting bad influences, anger management, negotiation, emotional expression, goal setting and assertiveness.

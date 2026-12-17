@@ -52,7 +52,7 @@ Meta-analysis pooling 401 studies with 1,253 effect sizes and 266,880 participan
 
 ## Related Claims
 - [Correcting for measurement error raises the overall text reading–comprehension correlation to .70](disattenuated-correlation-text-reading-comprehension-70.md) — related
-- [Text reading efficiency shows a stronger relation with reading comprehension than accuracy or rate](text-reading-efficiency-stronger-relation-than-accuracy-rate.md) — related
+- [Text reading efficiency shows a significantly stronger relation with reading comprehension than text reading rate, and a numerically but not significantly stronger one than accuracy](text-reading-efficiency-stronger-relation-than-accuracy-rate.md) — related
 - [Maze and sentence verification tasks relate more strongly to text reading measures than to reading comprehension measures](maze-sentence-verification-relate-more-to-text-reading.md) — related
 - [Pseudoword decoding, orthographic knowledge, and phonological awareness show moderate relationships with adult reading comprehension (rs .34–.42)](moderate-metalinguistic-pseudoword-adult-comprehension.md) — related
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — related

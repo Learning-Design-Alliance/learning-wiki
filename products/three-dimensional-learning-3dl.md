@@ -27,7 +27,7 @@ A science-education framework originating in the National Academies' Framework f
 
 ### Claims
 - [3D and active instructional segments show a statistically significant association with a small-to-medium effect size, driven by their co-occurrence](../claims/3d-active-segment-association-phi-0285.md) [+M]
-- [Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students](../claims/3dl-achievement-favors-experimental-group-oman.md) [+M]
+- [Omani students taught with the 3D-lab improved in achievement from pretest to posttest, as did control-group students; no between-group achievement test is reported](../claims/3dl-achievement-favors-experimental-group-oman.md) [+M]
 - [Omani students hold positive attitudes towards using the 3D-lab in teaching](../claims/3dl-positive-student-attitudes-oman.md) [+M]
 
 ## Related Products and Programmes

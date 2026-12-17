@@ -49,12 +49,12 @@ Quasi-experimental comparison of two intact course groups taught by the same ins
 
 ## Related Claims
 - [Both the GenAI group and the conventional-tools group showed significant pre-to-post gains in creative problem-solving and creative curiosity](both-groups-gains-creative-constructs-pre-post.md) — related
-- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](gai-assisted-dst-improves-cps-skills.md) — related
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — related
 - [Adult learners view AI as a collaborative learning agent for solving complex problems, sharing knowledge, and honing higher-order thinking](ai-as-collaborative-learning-agent.md) — related
 - [No significant effect of condition on university students’ creative curiosity in the GenAI versus conventional-tools comparison](no-condition-effect-creative-curiosity-genai.md) — related
 - [PL students perceived GenAI as helping them connect ideas and be more creative, recognized the importance of prompt literacy, and reported strong intention to keep using GenAI](pl-students-positive-perceptions-genai-task.md) — related
 - [GAI-assisted DST creation produced significantly better team creativity performance than traditional methods, particularly in novelty and user experience](gai-assisted-dst-improves-team-creativity.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
-- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
+- [Among pre-service teachers in a study of generative-AI-assisted teaching, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
 - [A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related

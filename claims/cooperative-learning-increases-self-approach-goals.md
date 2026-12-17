@@ -46,5 +46,5 @@ One-group pre-test-post-test pre-experimental study of 40 primary students (21 g
 
 ## Related Claims
 - [Task-approach goals showed only a marginally significant positive tendency (p = 0.060) after the cooperative learning intervention](task-approach-goals-marginal-tendency.md) — related
-- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](cooperative-learning-increases-emotional-control-empathy.md) — related
+- [In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention](cooperative-learning-increases-emotional-control-empathy.md) — related
 - [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test, with large effect sizes, in one uncontrolled pre-post study](cooperative-learning-elements-increased-fidelity.md) — related

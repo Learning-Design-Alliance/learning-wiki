@@ -48,4 +48,4 @@ Retrospective comparison of end-of-first-year knowledge examination scores among
 - [Observation and feedback times during mini-CEX did not differ significantly between PDPG and RE trainees](mini-cex-time-no-group-difference.md) — related
 - [PDPG trainees outperformed RE trainees in history taking, physical examination, and clinical diagnosis/treatment regimen, but not in communication skills/humanistic care](pdpg-domain-advantages-communication-comparable.md) — related
 - [Professional degree postgraduate trainees scored higher than resident trainees on overall mini-CEX performance in first-year resident standardization training](pdpg-higher-overall-mini-cex-than-re.md) — related
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related

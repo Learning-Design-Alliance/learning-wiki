@@ -9,6 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: daniel-m-oppenheimer-2025
     resource: "https://doi.org/10.1007/s40593-025-00521-6"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Current self-efficacy after Assignment 5 was significantly higher than after Assignment 1 (t(177) = 4.25, p = .006). [→ Daniel M. Oppenheimer 2025](#daniel-m-oppenheimer-2025)
@@ -37,7 +38,7 @@ Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky. (2025). You've 
 
 `q2 · i?` · `causal · r1`
 
-Survey study using a bespoke three-item self-efficacy scale (αs = 0.75 − 0.86) on 0–100% sliders; n = 81 for Assignment 1 and n = 98 for Assignment 5. Total self-efficacy means rose from 71.7 to 81.2 across the semester (Table 1). No effect size is printed.
+Exploratory classroom-based longitudinal study in which students completed scaffolded LLM assignments across a semester; self-efficacy was measured in optional surveys using a bespoke three-item scale (αs = 0.75 − 0.86) on 0–100% sliders; n = 81 for Assignment 1 and n = 98 for Assignment 5. Total self-efficacy means rose from 71.7 to 81.2 across the semester (Table 1). No effect size is printed.
 
 > "students’ current self-efficacy was significantly higher after the fifth iteration of the assignment than after the first iteration of the assignment ( t(177) = 4.25, p =.006), suggesting growth throughout the semester."
 

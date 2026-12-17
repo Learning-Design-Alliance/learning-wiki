@@ -41,7 +41,7 @@ The article describes combining a live video feed of the interference pattern wi
 
 ## Claims
 
-- [The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.](../claims/interactive-gw-detector-model-increased-visitor-interest.md) [+W]
+- [Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves](../claims/interactive-gw-detector-model-increased-visitor-interest.md) [+W]
 - [In the Oztoc museum game-exhibit, learning occurs when visitors explain to each other, and a combination of physical blocks and screen-based representation is needed for deeper scientific and engineering practices](../claims/oztoc-physical-blocks-plus-screen-representation-deeper-practices.md) [+W]
 
 ## Related Strategies

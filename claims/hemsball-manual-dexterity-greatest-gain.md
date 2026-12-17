@@ -49,5 +49,5 @@ Authors' interpretation of the Table 1 results: "the hemsball training program a
 
 ## Related Claims
 - [Control-group pre-test and post-test mean scores were very close on all three Bot-2 sub-tests over the 10 weeks](hemsball-control-group-no-fine-motor-change.md) — related
-- [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](hemsball-training-improves-fine-motor-hearing-impaired.md) — related
+- [Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant](hemsball-training-improves-fine-motor-hearing-impaired.md) — related
 - [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](hemsball-motor-gains-no-gender-difference.md) — related

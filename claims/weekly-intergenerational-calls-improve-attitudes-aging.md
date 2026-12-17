@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items"
-description: "Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items"
+title: "College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control"
+description: "College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control"
 id: weekly-intergenerational-calls-improve-attitudes-aging
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: ling-xu-2023
     resource: "https://doi.org/10.3390/bs13070538"
@@ -28,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items
+# College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Student volunteers reported improvement in the majority of FSA items after participating in the ten-week project. [→ Ling Xu 2023](#ling-xu-2023)
-`q3 i?` Significant improvements in the combined complete sample (n = 64) were concentrated in three negative ageism items. [→ Ling Xu 2023 (2)](#ling-xu-2023-2)
+`q3 i?` Student volunteers' mean scores moved in the improved direction on the majority of FSA items over the ten-week project, in both the reminiscence and sham-call control groups; only three items were statistically or marginally significant. [→ Ling Xu 2023](#ling-xu-2023)
+`q3 i?` In the combined complete sample (n = 64), three negative ageism items changed significantly or marginally significantly over time (the third, not wanting to spend time with an old person, only marginally: Friedman p = 0.090). [→ Ling Xu 2023 (2)](#ling-xu-2023-2)
 
 ## Evidence
 
@@ -46,7 +47,7 @@ Ling Xu, Noelle L. Fields, Jessica Cassidy, Kathryn M. Daniel, Daisha J. Cipher 
 
 `q3 · i?` · `causal · r2`
 
-Friedman tests across pre-, mid- and post-test on Fraboni Scale items in the complete-case sample of the two-arm pilot: "student volunteers reported improvement in the majority of the FSA items after participating in the project"; no effect sizes were printed, so impact is coded i? (no magnitude reported; not a null effect).
+Friedman tests across pre-, mid- and post-test on Fraboni Scale items in the complete-case sample of the two-arm pilot: "student volunteers reported improvement in the majority of the FSA items after participating in the project"; the "majority" rests on directional mean changes (Table 2), and "only three items were statistically significant at p < 0.05 level or marginally significant at p < 0.10 level". The Friedman tests examine change over time within the combined group and within each arm, so they do not compare the reminiscence intervention with the sham-call control, and both arms' scores changed. No effect sizes were printed, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "The results indicated that student volunteers reported improvement in the majority of the FSA items after participating in the project, which was indicated by the mean changes at three time points (see Table 2)."
 
@@ -56,7 +57,7 @@ Ling Xu, Noelle L. Fields, Jessica Cassidy, Kathryn M. Daniel, Daisha J. Cipher 
 
 `q3 · i?` · `causal · r2`
 
-Combined-sample item analysis identifying where change reached significance: "Significant improvements were observed for the combined groups in three items when examining the complete sample (n = 64)"; the items concerned stinginess, living in the past, and preferring not to spend time with seniors.
+Combined-sample item analysis identifying where change reached significance: "Significant improvements were observed for the combined groups in three items when examining the complete sample (n = 64)"; the items concerned stinginess, living in the past, and preferring not to spend time with seniors. The article calls the three "statistically significant ... or marginally significant": the third was marginal over the three time points (χ²(2) = 4.82, p = 0.090; pre to post p = 0.115), with only its mid- to post-test change significant (p = 0.028).
 
 > "Significant improvements were observed for the combined groups in three items when examining the complete sample (n = 64)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication
-description: Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication
+title: Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication
+description: Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication
 id: justifications-reveal-superficial-evaluation-gaps
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: yan-tao-2026
     resource: "https://doi.org/10.48550/arXiv.2609.23936"
@@ -20,15 +21,15 @@ sources:
     rigour: 2
 ---
 
-# Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication
+# Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Vague endorsement without a specific rationale was the most common theme in justifications accepting flawed suggestions. [→ Yan Tao 2026](#yan-tao-2026)
-`q2 i?` Of students rejecting the fabricated suggestion C on grounds that the theory contradicted their hypothesis, most did not recognize the theory was fabricated; only 14 responses explicitly mentioned the factual error. [→ Yan Tao 2026](#yan-tao-2026)
+`q2 i?` Of students rejecting the fabricated suggestion C on grounds that the theory contradicted their hypothesis, 18 of 24 gave that as the sole reason without recognizing the theory was fabricated; only 14 of all responses rejecting suggestion C explicitly mentioned the factual error. [→ Yan Tao 2026](#yan-tao-2026)
 
 ## Evidence
 
@@ -40,7 +41,7 @@ Yan Tao, Jennifer Meyer & René F. Kizilcec. (2026). Think Before You Accept: Ca
 
 Reflexive thematic analysis (Braun and Clarke's framework) of written justifications from the justification condition, focused on flawed suggestions. The most common rejection reason for Suggestion C was that "the suggested theory contradicts or is irrelevant to the proposal hypothesis"; vague endorsement dominated acceptance justifications.
 
-> "Among those responses (n= 24), 18 gave this as the sole reason for rejection, without recognizing that the theory itself was fabricated or misrepresented."
+> "Among those responses (n = 24), 18 gave this as the sole reason for rejection, without recognizing that the theory itself was fabricated or misrepresented."
 
 ## Discussion
 

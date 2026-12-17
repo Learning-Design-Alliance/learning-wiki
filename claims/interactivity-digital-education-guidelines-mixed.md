@@ -67,7 +67,7 @@ The review's discussion reports that studies of websites and online modules had 
 ## Related Claims
 
 - [Email-delivered spaced education is the only intervention type shown to improve both clinician behaviour and patient outcomes for guideline adoption](spaced-education-improves-behaviour-and-patient-outcomes.md)
-- [Digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, except email-delivered spaced education](digital-education-guidelines-behaviour-null-except-spaced.md) — related
+- [A systematic review concludes that digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, the only intervention it credits with improving behaviour being email-delivered spaced education](digital-education-guidelines-behaviour-null-except-spaced.md) — related
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md) — related
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related
 - [Spaced online education shows no statistically significant knowledge advantage over no intervention](spaced-online-education-no-significant-knowledge-gain-versus-no-intervention.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence"
-description: "Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence"
+title: "Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements"
+description: "Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements"
 id: project-based-courses-drive-first-pcl-transition
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: karl-henrik-fredly-2026
     resource: "https://doi.org/10.1103/6fny-yzyb"
@@ -20,11 +21,11 @@ sources:
     rigour: "?"
 ---
 
-# Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence
+# Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students differentiated their competence before and after advanced project-based computational courses, and cited the social elements of these courses — working with and learning from peers — as crucial to the transition. [→ Karl Henrik Fredly 2026](#karl-henrik-fredly-2026)
@@ -37,7 +38,7 @@ Karl Henrik Fredly, Tor Ole B. Odden, and Benjamin M. Zwickl. (2026). Physics co
 
 `q2 · i?` · `qualitative · r?`
 
-Interview-based results section on the novice-to-journeyman transition. Students reported a consensus that introductory courses gave a foundation but that project-based courses from the third semester onward provided skills more applicable to research; the analysis states "the social elements of these project-based courses were crucial". One student called AST2000 a turning point.
+Interview-based results section on the novice-to-journeyman transition; these are students' retrospective perceptions, which cannot show that the courses caused the transition. Students reported a consensus that introductory courses gave a foundation but that project-based courses from the third semester onward provided skills more applicable to research; the analysis states "the social elements of these project-based courses were crucial". One student called AST2000 a turning point.
 
 > "First, the social elements of these project-based courses were crucial, as they provided students with opportunities to work with and learn from their peers"
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: xiang-y-2025
     title: Xiang Y 2025
@@ -22,10 +23,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across 13 studies, CBL interventions produced a significant pooled improvement in CTDI-CV critical thinking disposition scores versus traditional teaching. [→ Xiang Y 2025](#xiang-y-2025)
+`q3 i?` Across 13 studies, CBL interventions produced a significant pooled improvement in CTDI-CV critical thinking disposition scores versus the comparison condition (traditional teaching in 12 studies, blended learning in one). [→ Xiang Y 2025](#xiang-y-2025)
 
 ## Evidence
 

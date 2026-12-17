@@ -24,7 +24,7 @@ A branded interdisciplinary primary-school programme developed and implemented b
 ### Claims
 - [The ACTIVE VALUES program significantly increased intrinsic motivation and the self-determination index in the experimental group relative to the control group](../claims/active-values-increased-intrinsic-motivation-sdi.md) [+M]
 - [The ACTIVE VALUES program significantly improved personal and social responsibility and teacher climate in the experimental group](../claims/active-values-improved-responsibility-teacher-climate.md) [+M]
-- [The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis](../claims/active-values-improved-planning-not-fluency.md) [+M]
+- [At post-test the program group outscored the control group on planning but not on verbal fluency, although fluency also rose within the program group](../claims/active-values-improved-planning-not-fluency.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -39,7 +39,7 @@ The handout guides students through the sessions in the spirit of training manua
 
 ### Claims
 
-- [Physics graduate students in experimental research groups broadly agree on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication](../claims/notebook-purpose-researcher-consensus.md) [+W]
+- [Thirteen interviewed physics graduate students in table-top experimental research groups at one university broadly agreed on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication](../claims/notebook-purpose-researcher-consensus.md) [+W]
 - [Physics graduate students developed documentation skills primarily through informal hands-on practice in authentic research settings](../claims/hands-on-authentic-practice-develops-documentation.md) [+W]
 - [Reading prior researchers' notebooks and experiencing negative consequences of missing records shaped documentation practice](../claims/old-notebooks-and-negative-experiences-shape-practice.md) [+W]
 

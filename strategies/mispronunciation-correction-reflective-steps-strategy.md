@@ -41,7 +41,7 @@ Mispronunciation Correction (MPC) is the SfV strategy taught in the Phonics + Sf
 
 ## Claims
 
-- [Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only](../claims/dosage-predicts-growth-word-reading-sfv.md) [+W]
+- [Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth](../claims/dosage-predicts-growth-word-reading-sfv.md) [+W]
 - [Both small-group interventions produced large gains on all reading outcomes, sustained at delayed post-test](../claims/large-reading-gains-both-phonic-interventions-cluster-rct.md) [+W]
 - [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](../claims/linear-versus-diminishing-growth-patterns-outcomes.md) [~W]
 - [No significant differences between Phonics + SfV and Phonics + Morphology on any outcome, including irregular word reading](../claims/no-condition-differences-sfv-versus-morphology.md) [~W]

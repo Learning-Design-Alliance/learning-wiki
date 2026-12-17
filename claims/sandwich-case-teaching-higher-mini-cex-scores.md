@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: li-l-2026
     resource: "https://doi.org/10.1097/MD.0000000000047762"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After teaching, the experimental group scored higher than the control group on all seven Mini-CEX dimensions (clinical judgment, medical reading, communication skills, humanistic care, organizational effectiveness, overall performance, teacher satisfaction), with statistical significance. [→ Li L 2026](#li-l-2026)
@@ -37,7 +38,7 @@ Li L, Yang W, Jia H. (2026). Effect of traditional teaching and sandwich combina
 
 `q2 · i?` · `causal · r2`
 
-Mini-CEX was applied after teaching on a 9-point scale per dimension, with scores of 7 or above indicating excellent. Table 2 prints experimental-group means from 7.30 to 8.10 versus control-group means from 6.50 to 6.88, with t values from 3.481 to 10.233 and P values from .000 to .001.
+Mini-CEX was applied after teaching on a 9-point scale per dimension, with scores of 7 or above indicating excellent. Table 2 prints experimental-group means from 7.30 to 8.10 versus control-group means from 6.13 to 6.90, with t values from 3.481 to 10.233 and P values from .000 to .001.
 
 > "After teaching, the scores of Mini-CEX in the test group were higher than those in the control group, and the difference was statistically significant (P < .05)."
 

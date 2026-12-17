@@ -46,7 +46,7 @@ Program evaluation of the Space Public Outreach Team, in which 42 NANOGrav membe
 
 ## Related Claims
 - [Authentic research experiences through the Global Telescope Network increased high school interns' interest in science and science careers](gtn-interns-interest-grew.md) — related
-- [The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.](interactive-gw-detector-model-increased-visitor-interest.md) — related
+- [Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves](interactive-gw-detector-model-increased-visitor-interest.md) — related
 - [NANOGrav SPOT ambassador evaluations of 151 visits (2015-2019) indicate K-12 students were engaged and presentations were geared at the appropriate age level](nanograv-ambassador-evaluations-engagement-appropriate-level.md) — related
 - [Self-reported understanding of astronomy content shows a positive trend across all three cohorts, while interest gains are more varied but positive in each cycle](sattaa-interest-understanding-trends.md) — related
 - [Students successfully planned and conducted a public outreach observing session independently](students-public-outreach-session.md) — related

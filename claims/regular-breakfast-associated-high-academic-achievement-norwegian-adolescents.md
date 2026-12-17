@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: stea-th-2014
     resource: "https://doi.org/10.1186/1471-2458-14-829"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Girls who ate breakfast daily had higher adjusted odds of high academic achievement (AOR 3.30) than those who did not, and boys had higher odds (AOR 1.76). [→ Stea TH 2014](#stea-th-2014)
+`q3 i?` Girls who ate breakfast daily (7 times a week) had higher adjusted odds of high academic achievement (AOR 3.30) than girls who ate it fewer than 7 times a week, and boys had higher odds (AOR 1.76); this is a cross-sectional association and cannot show cause. [→ Stea TH 2014](#stea-th-2014)
 
 ## Evidence
 

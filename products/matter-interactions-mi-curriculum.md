@@ -35,6 +35,6 @@ A reformed calculus-based introductory physics curriculum developed for teaching
 -
 
 ## Key Sources
-- Kohlmyer, M. A., Caballero, M. D., Catrambone, R., Chabay, R. W., Ding, L., Haugan, M. P., Marr, M. J., Sherwood, B. A., & Schatz, M. F. (2009). A Tale of Two Curricula: The performance of two thousand students in introductory electromagnetism. arXiv. https://arxiv.org/abs/0906.0022. [doi:10.48550/arxiv.0906.0022](https://doi.org/10.48550/arxiv.0906.0022)
+- Kohlmyer, M. A., Caballero, M. D., Catrambone, R., Chabay, R. W., Ding, L., Haugan, M. P., Marr, M. J., Sherwood, B. A., & Schatz, M. F. (2009). A Tale of Two Curricula: The performance of two thousand students in introductory electromagnetism. arXiv. https://arxiv.org/abs/0906.0022. [doi:10.1103/physrevstper.5.020105](https://doi.org/10.1103/physrevstper.5.020105)
 - Keith R Bujak, Richard Catrambone, Marcos D. Caballero, M Jack Marr, Michael F Schatz, Matthew A Kohlmyer. (2008). Comparing the Matter and Interactions Curriculum with a Traditional Physics Curriculum: A Think Aloud Study. http://modeling.asu.edu/R&E/research.html
 - Sanjoy Mahajan and David W. Hogg. (2006). Introductory physics: The new scholasticism. arXiv preprint. https://arxiv.org/abs/physics/0412107

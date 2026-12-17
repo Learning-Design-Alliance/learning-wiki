@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers improved test-phase self-assessment accuracy
-description: In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers improved test-phase self-assessment accuracy
+title: In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers significantly improved test-phase self-assessment accuracy over no feedback
+description: In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers significantly improved test-phase self-assessment accuracy over no feedback
 id: exp2-feedback-correct-answers-no-gain
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: steven-f-raaijmakers-2019
     resource: "https://doi.org/10.1007/s11409-019-09189-5"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers improved test-phase self-assessment accuracy
+# In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers significantly improved test-phase self-assessment accuracy over no feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Self-assessment accuracy in the test phase did not differ significantly between the control, feedback + correct answers, and feedback + contrast conditions. [→ Steven F. Raaijmakers 2019](#steven-f-raaijmakers-2019)

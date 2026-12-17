@@ -42,7 +42,7 @@ Based on Sam's case, the authors recommend that future reforms "should leverage 
 ## Claims
 
 - [A wound-healing classroom activity that intersected a student's lived experience became a recurring, self-reported touchpoint for physics relevance](../claims/wound-healing-activity-lived-experience-relevance.md) [+W]
-- [A life-science student with initially high physics anxiety can come to report using physics to reason through everyday phenomena, contrasting the common deterioration of relevance beliefs](../claims/contrasting-case-student-finds-physics-relevant-in-daily-life.md) [+W]
+- [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](../claims/contrasting-case-student-finds-physics-relevant-in-daily-life.md) [+W]
 - [A peer network, especially an engineering friend, supported a life-science student in making physics connections in social and everyday settings](../claims/peer-network-supports-everyday-physics-connections.md) [+W]
 
 ## Related Strategies

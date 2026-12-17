@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: ilechukwu-lc-2021
     resource: "https://doi.org/10.1097/MD.0000000000026177"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At post-treatment assessment, the REE treatment group showed a significantly greater reduction in mean perceived stress scores than the control group. [→ Ilechukwu LC 2021](#ilechukwu-lc-2021)
@@ -37,7 +38,7 @@ Ilechukwu LC, Egenti NT, Aloh HE, Uwakwe RC, Obande-Ogbuinya N, Eke CL, Kalu IA,
 
 `q3 · i?` · `causal · r2`
 
-Between-group independent samples t test (Table 2, Time 2) from a randomized controlled trial of 150 religious education undergraduates (75 per group) with high baseline stress, randomized to REE via WhatsApp or a control condition. The treatment group's post-test mean was "mean = 12.35 ± 2.89" versus "mean = 35.35 ± 4.90" in the control group, a statistically significant difference with no printed effect size.
+Between-group independent samples t test (Table 2, Time 2) from a randomized controlled trial of 150 religious education undergraduates (75 per group) with high baseline stress, randomized to REE via WhatsApp or a control condition. The treatment group's post-test mean was "mean = 12.35 ± 2.89" versus "mean = 35.35 ± 4.90" in the control group, a statistically significant difference with no printed effect size. The text prints t(59) for this comparison but t(1,148) for the baseline comparison of the same two groups of 75, so the printed degrees of freedom are inconsistent (148 fits the group sizes).
 
 > "at post-treatment assessment, exposure to the REE brought about more significant reduction in mean perceived stress scores among the treatment group (mean = 12.35 ± 2.89, compared with participants in the control group (mean = 35.35 ± 4.90); t(59) = –49.505, P < .001."
 

@@ -45,5 +45,5 @@ Analytical example in section 4: an apple of mass m falls from height h. Both th
 
 
 ## Related Claims
-- [Parabola fits of video-analysis data can yield kinematics parameters, but an incorrect assumed video frame rate produced an erroneous gravitational acceleration of g = -4.634 m/s2](parabola-fit-frame-rate-error-gravitational-acceleration.md) — related
+- [Parabola fits of video-analysis data can yield kinematics parameters; in one worked example a fit gave an erroneous g = -4.634 m/s2, which the author attributes, tentatively, to a misunderstood video frame rate](parabola-fit-frame-rate-error-gravitational-acceleration.md) — related
 - [Student video analysis of vertical jumps yields a free-fall acceleration estimate close to the local value of g](video-jump-analysis-estimates-g-near-local-value.md) — related

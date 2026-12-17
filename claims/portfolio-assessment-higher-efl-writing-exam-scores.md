@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-17
 sources:
   - id: behzad-nezakatgoo-2011
     resource: "https://doi.org/10.5539/elt.v4n2p231"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EFL students assessed by portfolio gained higher final examination writing scores than students assessed traditionally. [→ Behzad Nezakatgoo 2011](#behzad-nezakatgoo-2011)
@@ -37,7 +38,7 @@ Behzad Nezakatgoo. (2011). The Effects of Portfolio Assessment on Writing of EFL
 
 `q2 · i?` · `causal · r1`
 
-Paired-samples t-test comparing pretest and posttest writing (Trinity ISE) results of the portfolio-based experimental group and the traditional control group; the article reports "the obtained t as 3.199 with the Pvalue of 0.000". No effect size is printed.
+A t-test on final writing (Trinity ISE) scores that the article's Table 6 labels a paired-samples test pairing the portfolio-based experimental group with the traditional control group (N = 20 each; the narrative's description of the comparison is inconsistent); the article reports "the obtained t as 3.199 with the Pvalue of 0.000". No effect size is printed.
 
 > "The following tables represent the obtained t as 3.199 with the Pvalue of 0.000 which is big enough to approve of the hypothesis that there is a significant difference between the performances of the students in both groups"
 

@@ -43,7 +43,7 @@ The authors structured their online seminars to offer "a mixture of peer support
 ## Claims
 
 - [During emergency remote teaching, teachers' professional learning was opportunistic rather than planned, with no clear duration](../claims/ert-learning-opportunistic-unplanned.md) [~W]
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](../claims/pandemic-tpd-relevance-shift.md) [+W]
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](../claims/pandemic-tpd-relevance-shift.md) [+W]
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](../claims/philipsen-framework-higher-education-bias.md) [~W]
 - [Schools that had previously invested in technology and professional development for digital learning responded more quickly to the shift to online teaching during COVID-19 closures](../claims/prior-digital-investment-greater-ert-capacity.md) [~W]
 

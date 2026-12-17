@@ -42,7 +42,7 @@ The article defines gatekeeper training as "teaching individuals to recognize th
 
 ### Claims
 
-- [Faculty self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.](../claims/voc-training-increases-gatekeeper-self-efficacy-likelihood.md) [+W]
+- [Faculty, staff and administrators' self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.](../claims/voc-training-increases-gatekeeper-self-efficacy-likelihood.md) [+W]
 - [College faculty, staff and administrators rated their preparedness to support student veterans in psychological distress significantly higher after game-based virtual-human role-play training, and still above baseline at 3-month follow-up, in a pre/post study with no control group.](../claims/voc-training-increases-gatekeeper-preparedness.md) [+W]
 - [Gatekeeper behaviors (identifying, approaching, and referring distressed student veterans) trended upward from before to after training, but did not reach statistical significance on the composite measure, in one uncontrolled pre-post study.](../claims/voc-training-gatekeeper-behavior-trend.md) [+W]
 

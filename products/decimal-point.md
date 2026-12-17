@@ -29,4 +29,4 @@ Decimal Point is a single-player web-based mathematics learning game developed f
 -
 
 ## Key Sources
-- Richey, J. E., Zhang, J., Das, R., Andres-Bray, J. M., Scruggs, R., Mogessie, M., Baker, R. S., & McLaren, B. M. (2021). Gaming and confrustion explain learning advantages for a math digital learning game. https://doi.org/10.1007/978-981-16-7578-6_1
+- Richey, J. E., Zhang, J., Das, R., Andres-Bray, J. M., Scruggs, R., Mogessie, M., Baker, R. S., & McLaren, B. M. (2021). Gaming and confrustion explain learning advantages for a math digital learning game. https://doi.org/10.1007/978-3-030-78292-4_28

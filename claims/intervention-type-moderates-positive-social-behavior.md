@@ -60,6 +60,6 @@ Pairwise contrasts from the same meta-regression: "CBT was significantly more ef
 
 
 ## Related Claims
-- [Among participants who spent at least 3 days completing the program, computer-based stress management training significantly improved problem-solving, avoidance and suppression, and knowledge about stress management](computer-smt-coping-gains-with-sufficient-time.md) — related
+- [Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction](computer-smt-coping-gains-with-sufficient-time.md) — related
 - [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](japanese-sel-five-outcome-category-effects.md) — related
 - [Publication type, number of participants, and school level of children moderate the overall effects of universal school-based SEL programs in Japan](japanese-sel-moderators-publication-type-participants-school-level.md) — related

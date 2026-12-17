@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TRIO students enrolled in the IL course linked to introductory psychology earned statistically significantly higher final course grades than matched and TRIO control students
-description: TRIO students enrolled in the IL course linked to introductory psychology earned statistically significantly higher final course grades than matched and TRIO control students
+title: TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls
+description: TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls
 id: il-course-higher-psychology-final-grades
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: arendale-2014
     resource: "https://doi.org/10.5430/ijhe.v3n4p1"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# TRIO students enrolled in the IL course linked to introductory psychology earned statistically significantly higher final course grades than matched and TRIO control students
+# TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a fall 2002 quasi-experimental study, IL course students' end-of-semester total points differed significantly from TRIO controls, with an overall ANOVA of F(2, 29)=6.53, p<.01. [→ Arendale 2014](#arendale-2014)
@@ -37,7 +38,7 @@ David R. Arendale. (2014). Understanding the Integrated Learning Course Model: A
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental fall 2002 study of eight TRIO SSS students in the IL course linked to introductory psychology, compared with a matched-pairs control (mean ACT 14.5) and a TRIO control (mean ACT 13.7). The article reports "F(2, 29)=6.53, p<.01" on final total points; no effect size is printed.
+Quasi-experimental fall 2002 study of eight TRIO SSS students in the IL course linked to introductory psychology, compared with a matched-pairs control (mean ACT 14.5) and a TRIO control (mean ACT 13.7). The article reports "F(2, 29)=6.53, p<.01" on final total points, with a significant Scheffé contrast against the TRIO controls only; no IL-versus-matched-pairs test is reported as significant, and no effect size is printed.
 
 > "The overall ANOV A revealed F(2, 29)=6.53, p<.01 and the Scheffe contrasts showed the [IL course] students differed significantly from the TRIO controls (p<.01)"
 

@@ -24,7 +24,7 @@ The SAQP is a 20-item Likert-scale questionnaire adapted by Hulaikah et al. from
 - **Adversity quotient CO2RE framework of perceiving and responding to adversity**: The article adopts Stoltz's adversity quotient theory, in which AQ "is a measure of how individuals perceive and respond to difficulties and adversity", organised into "four major dimensions, referred to as CO2RE (control, origin and ownership, reach and endurance)": perceived control over adverse events, attribution and willingness to take responsibility for improving situations, perceived reach of difficulty into other life domains, and perceived endurance of adversity and its consequences. The Adversity Response Profile operationalises the four domains for measurement. (Hok-Ko Pong et al. (2023))
 
 ### Claims
-- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](../claims/sl-improves-adversity-quotient-co2re.md) [+M]
+- [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](../claims/sl-improves-adversity-quotient-co2re.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -47,7 +47,7 @@ A student questionnaire that measures perceived responses to adversity across th
 - **Adversity quotient CO2RE framework of perceiving and responding to adversity**: The article adopts Stoltz's adversity quotient theory, in which AQ "is a measure of how individuals perceive and respond to difficulties and adversity", organised into "four major dimensions, referred to as CO2RE (control, origin and ownership, reach and endurance)": perceived control over adverse events, attribution and willingness to take responsibility for improving situations, perceived reach of difficulty into other life domains, and perceived endurance of adversity and its consequences. The Adversity Response Profile operationalises the four domains for measurement. (Hok-Ko Pong et al. (2023))
 
 ### Claims
-- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](../claims/sl-improves-adversity-quotient-co2re.md) [+M]
+- [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](../claims/sl-improves-adversity-quotient-co2re.md) [+M]
 
 ## Related Products and Programmes
 -

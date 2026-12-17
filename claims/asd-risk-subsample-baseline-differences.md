@@ -46,7 +46,7 @@ Baseline comparison (Table 1) of the 34 children identified as at risk for ASD a
 
 ## Related Claims
 - [A parent-report ECI cutoff of two or more SDs above the mean identified 34 of 126 children (27%) as at risk for developing ASD](eci-cutoff-identified-asd-risk-subsample.md) — related
-- [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation](first-step-parent-reported-asd-outcomes.md) — related
+- [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation](first-step-parent-reported-asd-outcomes.md) — related
 - [Parents of children at risk of ASD reported significantly greater reductions in autism symptoms and improved empathy after First Step, with non-significant medium effects on communication and cooperation](first-step-parent-reported-outcomes-asd-risk.md) — related
 - [Preschool First Step reduced teacher-reported ASD symptoms and problem behaviors in children at risk for ASD, with Hedges' g from -0.65 to -1.12](first-step-reduces-teacher-reported-asd-symptoms.md) — related
 - [Only parent-rated empathy showed a significant between-group improvement after OUT to IN, with a small effect size](out-to-in-parent-rated-empathy-small-effect.md) — related

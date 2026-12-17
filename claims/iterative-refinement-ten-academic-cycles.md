@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment
-description: Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment
+title: Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes
+description: Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes
 id: iterative-refinement-ten-academic-cycles
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: gonzalez-caminal-g-2026
     resource: "https://doi.org/10.1186/s12909-026-09289-2"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment
+# Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Over the cycles, the SBEP was progressively refined based on faculty, simulated participants' and students' feedback, focusing on scenario fidelity, feasibility, and alignment with intended CR sub-processes. [→ Gonzalez-Caminal G 2026](#gonzalez-caminal-g-2026)
@@ -37,7 +38,7 @@ Gonzalez-Caminal G, Quesada-Sanchez C, Lorza-Blasco G, Riera-Claret C, Jubany J,
 
 `q2 · i?` · `design · r2`
 
-Descriptive report of iterative refinement using SQUIRE-EDU guidelines. The article documents adaptations across ten academic cycles including simplified case scripts, standardized debriefing using structured models (PEARL and PLUS/DELTA), telehealth integration, and scenario replacement with collaborative MOSAICO model formats.
+Descriptive report of iterative refinement using SQUIRE-EDU guidelines. The article documents adaptations across ten academic cycles including simplified case scripts, standardized debriefing using structured models (PEARL and PLUS/DELTA), telehealth integration, and scenario replacement with collaborative MOSAICO model formats. It is not an effectiveness evaluation: the authors "do not present objective measures of CR; therefore, we cannot make claims about the program’s effectiveness in improving CR competences yet."
 
 > "Over the cycles, the SBEP was progressively refined based on faculty, simulated participants' and students feedback, focusing on scenario fidelity, feasibility, and alignment with intended CR sub-processes (subjective interview, examination, and treatment)"
 

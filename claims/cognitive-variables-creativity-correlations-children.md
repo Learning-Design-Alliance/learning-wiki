@@ -9,12 +9,13 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 recheck_by: 2023
 sources:
   - id: krumm-2018
     resource: "http://dx.doi.org/10.1016/j.tsc.2018.07.006"
-    title: "Krumm, Gabriela Liliana; Arán Filippetti, Vanessa; Gutierrez Saez, Marisel Luisa. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006"
-    author: Krumm, Gabriela Liliana; Arán Filippetti, Vanessa; Gutierrez Saez, Marisel Luisa
+    title: "Krumm, G., Arán Filippetti, V., & Gutierrez, M. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006"
+    author: "Krumm, G., Arán Filippetti, V., & Gutierrez, M."
     q: 3
     i: "?"
     kind: associational
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` Correlational analyses show associations between all the cognitive variables under study (creativity, Gc, Gf, working memory, inhibition, shifting). [→ Krumm 2018](#krumm-2018)
@@ -34,11 +35,11 @@ sources:
 
 ### Krumm 2018
 
-Krumm, Gabriela Liliana; Arán Filippetti, Vanessa; Gutierrez Saez, Marisel Luisa. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006
+Krumm, G., Arán Filippetti, V., & Gutierrez, M. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006
 
 `q3 · i?` · `associational · r2`
 
-Correlational analyses in the study of 209 children administered measures of creativity, crystallized and fluid intelligence, and EFs (working memory, inhibition, shifting). The article reports "associations between all cognitive variables under study"; no correlation coefficients are printed in the available text.
+Correlational analyses in the study of 209 children administered measures of creativity, crystallized and fluid intelligence, and EFs (working memory, inhibition, shifting). The article reports "associations between all cognitive variables under study"; its discussion prints coefficients of r = .22 to r = .36 between creativity and intelligence, the strongest for crystallized intelligence with CREA creativity (r = .36). These are correlations and cannot show cause.
 
 > "Correlational analyses revealed associations between all cognitive variables under study."
 
@@ -52,7 +53,7 @@ Correlational analyses in the study of 209 children administered measures of cre
 
 ## Related Claims
 - [After controlling for children's level of intelligence, only shifting and inhibition make a significant contribution to creativity](shifting-inhibition-unique-creativity-contribution-children.md) — related
-- [The effect of crystallized intelligence on children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — related
+- [In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — related
 - [In children, shifting is a more powerful predictor of creativity than fluid and crystallized intelligence](shifting-stronger-creativity-predictor-than-intelligence.md) — related
 - [Openness to experience predicts creativity but not fluid intelligence, and further reduces the residual intelligence–creativity correlation to a trend.](openness-predicts-creativity-not-gf.md) — related
 - [Updating ability, together with openness, explains a substantial part of the shared variance between fluid intelligence and creativity.](updating-explains-intelligence-creativity-shared-variance.md) — related

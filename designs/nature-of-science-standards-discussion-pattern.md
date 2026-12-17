@@ -17,7 +17,7 @@ sources:
 # Two-part guided discussion pattern pairing standards analysis with application to a contested science-standards controversy
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A lesson-level discussion pattern in which students first analyze an official definition of science (summarize it, identify key words, write a grade-level definition, critique it) and then apply it to a locally relevant controversy, here Intelligent Design, ending with a group consensus policy statement. The activity "consists of two parts," with Part 2 built around two questions: whether ID is science and whether ID viewpoints should be taught in Kansas science classrooms. Groups of 3-4 discuss and write their reasoning.

@@ -9,18 +9,19 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: shih-yin-lin-2013
-    resource: "https://doi.org/10.1103/PhysRevSTPER.9.020115"
-    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115"
+    resource: "https://doi.org/10.1103/PhysRevSTPER.9.010120"
+    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. *Physical Review Special Topics - Physics Education Research, 9*, 010120. https://doi.org/10.1103/PhysRevSTPER.9.010120"
     author: Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi
     q: 2
     i: "?"
     kind: qualitative
     rigour: 2
   - id: shih-yin-lin-2013-2
-    resource: "https://doi.org/10.1103/PhysRevSTPER.9.020115"
-    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115"
+    resource: "https://doi.org/10.1103/PhysRevSTPER.9.010120"
+    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. *Physical Review Special Topics - Physics Education Research, 9*, 010120. https://doi.org/10.1103/PhysRevSTPER.9.010120"
     author: Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi
     q: 2
     i: "?"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Only 21 percent of TAs mentioned developing an expert-like problem solving approach when asked to generally describe their goals for example solutions. [→ Shih-Yin Lin 2013](#shih-yin-lin-2013)
@@ -42,7 +43,7 @@ sources:
 
 ### Shih-Yin Lin 2013
 
-Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115
+Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. *Physical Review Special Topics - Physics Education Research, 9*, 010120. https://doi.org/10.1103/PhysRevSTPER.9.010120
 
 `q2 · i?` · `qualitative · r2`
 
@@ -52,7 +53,7 @@ GAIQ study of 24 first-year physics graduate TAs in a semester-long training cou
 
 ### Shih-Yin Lin 2013 (2)
 
-Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115
+Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. *Physical Review Special Topics - Physics Education Research, 9*, 010120. https://doi.org/10.1103/PhysRevSTPER.9.010120
 
 `q2 · i?` · `qualitative · r2`
 

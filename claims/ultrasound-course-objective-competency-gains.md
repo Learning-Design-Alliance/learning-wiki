@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: weimer-johannes-2024
     resource: "https://doi.org/10.1186/s12909-024-05608-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Third-year medical students showed a significant increase with high effect size in the overall theory test score and in UsC, RCU-ASR-abd, VSA-RC (all p < 0.001) and VSA (p = 0.02) after the ultrasound course. [→ Weimer Johannes 2024](#weimer-johannes-2024)
@@ -38,7 +39,7 @@ Weimer Johannes, Ruppert Johannes, Vieth Thomas, Weinmann-Menke Julia, Buggenhag
 
 `q3 · i?` · `causal · r1`
 
-Pre-post theory test comparison with no control group (45 multiple-choice questions with CT, MRI, ultrasound and tube figure images) in a prospective single-centre observational study of n = 141 third-year medical students. The article reports a "significant increase with a high effect size" in the overall score and most competencies; no effect size value is printed for these tests.
+Pre-post theory test comparison with no control group (45 multiple-choice questions with CT, MRI, ultrasound and tube figure images) in a prospective single-centre observational study of n = 141 third-year medical students. The article reports a "significant increase with a high effect size" in the overall score and most competencies; the effect size r for each test is shown in Figure 3, and no value is given in the text.
 
 > "A significant increase with a high effect size was achieved both in the overall score (p < 0.001) and almost all competencies tested: UsC (p < 0.001), RCU-ASR-abd (p < 0.001), VSA-RC (p < 0.001). and VSA (p = 0.02). Only RCU-ASR-neck showed no significant increase."
 

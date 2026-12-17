@@ -17,7 +17,7 @@ sources:
 # Public medical schools can use MCAT-based admissions and exam support to steer students toward workforce-needed specialties
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 unmarked) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that public state medical schools charged with meeting state workforce needs use the predictive link between MCAT and USMLE scores when selecting or supporting students. It states that "if an institution needs to develop, for example, dermatologists, for a state that is lacking in such, the institution may be well-served to select students with high MCAT scores, or to provide extra USMLE study support." Conversely, it notes a focus on standardized exam scores may be unwarranted when a state needs more family physicians.
@@ -49,8 +49,7 @@ The article recommends that public state medical schools charged with meeting st
 - [Link program elements to workforce entry points and employer-recognized credentials so learners see an immediate economic payoff](../principles/link-programs-to-workforce-entry.md)
 
 ## Related Designs
-- [Usmle Scores Associated With Residency Specialty Manova](../claims/usmle-scores-associated-with-residency-specialty-manova.md)
-
+- [Residency specialty match is significantly associated with the combination of USMLE Step 1 and Step 2 CK scores](../claims/usmle-scores-associated-with-residency-specialty-manova.md) [~M]
 ## Examples
 -
 

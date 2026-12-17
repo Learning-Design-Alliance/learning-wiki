@@ -17,7 +17,7 @@ sources:
 # Recommendations for EFL instruction: producers of content, online reading, and multimodal projects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 From the study's results the researcher recommends that EFL instruction "encourag[e] EFL learners to be producers as well as consumers of content," encourage them to read online materials, and provide "opportunities to include multimodal elements (e. g., images, sound, video, graphs, etc.) in their learning projects." She also suggests future research on digital posters' impact on EAP communication skills, learner attitudes toward traditional versus digital posters, other technological tools, and effects on writing performance.

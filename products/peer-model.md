@@ -27,7 +27,7 @@ The PEER Model is an evidence-based framework introduced and empirically tested 
 ### Claims
 - [Rasch analysis shows DialogPR item difficulty spans −2.00 to 1.06, with recall, discussion-before-reading, and completion prompts least endorsed and responding, discussion-after, and wh-/open-ended questions most endorsed](../claims/dialogpr-rasch-item-difficulty-ordering.md) [+M]
 - [Project mapping at PEER refined participants' short-term plans for their first DBER projects](../claims/project-mapping-refines-short-term-plans.md) [+M]
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](../claims/get-started-information-roadmap-dber.md) [+M]
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](../claims/get-started-information-roadmap-dber.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -40,7 +40,7 @@ The article recommends that "as an independent course, play therapy should be in
 
 - [Control group children's expressive language disorders are significantly more intense than the experimental group's when time is taken into account](../claims/cbpt-control-more-intense-than-experimental.md) [+W]
 - [Experimental group's expressive language disorder scores declined from pretest through follow-up while control groups' scores intensified](../claims/cbpt-group-decline-control-increase-trajectory.md) [+W]
-- [CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups](../claims/cbpt-improves-expressive-language-bilingual-children.md) [+W]
+- [CBPT reduces expressive language disorder severity in bilingual preschool children relative to a control group (a significant time × group interaction)](../claims/cbpt-improves-expressive-language-bilingual-children.md) [+W]
 - [The time × group interaction accounts for 17.5% of variance in expressive language disorder scores](../claims/cbpt-time-group-interaction-eta-squared.md) [+W]
 
 ## Related Strategies

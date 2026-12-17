@@ -22,7 +22,7 @@ A 12-week school-based social and emotional skills intervention developed by two
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [-M]
+- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [-M]
 - [In the LEIP trial, pupils who attended group sessions with low engagement were more likely to be excluded than controls by both young person and teacher reports, while high-engagement attenders did not differ](../claims/leip-low-group-engagement-higher-exclusion.md) [-M]
 
 ## Related Products and Programmes

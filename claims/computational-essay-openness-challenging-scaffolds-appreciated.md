@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations
-description: Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations
+title: Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations
+description: Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations
 id: computational-essay-openness-challenging-scaffolds-appreciated
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: tor-ole-b-odden-and-marcos-d-caballero-2020
     resource: "https://doi.org/10.1119/perc.2019.pr.odden"
@@ -28,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations
+# Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported that the open-ended task design made it hard to choose a topic and that the project felt almost too open at the start. [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)
-`q2 i?` Students expressed appreciation for the provided guidelines, example essay, and pre-built simulations as starting points that tempered this difficulty. [→ Tor Ole B. Odden and Marcos D. Caballero 2020 (2)](#tor-ole-b-odden-and-marcos-d-caballero-2020-2)
+`q2 i?` Students expressed appreciation for the provided guidelines and scaffolds, and the authors read their comments as valuing the provided simulations as starting points that tempered this difficulty. [→ Tor Ole B. Odden and Marcos D. Caballero 2020 (2)](#tor-ole-b-odden-and-marcos-d-caballero-2020-2)
 
 ## Evidence
 
@@ -56,9 +57,9 @@ Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenu
 
 `q2 · i?` · `qualitative · r2`
 
-Interview quote from student Kurtis in the pilot study, indicating that provided simulations and the example essay served as starting points that helped students cope with the open brief.
+Interview quote from student Kurtis in the pilot study, which the authors read as students appreciating "being able to use the provided simulations as a starting point for their investigation"; the paper does not report students' views of the example essay.
 
-> "It was good to have something to work around. As a starter . When, like, it was like, ’okay, use electromagnetics to do something’ and then we were like ’okay, what does that mean?’ It’s very good to have these examples to begin with."
+> "It was good to have something to work around. As a starter. When, like, it was like, ’okay, use electromagnetics to do something’ and then we were like ’okay, what does that mean?’ It’s very good to have these examples to begin with."
 
 ## Discussion
 

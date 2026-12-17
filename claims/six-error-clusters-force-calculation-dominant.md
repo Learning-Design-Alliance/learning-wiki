@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-16
 evidence_strength: moderate
-newest_evidence: 2011
-recheck_by: 2016
+newest_evidence: 2012
+recheck_by: 2017
 sources:
   - id: marcos-d-caballero-2011
     resource: "https://doi.org/10.1063/1.3679982"
-    title: "Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2011). Fostering Computational Thinking In Introductory Mechanics. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)"
+    title: "Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2012). Fostering Computational Thinking In Introductory Mechanics. 2011 Physics Education Research Conference, *AIP Conference Proceedings*, 15–18. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)"
     author: Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz
     q: 3
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: marcos-d-caballero-2011-2
     resource: "https://doi.org/10.1063/1.3679982"
-    title: "Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2011). Fostering Computational Thinking In Introductory Mechanics. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)"
+    title: "Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2012). Fostering Computational Thinking In Introductory Mechanics. 2011 Physics Education Research Conference, *AIP Conference Proceedings*, 15–18. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)"
     author: Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` More than 80% of students with erroneous code fell into six error clusters, and the largest cluster was stuck on the test case with a force-calculation error. [→ Marcos D. Caballero 2011](#marcos-d-caballero-2011)
@@ -43,7 +43,7 @@ sources:
 
 ### Marcos D. Caballero 2011
 
-Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2011). Fostering Computational Thinking In Introductory Mechanics. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)
+Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2012). Fostering Computational Thinking In Introductory Mechanics. 2011 Physics Education Research Conference, *AIP Conference Proceedings*, 15–18. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)
 
 `q3 · i?` · `design · r2`
 
@@ -53,7 +53,7 @@ Cluster analysis of erroneous student-submitted VPython programs from the procto
 
 ### Marcos D. Caballero 2011 (2)
 
-Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2011). Fostering Computational Thinking In Introductory Mechanics. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)
+Marcos D. Caballero, Matthew A. Kohlmyer and Michael F. Schatz. (2012). Fostering Computational Thinking In Introductory Mechanics. 2011 Physics Education Research Conference, *AIP Conference Proceedings*, 15–18. [doi:10.1063/1.3679982](https://doi.org/10.1063/1.3679982)
 
 `q3 · i?` · `design · r2`
 

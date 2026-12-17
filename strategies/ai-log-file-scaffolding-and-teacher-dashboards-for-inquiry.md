@@ -17,7 +17,7 @@ sources:
 # Use AI-based analysis of student log files to scaffold inquiry competencies and guide teachers in real time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 review), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 review), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends building on log-file analytics to design guidance for inquiry learning: AI algorithms can assess a wide range of inquiry competencies and support students' learning in real time via a digital agent, and AI-driven dashboards can give teachers detailed information to guide inquiry instruction. Specific activities needing guidance include applying the Control of Variables Strategy in multivariable situations, coordinating theory and evidence, and constructing scientific explanations.

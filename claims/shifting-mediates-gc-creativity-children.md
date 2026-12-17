@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The effect of crystallized intelligence on children's creativity is mediated by shifting"
-description: "The effect of crystallized intelligence on children's creativity is mediated by shifting"
+title: "In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting"
+description: "In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting"
 id: shifting-mediates-gc-creativity-children
 status: review
 generated:
@@ -9,35 +9,36 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: krumm-2018
     resource: "http://dx.doi.org/10.1016/j.tsc.2018.07.006"
-    title: "Krumm, Gabriela Liliana; Arán Filippetti, Vanessa; Gutierrez Saez, Marisel Luisa. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006"
-    author: Krumm, Gabriela Liliana; Arán Filippetti, Vanessa; Gutierrez Saez, Marisel Luisa
+    title: "Krumm, G., Arán Filippetti, V., & Gutierrez, M. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006"
+    author: "Krumm, G., Arán Filippetti, V., & Gutierrez, M."
     q: 3
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# The effect of crystallized intelligence on children's creativity is mediated by shifting
+# In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Structural equation modeling indicates that crystallized intelligence's effect on creativity in children operates through shifting. [→ Krumm 2018](#krumm-2018)
+`q3 i?` Structural equation modeling of cross-sectional data indicates that the modeled relationship between crystallized intelligence and creativity in children runs through shifting; a statistical mediation in correlational data cannot show cause. [→ Krumm 2018](#krumm-2018)
 
 ## Evidence
 
 ### Krumm 2018
 
-Krumm, Gabriela Liliana; Arán Filippetti, Vanessa; Gutierrez Saez, Marisel Luisa. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006
+Krumm, G., Arán Filippetti, V., & Gutierrez, M. (2018). The contribution of executive functions to creativity in children: What is the role of crystallized and fluid intelligence?. Thinking Skills and Creativity. http://dx.doi.org/10.1016/j.tsc.2018.07.006
 
 `q3 · i?` · `associational · r2`
 
-Structural equation modeling of data from 209 8- to 13-year-olds tested relations among creativity, Gc, Gf and EFs. The article states that "the effect of Gc on creativity was mediated by shifting"; no mediation effect size is printed.
+Structural equation modeling of data from 209 8- to 13-year-olds tested relations among creativity, Gc, Gf and EFs. The article states that "the effect of Gc on creativity was mediated by shifting"; "effect" is the article's term for a path in a model fitted to cross-sectional, correlational data, which cannot show cause; no mediation effect size is printed.
 
 > "Moreover, SEM results indicated that the effect of Gc on creativity was mediated by shifting."
 

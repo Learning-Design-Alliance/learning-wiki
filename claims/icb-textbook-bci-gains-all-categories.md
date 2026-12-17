@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories
-description: Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories
+title: Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories
+description: Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories
 id: icb-textbook-bci-gains-all-categories
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: luckie-douglas-b-2017
     resource: "https://doi.org/10.1187/cbe.16-06-0204"
@@ -20,15 +21,15 @@ sources:
     rigour: 2
 ---
 
-# Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories
+# Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Luckie Douglas B. 2017: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-09)
 
 ## Subclaims
-`q3 i?` ICB students had significantly higher normalized BCI gains at year end than traditional-textbook peers (+43.19 ± 7.02%, p < 0.01), with gains in every category. [→ Luckie Douglas B. 2017](#luckie-douglas-b-2017)
+`q3 i?` ICB students had significantly higher normalized BCI gains at year end than traditional-textbook peers (+43.19 ± 7.02%, p < 0.01), with a greater percentage increase in every category; the text does not report that each category's difference was significant. [→ Luckie Douglas B. 2017](#luckie-douglas-b-2017)
 
 ## Evidence
 

@@ -45,7 +45,7 @@ Several implementation challenges warrant consideration including coordination c
 
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher satisfaction rates across learning interest, clinical thinking, team collaboration, and communication skills dimensions.](../claims/cbl-mdt-higher-satisfaction-rates-competency-domains.md) [+W]
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher theoretical examination scores than lecture-based teaching in liver cancer clinical education.](../claims/cbl-mdt-higher-theoretical-examination-scores-liver-cancer.md) [+W]
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](../claims/cbe-mdt-improves-exam-scores-radiation-oncology.md) [+M]
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](../claims/cbe-mdt-improves-exam-scores-radiation-oncology.md) [+M]
 - [CBE-MDT teaching improves case analysis and practical performance subcomponents of the exam](../claims/cbe-mdt-case-analysis-practical-performance.md) [+M]
 - [OSCE use in orthodontic education improves diagnostic accuracy, procedural proficiency, and communication skills through simulated patient interactions](../claims/osce-improves-orthodontic-clinical-competence.md) [+M]
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](../claims/cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) [+W]

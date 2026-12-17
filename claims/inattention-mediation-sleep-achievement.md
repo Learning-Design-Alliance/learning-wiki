@@ -49,7 +49,7 @@ Post-hoc product-of-coefficients mediation with cluster bootstrap (5,000 iterati
 
 ## Related Claims
 - [Within-pair daytime sleepiness differences predict all four outcomes in Grade 3](within-pair-sleepiness-grade3.md) — related
-- [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) increase the risk of poor academic performance even after adjusting for mental health, gender, pubertal status and SES](persistent-dims-poor-academic-performance.md) — related
+- [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)](persistent-dims-poor-academic-performance.md) — related
 - [Sleep–attention correlations are slightly stronger than sleep–achievement correlations but still small](sleep-attention-correlations.md) — related
 - [Sleep–achievement correlations are small and inconsistent across grades](sleep-achievement-small-correlations.md) — related
 - [Grade 9 within-pair effects show better sleep quality predicts better reading and mathematics, while less school-night sleep predicts better reading](grade9-within-pair-sleep.md) — related

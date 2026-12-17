@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Practical training scenarios, cardiac re-certification, e-learning followed by related practice, and simulation manikin training were rated relevant by large majorities of both cohorts. [→ Knox S 2015](#knox-s-2015)
-`q2 i?` E-learning alone, project work, and appraisal of journal publications received the highest 'not relevant' ratings in both cohorts. [→ Knox S 2015 (2)](#knox-s-2015-2)
+`q2 i?` E-learning alone, project work, and appraisal of journal publications were among the activities with the highest 'not relevant' ratings in both cohorts, as were First Aid competitions for EMTs (25%, above project work and journal appraisal). [→ Knox S 2015 (2)](#knox-s-2015-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Knox S, Cullen W, Dunne CP. (2015). A national study of Continuous Professional 
 
 `q2 · i?` · `associational · r2`
 
-Survey results on least-relevant CPC activities. "e-learning modules only and no related practice" drew the highest 'not relevant' responses (36% Paramedics/APs, 32% EMTs), followed by project work and appraisal of journal publications (24% and 20%).
+Survey results on least-relevant CPC activities. The activities the article lists as receiving the highest 'not relevant' responses were "e-learning modules only and no related practice" (36% Paramedics/APs, 32% EMTs), project work (27% Paramedics/APs, 16% EMTs), appraisal of journal publications (24% Paramedics/APs, 20% EMTs) and, for EMTs only, First Aid competitions (25%). Among EMTs, First Aid competitions therefore drew more 'not relevant' responses than project work or journal appraisal.
 
 > "The activities that received the highest ‘not relevant’ responses were: ‘e-learning modules only and no related practice EMT 32 % (101), Paramedics/APs 36 % (210); project work EMT16% (50), Paramedics/APs 27 % (166)"
 
