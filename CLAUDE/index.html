@@ -2223,15 +2223,24 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 <h3 id="standing-rules-from-the-history-read-the-dated-entry-before-changing-one">Standing rules from the history (read the dated entry before changing one)<a class="headerlink" href="#standing-rules-from-the-history-read-the-dated-entry-before-changing-one" title="Permanent link">&para;</a></h3>
 <p><strong>The site and the generated files</strong> (2026-10-09):</p>
 <ul>
-<li><strong>The docs site has two tiers.</strong> mkdocs renders principles, patterns, designs, processes,
+<li><strong>The docs site has two tiers.</strong> mkdocs renders principles, patterns, processes,
   methods, learner variables and the elements and theories marked <code>canonical: true</code>;
-  <code>scripts/build_longtail.py</code> renders claims, strategies, products, research methods and the
-  other elements and theories as light pages at the same URLs, with letter-paged listings.
+  <code>scripts/build_longtail.py</code> renders claims, strategies, products, research methods, designs (since
+  2026-12-16, when they were 215 MB of a 1,070 MB site) and the other elements and theories as light
+  pages at the same URLs, with letter-paged listings.
   <strong>The repo is for agent retrieval and the site for human navigation</strong> (maintainer, 2026-10-31):
   shrink the site by changing how pages render, never by taking a page or field out of the repo. Pagefind indexes both.
   <code>scripts/build_site.sh</code> is the one build, used by all three workflows; <code>docs_hooks/two_tier.py</code>
   says which page is in which tier. PR previews run only for PRs that change the site build
   (or carry the <code>preview</code> label).</li>
+<li><strong>The search index is built in parts</strong> (<code>scripts/build_search_index.py</code>, 2026-12-16). One Pagefind
+  run over the whole site passed 13.6 GB at 140,000 pages and was killed on GitHub's 16 GB runner, so
+  every deploy from 2026-12-02 to 2026-12-16 failed and the site stayed on its 2026-12-01 build. Pages
+  are split into parts of at most 20,000 (about 3.5 GB each, run one after another), the search page
+  merges them in the browser (<code>mergeIndex</code>, listed in <code>pagefind/parts.json</code>), and the build fails if
+  any page is in no part. <strong>A failed deploy opens a "Deploy Docs is failing" issue</strong>
+  (<code>.github/workflows/deploy-watch.yml</code>, on its own runner, since a killed runner reports nothing), and
+  the deploy stops with a reason at 1,000 MB.</li>
 <li><strong>Pagefind is pinned at 1.5.2 with its binary</strong> (<code>pagefind-bin-extended</code>): 1.3.0 silently
   dropped results for any word at an index-chunk boundary. The search page lists <strong>Main pages</strong>
   (canonical, then other curated pages, <code>tier</code> filter, re-ranked by title and alias coverage)
@@ -2351,6 +2360,14 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   <code>fetch_article.py</code> decodes hex glyph codes (<code>/G4A/G65</code> is "Je") and refuses text still made of codes,
   such as old TeX font codes (<code>/CW/CT</code>), fetched or cached: decoding those loses "c" and the ligatures,
   and a quotation taken from that text is not the article's.</li>
+<li><strong>Every new design is linked to the patterns it uses, both ways</strong> (<code>scripts/link_design_patterns.py --new</code> in every
+  batch, after settling; 2026-12-15). One model proposes from the design's nearest patterns, a second confirms, and only
+  a link both agree on is written to the design's <code>## Patterns Used</code> and the pattern's <code>## Examples</code>. Each new design
+  also gets a <code>## Sequence</code> of phases, each quoted from the page and naming the element it uses where two models agree,
+  and <code>## Principles Applied</code> where the page says so (<code>scripts/sequence_designs.py --new</code>). Audited 2026-12-15: element
+  links 98/100 correct, pattern links 86/100 (<code>eval/design-links-audit/</code>). A pattern mined
+  from designs (<code>mine_patterns.py</code>, <code>write_mined_patterns.py</code>) names a wiki element per phase under <code>## Phases and
+  elements</code>, never a Lazuli pack.</li>
 <li><strong>Claims about a learner characteristic link into its <code>learner-variables/</code> page and back</strong>
   (<code>scripts/link_learner_variables.py</code>, <code>--new</code> in every batch): learning-design-spec's learner
   dimensions reach the research only through those pages. The model names the role (predictor,
@@ -2526,6 +2543,23 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
    This reverses the standing rule "Do not clean up <code>evidence_strength:</code>" (under <em>Evidence markers are
    the evidence layer</em>), so it needs the maintainer.</li>
 <li><strong>Fix slugs that contradict their titles</strong> (a claim whose slug states the opposite of its finding).</li>
+<li><strong>Semantic search</strong> (from <code>eval/search/signals/</code>, 2026-12-13). On 73 held-out designer queries, page embeddings
+    (<code>qwen/qwen3-embedding-8b</code>) beat today's keyword search: nDCG@10 0.827 against 0.593, Δ +0.235 [0.187, 0.286],
+    with the largest gain on indirect-hop queries. Wiring it in needs page vectors kept current by each batch. The
+    graphon term this study was built to test, a block model on the link graph, was <strong>not kept</strong>: tuned weight 0,
+    test Δ 0.000. Do not re-run it as it stands. A new design (larger k, block co-membership in place of density)
+    is a new pre-registered study with new queries.</li>
+<li><strong>Filter search by the kind a question asks for, and link designs to patterns</strong> (from <code>eval/search/graph-tasks/</code>,
+    2026-12-14). Keeping only the kinds a designer's question asks for took exemplar search from 0.04 to 0.53 nDCG@10
+    and recommendation from 0.44 to 0.58 (exploratory; needs a confirmatory test on fresh queries). Typed graph
+    expansion helped evidence questions (+0.095 balanced recall@50 [0.020, 0.162]) but missed the Holm threshold, and
+    did nothing for recommend and exemplar questions because only 18 of 6,889 designs link one of the 54 patterns.
+    The maintainer's order (2026-12-14): mine patterns from designs and strategies and link designs to them before
+    any re-run. <strong>Done 2026-12-15:</strong> 76 mined patterns written (<code>write_mined_patterns.py</code>) and 873 designs linked
+    (<code>link_design_patterns.py</code>). The pre-registered re-test on fresh queries (<code>eval/search/graph-relinked/</code>)
+    <strong>confirmed the kind filter</strong> (exemplars +0.50 nDCG@10, recommendations +0.10, routed by one model call that was
+    99% right) and <strong>again found no gain from graph expansion</strong>, even with the links in place and used. Proposed: route
+    and filter by kind in <code>mcp_server.py</code> search; keep graph expansion out of ranking. Not applied.</li>
 </ol>
 <hr />
 <h2 id="research-observations-the-structured-record-beside-a-claim">Research observations — the structured record beside a claim<a class="headerlink" href="#research-observations-the-structured-record-beside-a-claim" title="Permanent link">&para;</a></h2>
@@ -2679,6 +2713,17 @@ analytical step run explicitly downstream. <strong>A prediction interval is not 
 interval</strong> and must never be derived from one: the CI is about the mean effect, the PI
 about the next study, so <code>result.prediction_interval.source</code> is required and a computed
 one can never be read as a reported one.</p>
+<p><strong>A calculated value is allowed, labelled, in the record's <code>derived:</code> list</strong> (maintainer,
+2026-12-16: "add the calculations we made to fill in missing data to the wiki and explain that
+it was calculated from the reports data"). Converting at ingestion stays forbidden: nothing
+calculated is ever written into a <code>result</code>. A figure the source does not print but its printed
+figures give (a <em>d</em> from arm means and SDs, a ratio of two means) goes in <code>derived:</code> beside
+<code>observations:</code>, with <code>source: computed</code> (the only value), the method (named as the
+simulator's derivation kinds), its inputs as references to reported fields in the same record,
+<code>computed_by</code>, and the note "Calculated from the data reported in <source>; not reported by the
+source." <code>check_observations.py</code> recomputes every one from its inputs and refuses a mismatch,
+and the compiler emits them as their own <code>derived_value</code> lines (<code>observations/SCHEMA.md</code>,
+"Derived values").</p>
 <div class="highlight"><pre><span></span><code>python3<span class="w"> </span>scripts/check_observations.py<span class="w">                 </span><span class="c1"># validate; exit 1 on any problem</span>
 python3<span class="w"> </span>scripts/check_observations.py<span class="w"> </span>--summary<span class="w">       </span><span class="c1"># what is in the store, by shape</span>
 python3<span class="w"> </span>scripts/check_observations.py<span class="w"> </span>--stub<span class="w"> </span>&lt;claim&gt;<span class="w">  </span><span class="c1"># skeleton for a claim, TODOs and all</span>

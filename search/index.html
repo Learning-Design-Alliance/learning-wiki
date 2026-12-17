@@ -979,12 +979,19 @@
   const ranking = { pageLength: 0, termFrequency: 0.3 };
   const pf = await import("../pagefind/pagefind.js");
   await pf.options({ ranking });
+  // The index is built in parts (scripts/build_search_index.py); parts.json lists the ones
+  // after the first, and both the Main pages list and the full results merge every part.
+  const base = new URL("../pagefind/", window.location.href);
+  let parts = [];
+  try { parts = (await (await fetch(new URL("parts.json", base))).json()).parts || []; } catch (e) { parts = []; }
+  const merged = parts.map(p => new URL(p, base).pathname);
+  for (const path of merged) { await pf.mergeIndex(path, { ranking }); }
   const box = document.getElementById("main-pages");
   const list = document.getElementById("main-pages-list");
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
   let seq = 0;
   // The canonical pages first, then the rest of the curated tier (principles, patterns,
-  // designs, processes, methods, canonical elements and theories), above the full results.
+  // processes, methods, canonical elements and theories), above the full results.
   async function mainPages(term) {
     const n = ++seq;
     if (!term || term.trim().length < 2) { box.hidden = true; return; }
@@ -1012,6 +1019,7 @@
   }
   const ui = new PagefindUI({ element: "#wiki-search", showSubResults: false, showImages: false,
                               openFilters: ["kind"], ranking,
+                              mergeIndex: merged.map(bundlePath => ({ bundlePath, ranking })),
                               processTerm: t => { mainPages(t); return t; } });
   // `tier` is the Main pages list's own filter, not one for readers: hide its block.
   new MutationObserver(() => {
